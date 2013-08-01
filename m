@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 01 Aug 2013 12:02:26 -0000
-Message-Id: <160432427717.22617.690769352934002003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
+Date: Thu, 01 Aug 2013 12:34:22 -0000
+Message-Id: <160432427728.22617.18041951615486458731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/wq
 changes:
-  - ref: refs/heads/features
-    old: 83b6bcd2af26862ee20a5e92aad40813a1f83339
-    new: a1d63cfbd01db0b3732ce5840a17f56fcf34eb10
-  - ref: refs/heads/master
-    old: 36f571e9ed0419e73d127e18aa8992ced867268c
-    new: 64ccccf8525fee499625b517c0faadf784c79e93
+  - ref: refs/heads/for-3.11-fixes
+    old: c2fda509667b0fda4372a237f5a59ea4570b1627
+    new: 4fb228c35f4522f83abacaecc9838f0ab391a9b6
+  - ref: refs/heads/for-next
+    old: 1315b5cf71bab8aa440bba536b82adcdaf04a132
+    new: af016e13fc58ca35c8d37ace864741e6dedb6ca6
