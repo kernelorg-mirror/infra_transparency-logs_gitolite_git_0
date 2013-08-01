@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Thu, 01 Aug 2013 20:27:04 -0000
-Message-Id: <160432428223.22617.5044577773608422623@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Thu, 01 Aug 2013 20:45:20 -0000
+Message-Id: <160432428233.22617.14484044311040569294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/master
-    old: 9ae8480f9f1425652ba5c0137bad8d4ab55250df
-    new: 206181f4ba280d150e9bc50f5f606c77d5a3e325
-  - ref: refs/heads/tile-net-next
-    old: 71bd7a57dafd6dccba4a237dda182c86542c3cbd
-    new: 2e81df73741441ddaf91d0a0fe6fc140ebe935a3
+  - ref: refs/heads/for-chris
+    old: 982e376d5c24b4962d3e44ad0faa8061c59b15a4
+    new: b1f6edf8c783ffd22c134ff26dd30eebfdc638eb
