@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 02 Aug 2013 10:15:56 -0000
-Message-Id: <160432428761.22617.12346843160511599916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 02 Aug 2013 10:19:45 -0000
+Message-Id: <160432428768.22617.12256781488045325159@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/topic/max8660
-    old: 0000000000000000000000000000000000000000
-    new: 614d283d9e6ad6b2b6a05f1ad9cd69b0f39c4c97
+  - ref: refs/heads/staging-next
+    old: 29aaf4962a3bce337d37176858ef1025b9f29cc4
+    new: e05e02e42092dc5e432a9c84d46bd3109808172d
