@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
-Date: Fri, 02 Aug 2013 19:06:42 -0000
-Message-Id: <160432429046.22617.4862880340276429338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Fri, 02 Aug 2013 19:39:37 -0000
+Message-Id: <160432429056.22617.14297486809138972318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
   - ref: refs/heads/master
-    old: 11a45820d02ee78ad22bb95d5abb94950a355d8d
-    new: 89b59bcd3ad54c5cd5540ae12275f738dad333fb
+    old: f3c62c0eadc7fe51f755543fe0b0830b937f8406
+    new: a07bad8416f8869de9f5745c42af3feaf663d4f9
