@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Fri, 02 Aug 2013 02:18:03 -0000
-Message-Id: <160432428468.22617.2331506608770605923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 02 Aug 2013 02:43:09 -0000
+Message-Id: <160432428477.22617.1257390541711740896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/linux-3.4
-    old: 0000000000000000000000000000000000000000
-    new: 2887f52952d504488b52001d086b13a6551ba0f2
+  - ref: refs/heads/ftrace/urgent
+    old: 1f03a2b841a35f714ab99eb8fc6a09ecf5465f5d
+    new: c6c2401d8bbaf9edc189b4c35a8cb2780b8b988e
