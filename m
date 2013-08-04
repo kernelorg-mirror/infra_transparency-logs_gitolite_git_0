@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Sun, 04 Aug 2013 08:05:41 -0000
-Message-Id: <160432429735.22617.17518738076940336550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 04 Aug 2013 08:18:27 -0000
+Message-Id: <160432429743.22617.17355488444769991164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/zram-v2
-    old: 0000000000000000000000000000000000000000
-    new: 0605348051bd25faaa4298c765b675705c8fd374
+  - ref: refs/tags/sound-3.11
+    old: 31e295ea9cb9f93d406517dba89ba5e4296a39c7
+    new: fb892d67493ddd704437ff04f5abbb120b5de5ae
