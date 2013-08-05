@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Mon, 05 Aug 2013 20:44:01 -0000
-Message-Id: <160432431370.22617.2831702342256555449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Mon, 05 Aug 2013 20:54:14 -0000
+Message-Id: <160432431376.22617.4897305858289050164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/master
-    old: 5916700c768803546b6fe7d093dcba40d22fcf57
-    new: 1bccd6a759de75074e8b7504579f7c086779bdf6
+  - ref: refs/heads/ful-port-poweroff-fixes
+    old: 16a31ede054ea3205f90caa07eda9e6bc1581e6d
+    new: 6e49e51c40770a8a5f5891b0b74f250139f49cba
