@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Mon, 05 Aug 2013 16:28:28 -0000
-Message-Id: <160432430979.22617.6346152474864482046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 05 Aug 2013 16:58:42 -0000
+Message-Id: <160432430989.22617.7044158610181298780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/zram-v2
-    old: 0000000000000000000000000000000000000000
-    new: 0605348051bd25faaa4298c765b675705c8fd374
+  - ref: refs/tags/please-pull-fix-mce-regression
+    old: dbb0a4c8465ce84b596574cdc63d0c4693830fc5
+    new: 0000000000000000000000000000000000000000
