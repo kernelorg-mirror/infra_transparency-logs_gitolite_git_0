@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 05 Aug 2013 17:12:55 -0000
-Message-Id: <160432431039.22617.7120594144101268800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 05 Aug 2013 17:14:43 -0000
+Message-Id: <160432431050.22617.306239103149901412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/topic/new-pcm
+  - ref: refs/tags/please-pull-mce-f-bit
     old: 0000000000000000000000000000000000000000
-    new: 6c3137fd01038972bf2ffe1e6fc4bb51b26e51f2
+    new: 4661d59fb43a432d9b6b76639ca005855c91259a
