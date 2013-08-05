@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 05 Aug 2013 12:01:58 -0000
-Message-Id: <160432430698.22617.10672871916921984991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Mon, 05 Aug 2013 12:20:25 -0000
+Message-Id: <160432430707.22617.11244587457030323551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
   - ref: refs/heads/master
-    old: 418cb4b3bb7a61aec62ebe91194f7722ea608842
-    new: 3f420a49dd4d0c413b635dd621aa34eebce2d3d2
+    old: 23e3a1d971f6658de5aa423011c153765f28fe26
+    new: c095ba7224d8edc71dcef0d655911399a8bd4a3f
+  - ref: refs/heads/might-rebase/nohz-printk-fix
+    old: 0000000000000000000000000000000000000000
+    new: 518d6b89f5ae97d2cf8a627a32d59bc2efc70e27
