@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Mon, 05 Aug 2013 03:03:47 -0000
-Message-Id: <160432430292.22617.11502821362097402139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 05 Aug 2013 03:09:58 -0000
+Message-Id: <160432430301.22617.11179267261688968646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: b4cf08c52d9ff75a7f5d728d829bbbd08a7b870a
-    new: abb91179780c5f94eb665c82d4d57f77e779d620
+  - ref: refs/heads/master
+    old: f6b7f87b9ea22570317ecb9f259e98765fb9748e
+    new: 27369cce20dbc08d33af3897bf85f2b217acbccf
