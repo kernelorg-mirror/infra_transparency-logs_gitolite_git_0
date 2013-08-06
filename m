@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 06 Aug 2013 10:50:51 -0000
-Message-Id: <160432432118.22617.11017072399810759238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 06 Aug 2013 11:41:55 -0000
+Message-Id: <160432432125.22617.9014524371505474864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: 572e5b018ba68d634f30aef71cf04d85c884aa05
-    new: 6ea062475a9a2ea6e1394487fa0e51b3459957d1
+  - ref: refs/heads/topic/tlv320aic26
+    old: 0000000000000000000000000000000000000000
+    new: 220ccce2bcd451cbe557a12d1f4a4341f9e4116e
