@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Tue, 06 Aug 2013 17:37:48 -0000
-Message-Id: <160432432362.22617.1024599779227403203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davidb/linux-msm
+Date: Tue, 06 Aug 2013 18:20:46 -0000
+Message-Id: <160432432373.22617.18267808943314991151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: davidb
+repo: pub/scm/linux/kernel/git/davidb/linux-msm
 changes:
+  - ref: refs/heads/for-3.12/msm-cleanup2
+    old: 9a7b3dfa7b04c51b6f1af2b6a57597ac90f37cf2
+    new: 3294a7e7c3a55bb4eb9d98b0af5643a7ea44afe1
   - ref: refs/heads/for-next
-    old: 8328bbae9cdd2908738888e77aeae68c1adb2721
-    new: 815b25ccfe0ae087fe8ec7b6f72913b1ef1c5d7e
+    old: 28fd577b65e8314289dfedce45eea070b620c1d7
+    new: f7594720503ef466755a7b27e1c3bedfedab419d
