@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 06 Aug 2013 08:46:40 -0000
-Message-Id: <160432431856.22617.6892942574187703364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Tue, 06 Aug 2013 08:46:43 -0000
+Message-Id: <160432431865.22617.15850367098167620842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jberg
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/clocksource
-    old: cb4753339408d9c638d0dcda98e72e95df067bff
-    new: 172705f8a40b6e72c53f8cceda079504ed71c4e0
+  - ref: refs/heads/for-john
+    old: eabc4ac5d7606a57ee2b7308cb7323ea8f60183b
+    new: 057397943eee0bf3bc01a58ee52a9a6f1810258e
