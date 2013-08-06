@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Tue, 06 Aug 2013 09:26:24 -0000
-Message-Id: <160432432015.22617.13052011560740173877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Tue, 06 Aug 2013 09:30:28 -0000
+Message-Id: <160432432021.22617.16757017572657438100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master
-    old: 70e3ca79cd0e98d4191aa10b3393c23a9b84a2e8
-    new: 971785ff438e7f08c91e17d3ff9812f198723edd
+  - ref: refs/heads/nomadik-4811
+    old: 1b6e5b72973b667db0dfcd52bc6be85b8e74bf60
+    new: d43774586907385de734439eb8405862e6e0401c
+  - ref: refs/heads/nomadik-dma
+    old: b815cc59ade5bde6568386c0b74466c9da2d1d0b
+    new: e2ba2b4df0bb6a9aefb6e28f142cede7b9984832
