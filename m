@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Tue, 06 Aug 2013 18:51:20 -0000
-Message-Id: <160432432446.22617.9622033052522925752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 06 Aug 2013 20:18:28 -0000
+Message-Id: <160432432456.22617.4199527871852971225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-next
-    old: 9a9ca423c7c3119c10d10e8f82f4cb3493fe0a25
-    new: 9851d62d23d31700c3906a0fcd3147648b73a6e7
+  - ref: refs/heads/wip
+    old: 9b31b3bf115457e9ff00458d095c55f29bcad7c9
+    new: 38f9c859dfecbfbc0bb42fe36101ccb5b6b2e469
