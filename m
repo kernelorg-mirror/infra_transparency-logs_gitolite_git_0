@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 06 Aug 2013 01:50:06 -0000
-Message-Id: <160432431584.22617.5109744773630673136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Tue, 06 Aug 2013 02:15:50 -0000
+Message-Id: <160432431590.22617.14790621890495853963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/master
-    old: bd33a2f5f6b20e6e7eddc6e1e896c4f12daec9bb
-    new: 9b7e600ddb531fd359322bbc14e358c10761fe57
+  - ref: refs/heads/ful-port-poweroff-fixes
+    old: 6e49e51c40770a8a5f5891b0b74f250139f49cba
+    new: 4fbff7ca0e4794b8e6316f5ac2233e53dbe8ecb7
