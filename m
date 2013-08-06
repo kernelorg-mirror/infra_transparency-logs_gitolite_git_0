@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 06 Aug 2013 08:58:17 -0000
-Message-Id: <160432431929.22617.4596216151731566840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 06 Aug 2013 09:01:15 -0000
+Message-Id: <160432431936.22617.16702574114543839248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/renesas-tpu-pwm2-for-v3.12
-    old: 49da1328d7c359d78d670ec562a1b633b51add98
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 73da7d5bab79ad7e16ff44d67c3fe8b9c0b33e5b
+    new: e7f1935c11269bc53cd52425b1025657adddb839
