@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 06 Aug 2013 09:57:59 -0000
-Message-Id: <160432432046.22617.17866486294524259231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Tue, 06 Aug 2013 09:58:30 -0000
+Message-Id: <160432432053.22617.4385755444951539142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/wip
-    old: 13f5ab89263ab2ce522c4580e5798d0beba1272a
-    new: 4b089fbc8940ebf34e075337f4d8fbd32c401c5f
+  - ref: refs/heads/master
+    old: acdb37c361dc87e165889a504e291c1e82ae133c
+    new: c095ba7224d8edc71dcef0d655911399a8bd4a3f
