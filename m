@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi
-Date: Tue, 06 Aug 2013 07:20:52 -0000
-Message-Id: <160432431716.22617.13897066761994410173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Tue, 06 Aug 2013 07:53:08 -0000
+Message-Id: <160432431723.22617.11292226686114614545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
   - ref: refs/heads/master
-    old: ba043893d738f6f7b95924b2f702a1606f0de7b6
-    new: d797179e5d7b62544ffbb6045bf17a9555c6cb13
+    old: 8603b9556e1727f0de7e43ef448c85ff93347f27
+    new: 0659eea912cf2ce65298784b918904ba0f91f5e1
