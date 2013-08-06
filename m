@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 06 Aug 2013 08:53:33 -0000
-Message-Id: <160432431887.22617.15150590945659251309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+Date: Tue, 06 Aug 2013 08:54:12 -0000
+Message-Id: <160432431897.22617.16383399015823712441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
 changes:
-  - ref: refs/heads/for-john
-    old: c82b5a74cc739385db6e4275fe504a0e9469bf01
-    new: 73da7d5bab79ad7e16ff44d67c3fe8b9c0b33e5b
+  - ref: refs/heads/build
+    old: 5c52da2ba59e65d6ead63925e1b0599bf5d9141f
+    new: 6c0903e24636e94ca8649f6d35825519584d8dcf
