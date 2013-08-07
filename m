@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 07 Aug 2013 15:33:26 -0000
-Message-Id: <160432433287.22617.9547453266224195800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Wed, 07 Aug 2013 15:34:03 -0000
+Message-Id: <160432433298.22617.10959332748906719418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/topic/helpers
-    old: 4c2d4a6e00eed22d843a41b925bbb5661adc3896
-    new: c4a54b8d54218a75b94ab9947449e688869df00d
+  - ref: refs/heads/ux500-devicetree
+    old: e0dfe89d61be0953e558c56e076236d100d641f4
+    new: 82ed2bbd24d6e5413047b0140c3b81422078fcc9
