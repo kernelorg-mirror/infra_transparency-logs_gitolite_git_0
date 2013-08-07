@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 07 Aug 2013 11:04:53 -0000
-Message-Id: <160432433212.22617.12103120376369045599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Wed, 07 Aug 2013 11:04:59 -0000
+Message-Id: <160432433219.22617.11264546922404568747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/tags/omap-for-v3.12/cleanup-unused-defines
-    old: 0000000000000000000000000000000000000000
-    new: 0a36a37fd9b4f66caa35db9c82a60ee1ac03460c
+  - ref: refs/heads/master
+    old: 6daf3e6c5dd7cedf0a2210ef4ffa345970d05bdb
+    new: 7f59503f567c1ea89515fd91d41ad401241b6e64
