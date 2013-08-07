@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davidb/linux-msm
-Date: Wed, 07 Aug 2013 22:39:24 -0000
-Message-Id: <160432433599.22617.1563807969437851266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 07 Aug 2013 23:19:48 -0000
+Message-Id: <160432433610.22617.1321387463299258413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davidb
-repo: pub/scm/linux/kernel/git/davidb/linux-msm
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/msm-cleanup3-for-3.12
+  - ref: refs/heads/khilman/test/for-next
     old: 0000000000000000000000000000000000000000
-    new: 725beff3ddc02b1d67401987814a1cd5ab83b6d8
+    new: 2e7ac1b74535062b61050b05aeabc91e21efbba5
