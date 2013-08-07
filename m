@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 07 Aug 2013 21:09:13 -0000
-Message-Id: <160432433527.22617.11833424492148093232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 07 Aug 2013 21:37:58 -0000
+Message-Id: <160432433533.22617.15056103270603107334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 6cd9206871b6764674354335c9b7f53991081a85
-    new: 7903e88123a230d0d512d17289932c1e5a5aab39
+  - ref: refs/heads/master
+    old: b131cfde52d3cf9f1cd88c4a7685969236a02eaf
+    new: 9e112379b59c5ad64cdff63f6e125b021d5ec046
