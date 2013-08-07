@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Wed, 07 Aug 2013 19:11:54 -0000
-Message-Id: <160432433433.22617.10111201351319643428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 07 Aug 2013 19:22:35 -0000
+Message-Id: <160432433441.22617.9772761664458506546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/keystone-fixes-non-critical
-    old: 0000000000000000000000000000000000000000
-    new: ab5e92d5b3eca52f831999454047b519cd9abbf0
+  - ref: refs/heads/master
+    old: bb8d0b6fdeb848cb875ff1aab138359a22b968e5
+    new: a24e0a151f5efa4711afffa1f456d78724fa505b
