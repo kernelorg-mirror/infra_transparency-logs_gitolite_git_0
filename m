@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 07 Aug 2013 10:06:13 -0000
-Message-Id: <160432433198.22617.10169475418713238645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 07 Aug 2013 10:56:32 -0000
+Message-Id: <160432433204.22617.3215625629833061689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/for-next
-    old: cb1bc0ec172f8c59e275369d413c48619383eb7b
-    new: e39aefc4744857f46dddd79872ebb2122044a64b
+  - ref: refs/heads/master
+    old: 0659eea912cf2ce65298784b918904ba0f91f5e1
+    new: af83fde7513b6c4acd869ad4fb93893704439470
