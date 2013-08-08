@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Thu, 08 Aug 2013 21:58:29 -0000
-Message-Id: <160432434307.22617.4934272662221202138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Thu, 08 Aug 2013 22:02:32 -0000
+Message-Id: <160432434317.22617.3324990687480276251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
   - ref: refs/heads/master
-    old: 9f8c2cfcbd0fecdc76796e69d0f88be9d4310c71
-    new: f0d7654cd3ad3cf1aec7db51507608369ba595b1
+    old: 3adc9d2367449906d48b73c245b32ead9f9c8e07
+    new: e41c242f0b8431b0f81d9ed6195e83c2e7e15a5e
