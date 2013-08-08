@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeffm/linux-reiserfs
-Date: Thu, 08 Aug 2013 22:23:40 -0000
-Message-Id: <160432434354.22617.7136953664154391500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Thu, 08 Aug 2013 22:50:07 -0000
+Message-Id: <160432434361.22617.3945840289373972659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeffm
-repo: pub/scm/linux/kernel/git/jeffm/linux-reiserfs
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/for-3.12
-    old: 0000000000000000000000000000000000000000
-    new: d2d0395fd1778d4bf714adc5bfd23a5d748d7802
+  - ref: refs/heads/master
+    old: 7a16102ef84e3db14b6802a06f7f99e2e55af85d
+    new: bed59bab819823dffe270435b65ed8feafb52148
