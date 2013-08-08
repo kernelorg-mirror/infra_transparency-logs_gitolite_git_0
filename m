@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-tegra
-Date: Thu, 08 Aug 2013 17:48:30 -0000
-Message-Id: <160432434222.22617.9720657926282189679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Thu, 08 Aug 2013 18:12:35 -0000
+Message-Id: <160432434230.22617.6529423190860015566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/linux-tegra
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/for-next
-    old: 6cb0a0249966a028cdc65a3801f0e1cb61a75d32
-    new: 718d93210da900c18edf4cfd60ae07a8f9f00a01
+  - ref: refs/heads/ful-port-poweroff-fixes-2
+    old: 7f83c2ca74caa6c618d7fb53ea283c59ab6b5506
+    new: b590ab13ff70a557e63165949c53b1d28cc1afec
