@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/infiniband/libibverbs
-Date: Fri, 09 Aug 2013 18:20:48 -0000
-Message-Id: <160432435153.22617.5297894631432779399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 09 Aug 2013 18:28:03 -0000
+Message-Id: <160432435164.22617.4233494000414621961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/libs/infiniband/libibverbs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 4f571c48e136ebde6d4ca882dc65a35303f9269e
-    new: 2ac84039e78caf346c8c6e169c30d5ec11adb536
+    old: b20903f2a9ee5bd9ca80ad72867c8d137aaf4d62
+    new: 2690048c01f32bf45d1c1e1ab3079bc10ad2aea7
