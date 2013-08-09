@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 09 Aug 2013 14:12:39 -0000
-Message-Id: <160432434884.22617.13356310916923311543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 09 Aug 2013 14:14:05 -0000
+Message-Id: <160432434894.22617.12458843629675477014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-3.12
-    old: e0067f0b71a2b5d1c5d8df556830db253aa1b264
-    new: 3d70a363d965ddb34678e33d5ab8d19ac5969aed
-  - ref: refs/heads/for-next
-    old: 3ea47c0bdde8f74b864456802eda89d15f4b3e7e
-    new: 496530b3bb851a0b520762f073eb5b949fba4e3a
+  - ref: refs/heads/master
+    old: beb26a084794a4bc8baffc8384cb8e41844f89f9
+    new: 3e6c9011d0f42e19c1c5e2b04b41073100edcf14
