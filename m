@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
-Date: Fri, 09 Aug 2013 11:16:05 -0000
-Message-Id: <160432434745.22617.15524205720954021199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 09 Aug 2013 11:19:49 -0000
+Message-Id: <160432434752.22617.11994986423289574036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/devel
-    old: 85bc170aa3cf9586b852cfe55aa39abebfc3d892
-    new: ad04f1bb45eb08eda2ecdfc28c5ba8a93da4bdcc
-  - ref: refs/heads/master
-    old: b3a3a9c441e2c8f6b6760de9331023a7906a4ac6
-    new: b7bc9e7d808ba55729bd263b0210cda36965be32
-  - ref: refs/heads/upstream
-    old: 845ad05ec31e0f3872a321e10dbeaf872022632c
-    new: c095ba7224d8edc71dcef0d655911399a8bd4a3f
+  - ref: refs/heads/3.12/da8xx
+    old: 0000000000000000000000000000000000000000
+    new: 979778ffdbb5686c78f9045947e5f870c496fd0f
