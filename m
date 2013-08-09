@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Fri, 09 Aug 2013 17:46:40 -0000
-Message-Id: <160432435104.22617.8872067536556912192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 09 Aug 2013 17:50:06 -0000
+Message-Id: <160432435114.22617.16468369736934158739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-usb-linus-queue
-    old: c3897aa5386faba77e5bbdf94902a1658d3a5b11
-    new: dba5f6b7f0ac5a63b23de310e638a4acf5242bc7
+  - ref: refs/heads/new-queue
+    old: 31b58d4b4676e42aac4b92a4fd4200525083f00a
+    new: bae75702b50aa370f0a9cb443e21f12853290187
