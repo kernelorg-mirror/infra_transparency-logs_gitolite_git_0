@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sat, 10 Aug 2013 18:41:22 -0000
-Message-Id: <160432435588.22617.6881731836894261491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 10 Aug 2013 21:00:35 -0000
+Message-Id: <160432435595.22617.4188952102350280050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/amd_f15_m30
-    old: 0000000000000000000000000000000000000000
-    new: 6b1b774f19cdcb17c6adb17737076ac7d1e40db9
+  - ref: refs/heads/master
+    old: 645359930231d5e78fd3296a38b98c1a658a7ade
+    new: 4209423c29a593f8a1fe1c3337d9ad7d52a1caa9
