@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 10 Aug 2013 16:10:29 -0000
-Message-Id: <160432435556.22617.16214975206181538484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
+Date: Sat, 10 Aug 2013 16:38:08 -0000
+Message-Id: <160432435563.22617.18329882881185329918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf
 changes:
-  - ref: refs/heads/x86/spinlocks
-    old: b5eaeb3303fc3086f1d04deea48b5dfcfc4344c0
-    new: 23f659a237e8f633f9605fdf9408a8d130ab72c9
+  - ref: refs/heads/master
+    old: e4d091d7bf787cd303383725b8071d0bae76f981
+    new: 356d7d88e088687b6578ca64601b0a2c9d145296
