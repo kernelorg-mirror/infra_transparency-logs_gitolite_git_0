@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 11 Aug 2013 07:29:12 -0000
-Message-Id: <160432435651.22617.5538216545159442290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sun, 11 Aug 2013 08:24:52 -0000
+Message-Id: <160432435658.22617.12049240392161928419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/ext4_for_linus
-    old: 8a0e979ac1293fdf038350182c668aef765be6fa
-    new: b028cbe78236e9c93f31761338883f97afb05e2c
-  - ref: refs/tags/v3.11-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 92f65bf9283c618ce157027b2fbcee82156b4c5c
-  - ref: refs/tags/v3.11-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 458a49f2e1c379ab07a3fd59894ae7050360b1fc
+  - ref: refs/heads/next
+    old: bf640876e21fe603f7f52b0c27d66b7716da0384
+    new: 205befd9a5c701b56f569434045821f413f08f6d
+  - ref: refs/heads/queue
+    old: c0dfee582ef22c35dd4c208e502aa72cab646594
+    new: 1ecbd5cb56e3e302bfd748ea16bfdcece66f2fdc
