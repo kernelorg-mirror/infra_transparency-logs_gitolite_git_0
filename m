@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 12 Aug 2013 21:15:17 -0000
-Message-Id: <160432437154.22617.8593919091044206530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-tegra
+Date: Mon, 12 Aug 2013 21:17:03 -0000
+Message-Id: <160432437161.22617.9207675519072979923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: swarren
+repo: pub/scm/linux/kernel/git/swarren/linux-tegra
 changes:
-  - ref: refs/heads/staging-next
-    old: 3140b45808c06e418c01692a9e6325d3ac0cf628
-    new: 2acb6111d77c2de27c4f46fed259dfd1231cb4ea
+  - ref: refs/heads/for-3.12/soc
+    old: e9f624499cc84a625648ccfbd550b74d17d52fb2
+    new: 164f67a6fa3ff135310b757dfd234bd872c477da
