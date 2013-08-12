@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 12 Aug 2013 09:52:17 -0000
-Message-Id: <160432436163.22617.8687939581224603176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 12 Aug 2013 10:00:09 -0000
+Message-Id: <160432436170.22617.10233947789592345209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: b1451e546899bc8f450773b2af02e0cd000cf1fa
-    new: cefe8a32f2a5887246ed250115e34bee6ecc8d61
+  - ref: refs/heads/acpi-unstable
+    old: 1a2d0bde1348ae32df5fbcec152ecbd10d60cde9
+    new: d9bba69f193ac030ec11b318688fd0fe6cfea652
+  - ref: refs/heads/pci
+    old: d26d9e14c15837eba2b7447e8d15230bab8e0940
+    new: 3561ba14188b3c1e54246ed6db97896bbc082d2f
