@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 12 Aug 2013 17:04:54 -0000
-Message-Id: <160432436609.22617.16321697935007715736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
+Date: Mon, 12 Aug 2013 17:10:34 -0000
+Message-Id: <160432436617.22617.9445070418285400279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
 changes:
-  - ref: refs/tags/arm-perf-3.12
+  - ref: refs/tags/v3.10.6-rt2
     old: 0000000000000000000000000000000000000000
-    new: 1ec6c432ebf912cdf37822e31c7a0b75bacd5e0d
+    new: a555f667491086cc2e4acb7372d2c39d0535c92a
+  - ref: refs/tags/v3.10.6-rt3
+    old: 0000000000000000000000000000000000000000
+    new: 66dc417bf1f7402b3df36aee038417a5edcbc3b4
