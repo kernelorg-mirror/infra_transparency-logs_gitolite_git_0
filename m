@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Mon, 12 Aug 2013 12:34:07 -0000
-Message-Id: <160432436399.22617.4158434380206485284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 12 Aug 2013 12:55:10 -0000
+Message-Id: <160432436407.22617.10444897191836030341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/dmabuf-sync
-    old: ee5a0ff58c64d9f789527d6eb57c5a5f2a97d7f1
-    new: 102a31401984a94d932b3308156c07f995ab35d7
+  - ref: refs/heads/for-linus
+    old: f69910ddbd8c29391958cf82b598dd78fe5c8640
+    new: 140d37de62ffe8405282a1d6498f3b4099006384
+  - ref: refs/heads/master
+    old: 078ed4f1d9d5d60da7714fdcb9d49a991279bf1e
+    new: 52b6bd9ab22e00c6212de607a9be928616b8b29e
