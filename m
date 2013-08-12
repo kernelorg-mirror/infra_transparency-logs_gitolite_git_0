@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Mon, 12 Aug 2013 13:38:36 -0000
-Message-Id: <160432436492.22617.2115686776915055735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Mon, 12 Aug 2013 13:41:37 -0000
+Message-Id: <160432436502.22617.10613209794521326012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/review-rcufy-css
-    old: 1ad10c8caf0c0c64deb0729e9e1356daf484b2b0
-    new: 513bef78beca612f8ebd9c95278b4baa34f22f46
+  - ref: refs/heads/master
+    old: 9c56bf465ae9f4a7f4f6587de0c2dd9428e3ed0e
+    new: 3d7bd0631a282dcc1411d3aa7de6e4a5521c4e9f
