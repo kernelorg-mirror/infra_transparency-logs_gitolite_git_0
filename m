@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 12 Aug 2013 22:38:15 -0000
-Message-Id: <160432437299.22617.17042497873524098091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Mon, 12 Aug 2013 22:40:12 -0000
+Message-Id: <160432437307.22617.3613075744795615928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 278225588d9989437e02b1020661f440b4df1709
-    new: 584d88b2cd3b60507e708d2452651e4d3caa1b81
+    old: 4baac4b2911685a128a6fd5af18f677e668c6f8e
+    new: 5e264a5d3ef54a93f97c37d98202ea5299253c83
