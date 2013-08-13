@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 13 Aug 2013 00:44:08 -0000
-Message-Id: <160432437398.22617.5994797214378735614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/backports
+Date: Tue, 13 Aug 2013 01:08:38 -0000
+Message-Id: <160432437404.22617.10139096668346691581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/backports
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 910f5c7cdb1d4541997f01c17b731bdfe2e92eda
-    new: c7991b0b720efa5e0a590f6359d36e09bd187b76
+  - ref: refs/heads/master
+    old: fe8230e7ac641109b6cfd2b365c476ca781e3d8c
+    new: b285746689278574f2b4b15f015892686fc42a2b
