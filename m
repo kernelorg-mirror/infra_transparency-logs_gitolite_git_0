@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Tue, 13 Aug 2013 23:12:41 -0000
-Message-Id: <160432438799.22617.8128709983438813149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Tue, 13 Aug 2013 23:22:52 -0000
+Message-Id: <160432438806.22617.15413674541353771270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/for-usb-next-queue
-    old: 0833fa2b597a4693ad121aeef942084570576979
-    new: 63a23b9a7451660525c90b08219e14e701e294f1
+  - ref: refs/heads/master
+    old: 535f7bf939f4378c0e4118e4dae1186a108a7802
+    new: 39525ee1dc78ca1f5f2fb1f764f7a141005fe440
