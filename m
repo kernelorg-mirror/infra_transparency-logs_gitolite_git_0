@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 13 Aug 2013 15:00:34 -0000
-Message-Id: <160432438220.22617.4229074234412256869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Tue, 13 Aug 2013 15:07:09 -0000
+Message-Id: <160432438227.22617.12749843550152014488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/master
-    old: e769ece3b129698d2b09811a6f6d304e4eaa8c29
-    new: c566ccfcb30e236636085317a05cb3e8808e7f4a
-  - ref: refs/heads/queue
-    old: 1ecbd5cb56e3e302bfd748ea16bfdcece66f2fdc
-    new: cc2df20c7c4ce594c3e17e9cc260c330646012c8
+  - ref: refs/heads/for-3.11-fixes
+    old: da0a12caffad2eeadea429f83818408e7b77379a
+    new: a903f0865a190f8778c73df1a810ea6e25e5d7cf
+  - ref: refs/heads/for-3.12
+    old: bd8815a6d802fc16a7a106e170593aa05dc17e72
+    new: 9f001d9362e0687baa8c0c0941efab3b0b274c9d
+  - ref: refs/heads/for-next
+    old: 9f7939979c00dcd78aaee8e7de9986c01a5da381
+    new: cc1417512ee4c7cb490d4965a16cb1fe334e7b75
