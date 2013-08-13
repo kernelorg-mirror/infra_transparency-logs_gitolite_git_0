@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 13 Aug 2013 16:59:27 -0000
-Message-Id: <160432438360.22617.6884307927446444377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
+Date: Tue, 13 Aug 2013 17:09:30 -0000
+Message-Id: <160432438366.22617.17146814692066078284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/xen/tip
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/xen
 changes:
-  - ref: refs/heads/xentip/devel/for-linus-3.12
-    old: bd22296bf2c4624aa55a05686d63e645ef96d338
-    new: 316cf59afdf5f7c3e99416f69628a4a2a7d03878
+  - ref: refs/heads/devel/pvticketlock.v3
+    old: 2ab76187a870adf838c7ae42614215d8c89447d1
+    new: c7f86c73d1368c4d83208af8bd03cb1887d166c8
