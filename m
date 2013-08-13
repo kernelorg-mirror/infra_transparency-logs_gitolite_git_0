@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 13 Aug 2013 13:56:56 -0000
-Message-Id: <160432438186.22617.2363980653846670421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
+Date: Tue, 13 Aug 2013 14:33:27 -0000
+Message-Id: <160432438195.22617.18010057718836638794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: jeffm
+repo: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
 changes:
   - ref: refs/heads/master
-    old: 1cc62b353872f46753795285e9f65164b67d8031
-    new: 7f1fe74248290c50f5447c2c09fcf0f0575a7666
+    old: e30941ed6f82097bc3abc46ab367f66b25761905
+    new: d83a36e872d3409a0a1e3f3cc713674df97ba2f5
