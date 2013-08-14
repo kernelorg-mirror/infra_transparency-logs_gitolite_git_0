@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Wed, 14 Aug 2013 02:49:41 -0000
-Message-Id: <160432439236.22617.14223611340987360603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 14 Aug 2013 03:02:14 -0000
+Message-Id: <160432439245.22617.2480328364433706939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/zram-v3
+  - ref: refs/heads/rcu/next
+    old: 5090f3cf805301ed3a7e81abf63eb7a7dbefab0c
+    new: 0cecd376d7973e1ec2cb339a58fa2f9975a2d4e5
+  - ref: refs/heads/next.2013.08.13a
     old: 0000000000000000000000000000000000000000
-    new: 8b274fa38a647f9b24b7caf4a4c217fda49998a5
+    new: 0cecd376d7973e1ec2cb339a58fa2f9975a2d4e5
+  - ref: refs/heads/dev.2013.08.13a
+    old: 0000000000000000000000000000000000000000
+    new: e6f8c971e817eb8d967d42cc13e45c984f6a65c3
