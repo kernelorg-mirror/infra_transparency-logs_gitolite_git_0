@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Wed, 14 Aug 2013 04:47:27 -0000
-Message-Id: <160432439274.22617.16660555028217718019@gitolite.kernel.org>
+Date: Wed, 14 Aug 2013 05:01:45 -0000
+Message-Id: <160432439283.22617.2075511802095971151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: benh
 repo: pub/scm/linux/kernel/git/benh/powerpc
 changes:
   - ref: refs/heads/next
-    old: a12e4537ada6cbe0730cb0c5cf8ed5ff687e2c06
-    new: b2ac2d1a56bbf93f5803232da184c1a480fc6924
+    old: b2ac2d1a56bbf93f5803232da184c1a480fc6924
+    new: 5ba840ec54be71ed01ba5d18e30d6678ea27f2c6
