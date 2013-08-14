@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/penberg/linux
-Date: Wed, 14 Aug 2013 15:28:38 -0000
-Message-Id: <160432439708.22617.9642700357057632814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Wed, 14 Aug 2013 15:45:45 -0000
+Message-Id: <160432439719.22617.12914980534861339069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: penberg
-repo: pub/scm/linux/kernel/git/penberg/linux
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/slab/next
-    old: bc0ad3f3ffdf6d6216a543ade535a9da5094e30f
-    new: 9de1bc875261411bf0a900e90cfe0c7a31c4917b
+  - ref: refs/heads/timers/nohz-v3
+    old: 0000000000000000000000000000000000000000
+    new: d13508f9440e46dccac6a2dd48d51a73b2207482
