@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 14 Aug 2013 12:46:46 -0000
-Message-Id: <160432439587.22617.9143880466266350796@gitolite.kernel.org>
+Date: Wed, 14 Aug 2013 12:47:18 -0000
+Message-Id: <160432439593.22617.745510874454432376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/x86/spinlocks
-    old: f9021f7fd9c8c8101c90b901053f99bfd0288021
-    new: 92b75202e5e8790905f9441ccaea2456cc4621a5
+  - ref: refs/heads/master
+    old: 9b2acfdb12b800906baabe450e0d27e5f77b9bcb
+    new: bfa397b7970c630aa356ae57ffdc3073d17d183a
