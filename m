@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Wed, 14 Aug 2013 05:05:38 -0000
-Message-Id: <160432439300.22617.9870366486064907351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Wed, 14 Aug 2013 05:17:47 -0000
+Message-Id: <160432439306.22617.6226783995895270644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 01cb71d2d47b78354358e4bb938bb06323e17498
-    new: d9bf5f130946695063469749bfd190087b7fad39
+  - ref: refs/heads/mfc_target
+    old: 779f8ae691d69f5dcbc62a3e07ca462bb2cd8249
+    new: 0000000000000000000000000000000000000000
