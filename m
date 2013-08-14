@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 14 Aug 2013 15:55:13 -0000
-Message-Id: <160432439740.22617.5186691418519806534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Wed, 14 Aug 2013 16:04:42 -0000
+Message-Id: <160432439751.22617.11144308900967159020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/perf/symbol_filter
+  - ref: refs/tags/edac_for_3.12
     old: 0000000000000000000000000000000000000000
-    new: 800ad195bcb32176eed2539e57eb2644752463b3
+    new: 02e1f2030591916ad9853ee85d769d84451dbb53
