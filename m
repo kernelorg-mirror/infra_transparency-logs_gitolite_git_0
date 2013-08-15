@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Thu, 15 Aug 2013 18:56:53 -0000
-Message-Id: <160432441494.22617.10535137071571556222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 15 Aug 2013 19:37:41 -0000
+Message-Id: <160432441507.22617.12840489059058801986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/master
-    old: 1e461ec7e0e8b3e8420478b6e851ffe93f50bf30
-    new: 5ecf1aab9e10432cb3fc73a97f765392e1e8be32
+  - ref: refs/tags/master-2013-08-15
+    old: 0000000000000000000000000000000000000000
+    new: 48c3e371350701444db51e8b35b5928d74dbacc3
