@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 15 Aug 2013 17:31:44 -0000
-Message-Id: <160432441348.22617.15932813763348091535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Thu, 15 Aug 2013 17:31:54 -0000
+Message-Id: <160432441360.22617.14648582177928518564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/heads/for-next
-    old: c1994c92b6612a6007d535e86ad42778b3a50c78
-    new: 917bbd6bed8adf350d88b669ac70c3f3917355a8
+  - ref: refs/heads/sched-numa-balancing-stick-v7r20
+    old: 0000000000000000000000000000000000000000
+    new: 1594064f73b364409cec16b02af35b99683bd6c7
