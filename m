@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 15 Aug 2013 14:54:48 -0000
-Message-Id: <160432441089.22617.6732457811118037417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 15 Aug 2013 15:23:35 -0000
+Message-Id: <160432441104.22617.502462067884878749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 67231824b1ee703dbbb8e8902388f365afd24982
+  - ref: refs/heads/master
+    old: 62cdced342d1a422c1b98370c12bf148144018dd
+    new: f071d5574cfbb897e901573412cba730229cc3c8
