@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Thu, 15 Aug 2013 16:09:27 -0000
-Message-Id: <160432441202.22617.8320669599971143475@gitolite.kernel.org>
+Date: Thu, 15 Aug 2013 16:09:56 -0000
+Message-Id: <160432441218.22617.4609308128843008693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sarah
 repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 78283dd29e647775cb1e63a4d6554b3090b9a9ff
-    new: c10cf1189d7659ffd7dbe488a4cee7ec0dcdd9c6
+  - ref: refs/tags/for-usb-next-2013-08-15
+    old: 0000000000000000000000000000000000000000
+    new: 5e9f2e3e082ec39078c2150620c78ee42387d8e2
