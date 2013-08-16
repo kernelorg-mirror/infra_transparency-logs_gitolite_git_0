@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Fri, 16 Aug 2013 15:09:30 -0000
-Message-Id: <160432442604.22617.16983549154844273231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 16 Aug 2013 15:14:26 -0000
+Message-Id: <160432442611.22617.7484855253576146152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v0.3.5
-    old: 0000000000000000000000000000000000000000
-    new: 5d343827eab0823459e14bb258272a1d95e0f526
+  - ref: refs/heads/master
+    old: 1cad94f17d67a3bf9e484bd32be2a6c15d3b2bf6
+    new: a89bb49c6a1241ae3a23203eae6cd66f6d6f84ba
