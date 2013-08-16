@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 16 Aug 2013 15:34:55 -0000
-Message-Id: <160432442634.22617.18210801772340183652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 16 Aug 2013 15:47:19 -0000
+Message-Id: <160432442645.22617.2996739423386145034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/auto-latest
-    old: 97eea45cdc55d2113c5bb5a3845dca4ecebfee19
-    new: 5686d73fd4207f9d5a2e5ecd1abc0722a0a3977d
+  - ref: refs/heads/devel
+    old: 5763318f562fc0b30f729dce531b2982e29db463
+    new: 40a625daa88653d7942dc85483f6f289cd687cb7
+  - ref: refs/heads/fixes
+    old: 011b2039dfd46fa030138b2e2ed3c55c8341151d
+    new: d4e4ab86bcba5a72779c43dc1459f71fea3d89c8
+  - ref: refs/heads/for-next
+    old: b0305e947608c04031fec24f50e0d9cec56ba650
+    new: f88b56f28378385f88421c105550cee4b6e32060
   - ref: refs/heads/master
-    old: 365203ab8716ca624414d2622d0b69cc6c866ef9
-    new: f783cec58c9b672af82ad78ff5b800d18f7769d2
+    old: e4ef108fcde0b97ed38923ba1ea06c7a152bab9e
+    new: f1d6e17f540af37bb1891480143669ba7636c4cf
