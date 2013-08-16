@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 16 Aug 2013 12:44:27 -0000
-Message-Id: <160432442406.22617.11533966808520990316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 16 Aug 2013 12:49:00 -0000
+Message-Id: <160432442413.22617.5167729880389118355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/devel
-    old: 1cae6827dca6c076254ebdaefd6bd8b2e8e6b70b
-    new: 8f903f8a342e466f3da33b21ae60f1b11626b81a
   - ref: refs/heads/for-next
-    old: c649b5c40d9aee457d77a762e12a35607d545275
-    new: ec4f3990dda83761255f51617e1cd1135c1aa65e
+    old: b892ca1c9fe71e829e7b9ed79b8398649de259d7
+    new: aaedfb4761697e6fe24a7443e8d288636ccc69ef
+  - ref: refs/heads/master
+    old: b8245ede6289d1853e0597a6a20d6da4060dbc80
+    new: b9cf00c31f2003dba51c42bd5cdc5ef8b2834363
