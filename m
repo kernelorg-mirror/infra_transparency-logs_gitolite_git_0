@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Fri, 16 Aug 2013 16:16:51 -0000
-Message-Id: <160432442678.22617.8055144463204053267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 16 Aug 2013 16:18:50 -0000
+Message-Id: <160432442685.22617.15523832527764427334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/v3.12/soc
-    old: 80f422f2b271e1fc6af35e447efebe3dfdc28c00
-    new: 8a57ce6d07570e8e1b19657039c6e759514ae45e
+  - ref: refs/heads/i2c/for-next
+    old: 2806914f5d027c225c7562a0f2dd7e20c3ba8beb
+    new: 869c6a3ededbb108b03a11a7c9d4c8a4fb607063
+  - ref: refs/heads/master
+    old: c095ba7224d8edc71dcef0d655911399a8bd4a3f
+    new: 8163b8152758fbe1eb7b58973bfce759f54aa0b1
