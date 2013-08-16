@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 16 Aug 2013 20:26:25 -0000
-Message-Id: <160432442880.22617.10588214066289187692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 16 Aug 2013 20:51:04 -0000
+Message-Id: <160432442891.22617.14058088859131177509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: f51ad26e69bcf429ef40127901a13da7b491f6c0
-    new: b17c28b2317f50b12f6ade7d9fb313445be44ab7
+  - ref: refs/heads/for-next
+    old: 5ae90d8e467e625e447000cb4335c4db973b1095
+    new: 4eb5d477f06640b2cad117af249533c3de42f848
