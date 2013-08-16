@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Fri, 16 Aug 2013 19:33:52 -0000
-Message-Id: <160432442812.22617.9973794210219177428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Fri, 16 Aug 2013 20:02:33 -0000
+Message-Id: <160432442822.22617.5911585829912238911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/for-next
-    old: ce0609ab7e3206ce910041b514aea946a79da5d7
-    new: f76f94860c943b205d0fc60d09c833ad937d9fd6
+  - ref: refs/tags/master-2013-08-16
+    old: 0000000000000000000000000000000000000000
+    new: 13d37e26ea4aea8df87a91bbd6737bfca776b35e
