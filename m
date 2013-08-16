@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Fri, 16 Aug 2013 19:11:42 -0000
-Message-Id: <160432442791.22617.489167911263595576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 16 Aug 2013 19:33:28 -0000
+Message-Id: <160432442801.22617.14132882425605608347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 67d0cf50bd32b66eab709871714e55725ee30ce4
-    new: 24de851b79a414f0e1813eb131a7d90849cc22c2
+  - ref: refs/heads/topic/patch
+    old: 3cb5783a271fb75a95c3fffaf6af0c36cd85c5dc
+    new: aab13ebca2c67c3b8f004a013a36f661a3950b00
