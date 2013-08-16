@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 16 Aug 2013 21:24:11 -0000
-Message-Id: <160432442914.22617.10144647203695618223@gitolite.kernel.org>
+Date: Fri, 16 Aug 2013 21:24:33 -0000
+Message-Id: <160432442926.22617.3627489664726141666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,66 @@ service: git-receive-pack
 user: snitzer
 repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: 36f571e9ed0419e73d127e18aa8992ced867268c
-    new: 0f7dd1aa8f959216f1faa71513b9d3c1a9065e5a
+  - ref: refs/tags/dm-3.10-changes-2
+    old: 0000000000000000000000000000000000000000
+    new: 27969d11aa17fcc9112e68c0595bd5a8d4bbd7db
+  - ref: refs/tags/dm-3.10-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 4c707e83761cf007b6dd8766dce8b36be2d03eac
+  - ref: refs/tags/dm-3.11-changes
+    old: 0000000000000000000000000000000000000000
+    new: e3d8f54df24a766c63af867e38153d16b0829402
+  - ref: refs/tags/dm-3.3-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 113d64136fc44074a3d8e07049cea27cdf0f7c91
+  - ref: refs/tags/dm-3.4-changes
+    old: 0000000000000000000000000000000000000000
+    new: 80431a94300a0fa950f35d2f148983444e34ac8e
+  - ref: refs/tags/dm-3.4-fixes
+    old: 0000000000000000000000000000000000000000
+    new: f4d7816ec50f04bce23a5b40e076cc2eb5e1ef10
+  - ref: refs/tags/dm-3.4-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: af0cd34eb7c08e5a96ba6faeeb93763048f7420c
+  - ref: refs/tags/dm-3.5-changes-1
+    old: 0000000000000000000000000000000000000000
+    new: 67fee1459afe026f565d420354fea4dd1f2e4b52
+  - ref: refs/tags/dm-3.5-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 49b93edcc001f75aa3b06fbbfa7b0951a9fe1cf4
+  - ref: refs/tags/dm-3.5-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: c7745bc790319c6d6414b2d15746a5687a19f1d8
+  - ref: refs/tags/dm-3.6-changes
+    old: 0000000000000000000000000000000000000000
+    new: 5964b1579b6a38736b5a23f6b7eaef3a4bd608f1
+  - ref: refs/tags/dm-3.6-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 0900b177ab8ab205f6925cd36eefd7f50ac25187
+  - ref: refs/tags/dm-3.6-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: ada9a7c7ff09fc0417519e2df9c77dbc018b2862
+  - ref: refs/tags/dm-3.7-changes
+    old: 0000000000000000000000000000000000000000
+    new: 60c33fc9b5ea6270a3b9012659128305a5f5fb1c
+  - ref: refs/tags/dm-3.8-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 5b1687f119688540c4f52877e05f6dc376418414
+  - ref: refs/tags/dm-3.8-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: bd5f90b149736605aaa55e50f7ef2e7f475def5f
+  - ref: refs/tags/dm-3.9-changes
+    old: 0000000000000000000000000000000000000000
+    new: 1cfb7923c353ffe9a91a5181f0886d26c3851d7a
+  - ref: refs/tags/dm-3.9-fixes
+    old: 0000000000000000000000000000000000000000
+    new: a1231e2623a183ecc2fa213812032ead76c3831c
+  - ref: refs/tags/dm-3.9-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: a0915d91d5ec0ac55a9ba32a70b52b8a49d9de8e
+  - ref: refs/tags/v3.11-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 458a49f2e1c379ab07a3fd59894ae7050360b1fc
+  - ref: refs/tags/v3.11-rc5
+    old: 0000000000000000000000000000000000000000
+    new: e49ee8a9d47753e7cd0f6e1827a95c436bc7544c
