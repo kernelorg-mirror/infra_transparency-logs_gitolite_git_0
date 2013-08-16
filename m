@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 16 Aug 2013 21:51:49 -0000
-Message-Id: <160432442953.22617.15790720693909813305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 16 Aug 2013 21:57:40 -0000
+Message-Id: <160432442963.22617.12005568475946559029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 0a324f3189ed9c78b1aaf48d88e93cb18643c655
-    new: 0f7dd1aa8f959216f1faa71513b9d3c1a9065e5a
+  - ref: refs/heads/fixes
+    old: eb6095b246264c47bd14a7d825d3d2b92d443d44
+    new: cc05fcc4b095a5f1da1d6b7cc2b73f90e38835d4
+  - ref: refs/heads/for-next
+    old: d11b70c148480a8587c2673adc0efc396791fda1
+    new: 29105bb182e804f752069f4ae3c292e17ae7cfbd
