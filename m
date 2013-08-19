@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Mon, 19 Aug 2013 11:01:49 -0000
-Message-Id: <160432444083.22617.9676451011333725152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 19 Aug 2013 11:19:00 -0000
+Message-Id: <160432444090.22617.1033559527661051097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: fd2c1d41623d9247195e3d6e98a1d18196bbf8fd
-    new: 837843827f2b222dc2a24f0c16e304ddce15cd24
+  - ref: refs/heads/topic/ac97
+    old: 0000000000000000000000000000000000000000
+    new: d2a369cb53a3f3733800d5160d60f9a5271fe44c
