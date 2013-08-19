@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Mon, 19 Aug 2013 20:08:36 -0000
-Message-Id: <160432444748.22617.8281909559892496036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 19 Aug 2013 20:09:31 -0000
+Message-Id: <160432444759.22617.14674267235446443590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: 886aa559b9da994df968a7f2ddfd37f626d70436
-    new: ae3ba29a2406de6ae1feeb75fc7a0bb4dee7e3fd
+  - ref: refs/heads/ps3-queue
+    old: 4dc22c0b11f507e408ff768d005a1931aae4c629
+    new: 07c1d5a8f76805bf21c2562803bcb0e3316dd231
