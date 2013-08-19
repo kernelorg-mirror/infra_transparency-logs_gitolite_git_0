@@ -1,28 +1,43 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 19 Aug 2013 03:39:16 -0000
-Message-Id: <160432443775.22617.16415499313163452950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 19 Aug 2013 04:28:38 -0000
+Message-Id: <160432443785.22617.9494701973054411671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/v3.11-rc2
+  - ref: refs/heads/rcu/dev
+    old: b8faca2367d84129e83ee6d937b3e5ab63022ff1
+    new: 6e828b9e9cc02b4e163f224f10c138a5b9454336
+  - ref: refs/heads/rcu/doc
+    old: 9e7574601fb14aa829b3bbab43ab3044fa370d10
+    new: a9b6c86a009ae67b525d94d2040c176ce639fb9a
+  - ref: refs/heads/rcu/fixes
+    old: a43cd931cd1da1d44d551aa7f56f8ba1421c0cbe
+    new: abff8e1abebe843af3792c3f8206bedded9aa8ae
+  - ref: refs/heads/rcu/sysidle
+    old: c8359fba9eac0fc51b95781b821ab8824d3a7998
+    new: bb7a1a549cee62d0333c0edd0a545f8872066c5e
+  - ref: refs/heads/rcu/torture
+    old: 3d4105a76de64ced6ff2a3ca9aff0840f24cbb97
+    new: d0bb1affe0dbcc3381dd4aaff6ce46f4a1cce34f
+  - ref: refs/heads/dev.2013.08.18a
     old: 0000000000000000000000000000000000000000
-    new: c97e1dd9202cbfdf214208c934a021ac73b5a7d4
-  - ref: refs/tags/v3.11-rc3
+    new: 6e828b9e9cc02b4e163f224f10c138a5b9454336
+  - ref: refs/heads/torture.2013.08.18a
     old: 0000000000000000000000000000000000000000
-    new: 92f65bf9283c618ce157027b2fbcee82156b4c5c
-  - ref: refs/tags/v3.11-rc4
+    new: d0bb1affe0dbcc3381dd4aaff6ce46f4a1cce34f
+  - ref: refs/heads/sysidle.2013.08.18b
     old: 0000000000000000000000000000000000000000
-    new: 458a49f2e1c379ab07a3fd59894ae7050360b1fc
-  - ref: refs/tags/v3.11-rc5
+    new: bb7a1a549cee62d0333c0edd0a545f8872066c5e
+  - ref: refs/heads/fixes.2013.08.18a
     old: 0000000000000000000000000000000000000000
-    new: e49ee8a9d47753e7cd0f6e1827a95c436bc7544c
-  - ref: refs/tags/v3.11-rc6
+    new: abff8e1abebe843af3792c3f8206bedded9aa8ae
+  - ref: refs/heads/doc.2013.08.18a
     old: 0000000000000000000000000000000000000000
-    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
+    new: a9b6c86a009ae67b525d94d2040c176ce639fb9a
