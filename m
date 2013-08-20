@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/hzhuang1/linux
-Date: Tue, 20 Aug 2013 03:34:53 -0000
-Message-Id: <160432445198.22617.4959561437701600160@gitolite.kernel.org>
+Date: Tue, 20 Aug 2013 03:35:15 -0000
+Message-Id: <160432445205.22617.10595251914936007025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: hzhuang1
 repo: pub/scm/linux/kernel/git/hzhuang1/linux
 changes:
   - ref: refs/tags/hi3xxx
-    old: 0d877f677b566690732f161f8279fba5008f8472
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 0d877f677b566690732f161f8279fba5008f8472
