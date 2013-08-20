@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 20 Aug 2013 08:36:05 -0000
-Message-Id: <160432445442.22617.2011169300371572173@gitolite.kernel.org>
+Date: Tue, 20 Aug 2013 09:05:42 -0000
+Message-Id: <160432445450.22617.11024973362015940250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,15 @@ service: git-receive-pack
 user: ralf
 repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/linux-3.0.90
-    old: 0000000000000000000000000000000000000000
-    new: 71b872c7902edec04b3e3073cc5a5ab34cdb69f5
-  - ref: refs/tags/linux-3.0.91
-    old: 0000000000000000000000000000000000000000
-    new: ebf57a1a9063d9233dc0da6f3338408436add897
-  - ref: refs/tags/linux-3.10.6
-    old: 0000000000000000000000000000000000000000
-    new: 2b97ea2a06ceff07a4fcb30926d069e23d451bc1
-  - ref: refs/tags/linux-3.10.7
-    old: 0000000000000000000000000000000000000000
-    new: 058e352d83fa51de46dedc373adda01095a4d17f
-  - ref: refs/tags/linux-3.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 383199c7044c7c42a13097b822d1a3126eb75cbb
-  - ref: refs/tags/linux-3.4.57
-    old: 0000000000000000000000000000000000000000
-    new: 352face324f296c3bfe432b0278c3f42f9848de4
-  - ref: refs/tags/linux-3.4.58
-    old: 0000000000000000000000000000000000000000
-    new: a1af6759c4a0c414f36e4785956658a50b88c7ba
+  - ref: refs/heads/linux-3.0-stable
+    old: 7f3afb24326378acd84dab12e3c62790580b2559
+    new: 9be497440eb264a79c1715f0588d83e26dc389dc
+  - ref: refs/heads/linux-3.10-stable
+    old: cb0214bb030a7d3d50e4b82a13f6dbada32a568b
+    new: bfb67a030963284d0eeb77f2550052892f823a65
+  - ref: refs/heads/linux-3.4-stable
+    old: ee1eedaa734f7b58a8d5cd057c14e25191b5accd
+    new: 228760536736efd49f7e1b7b24d4420451e907ae
+  - ref: refs/heads/master
+    old: 232c3836b4ffc7035849558d6c7a7f1a3ec3f30d
+    new: 4ed4c3e9c977f4ec5b5e12378cbd10e9d9d38162
