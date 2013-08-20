@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux
-Date: Tue, 20 Aug 2013 17:40:16 -0000
-Message-Id: <160432446023.22617.7296903656202675788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
+Date: Tue, 20 Aug 2013 17:49:52 -0000
+Message-Id: <160432446034.22617.2348307611478843291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux
+user: jesse
+repo: pub/scm/linux/kernel/git/jesse/openvswitch
 changes:
-  - ref: refs/heads/thermal_work/thermal_core/dt_parser_rfc_v2
-    old: 0000000000000000000000000000000000000000
-    new: a8ff8bcccb293ad1d5f24811b3ac31eefba3c7db
+  - ref: refs/heads/master
+    old: e899ec54f93904ec73aa2875a13b485e9b94de1a
+    new: 2346d8cd7f931c4d26b5d1c90efa48e329df3943
