@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Tue, 20 Aug 2013 11:46:13 -0000
-Message-Id: <160432445665.22617.7412536077493951469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 20 Aug 2013 12:23:03 -0000
+Message-Id: <160432445671.22617.7810427314739070199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-next
-    old: 3948ff8bba6c09baf1a4722d4021139a5044ae45
-    new: 9ed354b732689c9dbff6820ce57196e7e499c1fc
+  - ref: refs/heads/master
+    old: 55c912ae40cdbb479c4411821a7db943a8cfbc87
+    new: a073aa5a26952ccda6f67c18659169594016f3aa
+  - ref: refs/tags/032
+    old: 0000000000000000000000000000000000000000
+    new: ef4dd1d952085eb00f3d3ed0e796cdd9a2322eff
