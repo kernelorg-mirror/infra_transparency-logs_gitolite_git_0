@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
-Date: Tue, 20 Aug 2013 10:19:33 -0000
-Message-Id: <160432445536.22617.77020947008952244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 20 Aug 2013 10:27:54 -0000
+Message-Id: <160432445545.22617.9421669823348506570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/mfd-next
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: cc01b4639c94b1732995a9909a8973bfed67db2b
-    new: 09fd86780bb4603df1886e17127f5beb97f70ffb
+  - ref: refs/heads/for-next
+    old: e999c8bcac667cb47ee5ccc204bc8e3f8e76f944
+    new: 95fb6535d22dad8c16a2d93719d3b864779795e4
+  - ref: refs/heads/for-3.12/i2c-hid
+    old: 0000000000000000000000000000000000000000
+    new: 75ba899e95217fe9002878edc2777bdd49d908c3
