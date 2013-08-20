@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Tue, 20 Aug 2013 18:18:46 -0000
-Message-Id: <160432446095.22617.11717748381959950550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/ti-soc-thermal
+Date: Tue, 20 Aug 2013 18:52:05 -0000
+Message-Id: <160432446104.22617.8634337478919895979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/ti-soc-thermal
 changes:
-  - ref: refs/heads/next-trusted-keys
+  - ref: refs/heads/thermal_work/ti-soc-thermal/fixes+dra752+3.11
     old: 0000000000000000000000000000000000000000
-    new: c6df58a4cdeecd6c8675a7cd8a9b93e15f7527e3
+    new: 40220ba4c08f2edf6423afb60815217a9fefa1fb
