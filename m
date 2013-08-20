@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 20 Aug 2013 10:32:12 -0000
-Message-Id: <160432445558.22617.13674435591894847209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 20 Aug 2013 10:34:14 -0000
+Message-Id: <160432445564.22617.15089814847254265611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/for-3.12/upstream
-    old: 212a871a3934beccf43431608c27ed2e05a476ec
-    new: 6e0fe2e5723cec36eb24959dd99a16e445816a6a
-  - ref: refs/heads/for-next
-    old: 95fb6535d22dad8c16a2d93719d3b864779795e4
-    new: 18498ff5956f015ca28c7e69ee64ecf615d35948
+  - ref: refs/heads/topic/octeon
+    old: e1b18ea809a4493c316030e527d486126f3c3162
+    new: f79cc88e4e7a673cd1b068c46cbbed97cce5f6da
