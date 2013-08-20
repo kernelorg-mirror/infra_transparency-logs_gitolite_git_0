@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 20 Aug 2013 20:47:11 -0000
-Message-Id: <160432446250.22617.17959766143608303787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 20 Aug 2013 21:11:40 -0000
+Message-Id: <160432446261.22617.8416930719246647868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/tmp.perf/trace
-    old: 0000000000000000000000000000000000000000
-    new: f051dea37fcb042f6825343959e067752393b864
+  - ref: refs/heads/pci
+    old: 3561ba14188b3c1e54246ed6db97896bbc082d2f
+    new: 763d5dd18a17594b55dc66f936787fdce9846b96
