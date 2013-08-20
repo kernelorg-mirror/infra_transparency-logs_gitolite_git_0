@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Tue, 20 Aug 2013 09:09:37 -0000
-Message-Id: <160432445457.22617.305051285345347704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 20 Aug 2013 09:21:12 -0000
+Message-Id: <160432445465.22617.4142686939251522615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: padovan
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: e5147f44094c71362216f3b34b7c8cfcefd67d38
-    new: 2efb25468740045e4922f4d648524bcf05e86c95
+    old: e05673983243dad38924936fab144d575472c023
+    new: 5d5f4bcc0ece138d857d44e9d9b53a73cc8947f9
