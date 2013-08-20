@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 20 Aug 2013 18:56:52 -0000
-Message-Id: <160432446136.22617.6468436978232100597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rwlove/fcoe
+Date: Tue, 20 Aug 2013 18:57:03 -0000
+Message-Id: <160432446147.22617.6836892064575573180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/xen/tip
+user: rwlove
+repo: pub/scm/linux/kernel/git/rwlove/fcoe
 changes:
-  - ref: refs/heads/stable/for-linus-3.11
-    old: 0d7febe58413884f6428143221971618fbf3a47d
-    new: fc78d343fa74514f6fd117b5ef4cd27e4ac30236
+  - ref: refs/heads/master
+    old: 8bb495e3f02401ee6f76d1b1d77f3ac9f079e376
+    new: 05eb61feb506d5f7621d96dfe1aa37fcfadee40a
