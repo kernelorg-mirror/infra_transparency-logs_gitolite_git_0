@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Tue, 20 Aug 2013 17:01:40 -0000
-Message-Id: <160432445926.22617.15507837218712694071@gitolite.kernel.org>
+Date: Tue, 20 Aug 2013 17:02:09 -0000
+Message-Id: <160432445937.22617.9212832401293348889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: steve
 repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/master
-    old: 6c0d451c121bbd7f5a28836a725878c067395a1d
-    new: 7286b31eaba6404fa92f68d04626da1f395b3916
+  - ref: refs/heads/origin
+    old: 47188d39b5deeebf41f87a02af1b3935866364cf
+    new: d6a5e06cd17a3f901231e345e4acc1c3dab9fbb8
