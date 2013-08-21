@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 21 Aug 2013 23:44:41 -0000
-Message-Id: <160432448251.22617.15041508093418991538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 21 Aug 2013 23:51:10 -0000
+Message-Id: <160432448262.22617.9499999050660694560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
+  - ref: refs/heads/devel
+    old: 0bf5a7f6494e5df6bf54b725cea89f6ebfa1f4a4
+    new: 22a2aaf79d7dd499d75bdc32ac339797b3ea4e2a
   - ref: refs/heads/for-next
-    old: 62cc3c2efcf1ce435a3a02600569928047bcb3cf
-    new: c6be7bb375b2411abffb961f915cad1e4da6250a
+    old: 0bf5a7f6494e5df6bf54b725cea89f6ebfa1f4a4
+    new: 22a2aaf79d7dd499d75bdc32ac339797b3ea4e2a
+  - ref: refs/heads/queue-gpio-requests
+    old: 0000000000000000000000000000000000000000
+    new: c722b611705a0d15f807c8fd2ee61f0791c79237
