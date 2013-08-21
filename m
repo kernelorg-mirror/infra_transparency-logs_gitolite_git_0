@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ido/linux
-Date: Wed, 21 Aug 2013 15:38:37 -0000
-Message-Id: <160432447676.22617.6431566599816011821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 21 Aug 2013 16:08:04 -0000
+Message-Id: <160432447689.22617.8719240944817961908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ido
-repo: pub/scm/linux/kernel/git/ido/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 3b2f64d00c46e1e4e9bd0bb9bb12619adac27a4b
-    new: fd3930f70c8d14008f3377d51ce039806dfc542e
+  - ref: refs/heads/fix/rbtree
+    old: 0000000000000000000000000000000000000000
+    new: 4e67fb5f5e336250db944921e3c68057d6203034
