@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 21 Aug 2013 08:09:56 -0000
-Message-Id: <160432447021.22617.10681714187496583475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hzhuang1/linux
+Date: Wed, 21 Aug 2013 08:21:35 -0000
+Message-Id: <160432447029.22617.6393893620458052870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: hzhuang1
+repo: pub/scm/linux/kernel/git/hzhuang1/linux
 changes:
-  - ref: refs/heads/x86/reboot
-    old: 9751d7627582fc1cc64625d63bde9528c14f1544
-    new: fd3930f70c8d14008f3377d51ce039806dfc542e
+  - ref: refs/tags/hi3xxx
+    old: e1791b8bedfcce821069aeb29a22f3ff26b97c0f
+    new: 0000000000000000000000000000000000000000
