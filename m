@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Wed, 21 Aug 2013 18:30:23 -0000
-Message-Id: <160432447955.22617.9434713566295636583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 21 Aug 2013 18:47:34 -0000
+Message-Id: <160432447962.22617.3416370818919866447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/chromeos-port-resume-issue
-    old: 8443521fec749e480615e1dc564f18e0d6508c20
-    new: 66db75ed0c6910e9f0dbc363d52708df6ad65218
+  - ref: refs/heads/driver-core-next
+    old: a749245168ccda07b4200a8d55e2042679b7ecd4
+    new: 65f44679580de05d267f026ed8164539ec5c7a88
