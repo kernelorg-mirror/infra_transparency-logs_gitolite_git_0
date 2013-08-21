@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 21 Aug 2013 13:41:11 -0000
-Message-Id: <160432447433.22617.181574200639274432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Wed, 21 Aug 2013 13:42:14 -0000
+Message-Id: <160432447445.22617.9339337061878458298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/i2c/core-with-of
-    old: 400e10872af4b4519d3b365d96581cb8baf3eff0
-    new: 20bedd49a871d2dc09facaa9dfcafebc136edfb0
-  - ref: refs/heads/i2c/deprecated_class
-    old: 0000000000000000000000000000000000000000
-    new: 70881f902e5aaa2caa509010304610b3ef08b795
+  - ref: refs/heads/master
+    old: dee8a9732e713480075adbbca8eb220c5b8d1216
+    new: 75a423f493ffdf741acae27bf179cd560f7813d7
