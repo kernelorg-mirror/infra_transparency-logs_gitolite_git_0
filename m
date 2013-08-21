@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 21 Aug 2013 10:09:17 -0000
-Message-Id: <160432447213.22617.17228855741653805567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
+Date: Wed, 21 Aug 2013 10:12:15 -0000
+Message-Id: <160432447225.22617.17256577515708262731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/mfd-next
 changes:
-  - ref: refs/heads/dmabuf-sync
-    old: fbcc07eae546b9ff3c2fde3d0aab3664cbb8826d
-    new: 70c0a564e5f5f968ffd0f2a058f3858feb63787c
+  - ref: refs/heads/master
+    old: 09fd86780bb4603df1886e17127f5beb97f70ffb
+    new: 828fa1e60117535d9b1e1b09444842ae66e8424d
