@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 22 Aug 2013 18:03:10 -0000
-Message-Id: <160432449309.22617.17750989961957138195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 22 Aug 2013 18:05:56 -0000
+Message-Id: <160432449315.22617.3363419698311228467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 3e1026b3fa2f61d33ce6a9e42a22398cc4ab8e58
-    new: 5b187b3c0edf9aae6ebbad61b9fbb4ec1795e18b
+  - ref: refs/heads/topic/quad
+    old: f477b7fb13df2b843997559ff34e87d054ba6538
+    new: db90a44177ac39fc22b2da5235b231fccdd4c673
