@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 22 Aug 2013 18:51:31 -0000
-Message-Id: <160432449430.22617.11564543333049716435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
+Date: Thu, 22 Aug 2013 18:54:19 -0000
+Message-Id: <160432449438.22617.13056136778872875568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
 changes:
-  - ref: refs/heads/to-build
-    old: 16dce87bb11c2b6715fd6825901a34af1d4aba1e
-    new: a2916fff47e4d87063e776b0b25f022e8194c279
+  - ref: refs/tags/v3.10.9-rt5
+    old: 0000000000000000000000000000000000000000
+    new: 5e3f503edc6666693c2386861b309cc84d03df01
