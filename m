@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 22 Aug 2013 12:14:03 -0000
-Message-Id: <160432448834.22617.17437813101050112049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/sfc-next
+Date: Thu, 22 Aug 2013 12:30:55 -0000
+Message-Id: <160432448845.22617.3281610938533366601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/sfc-next
 changes:
-  - ref: refs/heads/for-next
-    old: de08c289bce0f6a53d4eb482dd0dcd600e3d028a
-    new: 0fe6f23490bb94ddfda4e8c4ade89ebb91cd5498
+  - ref: refs/heads/for-davem
+    old: 636d73da27e83ce4882f8823f79063bb37980961
+    new: 2b8a833410a9cd1f971d0687cc6223be362a2c33
+  - ref: refs/heads/master
+    old: 636d73da27e83ce4882f8823f79063bb37980961
+    new: 2b8a833410a9cd1f971d0687cc6223be362a2c33
