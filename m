@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Thu, 22 Aug 2013 04:57:51 -0000
-Message-Id: <160432448411.22617.258988974731913738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
+Date: Thu, 22 Aug 2013 05:06:07 -0000
+Message-Id: <160432448422.22617.83399465139053892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: horms
+repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
 changes:
-  - ref: refs/heads/chromeos-port-resume-issue-simple
-    old: 0aba5c71fc45aed229f904c1421a26e9894e8528
-    new: 4c7ec87025416a56d157fbed3391d102d339ebfe
+  - ref: refs/heads/master
+    old: b9ed25e1c5b3014982507adcfaa3597b6e416305
+    new: 7aa3bd42505aadcccd3e59a372bceb5e85479292
