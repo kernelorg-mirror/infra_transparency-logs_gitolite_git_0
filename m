@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Thu, 22 Aug 2013 16:21:12 -0000
-Message-Id: <160432449093.22617.11758461102555896414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 22 Aug 2013 16:23:22 -0000
+Message-Id: <160432449100.22617.7715465402082693385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 10792b75a3b6788926bcde1762e2fc8dd82af446
-    new: 5af0e4591daea3c646bc0ff089d3350f882f684d
+  - ref: refs/heads/nomadik/i2c
+    old: 0000000000000000000000000000000000000000
+    new: 66e0c12f9e17a1c97fc358f9e1f5e1dc615e279a
