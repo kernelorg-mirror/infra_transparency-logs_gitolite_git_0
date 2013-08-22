@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 22 Aug 2013 17:26:36 -0000
-Message-Id: <160432449271.22617.8799762653464022710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
+Date: Thu, 22 Aug 2013 17:29:23 -0000
+Message-Id: <160432449281.22617.12884788709105923269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 09239ed4aa99b2d2fd9b1a51b264661a4a6d469e
-    new: 3e1026b3fa2f61d33ce6a9e42a22398cc4ab8e58
+  - ref: refs/heads/master
+    old: e1a8b33eff12c4bbf13e853002a3e1c3110f4bcf
+    new: e166fc1b38ba1b56776d0dc68e0555965710bf9a
