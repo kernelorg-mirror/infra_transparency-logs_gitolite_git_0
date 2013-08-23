@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 23 Aug 2013 12:14:20 -0000
-Message-Id: <160432450408.22617.1956624552446686493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Fri, 23 Aug 2013 12:14:13 -0000
+Message-Id: <160432450416.22617.13217107207009485652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/tags/v3.11-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 458a49f2e1c379ab07a3fd59894ae7050360b1fc
-  - ref: refs/tags/v3.11-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e49ee8a9d47753e7cd0f6e1827a95c436bc7544c
-  - ref: refs/tags/v3.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
+  - ref: refs/heads/kill-boardfiles
+    old: cb3c9fec9c02898e77a314c7b8462d03fd5e800a
+    new: 15804d81fcf6bd02b5193a89f388bcf5587fcc9d
+  - ref: refs/heads/pci-dt
+    old: f55b2b56cd37fa8bcfcb75248c27094eaf09e04c
+    new: ba2f5a578951c02123627f7709cacaf959c92cd6
