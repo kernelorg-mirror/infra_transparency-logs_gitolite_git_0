@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
-Date: Fri, 23 Aug 2013 19:03:48 -0000
-Message-Id: <160432450785.22617.17798267186891083427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 23 Aug 2013 19:07:22 -0000
+Message-Id: <160432450794.22617.3991718410548848102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/omap-pending
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/for-v3.12/dra7xx
+  - ref: refs/heads/imx/bus
     old: 0000000000000000000000000000000000000000
-    new: a3a718a5e174050488cfcb36bfe1569bdbf2ec32
+    new: 3f98b6baad63b181da4e859d81953e88ce8a50ec
