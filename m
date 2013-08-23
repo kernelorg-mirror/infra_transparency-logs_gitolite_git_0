@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 23 Aug 2013 16:10:25 -0000
-Message-Id: <160432450501.22617.11058110722894919393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 23 Aug 2013 16:16:16 -0000
+Message-Id: <160432450508.22617.6574106809592819287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-3.12
-    old: 2b79c56fb41d3956f672990fe83e342a809c89ab
-    new: f1bc1e4c44b1b78fe34431936c60759b5aad5e3f
-  - ref: refs/heads/for-next
-    old: e4b994a238b87b55eec203f9915156ff75590968
-    new: ac1d09fd7acfd6478dabe23d952ef38dba8527e8
+  - ref: refs/heads/topic/rt5640
+    old: 868ead653e7f65a9ac05777d0736a181a3c1c150
+    new: 4d95d70994b12470a123be8dd394e0b65b322403
