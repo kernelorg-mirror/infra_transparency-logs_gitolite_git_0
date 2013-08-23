@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 23 Aug 2013 18:11:32 -0000
-Message-Id: <160432450722.22617.2299734803961114351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 23 Aug 2013 18:30:56 -0000
+Message-Id: <160432450733.22617.8225215296445896380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: 43bcb402f84fe459102120b4e2d28d7117f16cd0
-    new: ece20e2a7743d36574d048f041d3bae167f2f78c
+  - ref: refs/heads/omap/dt
+    old: 0000000000000000000000000000000000000000
+    new: 5903208d4e2c09a3872feba6b9e2e49c64fd07ad
