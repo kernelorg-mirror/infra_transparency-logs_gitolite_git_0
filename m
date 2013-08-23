@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 23 Aug 2013 19:12:20 -0000
-Message-Id: <160432450869.22617.3299085499375877811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Fri, 23 Aug 2013 19:30:47 -0000
+Message-Id: <160432450879.22617.16306362935212034109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/to-build
-    old: 440098c034791597412adfd3829febcfcb442a19
-    new: 43783c8bcd81b281026ac2cf682a400b0498a49b
+  - ref: refs/tags/for-v3.12/omap-prcm-hwmod
+    old: 0000000000000000000000000000000000000000
+    new: 5e08d4d01b41573ed815ed2cb2c27c5f454762f4
