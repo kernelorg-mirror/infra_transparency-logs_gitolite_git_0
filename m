@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 23 Aug 2013 03:47:06 -0000
-Message-Id: <160432449961.22617.287718902029515367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 23 Aug 2013 04:27:52 -0000
+Message-Id: <160432449972.22617.12659695317820491950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 6e1f99757a2b24b7255263b2240a0eb04215174d
-    new: 4a5a8aa6c966eafc106543bd955ae388230420e5
+  - ref: refs/heads/hwmon-next
+    old: f767589e89168c706900b6526bca21ce2246256c
+    new: 25ec8a89ef743f5ca2a9a27ab74d019ec4c7e6ca
+  - ref: refs/heads/hwmon-staging
+    old: 7e425f8e7ec7911db2f5601134f0060436794f5b
+    new: bd7877790344a0f39153370808aeaba1a86b6da0
