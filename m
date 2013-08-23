@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi
-Date: Fri, 23 Aug 2013 09:58:38 -0000
-Message-Id: <160432450155.22617.3167620872600414781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 23 Aug 2013 09:59:15 -0000
+Message-Id: <160432450166.22617.16145639791288265132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 8652469f0fa1add67105ff1ed7ea9e64b2cf016b
-    new: 85a7d0dfc6c75ced2c0819d116972b9298bd5a76
+  - ref: refs/heads/for-next
+    old: c8c00c988d330eaf6e0d77069e2e0a6cf073278b
+    new: b6ef60af76ccf2b0921c668186332250d36b0dd8
