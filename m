@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 26 Aug 2013 19:24:53 -0000
-Message-Id: <160432452628.22617.874218818601910794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 26 Aug 2013 19:27:32 -0000
+Message-Id: <160432452636.22617.12243945802597402844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 07c1d5a8f76805bf21c2562803bcb0e3316dd231
-    new: 89ffc1a0f4577fb6ead0f0f16c6095af27aa0bc2
+  - ref: refs/heads/master
+    old: fd3930f70c8d14008f3377d51ce039806dfc542e
+    new: d8dfad3876e4386666b759da3c833d62fb8b2267
