@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
-Date: Mon, 26 Aug 2013 20:57:08 -0000
-Message-Id: <160432452756.22617.1934259852072759892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
+Date: Mon, 26 Aug 2013 21:03:12 -0000
+Message-Id: <160432452767.22617.3689381916236040256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeffm
-repo: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
+user: jesse
+repo: pub/scm/linux/kernel/git/jesse/openvswitch
 changes:
   - ref: refs/heads/master
-    old: 14e8805a0835776167cf435aaf91a56b74746d2f
-    new: fe11487be99b5df3607c039f3ba279536eecc569
+    old: 6cb97b49ce3aeedcf319fb7b04a5b5afeab78b91
+    new: 02237373b1c61a09a4db329545e39cffc48910d5
