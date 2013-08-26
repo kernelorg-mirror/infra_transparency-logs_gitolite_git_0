@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 26 Aug 2013 19:43:19 -0000
-Message-Id: <160432452656.22617.6579402370423930473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 26 Aug 2013 19:44:49 -0000
+Message-Id: <160432452666.22617.6025923422571391438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-3.12/hidraw
-    old: 8948b8b3a57ae51eac8caaeb2ae0d16374968453
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fsl
+    old: 6d22db43cf8b841dae37e7e3ee284c2b6c91a58b
+    new: f61df384282dfd1ca845e73ca8b8a187b87eb38a
