@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 26 Aug 2013 12:28:41 -0000
-Message-Id: <160432452259.22617.15945933109173737596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/pacrunner
+Date: Mon, 26 Aug 2013 12:29:20 -0000
+Message-Id: <160432452266.22617.8164855204294365035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: pflykt
+repo: pub/scm/network/connman/pacrunner
 changes:
-  - ref: refs/heads/linux-3.4
-    old: ba7000563fde6063f5144df226f98246ffd2d6ae
-    new: e3ba9a3b1fc1eadb7e2ad60ddbac999553239aca
+  - ref: refs/heads/master
+    old: a0a1100aa899e860748b29d563d4d2c72cff9f92
+    new: 3f3551826bfc9bb662db11e22b9774e1ca2d3c63
