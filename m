@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 26 Aug 2013 01:35:53 -0000
-Message-Id: <160432451637.22617.13497131209730010342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 26 Aug 2013 01:41:36 -0000
+Message-Id: <160432451644.22617.12460724026215176601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/v3.11-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e49ee8a9d47753e7cd0f6e1827a95c436bc7544c
-  - ref: refs/tags/v3.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
-  - ref: refs/tags/v3.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 99c0aead9dbef77b6a09f11d34b6867f3b352efe
+  - ref: refs/heads/bleeding-edge
+    old: d9a047c8131705f63ef73a40b162a1cfe3d5af05
+    new: 58fd3f0ae77785aedce626566ec48c7541718bf8
