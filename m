@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 27 Aug 2013 15:50:07 -0000
-Message-Id: <160432453512.22617.4379200252556305915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Tue, 27 Aug 2013 15:53:20 -0000
+Message-Id: <160432453523.22617.5325719984699535713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: 3e10fb832645e3ab3ef006f589f0459dc567cb53
-    new: ca45881f9da7a3540da2cf216c3ac318c17980d0
+  - ref: refs/heads/v3.12-next/mach-exynos-v2
+    old: 0000000000000000000000000000000000000000
+    new: 1e9fec0e40deff9d18e4197b5f5f99f85f5d36a5
+  - ref: refs/tags/samsung-mach-exynos-v2
+    old: 0000000000000000000000000000000000000000
+    new: dea0a6f56ff9a6f14e7a1d6da1fe4608e1d9da6e
