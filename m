@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Tue, 27 Aug 2013 13:30:14 -0000
-Message-Id: <160432453291.22617.2523983965656816923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 27 Aug 2013 13:30:30 -0000
+Message-Id: <160432453302.22617.5498976992903343904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/edac_fixes_for_3.12
-    old: 0000000000000000000000000000000000000000
-    new: 906274b93cf22da3553b35a64cf8c2afbea0b6c4
+  - ref: refs/heads/topic/qspi
+    old: 70e2e9761a580cc9ef84be69dac2279dd6c2c72f
+    new: e1432d30cb245f562d495043a58476e7c3b4358e
