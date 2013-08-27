@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 27 Aug 2013 21:02:46 -0000
-Message-Id: <160432453973.22617.8157136437989326678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 27 Aug 2013 21:05:52 -0000
+Message-Id: <160432453984.22617.7149897125509682722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/topic/kirkwood
-    old: 446a3bd4329bcaf95d71c6717c2c424a0f97ff18
-    new: eb63231830360f5acfea5dd2b545d7a14476bc3a
+  - ref: refs/heads/usb-next
+    old: f2e0ae93cc81cb56ed32722da7b7246a24940f90
+    new: 752e69555d107853043cb9405250c9387b26e708
