@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 27 Aug 2013 21:33:14 -0000
-Message-Id: <160432454026.22617.17115960259212972894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Tue, 27 Aug 2013 21:35:47 -0000
+Message-Id: <160432454036.22617.4888304789502987815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/heads/master
-    old: 599c76a765c7d404b25c9e71bfa252b390942883
-    new: f16a292a8c826c92e8c85bf2702bab468ff0d6e0
+  - ref: refs/heads/sched-numa-balancing-stick-v7r37
+    old: 0000000000000000000000000000000000000000
+    new: cc51b1853e0a2e7b54cb1ea94e77daebab6efa02
