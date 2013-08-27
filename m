@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Tue, 27 Aug 2013 09:12:17 -0000
-Message-Id: <160432453083.22617.2396745754555704423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Tue, 27 Aug 2013 09:20:12 -0000
+Message-Id: <160432453093.22617.17142008525276321967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
   - ref: refs/heads/master
-    old: 01e537c68afd882278bb8bf0126e2a579b8f6f90
-    new: aed0809ccb1c3697814996d6e548f154f98fb603
+    old: 844d48746e4b281a933aedc0428048a1219b42f4
+    new: 9c9c9ad5fae7e9ef56a38acb508a01919b225e9a
