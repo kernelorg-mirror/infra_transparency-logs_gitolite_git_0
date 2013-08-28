@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/sfc-next
-Date: Wed, 28 Aug 2013 14:07:05 -0000
-Message-Id: <160432455005.22617.227590413050742558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 28 Aug 2013 14:15:01 -0000
+Message-Id: <160432455011.22617.12823492345041740537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/sfc-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-davem
-    old: b766630b351c68c0383831dba9b81a905e5e84c6
-    new: d4fbdcfe93928fbcb7374ea490e41f7b69d95380
+  - ref: refs/heads/topic/kirkwood
+    old: eb63231830360f5acfea5dd2b545d7a14476bc3a
+    new: 446a3bd4329bcaf95d71c6717c2c424a0f97ff18
