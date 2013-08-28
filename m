@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 28 Aug 2013 04:33:02 -0000
-Message-Id: <160432454462.22617.10114113579587846464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 28 Aug 2013 04:33:20 -0000
+Message-Id: <160432454470.22617.8898968233175690190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 56bcac170b8afbc15addab3dbe7e775f0c3ba4e7
-    new: bd8f10e71dbbe5f0cc70e107d9218bb319cb5362
+  - ref: refs/heads/usb-next
+    old: 752e69555d107853043cb9405250c9387b26e708
+    new: c9a0552e8df596b7cc43cbcd161c065c0046744d
