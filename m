@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Wed, 28 Aug 2013 01:44:44 -0000
-Message-Id: <160432454340.22617.8579036846147527712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 28 Aug 2013 01:44:48 -0000
+Message-Id: <160432454351.22617.5684729408156139871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/next
-    old: ee372bc1c6ab2f411d098337936ebb994af264c4
-    new: 10420921675582903ab256dc3094206ac0280f68
+  - ref: refs/heads/master
+    old: 882c36a7c0fe0102f46a5b211afd7a63ea8a0267
+    new: d1501ecf2846e62df0659a2fab38c0d07eb576d8
