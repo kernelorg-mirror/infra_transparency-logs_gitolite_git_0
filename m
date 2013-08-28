@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 28 Aug 2013 19:15:32 -0000
-Message-Id: <160432455331.22617.15774682075267241762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Wed, 28 Aug 2013 19:21:49 -0000
+Message-Id: <160432455340.22617.13990941182481325560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/devel
-    old: 608a26a7bc04a39cfd7041f31ca2b2100113d14e
-    new: db8ed174295f33e7c3441557a0caf296399ddea5
-  - ref: refs/heads/for-next
-    old: 608a26a7bc04a39cfd7041f31ca2b2100113d14e
-    new: db8ed174295f33e7c3441557a0caf296399ddea5
+  - ref: refs/heads/chromeos-port-resume-issue-5
+    old: 0000000000000000000000000000000000000000
+    new: e7ecf069d4730d5ec4cc91a531eb85c9604142bd
