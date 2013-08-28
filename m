@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Wed, 28 Aug 2013 18:02:35 -0000
-Message-Id: <160432455176.22617.8828436327122377206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Wed, 28 Aug 2013 18:14:16 -0000
+Message-Id: <160432455182.22617.15903515929040938541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: cb73315dd618b828d8d4e395772a05e4835842ab
-    new: 6a877a79c4c94d4e6752c981559ac85f21073973
+  - ref: refs/heads/togreg
+    old: cc566fd5e52d64554d294b4d36f9d593cbe797d5
+    new: fdadbce0da424c3f608576504f04e807217746a5
