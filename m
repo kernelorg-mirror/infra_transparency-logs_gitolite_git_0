@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Wed, 28 Aug 2013 19:29:47 -0000
-Message-Id: <160432455358.22617.16071113450177230020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 28 Aug 2013 19:33:17 -0000
+Message-Id: <160432455365.22617.2468843625049080532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: 53b2f828487ea7a3f6fa4007b629466fb0d14339
-    new: 076f0d20b636ef0e701e21e701c0631b5757b732
+  - ref: refs/heads/devel
+    old: db8ed174295f33e7c3441557a0caf296399ddea5
+    new: 05d3534a321d7fe4524b3b83bb20318282f3ec2c
+  - ref: refs/heads/for-next
+    old: db8ed174295f33e7c3441557a0caf296399ddea5
+    new: 05d3534a321d7fe4524b3b83bb20318282f3ec2c
