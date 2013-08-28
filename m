@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 28 Aug 2013 14:18:30 -0000
-Message-Id: <160432455024.22617.13875309941075227245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Wed, 28 Aug 2013 14:36:40 -0000
+Message-Id: <160432455030.22617.14073035039227396490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gleb
-repo: pub/scm/virt/kvm/kvm
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/queue
-    old: 627d5fff9d89d214f09be2aa0b906d3ebbc74963
-    new: 0912c9771e9902f752e890e93af495cc06a786ac
+  - ref: refs/heads/master
+    old: 6e956da2027c767859128b9bfef085cf2a8e233b
+    new: b35c809708ad245a36bef94d6fb1e83f6ab850aa
