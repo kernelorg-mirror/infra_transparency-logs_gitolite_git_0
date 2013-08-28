@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 28 Aug 2013 13:47:29 -0000
-Message-Id: <160432454977.22617.5541247367790308709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 28 Aug 2013 13:59:06 -0000
+Message-Id: <160432454987.22617.580369903193127544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gleb
-repo: pub/scm/virt/kvm/kvm
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/queue
-    old: 0bd50dc971aad3c29043de4fb7bce45c351d1b67
-    new: 627d5fff9d89d214f09be2aa0b906d3ebbc74963
+  - ref: refs/heads/devel
+    old: 406044695fb286110324491f26f3e05048488809
+    new: 608a26a7bc04a39cfd7041f31ca2b2100113d14e
+  - ref: refs/heads/for-next
+    old: 406044695fb286110324491f26f3e05048488809
+    new: 608a26a7bc04a39cfd7041f31ca2b2100113d14e
