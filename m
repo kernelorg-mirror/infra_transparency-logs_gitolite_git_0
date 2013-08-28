@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 28 Aug 2013 07:46:10 -0000
-Message-Id: <160432454657.22617.1484223223756806936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 28 Aug 2013 08:36:01 -0000
+Message-Id: <160432454667.22617.7992310292438826096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/3.12/linux-omap
-    old: b57a1c9b95ffe074cb11e164a6dd445eb40c897f
-    new: d7b8eafbf513e414fa09dde61630b93be93a23a1
+  - ref: refs/tags/next-20130528
+    old: 09a3c6b2187a44c63c980e9169a2b6878c2ea3bf
+    new: 0000000000000000000000000000000000000000
