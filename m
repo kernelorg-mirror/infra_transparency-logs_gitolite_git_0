@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Thu, 29 Aug 2013 16:41:37 -0000
-Message-Id: <160432456358.22617.5330809307941620420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Thu, 29 Aug 2013 16:44:34 -0000
+Message-Id: <160432456366.22617.10653714462946627685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/tags/v3.0.94
-    old: 0000000000000000000000000000000000000000
-    new: 0584d71b4ffbc224b75aba22546efe1b5e14941a
+  - ref: refs/heads/for-next
+    old: 3e7645800a89f2adccb8d635d36f2fb648048141
+    new: 74b15c3ed4b86569173cb09a0e3b7ad22f7a9728
