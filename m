@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Thu, 29 Aug 2013 18:30:39 -0000
-Message-Id: <160432456498.22617.5667000941196376071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 29 Aug 2013 18:36:41 -0000
+Message-Id: <160432456505.22617.10044230938856327147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/swiotlb-xen-5
-    old: 0000000000000000000000000000000000000000
-    new: cebe97c8a6081a6fa80738e10a519c6a78422ae4
+  - ref: refs/heads/topic/core
+    old: 84fcf447a99c8cc9cc906b42e590d1a3a7ed56ab
+    new: 2171d83b9cd548c9d0857eb9d16c78f696ca7308
