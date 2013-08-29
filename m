@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 29 Aug 2013 09:54:02 -0000
-Message-Id: <160432456002.22617.9260033835753359286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Thu, 29 Aug 2013 10:01:56 -0000
+Message-Id: <160432456012.22617.11287751149394114249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,56 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
   - ref: refs/heads/master
-    old: 6c3fb089e576bbd6a9d5c764c032221417a565ec
-    new: 2be19b7124d629310a50da2a606524bb6c44c045
-  - ref: refs/tags/next-20130829
+    old: 0279b3c0ada1d78882f24acf94ac4595bd657a89
+    new: fa8218def1b1a16f0a410e2c1c767b4738cc81fa
+  - ref: refs/remotes/origin/master
+    old: 0279b3c0ada1d78882f24acf94ac4595bd657a89
+    new: fa8218def1b1a16f0a410e2c1c767b4738cc81fa
+  - ref: refs/tags/v3.10
     old: 0000000000000000000000000000000000000000
-    new: 58735f2de2dd043969846afd55e53b1df9ce6f4a
+    new: bc1b510b8979ecc322f8d930dde56658967b7355
+  - ref: refs/tags/v3.10-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1fd7e50e9cbdabce5a0ff00cfb8767b948d86eb7
+  - ref: refs/tags/v3.10-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a8c6d53c4d84b3a5eb182758a9cdceceba4691da
+  - ref: refs/tags/v3.10-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 74f675aa9f9c2f2d52de4a00144b64f5a36637ac
+  - ref: refs/tags/v3.10-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 846830e71929e8728b0209e04259ca3e2b2f99c9
+  - ref: refs/tags/v3.10-rc5
+    old: 0000000000000000000000000000000000000000
+    new: ee3e35b1aa057646c166780d13bfe8e57ed5d4cf
+  - ref: refs/tags/v3.10-rc6
+    old: 0000000000000000000000000000000000000000
+    new: c598c40bcc18e93e63e3f251d40234478195d03a
+  - ref: refs/tags/v3.10-rc7
+    old: 0000000000000000000000000000000000000000
+    new: e6995de3dfc1b122c2ce08522909ced160c960d9
+  - ref: refs/tags/v3.11-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 8d339e724c3dc1ff81ad341b201e5b273c594d75
+  - ref: refs/tags/v3.11-rc2
+    old: 0000000000000000000000000000000000000000
+    new: c97e1dd9202cbfdf214208c934a021ac73b5a7d4
+  - ref: refs/tags/v3.11-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 92f65bf9283c618ce157027b2fbcee82156b4c5c
+  - ref: refs/tags/v3.11-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 458a49f2e1c379ab07a3fd59894ae7050360b1fc
+  - ref: refs/tags/v3.11-rc5
+    old: 0000000000000000000000000000000000000000
+    new: e49ee8a9d47753e7cd0f6e1827a95c436bc7544c
+  - ref: refs/tags/v3.11-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
+  - ref: refs/tags/v3.11-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 99c0aead9dbef77b6a09f11d34b6867f3b352efe
