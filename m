@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 30 Aug 2013 07:14:14 -0000
-Message-Id: <160432457296.22617.17147387447001737243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 30 Aug 2013 07:18:17 -0000
+Message-Id: <160432457305.22617.18187895290252193817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/3.12/fbdev
-    old: fd3cd7ee126b2c3768d5253e12ac51868b0652f1
-    new: 3825ce5a9bb6ac1f847828ba2b283c9c7aa77eb6
+  - ref: refs/heads/master
+    old: 7e8ecf6094edd4eeb8c42d4dc69e58edbf7da804
+    new: faf51b5d6e1dcb2cd2c0260d1fa84b27eb186af4
