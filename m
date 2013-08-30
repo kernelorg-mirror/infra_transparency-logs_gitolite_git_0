@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gorcunov/linux-cr
-Date: Fri, 30 Aug 2013 11:14:13 -0000
-Message-Id: <160432457536.22617.11939281979968645847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Fri, 30 Aug 2013 11:26:24 -0000
+Message-Id: <160432457542.22617.4264068235401316275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gorcunov
-repo: pub/scm/linux/kernel/git/gorcunov/linux-cr
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/crtools-v3.11-rc7
-    old: e12188795ad3f12318e37fbf1c7e40b7ba958501
-    new: a2e0577d0906a3a46cd4e7b169841c5b010a7f11
+  - ref: refs/heads/for-arm-soc/cci-pmu
+    old: 0000000000000000000000000000000000000000
+    new: 8747763c249fb36bd5c882f4e9d63e7b4c674204
+  - ref: refs/heads/for-joerg/arm-smmu
+    old: 0000000000000000000000000000000000000000
+    new: 2fce8edb9a52d3ba4b615a348d4dc3f4d04f932c
