@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 30 Aug 2013 16:15:54 -0000
-Message-Id: <160432457906.22617.17994869237442805064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 30 Aug 2013 16:24:49 -0000
+Message-Id: <160432457917.22617.7304486768863701753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-curr
-    old: 17971fda3b77ea7f659c510eda0a4a6297f27852
-    new: 26f8136c4a125806a2d7647808edaa044d347040
+  - ref: refs/heads/keys-devel
+    old: b1e5b74e060add16de8d6005802644fa1700167f
+    new: e2d665556f4b60ce76e880a62f98c81622271e71
+  - ref: refs/tags/keys-x509-improvements
+    old: 0000000000000000000000000000000000000000
+    new: 2246526cc0eefdcd4b4a9be716b262e2e6db870e
