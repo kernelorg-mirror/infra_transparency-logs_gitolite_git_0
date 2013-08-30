@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 30 Aug 2013 23:54:28 -0000
-Message-Id: <160432458442.22617.14803386068534952960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Fri, 30 Aug 2013 23:55:22 -0000
+Message-Id: <160432458450.22617.14869200949383001522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/h8300-remove
-    old: 0000000000000000000000000000000000000000
-    new: 94109533f146745db68a9a1195c0f7f2313eab53
+  - ref: refs/heads/master
+    old: f1d6e17f540af37bb1891480143669ba7636c4cf
+    new: 41615e811b3031728a003da077005e8dcf9d71cc
+  - ref: refs/heads/nomadik-4811
+    old: de6759e45297b81355ada8983944ca4c824ea249
+    new: d1531b2cc2fc795f3d04c054e5e5b30d0ecc4faf
