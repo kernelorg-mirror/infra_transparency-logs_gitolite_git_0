@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 30 Aug 2013 00:44:16 -0000
-Message-Id: <160432457147.22617.4866673369602048634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 30 Aug 2013 00:52:57 -0000
+Message-Id: <160432457157.22617.8851815703231881775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/unionmount-experimental
-    old: bdcfa9b47165c9cee52c061c0e072f2b2f7738b7
-    new: a38067745eeb8f8d80b8c2f74b787524e887db9a
+  - ref: refs/heads/master
+    old: c95389b4cd6a4b52af78bea706a274453e886251
+    new: 41615e811b3031728a003da077005e8dcf9d71cc
