@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 30 Aug 2013 11:11:49 -0000
-Message-Id: <160432457530.22617.9023746021212674268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gorcunov/linux-cr
+Date: Fri, 30 Aug 2013 11:14:13 -0000
+Message-Id: <160432457536.22617.11939281979968645847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: gorcunov
+repo: pub/scm/linux/kernel/git/gorcunov/linux-cr
 changes:
-  - ref: refs/heads/master
-    old: 6c7dc5919a3be082c6085bde576fcd7a1b228e80
-    new: b3af5aa8f3121fc442529436220e6a401c52eef2
+  - ref: refs/heads/crtools-v3.11-rc7
+    old: e12188795ad3f12318e37fbf1c7e40b7ba958501
+    new: a2e0577d0906a3a46cd4e7b169841c5b010a7f11
