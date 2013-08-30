@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Thu, 29 Aug 2013 23:58:11 -0000
-Message-Id: <160432457113.22617.4054721936455988552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 30 Aug 2013 00:04:37 -0000
+Message-Id: <160432457119.22617.982531401901522342@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/sirf-devel
-    old: 9d2da621005f43d7bc2ead94013b5af4fddd2b59
-    new: 38ab0bb17e0b75e98c057fb90f383c2b65aac2ab
+  - ref: refs/heads/bcm/soc2
+    old: 0000000000000000000000000000000000000000
+    new: ceb2ea195a4167bc1ee9d78b19220562b1524fba
+  - ref: refs/heads/omap/dra7xx-prcm
+    old: 0000000000000000000000000000000000000000
+    new: e3e1970f892d873e0f01c4516eaf986ae3a91e13
+  - ref: refs/heads/omap/prcm
+    old: 0000000000000000000000000000000000000000
+    new: eb8460e01ba632416277ea6d0f6324caa6963e4f
