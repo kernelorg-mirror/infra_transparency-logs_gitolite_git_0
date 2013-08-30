@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 30 Aug 2013 20:07:30 -0000
-Message-Id: <160432458215.22617.6286422923116551962@gitolite.kernel.org>
+Date: Fri, 30 Aug 2013 20:09:20 -0000
+Message-Id: <160432458223.22617.1962182342530614695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: konrad
 repo: pub/scm/linux/kernel/git/xen/tip
 changes:
   - ref: refs/heads/linux-next
-    old: e0fc7debfd5e648423eae36934dd5e5596ce909c
-    new: 840bcfa57beb77ba8bcfc7c869762f123d6890cc
+    old: 840bcfa57beb77ba8bcfc7c869762f123d6890cc
+    new: 32d70ed4c34b5d8f3b331401ed40b9df854b1f28
