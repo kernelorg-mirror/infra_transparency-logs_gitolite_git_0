@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Fri, 30 Aug 2013 01:19:30 -0000
-Message-Id: <160432457179.22617.6764004216392988038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 30 Aug 2013 01:34:54 -0000
+Message-Id: <160432457185.22617.18440834197104177140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/sirf-devel
-    old: 38ab0bb17e0b75e98c057fb90f383c2b65aac2ab
-    new: 457a88cd201aadd9155b639879f5d6e461c5d176
+  - ref: refs/heads/next
+    old: 552035a738266d99574be1aa83aef4faa3ffcce7
+    new: 8b7ea0929a896eda5cd2219e7561aef5b76cd1f0
