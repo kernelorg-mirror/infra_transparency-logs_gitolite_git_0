@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 30 Aug 2013 05:45:00 -0000
-Message-Id: <160432457261.22617.9470178646530031783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 30 Aug 2013 05:57:24 -0000
+Message-Id: <160432457268.22617.15811633978809287497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 8c5af8e65e481f66e7c2fafd4213e1c08d430b08
-    new: d8dfad3876e4386666b759da3c833d62fb8b2267
+  - ref: refs/heads/3.12/dss-legacy-removal
+    old: edbb2e12efa95bdfa0b8201620815418182b5d0b
+    new: 9560dc1059222d059d494a64e5da4c54d23838da
