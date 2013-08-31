@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sat, 31 Aug 2013 01:49:47 -0000
-Message-Id: <160432458544.22617.17903177455944983498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Sat, 31 Aug 2013 02:36:26 -0000
+Message-Id: <160432458552.22617.6374379893427410524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/usb-next
-    old: e3376d6c87eea09bd65ece6073f6e5d47aa560a3
-    new: b9a1048137f4ae43ee90f61a3f34f0efe863cfeb
+  - ref: refs/heads/extcon-linus
+    old: e65330914edb7edeaeac4cd1969b6f836f5f523c
+    new: db567e85a04ff43ca872104274bd04e7b308a56c
