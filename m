@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 31 Aug 2013 03:53:31 -0000
-Message-Id: <160432458582.22617.18093098784123996801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Sat, 31 Aug 2013 04:47:00 -0000
+Message-Id: <160432458594.22617.16655262864371895348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/score-remove
-    old: 0000000000000000000000000000000000000000
-    new: 2e8a680d7f1e611f2b10e3f45d10589a18d61193
+  - ref: refs/heads/master
+    old: e3c9aacfc754719882dc40395359e2765aebd391
+    new: ede23fa8161c1a04aa1b3bf5447812ca14b3fef1
