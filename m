@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Mon, 02 Sep 2013 10:20:48 -0000
-Message-Id: <160432459990.22617.6810978913453840393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Mon, 02 Sep 2013 10:35:29 -0000
+Message-Id: <160432460001.22617.320196241760257079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: 617bdbf86b6c560634472bbe7e997a75765ffd26
-    new: 52a2f6b54895196075a7b73ce55937ab6ca8c26a
+  - ref: refs/heads/master
+    old: b8b4a4166e3401b7d8ea9deb8d64d875a468144c
+    new: ff6f83fc9d44db09997937c3475d525a6866fbb4
