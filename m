@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Mon, 02 Sep 2013 08:28:51 -0000
-Message-Id: <160432459887.22617.12294641746641541174@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
+Date: Mon, 02 Sep 2013 08:50:53 -0000
+Message-Id: <160432459897.22617.10811412440212983512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/mfd-next
 changes:
   - ref: refs/heads/master
-    old: 6a877a79c4c94d4e6752c981559ac85f21073973
-    new: 00ed3ccfd910c84d5236f899ccf4fd45fc714197
+    old: 62282180645a94f8686680bca464afd418511510
+    new: f4388ca7f1e7c19a406700b3d1d3bfbf15d14115
+  - ref: refs/heads/topic/for-asoc
+    old: 0000000000000000000000000000000000000000
+    new: c6f39257c952bc7da974bf93255936ff2ece2c34
