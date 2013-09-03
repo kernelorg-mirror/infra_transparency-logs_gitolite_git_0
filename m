@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 03 Sep 2013 18:31:30 -0000
-Message-Id: <160432461517.22617.1077675179287418238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 03 Sep 2013 18:47:58 -0000
+Message-Id: <160432461526.22617.8771148099738541145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/x86-paravirt-for-linus
-    old: 4d681be3c33dd74efffbe2a8f70634f7128602ec
-    new: 9df56f19a500bea90d160be1bf77e4fbcd204d3f
+  - ref: refs/heads/master
+    old: 9dee56c0177d12d3062d59322ef4492bbdcae8a7
+    new: dcb6742d51c20cfabaeebd2261728209c27551fc
