@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 03 Sep 2013 19:09:42 -0000
-Message-Id: <160432461568.22617.3549320801466465857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Tue, 03 Sep 2013 19:17:28 -0000
+Message-Id: <160432461575.22617.967359678573218819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/x86-smap-for-linus
-    old: b2cc2a074de75671bbed5e2dda67a9252ef353ea
-    new: bd1c149aa9915b9abb6d83d0f01dfd2ace0680b5
+  - ref: refs/heads/master
+    old: d43b17c3a5b7890b71a14ad1f798af4c0edfb971
+    new: b40f451d56de69477a2244a0b4082f644699673f
