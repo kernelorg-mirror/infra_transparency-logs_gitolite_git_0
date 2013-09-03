@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 03 Sep 2013 13:38:25 -0000
-Message-Id: <160432461141.22617.8870281486989468892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 03 Sep 2013 13:42:49 -0000
+Message-Id: <160432461148.22617.1477947053568661743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/sched-core-for-linus
-    old: 2fd1b487884310d0aa0c0640179dc7490ad86313
-    new: 10866e62e8a6907d9072f10f9a0561db0c0cf50b
+  - ref: refs/heads/kvm-arm64/gicv3
+    old: 02de0f9c6b208617fa35dd8dd043e76e99d8d2d6
+    new: 1504366dd6b8531d87a2aba0d9cbfb76e5510ebd
