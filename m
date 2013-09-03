@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 03 Sep 2013 14:45:14 -0000
-Message-Id: <160432461251.22617.15929217605689031748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 03 Sep 2013 14:45:39 -0000
+Message-Id: <160432461261.22617.312220184450772123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/scsi-misc
-    old: f43aaf9923bc6f0cdd4a7d7a9aa230d51d1f107b
-    new: bf8b37179054c9f024022ab03f32eb5bc98adad3
+  - ref: refs/heads/x86-cpu-for-linus
+    old: 719038de98bc8479b771c582a1e4a1e86079da22
+    new: 237d1548543312fcc8c99d302ab68fbf8ef6f97f
