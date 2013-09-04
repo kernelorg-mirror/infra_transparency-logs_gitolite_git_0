@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 04 Sep 2013 08:09:20 -0000
-Message-Id: <160432462182.22617.16910798510328789079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 04 Sep 2013 08:33:59 -0000
+Message-Id: <160432462192.22617.9060672209400732168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 830ad2bfb55271b19e956f8258e6d7f8052c994a
-    new: 2b67161f42d67043df4b9dd8911638917f930945
-  - ref: refs/tags/next-20130904
-    old: 0000000000000000000000000000000000000000
-    new: 6accbf22c2d5fa95e0b7f5c981f0034e4c8b689d
+  - ref: refs/heads/devel
+    old: 6b91d2bfb9d20549669e69e2b17d249da984732b
+    new: f71c87af5c083ca9a53721162ff65a113dcf65f1
+  - ref: refs/heads/smp
+    old: c46a8cdf3e1ce9a79f58dca178da9e83138c0c01
+    new: 3ca86c4ffd8537c14d2c18f1585188c3bdecf2a1
