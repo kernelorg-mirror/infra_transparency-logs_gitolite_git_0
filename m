@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 04 Sep 2013 18:55:00 -0000
-Message-Id: <160432463499.22617.3342028537892650627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 04 Sep 2013 18:55:43 -0000
+Message-Id: <160432463507.22617.4313949124666853553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/topic/devm
-    old: 5bb1e9ffd67588a612c04924f8108bb5903f5a58
-    new: c72d45bac17e620625b6742f3b964af1ac6384e0
+  - ref: refs/heads/master
+    old: 3a1c756590633c0e86df606e5c618c190926a0df
+    new: d2779e99468fd83ef1493c34f3803fec9aad8345
