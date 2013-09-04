@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Wed, 04 Sep 2013 15:41:10 -0000
-Message-Id: <160432463130.22617.11819325752813708700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Wed, 04 Sep 2013 15:42:06 -0000
+Message-Id: <160432463140.22617.830783633521785581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: steve
-repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/master
-    old: 9d35814355e2baba9de523941e2ce52235359670
-    new: 068213f7d3378d3e33d0f1b9415b2fdc3e9efa14
+  - ref: refs/tags/ext4_for_linus
+    old: 2427b6060a77f2a10ca9ad24e15d14bdf0bcd9c7
+    new: ffecdf58d6257f54f41aa3193e7d029539e0120a
