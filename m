@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 04 Sep 2013 14:27:46 -0000
-Message-Id: <160432463041.22617.16867934608771688543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 04 Sep 2013 14:32:59 -0000
+Message-Id: <160432463048.22617.3747301541013520805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: d8b13fb4d939978f02db3d49697cbccff2881a30
-    new: f042d149dd575a111235aa337f14b6296fd0b091
+  - ref: refs/heads/sched/urgent
+    old: bf0bd948d1682e3996adc093b43021ed391983e6
+    new: 6e4664525b1db28f8c4e1130957f70a94c19213e
+  - ref: refs/heads/timers/urgent
+    old: ae920eb24277e4a174a3ca575ce42b98b18a6748
+    new: 5a8e01f8fa51f5cbce8f37acc050eb2319d12956
+  - ref: refs/heads/tools/kvm
+    old: 1219d2837bbf2a86e32aab976d9d0d7bf12767f5
+    new: 6cd437299875e953f955aef7cd6abd2f11a10ad7
