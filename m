@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 04 Sep 2013 04:05:20 -0000
-Message-Id: <160432461984.22617.11853490158281635966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 04 Sep 2013 04:13:34 -0000
+Message-Id: <160432461992.22617.150534299609808218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: c912e0066aa04a4cc10f520296e655a11000e463
-    new: d7ba15373753c9ec42887529b929304aa223718e
+  - ref: refs/heads/for-linus
+    old: 52e220d357a38cb29fa2e29f34ed94c1d66357f4
+    new: 8033426e6bdb2690d302872ac1e1fadaec1a5581
