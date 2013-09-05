@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Thu, 05 Sep 2013 17:56:31 -0000
-Message-Id: <160432464418.22617.14796830114796008183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 05 Sep 2013 18:14:17 -0000
+Message-Id: <160432464425.22617.2018250145495435850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/linux-3.11-stable
+  - ref: refs/tags/master-2013-09-05
     old: 0000000000000000000000000000000000000000
-    new: 6d056b4371bb7733be9487c4fb58946524ce85c9
+    new: d2779e99468fd83ef1493c34f3803fec9aad8345
