@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 06 Sep 2013 10:00:26 -0000
-Message-Id: <160432464941.22617.8727609501158109504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Fri, 06 Sep 2013 10:19:55 -0000
+Message-Id: <160432464948.22617.12348773675694171860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
   - ref: refs/heads/for-linus
-    old: 8e5654ce6914b950b42d1f896f3d8a75fbf307ae
-    new: 4e5a494e4b4ba7e6aa1a8a285e98e3665fcb396e
+    old: 83a35e360433b58791bc9c4e288cace466d62e3a
+    new: f8ea61e63442c25cbe6ddee48979b444f1f2a01c
