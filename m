@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 06 Sep 2013 00:48:37 -0000
-Message-Id: <160432464664.22617.11072627751209635266@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 06 Sep 2013 00:52:17 -0000
+Message-Id: <160432464671.22617.3852541402695743903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
   - ref: refs/heads/for-next
-    old: 3e690e1e2984335a2baf5d2b061f0f77ab05ea8f
-    new: fd2ed4d252701d3bbed4cd3e3d267ad469bb832a
+    old: 02afc27faec94c9e068517a22acf55400976c698
+    new: f0d3b3ded999daae1cf451d051018038c0a05bae
