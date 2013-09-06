@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Fri, 06 Sep 2013 18:04:44 -0000
-Message-Id: <160432465991.22617.5779099335998604901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 06 Sep 2013 18:15:26 -0000
+Message-Id: <160432465998.22617.18123417149892353333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/intel/haswell-audio-dsp
-    old: 764e34c3f1a4cfbdf6966f8ac24b7d4cbec228c7
-    new: 7cbe9d722653ca2aae7bf96f9033a6b1aa3ef7e2
+  - ref: refs/heads/ps3-queue
+    old: 89ffc1a0f4577fb6ead0f0f16c6095af27aa0bc2
+    new: 8e865f55f856f532b7c73c863a40e9181c1abfea
