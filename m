@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 06 Sep 2013 12:23:40 -0000
-Message-Id: <160432465631.22617.11184705339786508492@gitolite.kernel.org>
+Date: Fri, 06 Sep 2013 12:26:06 -0000
+Message-Id: <160432465643.22617.14187926698088996216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/gpio-for-v3.11-1
-    old: 49574f111ec845df778f002e7090b87cf4eb364a
+  - ref: refs/tags/gpio-fixes-v3.10-1
+    old: ad385ab110b633c21960306989e1853a66c9cc13
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/gpio-for-v3.11-2
-    old: 703b0a93fee3916d82e17928776320237a2b479d
+  - ref: refs/tags/gpio-fixes-v3.9-rc6
+    old: 5c536547bec8d1fbf63dc083a48f5538d5a59703
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/gpio-for-v3.11-3
-    old: 37ca1282636d07a5679971f86db895876d8a7c7b
+  - ref: refs/tags/gpio-v3.9-lastminute
+    old: f166949dc9b5623ced4bb7253360ed2de7b61cfc
     new: 0000000000000000000000000000000000000000
