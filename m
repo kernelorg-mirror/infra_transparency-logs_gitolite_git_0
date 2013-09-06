@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Fri, 06 Sep 2013 03:21:43 -0000
-Message-Id: <160432464752.22617.9137328413225545430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pkl/squashfs-next
+Date: Fri, 06 Sep 2013 03:58:51 -0000
+Message-Id: <160432464759.22617.306233156215177092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: pkl
+repo: pub/scm/linux/kernel/git/pkl/squashfs-next
 changes:
   - ref: refs/heads/master
-    old: f21278108204ab244cd534a0d45c174ecc559267
-    new: 2e032852245b3dcfe5461d7353e34eb6da095ccf
+    old: 28d7b5684ba98e163ba37779fd09de01fac5261d
+    new: 9e012423869e1efbae3762b87ceab509027231c9
