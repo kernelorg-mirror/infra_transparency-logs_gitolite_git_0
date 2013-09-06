@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 06 Sep 2013 01:42:41 -0000
-Message-Id: <160432464692.22617.13552048870457844794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
+Date: Fri, 06 Sep 2013 02:13:41 -0000
+Message-Id: <160432464699.22617.15336635975755449282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: benh
+repo: pub/scm/linux/kernel/git/benh/powerpc
 changes:
-  - ref: refs/heads/for-next
-    old: fc30f13b7c1b87b44ee364462c3408c913f01439
-    new: a0a5a0561f63905fe94c49bc567615829f42ce1e
+  - ref: refs/heads/next
+    old: 83c93e2bdfe33694032cc6d74e956755dd62e551
+    new: 9f24b0c9ef9b6b1292579c9e2cd7ff07ddc372b7
