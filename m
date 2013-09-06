@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
-Date: Fri, 06 Sep 2013 07:42:45 -0000
-Message-Id: <160432464823.22617.2023049582444624481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 06 Sep 2013 08:16:38 -0000
+Message-Id: <160432464830.22617.2931964354771961564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hawk
-repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 3141694cb0d873adc8ef9b09ff71d510957ef640
-    new: 478b12c83cd21b520bc004d7e0f9a05f2df8ea7f
+  - ref: refs/heads/fscache
+    old: 7258cdde6592ce130a361476a7a137df50fdc94b
+    new: 35c15322e273a6164c9324015f5d20ff125d31fa
