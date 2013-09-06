@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 06 Sep 2013 08:20:28 -0000
-Message-Id: <160432464843.22617.4314440670271523357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Fri, 06 Sep 2013 08:24:52 -0000
+Message-Id: <160432464849.22617.3766258491767396077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/tags/fscache-fixes-for-ceph
+  - ref: refs/heads/squashfs-v1
     old: 0000000000000000000000000000000000000000
-    new: 8db93fec1486661ef04c7e827cfa9fc821613d7b
+    new: dcbab1f7fec3ca6a26bdd256a79d05275c3c9083
