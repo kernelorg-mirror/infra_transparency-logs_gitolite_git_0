@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Fri, 06 Sep 2013 08:42:43 -0000
-Message-Id: <160432464873.22617.9870520090784830661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/ipvsadm/ipvsadm
+Date: Fri, 06 Sep 2013 08:46:45 -0000
+Message-Id: <160432464884.22617.17363876636065837556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: hawk
+repo: pub/scm/utils/kernel/ipvsadm/ipvsadm
 changes:
   - ref: refs/heads/master
-    old: 26e04462c8b78d079d3231396ec72d58a14f114b
-    new: 584d88b2cd3b60507e708d2452651e4d3caa1b81
-  - ref: refs/heads/squashfs-v1
-    old: dcbab1f7fec3ca6a26bdd256a79d05275c3c9083
-    new: b91e5fd0b74c2482fb4d560a2a0baf47fd7878ed
+    old: 478b12c83cd21b520bc004d7e0f9a05f2df8ea7f
+    new: ca223732af8dead20dd03dd5deb6d8b12bc618a9
