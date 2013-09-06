@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Fri, 06 Sep 2013 10:19:55 -0000
-Message-Id: <160432464948.22617.12348773675694171860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 06 Sep 2013 10:37:55 -0000
+Message-Id: <160432464955.22617.13206275745173866725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-linus
-    old: 83a35e360433b58791bc9c4e288cace466d62e3a
-    new: f8ea61e63442c25cbe6ddee48979b444f1f2a01c
+  - ref: refs/heads/master
+    old: bf26ca408dde69312a4d8739d416565c8a6bb1f0
+    new: 9e0ecac54e676c23664c35abf7ddc082737ca796
