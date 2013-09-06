@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Fri, 06 Sep 2013 17:12:23 -0000
-Message-Id: <160432465786.22617.15384028879302467026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 06 Sep 2013 17:17:18 -0000
+Message-Id: <160432465797.22617.6943132137493884654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
   - ref: refs/heads/master
-    old: 7e0385c47ae7c313a59de3ea431af7b5d18807d7
-    new: 4c2dc16a2ef46cf139f505379927a68fdb798ce9
+    old: 816434ec4a674fcdb3c2221a6dffdc8f34020550
+    new: 2e032852245b3dcfe5461d7353e34eb6da095ccf
