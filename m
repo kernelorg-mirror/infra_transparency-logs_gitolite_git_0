@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 06 Sep 2013 18:27:21 -0000
-Message-Id: <160432466176.22617.16325666289363480496@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/tuna/tuna
+Date: Fri, 06 Sep 2013 18:40:23 -0000
+Message-Id: <160432466185.22617.1251753021862565555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: acme
+repo: pub/scm/utils/tuna/tuna
 changes:
-  - ref: refs/heads/for-next
-    old: 1f962ebcdfa15cede59e9edb299d1330949eec92
-    new: 4079bc8b7d22c6ca24da7825c27c4b640ae61dc7
+  - ref: refs/heads/master
+    old: 44aa4e60d64dc370ad381eec85d17f8235c190ac
+    new: c9af5bfa244fb2663c8a0774a56b1580b9d2293b
