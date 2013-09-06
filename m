@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Fri, 06 Sep 2013 00:33:07 -0000
-Message-Id: <160432464655.22617.10684877791949758767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 06 Sep 2013 00:48:37 -0000
+Message-Id: <160432464664.22617.11072627751209635266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 1d0da63c6781741b6e9cc9558b13918c09445903
-    new: e1adefb1daf4ccaa49432aa8ed5db2abe2abb0aa
+  - ref: refs/heads/for-next
+    old: 3e690e1e2984335a2baf5d2b061f0f77ab05ea8f
+    new: fd2ed4d252701d3bbed4cd3e3d267ad469bb832a
