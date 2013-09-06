@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 06 Sep 2013 12:10:21 -0000
-Message-Id: <160432465589.22617.16478155231137239960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 06 Sep 2013 12:20:46 -0000
+Message-Id: <160432465597.22617.9634834737474498152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 96ab9fff0a3ff8f4bfc0aba37062c72522dbf4aa
-    new: f4c62240e90c4391066f153163feb8f2fffab85e
+  - ref: refs/tags/devicetree-for-linus
+    old: 30a13bc1311afe386bba6305a6b74f3efc032746
+    new: 0000000000000000000000000000000000000000
