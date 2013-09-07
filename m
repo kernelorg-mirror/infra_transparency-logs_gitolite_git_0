@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Sat, 07 Sep 2013 16:32:06 -0000
-Message-Id: <160432466583.22617.16249993475110878614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 07 Sep 2013 17:15:42 -0000
+Message-Id: <160432466590.22617.4667287870787537164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/core/cpufreq
+  - ref: refs/heads/kvm-arm64/be-support-reloaded
     old: 0000000000000000000000000000000000000000
-    new: 69fd3ecc7848e99cff041df616ed74a9b987af10
+    new: 486f1fbc6f08860f2b5cb439842072c9000b2451
