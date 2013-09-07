@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 07 Sep 2013 02:36:56 -0000
-Message-Id: <160432466493.22617.15793620650171603255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Sat, 07 Sep 2013 02:57:54 -0000
+Message-Id: <160432466501.22617.6868295093161462710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/for-linus
-    old: 02afc27faec94c9e068517a22acf55400976c698
-    new: f0d3b3ded999daae1cf451d051018038c0a05bae
+  - ref: refs/heads/master
+    old: ff6f83fc9d44db09997937c3475d525a6866fbb4
+    new: 68411521cc6055edc6274e03ab3210a5893533ba
