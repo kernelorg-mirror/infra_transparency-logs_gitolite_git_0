@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sun, 08 Sep 2013 15:37:42 -0000
-Message-Id: <160432467079.22617.18349825530754433911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
+Date: Sun, 08 Sep 2013 16:11:29 -0000
+Message-Id: <160432467090.22617.11085665151936966876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: stefanr
+repo: pub/scm/linux/kernel/git/ieee1394/linux1394
 changes:
-  - ref: refs/tags/trace-3.12
+  - ref: refs/tags/firewire-updates
     old: 0000000000000000000000000000000000000000
-    new: 13a3cc20163196f72c670607bb883e5d5b88044b
+    new: 9ba379db07bfe3922223898227ea7af9162dfe6b
