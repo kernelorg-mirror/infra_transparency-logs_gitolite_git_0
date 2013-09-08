@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sun, 08 Sep 2013 01:02:08 -0000
-Message-Id: <160432466824.22617.4441934565689194769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Sun, 08 Sep 2013 01:09:08 -0000
+Message-Id: <160432466831.22617.12814119777546046158@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/yama-extras
-    old: 0ce9d15472235657222bfafcd4483fdef786257c
-    new: 15890c862c38f4ca40e01e86848aeb01ef183a6a
+  - ref: refs/heads/master
+    old: 41291325537eff2647b6b303e51f908da0a9fe67
+    new: 1b7278ef0216d1dfbc0a1f0ffe3d3a93c9bb2e3a
