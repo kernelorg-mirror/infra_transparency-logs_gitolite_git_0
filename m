@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
-Date: Mon, 09 Sep 2013 18:26:54 -0000
-Message-Id: <160432467724.22617.8310123192955237818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 09 Sep 2013 18:41:30 -0000
+Message-Id: <160432467735.22617.809709286174424799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/xen
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/stable/pvticketlock.v7.1
-    old: f3ac671d59b20ad93c6ba050611ebf6905e3db62
-    new: 88096763155a75ee7a91774a2cbefac2365f5d79
+  - ref: refs/heads/master
+    old: 45150c43b1b0c16e665fd0a5cdcca128b8192db1
+    new: 300893b08f3bc7057a7a5f84074090ba66c8b5ca
