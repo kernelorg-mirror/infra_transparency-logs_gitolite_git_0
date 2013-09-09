@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 09 Sep 2013 18:15:48 -0000
-Message-Id: <160432467696.22617.6732881689934691649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
+Date: Mon, 09 Sep 2013 18:25:51 -0000
+Message-Id: <160432467703.22617.14172703910912108563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/xen
 changes:
-  - ref: refs/heads/hwmon
-    old: d4e4ab86bcba5a72779c43dc1459f71fea3d89c8
-    new: e5c832d5558826cc6e9a24746cfdec8e7780063a
-  - ref: refs/heads/hwmon-next
-    old: f060c658b820141f18abd7b71586d628464a03ea
-    new: c1cfd87f477a4a1e2992aa4fc30ed7f1015e6f80
-  - ref: refs/heads/hwmon-staging
-    old: 72a959e74467f2e23e767f171e543ecc9ae24e22
-    new: f488de34fb4263cdcd22187256837501fa2530f0
+  - ref: refs/heads/linux-next
+    old: f64843c2301956cbed49ce0001593a15de9accd3
+    new: b14ab4ec0da158c2c63358ae2bbedce3a7fab312
+  - ref: refs/heads/stable/for-linus-3.12
+    old: fb78e58c275599a961557bca201dd897565833ca
+    new: c3b7cb1fd8c1513be99fb3cfb7f39c5116d80dac
