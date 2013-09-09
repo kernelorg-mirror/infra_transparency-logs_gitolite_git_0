@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Mon, 09 Sep 2013 15:08:08 -0000
-Message-Id: <160432467548.22617.9147065750017459992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Mon, 09 Sep 2013 15:14:42 -0000
+Message-Id: <160432467558.22617.6501782073824605369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/for-next
-    old: 05726acabef10faffcbc400c109ddb6c9d7560e4
-    new: 700d8b08fb3feb5d4cdf50b10118c664a5ae9133
+  - ref: refs/tags/metag-for-v3.12
+    old: 0000000000000000000000000000000000000000
+    new: a786dc2de6cad4896604fca1500b28e6d6996bcd
