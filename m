@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 09 Sep 2013 17:44:32 -0000
-Message-Id: <160432467667.22617.14302439538582108450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 09 Sep 2013 17:46:46 -0000
+Message-Id: <160432467673.22617.14657590436139808846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/tmp.perf/c2c
-    old: 407bc1dfdf4bf15913d9e468a1b60b831902a183
-    new: e90d3cc7afce5eabff473694b933104365861482
+  - ref: refs/tags/drivers-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 680e8c02da5023255b628ed9704d653b30f63e4a
