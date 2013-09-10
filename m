@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Tue, 10 Sep 2013 03:53:51 -0000
-Message-Id: <160432468327.22617.3862864728446583976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 10 Sep 2013 04:00:13 -0000
+Message-Id: <160432468335.22617.11405677597512091578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/master
-    old: 4c2dc16a2ef46cf139f505379927a68fdb798ce9
-    new: 6506ddf5a37849049509324eeff72697f94584e3
+  - ref: refs/tags/for-f2fs-3.12
+    old: a1d9220a9c12dc94f427dbe8cfbc2c6f034a4a86
+    new: 0000000000000000000000000000000000000000
