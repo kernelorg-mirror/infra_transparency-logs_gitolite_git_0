@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 10 Sep 2013 17:22:01 -0000
-Message-Id: <160432468872.22617.8890508182436029322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 10 Sep 2013 17:48:08 -0000
+Message-Id: <160432468882.22617.14089127558428896937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/topic/fixed
-    old: 0000000000000000000000000000000000000000
-    new: c368e5fc2a190923b786f2de3e79430ea3566a25
+  - ref: refs/tags/perf-urgent-for-mingo
+    old: 7ce01a821d2992d808ccbb7de8883fba6884668c
+    new: 8a72e0df6ce720266cd7134d32bdee11e19e75a8
