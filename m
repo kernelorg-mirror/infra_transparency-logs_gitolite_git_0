@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 10 Sep 2013 07:53:36 -0000
-Message-Id: <160432468442.22617.17614725134236473001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Tue, 10 Sep 2013 09:06:33 -0000
+Message-Id: <160432468449.22617.12686374545854254430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/queue
-    old: 6b9e4fa07443f5baf5bbd7ab043abd6976f8d7bc
-    new: 992aba5353e86e621b3d90d1d0f9056e62b620a2
+  - ref: refs/heads/m68k-queue
+    old: 49a8f99a8b3ba95cd5f3cb90f02a806ed1401380
+    new: bfe66eff777f0e1d37a70824427e9903da71ae38
+  - ref: refs/heads/master
+    old: f9494c241ac02533c5517a13f803d734e0cfa048
+    new: 017c1f92464a66c31ae4cb43ee53a85c053be491
