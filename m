@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 10 Sep 2013 18:03:09 -0000
-Message-Id: <160432468893.22617.7131334863485903220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 10 Sep 2013 18:04:58 -0000
+Message-Id: <160432468904.22617.12461818759606178699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/linux-3.11-stable
-    old: 4f5e0ccd1948f652c8f20ad5ae555d8b821cacc3
-    new: 9fd8089c78ae3060a096cac6f18460abfbb19e49
-  - ref: refs/heads/master
-    old: cad32b2cd3243fedb08c73de3601a1f21be9b27c
-    new: 35f7fd5d145135293405161da29bdac04f8ba2c6
+  - ref: refs/heads/hwmon-next
+    old: c1cfd87f477a4a1e2992aa4fc30ed7f1015e6f80
+    new: 8876dd78d9f0cd317d55dc19e5cd17194af15b52
+  - ref: refs/heads/hwmon-staging
+    old: f488de34fb4263cdcd22187256837501fa2530f0
+    new: 84dd56a5b7e07c8a0cd32426876b22595a50ef92
