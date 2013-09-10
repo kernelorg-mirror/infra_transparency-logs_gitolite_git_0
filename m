@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Tue, 10 Sep 2013 14:01:34 -0000
-Message-Id: <160432468680.22617.6097087175859906552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 10 Sep 2013 14:07:03 -0000
+Message-Id: <160432468689.22617.13640652547589592001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: b42a9e6b128c4928c37b91d38a6ca7d5fd52e10c
-    new: 754da55d4a19cc9035d9e7e0c724fad853a59b2c
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: 7cbe9d722653ca2aae7bf96f9033a6b1aa3ef7e2
+    new: 1d5379f7b8ef59eef47fd742ba26af832f597259
