@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 11 Sep 2013 00:15:42 -0000
-Message-Id: <160432469327.22617.1228214348939426853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 11 Sep 2013 00:20:19 -0000
+Message-Id: <160432469334.22617.9062952446820751869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/x86-jumplabel-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: fb40d7a8994a3cc7a1e1c1f3258ea8662a366916
+  - ref: refs/heads/extcon-linus
+    old: f73dd79cac9f03d92910474177f3510eafe29a21
+    new: ea3c3a0c3bc651fdbc470f94c2854892d3f5264b
