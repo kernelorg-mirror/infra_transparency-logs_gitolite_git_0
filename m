@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
-Date: Wed, 11 Sep 2013 16:13:23 -0000
-Message-Id: <160432470130.22617.18064928358252023148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 11 Sep 2013 16:14:02 -0000
+Message-Id: <160432470143.22617.14252121066502282808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ericvh
-repo: pub/scm/linux/kernel/git/ericvh/v9fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: f2692ea8d5b535277bc06b315eabd32ef4e7a11c
-    new: 50192abe02929586111fb33f216060a9341875f1
+  - ref: refs/heads/master
+    old: 3b059fd87593128199a71d0e6ddce71b30a65cd0
+    new: 8dc8de6aec819b2f8b01481e3f801e553fedb43c
