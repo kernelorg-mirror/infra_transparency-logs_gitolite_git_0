@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 11 Sep 2013 07:55:07 -0000
-Message-Id: <160432469815.22617.8801602100588490009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 11 Sep 2013 08:21:00 -0000
+Message-Id: <160432469826.22617.14477389195475098596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: aa6c727822ac8bc0154fa5ce1f7aad2695054e90
-    new: 84a07386222ca2bc497a24c479cb1f145251fe6e
+    old: 3ca00a87b50d8a6b791183ada4e57ad0448a3a0c
+    new: 4121dbe0afb63be123f0afc9b73c47755bd9b9ac
