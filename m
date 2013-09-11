@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 11 Sep 2013 22:10:39 -0000
-Message-Id: <160432470522.22617.15508166962046645500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Wed, 11 Sep 2013 23:05:50 -0000
+Message-Id: <160432470529.22617.10268923637455210683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/heads/master
-    old: 8dc8de6aec819b2f8b01481e3f801e553fedb43c
-    new: 5e94548ab8e92274389c691e5d481a756bcc8fdc
+  - ref: refs/tags/ecryptfs-3.12-rc1-minor-changes
+    old: 0000000000000000000000000000000000000000
+    new: 326ab8f60c37534848b3df16bc8ab249580780c8
