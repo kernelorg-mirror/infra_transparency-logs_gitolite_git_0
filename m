@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 12 Sep 2013 09:04:35 -0000
-Message-Id: <160432471043.22617.6114408432134590361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 12 Sep 2013 09:49:32 -0000
+Message-Id: <160432471053.22617.8144039233325557705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: d88803a4ad1b4797180ce07ce00c7b879c66dd55
-    new: f28dde8ecf1d9d6b659663a697bdfb3ebc6b51ee
+  - ref: refs/heads/fix/mpc512x
+    old: 0000000000000000000000000000000000000000
+    new: eadf69cf5e1cdd042fb7b7beeffa538a935373cd
