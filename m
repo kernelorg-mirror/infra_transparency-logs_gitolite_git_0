@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 12 Sep 2013 00:45:31 -0000
-Message-Id: <160432470849.22617.9173635244966659861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 12 Sep 2013 00:47:35 -0000
+Message-Id: <160432470857.22617.6729360917557063534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/yama-extras
-    old: cdb7c270f164da035033f90af74f06730b3d0a89
-    new: cbadd7f6ab3befdef60108b33d190e2a8f042009
+  - ref: refs/heads/v3.0-rt-rebase
+    old: 0d30bef8ce44eb7047122fcce09b86ba0a0923d5
+    new: 2fd5de3689d9eda10535aa42cfdbc66e74d7fd6e
+  - ref: refs/tags/v3.0.89-rt118-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 80196fe109a0bb1cb9316ad4b8fa0bfee559f624
