@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 12 Sep 2013 12:37:10 -0000
-Message-Id: <160432471204.22617.5443335888360594294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Thu, 12 Sep 2013 12:38:02 -0000
+Message-Id: <160432471211.22617.3748728359372460252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/tags/pm+acpi-fixes-3.12-rc1
+  - ref: refs/tags/stable/for-linus-3.12-rc0-tag-three
     old: 0000000000000000000000000000000000000000
-    new: a81385a11389c1193f72059aed4148bacd7a4e1a
+    new: 496de7ee296b313bc9b7d824d3dff6dd5a429cad
