@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 12 Sep 2013 16:23:48 -0000
-Message-Id: <160432471443.22617.3601007377592130156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Thu, 12 Sep 2013 16:29:44 -0000
+Message-Id: <160432471454.22617.17259420314334986565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: bonzini
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/heads/perf/core_misc
-    old: 0000000000000000000000000000000000000000
-    new: 3e5174001552582fbaf359bf6d7817658c5db4fa
+  - ref: refs/heads/uq/master
+    old: 972fc544b6034a61351c868d985eed8efca6a941
+    new: 8c409e659bc1373fab49a277bb5dc71babb73551
