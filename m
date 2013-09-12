@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Thu, 12 Sep 2013 15:23:07 -0000
-Message-Id: <160432471354.22617.237404842639215313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/mmsd
+Date: Thu, 12 Sep 2013 15:23:12 -0000
+Message-Id: <160432471363.22617.13180196549520274393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: holtmann
-repo: pub/scm/network/nfc/neard
+repo: pub/scm/network/ofono/mmsd
 changes:
   - ref: refs/heads/master
-    old: 554a4da9b4170e9b122322432c5480d3297bc0e7
-    new: 77504c9054bff7647c720e7c884bbd9f1377d2aa
+    old: d2dcaf4be8db8f3d45d873460b3d59503df2cd8d
+    new: 4b80086a6ae6a1aa593a97064bfe69e8333d93f9
