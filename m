@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 12 Sep 2013 21:11:51 -0000
-Message-Id: <160432471693.22617.2614477869499070639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 12 Sep 2013 21:15:57 -0000
+Message-Id: <160432471702.22617.166232530730023073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/next-linus
     old: 3272c544da48f8915a0e34189182aed029bd0f2b
-    new: 3cc69b638e11bfda5d013c2b75b60934aa0e88a1
+    new: 4f22c1fc4b3768f88d7d0cc98d56c16e4ad3cfa1
