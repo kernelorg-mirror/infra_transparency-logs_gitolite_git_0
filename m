@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Thu, 12 Sep 2013 15:54:33 -0000
-Message-Id: <160432471422.22617.16317953707386565956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Thu, 12 Sep 2013 16:19:45 -0000
+Message-Id: <160432471432.22617.12013423350632289840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/network/ethtool/ethtool
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
   - ref: refs/heads/master
-    old: 5c271a2648532288e00fd11ed88c7feb11c79a3b
-    new: 207f0126730169c0c47aa46ec6d2228b782b41ab
+    old: 3ee340938d265359117b3aa35e00703a04e59fcf
+    new: 4f66bc864332268674f63f468fa3dab7661a98da
