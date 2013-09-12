@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 12 Sep 2013 15:24:45 -0000
-Message-Id: <160432471381.22617.1952189088015158922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 12 Sep 2013 15:25:25 -0000
+Message-Id: <160432471391.22617.17982552774756264224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: holtmann
-repo: pub/scm/network/connman/connman
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: a5238e72f5a4e50956a84be253ff84d454e72e60
-    new: aa5b7d33640b287124047094782cf62ba2e38680
+    old: 778b60a94f12496e18435d62f399b94b243ac206
+    new: 2e5938f3bb8aa27be15ace7c5ccace981e91eac6
