@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 13 Sep 2013 02:22:49 -0000
-Message-Id: <160432472016.22617.14647902332771530465@gitolite.kernel.org>
+Date: Fri, 13 Sep 2013 02:22:55 -0000
+Message-Id: <160432472023.22617.923601878220425472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ak
 repo: pub/scm/linux/kernel/git/ak/linux-misc
 changes:
-  - ref: refs/heads/hle312/combined
+  - ref: refs/heads/hle312/spinlock
     old: 0000000000000000000000000000000000000000
-    new: c0c06a08c70bfde9f54d70e2097704e7adb11c43
+    new: 07cb032cb32c726ce66189cfec4a9d932ec03eaa
