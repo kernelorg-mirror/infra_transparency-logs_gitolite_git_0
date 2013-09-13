@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Fri, 13 Sep 2013 20:53:59 -0000
-Message-Id: <160432472882.22617.17914053214199118706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Fri, 13 Sep 2013 21:04:11 -0000
+Message-Id: <160432472890.22617.605960370764176618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/tags/v3.11
-    old: 0000000000000000000000000000000000000000
-    new: bedaca4e311e2c2abe0a215ee2b25c133e435211
+  - ref: refs/heads/devel
+    old: 048ab4eb3763bfd864e0893bb460c8b3e1d64299
+    new: 1aba83ac53197f3462a889d8b1b24ae8a5296b9b
