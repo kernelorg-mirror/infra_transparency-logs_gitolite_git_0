@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 13 Sep 2013 09:16:16 -0000
-Message-Id: <160432472268.22617.17189560350133213287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 13 Sep 2013 09:20:16 -0000
+Message-Id: <160432472279.22617.15990250787952102982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/next
-    old: 6f9dd30c22da4e48c4b7b837e9641f072e673161
-    new: 9efff3899b90e5ead9e676af9736e891ee23ce41
+  - ref: refs/heads/master
+    old: 36b2e5e2c27f9e72e9aa40e580b6d9e60799ceae
+    new: d8cc8c0499be90f6b9cbdc393ef046816010e285
+  - ref: refs/tags/033
+    old: 0000000000000000000000000000000000000000
+    new: 813528ab4d2b88e98cbfabd432289807ac9efa45
