@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 13 Sep 2013 03:30:55 -0000
-Message-Id: <160432472158.22617.17052793027002501079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
+Date: Fri, 13 Sep 2013 03:35:39 -0000
+Message-Id: <160432472166.22617.11484658293808877942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: realmz6
+repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
 changes:
-  - ref: refs/heads/master
-    old: 6e43fc04a6bc357d260583b8440882f28069207f
-    new: 9a0620133ccce9dd35c00a96405c8d80938c2cc0
+  - ref: refs/tags/blackfin-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 6e9bba68bc08edbacfee15b39b6c86030b61f665
