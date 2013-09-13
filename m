@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 13 Sep 2013 17:07:27 -0000
-Message-Id: <160432472659.22617.14424739392183558309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Fri, 13 Sep 2013 17:07:43 -0000
+Message-Id: <160432472667.22617.4989855977144761837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
-  - ref: refs/heads/pci/bjorn-osc
-    old: 44f5b48eb55829c2643970c6ce4bdcb1ac5a5495
-    new: eda87ceecb73028b19da626543a80879fec1b628
+  - ref: refs/heads/master
+    old: 8c4753ce7abb2f0cc0b93f857bff31269113c485
+    new: 44ea8a3f679a11e5ac3c5b174b645669e33fd8cf
