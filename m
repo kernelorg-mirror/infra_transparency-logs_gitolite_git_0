@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 13 Sep 2013 16:06:05 -0000
-Message-Id: <160432472588.22617.18375417869031261264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Fri, 13 Sep 2013 16:10:59 -0000
+Message-Id: <160432472597.22617.7786189752877800485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/heads/master
-    old: fc68c87afa4fbe4c40abe4326df8cc7cfc9ac23d
-    new: 3b9aaaab429903ace447fa9ab585592c3343c6f0
+  - ref: refs/heads/sched-numa-balancing-stick-v8r7
+    old: 0000000000000000000000000000000000000000
+    new: 1b0eb896502fe198d89bf106e2297c2a843e2224
