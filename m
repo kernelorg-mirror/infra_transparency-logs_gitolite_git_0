@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 14 Sep 2013 00:25:55 -0000
-Message-Id: <160432472979.22617.9615736946130815436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Sat, 14 Sep 2013 00:53:19 -0000
+Message-Id: <160432472986.22617.6282606985641099536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 64ff13fa28cbbe5331c8d2af579d2c1895e3d54c
-    new: 7f797be6ab3cfb47e34ffe44a1a8ee8d6728893a
-  - ref: refs/heads/dev.2013.09.13a
+  - ref: refs/heads/chromeos-3.10.7-usb2-lpm
     old: 0000000000000000000000000000000000000000
-    new: 7f797be6ab3cfb47e34ffe44a1a8ee8d6728893a
+    new: 14123f531ef97e794084fc0944802a895d39aad9
