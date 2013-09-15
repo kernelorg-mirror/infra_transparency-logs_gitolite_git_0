@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 15 Sep 2013 17:43:08 -0000
-Message-Id: <160432473713.22617.7097877100561821530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sun, 15 Sep 2013 20:25:09 -0000
+Message-Id: <160432473724.22617.17459336880645769490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 46be9507bb068ef502c2e3a2e4bd7fbbf5f2039d
-    new: 98999a619a993b98d702414f27727aa3ecd79b68
+  - ref: refs/tags/scsi-misc
+    old: bf8b37179054c9f024022ab03f32eb5bc98adad3
+    new: 024c08340ec36b6900fd0d81cf9d7356d91597bb
