@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 16 Sep 2013 15:39:12 -0000
-Message-Id: <160432474114.22617.17419664050713926989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 16 Sep 2013 16:10:48 -0000
+Message-Id: <160432474127.22617.5382144050333078918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: holtmann
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/omap/v3.10
-    old: 0000000000000000000000000000000000000000
-    new: d78b44fcebe826c594d525f0081833934caca768
+  - ref: refs/heads/master
+    old: eba9a6e20a5eeca7596db6d00d493df1fcefe02d
+    new: b80cddd7c22abf33189f420978659d560d755269
