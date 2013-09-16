@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 16 Sep 2013 15:08:48 -0000
-Message-Id: <160432474104.22617.6859634533597709584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Mon, 16 Sep 2013 15:39:12 -0000
+Message-Id: <160432474114.22617.17419664050713926989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/tags/5.9
+  - ref: refs/heads/omap/v3.10
     old: 0000000000000000000000000000000000000000
-    new: 7a0bb6ec11ea41315a1f4bf955645676d97013b2
+    new: d78b44fcebe826c594d525f0081833934caca768
