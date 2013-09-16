@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Mon, 16 Sep 2013 22:56:47 -0000
-Message-Id: <160432474626.22617.7581331610675339244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 16 Sep 2013 23:01:34 -0000
+Message-Id: <160432474634.22617.9478205005765556892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 5828cd9a68873df1340b420371c02c47647878fb
-    new: 272b98c6455f00884f0350f775c5342358ebb73f
+  - ref: refs/heads/fixes
+    old: dcf788d5a58316b62df6333af8253028cdf66e3b
+    new: a534298a0ceb3901140e5f8e45340e113fa4b9db
+  - ref: refs/heads/for-next
+    old: dcf788d5a58316b62df6333af8253028cdf66e3b
+    new: a534298a0ceb3901140e5f8e45340e113fa4b9db
