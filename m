@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Mon, 16 Sep 2013 07:11:21 -0000
-Message-Id: <160432473811.22617.6994640427103182464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 16 Sep 2013 07:30:31 -0000
+Message-Id: <160432473818.22617.294233108357206818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/squashfs-v1
-    old: 0000000000000000000000000000000000000000
-    new: 560d1bffdf305c40bf9201a4d963f1ed753b0248
+  - ref: refs/heads/master
+    old: aa5b7d33640b287124047094782cf62ba2e38680
+    new: eba9a6e20a5eeca7596db6d00d493df1fcefe02d
