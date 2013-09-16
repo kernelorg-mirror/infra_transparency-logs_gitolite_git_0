@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Mon, 16 Sep 2013 11:15:47 -0000
-Message-Id: <160432474013.22617.8016369020498926282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 16 Sep 2013 11:31:44 -0000
+Message-Id: <160432474021.22617.2517441782301724614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/thp/split_pmd_ptl/v2
-    old: 923cfcb8e00d2b3467f21c7ac03817b1857c88cd
-    new: a7d9a18b4f0ef595e860c1780d4016616236c99a
+  - ref: refs/heads/master
+    old: 69e8f02f235828919b4ace6bd3a1ecf0a6f74857
+    new: 404b6a03ac911d63467aa26a21d6b4a2ebd94935
