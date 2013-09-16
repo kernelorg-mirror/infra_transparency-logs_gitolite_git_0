@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Mon, 16 Sep 2013 13:15:10 -0000
-Message-Id: <160432474060.22617.12074135000548592219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 16 Sep 2013 14:05:15 -0000
+Message-Id: <160432474068.22617.9520780707856943010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/sched-numa-balancing-stick-v8r11
-    old: 0000000000000000000000000000000000000000
-    new: b4836ab7a7c6d656ad0b6de6fe951c863d69bdf2
+  - ref: refs/heads/sched/urgent
+    old: 3b524d60943a2f9ee1194323ff9d5ee01a4d1ce1
+    new: 13b62e46d5407c7d619aea1dc9c3e0991b631b57
