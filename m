@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Tue, 17 Sep 2013 06:39:29 -0000
-Message-Id: <160432475449.22617.515588462420398477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Tue, 17 Sep 2013 07:45:01 -0000
+Message-Id: <160432475456.22617.5408981816622312949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: gleb
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
   - ref: refs/heads/master
-    old: ad81f0545ef01ea651886dddac4bef6cec930092
-    new: 272b98c6455f00884f0350f775c5342358ebb73f
+    old: 4f66bc864332268674f63f468fa3dab7661a98da
+    new: e3e03b67558a04339181c6c937f509084da75966
