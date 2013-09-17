@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 17 Sep 2013 13:59:57 -0000
-Message-Id: <160432475909.22617.1869219439703530475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+Date: Tue, 17 Sep 2013 14:01:55 -0000
+Message-Id: <160432475918.22617.14423352212983551743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gleb
-repo: pub/scm/virt/kvm/kvm
+user: bcousson
+repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
 changes:
-  - ref: refs/heads/next
-    old: 6b9e4fa07443f5baf5bbd7ab043abd6976f8d7bc
-    new: 272b98c6455f00884f0350f775c5342358ebb73f
+  - ref: refs/heads/for_3.12-rc2/dts
+    old: 0000000000000000000000000000000000000000
+    new: b6731f78c2c03e5d8732c809b86719cbbf5c7794
