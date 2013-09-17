@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Tue, 17 Sep 2013 16:39:35 -0000
-Message-Id: <160432476119.22617.2841626785753264262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 17 Sep 2013 16:41:36 -0000
+Message-Id: <160432476126.22617.4111206807223690170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: 272b98c6455f00884f0350f775c5342358ebb73f
-    new: e7f133290660d976da8cb20e9bc7310d0cd19341
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: 595c4c7b520cba8b2f4798a16bd39fcd8cfd9efd
+    new: 6cd73b9fe58eb778ec1e3c6d566c49a40be780ac
