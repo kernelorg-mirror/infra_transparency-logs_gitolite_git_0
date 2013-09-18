@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 18 Sep 2013 13:56:41 -0000
-Message-Id: <160432476851.22617.13236019200935191492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 18 Sep 2013 13:58:53 -0000
+Message-Id: <160432476859.22617.116798175815766172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: gleb
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/tags/efi-urgent
-    old: 8aaac8ae101a1cae10dbca0c7e86bb54d6edace8
-    new: c5fb4026d7e649f302d1679ab8cfddeec841a625
+  - ref: refs/heads/master
+    old: e3e03b67558a04339181c6c937f509084da75966
+    new: 2bc0e29ee4447bebcd3b90053881f59265306adc
