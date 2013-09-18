@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Wed, 18 Sep 2013 06:11:43 -0000
-Message-Id: <160432476628.22617.908948002371665287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 18 Sep 2013 07:49:06 -0000
+Message-Id: <160432476636.22617.1183965567241767597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: gleb
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/for_linus
-    old: 9223d128ff042858d10b5193b912f74315b4848a
-    new: 9a8f9328b66d7be7e83d44e3aab91029fe5090de
+  - ref: refs/heads/master
+    old: 272b98c6455f00884f0350f775c5342358ebb73f
+    new: 62d228b8c676232eca579f91cc0782b060a59097
