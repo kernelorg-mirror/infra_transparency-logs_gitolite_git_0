@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Wed, 18 Sep 2013 12:19:53 -0000
-Message-Id: <160432476816.22617.14766230868653024101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+Date: Wed, 18 Sep 2013 12:37:20 -0000
+Message-Id: <160432476822.22617.3880125616931690812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: bcousson
+repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
 changes:
-  - ref: refs/heads/for-linus
-    old: 76a65667c6a15b34452fc9238e082587e87655a7
-    new: 0ab08f576b9e6a6b689fc6b4e632079b978e619b
+  - ref: refs/heads/for_3.12-rc2/dts
+    old: 775d2418f309052641d94c896f73dc779cf7ba1b
+    new: 65399f03266e138506417920952e1c8ed022ec47
+  - ref: refs/tags/for_3.12-rc2/dts_signed
+    old: a649fbea7f91b2a7e097bcec4590f5c38ce206a4
+    new: 5918e01dbf982c3e0e4318205e2fde4dddee0e49
