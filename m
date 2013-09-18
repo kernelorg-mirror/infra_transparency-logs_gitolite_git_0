@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 18 Sep 2013 15:04:38 -0000
-Message-Id: <160432476902.22617.8458841287284619528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 18 Sep 2013 15:19:06 -0000
+Message-Id: <160432476912.22617.469623938597347751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
+  - ref: refs/heads/for-linus
+    old: c7dc65737c9a607d3e6f8478659876074ad129b8
+    new: 049d75f72d9b1cce0f5ca66ea324f0b5318046eb
   - ref: refs/heads/master
-    old: b04c99e3b845892d754ee8052d6324c39c4040de
-    new: 84fca9f38c5d646e95cdeef70e41cf15db549b95
+    old: 52764fed5049655926bcecaefd52f0a415ceb105
+    new: 8474caddccedcbf6da59f3ed3bc5c4d9442f8e5d
+  - ref: refs/heads/next
+    old: 52764fed5049655926bcecaefd52f0a415ceb105
+    new: 8474caddccedcbf6da59f3ed3bc5c4d9442f8e5d
