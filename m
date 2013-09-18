@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 18 Sep 2013 19:56:10 -0000
-Message-Id: <160432477159.22617.10278232172350540012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 18 Sep 2013 19:57:44 -0000
+Message-Id: <160432477166.22617.9942973713281908980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/omap-for-v3.12/fixes-dt-signed
+  - ref: refs/tags/renesas-clocksource-fixes-for-v3.12
     old: 0000000000000000000000000000000000000000
-    new: 61996a0228d22c81abbbb52b6bc1082fa0e84d21
+    new: c1c5fbdab41a1d23098767ef113eddd81a236f51
