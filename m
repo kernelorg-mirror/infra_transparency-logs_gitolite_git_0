@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 18 Sep 2013 19:17:20 -0000
-Message-Id: <160432477120.22617.11734294919674944272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 18 Sep 2013 19:23:59 -0000
+Message-Id: <160432477128.22617.15613294303790213734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/fixes
-    old: d26b17edafc45187c30cae134a5e5429d58ad676
-    new: 3244aae5757d1117113a78ddb9f97845d5a4e49a
-  - ref: refs/heads/for-next
-    old: d26b17edafc45187c30cae134a5e5429d58ad676
-    new: 3244aae5757d1117113a78ddb9f97845d5a4e49a
+  - ref: refs/heads/for-linus
+    old: 049d75f72d9b1cce0f5ca66ea324f0b5318046eb
+    new: 2f0d2604134880f739642fd7c3ae55db33c838e7
