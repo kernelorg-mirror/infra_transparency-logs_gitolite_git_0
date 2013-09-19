@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 19 Sep 2013 20:06:56 -0000
-Message-Id: <160432477969.22617.15404375958510879915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 19 Sep 2013 20:07:57 -0000
+Message-Id: <160432477976.22617.8126720042319806226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/omap-for-v3.11/fixes-for-merge-window
-    old: 06d36d779dac093054961cd85f1e9181265f4612
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 274df58a0d256c729dfcf1100f834f52ab364571
+    new: 670d0ed2fd762b5ad2ea6d6a290404b7cd0e37d7
