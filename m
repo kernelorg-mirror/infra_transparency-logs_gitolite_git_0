@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
-Date: Thu, 19 Sep 2013 13:15:05 -0000
-Message-Id: <160432477508.22617.6760763372010456854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Thu, 19 Sep 2013 13:16:21 -0000
+Message-Id: <160432477515.22617.10485531741016675372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/efitools
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/master
-    old: f5d338c8758df209b32d2ed66bc3228f3c3c5ae4
-    new: 272314ecc87f338fbe48048de4ead22553f53890
+  - ref: refs/heads/backport/ltsi-3.4.25/h2-base-19
+    old: 0000000000000000000000000000000000000000
+    new: d227a66da06e693df306fd74feec996bbf8bb4f6
