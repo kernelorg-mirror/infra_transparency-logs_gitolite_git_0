@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-tegra
-Date: Thu, 19 Sep 2013 18:23:15 -0000
-Message-Id: <160432477842.22617.1496202800907469823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 19 Sep 2013 18:23:23 -0000
+Message-Id: <160432477850.22617.17144425990887363288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/linux-tegra
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 737301276f6d585775db9faf5a3495a14486fa50
-    new: 2b6d21ad3f7de63f31a9b5793c04f3bf9e4fa397
+  - ref: refs/tags/perf-urgent-for-mingo
+    old: 1199d01518c9f60a6c0d7037da6b402e27d125d2
+    new: cf1f4f2243a194d5003123432d580264838d3f46
