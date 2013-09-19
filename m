@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 19 Sep 2013 12:05:14 -0000
-Message-Id: <160432477475.22617.10522690260494462976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 19 Sep 2013 12:14:56 -0000
+Message-Id: <160432477483.22617.14128264875411392464@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/topic/spear
-    old: 77aea716872fd976cbb9706b4588cf1fb9d52826
-    new: 25db0dc88016ec67ec4e38164482a3d7b7429f75
+  - ref: refs/heads/master
+    old: 9476db68b6470ec645d2ee61c263e127147f5073
+    new: 5f3807c7ce21d5fac4d939c7a17cceca65b08d11
