@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 20 Sep 2013 04:37:25 -0000
-Message-Id: <160432478076.22617.34340006405601436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Fri, 20 Sep 2013 04:44:08 -0000
+Message-Id: <160432478083.22617.12853982176329388598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/master
-    old: f7596c204a988837eba32c3ef173450a82646256
-    new: 6435963081676b87fac7f8e122277309951ea4d7
-  - ref: refs/tags/next-20130920
+  - ref: refs/heads/fixes
+    old: caf9269f883bf0d5b83384efb96e2aa572d1d013
+    new: 016b9eb0c52ed7349ffdb42b4e51c93ad1f5d90a
+  - ref: refs/tags/davinci-fixes-for-v3.12-rc2-v2
     old: 0000000000000000000000000000000000000000
-    new: 8ab363a1419bdebb14fdb332555a721d3094d436
+    new: ad082fc7c7bd1c762dfbdf35f8d108e17673e58d
