@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 20 Sep 2013 18:51:53 -0000
-Message-Id: <160432478785.22617.1907779577678548642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 20 Sep 2013 19:05:41 -0000
+Message-Id: <160432478792.22617.2616661939387063831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/pm+acpi-3.12-rc2
-    old: 132787c9089877af005b58c1f505bd61e8ec4705
-    new: 69f7f8ebc45efafd56c621b9c4353878559523bb
+  - ref: refs/heads/master
+    old: 19717d05848849a3b1dddeced9abb5884cff9152
+    new: e60ab84dd59cc0ddb46a7696a56f9de8b8b22f39
