@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Fri, 20 Sep 2013 17:18:09 -0000
-Message-Id: <160432478619.22617.10634516312414051036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Fri, 20 Sep 2013 17:21:47 -0000
+Message-Id: <160432478626.22617.12717689559938963642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/aarch64
-    old: 5ac6faf67453312bf679b535ad99a7c58350805c
-    new: 881b6b1bff3cd903fdf3d0edfa7def16e2ecf9f0
-  - ref: refs/heads/misc-patches
-    old: 75b7e138f5c868827057a30f75dd68c041c2e853
-    new: ef43fec01329df73f421fb767957b87eb2c73091
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: 6cd73b9fe58eb778ec1e3c6d566c49a40be780ac
+    new: 355021230eff90d50995bde7b7a47b40747842f7
