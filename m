@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 20 Sep 2013 16:39:05 -0000
-Message-Id: <160432478503.22617.9561416336168579468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 20 Sep 2013 16:40:59 -0000
+Message-Id: <160432478514.22617.379746354649511973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/topic/optional
-    old: 4f0ac6dabf867095b31f851ba0d0ceaca2f87e2e
-    new: 9b92da1f1205bd2591487051a93624dd6c258eef
+  - ref: refs/heads/rcu/dev
+    old: 0eb565d23a02caccf4123cb09b5d48689e9f9dc4
+    new: 34dc07817c5a402ee888cfd97a2b783b0b11d4dd
+  - ref: refs/heads/dev.2013.09.20a
+    old: 0000000000000000000000000000000000000000
+    new: 34dc07817c5a402ee888cfd97a2b783b0b11d4dd
