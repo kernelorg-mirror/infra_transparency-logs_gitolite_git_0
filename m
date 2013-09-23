@@ -1,34 +1,49 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
-Date: Mon, 23 Sep 2013 16:56:47 -0000
-Message-Id: <160432480050.22617.2476334928658557554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 23 Sep 2013 17:02:46 -0000
+Message-Id: <160432480057.22617.15792946000564537124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 272b98c6455f00884f0350f775c5342358ebb73f
-    new: d8524ae9d6f492a9c6db9f4d89c5f9b8782fa2d5
-  - ref: refs/heads/soc-armv8-model
-    old: 514b55548205932c3bbae9d6d1860adce4dc1712
-    new: e9325c33f0c91cf1fa6b471ecbd17a650da50147
-  - ref: refs/heads/soc-armv8-stable
-    old: 520b1d2a79826c853d1967263247b9165d6cb36c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.8
+  - ref: refs/heads/rcu/dev
+    old: 6fb66e52678b88dceb60d7c822682338aec50aac
+    new: e4802f30b51a486bddb09fb344a0674fead1339e
+  - ref: refs/heads/rcu/doc
+    old: 45c8a36a5519960638a4f331839bb99c1994fd04
+    new: ec2e2cca149ae6fac8ed825a00f956c6ff3c6f7e
+  - ref: refs/heads/rcu/fixes
+    old: 5a581b367b5df0531265311fc681c2abd377e5e6
+    new: 0d75292467b0c8554d70c751a35af6514202ac28
+  - ref: refs/heads/rcu/idle
+    old: af71befa282ddf51c09509978abe1e83de8fe7eb
+    new: c2a8e41b4c7e9ebcb284ffc0a0b12136b1e512f7
+  - ref: refs/heads/doc.2013.09.23a
     old: 0000000000000000000000000000000000000000
-    new: a788f85fbb206352319787d9dc1a5e62d87f74d4
-  - ref: refs/tags/v3.9
+    new: ec2e2cca149ae6fac8ed825a00f956c6ff3c6f7e
+  - ref: refs/heads/fixes.2013.09.23a
     old: 0000000000000000000000000000000000000000
-    new: f73366b472547dd3fe6f4fb71d003773bb19d1d6
-  - ref: refs/tags/v3.10
+    new: 0d75292467b0c8554d70c751a35af6514202ac28
+  - ref: refs/heads/rcu/sparse
     old: 0000000000000000000000000000000000000000
-    new: bc1b510b8979ecc322f8d930dde56658967b7355
-  - ref: refs/tags/v3.11
+    new: 2a59dbfeebf8f8d2f55d30e25a521eef62de12bd
+  - ref: refs/heads/sparse.2013.09.23a
     old: 0000000000000000000000000000000000000000
-    new: bedaca4e311e2c2abe0a215ee2b25c133e435211
+    new: 2a59dbfeebf8f8d2f55d30e25a521eef62de12bd
+  - ref: refs/heads/rcu/gp
+    old: 0000000000000000000000000000000000000000
+    new: 15f5191b6acbbb38029b06284e8fd20275e7cfe8
+  - ref: refs/heads/gp.2013.09.23a
+    old: 0000000000000000000000000000000000000000
+    new: 15f5191b6acbbb38029b06284e8fd20275e7cfe8
+  - ref: refs/heads/idle.2013.09.23a
+    old: 0000000000000000000000000000000000000000
+    new: c2a8e41b4c7e9ebcb284ffc0a0b12136b1e512f7
+  - ref: refs/heads/dev.2013.09.23a
+    old: 0000000000000000000000000000000000000000
+    new: e4802f30b51a486bddb09fb344a0674fead1339e
