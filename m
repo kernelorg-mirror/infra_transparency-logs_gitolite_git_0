@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Mon, 23 Sep 2013 20:36:53 -0000
-Message-Id: <160432480270.22617.15210527190646985219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 23 Sep 2013 20:39:25 -0000
+Message-Id: <160432480278.22617.3268507754245830466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: e7f133290660d976da8cb20e9bc7310d0cd19341
-    new: f0627cfa24389cab25c67bb7ca902912216a8a2d
+  - ref: refs/heads/testing
+    old: 9e4aa2c088da803b33ec004e94265ef8158cd2cc
+    new: c9c4d0f3f8fff395e331b246b8163aae74dde0b8
