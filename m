@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ido/linux
-Date: Mon, 23 Sep 2013 14:06:00 -0000
-Message-Id: <160432479902.22617.15747007430779049781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 23 Sep 2013 14:11:57 -0000
+Message-Id: <160432479913.22617.2839559031646307630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ido
-repo: pub/scm/linux/kernel/git/ido/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: fd3930f70c8d14008f3377d51ce039806dfc542e
-    new: d8524ae9d6f492a9c6db9f4d89c5f9b8782fa2d5
+  - ref: refs/heads/for-next
+    old: d8c363d42872e2908c76a0e5c340ff72de3095fa
+    new: bbcba63282ef9f4937440b08b94dbab62d8f5dbf
