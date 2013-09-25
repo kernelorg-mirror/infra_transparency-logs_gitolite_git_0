@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Wed, 25 Sep 2013 05:34:03 -0000
-Message-Id: <160432481640.22617.8561497685370414768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Wed, 25 Sep 2013 07:02:08 -0000
+Message-Id: <160432481651.22617.476083234833073420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/testing
-    old: 33fce60d6a6e137035f8e23a89d7fd55f3a24cda
-    new: cd808fc9a6c7cd3a4311d9d2cffc4adbeaef5f6c
+  - ref: refs/heads/master
+    old: 7b332edcf6f2fcaeb3edefb994731a3f527b51cf
+    new: d8b0fa06634e7dd4402d994a820775f6c9243143
