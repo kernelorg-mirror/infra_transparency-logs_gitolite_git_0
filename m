@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 25 Sep 2013 14:44:05 -0000
-Message-Id: <160432482106.22617.687616982284810446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 25 Sep 2013 15:11:04 -0000
+Message-Id: <160432482116.22617.7636563799157569291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: konrad
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/acpi
-    old: 49d057745d645a939e1bedb51f6854ff87054fa6
-    new: 20a249d201d792e3741e98b85b3c2ae12c6b54b5
-  - ref: refs/heads/acpi-untested
-    old: c8e3ff967e1cfd123790578808e1dc09ff4b47c9
-    new: 20a249d201d792e3741e98b85b3c2ae12c6b54b5
-  - ref: refs/tags/for_autotest
-    old: b81b71672ddda6ed58b98d364c18f856e383ac1e
-    new: c38477aa1b53de62d03ff7a0df5ab99a2282532a
-  - ref: refs/heads/acpi-unstable
+  - ref: refs/heads/linux-next
+    old: 019ba86fd03126ba363242c16b5953bde38d6446
+    new: 5efadb4f393d613c0f0f7c59cda526fc828f3b4e
+  - ref: refs/heads/stable/for-linus-3.12
+    old: 6a6f6e72eca5ed999689c69d1ac411fe319844a0
+    new: 15a3eac0784edb73cb2ec0f0c97705ba4bd39b3f
+  - ref: refs/tags/stable/for-linus-3.12-rc2-tag
     old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-stable
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+    new: fbcccd82a8a5a4f79e0a821100b496627e2830d1
