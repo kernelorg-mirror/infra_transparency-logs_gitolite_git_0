@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Wed, 25 Sep 2013 19:27:25 -0000
-Message-Id: <160432482455.22617.9566908890410553545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Wed, 25 Sep 2013 19:37:33 -0000
+Message-Id: <160432482464.22617.618773537727244097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/stable
-    old: ad81f0545ef01ea651886dddac4bef6cec930092
-    new: c85354171fb3debccb9f4b8b8edeff969c1ae971
+  - ref: refs/heads/next
+    old: 0df1bf4ba6c95c133c3a517de85c9fd27f69f751
+    new: 6796ec48562bc8cda3f84006ce06b8fc0289331f
