@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 25 Sep 2013 12:29:41 -0000
-Message-Id: <160432481965.22617.1360235661195296773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 25 Sep 2013 12:31:21 -0000
+Message-Id: <160432481973.22617.3151567310869548181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/perf/core_toggle
+  - ref: refs/heads/topic/tlv320aic26
     old: 0000000000000000000000000000000000000000
-    new: 6079ccd3e6955d2e11f39019fcfac4960bcc3352
+    new: 7fbdeb809050cb958f3baa83dcc643f9a2f287f2
