@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 25 Sep 2013 10:31:16 -0000
-Message-Id: <160432481832.22617.5877575549438831517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Wed, 25 Sep 2013 10:39:30 -0000
+Message-Id: <160432481840.22617.1724022193246371165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/acpi
-    old: 7467e7a6bc1dd063b25d39e2a44e1bdb26b70326
-    new: aba82614c60b8dd610c2b1d988452c6983742b19
-  - ref: refs/heads/acpi-unstable
-    old: 7467e7a6bc1dd063b25d39e2a44e1bdb26b70326
-    new: aba82614c60b8dd610c2b1d988452c6983742b19
-  - ref: refs/heads/acpi-untested
-    old: 7467e7a6bc1dd063b25d39e2a44e1bdb26b70326
-    new: aba82614c60b8dd610c2b1d988452c6983742b19
+  - ref: refs/heads/master
+    old: 33fce60d6a6e137035f8e23a89d7fd55f3a24cda
+    new: cd808fc9a6c7cd3a4311d9d2cffc4adbeaef5f6c
