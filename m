@@ -1,25 +1,37 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Wed, 25 Sep 2013 08:33:38 -0000
-Message-Id: <160432481723.22617.5303150872676438078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 25 Sep 2013 08:52:56 -0000
+Message-Id: <160432481734.22617.6819643255089269002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/features
-    old: 326f42d083f34626e68149ae00556875b72b1701
-    new: 04dead27c2bd341433fcfddf0f3cad6fafebd2e5
-  - ref: refs/heads/fixes
-    old: 8d08e796e8ad9d8089bc8df5c30129a9369f85ee
-    new: a7e58cb455fbf9e80adb0ac3177ecbca6060b851
-  - ref: refs/heads/for-linus
-    old: 8d08e796e8ad9d8089bc8df5c30129a9369f85ee
-    new: a7e58cb455fbf9e80adb0ac3177ecbca6060b851
-  - ref: refs/heads/master
-    old: 4a10c2ac2f368583138b774ca41fac4207911983
-    new: 22356f447ceb8d97a4885792e7d9e4607f712e1b
+  - ref: refs/heads/boards
+    old: dbc951d047b14544047ff890356d828b4e748e0d
+    new: 8a17e6a71698b862131b4fab26408bec913a1084
+  - ref: refs/heads/devel
+    old: b5f3bed24f06072f9b6fe7441c381862b22f44da
+    new: 09ffe82aa7158001d0459c97f87cbce110282783
+  - ref: refs/heads/next
+    old: b5f3bed24f06072f9b6fe7441c381862b22f44da
+    new: 1730b36685d328f92d74b507bb029b0ac3594f53
+  - ref: refs/tags/renesas-next-20130925
+    old: 0000000000000000000000000000000000000000
+    new: 1a26dc6b435c8d539eff843260f00d35b6896d0c
+  - ref: refs/tags/renesas-devel-20130925
+    old: 0000000000000000000000000000000000000000
+    new: 62c6ace141a6ad44d3e52e794025605d5773d52b
+  - ref: refs/heads/boards2
+    old: 0000000000000000000000000000000000000000
+    new: 0f2319a193d3ce5c0d996fd74b695e3cfa399f05
+  - ref: refs/heads/soc2
+    old: 0000000000000000000000000000000000000000
+    new: d653a6dff42b0d38099595f3bbb9eb3e1384c1af
+  - ref: refs/heads/cleanup2
+    old: 0000000000000000000000000000000000000000
+    new: 2f47fbec365e0f6cd9e068a6a8caa43db35fbdce
