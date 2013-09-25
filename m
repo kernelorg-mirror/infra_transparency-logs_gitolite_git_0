@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Wed, 25 Sep 2013 20:49:18 -0000
-Message-Id: <160432482499.22617.6466731938002722797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 25 Sep 2013 20:51:12 -0000
+Message-Id: <160432482506.22617.4039515357069358044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/dev_cmdline
-    old: 0000000000000000000000000000000000000000
-    new: ac4326de74061c85148942f965c513c0a0e17f1b
+  - ref: refs/heads/keys-devel
+    old: 895833dd49b9ac7f0f584abb534d65a3a0378d8b
+    new: eb8948a03704f3dbbfc7e83090e20e93c6c476d2
