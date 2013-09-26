@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 26 Sep 2013 16:02:42 -0000
-Message-Id: <160432483501.22617.11902025617098817066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 26 Sep 2013 16:07:04 -0000
+Message-Id: <160432483512.22617.8460978805705728055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/char-misc-next
-    old: ae647589a419d65778a7d06bd608a6fd526676e4
-    new: 98f4c651762c3b4f4dd300504563075c2b726a89
+  - ref: refs/heads/fixes
+    old: 55a9e7c8a69158358f53fc94537f1076ad7fe322
+    new: 6d912dd4c8cb3dbd528886f8ef87ad50d47f430f
