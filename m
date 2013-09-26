@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Thu, 26 Sep 2013 10:42:10 -0000
-Message-Id: <160432483147.22617.524875801709393206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 26 Sep 2013 10:43:30 -0000
+Message-Id: <160432483157.22617.2296439463323206741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/ux500-dt-for-v3.13-2
-    old: 0000000000000000000000000000000000000000
-    new: 84592b951da4af11056f2cc8146fc1d34553c1fc
+  - ref: refs/heads/topic/devm
+    old: 666d5b4c742ba666eb68b467d777b7862f362ae5
+    new: 2fe7e4add3e53df7c1b97e32076f8390dd81c6b3
