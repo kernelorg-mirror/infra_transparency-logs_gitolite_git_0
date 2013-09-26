@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 26 Sep 2013 10:29:10 -0000
-Message-Id: <160432483117.22617.6852999566600349522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Thu, 26 Sep 2013 10:40:30 -0000
+Message-Id: <160432483127.22617.14568010443198464622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/topic/fsl
-    old: 64d2307c3b7daa03dbc0c3a6b514709dd7b6eaee
-    new: d60336e2f136287de821901d4a1b56179a0f7b69
+  - ref: refs/tags/ux500-dt-for-v3.13-1
+    old: 1dffaa19976387674cef49b67e3d2b779e92364e
+    new: 0000000000000000000000000000000000000000
