@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 26 Sep 2013 21:49:04 -0000
-Message-Id: <160432484000.22617.14517898220406509659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Thu, 26 Sep 2013 21:59:55 -0000
+Message-Id: <160432484010.22617.10454111935826475056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 4a10c2ac2f368583138b774ca41fac4207911983
-    new: bcac3769ca6d6278f93afb6cc2b234d260ee5951
+  - ref: refs/heads/for_linus
+    old: 97a2847d064e2fdd2e3cd4ff14cad2f377f0677a
+    new: 721a769c034204e8e5f6ca4ecbff249e0225333b
