@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 27 Sep 2013 16:27:46 -0000
-Message-Id: <160432485182.22617.13475498852483154207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 27 Sep 2013 16:58:30 -0000
+Message-Id: <160432485193.22617.11289725707154849972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/fscache
-    old: 996a2493ed5d3a8d5db03b560fcbbf1ca3f10897
-    new: 0199ee0e8eb500297106bb7222a08847ec5da098
-  - ref: refs/remotes/linus/master
-    old: 22356f447ceb8d97a4885792e7d9e4607f712e1b
-    new: 4b97280675f45c1650ee4e388bd711ecbb18c4b4
-  - ref: refs/remotes/security/next
-    old: 5a5f2acfd04269e2e0958067216b68ff461c285c
-    new: eb8948a03704f3dbbfc7e83090e20e93c6c476d2
+  - ref: refs/tags/regulator-v3.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 67ec3dc14839ab161516739f0eb6d0bdbde8e720
