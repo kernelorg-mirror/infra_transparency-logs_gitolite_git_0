@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Fri, 27 Sep 2013 17:11:00 -0000
-Message-Id: <160432485204.22617.14047047472193931828@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Fri, 27 Sep 2013 17:17:51 -0000
+Message-Id: <160432485214.22617.9474980498663773415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/context_tracking/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 0c06a5d4b13cd66c833805a0d1db76b977944aac
+  - ref: refs/heads/for-davem
+    old: 2811ebac2521ceac84f2bdae402455baa6a7fb47
+    new: 0a878747e18d4d14c5b772dcddddd86bb4c26f8f
