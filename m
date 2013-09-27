@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux
-Date: Fri, 27 Sep 2013 02:44:39 -0000
-Message-Id: <160432484427.22617.4959487570880874929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 27 Sep 2013 03:09:33 -0000
+Message-Id: <160432484438.22617.7180693896531504728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/thermal_work/thermal_core/dt_parser_rfc_v4
-    old: 805872fe8838b6c67a7b1ec67e2db0a23f61c14a
-    new: cac069a7dfc0f4904e8325b24831486c41e27d1c
+  - ref: refs/heads/master
+    old: 404b6a03ac911d63467aa26a21d6b4a2ebd94935
+    new: adb7cd334e758926bc6a8d1f606fcf514e54aaeb
