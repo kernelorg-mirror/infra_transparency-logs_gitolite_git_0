@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 27 Sep 2013 16:06:23 -0000
-Message-Id: <160432485122.22617.15331960869674258223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Fri, 27 Sep 2013 16:07:14 -0000
+Message-Id: <160432485134.22617.14146979588406450326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/heads/master
-    old: 8d65a191c810c6c301b7199a5db3612c4c894553
-    new: db53bbc81e8e4692c5b1e7fa1dd72bd5da510472
+  - ref: refs/heads/swiotlb-xen-6
+    old: 55853f90692b5978e1820c07982f137fb6a20d28
+    new: 2066e1a9acb0664d0472dcc608dc7cd5817162de
