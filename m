@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 27 Sep 2013 06:27:49 -0000
-Message-Id: <160432484560.22617.5426026763636427943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Fri, 27 Sep 2013 07:29:15 -0000
+Message-Id: <160432484571.22617.3098843958751557007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/for-next
-    old: 16bf90f13c969d01c17c034787e85baff5648c38
-    new: 8685997d3a9cd3b0e67c662b5284f206a8420ee1
+  - ref: refs/heads/next
+    old: 5a5f2acfd04269e2e0958067216b68ff461c285c
+    new: eb8948a03704f3dbbfc7e83090e20e93c6c476d2
