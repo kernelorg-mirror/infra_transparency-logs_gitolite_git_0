@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 27 Sep 2013 00:56:14 -0000
-Message-Id: <160432484399.22617.11631339490437277619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 27 Sep 2013 01:13:59 -0000
+Message-Id: <160432484409.22617.8905846609839597909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/hwmon-for-linus
-    old: 99f311568a5f3d942d056db4f13d05c259562b53
-    new: 8740628bcb513109247454d037da7f69cdb2bcec
+  - ref: refs/tags/extcon-next-for-3.13
+    old: 0000000000000000000000000000000000000000
+    new: c7367c36d3ad411e59ea6180ed87f0f11d1d5c3e
