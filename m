@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Sat, 28 Sep 2013 12:36:19 -0000
-Message-Id: <160432485960.22617.6388372716441465179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 28 Sep 2013 13:11:18 -0000
+Message-Id: <160432485970.22617.6869838669861547361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: fd3930f70c8d14008f3377d51ce039806dfc542e
-    new: 6cac446bd37d9381815fe4c2b0e7b1fd1085000c
+  - ref: refs/heads/i2c/for-current
+    old: 272b98c6455f00884f0350f775c5342358ebb73f
+    new: 94a489a76ee9d9051ac223509b58e36082af0afe
