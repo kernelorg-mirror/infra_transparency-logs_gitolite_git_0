@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Sat, 28 Sep 2013 10:48:03 -0000
-Message-Id: <160432485929.22617.7928002594270295114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 28 Sep 2013 11:40:15 -0000
+Message-Id: <160432485940.22617.13756134598398302687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: heiko
-repo: pub/scm/linux/kernel/git/s390/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/lockref
-    old: 0000000000000000000000000000000000000000
-    new: efc1d23b3d9af8cbff9f26677d67fb9c1b9cb792
+  - ref: refs/heads/togreg
+    old: 71e1980c8d465fd304d867d36f2246b72513efed
+    new: 10a485c55ae8d313194afc7a8c65df3ac7c048a1
