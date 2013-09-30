@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 30 Sep 2013 11:03:23 -0000
-Message-Id: <160432487223.22617.15118189439818329582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Mon, 30 Sep 2013 11:04:31 -0000
+Message-Id: <160432487232.22617.12307087842673424254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/fix/core
-    old: 83ac1d23c5df84051f61e25dd65e543efd1c7a6c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 5ca1db41ecdeb0358b968265fadb755213558a85
+    new: af5c269799feaef110e59ce55b497cdd08712b0c
