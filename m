@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 30 Sep 2013 02:52:36 -0000
-Message-Id: <160432486663.22617.4250046785858042853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 30 Sep 2013 03:55:20 -0000
+Message-Id: <160432486671.22617.16488370837215659377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-linus
-    old: 8061a6fa564fe0e71601632758b78d2ba737663c
-    new: 13f3583892cb7afdb2e9eb0207dc4e03ec6f01fd
+  - ref: refs/tags/renesas-fixes4-for-v3.12
+    old: 0000000000000000000000000000000000000000
+    new: 524329fe463c4b659a556533d06f3dc49368e961
