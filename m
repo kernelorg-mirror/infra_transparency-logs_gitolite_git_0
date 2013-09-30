@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 30 Sep 2013 19:30:09 -0000
-Message-Id: <160432487703.22617.7232809184278208195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 30 Sep 2013 19:30:35 -0000
+Message-Id: <160432487710.22617.8234345899772685642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/m68k-queue
-    old: c498c511f61d2ae07ac86b22885f4ffdfd510a03
-    new: 0c552eb1bc40060af160ee4e6edb7a34f6c7197b
+  - ref: refs/heads/master
+    old: e05849512662e789232dafed71ba65729f101e70
+    new: 7b77d161ce7e480a660692cab079712fc0268ba2
