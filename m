@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 30 Sep 2013 09:46:54 -0000
-Message-Id: <160432487112.22617.1352599417165071276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Mon, 30 Sep 2013 09:46:49 -0000
+Message-Id: <160432487122.22617.8562840225420136626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/tags/integrator-pci-for-arm-soc
-    old: d5aaf2a60d6ea730b4fe095a07ef319d6906a015
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: 2b1c54fc8ea5512bf25c1decefb7a963fa56f6f0
+    new: 0ce6cda2c75d64175394341ef60e6e1d27dd9c10
