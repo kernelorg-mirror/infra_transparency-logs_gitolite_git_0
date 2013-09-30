@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 30 Sep 2013 02:29:18 -0000
-Message-Id: <160432486655.22617.17983096036687273231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 30 Sep 2013 02:52:36 -0000
+Message-Id: <160432486663.22617.4250046785858042853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/clocksource
-    old: 272b98c6455f00884f0350f775c5342358ebb73f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/multiplatform
-    old: 272b98c6455f00884f0350f775c5342358ebb73f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pinmux
-    old: 272b98c6455f00884f0350f775c5342358ebb73f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 8061a6fa564fe0e71601632758b78d2ba737663c
+    new: 13f3583892cb7afdb2e9eb0207dc4e03ec6f01fd
