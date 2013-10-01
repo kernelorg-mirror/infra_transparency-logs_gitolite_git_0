@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Tue, 01 Oct 2013 11:15:43 -0000
-Message-Id: <160432488554.22617.8847782739234472819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 01 Oct 2013 11:15:42 -0000
+Message-Id: <160432488565.22617.14916112694889820591@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: b32418705107265dfca5edfe2b547643e53a732e
-    new: f59bbdfa5c6e2a2f74f0e03d1beab6ddb9b3d466
+  - ref: refs/heads/for-next
+    old: 9a405a5e64a27d10ebb8ea6f04d3798654bbe301
+    new: d08e04144d92f2ab4f0776dea754e069d3cfefe6
