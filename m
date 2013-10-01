@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 01 Oct 2013 04:38:29 -0000
-Message-Id: <160432488208.22617.3320208785895426237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Tue, 01 Oct 2013 04:40:23 -0000
+Message-Id: <160432488218.22617.16146280732595596835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
   - ref: refs/heads/master
-    old: cf8a492dfd99563e22b7aa974baf889eb749b19b
-    new: a1dcb380b378f1a694b97428f5971d077777d572
+    old: af89576d7a8c4235f68efd15c28092f090e36f43
+    new: 4e20cc55e9c1196d0ef97e81357e5fb43712a65e
