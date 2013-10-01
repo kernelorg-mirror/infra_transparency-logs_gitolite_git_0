@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/seabios
-Date: Tue, 01 Oct 2013 11:37:07 -0000
-Message-Id: <160432488594.22617.11272549535250474958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 01 Oct 2013 12:01:25 -0000
+Message-Id: <160432488604.22617.1592771093695590093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/seabios
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/acpi-untested
-    old: 55480e81704fa46429ac5bb4f8f452fadc9c0416
-    new: ed9a68846b077b7f1ee3c2edf1a7b6be8b9625dd
-  - ref: refs/heads/acpi-stable
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-unstable
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/devel
+    old: 060c83fa0e8b4d2407d9d58e58917c343bfc29ce
+    new: 85649711a8959f181b8b646bb985996736af97b8
+  - ref: refs/heads/fixes
+    old: 272b98c6455f00884f0350f775c5342358ebb73f
+    new: fac7fa162a19100298d5d91359960037dc5bfca9
+  - ref: refs/heads/for-next
+    old: 060c83fa0e8b4d2407d9d58e58917c343bfc29ce
+    new: 2a749983d67c4deb397e8865b7529637eb416935
