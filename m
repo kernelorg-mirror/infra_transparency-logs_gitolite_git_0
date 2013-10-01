@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 01 Oct 2013 15:33:41 -0000
-Message-Id: <160432488938.22617.17613737552771198736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Tue, 01 Oct 2013 15:37:36 -0000
+Message-Id: <160432488948.22617.2097022772742979877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: bwh
+repo: pub/scm/network/ethtool/ethtool
 changes:
   - ref: refs/heads/master
-    old: 0525768a5be893d309917fbb527b1cf0589fdaa2
-    new: 6d707c1d687370f51fd522e54071819d5162a35a
+    old: 207f0126730169c0c47aa46ec6d2228b782b41ab
+    new: 0bc345b543f98ec4c16b5cd0bea747c3dcbf968c
