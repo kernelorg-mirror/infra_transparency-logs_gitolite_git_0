@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gorcunov/linux-cr
-Date: Tue, 01 Oct 2013 16:08:16 -0000
-Message-Id: <160432488993.22617.2783914372393643827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 01 Oct 2013 16:10:03 -0000
+Message-Id: <160432489001.22617.3451333905709577413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gorcunov
-repo: pub/scm/linux/kernel/git/gorcunov/linux-cr
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/linux-kvm
-    old: 288fb521691c07f383a5f1527e6c0eb8432c6617
-    new: c15e94e24f6c3ca43a97ab0d81d7f73bd80d767a
+  - ref: refs/heads/master
+    old: 8660f4c1a95e92cb848cc06c9eae05239551c1b6
+    new: 04c5ec01ca2392a58c1ec38ec9038c2531eb35a7
