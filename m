@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Tue, 01 Oct 2013 15:37:36 -0000
-Message-Id: <160432488948.22617.2097022772742979877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Tue, 01 Oct 2013 16:01:19 -0000
+Message-Id: <160432488955.22617.17404343081690501529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/network/ethtool/ethtool
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 207f0126730169c0c47aa46ec6d2228b782b41ab
-    new: 0bc345b543f98ec4c16b5cd0bea747c3dcbf968c
+  - ref: refs/heads/linux-3.0.y
+    old: 3c7f3084a5583637e668a80457b18f90a8743f0d
+    new: f45b5c1b0301e144f2096dfe2745e93a8cb2b172
