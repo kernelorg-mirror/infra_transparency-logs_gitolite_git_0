@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Wed, 02 Oct 2013 10:52:27 -0000
-Message-Id: <160432490148.22617.14380701895017446333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 02 Oct 2013 10:55:42 -0000
+Message-Id: <160432490158.22617.17053339817366877137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 0663ca2a032eea12480a8f86fe08bef9d72f8faf
-    new: a0cdf960bec0b040307229bc25c40fa33c20dff1
+    old: 3b9aaaab429903ace447fa9ab585592c3343c6f0
+    new: 283d385fbd7a715e75be4a6b94f82f4692f7024b
