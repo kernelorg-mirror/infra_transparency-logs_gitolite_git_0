@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 02 Oct 2013 17:29:43 -0000
-Message-Id: <160432490636.22617.10107333374986116385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 02 Oct 2013 17:31:21 -0000
+Message-Id: <160432490646.22617.9578093522993203950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/wip
-    old: 3762df0b3686e754d85b52df6161565c111f2fb1
-    new: 0cbeef86382f64d882ea97d6f95cc73baf8d0dc8
+  - ref: refs/heads/staging-next
+    old: de40d1209898884ad5d15a7b5003d13f4f3263d5
+    new: 15f1df57cef9228f03cb063159c4c71149001325
