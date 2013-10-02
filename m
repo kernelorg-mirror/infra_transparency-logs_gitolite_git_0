@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/maint-scripts
-Date: Wed, 02 Oct 2013 17:52:46 -0000
-Message-Id: <160432490665.22617.13892186615537746676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 02 Oct 2013 17:57:03 -0000
+Message-Id: <160432490672.22617.14631185175607266089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/maint-scripts
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
+  - ref: refs/tags/v3.12-rc3
     old: 0000000000000000000000000000000000000000
-    new: 6fff4e66d56a51e939f4a4ab785655d9fd571163
+    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
