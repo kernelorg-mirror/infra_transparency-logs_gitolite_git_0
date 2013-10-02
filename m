@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 02 Oct 2013 16:20:23 -0000
-Message-Id: <160432490553.22617.15391196363383135900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 02 Oct 2013 16:20:28 -0000
+Message-Id: <160432490560.22617.10082182814878631806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
+  - ref: refs/heads/acpi-fixes
+    old: b27b14cebfdb687e6d281d2cf82858a30796dc2a
+    new: 6585925b62fa4dd2f4aecf634b0f8956577aa981
   - ref: refs/heads/master
-    old: c6ca5e28bc005f109b2772765c62b4d4ec35c954
-    new: 7578d57520f51093f590d68e16965e2714e69747
+    old: 15c03dd4859ab16f9212238f29dd315654aa94f6
+    new: 726dcbe5f5d88080b9106f3a55b95d358b2aa140
+  - ref: refs/heads/pm-cpufreq-fixes
+    old: 116decb7e48b46a8c171bd47f377fa527067f788
+    new: 1ccf7a1cdafadd02e33e8f3d74370685a0600ec6
+  - ref: refs/heads/pm-fixes
+    old: e8d05276f236ee6435e78411f62be9714e0b9377
+    new: 19ea1a4400e9b8a3858c358509e2514d4eef785f
