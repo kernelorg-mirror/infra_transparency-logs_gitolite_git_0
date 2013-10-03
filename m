@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 03 Oct 2013 03:42:06 -0000
-Message-Id: <160432491150.22617.11565920576421327014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 03 Oct 2013 03:47:14 -0000
+Message-Id: <160432491157.22617.14696027891259485997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: d458cdf712e0c671e8e819abb16ecd6e44f9daec
-    new: 7b4371ea48f03d3ac56df44f573e314f5b06939e
+    old: d5bd1b1411a68d687e742eee55219d26b16dd30d
+    new: c287f304df87b814399f9844794422ef72857673
