@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Thu, 03 Oct 2013 07:47:35 -0000
-Message-Id: <160432491299.22617.13439908045752411301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 03 Oct 2013 08:20:26 -0000
+Message-Id: <160432491306.22617.16630545602243283980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: gleb
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/merge
-    old: dbe78b40118636f2d5d276144239dd4bfd5f04f9
-    new: e9bdc3d6143d1c4b8d8ce5231fc958268331f983
+  - ref: refs/heads/master
+    old: 517bf8fc211d37d3aa005fb35f9ee7f1d35cb860
+    new: a2ac07fe292ea41296049dfdbfeed203e2467ee7
