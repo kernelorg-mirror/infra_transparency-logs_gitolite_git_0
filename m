@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 03 Oct 2013 17:37:56 -0000
-Message-Id: <160432491748.22617.6436345008948524911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 03 Oct 2013 17:51:37 -0000
+Message-Id: <160432491759.22617.4588216261260667936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/experimental
-    old: fa7c107f79861b3b6d9044068b973bff60acc2d1
-    new: 598fd416c5bc17a7e044b1ed4d952036044fcf7e
+  - ref: refs/heads/omap-for-v3.13/pinctrl-testing-v2
+    old: 0000000000000000000000000000000000000000
+    new: cdfe9807724e860d37a4d1d590a8b68b1c27f21a
