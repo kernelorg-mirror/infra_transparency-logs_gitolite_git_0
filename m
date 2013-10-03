@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
-Date: Thu, 03 Oct 2013 14:49:48 -0000
-Message-Id: <160432491579.22617.11102182787845832771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Thu, 03 Oct 2013 15:01:54 -0000
+Message-Id: <160432491587.22617.3515581791947041462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcousson
-repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/for_3.13/dts
-    old: aaf4286ef99b8b40d46c99e5771415b00c92a1df
-    new: 25a77a89392c5206d8645a991a8dd6d00d0a3a62
+  - ref: refs/tags/linux-3.0.98
+    old: 0000000000000000000000000000000000000000
+    new: bbd02783196d72b5c28dba57486803565d783471
+  - ref: refs/tags/linux-3.10.14
+    old: 0000000000000000000000000000000000000000
+    new: 331995191ee3f58e259c363f3f3ff97d8679a544
+  - ref: refs/tags/linux-3.11.3
+    old: 0000000000000000000000000000000000000000
+    new: 7251a3e6fdd24feac92a4f3b2630f0ead77a3a96
+  - ref: refs/tags/linux-3.4.64
+    old: 0000000000000000000000000000000000000000
+    new: 538afb5b53154865c515cebdfb0d0c4c665d6108
