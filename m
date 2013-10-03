@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 03 Oct 2013 13:22:50 -0000
-Message-Id: <160432491502.22617.4179877683156891263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/seabios
+Date: Thu, 03 Oct 2013 13:28:37 -0000
+Message-Id: <160432491512.22617.7364739893296309033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mst
+repo: pub/scm/virt/kvm/mst/seabios
 changes:
-  - ref: refs/heads/topic/davinci
-    old: bcf25567ecec6cb0a8078cbf68969baed047fdf4
-    new: a85e419edee73ec458354388e1ba9b8b58bdcbba
+  - ref: refs/heads/acpi
+    old: e5e60df669023b844bb804b674ceacc3ac8bbfab
+    new: 50957e6e2ccda8c91a006b22075f1aab7f5c6251
+  - ref: refs/heads/acpi-untested
+    old: e5e60df669023b844bb804b674ceacc3ac8bbfab
+    new: 50957e6e2ccda8c91a006b22075f1aab7f5c6251
