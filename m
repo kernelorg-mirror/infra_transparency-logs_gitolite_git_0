@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 03 Oct 2013 04:12:32 -0000
-Message-Id: <160432491189.22617.1414249232237488665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 03 Oct 2013 04:14:41 -0000
+Message-Id: <160432491199.22617.6896982743795439212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: b72fca4db3e314674dca590000a7767ea542d0f5
-    new: 7d463c7a67831bfe5735f41bd4efb3e44c1f0791
+  - ref: refs/heads/for-curr
+    old: 55c2e26204276b27f2b7a63123b701c950e45d89
+    new: 10469350e345599dfef3fa78a7c19fb230e674c1
