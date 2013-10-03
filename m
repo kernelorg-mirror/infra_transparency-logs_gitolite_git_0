@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 03 Oct 2013 02:48:05 -0000
-Message-Id: <160432491108.22617.1701255113138071931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 03 Oct 2013 02:49:22 -0000
+Message-Id: <160432491117.22617.11946847404336340283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: b184c7da4046e60d5946b47f16ca1e42a14530ef
-    new: 3627b65b0790d7f3bf27e10c6208aa5fb7758cae
+  - ref: refs/heads/for-bcrl
+    old: 0000000000000000000000000000000000000000
+    new: 9f2da3769a2292e7c8b26e4349206581ca60b68b
