@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Thu, 03 Oct 2013 16:03:04 -0000
-Message-Id: <160432491631.22617.7646710026057956267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
+Date: Thu, 03 Oct 2013 16:05:39 -0000
+Message-Id: <160432491638.22617.6006334230299966561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nftables
 changes:
-  - ref: refs/heads/writepages.v2
-    old: e1c073a737248e592e7281aa53c3a9084214636f
-    new: beba4ae4c2fda4e03a813aec640586087fa80a8b
+  - ref: refs/heads/master
+    old: 5cf9b995b1d43ad7022cb4d0e25df34e729bd4e5
+    new: 4dddba5ec643834c4179651abd91513fdbc78fcb
