@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 03 Oct 2013 13:43:16 -0000
-Message-Id: <160432491532.22617.3871237323994280736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+Date: Thu, 03 Oct 2013 13:46:04 -0000
+Message-Id: <160432491540.22617.2293544366533428969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: bcousson
+repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
 changes:
-  - ref: refs/heads/topic/stw481x
-    old: 3615a34ea1a6c1040744449b3da223569f3221b0
-    new: 18dca93eb7faa8d90fbc54bfb08560caebbf92cd
+  - ref: refs/heads/for_3.13/dts
+    old: 45646cda707f13fe4a462bf3148f5178f817ef58
+    new: aaf4286ef99b8b40d46c99e5771415b00c92a1df
