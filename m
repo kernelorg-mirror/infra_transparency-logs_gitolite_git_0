@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 03 Oct 2013 16:39:17 -0000
-Message-Id: <160432491705.22617.4209335261739167379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+Date: Thu, 03 Oct 2013 16:51:51 -0000
+Message-Id: <160432491715.22617.13426981072162455266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: bcousson
+repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
 changes:
-  - ref: refs/heads/master
-    old: e6e7fb1ffc875adf2dd36d4a135b8d7addda0aea
-    new: 6d15ee492809d38bd62237b6d0f6a81d4dd12d15
+  - ref: refs/heads/for_3.13/dts
+    old: 25a77a89392c5206d8645a991a8dd6d00d0a3a62
+    new: 06f3d8c4722a530259a75efc3891569e175430e8
