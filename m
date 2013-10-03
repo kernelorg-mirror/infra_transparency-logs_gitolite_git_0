@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 03 Oct 2013 16:31:16 -0000
-Message-Id: <160432491695.22617.5727337048827236110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 03 Oct 2013 16:39:17 -0000
+Message-Id: <160432491705.22617.4209335261739167379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 7557eab2583f8d965c83fb5409bea5bb6fbd0cf4
-    new: f1e39119b375e4f0b840b66f8cecdee505a21b8d
+  - ref: refs/heads/master
+    old: e6e7fb1ffc875adf2dd36d4a135b8d7addda0aea
+    new: 6d15ee492809d38bd62237b6d0f6a81d4dd12d15
