@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Thu, 03 Oct 2013 19:46:28 -0000
-Message-Id: <160432491815.22617.8223811827485095721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
+Date: Thu, 03 Oct 2013 19:49:39 -0000
+Message-Id: <160432491825.22617.563852741572152804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/random
 changes:
-  - ref: refs/heads/for-davem
-    old: ac29bb1aaf3eb69911d46ad8e39159d4bc4de11e
-    new: 7b4371ea48f03d3ac56df44f573e314f5b06939e
+  - ref: refs/heads/dev
+    old: 45ee64e1f474fa027efa966fbe8db8df700d18e5
+    new: ca56041df5a6dd57131e83cdc2c764e580ead3dd
