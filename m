@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
-Date: Fri, 04 Oct 2013 19:09:12 -0000
-Message-Id: <160432492747.22617.4143238283453522777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Fri, 04 Oct 2013 19:41:18 -0000
+Message-Id: <160432492754.22617.12006170791439448345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/tags/v3.10.14-rt8
-    old: 0000000000000000000000000000000000000000
-    new: 3486ff1dea0a0ee905d59248dcde9116aad2cd7a
+  - ref: refs/heads/next
+    old: 0ce6cda2c75d64175394341ef60e6e1d27dd9c10
+    new: c158c3bf59951bbb44bd7ccca9e6665dfd1617c5
