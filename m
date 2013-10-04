@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Fri, 04 Oct 2013 16:27:25 -0000
-Message-Id: <160432492611.22617.4390838248043524338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 04 Oct 2013 16:56:52 -0000
+Message-Id: <160432492621.22617.9809351883321460133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for_3.13/arm-mm-lpae_v2
+  - ref: refs/tags/pm+acpi-3.12-rc4
     old: 0000000000000000000000000000000000000000
-    new: d0254d032f6925593a5126acd2ff8b0902bde293
+    new: 05b62ec0b23c91831fd2104e61ba2913f704f572
