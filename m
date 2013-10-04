@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Fri, 04 Oct 2013 08:50:09 -0000
-Message-Id: <160432492397.22617.12281470725057703447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Fri, 04 Oct 2013 09:53:10 -0000
+Message-Id: <160432492408.22617.8119320452631532443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/for-next
-    old: 9b256c19ebdee35ac9daaf6d18993bb5e338ade5
-    new: 16f60ab14ce26db539862c5511b02e250ed28743
+  - ref: refs/heads/master
+    old: f4c1a26b2a3252a67b68c7ecee58d90e451670d6
+    new: dd64114721edca5808872190e7e2e927ee2e994c
