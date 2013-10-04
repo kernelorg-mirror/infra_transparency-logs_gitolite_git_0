@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Fri, 04 Oct 2013 09:53:10 -0000
-Message-Id: <160432492408.22617.8119320452631532443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Fri, 04 Oct 2013 10:20:26 -0000
+Message-Id: <160432492419.22617.13632665236542502840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: gleb
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/heads/master
-    old: f4c1a26b2a3252a67b68c7ecee58d90e451670d6
-    new: dd64114721edca5808872190e7e2e927ee2e994c
+  - ref: refs/heads/uq/master
+    old: 2560f19f426aceb4f2e809d860b93e7573cb1c4e
+    new: 7174e54cf14290233f4ae3e989ebc7b507636e77
