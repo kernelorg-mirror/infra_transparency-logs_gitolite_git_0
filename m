@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 03 Oct 2013 23:44:09 -0000
-Message-Id: <160432492260.22617.1804039521476503900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Fri, 04 Oct 2013 00:01:53 -0000
+Message-Id: <160432492270.22617.15280609126125945675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/thp/split_pmd_ptl/v5
-    old: 1b1c7a50439a13a7c697a4aa48f696974c3a33b7
-    new: 6e8cf81b4bd4fda29dd418039e5fcaab14e4159a
+  - ref: refs/heads/master
+    old: 83911ebb61053b3536a7be20793ec76405c23389
+    new: 6bd7a0e8caa98eea328a8491ce099f9314c2af44
