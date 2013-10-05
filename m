@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Sat, 05 Oct 2013 04:36:48 -0000
-Message-Id: <160432492870.22617.5514856584684060842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Sat, 05 Oct 2013 05:55:15 -0000
+Message-Id: <160432492879.22617.8018936019289863433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/for-x86-irq-3.13
-    old: 19a428be4552dbc4ba680eed9517687907673855
-    new: 0c7c6ee17e0fa741ab048a7142466735995a0946
+  - ref: refs/heads/master
+    old: db60df88ec39715fc3fb2a846cf35837e074c11d
+    new: 9e20ae339721d614a1b0768c48bd73b456ff7905
