@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Sat, 05 Oct 2013 01:49:14 -0000
-Message-Id: <160432492841.22617.10623810606845259280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 05 Oct 2013 02:40:54 -0000
+Message-Id: <160432492850.22617.12224709003443255572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 26b26fca811da908e967825ce483b57b57881d8e
-    new: 3bb0a7b0fda9945973f799ab253c70d3cb0e5c8b
+  - ref: refs/tags/pci-v3.12-fixes-1
+    old: 0000000000000000000000000000000000000000
+    new: 3b53202c87d183fa2fe8a4ade4ce67bf4c33e418
