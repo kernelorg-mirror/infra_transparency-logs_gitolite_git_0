@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 04 Oct 2013 22:46:00 -0000
-Message-Id: <160432492814.22617.5814924747823912273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 05 Oct 2013 00:35:45 -0000
+Message-Id: <160432492822.22617.12694649539044530195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-linus
-    old: 4a10c2ac2f368583138b774ca41fac4207911983
-    new: 67d470e0e1711ca4a4c3a0e5524e0d580654053e
+  - ref: refs/heads/master
+    old: 15c03dd4859ab16f9212238f29dd315654aa94f6
+    new: 7dee8dff47734ee52da2cd8b8ea9736e42c5062f
