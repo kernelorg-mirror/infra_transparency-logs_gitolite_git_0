@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Mon, 07 Oct 2013 11:58:45 -0000
-Message-Id: <160432494225.22617.14880497936368456364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 07 Oct 2013 12:05:05 -0000
+Message-Id: <160432494234.22617.13064475774116419987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/thp/split_pmd_ptl/v5
-    old: 6e8cf81b4bd4fda29dd418039e5fcaab14e4159a
-    new: 905423ee03e7f7a8f13033b1c6fffa63323eeed2
+  - ref: refs/heads/rfc/perf
+    old: c31eeaced22ce8bd61268a3c595d542bb38c0a4f
+    new: b7af41a1bc255c0098c37a4bcf5c7e5e168ce875
