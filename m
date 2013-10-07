@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Mon, 07 Oct 2013 22:05:07 -0000
-Message-Id: <160432495133.22617.5368010604717336007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 07 Oct 2013 22:05:12 -0000
+Message-Id: <160432495140.22617.14983297887512379294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/for-next
-    old: dfa6f4c2f42864b9abd039e021018b977a22992a
-    new: 70a0a5a8d8ccd7af82eb7b3f49fdc4856659b488
+  - ref: refs/heads/master
+    old: 84fca9f38c5d646e95cdeef70e41cf15db549b95
+    new: fd848319e751739a93aa9fc8182e57e87c5a0df1
