@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 07 Oct 2013 10:42:16 -0000
-Message-Id: <160432494057.22617.3426641913797977514@gitolite.kernel.org>
+Date: Mon, 07 Oct 2013 10:46:45 -0000
+Message-Id: <160432494066.22617.6431199792657435022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
   - ref: refs/heads/topic/dapm
-    old: da83fea6122ea637be5f960b95bb599561617319
-    new: d1844aed2b275538c35cc2e54ef7701913f74728
+    old: d1844aed2b275538c35cc2e54ef7701913f74728
+    new: 249ce1387b7739dbea2ac1a697e4bf1e37ec06b7
