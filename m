@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Mon, 07 Oct 2013 20:29:46 -0000
-Message-Id: <160432495060.22617.5789941174958940884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 07 Oct 2013 20:31:01 -0000
+Message-Id: <160432495069.22617.12951313971277422312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/for-usb-linus-queue
-    old: dba5f6b7f0ac5a63b23de310e638a4acf5242bc7
-    new: 9182db47f6c567f50f5298be8372ff01a60cc585
+  - ref: refs/heads/master
+    old: 517bf8fc211d37d3aa005fb35f9ee7f1d35cb860
+    new: fd848319e751739a93aa9fc8182e57e87c5a0df1
