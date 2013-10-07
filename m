@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 07 Oct 2013 19:17:31 -0000
-Message-Id: <160432494746.22617.7371059223881463495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-tegra
+Date: Mon, 07 Oct 2013 19:20:08 -0000
+Message-Id: <160432494754.22617.12595667576063480435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: swarren
+repo: pub/scm/linux/kernel/git/swarren/linux-tegra
 changes:
-  - ref: refs/heads/perf/core
-    old: 45d62ce8f2b94713281343c96560647f78f23b52
-    new: 06de62645d86f1c362408b0bcf746ddcebfd37a5
+  - ref: refs/heads/for-3.13/cleanup
+    old: 5875df17a8b645f2038cc7ce5b8344b1fc923277
+    new: b6bda4e0d23815cb711c16085e03cb23c6d49f21
