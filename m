@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Mon, 07 Oct 2013 17:53:02 -0000
-Message-Id: <160432494610.22617.13920837624927784026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Mon, 07 Oct 2013 18:01:29 -0000
+Message-Id: <160432494616.22617.14707222482615681247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/heads/for-john
-    old: aa5f66d5a1df1c2b04bccdcb19711675c765d7c4
-    new: 22c4ceed0184318ec5a6182c6d75d398452c2e39
+  - ref: refs/tags/v3.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: e271e342a6202340459998d713188d1ad6d32cb6
