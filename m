@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 07 Oct 2013 15:46:25 -0000
-Message-Id: <160432494500.22617.10773406111947821821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 07 Oct 2013 16:27:51 -0000
+Message-Id: <160432494506.22617.8427396808455955014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-linus
-    old: 0ccdd9e7476680c16113131264ad6597bd10299d
-    new: f50f9aabf32db7414551ffdfdccc71be5f3d6e7d
+  - ref: refs/heads/master
+    old: c292c981a56f8f7d25d411eb64f86c2181ebd639
+    new: ce3b7eab71347e82bc29a4cca6bf424af4ecfe08
