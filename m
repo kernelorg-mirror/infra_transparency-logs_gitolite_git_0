@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Mon, 07 Oct 2013 18:06:54 -0000
-Message-Id: <160432494635.22617.6973421965006676296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Mon, 07 Oct 2013 18:07:37 -0000
+Message-Id: <160432494642.22617.7427008566929347321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/kvmtool/arm
-    old: f9791598018b2f2d5759cd1ca02d47f36b6311df
-    new: b25dee64d546c8f5cbc1a5a912b50679df9635f7
   - ref: refs/heads/master
-    old: 272b98c6455f00884f0350f775c5342358ebb73f
+    old: 15c03dd4859ab16f9212238f29dd315654aa94f6
     new: d0e639c9e06d44e713170031fe05fb60ebe680af
+  - ref: refs/heads/misc-patches
+    old: 05644e4399abd3af25199ad7362883a770c990b8
+    new: 7c228aa7779064cec24640edb88a2a14eef06d95
