@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 08 Oct 2013 12:50:11 -0000
-Message-Id: <160432495787.22617.2877853074538750447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Tue, 08 Oct 2013 12:59:18 -0000
+Message-Id: <160432495797.22617.526136616234714489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/perf/urgent
-    old: b314e5cfd11fd78545ce6c2be42646254390c1aa
-    new: 1651d120baddf68846188bcdf0ef5350068436cf
+  - ref: refs/heads/master
+    old: 0e46b1ce6840518f997639c50e9eb7aa45b9e924
+    new: 8bd49d809d8c2885fb1d1ddcbe69ed4915e2bef2
