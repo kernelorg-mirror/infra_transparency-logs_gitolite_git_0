@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Tue, 08 Oct 2013 18:27:31 -0000
-Message-Id: <160432496105.22617.14514450428982368180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 08 Oct 2013 18:37:14 -0000
+Message-Id: <160432496115.22617.3649541036075030694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: hpa
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/midway
-    old: 0000000000000000000000000000000000000000
-    new: 608cfbd8e9626ccc97bfcd47dd4b1f84a44b5ae8
+  - ref: refs/heads/x86/cleanups
+    old: 062fe8fe511e7f771ef1dc824eaf996ba50a694b
+    new: 49449c30c4d1514486364d1e0dbea6938914b86f
