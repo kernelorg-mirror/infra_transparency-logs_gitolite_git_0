@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 08 Oct 2013 13:22:01 -0000
-Message-Id: <160432495812.22617.14229568983009065809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/3.10-rt-patches
+Date: Tue, 08 Oct 2013 14:01:58 -0000
+Message-Id: <160432495819.22617.2691888300276092203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/3.10-rt-patches
 changes:
-  - ref: refs/heads/perf/core
-    old: 298c7a844e4558b2db4e40d2fe78aaa78c2a4915
-    new: 24f296407ed50c2e769063e38f587f9a06111cd5
+  - ref: refs/heads/master
+    old: f4fa4e227c2f39376d85824f2b6acb4ed36dea0b
+    new: 5dec24f3287376952e29b6657e1ef4bce4847dc2
