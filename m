@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Tue, 08 Oct 2013 17:54:05 -0000
-Message-Id: <160432496047.22617.9303136521306920507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 08 Oct 2013 17:57:56 -0000
+Message-Id: <160432496057.22617.8643288444943755188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/ful-usb2-lpm-fixes-4
-    old: 0000000000000000000000000000000000000000
-    new: a8fbd5f4bbb64439fb898cac30e5c1a0994895a3
+  - ref: refs/heads/for-linus
+    old: 39edac70e9aedf451fccaa851b273ace9fcca0bd
+    new: c6cc3d58b4042f5cadae653ff8d3df26af1a0169
+  - ref: refs/heads/master
+    old: 2929f7ad3f5459b26cb1c3568fb8ef2feebe73a7
+    new: d50871cb1f42b3956b1bf4f885d2596e2da346dc
