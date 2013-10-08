@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 08 Oct 2013 11:40:57 -0000
-Message-Id: <160432495729.22617.15851208071717368168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 08 Oct 2013 12:04:03 -0000
+Message-Id: <160432495736.22617.5795914699402479927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/flic_pfault
-    old: 0000000000000000000000000000000000000000
-    new: accc8c646473a6f5012c57ed338eb59767445c77
+  - ref: refs/heads/perf-urgent-for-linus
+    old: 14951f22f1cc8375ead345d2ca08455e91f2152b
+    new: 1651d120baddf68846188bcdf0ef5350068436cf
