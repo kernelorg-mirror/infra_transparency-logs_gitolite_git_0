@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 08 Oct 2013 07:05:43 -0000
-Message-Id: <160432495546.22617.16163016769907153337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 08 Oct 2013 08:22:23 -0000
+Message-Id: <160432495552.22617.12824795537445581724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/tags/integrator-for-v3.13-1
+  - ref: refs/heads/master
+    old: b7d1b6f904a5b0bdd9a5ad19149f3f47c845bd86
+    new: 2f6ed29d04091ec582a4bc3bcddab270f1fa0d81
+  - ref: refs/tags/034
     old: 0000000000000000000000000000000000000000
-    new: c53cdb7a681c23e06e9f692a88e8c95963ee4231
+    new: d444f6d3b707bb1917fff2258a47ba0498c7d374
