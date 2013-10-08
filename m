@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Tue, 08 Oct 2013 21:19:51 -0000
-Message-Id: <160432496471.22617.9539954004226077037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 08 Oct 2013 21:57:23 -0000
+Message-Id: <160432496480.22617.9516041255678163516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for_3.13/keystone/soc-test
+  - ref: refs/heads/omap-for-v3.13/soc
     old: 0000000000000000000000000000000000000000
-    new: 0730d6615fc992011f9641a3ffa5a8303ad609c4
+    new: aa2f4b16f8305f0bddb5731a222b0ce39e6844aa
