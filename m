@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 08 Oct 2013 18:02:35 -0000
-Message-Id: <160432496085.22617.2410889894814957707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
+Date: Tue, 08 Oct 2013 18:04:23 -0000
+Message-Id: <160432496095.22617.17201142387101897940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/hda-emu
 changes:
-  - ref: refs/tags/fixes-against-v3.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 860cd8162ad4a3e310c8f9f904de330feb42dda9
+  - ref: refs/heads/master
+    old: 0b77375cbfac54f0d58b8c6665812883984df48a
+    new: 12caed657575526ec03023b5c91d0ea847c7d51c
