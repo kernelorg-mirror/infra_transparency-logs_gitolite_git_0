@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Tue, 08 Oct 2013 17:58:25 -0000
-Message-Id: <160432496076.22617.13542537630811522341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 08 Oct 2013 18:02:35 -0000
+Message-Id: <160432496085.22617.2410889894814957707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 4d56f13f37e7bade7bcddbe4ddf2016758613be3
-    new: 99bd010cf6d840f3839f52a3da16d913a53f819d
+  - ref: refs/tags/fixes-against-v3.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 860cd8162ad4a3e310c8f9f904de330feb42dda9
