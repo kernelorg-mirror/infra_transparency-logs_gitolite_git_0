@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 09 Oct 2013 13:36:37 -0000
-Message-Id: <160432497075.22617.6718270976231658448@gitolite.kernel.org>
+Date: Wed, 09 Oct 2013 13:36:46 -0000
+Message-Id: <160432497086.22617.6227320049157430254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/devel
-    old: fdc07cc13ae6a59415617c42d8fd33974f65fcd8
-    new: d1c30115d06e255a7ba69c7b63129a92c2f34de6
-  - ref: refs/heads/for-next
-    old: 6d664cbdd142858c868e59f51e5e28fcbc99ad04
-    new: d1c30115d06e255a7ba69c7b63129a92c2f34de6
-  - ref: refs/heads/master
-    old: ed24fee24a6be9568b1ee30209bafe4dad66be0e
-    new: 8b5ede69d24db939f52b47effff2f6fe1e83e08b
+  - ref: refs/tags/v3.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: e271e342a6202340459998d713188d1ad6d32cb6
+  - ref: refs/tags/v3.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
+  - ref: refs/tags/v3.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
