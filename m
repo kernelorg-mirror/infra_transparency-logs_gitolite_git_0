@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Wed, 09 Oct 2013 16:43:27 -0000
-Message-Id: <160432497271.22617.15367558666867027791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Wed, 09 Oct 2013 16:46:35 -0000
+Message-Id: <160432497280.22617.5551860426266221726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/master
-    old: 22c4ceed0184318ec5a6182c6d75d398452c2e39
-    new: f38dd58ccca0d612e62509f75e99952dcf316cb2
+  - ref: refs/heads/for-usb-linus-queue
+    old: 9182db47f6c567f50f5298be8372ff01a60cc585
+    new: 0bde621adf7fdc386bc8544ebb0fa90fa00cb285
