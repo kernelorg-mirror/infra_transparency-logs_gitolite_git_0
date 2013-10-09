@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Wed, 09 Oct 2013 15:04:39 -0000
-Message-Id: <160432497180.22617.12314503493463491207@gitolite.kernel.org>
+Date: Wed, 09 Oct 2013 15:05:38 -0000
+Message-Id: <160432497188.22617.14652791799346070156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: bp
 repo: pub/scm/linux/kernel/git/bp/bp
 changes:
   - ref: refs/heads/efi-experimental
-    old: 880fcee20209a122eda846e7f109776ed1c56de5
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 87fa9380f0d0eb148c16743ac6031b5c6c8231b0
