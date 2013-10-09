@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-rt
-Date: Wed, 09 Oct 2013 18:25:15 -0000
-Message-Id: <160432497509.22617.4857911892734966479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 09 Oct 2013 18:38:49 -0000
+Message-Id: <160432497516.22617.13321377535904276016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-rt
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/x86/irq-soft-disable-v4
+  - ref: refs/heads/tmp.perf/libperf-gtk
     old: 0000000000000000000000000000000000000000
-    new: 90d9938583918d30be5f4ae1f8b6a34d417636ff
+    new: 85c6171babc5340455d967a8684081b250cd9369
