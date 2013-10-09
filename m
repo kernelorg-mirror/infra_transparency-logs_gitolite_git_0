@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Wed, 09 Oct 2013 23:34:46 -0000
-Message-Id: <160432497801.22617.1397744879531479127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
+Date: Wed, 09 Oct 2013 23:48:56 -0000
+Message-Id: <160432497808.22617.10074415044409761143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/maint-scripts
 changes:
-  - ref: refs/tags/for-usb-linus-2013-10-09
-    old: 0000000000000000000000000000000000000000
-    new: b9025ce0d6c7a8585d5c22e4e7262adc53748b3b
+  - ref: refs/heads/master
+    old: 6fff4e66d56a51e939f4a4ab785655d9fd571163
+    new: c8a2e85dc59641b02dd030ec56707d81e71bbf8c
