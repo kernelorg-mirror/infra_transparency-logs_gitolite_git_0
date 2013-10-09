@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 09 Oct 2013 06:21:59 -0000
-Message-Id: <160432496650.22617.1792923703848587549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 09 Oct 2013 06:22:30 -0000
+Message-Id: <160432496660.22617.17407801038263502086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/testing
-    old: 2c39aa6c45de0a74798c59591244b4baf71e5938
-    new: 93e9abdcb9ad111e466edd90d7f4d632685d4e30
+  - ref: refs/tags/renesas-boards2-for-v3.13
+    old: 0000000000000000000000000000000000000000
+    new: 2e6e7ce18e9319c592b17e801331726ffbf7149f
