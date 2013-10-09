@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 09 Oct 2013 06:44:46 -0000
-Message-Id: <160432496732.22617.18114018212969990370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 09 Oct 2013 06:50:59 -0000
+Message-Id: <160432496739.22617.8841047566538257537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/renesas-clock-for-v3.13
-    old: 0000000000000000000000000000000000000000
-    new: 003daf966f79228a09e22ffc63dfb92de1ff5a86
+  - ref: refs/heads/master
+    old: 97d3ab9b2207d72eb0f72347969c284562c374bd
+    new: 7531a5f224709cba7c3dbf3d2c4276ea867025de
