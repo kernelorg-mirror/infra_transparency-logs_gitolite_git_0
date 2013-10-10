@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-fixes
-Date: Thu, 10 Oct 2013 13:21:15 -0000
-Message-Id: <160432498153.22617.6534942423188450068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Thu, 10 Oct 2013 13:42:53 -0000
+Message-Id: <160432498164.22617.11627310400703204607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/mfd-fixes
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/heads/master
-    old: 5649d8f9e335f2b093751fcc2bdd5953f79f66ef
-    new: d0e639c9e06d44e713170031fe05fb60ebe680af
+  - ref: refs/heads/swiotlb-xen-8
+    old: 0000000000000000000000000000000000000000
+    new: bb5b2446baa7d0df42e98a75798f2b533966f4ad
