@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 10 Oct 2013 21:45:59 -0000
-Message-Id: <160432498730.22617.3934261924035472970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 10 Oct 2013 22:07:10 -0000
+Message-Id: <160432498741.22617.13740744507427708992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 15c03dd4859ab16f9212238f29dd315654aa94f6
-    new: 2737de460e33df89461a59b247d3bfd477101785
+  - ref: refs/heads/acme_test
+    old: 7424d039c9d28db95f16d87d6ccdf2855c74c2bb
+    new: e9dda2b33d648c163d57fa1539be6256466909bd
