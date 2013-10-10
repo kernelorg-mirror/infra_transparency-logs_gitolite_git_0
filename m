@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Wed, 09 Oct 2013 23:48:56 -0000
-Message-Id: <160432497808.22617.10074415044409761143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 10 Oct 2013 00:06:26 -0000
+Message-Id: <160432497816.22617.15335343845546583379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: 6fff4e66d56a51e939f4a4ab785655d9fd571163
-    new: c8a2e85dc59641b02dd030ec56707d81e71bbf8c
+  - ref: refs/tags/v3.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
