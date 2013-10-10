@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 10 Oct 2013 22:21:52 -0000
-Message-Id: <160432498778.22617.2192863016981333471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 10 Oct 2013 22:33:22 -0000
+Message-Id: <160432498785.22617.14671080685427250210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/x86/hyperv
-    old: 9e7827b5ea4ca93b4d864bc07c0fafb838d496b1
-    new: 90ab9d5510932e146a9443bf5a591f95d5b5ada8
+  - ref: refs/tags/pinctrl-single-for-linus-for-v3.13-signed
+    old: 0000000000000000000000000000000000000000
+    new: a0fb2274e2d0df712bd30f408952af3c8d494210
