@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 10 Oct 2013 22:55:03 -0000
-Message-Id: <160432498870.22617.11720205006503050826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 10 Oct 2013 22:55:42 -0000
+Message-Id: <160432498877.22617.18038808711747863458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/omap-for-v3.13/quirk
-    old: 68a531a1dec12708817552dad4eefc5968dd333f
-    new: 30a69ef785e87c791aab0b4dae76709a7baa3e85
+  - ref: refs/heads/master
+    old: 6d19d7e47bf203862f001ca191041cf67c7bdcf8
+    new: a73bad713d3991aaba0fcdd6ed1a649c6964a53b
