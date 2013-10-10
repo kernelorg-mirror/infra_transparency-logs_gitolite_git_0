@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Thu, 10 Oct 2013 05:36:51 -0000
-Message-Id: <160432497898.22617.167721084696226092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 10 Oct 2013 05:37:40 -0000
+Message-Id: <160432497905.22617.1755687399490814562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 8f67ab5340bdba008503019d6941c06e5de534af
-    new: 16535abe3a6823b0abd01c0dbc8f64aa43c58d16
+  - ref: refs/heads/sh_eth
+    old: 0000000000000000000000000000000000000000
+    new: 5e9d734e86f8ff2707b7d3ae559b049144571b85
