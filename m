@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 10 Oct 2013 16:37:28 -0000
-Message-Id: <160432498319.22617.5530510613390262497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Thu, 10 Oct 2013 16:39:24 -0000
+Message-Id: <160432498329.22617.15908549677392448713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/heads/queue
-    old: 8a3c1a33476f6bfebd07954e2277dbc88003bd37
-    new: 7854cbca815562a49d50bbc6f31599312853d1f4
+  - ref: refs/heads/swiotlb-xen-8
+    old: bb5b2446baa7d0df42e98a75798f2b533966f4ad
+    new: 12ccf523cdbcf98740410b80b6cc072daadfe894
