@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 11 Oct 2013 13:54:41 -0000
-Message-Id: <160432499745.22617.7648154407326362880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 11 Oct 2013 14:04:18 -0000
+Message-Id: <160432499754.22617.8451231692930865719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/fixes
-    old: b377216bd2d313b393ddd4b04c71f700842d104b
-    new: 82f67181e72b4e8d801f32ad80f059d127899a5f
+  - ref: refs/tags/sound-3.12
+    old: 34233067451932a20b992d54673dd52c1dbe2eb6
+    new: fb475b391a066d4faf6e3fd7cb508ee3f9b997cb
