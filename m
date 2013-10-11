@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 11 Oct 2013 16:21:04 -0000
-Message-Id: <160432499917.22617.10623108265263420114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+Date: Fri, 11 Oct 2013 16:35:51 -0000
+Message-Id: <160432499928.22617.7339335155518333806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: bcousson
+repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
 changes:
-  - ref: refs/heads/master
-    old: 3932eb335a7da8d43090378ea11ba84c3ec0b94a
-    new: 14b49b9a49f0d80ef9a3ce7991b373f93016f5e4
+  - ref: refs/tags/for_3.13/dts_signed
+    old: 0000000000000000000000000000000000000000
+    new: 281fe82a2551b294ba46a788c0d3d750f4756a7b
