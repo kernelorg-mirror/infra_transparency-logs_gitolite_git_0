@@ -1,61 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Fri, 11 Oct 2013 00:11:14 -0000
-Message-Id: <160432499048.22617.4951543147552670664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 11 Oct 2013 00:24:10 -0000
+Message-Id: <160432499055.22617.16372294622370826857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/ext4_for_linus_stable
-    old: 694f481fb8ac1aba256ca6ea808eec3015b716db
-    new: 1e85fe2c1f8b73eab3aaa261de39ba310fbc2d83
-  - ref: refs/tags/v3.0.92
-    old: 0000000000000000000000000000000000000000
-    new: cd1d86cf444775609ca4508ef93031c7b9a29946
-  - ref: refs/tags/v3.0.93
-    old: 0000000000000000000000000000000000000000
-    new: 767abf66b4fc05187b0b14367beffd8c73177168
-  - ref: refs/tags/v3.0.94
-    old: 0000000000000000000000000000000000000000
-    new: 0584d71b4ffbc224b75aba22546efe1b5e14941a
-  - ref: refs/tags/v3.10.10
-    old: 0000000000000000000000000000000000000000
-    new: 5fbc09ec3d8462b8fc84bd35346b9b14f2257da7
-  - ref: refs/tags/v3.10.8
-    old: 0000000000000000000000000000000000000000
-    new: e941452024583f039b674a8604598372f826909b
-  - ref: refs/tags/v3.10.9
-    old: 0000000000000000000000000000000000000000
-    new: 14c49c4722532cb62bfb54842322bce977877689
-  - ref: refs/tags/v3.11
-    old: 0000000000000000000000000000000000000000
-    new: bedaca4e311e2c2abe0a215ee2b25c133e435211
-  - ref: refs/tags/v3.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
-  - ref: refs/tags/v3.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 99c0aead9dbef77b6a09f11d34b6867f3b352efe
-  - ref: refs/tags/v3.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c59c557446a6ddb3260df207048d7b0a876d981c
-  - ref: refs/tags/v3.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: e271e342a6202340459998d713188d1ad6d32cb6
-  - ref: refs/tags/v3.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
-  - ref: refs/tags/v3.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
-  - ref: refs/tags/v3.4.59
-    old: 0000000000000000000000000000000000000000
-    new: edb53115014778b11739154033d04e99dc30ab6c
-  - ref: refs/tags/v3.4.60
-    old: 0000000000000000000000000000000000000000
-    new: f8cd18958aff646d666af815dae1b9d91a81a742
+  - ref: refs/heads/bleeding-edge
+    old: 2bd75e604860bc73f4f83a88389a7ca5ba5a29bb
+    new: 35363f2897c021669fd3c75b7ed15e27983ca098
