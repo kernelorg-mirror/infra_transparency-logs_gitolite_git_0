@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 11 Oct 2013 17:21:26 -0000
-Message-Id: <160432499983.22617.3895201765077781466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
+Date: Fri, 11 Oct 2013 17:42:17 -0000
+Message-Id: <160432499994.22617.4729286926970079307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/rt-v3.10-devel
 changes:
   - ref: refs/heads/master
-    old: cf89d7f17c6d4cf69f3bbf8eb81fb3464597d938
-    new: 693c017637468acbda5bf427803846f8a87771c0
+    old: 5b541af58747852e830e6d4185883a4ad838c90a
+    new: 1d363272a8f826e9424718242edc32d15ca3ae98
