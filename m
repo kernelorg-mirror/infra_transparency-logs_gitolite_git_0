@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 11 Oct 2013 18:03:04 -0000
-Message-Id: <160432500036.22617.8029460640430064139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-regdb
+Date: Fri, 11 Oct 2013 18:12:24 -0000
+Message-Id: <160432500046.22617.16967501922276783916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-regdb
 changes:
   - ref: refs/heads/master
-    old: 5d68d4abbf4387f3d2d117138082354f928ff320
-    new: 3a1ce319db29c85078aebb7b8671c4923496121b
+    old: bb99560ff69c44c30e47416501639e37014689c3
+    new: a14052b85e5d70e37a31962a9c56c0cdbb9acafc
