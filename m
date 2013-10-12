@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sat, 12 Oct 2013 18:41:39 -0000
-Message-Id: <160432501167.22617.14193165652889694167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Sat, 12 Oct 2013 18:53:47 -0000
+Message-Id: <160432501175.22617.12129189585525982499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/tags/ext4_for_linus_stable
-    old: 0000000000000000000000000000000000000000
-    new: 972ad39689adddc5cae3d2417dfeb4e81f6d6243
+  - ref: refs/heads/timers/posix-timers-rfc
+    old: 51cebf7d98d875ba2c28d23734271ea8c49e44f1
+    new: 7081e69e7b48713ad033aff2697de59f8d10c6ce
