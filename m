@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Sat, 12 Oct 2013 06:59:58 -0000
-Message-Id: <160432500981.22617.2908769313013936946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 12 Oct 2013 10:10:00 -0000
+Message-Id: <160432500991.22617.17085154185448510010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/arc-fixes-for-3.12-part3
-    old: 0000000000000000000000000000000000000000
-    new: 3f5cb265f0eb3e23b2623d2ad8265bf8a4279c63
+  - ref: refs/heads/togreg
+    old: 2b6d598bc9043f51d2092d10392a6e3c161cdff7
+    new: a95194569f697a6cc10d00f9b9b3d21b0b820520
