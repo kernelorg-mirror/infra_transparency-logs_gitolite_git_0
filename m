@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Sun, 13 Oct 2013 04:11:13 -0000
-Message-Id: <160432501235.22617.17125079274859025648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sun, 13 Oct 2013 07:37:01 -0000
+Message-Id: <160432501245.22617.12306927698397017807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: gleb
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/debian
-    old: 0000000000000000000000000000000000000000
-    new: 7dc67c0ad5daa7cbdf6d79a73bb34e04d55f7406
-  - ref: refs/heads/debian-squeeze
-    old: 0000000000000000000000000000000000000000
-    new: 656a752f9c16dbba98392f859dbb2401d9035e91
+  - ref: refs/heads/master
+    old: 40fde70d0df993d1a652d6cc69f8b4e967656170
+    new: 9d05746e7b16d8565dddbe3200faa1e669d23bbf
