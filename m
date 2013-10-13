@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sun, 13 Oct 2013 20:29:00 -0000
-Message-Id: <160432501494.22617.18200046379833036892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Sun, 13 Oct 2013 20:35:18 -0000
+Message-Id: <160432501506.22617.3243773917959396834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/reinit_completion
-    old: dcff7f57e7bc23caaa12e2a5d2e426f32fbd7279
-    new: 204e5ede102f7990d10775d76cc19bcff1eb9f2f
+  - ref: refs/heads/master
+    old: ac4326de74061c85148942f965c513c0a0e17f1b
+    new: ddc8d13a8ebf7aee7e5f3d9d467a3e3b1fcc3fb6
