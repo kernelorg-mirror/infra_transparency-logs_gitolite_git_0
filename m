@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 14 Oct 2013 01:46:23 -0000
-Message-Id: <160432501795.22617.18382261775690545667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Mon, 14 Oct 2013 02:48:43 -0000
+Message-Id: <160432501805.22617.13650773700605054366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/tags/v3.11.5
-    old: 0000000000000000000000000000000000000000
-    new: a97253377411fec75bc535aef275f1d5bb5c39e5
+  - ref: refs/heads/maint
+    old: 128c943ef2a0a82b8a4a8a9ca66f459e107bc877
+    new: 76d84ffceb24fa4f9323b18d350e31357f3b981c
+  - ref: refs/heads/pu
+    old: e2edc353413f4e848898956c6c5703dd1bb40151
+    new: 9f1a6bf611ad1b1abb7d7bb854b9d2210e6f36cf
