@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 14 Oct 2013 11:14:03 -0000
-Message-Id: <160432502053.22617.27086298667907015@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Mon, 14 Oct 2013 11:23:36 -0000
+Message-Id: <160432502062.22617.7556254839759555065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/reinit_completion
-    old: 204e5ede102f7990d10775d76cc19bcff1eb9f2f
-    new: b7e05ed5612cd2ff73e035adb336675791c4c977
+  - ref: refs/heads/dynamic_ptl/v1
+    old: 0bea7eb89b351becdb9539369a1273c27346f41f
+    new: 3e575550b209c7a777ea68a697b6490ff2cb2ecd
