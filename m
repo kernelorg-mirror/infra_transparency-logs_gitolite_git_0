@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 14 Oct 2013 17:09:22 -0000
-Message-Id: <160432502651.22617.925484270660155950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Mon, 14 Oct 2013 17:11:02 -0000
+Message-Id: <160432502659.22617.18420690572303413684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 785a162d147a547bc7a577c1c28f6fb9dbeb4f16
-    new: d723a92dd465d549bf79dd481c09d59f0be02936
+  - ref: refs/heads/for-next
+    old: 54313907077ff4cf9a6d82d313afe8ac6cbdaff1
+    new: 59b5b28d1a5dc15f2dd204923a959e7f26d47a56
