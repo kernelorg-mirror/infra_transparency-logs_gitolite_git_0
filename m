@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 14 Oct 2013 02:48:43 -0000
-Message-Id: <160432501805.22617.13650773700605054366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 14 Oct 2013 07:11:12 -0000
+Message-Id: <160432501815.22617.12308673144519626651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/maint
-    old: 128c943ef2a0a82b8a4a8a9ca66f459e107bc877
-    new: 76d84ffceb24fa4f9323b18d350e31357f3b981c
-  - ref: refs/heads/pu
-    old: e2edc353413f4e848898956c6c5703dd1bb40151
-    new: 9f1a6bf611ad1b1abb7d7bb854b9d2210e6f36cf
+  - ref: refs/heads/i2c/for-current
+    old: 2737de460e33df89461a59b247d3bfd477101785
+    new: 61e6cfa80de5760bbe406f4e815b7739205754d2
+  - ref: refs/heads/master
+    old: 15c03dd4859ab16f9212238f29dd315654aa94f6
+    new: 61e6cfa80de5760bbe406f4e815b7739205754d2
