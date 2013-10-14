@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 14 Oct 2013 17:12:35 -0000
-Message-Id: <160432502667.22617.7166593947572739826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Mon, 14 Oct 2013 17:13:03 -0000
+Message-Id: <160432502675.22617.13122843892536293086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/master
-    old: 53bd60f054a93b021e1cb0c6fa7eb7cbb605f8c7
-    new: e6590fb96f37a69bc79cbee5aa6f311102c996e2
+  - ref: refs/tags/rdma-for-linus
+    old: 8928aa82d85fcdd89307d2698b1f83c0a1141648
+    new: 2352b7ed7df52468ce562ecbcd573a8c519414a4
