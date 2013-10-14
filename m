@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Mon, 14 Oct 2013 17:57:22 -0000
-Message-Id: <160432502772.22617.1045856392038423665@gitolite.kernel.org>
+Date: Mon, 14 Oct 2013 17:57:25 -0000
+Message-Id: <160432502779.22617.11556808579020846468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,6 @@ service: git-receive-pack
 user: linville
 repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/tags/master-2013-10-14
-    old: 0000000000000000000000000000000000000000
-    new: 18c451093162df697eaa4a1a9c496f482d32d9fd
-  - ref: refs/tags/v3.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
-  - ref: refs/tags/v3.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
+  - ref: refs/heads/master
+    old: 5dd7d54c22f27f02fc33fc9718f9c21d52df562a
+    new: 5e670fa6931a8746e9b4604f21424cde7248e204
