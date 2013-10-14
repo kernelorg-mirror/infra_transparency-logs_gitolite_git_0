@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 14 Oct 2013 21:08:04 -0000
-Message-Id: <160432503039.22617.14083478114499264471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Mon, 14 Oct 2013 21:09:53 -0000
+Message-Id: <160432503050.22617.8624762015241351191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: bf8376c087e9c77ca769fdd8423bd40cb962209b
-    new: f70c4f3b7f82de59dfe0354b49d049e254e6b1b7
+  - ref: refs/heads/topic/async
+    old: 7ccda983931f64e9c89a9b16e6d4adeb92817d96
+    new: 04c50ccf0dab02923ef888a4839bfbd00de03181
