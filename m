@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 14 Oct 2013 13:07:29 -0000
-Message-Id: <160432502108.22617.1326315086956554685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/mmsd
+Date: Mon, 14 Oct 2013 13:07:53 -0000
+Message-Id: <160432502119.22617.17239842691973171334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: holtmann
-repo: pub/scm/network/ofono/ofono
+repo: pub/scm/network/ofono/mmsd
 changes:
   - ref: refs/heads/master
-    old: 2158249069ad9f56614e874c36147ba68364913f
-    new: 2d925003a45eb9ef3aabe13dc70dd76a042efed3
+    old: 4b80086a6ae6a1aa593a97064bfe69e8333d93f9
+    new: 51ca79bdbf1379fe16981843c07743f44f52bf3c
