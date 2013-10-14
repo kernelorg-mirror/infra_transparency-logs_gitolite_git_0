@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Mon, 14 Oct 2013 17:13:03 -0000
-Message-Id: <160432502675.22617.13122843892536293086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 14 Oct 2013 17:19:54 -0000
+Message-Id: <160432502682.22617.13368838193893831656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/rdma-for-linus
-    old: 8928aa82d85fcdd89307d2698b1f83c0a1141648
-    new: 2352b7ed7df52468ce562ecbcd573a8c519414a4
+  - ref: refs/heads/usb-next
+    old: 781b2137e3c50e4465908b2c7ffd8f4c48c3461e
+    new: ca1ad0ffcaa6194a05a2612f8afb49179d998256
