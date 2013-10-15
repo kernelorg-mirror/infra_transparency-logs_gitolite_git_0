@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 14 Oct 2013 23:37:09 -0000
-Message-Id: <160432503374.22617.17813487929813859486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Tue, 15 Oct 2013 00:07:09 -0000
+Message-Id: <160432503384.22617.3774952256987897574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/for-upstream
-    old: 4f3e219d95a3c31b916dcd5e2631c4e440736f79
-    new: 4b836f393bd8ed111857a6ee1865e44627266ec6
+  - ref: refs/heads/for-usb-linus
+    old: 638298dc66ea36623dbc2757a24fc2c4ab41b016
+    new: 4db67b866a1a724c0aea63dc7cdc78f12264baed
+  - ref: refs/tags/for-usb-linus-2013-10-14
+    old: 0000000000000000000000000000000000000000
+    new: 0659ec3900488635575b26bc21243bf59ea91ca1
