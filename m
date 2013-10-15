@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
-Date: Tue, 15 Oct 2013 18:07:53 -0000
-Message-Id: <160432504268.22617.10358387216572796450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 15 Oct 2013 18:32:00 -0000
+Message-Id: <160432504275.22617.17989209672312751725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/devel
-    old: 15f1c931563c30a21c6093d7fba4cdf4ffbc5e33
-    new: 8410f1a3d645287d3e85d7522b8c74a1de7dfc2b
+  - ref: refs/heads/master
+    old: 3d5053127fc51b11f10a2cc3ad638736f2fa814c
+    new: d1967ff88b3854d1bb002cccd15d28ad0d9223a9
