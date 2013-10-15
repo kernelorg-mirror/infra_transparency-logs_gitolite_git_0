@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Tue, 15 Oct 2013 21:00:17 -0000
-Message-Id: <160432504413.22617.15582091902397498204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Tue, 15 Oct 2013 21:23:48 -0000
+Message-Id: <160432504420.22617.5046546010263903217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
   - ref: refs/heads/master
-    old: c8a2e85dc59641b02dd030ec56707d81e71bbf8c
-    new: 878a64889d7379d4f1b475b653261c8db09a6546
+    old: 22356f447ceb8d97a4885792e7d9e4607f712e1b
+    new: 61e6cfa80de5760bbe406f4e815b7739205754d2
+  - ref: refs/heads/next
+    old: f585889e9b90727ece472248118e5aa85697a68a
+    new: 60747d813f71395d19925d8714593c6e6f24bd24
+  - ref: refs/heads/ux500-defconfig
+    old: 353b5a6af24a9daa463e4c6838d19a4aa5faaaa4
+    new: c343c90609028a2cdd67d0b5b4c316af3f0bf7b9
+  - ref: refs/heads/tc3589x-devicetree
+    old: 0000000000000000000000000000000000000000
+    new: 0b3fc3d6142a8c7d7d46a3f191543ef9a233b2d2
