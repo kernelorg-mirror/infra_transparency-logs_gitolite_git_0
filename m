@@ -1,16 +1,142 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 15 Oct 2013 16:42:43 -0000
-Message-Id: <160432504199.22617.757423767233890205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 15 Oct 2013 16:46:00 -0000
+Message-Id: <160432504209.22617.1379985441342080315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/staging-next
-    old: dc070641ee2df26da60fa9a1cbe446ee59ce4f0e
-    new: e1feda132fdf3e8d16689bbc6af38d40278a4e92
+  - ref: refs/heads/arch_timers
+    old: 9ef2a6a3115298f26662299b486c08940fedc47d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arch_timers-for-rmk
+    old: ff967186154133b5b48d19ba6ca7f8a3cd70a4a0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arch_timers-v3.5-rc5
+    old: a85f490c04cffebdb5851fb8fdc0171422b82a91
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm64/perf
+    old: 54c3b3d073dd5337e7dbfd7ce9b3ef85c8fcc32e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm64/psci
+    old: b752f962c654a1fb8e1b9832313c72c6808afd7b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm64/soc-armv8-model
+    old: 3232c0818d50dc0111446f1e1ef91fb4efb0b6d1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/cp15-fixes
+    old: e5b31821a8d1edb51b36e652131bba594abf8bcc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/gic
+    old: 9709f65663a4cd2e44d237a23d981d51813825c9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hyp-boot-mode-rmk
+    old: 84918e1a9cd87e1ee0d2b26e94695689ee6b6b47
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hyp-fixes
+    old: e3c4d7ef0c46830e8212f79dd366bff90abed337
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hyp-mode-boot
+    old: 6b514acb5078beb819ed641fa42f161f4e1757e7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hyp-mode-boot-next
+    old: e5a04cb0b4a07d6b638542396304bc6dfafd1f7d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hyp-mode-boot-rework
+    old: 3f6b6ca59c8ea2ab2a459829e58efa0df17a5bff
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/irqchip-consolidation
+    old: 7f8c1411645a24c5bae52b3dc216d26fa6c37598
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm
+    old: 69f19fbedf6b88eb314b22f1263e2624d4477ac8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-a15-v10-stage-v3.5
+    old: 0658df91d21a8c2df82e6ef36177ac8c7007c8b3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-a15-v10-stage-v3.5-rc5
+    old: fd33ed44aa9a5ad92cf0fa25fc0921a34f298402
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-a15-v10-stage-v3.5-rc5-vgic
+    old: 984557b0065a42a505e39c3a72b4f32c185ec700
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-a15-v10-stage-v3.5-vgic
+    old: 54c89d893f82771eef08823609b30ab7f28a1b28
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-3.4
+    old: 7f08013397a717a566e8580e84feaa5e822d46f1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-3.4-rc6
+    old: f90d9d19ddb6b568953084a549ea524a0633b12f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-3.5-rc3
+    old: 59cd600c4b1cc17672688eb26e03a7a0dce11059
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-3.5-rc3-tmp
+    old: 5f400d7727413ccde737c45add3161505f15eedb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-base-3.4-rc7
+    old: 55945055fc5159c3a199c248909168ff7612a337
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-base-3.5-rc0
+    old: 429211d5f483226b481525259c5296a2a1a02272
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-fixes-3.4-rc7
+    old: 56d0a066fc48f8051638991c91b7c3f8b0799a40
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-fixes-3.5-rc0
+    old: ecaa250dfa2ce0654924a936b25e6a43c3f9c924
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-master
+    old: f08bca7455b87048c5270fc5d25452536f56f4d8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-mm-3.4-rc7
+    old: 1b1230602e5545a9756cdadfe27efcef0c283c86
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-mm-3.5-rc0
+    old: 24c97478296bee0815e8ccd884008de20496410d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-next
+    old: 27d81a7eb855a09009210923d0ac168911b4e04e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-next-wip
+    old: 709cee90f850a07347f3c13c79b899aa0d1dcdbf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-timer-3.4-rc7
+    old: 51cebf369bbd8e5444d5dacecc756e45457f1ae5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-timer-3.5-rc0
+    old: af95d0a2b09a199c95415a2bd1fe508883ec57af
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-v3.6-rc1
+    old: 101057e1c9b772ef0475d2dffd27cfde318dc162
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-v3.6-rc1-hyp-fixes
+    old: c29fc24446eb0b3acdf4bfa2d7c524c261385fb8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-v3.6-rc1-hyp-fixes-2
+    old: 850ef8b5501f96718fef007dc51ad5f2cd8c7ef0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm-v3.6-rc3-vgic
+    old: d09774950f6e7e6bd635435a051a3eff55200d26
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm/mmu-fixes
+    old: dfee3bb3e35965a9f8aa01bbac175723101a3348
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pending-fixes
+    old: 7bf7a7e36b5bb9dcbab13e8a2cc4d096aa1d54ad
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/perf-guest
+    old: 3e428e4f0e6bc1c95272e1fb89bee220fb9be405
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/timers-v3.4-rc4
+    old: fb8a99f9f6bdc908cbbd2284cee80c709d9f7c03
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vgic-fixes
+    old: 5afa3acdb166c815cbb8acdfd58e80101c512bd0
+    new: 0000000000000000000000000000000000000000
