@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Tue, 15 Oct 2013 23:56:02 -0000
-Message-Id: <160432504547.22617.11289738235074458037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 15 Oct 2013 23:59:24 -0000
+Message-Id: <160432504558.22617.11201717360644621900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 2ce5fb510fc0ba50c8e1b6bcb991848084ea67ec
-    new: 083368f7b8c03a0b3eaa048e84eb9fa9573745d4
+    old: 8781ae5efe54a82de30018c7f79ab8b8148acbb2
+    new: 43e9074e795e0476a45f5426ca2a79e6051c1f4f
