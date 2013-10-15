@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Tue, 15 Oct 2013 01:57:47 -0000
-Message-Id: <160432503449.22617.2091517825084665477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 15 Oct 2013 03:21:01 -0000
+Message-Id: <160432503457.22617.3861355572157252384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/ipvs-for-v3.13
+  - ref: refs/tags/watchdog-for-wim
     old: 0000000000000000000000000000000000000000
-    new: fa4d1eb6b6f80d86c73756247132e962cb1bf067
+    new: 58000b73f019c7a9d56383cf187941edb957f221
