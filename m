@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
-Date: Tue, 15 Oct 2013 16:32:41 -0000
-Message-Id: <160432504139.22617.7754021833922002104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 15 Oct 2013 16:32:47 -0000
+Message-Id: <160432504147.22617.2863164988673163131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcousson
-repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for_3.13/dts
-    old: 6cf02dbb4b71f1c0c9acec89ae2df3b2318135f4
-    new: 8e2cf0495194a34a56267108515873b1737802fd
+  - ref: refs/heads/kvm-arm64/kvm
+    old: 9cdc0941db69ba75399ab295862bd5f854311f7a
+    new: 0000000000000000000000000000000000000000
