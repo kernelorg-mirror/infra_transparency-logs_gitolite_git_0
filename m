@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 15 Oct 2013 03:22:00 -0000
-Message-Id: <160432503464.22617.16970291191024465410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 15 Oct 2013 04:45:45 -0000
+Message-Id: <160432503472.22617.2351751779001660421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/watchdog-for-wim
-    old: 58000b73f019c7a9d56383cf187941edb957f221
-    new: ad90b1b17b18ad0a5006e55ade4c58a6b30e1722
+  - ref: refs/heads/dev
+    old: 3654d3ede83f66b8c474cb05c802607eae56e1f0
+    new: 4b51679c52ec13e5f5f83d6135cb72e4935dd23a
