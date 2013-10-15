@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Tue, 15 Oct 2013 00:20:38 -0000
-Message-Id: <160432503405.22617.12394682137010774694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 15 Oct 2013 01:44:15 -0000
+Message-Id: <160432503416.22617.8543208419178583692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 4db67b866a1a724c0aea63dc7cdc78f12264baed
-    new: 0ef7a36cb604c65ca1c84d3dd9a9363498ed028a
-  - ref: refs/tags/for-usb-linus-2013-10-14
-    old: 0000000000000000000000000000000000000000
-    new: ec5ccf82a1d9049b9b9d53c22b0ce8b526bc64e0
+  - ref: refs/heads/master
+    old: d6099aeb4a9aad5e7ab1c72eb119ebd52dee0d52
+    new: 1e52db6908ca5aa8e035caeaf96e8de2567fd84d
