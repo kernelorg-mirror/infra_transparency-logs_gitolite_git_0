@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 16 Oct 2013 20:23:24 -0000
-Message-Id: <160432505567.22617.8098035883045635588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 16 Oct 2013 20:23:44 -0000
+Message-Id: <160432505574.22617.1430353183169465428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/tty-linus
-    old: b4e788df8d8132d25a76c22df340ab2e4bae630f
-    new: d969de8d83401683420638c8107dcfedb2146f37
+  - ref: refs/heads/for-next
+    old: 051e5ecaa652d49a2e6d7c4b7b35a9c7713b5301
+    new: d952d0d858876919ae22fe6a95a34fa4e6517c52
