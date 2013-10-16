@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Wed, 16 Oct 2013 06:54:31 -0000
-Message-Id: <160432504696.22617.4900336990791216138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 16 Oct 2013 07:01:47 -0000
+Message-Id: <160432504703.22617.12491264496451294911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
+  - ref: refs/heads/features
+    old: 01347cd7e95401072ae224ea69fdea7bdb4eecf8
+    new: 457aaedd434dc35900d36aba66faf8693a1da591
+  - ref: refs/heads/fixes
+    old: dbbfe487e5f3fc00c9fe5207d63309859704d12f
+    new: 9784bd4f1a6ea736ad9bf241f5a965e0a2913a5e
   - ref: refs/heads/for-linus
-    old: 0a6ad06c43315ce0e5115d5ce51b04464245dde8
-    new: 6e2a6e8063e7b5d53ef1687286468791dd143f96
+    old: dbbfe487e5f3fc00c9fe5207d63309859704d12f
+    new: 9784bd4f1a6ea736ad9bf241f5a965e0a2913a5e
   - ref: refs/heads/master
-    old: 4d6e482675f13e33599fc3d18fc723959be0a9b6
-    new: ea796609da2aaeb4c53f5414bbd330f87c64796a
-  - ref: refs/heads/next
-    old: 4d6e482675f13e33599fc3d18fc723959be0a9b6
-    new: ea796609da2aaeb4c53f5414bbd330f87c64796a
+    old: 61e6cfa80de5760bbe406f4e815b7739205754d2
+    new: 1e52db6908ca5aa8e035caeaf96e8de2567fd84d
