@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Wed, 16 Oct 2013 22:59:29 -0000
-Message-Id: <160432505812.22617.1692167340109641288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 16 Oct 2013 23:10:59 -0000
+Message-Id: <160432505822.22617.1165464019708714576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-usb-next-queue
-    old: 63a23b9a7451660525c90b08219e14e701e294f1
-    new: a2cdc3432c361bb885476d1c625e22b518e0bc07
+  - ref: refs/heads/bleeding-edge
+    old: af91d4b29b5247b0bf6e79953efe71de6604da02
+    new: 1d52c1abf44bdf4a073750b6cbbe8c9d79162ff5
