@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 16 Oct 2013 20:56:19 -0000
-Message-Id: <160432505669.22617.7548482624597693774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 16 Oct 2013 20:56:33 -0000
+Message-Id: <160432505676.22617.382744017662655969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/acpi-fixes
-    old: 6585925b62fa4dd2f4aecf634b0f8956577aa981
-    new: 7d13f94ce242a9166811eb6a30a5cd712952fb04
-  - ref: refs/heads/pm-fixes
-    old: 19ea1a4400e9b8a3858c358509e2514d4eef785f
-    new: 52e0a509e5d6f902ec26bc2a8bb02b137dc453be
+  - ref: refs/heads/char-misc-linus
+    old: bc04d76d6942068f75c10790072280b847ec6f1f
+    new: 90d33f3ec519db19d785216299a4ee85ef58ec97
