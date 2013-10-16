@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 16 Oct 2013 20:23:44 -0000
-Message-Id: <160432505574.22617.1430353183169465428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 16 Oct 2013 20:26:56 -0000
+Message-Id: <160432505584.22617.499025802967683922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 051e5ecaa652d49a2e6d7c4b7b35a9c7713b5301
-    new: d952d0d858876919ae22fe6a95a34fa4e6517c52
+  - ref: refs/heads/usb-linus
+    old: 43e699cebee2d521d499b6c9abbdcdfa46ac28f7
+    new: fd8573f5828873343903215f203f14dc82de397c
