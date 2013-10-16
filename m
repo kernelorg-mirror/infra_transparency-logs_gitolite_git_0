@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Wed, 16 Oct 2013 01:21:32 -0000
-Message-Id: <160432504668.22617.14330415939017901938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Wed, 16 Oct 2013 03:00:05 -0000
+Message-Id: <160432504675.22617.8710067523794823688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/master
-    old: 5eb4845644747652f56cfa68c297801017511a20
-    new: 385ee602ce09586d1a41b548bbf1d58c1247210e
+  - ref: refs/heads/perf/ftrace-v5
+    old: 0000000000000000000000000000000000000000
+    new: 307afc639d49ab08620e7092db9ecaca79f4daba
