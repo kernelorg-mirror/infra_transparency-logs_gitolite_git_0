@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Wed, 16 Oct 2013 22:08:37 -0000
-Message-Id: <160432505753.22617.12813416227102586060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 16 Oct 2013 22:33:28 -0000
+Message-Id: <160432505760.22617.7908835344559877683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fixes
-    old: 272b98c6455f00884f0350f775c5342358ebb73f
-    new: b07c26511e94ab856f3700c56d582c0da36d5b4d
+  - ref: refs/heads/topic/atmel
+    old: 381bd9517a7e611871694689c67901d189cf6a62
+    new: 31407478a7b56187f9912eb6882a3c623365319f
