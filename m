@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 17 Oct 2013 10:06:05 -0000
-Message-Id: <160432506423.22617.3300318533132073749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 17 Oct 2013 11:31:42 -0000
+Message-Id: <160432506434.22617.5788522708458731810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/features
-    old: 457aaedd434dc35900d36aba66faf8693a1da591
-    new: d67bbf7c62cfc312814d9890511b16559623e0a5
+  - ref: refs/heads/for_bonzini
+    old: 0000000000000000000000000000000000000000
+    new: 3497cccd8df4ab1dc110d45a021b9ab6c7121b36
