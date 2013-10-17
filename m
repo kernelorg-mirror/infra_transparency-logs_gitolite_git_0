@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
-Date: Thu, 17 Oct 2013 20:10:38 -0000
-Message-Id: <160432507177.22617.14112380764317654627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 17 Oct 2013 20:11:41 -0000
+Message-Id: <160432507183.22617.15577987897510214724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcousson
-repo: pub/scm/linux/kernel/git/bcousson/linux-omap-dt
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for_3.13/dts
-    old: 8e2cf0495194a34a56267108515873b1737802fd
-    new: a2b3fabfaf36f2ff3308a8d8fc3ab0447b5a352d
+  - ref: refs/heads/master
+    old: 747251309835f91399e0f3d458d9b5c897d74f54
+    new: 3808c0230949bee6e51ed7d9f017e2917b9dfc6e
