@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 17 Oct 2013 01:55:12 -0000
-Message-Id: <160432505962.22617.5980872427136195122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Thu, 17 Oct 2013 02:25:13 -0000
+Message-Id: <160432505969.22617.17188265675655808339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
-  - ref: refs/heads/staging-next
-    old: a115ee4175c3eb33f75d5ca62d417e853702c0f3
-    new: f1490809846f33433a610ab6e367d6de029f37da
+  - ref: refs/heads/master
+    old: d120584c5b8868b277df94edadd5d3c483a1ce47
+    new: 18b0d260f525bda56e37597e723e118936fd71f7
+  - ref: refs/heads/master.stgit
+    old: 79c1109c480094ad5adeba8e0ca73953d10583d6
+    new: e693feba6352c8d888a95a581de643711fe32b86
+  - ref: refs/heads/master.public
+    old: 0000000000000000000000000000000000000000
+    new: 21b85d6b558c6f9df34238822311ef8eb2b72812
