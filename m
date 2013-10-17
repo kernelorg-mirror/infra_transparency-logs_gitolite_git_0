@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Wed, 16 Oct 2013 23:21:40 -0000
-Message-Id: <160432505833.22617.4090254196296027150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 17 Oct 2013 00:20:56 -0000
+Message-Id: <160432505843.22617.15831427264486856183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/fun-streams-fixes
-    old: 0000000000000000000000000000000000000000
-    new: e79db70b0f7d028cb9e9cf8ee424a1e92b7d232f
+  - ref: refs/heads/master
+    old: 34ec4de42be5006abdd8d0c08b306ffaa64d0d5d
+    new: 0056019da4b7ee5ab51fb174fe0655278578516f
