@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 17 Oct 2013 18:07:02 -0000
-Message-Id: <160432506953.22617.10455807846674074398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 17 Oct 2013 18:14:47 -0000
+Message-Id: <160432506959.22617.6672835419214708036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: hpa
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/omap-for-v3.13/board-removal-signed
+  - ref: refs/heads/x86/intel-mid
     old: 0000000000000000000000000000000000000000
-    new: 1c042349a8b05270d5e347255c473f7e830824ac
+    new: 9f04349ad92c27757175aa338934787bab19f251
