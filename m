@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 17 Oct 2013 14:50:11 -0000
-Message-Id: <160432506652.22617.8655391445663272474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 17 Oct 2013 14:59:19 -0000
+Message-Id: <160432506663.22617.2448899763954191423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gleb
-repo: pub/scm/virt/kvm/kvm
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/queue
-    old: d570142674890fe10b3d7d86aa105e3dfce1ddfa
-    new: 13acfd5715144518232d8e29acf7c76ef1b089d8
+  - ref: refs/heads/dm-cache-for-3.13
+    old: 91c0daa8746d6e8d2e42cf185eee20ad74c23fd8
+    new: 44ccda77b32485e3826be65687473de986447bf1
