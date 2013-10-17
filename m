@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Thu, 17 Oct 2013 04:01:15 -0000
-Message-Id: <160432506019.22617.4438049923466103764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Thu, 17 Oct 2013 04:02:07 -0000
+Message-Id: <160432506028.22617.12151841157325473707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
-  - ref: refs/heads/master
-    old: dadcb7672a124159630f1f756dea8323bc4976bd
-    new: 4a0943fcd346d0e7e3f183ebbe066b2c7329ad7c
+  - ref: refs/heads/autofs-5.0
+    old: dc29d9cc50dbcbca7cd5821b9879e85489ad861d
+    new: 0000000000000000000000000000000000000000
