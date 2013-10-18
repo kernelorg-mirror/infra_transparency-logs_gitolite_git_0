@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 18 Oct 2013 14:04:19 -0000
-Message-Id: <160432508185.22617.8199360507262803654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Fri, 18 Oct 2013 14:04:20 -0000
+Message-Id: <160432508192.22617.36927312142575414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jberg
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/next/boards
-    old: 163556896d2fea757e0f87b44b537ff7d5b57807
-    new: 60cd8b09f1e26dec0e866085f110d1d665d53cec
+  - ref: refs/heads/for-john
+    old: 5a3e9f7f8c8768b5f7df81100c684e4cd00a6eb5
+    new: f6b129527ca15bae29ffb9417ddaa1c9d99ffc5d
