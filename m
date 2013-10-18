@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 18 Oct 2013 18:42:27 -0000
-Message-Id: <160432508678.22617.14942409226468217962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Fri, 18 Oct 2013 18:43:47 -0000
+Message-Id: <160432508685.22617.4728624890236544519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/master
-    old: 768877537de6b9f7c043b73f82baab4f09ee9799
-    new: 9877b25382e770618d0a36a3024d8a3c67eee9ea
+  - ref: refs/heads/fix_path
+    old: 0000000000000000000000000000000000000000
+    new: 9d6e2c859552994af0ac8b8a996683f861469746
