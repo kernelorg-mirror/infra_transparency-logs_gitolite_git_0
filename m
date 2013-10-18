@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Fri, 18 Oct 2013 18:54:36 -0000
-Message-Id: <160432508702.22617.12844099238517446316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 18 Oct 2013 18:56:54 -0000
+Message-Id: <160432508711.22617.13438608042250703459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/master-2013-10-18
-    old: 0000000000000000000000000000000000000000
-    new: f0b5145deb263be77a7202278b91fe02f76400bd
+  - ref: refs/heads/master
+    old: 34ec4de42be5006abdd8d0c08b306ffaa64d0d5d
+    new: 04919afb85c8f007b7326c4da5eb61c52e91b9c7
