@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 18 Oct 2013 00:01:29 -0000
-Message-Id: <160432507754.22617.12379877154231442286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Fri, 18 Oct 2013 00:07:31 -0000
+Message-Id: <160432507765.22617.9817647410613412659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
   - ref: refs/heads/for-next
-    old: 47d00f7b5560b4b7fab9758de79c7b9f31e87ded
-    new: dae703852293748430b1793b8f8c425baaa72a4a
+    old: c7b96acf1456ef127fef461fcfedb54b81fecfbb
+    new: 40216baa0101ec7ac9ce7c4f4f4d684f3a85eb93
+  - ref: refs/heads/userns-always-map-user-v136
+    old: 0000000000000000000000000000000000000000
+    new: ea0225af2eca6d14e7f1d33bcb12fa1808273b6f
