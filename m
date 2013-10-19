@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Sat, 19 Oct 2013 20:37:17 -0000
-Message-Id: <160432509296.22617.14863990095504188005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 19 Oct 2013 20:37:24 -0000
+Message-Id: <160432509304.22617.8049534923065629410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 206c46e317a97a7f6a3b14b384501dca3152de47
-    new: 442852b6f608becca78a464cb37108a31cb8e75d
+  - ref: refs/heads/staging-next
+    old: 51f01fabe99bb6d22a343bbcbac8adf10470c125
+    new: 5f45aa166847e362cb0e03ef66bf90d7fb5d38e4
