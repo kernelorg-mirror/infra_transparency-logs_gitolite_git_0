@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Sat, 19 Oct 2013 16:07:22 -0000
-Message-Id: <160432509106.22617.5874078320183074320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Sat, 19 Oct 2013 16:55:43 -0000
+Message-Id: <160432509113.22617.8281071322887531082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/master
-    old: 3497ac84bd35bc5b984a3a20625021bfb0ca3f37
-    new: 4b4148e9acc1a51c454f133637e5dc7e298bd5bb
+  - ref: refs/tags/for-v3.13/cm-scm-cleanup-a
+    old: 0000000000000000000000000000000000000000
+    new: d3da76946d32663c74a05e2cb198a3bba8e44c8b
