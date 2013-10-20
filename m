@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Sat, 19 Oct 2013 23:52:27 -0000
-Message-Id: <160432509593.22617.207999900075055303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Sun, 20 Oct 2013 00:10:33 -0000
+Message-Id: <160432509602.22617.3646369397090972123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: c7bf28088f056925c04d4fd5768504c59bbf19c4
-    new: bc23ab0a48721f1690f7c45b0160c11005c00684
+    old: b917eb155c56bbb766140b406979820e719e3f55
+    new: 5bf47256f5433a9a5782754664e5ea04acb0537d
