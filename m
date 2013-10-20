@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Sun, 20 Oct 2013 21:36:56 -0000
-Message-Id: <160432509960.22617.12099903577528281922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sun, 20 Oct 2013 21:42:23 -0000
+Message-Id: <160432509970.22617.1876561234464286583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/v3.13-next/cleanup
-    old: 8c741a0716143843bf154493803f1586f5ca2ade
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.13-next/cleanup-samsung
-    old: 0000000000000000000000000000000000000000
-    new: ae3c5d74ea0d5e2f1c32c527e5de36c7614525af
-  - ref: refs/heads/v3.13-next/dt-exynos-2
-    old: 0000000000000000000000000000000000000000
-    new: 6b1e192ee91bb5a62954667dc3b0df497f07432f
-  - ref: refs/heads/v3.13-next/irq-samsung
-    old: 0000000000000000000000000000000000000000
-    new: 8e60f6c4b76dbf3b7d1083f1373b7744c08041f3
+  - ref: refs/heads/topic/si476x
+    old: d6173df35f2dbd0e11f2361fc979ebf2e53cb6cc
+    new: cfcff69af8447df8dd3c5b14349c3b84b8b569a5
