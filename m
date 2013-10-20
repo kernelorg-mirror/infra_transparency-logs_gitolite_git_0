@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 20 Oct 2013 07:49:05 -0000
-Message-Id: <160432509621.22617.15826836104418917182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sun, 20 Oct 2013 07:49:23 -0000
+Message-Id: <160432509628.22617.4970745143055167263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/char-misc-next
-    old: dfc568e6bc08916f1035af456e4631c47166b5cf
-    new: eec86b8e85309a2cb0b33bcb361c67d81ebed474
+  - ref: refs/heads/usb-next
+    old: f2c28cfc26e53101c39d8052777ea9d465c718e0
+    new: e3967e7b28de70d28313cc93d831d8525083097f
