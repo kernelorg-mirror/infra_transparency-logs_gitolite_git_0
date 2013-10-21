@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Mon, 21 Oct 2013 14:14:39 -0000
-Message-Id: <160432510558.22617.3215488032397498050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 21 Oct 2013 14:18:35 -0000
+Message-Id: <160432510568.22617.3264749206225416475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/next-trusted-keys-experimental
-    old: c4343959535115732ace29d509e46b7d7bb9a234
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 9a43e25fff07a94f40d4a9e1081458e30c840256
+    new: 547003b114bcb96555cf73ec7f45ab64b2dcaf67
