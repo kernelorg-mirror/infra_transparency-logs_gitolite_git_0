@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 22 Oct 2013 22:28:31 -0000
-Message-Id: <160432511687.22617.12120019051310481967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 22 Oct 2013 22:44:28 -0000
+Message-Id: <160432511699.22617.11811542069005954855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/master
-    old: 61850ffc9624d175af2a55b82a37060ea4bfd4d0
-    new: e07c4e5765e65b21d3a9ce16bb28dd9c384b10f4
+  - ref: refs/heads/for-linus
+    old: 6e2a6e8063e7b5d53ef1687286468791dd143f96
+    new: 2d3163f10256a99d05a64fa03d43747e5634a44b
