@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Tue, 22 Oct 2013 14:22:10 -0000
-Message-Id: <160432511358.22617.10536433220030752683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 22 Oct 2013 14:25:11 -0000
+Message-Id: <160432511367.22617.12710360038156565343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: bda301c9dc545f81bd70c1eecb8572bfc5eb524c
-    new: 1de046b97908dfca3aa3042dd72e3f3205c186c4
+  - ref: refs/tags/perf-core-for-mingo
+    old: db46892624b3b412916d2968c50ba85e96f43b19
+    new: eceeb27a264449b695074d60231429b274b1c134
