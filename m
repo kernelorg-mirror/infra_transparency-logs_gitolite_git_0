@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Oct 2013 13:22:39 -0000
-Message-Id: <160432512881.22617.13444810325644530627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 23 Oct 2013 13:31:18 -0000
+Message-Id: <160432512892.22617.15362826905339298843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/dm-cache-for-3.13
-    old: 7561d8190e8f650b812f6b32aab59f14669cc019
-    new: a13a7e1debffc361a6afb44fe6eae11550c35012
+  - ref: refs/heads/fixes
+    old: e78d64af4f8059859273b4c2e6671df2f8d11b74
+    new: 10c580e4239df5c3344ca00322eca86ab2de880b
