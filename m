@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 23 Oct 2013 20:31:55 -0000
-Message-Id: <160432513076.22617.6163716860479147745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 23 Oct 2013 20:42:19 -0000
+Message-Id: <160432513085.22617.10534778243924465968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/dm-cache-for-3.13
-    old: a13a7e1debffc361a6afb44fe6eae11550c35012
-    new: 57dcbb731caa544194921eaedb1a56385a4dedda
+  - ref: refs/heads/watchdog-next
+    old: 1f445d7f50f7609ac1f3c6ccd2552a58c7493e54
+    new: 9e63d753f8f0d228a20fea034e381a2a420cb682
