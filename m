@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 23 Oct 2013 08:38:04 -0000
-Message-Id: <160432512201.22617.8945276455899373225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 23 Oct 2013 08:38:42 -0000
+Message-Id: <160432512211.22617.10856146961793430371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/topic/davinci
-    old: a85e419edee73ec458354388e1ba9b8b58bdcbba
-    new: 3af9e0315699b60762157662f721f50fd1fe529b
+  - ref: refs/heads/for-next
+    old: cc9e54d8d8fdc97a701813600488db44c072b676
+    new: 666596930dbe66749828b5b52c148e019b15ae03
