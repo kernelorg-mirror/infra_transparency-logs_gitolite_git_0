@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 24 Oct 2013 08:32:43 -0000
-Message-Id: <160432513333.22617.3388603781952633711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 24 Oct 2013 08:48:28 -0000
+Message-Id: <160432513342.22617.8897017440436479295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/timers/core
-    old: 3353652ce0eb22854b1748b8320c2b81912953a1
-    new: 77748e6315774025524e1f29431f4e3375d55b0d
+  - ref: refs/heads/blk-mq/core
+    old: 0000000000000000000000000000000000000000
+    new: eb845547eca7ee29a5703632705083df72605efa
+  - ref: refs/heads/blk-mq/drivers
+    old: 0000000000000000000000000000000000000000
+    new: fc3cbfe3fb860402adad8752b44dce385fb57143
