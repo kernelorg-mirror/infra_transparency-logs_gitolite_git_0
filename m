@@ -1,64 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
-Date: Thu, 24 Oct 2013 23:02:58 -0000
-Message-Id: <160432514122.22617.13849142419516495883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 24 Oct 2013 23:31:19 -0000
+Message-Id: <160432514132.22617.16384941181606883095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/mfd-next
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/v3.10
-    old: 0000000000000000000000000000000000000000
-    new: bc1b510b8979ecc322f8d930dde56658967b7355
-  - ref: refs/tags/v3.10-rc6
-    old: 0000000000000000000000000000000000000000
-    new: c598c40bcc18e93e63e3f251d40234478195d03a
-  - ref: refs/tags/v3.10-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e6995de3dfc1b122c2ce08522909ced160c960d9
-  - ref: refs/tags/v3.11
-    old: 0000000000000000000000000000000000000000
-    new: bedaca4e311e2c2abe0a215ee2b25c133e435211
-  - ref: refs/tags/v3.11-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8d339e724c3dc1ff81ad341b201e5b273c594d75
-  - ref: refs/tags/v3.11-rc2
-    old: 0000000000000000000000000000000000000000
-    new: c97e1dd9202cbfdf214208c934a021ac73b5a7d4
-  - ref: refs/tags/v3.11-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 92f65bf9283c618ce157027b2fbcee82156b4c5c
-  - ref: refs/tags/v3.11-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 458a49f2e1c379ab07a3fd59894ae7050360b1fc
-  - ref: refs/tags/v3.11-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e49ee8a9d47753e7cd0f6e1827a95c436bc7544c
-  - ref: refs/tags/v3.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
-  - ref: refs/tags/v3.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 99c0aead9dbef77b6a09f11d34b6867f3b352efe
-  - ref: refs/tags/v3.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c59c557446a6ddb3260df207048d7b0a876d981c
-  - ref: refs/tags/v3.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: e271e342a6202340459998d713188d1ad6d32cb6
-  - ref: refs/tags/v3.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
-  - ref: refs/tags/v3.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
-  - ref: refs/tags/v3.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
-  - ref: refs/tags/v3.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
+  - ref: refs/heads/next
+    old: 1c32b8d241eeeb98707f52c99ac71d905c99b673
+    new: 4bebb6611df42b82d24d2e1efd8b270ca0779f33
+  - ref: refs/heads/pu
+    old: 8ba6b6af744732e85b538d3276dc4ef616ac4996
+    new: c22df437656e4f912bb1afa51e478b2624432fe1
