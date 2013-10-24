@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 24 Oct 2013 15:12:15 -0000
-Message-Id: <160432513771.22617.14024767145353776396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Thu, 24 Oct 2013 15:17:31 -0000
+Message-Id: <160432513778.22617.10461639605054454295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 9e63d753f8f0d228a20fea034e381a2a420cb682
-    new: c9652181aa96b67decf72dc4b53e6effe6f6485d
+  - ref: refs/heads/features
+    old: fb6e7ede2cc361c892f684c266b74bac2e42bb94
+    new: cb4deb69624c19980dded34a8cba7b67044c9fa9
+  - ref: refs/heads/fixes
+    old: 8c071b0f19dfa230335d22ce56a8fab5bd20cedc
+    new: e6036c0b88962df82a8853971b86a55f09faef40
+  - ref: refs/heads/for-linus
+    old: 8c071b0f19dfa230335d22ce56a8fab5bd20cedc
+    new: e6036c0b88962df82a8853971b86a55f09faef40
+  - ref: refs/heads/master
+    old: 1e52db6908ca5aa8e035caeaf96e8de2567fd84d
+    new: e6036c0b88962df82a8853971b86a55f09faef40
