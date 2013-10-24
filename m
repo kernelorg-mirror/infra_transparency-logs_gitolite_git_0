@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Thu, 24 Oct 2013 09:36:50 -0000
-Message-Id: <160432513401.22617.10229612473190224313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 24 Oct 2013 09:45:36 -0000
+Message-Id: <160432513409.22617.2322387878311303452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/sound-3.12
-    old: 125159d665f6e98a395f0fd277cc2e93ce312701
-    new: d95fb1cce1cd57e6ca82279fb36977aa419c37b9
+  - ref: refs/heads/topic/kirkwood
+    old: 1f1b65796ef882bb9101d22b17e1a1824b3a6489
+    new: 75b9b65ee5a80e99efe2fd551d08bc86f115550f
