@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 24 Oct 2013 16:29:00 -0000
-Message-Id: <160432514009.22617.13555044775568477012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 24 Oct 2013 16:48:28 -0000
+Message-Id: <160432514016.22617.13055665065525265101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/yama-extras
-    old: 23c7f449e087f102e73dbcee10c35c300c979e33
-    new: 87b41a1d024f3d4970f35cf6211a57aff8cabf85
+  - ref: refs/heads/new-queue
+    old: 043616c3b3ece8832aabefc059fe95b674e0693f
+    new: a4e61474240092ab35b8a61e5123bbe2bcd6069b
