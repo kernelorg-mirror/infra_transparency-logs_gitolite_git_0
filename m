@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 24 Oct 2013 15:08:58 -0000
-Message-Id: <160432513764.22617.9619267332023457962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 24 Oct 2013 15:12:15 -0000
+Message-Id: <160432513771.22617.14024767145353776396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/v3.0-rt-rebase
-    old: 92645e2ce1e3bbfd02b10ad4293bb78d13d8b996
-    new: b14f974a85c8ebaabf28e5ef7c3f84ed58561448
-  - ref: refs/tags/v3.0.101-rt130-rebase
-    old: 0000000000000000000000000000000000000000
-    new: e3bf938187209c9261ae26dcb81b3bc4e4bdd579
+  - ref: refs/heads/watchdog-next
+    old: 9e63d753f8f0d228a20fea034e381a2a420cb682
+    new: c9652181aa96b67decf72dc4b53e6effe6f6485d
