@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 24 Oct 2013 19:07:10 -0000
-Message-Id: <160432514057.22617.17430933582804117866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Thu, 24 Oct 2013 19:49:21 -0000
+Message-Id: <160432514067.22617.10322343316749128321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/heads/master
-    old: 320437af954cbe66478f1f5e8b34cb5a8d072191
-    new: e6036c0b88962df82a8853971b86a55f09faef40
+  - ref: refs/heads/next
+    old: 3edc8376c06133e3386265a824869cad03a4efd4
+    new: 43b7c6c6a4e3916edd186ceb61be0c67d1e0969e
