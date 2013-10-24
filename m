@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 24 Oct 2013 17:10:35 -0000
-Message-Id: <160432514023.22617.8182581479041660809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/penberg/linux
+Date: Thu, 24 Oct 2013 17:26:41 -0000
+Message-Id: <160432514030.22617.6555424258947202030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: penberg
+repo: pub/scm/linux/kernel/git/penberg/linux
 changes:
-  - ref: refs/heads/dm-cache-for-3.13
-    old: 29ca768c52e8b5a931e0a753e7be838841728160
-    new: b416a04ec6fe702b013d61c44ff42d2f411218b1
+  - ref: refs/heads/slab/next
+    old: 23774a2f6fee0848503bfb8004eeeb5adef94f5c
+    new: d56791b38e34e480d869d1b88735df16c81aa684
