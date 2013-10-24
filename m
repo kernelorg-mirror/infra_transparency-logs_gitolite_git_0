@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Thu, 24 Oct 2013 10:57:30 -0000
-Message-Id: <160432513536.22617.17059040017299668067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 24 Oct 2013 12:26:28 -0000
+Message-Id: <160432513544.22617.4230112191109356717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/for-next
-    old: 8a20749414a1673b63db4872d26e1722ba6607e2
-    new: 0d60e6cd793e68ef3163514288a599d3d5b5dd50
+  - ref: refs/heads/testing
+    old: 0000000000000000000000000000000000000000
+    new: d141ab776b670a0c9ac46b174f4c207a81f89f60
