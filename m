@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 24 Oct 2013 03:47:26 -0000
-Message-Id: <160432513257.22617.10988080268781309087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 24 Oct 2013 04:06:00 -0000
+Message-Id: <160432513264.22617.14113039280853186734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/linux-3.4
-    old: 429c8069386a57f4d9dcd4972d225be829577b15
-    new: de8ce7520bd918c0098197b24ef7a6f9f1d44d4b
+  - ref: refs/heads/dm-cache-for-3.13
+    old: d651a1172e6031951bc92d1102c8420828b35852
+    new: e61fefffc7d6a506d0949b1340c18dcad50ad3d2
