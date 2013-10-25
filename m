@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 25 Oct 2013 21:44:59 -0000
-Message-Id: <160432514909.22617.14137352573399024575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 25 Oct 2013 21:45:48 -0000
+Message-Id: <160432514916.22617.11767147501020435371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/devel
-    old: 61e310a1edf6f325939245c05d3e9b662c70a43d
-    new: c6ce2b6bffe5740d572fdc5b5e690d5261abee51
-  - ref: refs/heads/for-next
-    old: 61e310a1edf6f325939245c05d3e9b662c70a43d
-    new: c6ce2b6bffe5740d572fdc5b5e690d5261abee51
+  - ref: refs/heads/linux-next
+    old: 9de3a5f9c92520332fba0da54440e3b6b88fed01
+    new: dc6a99bee7c48e07f8a607c9cd7fe860ee77a566
