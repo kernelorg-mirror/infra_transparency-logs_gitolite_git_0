@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 25 Oct 2013 11:48:26 -0000
-Message-Id: <160432514621.22617.2284540642987006018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 25 Oct 2013 12:08:49 -0000
+Message-Id: <160432514630.22617.7474891549430117417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/blk-mq/core
-    old: 4b670560763647357168c6cc115b224fe12fb1c3
-    new: f2298c0403b0dfcaef637eba0c02c4a06d7a25ab
-  - ref: refs/heads/blk-mq/drivers
-    old: 9cc3f2d09daef4f60bf956830e6b69cafbc75c22
-    new: e7a9d6010a24da91ec9df357350b33091620f557
-  - ref: refs/heads/blk-mq/misc
-    old: 7229ad81da63726799a063a937ceb8329927f0d4
-    new: 47c3ad41777c3659cc8984efb6a0ba9da61a25fb
+  - ref: refs/heads/devel
+    old: 6b3d8145dcfdbbb43f13544e16f44f4574f941dd
+    new: 4dff19bdb688e60883bcbeeb9a3563b9237a9d07
+  - ref: refs/heads/fix-gbe
+    old: 0000000000000000000000000000000000000000
+    new: d16d70bcef3c32f085355884c3277d9e49732c2b
