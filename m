@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
-Date: Fri, 25 Oct 2013 22:32:33 -0000
-Message-Id: <160432514944.22617.18239143455340799344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 25 Oct 2013 22:32:43 -0000
+Message-Id: <160432514952.22617.8328791334738974429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/mfd-next
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 8df5a1ba67b1a4b1560472359c30a5b1e3ebcc78
-    new: 4c78b520ee8f9c4b085912f1db2f1308f7ae5890
+  - ref: refs/heads/for-next
+    old: 00a29409e7645745901e3472067bcfde4c676a62
+    new: 3a868ce68fb11c7cba291fdfe8641c564b03a8b6
