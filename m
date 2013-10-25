@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 24 Oct 2013 23:47:39 -0000
-Message-Id: <160432514141.22617.13033524509020669638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Fri, 25 Oct 2013 00:06:01 -0000
+Message-Id: <160432514149.22617.12243185187426278890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 5add515830646d3a994f515c61f5bebe2b5bb40a
-    new: fda5a498c35ff941d3b93f12656952f85e555146
-  - ref: refs/heads/linux-next
-    old: 5add515830646d3a994f515c61f5bebe2b5bb40a
-    new: fda5a498c35ff941d3b93f12656952f85e555146
-  - ref: refs/heads/master
-    old: 31d141e3a666269a3b6fcccddb0351caf7454240
-    new: 7244cb62d96e735847dc9d08f870550df896898c
+  - ref: refs/heads/for-next
+    old: 2f413d391beb161aaeacd4fd8cbade0c19d5182d
+    new: e8e438fa91dd868f71f06cad3c222dd84f39d5e6
