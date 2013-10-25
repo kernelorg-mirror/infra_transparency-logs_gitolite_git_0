@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 25 Oct 2013 05:36:08 -0000
-Message-Id: <160432514205.22617.16012199165012521288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 25 Oct 2013 05:38:18 -0000
+Message-Id: <160432514212.22617.11719214402747953515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/usb-next
-    old: 5328f35b1584a9849ffe46afa42018946aa43851
-    new: 0636fc507a976cdc40f21bdbcce6f0b98ff1dfe9
+  - ref: refs/heads/dev
+    old: 30d2a71a00397bff379d7f3077f1a0720b42a6f7
+    new: 089a38484d4c2323785d8bbfd504a2ba53ceb538
