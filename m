@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Sun, 27 Oct 2013 21:39:13 -0000
-Message-Id: <160432515795.22617.965355359233869880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Sun, 27 Oct 2013 21:55:58 -0000
+Message-Id: <160432515804.22617.15585118389101162620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/tags/efi-next
-    old: dd58bede30e59f569ace9bee0c28b00e1a8c4cfd
-    new: 8f46ba849ad80bf30be31618768f603b7ba85a93
+  - ref: refs/heads/for-next
+    old: 1e4cfed127986c32c910d5b3549c6eccf847fdf2
+    new: ebd46f016a30ad4cc766540fe89b0974a0278dba
