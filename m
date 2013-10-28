@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Mon, 28 Oct 2013 11:10:06 -0000
-Message-Id: <160432516124.22617.14482946109284837485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 28 Oct 2013 11:10:28 -0000
+Message-Id: <160432516133.22617.2819708070776137290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: d4e4ab86bcba5a72779c43dc1459f71fea3d89c8
-    new: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
+  - ref: refs/heads/for-3.13
+    old: 3915c3b5b10cd127198c1f9e2aefff7808500d92
+    new: 0523f037f65dba10191b0fa9c51266f90ba64630
+  - ref: refs/heads/for-next
+    old: 18a558067d501a2ccda061f99800f3a978379dc6
+    new: fc3ddf049f71f144a276267dc55f3e31d3a89783
