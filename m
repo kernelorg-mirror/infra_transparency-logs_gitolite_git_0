@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
-Date: Mon, 28 Oct 2013 20:03:16 -0000
-Message-Id: <160432516841.22617.13873386078664631541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Mon, 28 Oct 2013 20:11:19 -0000
+Message-Id: <160432516848.22617.680965057446963459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ericvh
-repo: pub/scm/linux/kernel/git/ericvh/v9fs
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
   - ref: refs/heads/for-next
-    old: ae29251456e8d991a03e0575184a812d83c9c99c
-    new: 94876b5bb6a84b40a0f3699950d37325a0ffb6f8
+    old: 7afbddfae9931bf113c01bc5c6780dda3602ef6c
+    new: a78fc816b36179e0f7604d683a7700be36fcc487
