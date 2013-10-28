@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
-Date: Mon, 28 Oct 2013 11:10:56 -0000
-Message-Id: <160432516140.22617.7532477165393255386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Mon, 28 Oct 2013 11:13:33 -0000
+Message-Id: <160432516147.22617.1589044860932863176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/upstream
-    old: c019de3de61387d224ba4738e3d196aa24c88844
-    new: d0f38f9130b7683e39611c5a661349e301ee43c8
+  - ref: refs/heads/for-rafael
+    old: 49ac6b2a956b73548206a00aa5d3cd19ff1a4c86
+    new: 108c018c4f3fa79660df0667a34afcc3c054b638
