@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Mon, 28 Oct 2013 20:11:19 -0000
-Message-Id: <160432516848.22617.680965057446963459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davidb/linux-msm
+Date: Mon, 28 Oct 2013 20:31:44 -0000
+Message-Id: <160432516857.22617.11305811043358349551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: davidb
+repo: pub/scm/linux/kernel/git/davidb/linux-msm
 changes:
-  - ref: refs/heads/for-next
-    old: 7afbddfae9931bf113c01bc5c6780dda3602ef6c
-    new: a78fc816b36179e0f7604d683a7700be36fcc487
+  - ref: refs/heads/for-3.14/big-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 4636ed61f62c4438ba572a591718bb74752ad900
