@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Mon, 28 Oct 2013 08:49:16 -0000
-Message-Id: <160432515992.22617.2087879081967873897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 28 Oct 2013 08:49:46 -0000
+Message-Id: <160432516004.22617.9280750041706668871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
   - ref: refs/heads/master
-    old: 6b8dbcf2c44fd7aa716560d04e9857c870bd510c
-    new: d7d3191343338c9fdcaae04bfa522b3789fed6a9
+    old: 3ad3d9c5e87707cc944331b76ade4b3045f02d1a
+    new: 6aeae83e8ad50175f0bc0a050e9ca0c175293abe
+  - ref: refs/tags/v3.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
