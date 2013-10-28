@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/linux
-Date: Mon, 28 Oct 2013 11:59:02 -0000
-Message-Id: <160432516211.22617.12875058172140544465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Mon, 28 Oct 2013 12:08:41 -0000
+Message-Id: <160432516221.22617.13357936176117716595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mzx
-repo: pub/scm/linux/kernel/git/mzx/linux
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/master
-    old: 6f0c0580b70c89094b3422ba81118c7b959c7556
-    new: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
+  - ref: refs/heads/for-LTS
+    old: 0000000000000000000000000000000000000000
+    new: 712096d3435fb1517375286b620ac81908a7ba9f
