@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Mon, 28 Oct 2013 13:00:14 -0000
-Message-Id: <160432516299.22617.8272285760088780303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 28 Oct 2013 13:04:30 -0000
+Message-Id: <160432516305.22617.16245025183704609271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 0cba7de7f6cdcf84c9b75d29041c475aedeb45c9
-    new: 6fffcfa7c0fc438d3667b4eb2074d94f69c12c7b
-  - ref: refs/heads/review-separate-out-kernfs
-    old: 6b8cc297f5b00612a5f19f409b032a39cadd2183
-    new: cd92dbefc358e4cca9de344ef8291229097980dd
+  - ref: refs/heads/master
+    old: 5b5f62794e5490f6f168d326244d22f6585c6280
+    new: d4453aeb8df6b076410c3a13d358f769ceef0a16
