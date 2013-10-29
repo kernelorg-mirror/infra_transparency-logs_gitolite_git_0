@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Tue, 29 Oct 2013 00:10:18 -0000
-Message-Id: <160432517053.22617.15136106011713671497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 29 Oct 2013 00:34:34 -0000
+Message-Id: <160432517061.22617.1335300734217626807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/swiotlb-xen-9.1
-    old: 0000000000000000000000000000000000000000
-    new: 6b42a7eafb25ae9fda1708c501661384d1f60482
+  - ref: refs/heads/master
+    old: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
+    new: c9ca72fc568403db192e199b752c9c253e5f5fd9
