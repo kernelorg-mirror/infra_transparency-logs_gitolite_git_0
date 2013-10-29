@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 29 Oct 2013 18:52:43 -0000
-Message-Id: <160432518200.22617.767017909141491655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Tue, 29 Oct 2013 18:54:13 -0000
+Message-Id: <160432518211.22617.8887453494367253851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/kvm-arm64/for-3.13
-    old: 0000000000000000000000000000000000000000
-    new: 737d4beefbd1fbe9fe9f2091d1d8100da9db3f2a
+  - ref: refs/heads/master
+    old: bc4595b758db203cdc6220c1a407691f31f75826
+    new: db83e2860de5ca298260a063d9e65ddd73d6de5e
