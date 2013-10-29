@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 29 Oct 2013 16:37:34 -0000
-Message-Id: <160432518042.22617.10768224916638773881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+Date: Tue, 29 Oct 2013 16:52:30 -0000
+Message-Id: <160432518049.22617.18120395389152430168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
 changes:
-  - ref: refs/heads/linux-3.2-stable
-    old: 18cd93693686c29f4187bca87dbc6ad9f50e208c
-    new: 2d90ebba409b4c10a6a484ea581f55f10f0bc2b0
+  - ref: refs/heads/devel
+    old: 6af148b0724ad829886442bb085cd4b80a42c06e
+    new: 38ad5cd3cf3499be51022af2f9b0851e0f05275c
+  - ref: refs/heads/master
+    old: 162bdafa46bfbc10c564de3c1aca2708440181e8
+    new: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
