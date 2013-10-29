@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Tue, 29 Oct 2013 23:37:57 -0000
-Message-Id: <160432518623.22617.12746023722825170899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 29 Oct 2013 23:42:58 -0000
+Message-Id: <160432518634.22617.17187122371238000222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/master
-    old: 2e273960c5830c421a96addff112ef9576c79b7c
-    new: b2e1b68046b472d545dea570f7be9fa25dabbd20
+  - ref: refs/heads/char-misc-next
+    old: 7c65e29250a3154cac18b527b6ccfc61f8f08c58
+    new: 75f0aef6220dc1e73bed238e57b20544ef4f38ec
