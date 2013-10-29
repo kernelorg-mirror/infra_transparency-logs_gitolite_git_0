@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 29 Oct 2013 11:07:29 -0000
-Message-Id: <160432517601.22617.4772190977767620903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 29 Oct 2013 11:14:58 -0000
+Message-Id: <160432517608.22617.10546314599438906583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/linux-3.10
-    old: a3fc1f0c79e223e621553c9c738f1bc7eef0c6a2
-    new: bea367f1b0740fe0406047718a369f5a7a217c5a
+  - ref: refs/heads/master
+    old: fe74c46d1101188703d5353f60902e478f0b520d
+    new: c9902d2b50b9c95f005f62092338d180b04caba1
