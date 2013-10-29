@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Tue, 29 Oct 2013 09:20:11 -0000
-Message-Id: <160432517458.22617.8222254342281688474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
+Date: Tue, 29 Oct 2013 09:24:36 -0000
+Message-Id: <160432517466.22617.12312805322412250231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+repo: pub/scm/linux/kernel/git/next/linux-next-history
 changes:
-  - ref: refs/heads/akpm
-    old: fe79026b1519869a784e3fb773c890935a6de63c
-    new: 58a3acb931865f4a3f7fb0ba13b8538b6d485320
-  - ref: refs/heads/akpm-base
-    old: 45c4ea0c4c1b8abffb575b865243fd1c69bbecd9
-    new: f94cb45b836d4cec9b6e9104fdb037c4f129ad21
   - ref: refs/heads/master
     old: a0cf1abc25ac197dd97b857c0f6341066a8cb1cf
     new: 67d78b983881ae12da6932c9e50b87c54fcc3f78
-  - ref: refs/heads/stable
-    old: 4b97280675f45c1650ee4e388bd711ecbb18c4b4
-    new: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
   - ref: refs/tags/next-20131029
     old: 0000000000000000000000000000000000000000
     new: f4cfe621fe4d4181ab334804c4ea20538f423568
