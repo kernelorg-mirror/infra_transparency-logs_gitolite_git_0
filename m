@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/oprofile
-Date: Tue, 29 Oct 2013 15:17:04 -0000
-Message-Id: <160432517869.22617.3183036341215521236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 29 Oct 2013 15:37:42 -0000
+Message-Id: <160432517881.22617.211365885393187379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/oprofile
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: f722406faae2d073cc1d01063d1123c35425939e
-    new: b574ae8c6a02a99cf7723c009256005112eb5676
+  - ref: refs/heads/staging-next
+    old: eb3836cefcc315c53ba25cb589f7b06aa962578b
+    new: 8cf9ff570b73273c6439ade681466c87199a8104
