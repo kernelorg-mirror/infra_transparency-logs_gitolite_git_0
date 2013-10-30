@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 30 Oct 2013 23:12:44 -0000
-Message-Id: <160432520111.22617.8449311645372540677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Wed, 30 Oct 2013 23:39:03 -0000
+Message-Id: <160432520122.22617.9564696512962636147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 3209497aab5f5b16a729bdfcf8d8c94ce4f5fafa
-    new: 6f985bd5a6562b172d5425d9c4f0d565123442ea
+  - ref: refs/heads/master
+    old: 734c0ca2cabf96e2ac1abe6e1b0968d0b5b03b11
+    new: 9bea14ff6b64f3fe56af2d93ca70ac56b355027e
