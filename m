@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 30 Oct 2013 17:23:29 -0000
-Message-Id: <160432519697.22617.1585408482355652597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Wed, 30 Oct 2013 17:24:57 -0000
+Message-Id: <160432519706.22617.11952116576475217883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 4192c74940e23da727eb02b7b4ee779dde2f670a
-    new: 1c1365e374bfadf908eae02cded7abb9e672c9d4
+  - ref: refs/heads/next-signature-template
+    old: e9ab5d7022c0adcd45f2fece37793bfb83a94815
+    new: d8d03a041af5fe825d38e7e618ae5f505d911d6a
