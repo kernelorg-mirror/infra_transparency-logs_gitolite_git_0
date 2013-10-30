@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Wed, 30 Oct 2013 15:55:04 -0000
-Message-Id: <160432519449.22617.17122639807602551974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 30 Oct 2013 16:09:40 -0000
+Message-Id: <160432519459.22617.14627276509356402615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: e88f53074274d5187078c2cc31ff7ab2eb40bad1
-    new: 5d66c403f3f77be9df1b5c0691f4e6a25bec05b2
+  - ref: refs/heads/staging-next
+    old: b1bdd4d3ed3b501063d81618be547be0cfe61b0f
+    new: cf975772ad15de8cd0c543417d8536e8200514e5
