@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 30 Oct 2013 17:44:00 -0000
-Message-Id: <160432519726.22617.9940042095361668084@gitolite.kernel.org>
+Date: Wed, 30 Oct 2013 17:44:13 -0000
+Message-Id: <160432519737.22617.17204315847876588346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,21 @@ service: git-receive-pack
 user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: 6fc16e58adf50c0f1e4478538983fb5ff6f453d4
-    new: c4a4ddaefbef3c5135c3167bd5e067859d71e84c
-  - ref: refs/heads/master
-    old: 314a25d4c9ae9194a9cb162343f69cf499668f56
-    new: 72669564df02d3c28180435a0b46d2c0db91570f
-  - ref: refs/heads/upstream
-    old: ed24fee24a6be9568b1ee30209bafe4dad66be0e
-    new: 7314e613d5ff9f0934f7a0f74ed7973b903315d1
+  - ref: refs/tags/v3.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: e271e342a6202340459998d713188d1ad6d32cb6
+  - ref: refs/tags/v3.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
+  - ref: refs/tags/v3.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
+  - ref: refs/tags/v3.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
+  - ref: refs/tags/v3.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
+  - ref: refs/tags/v3.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
