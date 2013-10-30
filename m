@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Wed, 30 Oct 2013 20:11:00 -0000
-Message-Id: <160432519876.22617.11860438206581304744@gitolite.kernel.org>
+Date: Wed, 30 Oct 2013 20:11:12 -0000
+Message-Id: <160432519884.22617.15264920809456502177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: aegl
 repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
   - ref: refs/heads/next
-    old: d37bbb3ac5c6da89b4cce0cc59ea1abbaf123f66
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
