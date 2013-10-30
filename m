@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 30 Oct 2013 21:33:37 -0000
-Message-Id: <160432519995.22617.17162202721879298078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 30 Oct 2013 21:37:30 -0000
+Message-Id: <160432520006.22617.7036827228597946563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/topic/ml26124
-    old: 0000000000000000000000000000000000000000
-    new: 8b4b30365ce6cefe4193f439ac7263bb2cdd66fd
+  - ref: refs/heads/bleeding-edge
+    old: 3d0f97a3d5c60a90c247413915ee9f837894af5e
+    new: d3a9d0238da4bb81a4aed4e80549041a122707d8
