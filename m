@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Wed, 30 Oct 2013 17:45:06 -0000
-Message-Id: <160432519757.22617.11031824503586123165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Wed, 30 Oct 2013 17:46:54 -0000
+Message-Id: <160432519768.22617.15312392000964076779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/tags/v3.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: e271e342a6202340459998d713188d1ad6d32cb6
-  - ref: refs/tags/v3.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
-  - ref: refs/tags/v3.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
-  - ref: refs/tags/v3.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
-  - ref: refs/tags/v3.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
-  - ref: refs/tags/v3.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
+  - ref: refs/heads/next-trusted-keys
+    old: dc63f66a08ee538c487807c9070b3f6cecc735e4
+    new: 5b88166556cd9d8ee7942df75d6646a20268091d
