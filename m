@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/oprofile
-Date: Thu, 31 Oct 2013 14:51:41 -0000
-Message-Id: <160432520794.22617.12956950132646604197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 31 Oct 2013 14:51:51 -0000
+Message-Id: <160432520802.22617.13220474792896768898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/oprofile
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/edac
-    old: 7be558b0dbd30977535db86adb7e839c8ac7021e
-    new: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
   - ref: refs/heads/for-next
-    old: 7be558b0dbd30977535db86adb7e839c8ac7021e
-    new: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
-  - ref: refs/heads/master
-    old: 7be558b0dbd30977535db86adb7e839c8ac7021e
-    new: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
+    old: 710d49ebac8cdf282dc49c86cb45e2be625168ff
+    new: 5041411519cb6094153078688bec64167501eb4d
