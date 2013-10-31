@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 31 Oct 2013 13:45:33 -0000
-Message-Id: <160432520728.22617.4754877952522597540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 31 Oct 2013 13:46:42 -0000
+Message-Id: <160432520737.22617.2117585217934894939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 5eaf3a88f34de10c5756375cb0efaa8ff81eea74
-    new: 043251a8bca898c87bc043d51bf12fe0ba4acf25
+  - ref: refs/heads/perf/urgent-callchain-speedup
+    old: 28ab3a096fbe51efda294f9465a7f6e4f69612c5
+    new: bc70cbc61b64236acc3a5d841cf808c996990027
