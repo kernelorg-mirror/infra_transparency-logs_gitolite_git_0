@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pkl/squashfs-next
-Date: Thu, 31 Oct 2013 20:49:35 -0000
-Message-Id: <160432521485.22617.11402573847546018696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 31 Oct 2013 21:53:45 -0000
+Message-Id: <160432521495.22617.7593996108095043794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/linux/kernel/git/pkl/squashfs-next
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 026f8f612a137324869b6dbdf1d526d176e1766e
-    new: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
+  - ref: refs/heads/next
+    old: d570142674890fe10b3d7d86aa105e3dfce1ddfa
+    new: 81e87e26796782e014fd1f2bb9cd8fb6ce4021a8
+  - ref: refs/heads/queue
+    old: eef76ea96e40c54760411136dcdb6ba460d383a5
+    new: 81e87e26796782e014fd1f2bb9cd8fb6ce4021a8
