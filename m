@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 31 Oct 2013 10:56:41 -0000
-Message-Id: <160432520571.22617.11316284879962418373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gorcunov/linux-cr
+Date: Thu, 31 Oct 2013 11:01:52 -0000
+Message-Id: <160432520582.22617.12686178938445244721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gorcunov
+repo: pub/scm/linux/kernel/git/gorcunov/linux-cr
 changes:
-  - ref: refs/heads/master
-    old: fb63d52116f65a4bbf0b0dde8f9b7fd74b78a0f1
-    new: 40819642b7981f374b1b1a629191c579d61eb1cd
+  - ref: refs/heads/lkvm
+    old: 0a8915d3a3d4fe2b6b6966ddf00c367fab4c42e4
+    new: d6894370c57c3651c74d9465d852cd6a71456aa1
