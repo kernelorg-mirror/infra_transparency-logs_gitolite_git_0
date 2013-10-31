@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Thu, 31 Oct 2013 06:52:22 -0000
-Message-Id: <160432520218.22617.13275096410453550868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 31 Oct 2013 07:21:59 -0000
+Message-Id: <160432520229.22617.14426941874955524940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/perf/cumulate-v2
-    old: 0000000000000000000000000000000000000000
-    new: 82ccf96dd05f4c5e8e27d99fea8d0e38695106f8
+  - ref: refs/heads/clocksource
+    old: c93031270dfb9b60dba1fc63073406e31acfc7b4
+    new: 7d4f7ac81a7f9134fe7e06941c365312d1de49dc
