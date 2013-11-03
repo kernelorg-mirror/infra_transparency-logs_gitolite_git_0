@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 03 Nov 2013 10:16:18 -0000
-Message-Id: <160432522969.22617.5880540118765234557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
+Date: Sun, 03 Nov 2013 13:33:37 -0000
+Message-Id: <160432522976.22617.14720367249423784804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/random
 changes:
-  - ref: refs/heads/auto-latest
-    old: fb5abcd2652315b6094250254a73ae5089fab487
-    new: f497c33a948932e2a11b71d1ea07b2eedbc2f0d7
-  - ref: refs/heads/master
-    old: 541fa452d87ed62e2665b27228b16a6e989dd222
-    new: 7fec6cd9668cedcf78536e5d0f3017861f5716e2
+  - ref: refs/heads/dev
+    old: f80bbd8b92987f55f26691cd53785c4a54622eb0
+    new: 8aaa43c6f8dcae345a137ccfcd5fd9b3d5e88b87
