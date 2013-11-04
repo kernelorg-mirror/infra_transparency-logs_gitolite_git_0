@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
-Date: Mon, 04 Nov 2013 17:39:31 -0000
-Message-Id: <160432524130.22617.16709586900784994565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 04 Nov 2013 17:50:53 -0000
+Message-Id: <160432524141.22617.3489982336171703565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/mfd-next
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 424aab72933cf1afafdeccf2760a74fe3a2fb7b4
-    new: 5e90169c5a02da69a1ef721bea7a823e9e48fcb6
+  - ref: refs/heads/perf/mmap1
+    old: ae531361a7ce7809ba4fe1dbbc0939edae6d5eff
+    new: 0000000000000000000000000000000000000000
