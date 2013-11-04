@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 04 Nov 2013 14:40:41 -0000
-Message-Id: <160432523946.22617.3054490383552921894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 04 Nov 2013 14:42:49 -0000
+Message-Id: <160432523958.22617.3461891131760350938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/perf/mmap1
-    old: 0000000000000000000000000000000000000000
-    new: ae531361a7ce7809ba4fe1dbbc0939edae6d5eff
+  - ref: refs/heads/master
+    old: 5e01dc7b26d9f24f39abace5da98ccbd6a5ceb52
+    new: be408cd3e1fef73e9408b196a79b9934697fe3b1
