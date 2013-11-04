@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Mon, 04 Nov 2013 17:53:24 -0000
-Message-Id: <160432524171.22617.18361341295003797785@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 04 Nov 2013 18:11:29 -0000
+Message-Id: <160432524181.22617.3263881626919513469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/regmap-v3.13
-    old: 0000000000000000000000000000000000000000
-    new: bb1bdbe5ea58a581d52be1362cbbb67dff4eb0fd
+  - ref: refs/heads/master
+    old: bd75bd816eccc17473e641dd9fb7a64da280e111
+    new: d0682a5f25349f2f50f1faed154d759334cc2ef7
