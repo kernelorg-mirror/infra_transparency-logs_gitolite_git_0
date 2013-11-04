@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Mon, 04 Nov 2013 08:41:45 -0000
-Message-Id: <160432523521.22617.14407522778201942112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
+Date: Mon, 04 Nov 2013 08:42:54 -0000
+Message-Id: <160432523530.22617.5294015776117263717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/mfd-next
 changes:
   - ref: refs/heads/master
-    old: 7ba02941bb2f49f559fef76f2afe6920f8111d92
-    new: 466d91c2db23c39df054ec6d763c278867d82849
+    old: 4c78b520ee8f9c4b085912f1db2f1308f7ae5890
+    new: 424aab72933cf1afafdeccf2760a74fe3a2fb7b4
