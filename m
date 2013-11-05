@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 05 Nov 2013 16:47:53 -0000
-Message-Id: <160432525347.22617.13999560805898627748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 05 Nov 2013 17:18:08 -0000
+Message-Id: <160432525356.22617.5267728188128990021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/xen/tip
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/stable/for-jens-3.13
-    old: f76222e24d228f205532be2d793f7d532035da89
-    new: 982ea38bff809c0123a56ebb5830cea3be7e6caa
+  - ref: refs/heads/pci
+    old: 148e04379dd7095873c5fe15c11707f5e9810500
+    new: bf5a43cd1d9ccc33b7a5715c9304bcd2c619cd39
