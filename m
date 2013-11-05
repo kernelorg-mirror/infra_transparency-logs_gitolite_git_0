@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 05 Nov 2013 08:55:50 -0000
-Message-Id: <160432524821.22617.7306472594251907478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Tue, 05 Nov 2013 09:26:33 -0000
+Message-Id: <160432524829.22617.13603057596923570145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/auto-latest
-    old: f497c33a948932e2a11b71d1ea07b2eedbc2f0d7
-    new: fa1471b9ac4ee9f9b92a7879a3a7ae42830d261e
+  - ref: refs/heads/for-next
+    old: 16f60ab14ce26db539862c5511b02e250ed28743
+    new: ce128de6260f86a990ed44a697f26d0859684f28
