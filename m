@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 06 Nov 2013 20:47:56 -0000
-Message-Id: <160432526550.22617.9030454767190679008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Wed, 06 Nov 2013 21:04:33 -0000
+Message-Id: <160432526557.22617.5081699885093808532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/master
-    old: 30e472c9a11dcdd02e2b38b510c27cc3deb95931
-    new: a7533dbd90c821b2db04aa53168a4d0f4259ea6d
+  - ref: refs/heads/for-linus
+    old: f6b6f3587e4b3e089600361148c00a2fc066dff6
+    new: e10622bbc0b4e1358a8ca369dde75a9504558425
