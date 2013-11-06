@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Wed, 06 Nov 2013 21:04:33 -0000
-Message-Id: <160432526557.22617.5081699885093808532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 06 Nov 2013 21:36:14 -0000
+Message-Id: <160432526564.22617.5460529999955711892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: konrad
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/for-linus
-    old: f6b6f3587e4b3e089600361148c00a2fc066dff6
-    new: e10622bbc0b4e1358a8ca369dde75a9504558425
+  - ref: refs/heads/devel/for-linus-3.13
+    old: ce5be5a16359962f78f0203f0ed7ad6d489492ab
+    new: f15294e7e29065e977d83892dca70f31125a79e5
