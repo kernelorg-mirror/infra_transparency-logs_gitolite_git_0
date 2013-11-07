@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Thu, 07 Nov 2013 19:32:06 -0000
-Message-Id: <160432528021.22617.6535867188498507915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 07 Nov 2013 19:34:21 -0000
+Message-Id: <160432528032.22617.14749607822743219740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/network/ethtool/ethtool
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 0bc345b543f98ec4c16b5cd0bea747c3dcbf968c
-    new: c4489fb1eb0219c0426e06f9d15183ee34a72faa
+    old: be408cd3e1fef73e9408b196a79b9934697fe3b1
+    new: a1212d278c05ca0a38f5cbd7ae90ac2e367228a8
