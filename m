@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 07 Nov 2013 20:45:24 -0000
-Message-Id: <160432528167.22617.13713189104853266151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pkl/squashfs-next
+Date: Thu, 07 Nov 2013 20:51:42 -0000
+Message-Id: <160432528178.22617.17111497917707132100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: pkl
+repo: pub/scm/linux/kernel/git/pkl/squashfs-next
 changes:
-  - ref: refs/heads/for-next
-    old: 4cedf54429382fd6259079d76f37e0d98f20d964
-    new: 554fa80a3386ae860fbcffdbb2985094480a193a
+  - ref: refs/heads/master
+    old: 8ae6a7f5a3a8acfe91af30eddde8a6c87ec87801
+    new: 6c11c05c79b2c0188673d01f8025cbff2b57c72a
