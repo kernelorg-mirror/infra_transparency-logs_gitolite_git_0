@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 07 Nov 2013 21:16:28 -0000
-Message-Id: <160432528208.22617.13542475218143570626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Thu, 07 Nov 2013 21:38:52 -0000
+Message-Id: <160432528218.22617.3765283320522934519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/for-next
-    old: 554fa80a3386ae860fbcffdbb2985094480a193a
-    new: a45a864e6ca24ec1a4ba6d0aa89e62b69db68efd
+  - ref: refs/tags/master-2013-11-07
+    old: 0000000000000000000000000000000000000000
+    new: 3c57e865cfb2dcbb48fdfa08e7d4e3479e9b40f0
