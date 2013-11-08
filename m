@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 08 Nov 2013 13:32:34 -0000
-Message-Id: <160432528872.22617.6373487473929302976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rric/oprofile
+Date: Fri, 08 Nov 2013 13:34:06 -0000
+Message-Id: <160432528882.22617.10097848734754759527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: rric
+repo: pub/scm/linux/kernel/git/rric/oprofile
 changes:
+  - ref: refs/heads/edac
+    old: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
+    new: 78cfbf0bbf6e085fd71e156c6147d205fba29f2b
+  - ref: refs/heads/for-next
+    old: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
+    new: 8884754b253491cdc4a15a0937c909148f19ba10
   - ref: refs/heads/master
-    old: fcd2812197783c3524ff9a0544ac93894b9c443f
-    new: e9c52e40fb65decb7d5cd55b5afad22ac1f95ea7
+    old: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
+    new: 8884754b253491cdc4a15a0937c909148f19ba10
