@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Sat, 09 Nov 2013 10:39:09 -0000
-Message-Id: <160432529635.22617.15452040261310621777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Sat, 09 Nov 2013 11:27:23 -0000
+Message-Id: <160432529645.22617.11748935290694921092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/master
-    old: dcd607718385d02ce3741de225927a57f528f93b
-    new: 51f3773bdeecf6ec48647dbfea335be4e507da0b
+  - ref: refs/heads/ummunot
+    old: e83c4b87d0820a4ab5c4b14f848bb0eb4a161601
+    new: 66a3d52926de0bf198c0c2d5f445d1d02423238c
