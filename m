@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-next
-Date: Mon, 11 Nov 2013 22:47:44 -0000
-Message-Id: <160432531431.22617.15485881580449503596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 11 Nov 2013 22:59:11 -0000
+Message-Id: <160432531439.22617.7601571102952051383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/mfd-next
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 5e90169c5a02da69a1ef721bea7a823e9e48fcb6
-    new: 90b128ed1557c2f523995a379a53e5105891ecf8
+  - ref: refs/heads/pu
+    old: b20b17298c34a96ed22b520df19469be850d961a
+    new: 5c2721ddc37c8985fed08a82a1fe887235ce5463
