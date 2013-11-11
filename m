@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 11 Nov 2013 10:59:30 -0000
-Message-Id: <160432530670.22617.8166617885952162946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 11 Nov 2013 11:19:01 -0000
+Message-Id: <160432530680.22617.15229637547747668303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for_linus
-    old: 721a769c034204e8e5f6ca4ecbff249e0225333b
-    new: 7ba3ec5749ddb61f79f7be17b5fd7720eebc52de
+  - ref: refs/heads/next
+    old: 1b2ca42267fe8c4e909312f2b83dfef882cf6234
+    new: ede582224231e64e41af0f89117a302580a2da2e
+  - ref: refs/heads/queue
+    old: 1b2ca42267fe8c4e909312f2b83dfef882cf6234
+    new: ede582224231e64e41af0f89117a302580a2da2e
