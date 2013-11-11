@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Mon, 11 Nov 2013 10:01:42 -0000
-Message-Id: <160432530641.22617.9267303656381610968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 11 Nov 2013 10:21:29 -0000
+Message-Id: <160432530649.22617.11832692024667153372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: f1d452af4a353380483b916a3e1c44fc8eb796b7
-    new: ffbada4298c7aed059bb99a8d553d6dd555963c0
+  - ref: refs/heads/for-3.13/upstream
+    old: 6d60332610e213b8a5a8deaecfd7d561de1e98e4
+    new: ae2aa3a512fa5f50f67feba9e66bc2efb394bd63
+  - ref: refs/heads/for-next
+    old: 5565999d28d086f497d338030878ea0dc38f458a
+    new: 98939883c6d546aae801b8cad0b82ade096c60c6
