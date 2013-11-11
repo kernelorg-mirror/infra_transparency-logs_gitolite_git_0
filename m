@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 11 Nov 2013 18:50:09 -0000
-Message-Id: <160432531198.22617.3536497941333329885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Mon, 11 Nov 2013 18:50:08 -0000
+Message-Id: <160432531205.22617.990139059254639871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/x86-uv-for-linus
-    old: 879d5ad0dc3b096170c8f985b1465de5dca88de8
-    new: e379ea82dd53a5cc8e3ac0b7899a8012006c712c
+  - ref: refs/heads/for-next
+    old: fdb13b436dd1f39c3e829f3ccdf796257e03f47d
+    new: f74ec7f70808f009929cce0928639b9f6b66983d
