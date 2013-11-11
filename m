@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 11 Nov 2013 20:20:01 -0000
-Message-Id: <160432531297.22617.11120326135167322450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 11 Nov 2013 20:23:32 -0000
+Message-Id: <160432531304.22617.2856425554256519647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 793a057e5a2ffae2a21da41f5a6fd17ed7cf540d
-    new: e73678ff591168c6ea74a3cd198e44d530436a0b
+  - ref: refs/heads/ps3-queue
+    old: daca595b58380e3c8fba675b0b39f664172764fb
+    new: 1e30aace4545a7ea0d7be331a487072052e1b144
