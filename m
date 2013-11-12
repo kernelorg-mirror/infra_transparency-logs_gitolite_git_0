@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 12 Nov 2013 18:13:06 -0000
-Message-Id: <160432532123.22617.16233455232011420652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 12 Nov 2013 19:43:44 -0000
+Message-Id: <160432532130.22617.5368256665536695894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-next
-    old: e67df7acf867b654c6eca7d08ee0452e9c5e4534
-    new: 7b6b2bc98c0303b7f043ad5b35906f833e56308d
+  - ref: refs/heads/pci
+    old: f3071a9ccf5eacf0bc45752da22bfa09975b14d2
+    new: 795d8e84244ea00738ca436bc4c9fcac53e0fb8f
