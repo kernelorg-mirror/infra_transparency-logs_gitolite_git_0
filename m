@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 12 Nov 2013 03:12:08 -0000
-Message-Id: <160432531525.22617.2118262043578675625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Tue, 12 Nov 2013 03:44:48 -0000
+Message-Id: <160432531535.22617.7771280041204701183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: hpa
+repo: pub/scm/libs/klibc/klibc
 changes:
   - ref: refs/heads/master
-    old: 39cf275a1a18ba3c7eb9b986c5c9b35b57332798
-    new: 9b66bfb28049594fe2bb2b91607ba302f511ce8b
+    old: 25a66fa8d8623fae267f6807b56438cd7c40e034
+    new: ae486867270e13d3829c4eadc9472a531b61a98d
