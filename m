@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 12 Nov 2013 09:55:02 -0000
-Message-Id: <160432531824.22617.10525408663805293158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Tue, 12 Nov 2013 10:30:20 -0000
+Message-Id: <160432531833.22617.2509073351269898371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/features
-    old: de9587a2f54d2d0063f0dbc775328129b9daaaa2
-    new: b445cb4eb40353414d7137f6dc1eed26b94e439c
-  - ref: refs/heads/fixes
-    old: e6036c0b88962df82a8853971b86a55f09faef40
-    new: b445cb4eb40353414d7137f6dc1eed26b94e439c
-  - ref: refs/heads/for-linus
-    old: de9587a2f54d2d0063f0dbc775328129b9daaaa2
-    new: b445cb4eb40353414d7137f6dc1eed26b94e439c
   - ref: refs/heads/master
-    old: be408cd3e1fef73e9408b196a79b9934697fe3b1
-    new: 10d0c9705e80bbd3d587c5fad24599aabaca6688
+    old: a065721df15f893f8eeb847e5804ed268dcfd943
+    new: f0cb7d3ad75a13a52ab9033689729b44a083ccc4
