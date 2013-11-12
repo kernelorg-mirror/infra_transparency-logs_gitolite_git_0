@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Tue, 12 Nov 2013 01:47:41 -0000
-Message-Id: <160432531495.22617.3587141074377650431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/olof/chrome-platform
+Date: Tue, 12 Nov 2013 02:35:13 -0000
+Message-Id: <160432531506.22617.5676939943406848722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: olof
+repo: pub/scm/linux/kernel/git/olof/chrome-platform
 changes:
-  - ref: refs/heads/ima-fixes
-    old: acff4febb3730cc150683645758dbfe69ca20107
-    new: d24ccc559bc9f276745db2a9bced500c0118e9e6
+  - ref: refs/heads/master
+    old: 56a9c64672f4c9e7942fa2fa847ad0b16ffcb9b1
+    new: abcc79baf201e18541cb420ff43621e61b5bd37f
