@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Tue, 12 Nov 2013 14:11:51 -0000
-Message-Id: <160432531987.22617.11715303016657521376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 12 Nov 2013 14:17:40 -0000
+Message-Id: <160432531996.22617.14912743894377828099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-linus-3.13-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 681f71f633bfc23192fbf1ae76d02209063cdf15
+  - ref: refs/heads/master
+    old: b8095d25bae0588dfce8a62169f6db5496cf45c5
+    new: 74aad572e047ebb24c3d033001eab6d833fe02b3
