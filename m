@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-fixes
-Date: Tue, 12 Nov 2013 12:41:32 -0000
-Message-Id: <160432531946.22617.15130519177865707592@gitolite.kernel.org>
+Date: Tue, 12 Nov 2013 12:41:51 -0000
+Message-Id: <160432531953.22617.16676789747639275900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,51 @@ service: git-receive-pack
 user: steve
 repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-fixes
 changes:
-  - ref: refs/heads/master
-    old: 7bd9ee58a4fe026514266757e812cb89c3c945eb
-    new: d4ee95d66497c75ebcacfd603470c2814805901b
+  - ref: refs/tags/gfs2-merge-window
+    old: 0000000000000000000000000000000000000000
+    new: a6c2f97c3ba9fbd4c31abdfd77ddc89a1e5f2b67
+  - ref: refs/tags/v3.11
+    old: 0000000000000000000000000000000000000000
+    new: bedaca4e311e2c2abe0a215ee2b25c133e435211
+  - ref: refs/tags/v3.11-rc2
+    old: 0000000000000000000000000000000000000000
+    new: c97e1dd9202cbfdf214208c934a021ac73b5a7d4
+  - ref: refs/tags/v3.11-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 92f65bf9283c618ce157027b2fbcee82156b4c5c
+  - ref: refs/tags/v3.11-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 458a49f2e1c379ab07a3fd59894ae7050360b1fc
+  - ref: refs/tags/v3.11-rc5
+    old: 0000000000000000000000000000000000000000
+    new: e49ee8a9d47753e7cd0f6e1827a95c436bc7544c
+  - ref: refs/tags/v3.11-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
+  - ref: refs/tags/v3.11-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 99c0aead9dbef77b6a09f11d34b6867f3b352efe
+  - ref: refs/tags/v3.12
+    old: 0000000000000000000000000000000000000000
+    new: 71572a0f766f454071277744c98cab00dad5efc9
+  - ref: refs/tags/v3.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c59c557446a6ddb3260df207048d7b0a876d981c
+  - ref: refs/tags/v3.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: e271e342a6202340459998d713188d1ad6d32cb6
+  - ref: refs/tags/v3.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
+  - ref: refs/tags/v3.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
+  - ref: refs/tags/v3.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
+  - ref: refs/tags/v3.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
+  - ref: refs/tags/v3.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
