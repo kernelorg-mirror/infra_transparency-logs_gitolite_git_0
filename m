@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Tue, 12 Nov 2013 20:45:00 -0000
-Message-Id: <160432532259.22617.11857769073299172696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/olof/chrome-platform
+Date: Tue, 12 Nov 2013 21:37:36 -0000
+Message-Id: <160432532266.22617.7443504391348652834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: olof
+repo: pub/scm/linux/kernel/git/olof/chrome-platform
 changes:
-  - ref: refs/heads/for-linus
-    old: 1bda19eb73d68b304148e67253e47cef049a419d
-    new: 91aef86f3b8ab0685d930a5468254384513d1c97
+  - ref: refs/heads/master
+    old: abcc79baf201e18541cb420ff43621e61b5bd37f
+    new: dfdd3544297190efb6aa76fb49ab96e2505acc69
