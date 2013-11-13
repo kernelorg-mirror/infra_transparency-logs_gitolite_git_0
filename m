@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 13 Nov 2013 13:21:51 -0000
-Message-Id: <160432532645.22617.15823627298153355585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 13 Nov 2013 13:25:25 -0000
+Message-Id: <160432532654.22617.15709127570265973937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/tags/efi-urgent
-    old: c5fb4026d7e649f302d1679ab8cfddeec841a625
-    new: 48c1c11a4d9667160f108946e2cd16fea94fe97b
+  - ref: refs/heads/topic/lp3971
+    old: 0a3ee93a3226a951dc32197f6fcfb1b535fbabf4
+    new: 56dde80a1a62b1f84f9ba7d2aee267dc9476ee58
