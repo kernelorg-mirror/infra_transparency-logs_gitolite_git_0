@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 13 Nov 2013 09:43:23 -0000
-Message-Id: <160432532562.22617.11104280464456592612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 13 Nov 2013 11:15:22 -0000
+Message-Id: <160432532572.22617.16304975540476930294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 9908df0bd1d295074bf19876d4d929191a2495bf
-    new: 97e6ed3289d00c116a6c0670ace5c8510f21367d
+    old: fcf2331ada5d09140393f35bbd2d634803407320
+    new: a7579647d7ba58b7199d5551dbca96e1af3c6fe7
