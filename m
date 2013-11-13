@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 13 Nov 2013 13:28:43 -0000
-Message-Id: <160432532676.22617.5462395272218963308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
+Date: Wed, 13 Nov 2013 13:37:08 -0000
+Message-Id: <160432532685.22617.15153539459508250048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: padovan
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
 changes:
-  - ref: refs/heads/topic/davinci
-    old: 32ea3944436ca9e73677f9d844289780f255d45a
-    new: 3562792f0659d345f6359f20f7a2f8dbe8c4ed1e
+  - ref: refs/heads/master
+    old: 3244d4a55c95708b0fa6fd820a9009534ed08a5f
+    new: 86ca9eac31d0d8c4fe61b5726e6d63197bc435a6
