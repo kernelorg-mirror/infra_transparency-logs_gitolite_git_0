@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 13 Nov 2013 19:51:17 -0000
-Message-Id: <160432533768.22617.192270770879725306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 13 Nov 2013 20:02:23 -0000
+Message-Id: <160432533779.22617.11135830695576946470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/sched-urgent-for-linus
-    old: 62d08aec6a9f4b45cc9cba1e3b2855995df133e6
-    new: 85b088e934b9943322bfe37077289ae60f1b3414
+  - ref: refs/heads/master
+    old: 97e6ed3289d00c116a6c0670ace5c8510f21367d
+    new: 901b794049b40fdd68322b669574d9d77ac8c353
