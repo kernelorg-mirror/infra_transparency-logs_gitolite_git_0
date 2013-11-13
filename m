@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 13 Nov 2013 12:02:12 -0000
-Message-Id: <160432532616.22617.11170824405925782818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 13 Nov 2013 12:22:07 -0000
+Message-Id: <160432532624.22617.9703060556266935500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/tags/fbdev-3.13
-    old: 1ce04737edc532767d6b08b016637ff5c0c8dd81
-    new: ffee0e3f44fac70c74a506d7e0a34932d3b84f02
+  - ref: refs/heads/master
+    old: 1d50dfe6025126c38b1d23815360bd48e9e8c24c
+    new: a3bfaa191958c4b70d6c674f972c3b911f8b1bfa
