@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-tests
-Date: Wed, 13 Nov 2013 15:15:29 -0000
-Message-Id: <160432533599.22617.15442506765805580124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 13 Nov 2013 15:47:03 -0000
+Message-Id: <160432533606.22617.2584028111963041860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/linux/kernel/git/clrkwllms/rt-tests
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/work
-    old: 322050cefa1ae7b6f7a5bfc1e912f994b774c38e
-    new: a04e2ed6c44cae0da642990a958adf8c13fa2f46
+  - ref: refs/heads/wip
+    old: af841c6b7f325c31a1636b9509217f6b55870e14
+    new: 5fca908e3c7f2527f65f8b423046c3641d684fe5
