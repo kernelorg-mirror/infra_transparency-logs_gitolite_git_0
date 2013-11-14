@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 14 Nov 2013 01:04:51 -0000
-Message-Id: <160432533986.22617.8075204146657982688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/dmaengine
+Date: Thu, 14 Nov 2013 01:13:17 -0000
+Message-Id: <160432533997.22617.9912765963010038497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/dmaengine
 changes:
-  - ref: refs/heads/fixes
-    old: 22b7016c3b1880bb45c7fa8c4c43167c36daaa07
-    new: 426735692764506851776c9207c121da4f116549
-  - ref: refs/heads/for-next
-    old: db0a59ad4ed995d0f57fa961dc8d8a8282e837c6
-    new: 514b835c124e78f8b83f84d966002a5bc4d5532a
+  - ref: refs/heads/next
+    old: 4a43f394a08214eaf92cdd8ce3eae75e555323d8
+    new: 6c812a65c780b4e9c1ee8b71cd23569b775a3ab7
