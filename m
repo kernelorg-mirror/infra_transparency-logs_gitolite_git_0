@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 14 Nov 2013 13:57:42 -0000
-Message-Id: <160432534669.22617.5891683783695299223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Thu, 14 Nov 2013 14:03:50 -0000
+Message-Id: <160432534676.22617.18118033098322976539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/heads/master
-    old: 9ad9540f7d8f1d8d485905ff00b10d3f2e4a6379
-    new: d311204d6d87d5aa6c93125b193f22857297dabc
+  - ref: refs/heads/topic/kbuild-fixes-for-next
+    old: 0000000000000000000000000000000000000000
+    new: 3cdcf7369cdb3406c61090e453b78cb8d4882ef8
