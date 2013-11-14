@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 14 Nov 2013 14:13:45 -0000
-Message-Id: <160432534714.22617.605087386449617496@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 14 Nov 2013 14:17:34 -0000
+Message-Id: <160432534724.22617.8532345539814192910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: 9bbe4723e65c11e5c68e0995495b3d36121278a6
-    new: 0ee2886896a6e2949b4fd4d04e29607f388e1ff0
+    old: a710cd371ad34efc385aaf416dc314b1f6b43d0f
+    new: 7e2d1eca9c864139cba8ab7f82912ed3d29045fc
