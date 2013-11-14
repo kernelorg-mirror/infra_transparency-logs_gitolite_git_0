@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Thu, 14 Nov 2013 16:25:01 -0000
-Message-Id: <160432534841.22617.17614243421104545197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 14 Nov 2013 16:25:10 -0000
+Message-Id: <160432534850.22617.1732651785796828626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 57f5f146648d5bbe60ab77ac2ef676f42e925094
-    new: d7bda3f845d809d348a7c94c660ed44d998985a1
+  - ref: refs/tags/for-linus
+    old: e0f6f4517eaf387e66805768554842e98e3a5bd7
+    new: 9841e75a80189f6265a0e723e38d5c110ed94861
