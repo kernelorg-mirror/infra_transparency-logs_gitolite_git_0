@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/btrfs-progs
-Date: Thu, 14 Nov 2013 17:23:41 -0000
-Message-Id: <160432534921.22617.1317771246464819527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Thu, 14 Nov 2013 17:34:41 -0000
+Message-Id: <160432534930.22617.5257482378656407225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/btrfs-progs
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/master
-    old: c652e4efb8e2dd76ef1627d8cd649c6af5905902
-    new: 9f0c53f574b242b0d5988db2972c8aac77ef35a9
+  - ref: refs/heads/development
+    old: 0000000000000000000000000000000000000000
+    new: 99e6dedca8ca3e22d61b6fe5429fb128d4d40a9b
