@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 15 Nov 2013 18:57:57 -0000
-Message-Id: <160432536352.22617.16360617826172803232@gitolite.kernel.org>
+Date: Fri, 15 Nov 2013 19:05:46 -0000
+Message-Id: <160432536360.22617.2174151873786939920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pci/bjorn-osc
-    old: 955f14b4ed0648da12f0a7011f94150b8982a5c2
+  - ref: refs/heads/pci/yijing-pci_is_pcie-v2
+    old: f0308261b1dd5acba5c7e797159e60f94706df7d
     new: 0000000000000000000000000000000000000000
