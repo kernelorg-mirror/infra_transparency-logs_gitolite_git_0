@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Fri, 15 Nov 2013 15:03:34 -0000
-Message-Id: <160432536052.22617.2091904403451472320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 15 Nov 2013 15:13:39 -0000
+Message-Id: <160432536059.22617.1095960014737972799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/v3.10
+  - ref: refs/tags/omap-for-v3.13/fixes-for-merge-window
     old: 0000000000000000000000000000000000000000
-    new: bc1b510b8979ecc322f8d930dde56658967b7355
+    new: 9f0ccff628aa499fa4891ef8bd8eb92849cb1192
