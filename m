@@ -1,37 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Fri, 15 Nov 2013 08:13:57 -0000
-Message-Id: <160432535586.22617.8511937347558318005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Fri, 15 Nov 2013 08:34:34 -0000
+Message-Id: <160432535592.22617.15955432956319614488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/tags/v3.12
-    old: 0000000000000000000000000000000000000000
-    new: 71572a0f766f454071277744c98cab00dad5efc9
-  - ref: refs/tags/v3.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c59c557446a6ddb3260df207048d7b0a876d981c
-  - ref: refs/tags/v3.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: e271e342a6202340459998d713188d1ad6d32cb6
-  - ref: refs/tags/v3.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
-  - ref: refs/tags/v3.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
-  - ref: refs/tags/v3.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
-  - ref: refs/tags/v3.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
-  - ref: refs/tags/v3.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
+  - ref: refs/heads/master
+    old: dc22dd90a13590349a36021c01b8460d54065af7
+    new: dfda943d5e473a961c39c6820b5bc8c6fe3b75ec
+  - ref: refs/heads/topic/3.8.11
+    old: 7c1dc3b2c19cb238e369dea474f681f405283087
+    new: 723554a3e8c09ec40276e474e052e3715e8447ab
