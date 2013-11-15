@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Fri, 15 Nov 2013 18:01:17 -0000
-Message-Id: <160432536245.22617.4783973827867138848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/dmaengine
+Date: Fri, 15 Nov 2013 18:09:29 -0000
+Message-Id: <160432536253.22617.10387511043774150418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/dmaengine
 changes:
-  - ref: refs/tags/v3.12
+  - ref: refs/heads/test
     old: 0000000000000000000000000000000000000000
-    new: 71572a0f766f454071277744c98cab00dad5efc9
-  - ref: refs/tags/v3.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
-  - ref: refs/tags/v3.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
-  - ref: refs/tags/v3.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
-  - ref: refs/tags/v3.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
-  - ref: refs/tags/v3.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
+    new: 45a17ae845844ff56029fb9cb931494d59e3aee9
