@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 15 Nov 2013 14:44:05 -0000
-Message-Id: <160432535911.22617.21034491133330469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Fri, 15 Nov 2013 14:48:38 -0000
+Message-Id: <160432535919.22617.7424906839594087091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/work/dss-pm-fix
-    old: 0000000000000000000000000000000000000000
-    new: 0b174834267efeb1c8c9fae0886ad68d23a5d319
+  - ref: refs/heads/sirf-3.10
+    old: 3904b15de3fc41c9a3fb0dae3d99d40d9bfc2fc7
+    new: d2ee9853c10a5b4af8c9c0340f431955d631b488
