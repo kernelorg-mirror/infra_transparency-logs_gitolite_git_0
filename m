@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 15 Nov 2013 19:34:11 -0000
-Message-Id: <160432536389.22617.17972515038530030716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
+Date: Fri, 15 Nov 2013 19:41:08 -0000
+Message-Id: <160432536397.22617.6905940735868113983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
-  - ref: refs/heads/omap-for-v3.14/tmp-testing-dt
+  - ref: refs/heads/3.12/out_of_tree/omap5_clk_data
     old: 0000000000000000000000000000000000000000
-    new: 423f253e1555e27a693c6fc2e99b7b8ce8ec0373
+    new: c7e5c06434817a7bae3a6a123b56de3490c44d7f
