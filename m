@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
-Date: Fri, 15 Nov 2013 09:49:45 -0000
-Message-Id: <160432535634.22617.3302902623734302201@gitolite.kernel.org>
+Date: Fri, 15 Nov 2013 09:52:24 -0000
+Message-Id: <160432535644.22617.10625503043378610029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,27 @@ service: git-receive-pack
 user: jdelvare
 repo: pub/scm/linux/kernel/git/jdelvare/staging
 changes:
-  - ref: refs/heads/hwmon-for-linus
-    old: 94e44413cdda7b1b838a4c508a4eca0cdd5e7a18
-    new: aae7bce48176d5ffa4ccd4dbdb861488db892837
-  - ref: refs/heads/master
-    old: 2e032852245b3dcfe5461d7353e34eb6da095ccf
-    new: 4fbf888accb39af423f271111d44e8186f053723
+  - ref: refs/tags/v3.12
+    old: 0000000000000000000000000000000000000000
+    new: 71572a0f766f454071277744c98cab00dad5efc9
+  - ref: refs/tags/v3.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c59c557446a6ddb3260df207048d7b0a876d981c
+  - ref: refs/tags/v3.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: e271e342a6202340459998d713188d1ad6d32cb6
+  - ref: refs/tags/v3.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
+  - ref: refs/tags/v3.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
+  - ref: refs/tags/v3.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
+  - ref: refs/tags/v3.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
+  - ref: refs/tags/v3.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
