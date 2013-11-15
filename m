@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Fri, 15 Nov 2013 22:14:28 -0000
-Message-Id: <160432536469.22617.9983578147475898864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 15 Nov 2013 22:25:20 -0000
+Message-Id: <160432536478.22617.14971957228141261532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 8ddb94b8baad5448215fb8cc2bb3a1dfbb1532f6
-    new: d74ec2d67707984fa3186462f9e9b355013267c8
+    old: 049ffa8ab33a63b3bff672d1a0ee6a35ad253fe8
+    new: e4528d696f0fbb8eda231e2696b9ce0660f1e814
