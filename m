@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/dmaengine
-Date: Fri, 15 Nov 2013 18:09:29 -0000
-Message-Id: <160432536253.22617.10387511043774150418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 15 Nov 2013 18:24:16 -0000
+Message-Id: <160432536261.22617.8110829871734836984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/dmaengine
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/test
-    old: 0000000000000000000000000000000000000000
-    new: 45a17ae845844ff56029fb9cb931494d59e3aee9
+  - ref: refs/heads/master
+    old: e30125fa921bc1d2c27ea47f79318ee90bbe54d5
+    new: ba310d7f90c50e0acfc3dfe66d10598eb69b2fd9
