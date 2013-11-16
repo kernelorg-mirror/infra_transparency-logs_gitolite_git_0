@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Sat, 16 Nov 2013 12:04:00 -0000
-Message-Id: <160432536805.22617.7673868625660595638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Sat, 16 Nov 2013 14:34:48 -0000
+Message-Id: <160432536815.22617.10576256359442163859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
   - ref: refs/heads/master
-    old: 2e515bf096c245ba87f20ab4b4ea20f911afaeda
-    new: 9073e1a804c3096eda84ee7cbf11d1f174236c75
+    old: 35b6dd13e92ea3fe4937044ad8bafe118fa830c6
+    new: 684abe88a6341ed6a67b7ee71d848d61f93d678c
