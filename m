@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sat, 16 Nov 2013 04:40:26 -0000
-Message-Id: <160432536681.22617.7030759739729045973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sat, 16 Nov 2013 07:19:51 -0000
+Message-Id: <160432536690.22617.8292127161620548607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 65c08b87149d1e1b257dba924ec359205e2acd8d
-    new: 3e03066049a860f035df43ad8c4c761ad572e4b3
+  - ref: refs/tags/fixes-for-linus
+    old: 36851f1769099eef398002b3fff1f51720c8ca1e
+    new: c74e698b52e42deabcca06b3b24b96a2543c303a
