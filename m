@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sun, 17 Nov 2013 19:33:46 -0000
-Message-Id: <160432537140.22617.2021098958579371430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 17 Nov 2013 20:11:17 -0000
+Message-Id: <160432537148.22617.1262989236429678326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/edac_for_3.13
-    old: 0000000000000000000000000000000000000000
-    new: 142024093c08ef838019c4c2ccfa103da986b867
+  - ref: refs/heads/master
+    old: 1213959d4ad2f523290d0d7c94f712edef63852c
+    new: 2d3c627502f2a9b0a7de06a5a2df2365542a72c9
