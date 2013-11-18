@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 18 Nov 2013 21:52:40 -0000
-Message-Id: <160432538266.22617.7870633507669853914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 18 Nov 2013 22:00:50 -0000
+Message-Id: <160432538276.22617.10390284467403690707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 582c42ae14c4522c81727dbdac003976413f55b7
+  - ref: refs/heads/omap-for-v3.13/fixes-take2
+    old: 467f4bd2606d3ba7930cdcb489e7cb84d8589a39
+    new: 2aad94b1aa6cf381e9f6ca03ba6f2e7676de7312
