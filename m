@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/petitboot
-Date: Mon, 18 Nov 2013 22:22:37 -0000
-Message-Id: <160432538321.22617.9476150685606756109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 18 Nov 2013 22:26:52 -0000
+Message-Id: <160432538329.22617.2383339039946685713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/petitboot
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: f8211e81bd2ca61a0deab61ccdab48027640b498
-    new: 89f43bf771edf352479f26395b56594201f0d958
+  - ref: refs/tags/omap-for-v3.13/more-fixes-for-merge-window
+    old: 0000000000000000000000000000000000000000
+    new: bc83af4aa3aa4a0c16a5cea83e37c1d0a5dc4924
