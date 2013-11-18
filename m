@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 18 Nov 2013 08:46:10 -0000
-Message-Id: <160432537256.22617.9052117935628921732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-fixes
+Date: Mon, 18 Nov 2013 09:29:28 -0000
+Message-Id: <160432537264.22617.5657144552887384107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/mfd-fixes
 changes:
   - ref: refs/heads/master
-    old: 2e86eac876c2a7dc8e17c8a6620e148128a01722
-    new: 7d777eda2068765985ce88a154eaf68a2aba7afa
+    old: d0e639c9e06d44e713170031fe05fb60ebe680af
+    new: ed2fe55fd91efc9de744456fb1c282da7ce2ed42
