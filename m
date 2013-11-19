@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 19 Nov 2013 03:43:50 -0000
-Message-Id: <160432538487.22617.15851448515072240679@gitolite.kernel.org>
+Date: Tue, 19 Nov 2013 03:44:04 -0000
+Message-Id: <160432538497.22617.3365221269511716258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,9 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/dt3
-    old: bb0ffbd41f7ea967802aa495ca764ca24082967a
-    new: 630d29caf83883d20f8b776f5a97c6ff3b1b3983
-  - ref: refs/heads/soc3
-    old: 8aed238d8ce10a92501711d33fcdbbe9b5886164
-    new: 4b83ab62e154857e7fb2353a43ea02afc6783b6e
-  - ref: refs/tags/renesas-devel-v3.12-20131119
-    old: 0000000000000000000000000000000000000000
-    new: 6b511794cd1959024211233cad3ce59febfb440e
+  - ref: refs/heads/boards3
+    old: 4314a31924dfa394919dad912440c7f81ec078b0
+    new: 1065ba0d3047f54914e5300b51259ced7d6ed355
+  - ref: refs/heads/devel
+    old: e0f374a0839171c3f980c78c64f888b53ec9b6e8
+    new: 8f8f55312dd843e3b384e57063e8eda2418e89af
