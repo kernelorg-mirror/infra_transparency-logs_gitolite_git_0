@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 19 Nov 2013 04:51:09 -0000
-Message-Id: <160432538508.22617.18246867680997394827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 19 Nov 2013 07:08:50 -0000
+Message-Id: <160432538518.22617.5142727734702450883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/work/am4x-fck
-    old: 9c4b2da8ccca23efb50c6459cbc5be916db5d86b
-    new: cfa5503a334a742ef262e274a3526bb8e1fc4d23
+  - ref: refs/heads/for-linus
+    old: 2793769f4450d9e4845257c953ae278ecdff7d94
+    new: 777fb574a5f53fcf071b588f46756b672d9d883c
+  - ref: refs/heads/for-next
+    old: 2793769f4450d9e4845257c953ae278ecdff7d94
+    new: 777fb574a5f53fcf071b588f46756b672d9d883c
+  - ref: refs/heads/master
+    old: c677d64724df7da28df03e6dec44ef1ad697d07b
+    new: 0f3e0b3e595344d846495561eb4fe57709378e33
