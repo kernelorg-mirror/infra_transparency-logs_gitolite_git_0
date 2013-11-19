@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 19 Nov 2013 21:07:14 -0000
-Message-Id: <160432539776.22617.13602807660742104716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 19 Nov 2013 21:14:35 -0000
+Message-Id: <160432539783.22617.16633694893817186791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: d23f72ca63bff8fdf7fe2fd0e57b5c1b4117fd3c
+  - ref: refs/heads/master
+    old: b5de4a22f157ca345cdb3575207bf46402414bc1
+    new: dbde497966804e63a38fdedc1e3815e77097efc2
