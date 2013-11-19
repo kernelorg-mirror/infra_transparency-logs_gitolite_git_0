@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 19 Nov 2013 10:30:37 -0000
-Message-Id: <160432538631.22617.2219077825151981132@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Tue, 19 Nov 2013 10:30:56 -0000
+Message-Id: <160432538638.22617.17074829591093499391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/for-3.13/upstream-fixes
-    old: 9f323b681139d99beb456aff08cf339b29f3c78d
-    new: 9316e58076f47bd242c3700d6f4aa1563fdb7192
+  - ref: refs/heads/master
+    old: cce3369b4a9015bd8cbaf163fa1d3e1aa4bb5678
+    new: a8d3fd7e93df123b6968f8cb0e98bfcd2a9c19bf
