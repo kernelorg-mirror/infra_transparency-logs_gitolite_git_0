@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 19 Nov 2013 19:20:46 -0000
-Message-Id: <160432539428.22617.5104906213011407013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 19 Nov 2013 19:22:36 -0000
+Message-Id: <160432539436.22617.14450718401025958711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/fix/qspi
-    old: 0000000000000000000000000000000000000000
-    new: ba575338ff7425d2c0dbbf466bae954620abef74
+  - ref: refs/heads/cross-rename
+    old: 1fe7faf47ecdf32c45a09cddaac701f34dfb841d
+    new: 754128f9832173fbb496284db6c08020705cb16f
