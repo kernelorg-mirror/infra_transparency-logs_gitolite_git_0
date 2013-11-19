@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Tue, 19 Nov 2013 20:37:50 -0000
-Message-Id: <160432539708.22617.2861668802607876827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 19 Nov 2013 20:38:53 -0000
+Message-Id: <160432539716.22617.11888375445335248854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-john
-    old: f6b129527ca15bae29ffb9417ddaa1c9d99ffc5d
-    new: 8c5ec2eb4a10c588969e6a67239bcabd9a2bf04f
+  - ref: refs/tags/perf-urgent-for-mingo
+    old: edf3c44264d34468bf20d509a99f2c6b19be4528
+    new: e38bc1a979d97ba865c0cdb067b9a83ce8e3ee02
