@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/virtio-text
-Date: Tue, 19 Nov 2013 13:54:51 -0000
-Message-Id: <160432538751.22617.305022144120831749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux
+Date: Tue, 19 Nov 2013 13:58:26 -0000
+Message-Id: <160432538757.22617.5195888489824047577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/virtio-text
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux
 changes:
-  - ref: refs/heads/latex
-    old: 7cee9da8b0ab39b1f0a6d89d4381fb1e94d9d426
-    new: 491a5e463d55b578b9cf6ce2e0333c67dc548476
+  - ref: refs/heads/thermal_work/thermal_core/dt_parser_rfc_v5
+    old: 0000000000000000000000000000000000000000
+    new: 705dd6dfe269120d9e1e1210b650cde4dab8b351
