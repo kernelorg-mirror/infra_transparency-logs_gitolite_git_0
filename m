@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux
-Date: Tue, 19 Nov 2013 13:58:26 -0000
-Message-Id: <160432538757.22617.5195888489824047577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 19 Nov 2013 13:59:44 -0000
+Message-Id: <160432538766.22617.6827740381220316280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/thermal_work/thermal_core/dt_parser_rfc_v5
+  - ref: refs/heads/work/dss-pm-fix-ti
     old: 0000000000000000000000000000000000000000
-    new: 705dd6dfe269120d9e1e1210b650cde4dab8b351
+    new: 139894e0ae54b4cdd64eb4f9da71de498b48a156
