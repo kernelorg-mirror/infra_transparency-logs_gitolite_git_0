@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/sfc-next
-Date: Mon, 18 Nov 2013 23:51:07 -0000
-Message-Id: <160432538393.22617.5246732672345275351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 19 Nov 2013 00:08:26 -0000
+Message-Id: <160432538401.22617.8000243224620232414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/sfc-next
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/siocghwtstamp
-    old: 0000000000000000000000000000000000000000
-    new: bc282391d0e7f0832e06e04077203f14a8e32c86
+  - ref: refs/heads/bleeding-edge
+    old: b91184250147d1feda1f7334c2fc40c284c20867
+    new: b38f67c4ae35eb4bcea0bf42a0a18a778a5d04c2
+  - ref: refs/heads/linux-next
+    old: 7072d0aa29ceb7ea56b87929e340ba342b44bbcc
+    new: b38f67c4ae35eb4bcea0bf42a0a18a778a5d04c2
