@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Tue, 19 Nov 2013 22:26:28 -0000
-Message-Id: <160432539840.22617.12494488727585431075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 19 Nov 2013 22:37:08 -0000
+Message-Id: <160432539848.22617.1216023128995242107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/please-pull-fixia64
-    old: 0000000000000000000000000000000000000000
-    new: 1b1845e5d00fefd3850bf696f0f3a0389582805d
+  - ref: refs/heads/for-next
+    old: d23f72ca63bff8fdf7fe2fd0e57b5c1b4117fd3c
+    new: 0000000000000000000000000000000000000000
