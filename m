@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Tue, 19 Nov 2013 23:44:48 -0000
-Message-Id: <160432540027.22617.3655137526343823363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 19 Nov 2013 23:45:22 -0000
+Message-Id: <160432540035.22617.9707071656742094517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/auto-next
-    old: 0000000000000000000000000000000000000000
-    new: 956b13963f9701853d0b0bef830d65a27b50d7e8
+  - ref: refs/heads/perf/evlist_errno4
+    old: 61174da68c54f2179e139657c27af9d868785834
+    new: 0000000000000000000000000000000000000000
