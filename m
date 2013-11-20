@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Wed, 20 Nov 2013 02:00:26 -0000
-Message-Id: <160432540218.22617.3083650034445976580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Wed, 20 Nov 2013 02:05:20 -0000
+Message-Id: <160432540226.22617.5760892221160382067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/backport/3.10.18/for-ltsi
-    old: 0000000000000000000000000000000000000000
-    new: 9a0abd69551523478851347de9c18a038357241e
+  - ref: refs/heads/master
+    old: 6a328f3fe042396c6525d7bf84cfd941440cc045
+    new: b4789b8e6be3151a955ade74872822f30e8cd914
