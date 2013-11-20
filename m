@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 20 Nov 2013 03:07:34 -0000
-Message-Id: <160432540298.22617.11769780001954681396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pkl/squashfs-next
+Date: Wed, 20 Nov 2013 03:31:08 -0000
+Message-Id: <160432540308.22617.94445168367964211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: pkl
+repo: pub/scm/linux/kernel/git/pkl/squashfs-next
 changes:
-  - ref: refs/heads/v3.8-rt-rebase
-    old: 2c733fc6164f8721f496c21561deaa04f13b5988
-    new: 49b00e917afefdc5e12d2c4ca2774b58209b5ae2
-  - ref: refs/tags/v3.8.13.13-rt24-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 64b823f1f490b410e41247fe77de69ed914b57d4
+  - ref: refs/heads/master
+    old: 3555b41231d126b17cf81396a91068ba57da363b
+    new: 959f58544b7f20c92d5eb43d1232c96c15c01bfb
