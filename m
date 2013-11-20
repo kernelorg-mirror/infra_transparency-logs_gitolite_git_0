@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 20 Nov 2013 14:29:55 -0000
-Message-Id: <160432540742.22617.11934981824595335228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 20 Nov 2013 14:46:05 -0000
+Message-Id: <160432540749.22617.12962627381248659900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/origin/work/dss-pm-fix-ti
-    old: 0000000000000000000000000000000000000000
-    new: 57016f7f42abddcbae1f4db5c1e9cb881141e281
+  - ref: refs/heads/master
+    old: 87c542daf6c92ef717ae445f0897f32946263e8d
+    new: bdb5c57f209c3b78b3511476b233562496acd997
+  - ref: refs/heads/next
+    old: 87c542daf6c92ef717ae445f0897f32946263e8d
+    new: bdb5c57f209c3b78b3511476b233562496acd997
