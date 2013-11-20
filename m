@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Wed, 20 Nov 2013 11:24:43 -0000
-Message-Id: <160432540650.22617.11000145838750161551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Wed, 20 Nov 2013 11:46:18 -0000
+Message-Id: <160432540658.22617.13610870992903428645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/cross-rename
-    old: 754128f9832173fbb496284db6c08020705cb16f
-    new: e5c0252950e4aa49403f87355bd14ab3585c3da6
+  - ref: refs/heads/development
+    old: bdf2b148b670973d473f714b498abef81e9e5f62
+    new: 3f583a39c421e35d0f08ba75fab072e127ea751c
