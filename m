@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 20 Nov 2013 02:59:17 -0000
-Message-Id: <160432540287.22617.3881945107946577515@gitolite.kernel.org>
+Date: Wed, 20 Nov 2013 03:07:34 -0000
+Message-Id: <160432540298.22617.11769780001954681396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,45 +11,9 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/v3.8-rt
-    old: 492b96082c7baa1f750239d431a2ca38a5c4d5e5
-    new: 52ab3966a3010a6c08c2f0298b1e7c0eca06a671
-  - ref: refs/tags/v3.5.7.22
+  - ref: refs/heads/v3.8-rt-rebase
+    old: 2c733fc6164f8721f496c21561deaa04f13b5988
+    new: 49b00e917afefdc5e12d2c4ca2774b58209b5ae2
+  - ref: refs/tags/v3.8.13.13-rt24-rebase
     old: 0000000000000000000000000000000000000000
-    new: 42efdb3fb530c7068d5ff7ef23fabca7be8e73a3
-  - ref: refs/tags/v3.5.7.23
-    old: 0000000000000000000000000000000000000000
-    new: f8bfe03bdafa6615c6d9d819e4d6571ec10c660a
-  - ref: refs/tags/v3.5.7.24
-    old: 0000000000000000000000000000000000000000
-    new: 3d2b25f8420ef5fb9d6355a8596ecf0003b62870
-  - ref: refs/tags/v3.5.7.25
-    old: 0000000000000000000000000000000000000000
-    new: c00e80565b5c1a4c05bbe70eaf184665eed9bc40
-  - ref: refs/tags/v3.8.13.10
-    old: 0000000000000000000000000000000000000000
-    new: 2f1b9f6f3c4cb828f231b29d853587b8554efc21
-  - ref: refs/tags/v3.8.13.10-rt21
-    old: 0000000000000000000000000000000000000000
-    new: d6014221bc0c05e46bc6ebf198ddd8e72a6642f7
-  - ref: refs/tags/v3.8.13.11
-    old: 0000000000000000000000000000000000000000
-    new: 67f58e9cc88d3dd1157848119c60175249a4cd2a
-  - ref: refs/tags/v3.8.13.11-rt22
-    old: 0000000000000000000000000000000000000000
-    new: 649faaab7d7be0c843e075da582a5966ba5f14d8
-  - ref: refs/tags/v3.8.13.12
-    old: 0000000000000000000000000000000000000000
-    new: 34d39dce0a3bb23391b7e552ce965cbcfd926939
-  - ref: refs/tags/v3.8.13.12-rt23
-    old: 0000000000000000000000000000000000000000
-    new: 0e28de3ead4f89e5ebbc85ee8aeb2d9d9a18d31e
-  - ref: refs/tags/v3.8.13.13
-    old: 0000000000000000000000000000000000000000
-    new: d8ef514ad1f4260298c0d7f0b3cd52910f0a5219
-  - ref: refs/tags/v3.8.13.13-rt24
-    old: 0000000000000000000000000000000000000000
-    new: f9d3f004b60db87eeffc5e07d7ba5f6f54a59d7c
-  - ref: refs/tags/v3.8.13.8
-    old: 0000000000000000000000000000000000000000
-    new: 5b7360acf1475dbc83114af60d5e2e488dee9c47
+    new: 64b823f1f490b410e41247fe77de69ed914b57d4
