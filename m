@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Thu, 21 Nov 2013 00:26:39 -0000
-Message-Id: <160432541357.22617.10724201677947589488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/nfc/neard
+Date: Thu, 21 Nov 2013 00:31:46 -0000
+Message-Id: <160432541366.22617.5929275781132391611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: sameo
+repo: pub/scm/network/nfc/neard
 changes:
-  - ref: refs/heads/merge
-    old: 8b5ede69d24db939f52b47effff2f6fe1e83e08b
-    new: c13f20ac48328b05cd3b8c19e31ed6c132b44b42
+  - ref: refs/heads/master
+    old: fb19f64d6188e9baeba938d7c64ec99cc06f1162
+    new: 7b10af8a9fa45421f61f45d4ecafadc14c63f3f3
