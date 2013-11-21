@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Thu, 21 Nov 2013 00:18:38 -0000
-Message-Id: <160432541347.22617.8579227834093168678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
+Date: Thu, 21 Nov 2013 00:26:39 -0000
+Message-Id: <160432541357.22617.10724201677947589488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: benh
+repo: pub/scm/linux/kernel/git/benh/powerpc
 changes:
-  - ref: refs/heads/master
-    old: 6d36dbd81bfdb913d9044afc7ec4ed28e3e25556
-    new: 09346078ee6fc9e460d9a3e554d3ebec73097342
+  - ref: refs/heads/merge
+    old: 8b5ede69d24db939f52b47effff2f6fe1e83e08b
+    new: c13f20ac48328b05cd3b8c19e31ed6c132b44b42
