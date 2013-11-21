@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 21 Nov 2013 14:02:18 -0000
-Message-Id: <160432541955.22617.972576034960640527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 21 Nov 2013 14:05:23 -0000
+Message-Id: <160432541965.22617.17519422033011355516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/regulator-v3.13-2
+  - ref: refs/heads/work/dss-pm-fix-min
     old: 0000000000000000000000000000000000000000
-    new: 6c41966d48089dd06c650d39a621965c73f18761
+    new: 7ba5e5f320b544d737a97d1fc00bdb261b3819c8
