@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 21 Nov 2013 11:42:47 -0000
-Message-Id: <160432541670.22617.13384416977334566027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 21 Nov 2013 12:24:00 -0000
+Message-Id: <160432541678.22617.15136173630962174271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/topic/wm8962
-    old: 870769e41d3bf83603666c6163ff451033096850
-    new: a4c8d63d3d9beb0a59e47a168759b6d0985e9015
+  - ref: refs/heads/pci
+    old: b6fb744779f5a8c3fb28139a251776c2af955700
+    new: 920fcac09fd4e9193fee55300d9112aa6821aea3
+  - ref: refs/tags/for_anthony
+    old: 432e11f331048f15e8312dfb8725b28d64b6438c
+    new: cd080372f5d6a1afd2f1408903c8502bc5b82f3e
