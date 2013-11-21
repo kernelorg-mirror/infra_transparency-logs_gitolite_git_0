@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 21 Nov 2013 13:07:01 -0000
-Message-Id: <160432541749.22617.15744271450480029482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 21 Nov 2013 13:07:56 -0000
+Message-Id: <160432541760.22617.16442099065245717265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/wip
-    old: 1158a0009cea51e5d9f6cecd54809820a767f6bd
-    new: 8a807d863274cc113e13a759cf94d599a15f45be
+  - ref: refs/heads/topic/adav80x
+    old: 0000000000000000000000000000000000000000
+    new: 464a901c8e9b87440317fad893d8934aa68975d7
