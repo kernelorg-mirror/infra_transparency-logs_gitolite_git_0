@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 22 Nov 2013 23:28:29 -0000
-Message-Id: <160432543140.22617.4329668244435582473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Fri, 22 Nov 2013 23:38:10 -0000
+Message-Id: <160432543151.22617.2509619143273519456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/tags/v3.12
+  - ref: refs/heads/for-next
+    old: e5fca243abae1445afbfceebda5f08462ef869d3
+    new: edab95103d3a1eb5e3faf977eae4ad0b5bf5669c
+  - ref: refs/heads/memcg_event
+    old: 6622cecef0bcf36af9810f3d6a6f734eae9f6eed
+    new: b36824c75c7855585d6476eef2b234f6e0e68872
+  - ref: refs/heads/for-3.14
     old: 0000000000000000000000000000000000000000
-    new: 71572a0f766f454071277744c98cab00dad5efc9
-  - ref: refs/tags/v3.12-rc7
+    new: edab95103d3a1eb5e3faf977eae4ad0b5bf5669c
+  - ref: refs/heads/memcg_event-1
     old: 0000000000000000000000000000000000000000
-    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
-  - ref: refs/tags/v3.13-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1c2570ad1851fffa1e34d8b74d2349b09a3e8c2a
+    new: 6622cecef0bcf36af9810f3d6a6f734eae9f6eed
