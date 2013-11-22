@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 22 Nov 2013 23:17:19 -0000
-Message-Id: <160432543077.22617.15141264681635984914@gitolite.kernel.org>
+Date: Fri, 22 Nov 2013 23:17:25 -0000
+Message-Id: <160432543088.22617.10508379559425082498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 31d141e3a666269a3b6fcccddb0351caf7454240
-    new: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
-  - ref: refs/heads/char-misc-next
-    old: 425792266a40189e0b3fec02cb59a69935d8c58c
-    new: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
-  - ref: refs/heads/master
-    old: 31d141e3a666269a3b6fcccddb0351caf7454240
-    new: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
+  - ref: refs/tags/v3.12
+    old: 0000000000000000000000000000000000000000
+    new: 71572a0f766f454071277744c98cab00dad5efc9
+  - ref: refs/tags/v3.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
+  - ref: refs/tags/v3.13-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1c2570ad1851fffa1e34d8b74d2349b09a3e8c2a
