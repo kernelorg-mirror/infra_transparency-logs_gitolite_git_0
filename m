@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 22 Nov 2013 08:13:54 -0000
-Message-Id: <160432542504.22617.6167181255046340409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-fixes
+Date: Fri, 22 Nov 2013 10:20:25 -0000
+Message-Id: <160432542511.22617.16050226229046635850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-fixes
 changes:
-  - ref: refs/tags/sound-fix2-3.13-rc1
+  - ref: refs/tags/gfs2-fixes
     old: 0000000000000000000000000000000000000000
-    new: 7b45135836a95bfd3470d0f821ee6e555599258c
+    new: aef96ba8be442d7d775820c138f2e237070f4d6a
