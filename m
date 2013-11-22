@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 22 Nov 2013 20:09:07 -0000
-Message-Id: <160432542748.22617.1204210386846953855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/sfc-next
+Date: Fri, 22 Nov 2013 20:22:58 -0000
+Message-Id: <160432542756.22617.17695522594009366076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/sfc-next
 changes:
-  - ref: refs/heads/timers/urgent
-    old: 050ded1bbaea3331745cf2782315f5bc2582d083
-    new: 4be77398ac9d948773116b6be4a3c91b3d6ea18c
+  - ref: refs/heads/siocghwtstamp
+    old: bc282391d0e7f0832e06e04077203f14a8e32c86
+    new: a4bcc795e9cc84902b86edbfbb755ecb38d11f91
