@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 22 Nov 2013 18:13:50 -0000
-Message-Id: <160432542695.22617.5150303862433664848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Fri, 22 Nov 2013 18:34:53 -0000
+Message-Id: <160432542702.22617.2812186147692281372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/heads/master
-    old: d0f278c1dd0175093ed37ce132395dc689e6987e
-    new: d2c2ad54c485e7ebca5c0b7e4a7b2c56103fda38
+  - ref: refs/tags/ecryptfs-3.13-rc1-quiet-checkers
+    old: 0000000000000000000000000000000000000000
+    new: 5ab93de2390648f3e947ed768d27a4eee41a66be
