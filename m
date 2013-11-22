@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 22 Nov 2013 18:07:39 -0000
-Message-Id: <160432542678.22617.15369359263796876375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 22 Nov 2013 18:13:37 -0000
+Message-Id: <160432542687.22617.13021768419637287935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: 527d1511310a89650000081869260394e20c7013
-    new: d0f278c1dd0175093ed37ce132395dc689e6987e
+  - ref: refs/heads/ima-fixes-new
+    old: bcd09d08e0df68a8aecffb6623441c3db6916b2d
+    new: 0fdb4f5d9a07a832b38ebbc616a19411700d1fac
