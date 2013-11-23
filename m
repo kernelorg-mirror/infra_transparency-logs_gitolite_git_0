@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Sat, 23 Nov 2013 22:32:05 -0000
-Message-Id: <160432543617.22617.2561762660104333676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Sat, 23 Nov 2013 22:53:00 -0000
+Message-Id: <160432543627.22617.13508882292600199652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/review-kernfs-xattr
-    old: b48897335b9354230f716c427059cdecd4b504cc
-    new: 4a1584794ec18d463be269051ccbcb9fea8307d1
-  - ref: refs/heads/review-kernfs-xattr-1
-    old: 0000000000000000000000000000000000000000
-    new: b48897335b9354230f716c427059cdecd4b504cc
+  - ref: refs/heads/for_3.14/soc
+    old: 11a8fa0a9650e7e544b7d476e68440426509196c
+    new: df431d8246444d605f3141e7a11592e6fc0e3627
