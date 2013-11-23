@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 23 Nov 2013 20:28:16 -0000
-Message-Id: <160432543513.22617.8548546791651911282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gorcunov/linux-cr
+Date: Sat, 23 Nov 2013 20:37:31 -0000
+Message-Id: <160432543520.22617.12042755216126992916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: gorcunov
+repo: pub/scm/linux/kernel/git/gorcunov/linux-cr
 changes:
-  - ref: refs/heads/for_3.14/arm-no-bootmem
+  - ref: refs/heads/crtools-v3.13-rc1
     old: 0000000000000000000000000000000000000000
-    new: 3e04da6abbbb959c9097122fa2ea60654b6b31bf
+    new: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
