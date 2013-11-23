@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 23 Nov 2013 22:53:00 -0000
-Message-Id: <160432543627.22617.13508882292600199652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 23 Nov 2013 23:01:45 -0000
+Message-Id: <160432543639.22617.1106150961371404257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for_3.14/soc
-    old: 11a8fa0a9650e7e544b7d476e68440426509196c
-    new: df431d8246444d605f3141e7a11592e6fc0e3627
+  - ref: refs/heads/master
+    old: 9d8506cc2d7ea1f911c72c100193a3677f6668c3
+    new: 4d0820cf6a55d72350cb2d24a4504f62fbde95d9
