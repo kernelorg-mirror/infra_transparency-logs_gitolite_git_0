@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 23 Nov 2013 18:25:23 -0000
-Message-Id: <160432543345.22617.15754243009902178555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
+Date: Sat, 23 Nov 2013 18:25:40 -0000
+Message-Id: <160432543352.22617.18104506482779756789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
+  - ref: refs/tags/fixes-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: d9a879f2eb0bae230872cdc4417036658ffc9f2b
+  - ref: refs/tags/keystone-soc-for-arm-soc
+    old: 0000000000000000000000000000000000000000
+    new: b27f0e015614372e02e3ab242be221250eaaa795
   - ref: refs/tags/v3.12
     old: 0000000000000000000000000000000000000000
     new: 71572a0f766f454071277744c98cab00dad5efc9
