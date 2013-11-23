@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Sat, 23 Nov 2013 12:06:11 -0000
-Message-Id: <160432543287.22617.5909750902380466393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sat, 23 Nov 2013 13:17:45 -0000
+Message-Id: <160432543293.22617.1095892901736010570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: gleb
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next
-    old: d2287944920d5bc07a2b118bc33e13becbc422c5
-    new: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
+  - ref: refs/heads/master
+    old: f080480488028bcc25357f85e8ae54ccc3bb7173
+    new: 2e7babfa892a55588467ef03b545002e32f31528
