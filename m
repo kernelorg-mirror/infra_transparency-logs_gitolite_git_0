@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
-Date: Sat, 23 Nov 2013 19:04:20 -0000
-Message-Id: <160432543473.22617.10651242326690632246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Sat, 23 Nov 2013 20:26:13 -0000
+Message-Id: <160432543482.22617.6072833708426241655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sage
-repo: pub/scm/linux/kernel/git/sage/ceph-client
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for-linus
-    old: 02d794b3142e0e05e80f3acb31cee0cad22f56bb
-    new: 48bda4c56c5c5d85aa656095471f2a537ccb39af
+  - ref: refs/heads/keystone/master
+    old: 09a5e250fc81300713f70feafa21ff44bc2b91e9
+    new: 0000000000000000000000000000000000000000
