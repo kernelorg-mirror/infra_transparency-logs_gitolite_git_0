@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Sun, 24 Nov 2013 00:35:08 -0000
-Message-Id: <160432543727.22617.5211938219680618894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 24 Nov 2013 00:44:35 -0000
+Message-Id: <160432543734.22617.16941800087535724778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for_3.14/kvm-omap5
-    old: 13de40eb3f7e247fa41017e5e139aec63fcbc615
-    new: b47e5354408f8fbc9c1957e9cf6e5f9456e006d3
+  - ref: refs/heads/master
+    old: 26b265cd29dde56bf0901c421eabc7ae815f38c4
+    new: 4c1cc40a2d49500d84038ff751bc6cd183e729b5
