@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Sun, 24 Nov 2013 06:09:19 -0000
-Message-Id: <160432543969.22617.5921237959467607306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Sun, 24 Nov 2013 06:25:18 -0000
+Message-Id: <160432543979.22617.13215724166161262500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/next-fixes
-    old: f60bfa151cbe2e2eb6d5eaf84a3421405e7f282a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v3.13-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1c2570ad1851fffa1e34d8b74d2349b09a3e8c2a
