@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 23 Nov 2013 23:47:26 -0000
-Message-Id: <160432543695.22617.5801604819339756206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
+Date: Sun, 24 Nov 2013 00:08:12 -0000
+Message-Id: <160432543705.22617.16545042702226148630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
-  - ref: refs/heads/keystone/master-lpae
+  - ref: refs/heads/for_3.14/kvm-omap5
     old: 0000000000000000000000000000000000000000
-    new: 8bacc058c802a1a4e2943c7c3b8305a60fbbe1c6
+    new: 13de40eb3f7e247fa41017e5e139aec63fcbc615
