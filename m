@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 24 Nov 2013 03:26:36 -0000
-Message-Id: <160432543793.22617.14494379730043851730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Sun, 24 Nov 2013 03:35:31 -0000
+Message-Id: <160432543800.22617.6381608830005611970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: 379ac5f8bed936497a26375bb06c23f86bfea0ab
-    new: 4dcb34f0f6d67466f8763ff18fc52b695887a8ec
+  - ref: refs/heads/for_3.14/arm-zone-dma
+    old: 0000000000000000000000000000000000000000
+    new: b6c853eb6726d43ed95e6199e84e72705a3a008d
