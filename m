@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 24 Nov 2013 23:53:38 -0000
-Message-Id: <160432544822.22617.16593640064369816164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/nfc/neard
+Date: Mon, 25 Nov 2013 00:00:44 -0000
+Message-Id: <160432544830.22617.11529341407697756179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: sameo
+repo: pub/scm/network/nfc/neard
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 8a25746e94200f58b8ae632a2e7b4bbcee6a1b40
-    new: 5473536a3257e049e01f7921f8155eadb2977216
+  - ref: refs/heads/master
+    old: 35bf6758f61cbbabd53492b20fa7e92d41d80438
+    new: 3ce73c1552cee7b7ad8307e01368cc2655d94d6c
