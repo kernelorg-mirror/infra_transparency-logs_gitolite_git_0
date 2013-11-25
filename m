@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 25 Nov 2013 22:37:31 -0000
-Message-Id: <160432546393.22617.11833974297098011355@gitolite.kernel.org>
+Date: Mon, 25 Nov 2013 22:37:33 -0000
+Message-Id: <160432546400.22617.6266273996720109041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/yama
-    old: b4789b8e6be3151a955ade74872822f30e8cd914
-    new: 8e45099e029bb6b369b27d8d4920db8caff5ecce
+  - ref: refs/heads/yama-extras
+    old: 45a7aa20537acbe2c7e92ffe32ef18d7ab95d49a
+    new: b02fa60276e77f6e95362555e10a3a89674a23ae
