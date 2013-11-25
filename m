@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Mon, 25 Nov 2013 23:09:01 -0000
-Message-Id: <160432546441.22617.2239934693259851850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 25 Nov 2013 23:11:33 -0000
+Message-Id: <160432546447.22617.8435616701752488742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/queue
-    old: 0000000000000000000000000000000000000000
-    new: 756c1dffa2a1838c26cd4b38e2e5e106dcc77f5f
+  - ref: refs/heads/omap-for-v3.13/fixes-take4
+    old: b2ff4790612bbfa3433cc92e56445c2a40098e2c
+    new: 6310f3a9362e8fa2e29c8f84aa603b5f86e98442
