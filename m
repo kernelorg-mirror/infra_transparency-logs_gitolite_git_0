@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 25 Nov 2013 18:23:21 -0000
-Message-Id: <160432545558.22617.14234069379673475777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/linux-unwind
+Date: Mon, 25 Nov 2013 18:59:03 -0000
+Message-Id: <160432545565.22617.1250789569342457167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/linux-unwind
 changes:
-  - ref: refs/heads/testing
-    old: 811f33033f9e6a00756e38990d82214c8c619f4c
-    new: bab5f9e9cdde6f3cf8049b12be75756690f1d79b
+  - ref: refs/heads/unwind4
+    old: 0000000000000000000000000000000000000000
+    new: 1599a451e331c6426245e557ad92eb273446fd7b
