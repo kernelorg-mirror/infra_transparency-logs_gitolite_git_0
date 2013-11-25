@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 25 Nov 2013 21:58:47 -0000
-Message-Id: <160432546136.22617.11023392883926228508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 25 Nov 2013 22:01:03 -0000
+Message-Id: <160432546145.22617.11663729167839210798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/testing/next
-    old: 22eaf15b88371937a688e3981eb6fe055ae9e8f5
-    new: cb630f77e84a262803bf291fd3bffb6f28f981f1
+  - ref: refs/heads/master
+    old: 4a10c2ac2f368583138b774ca41fac4207911983
+    new: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
