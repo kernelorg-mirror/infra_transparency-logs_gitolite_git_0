@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 25 Nov 2013 21:35:50 -0000
-Message-Id: <160432546050.22617.1505198456645136613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Mon, 25 Nov 2013 21:36:22 -0000
+Message-Id: <160432546057.22617.17861413892564757365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/testing/fixes
-    old: a98968024792156ad553b865e151607ac9e863d1
-    new: 501fae512584e601d34945efccd35c5e5d759132
+  - ref: refs/heads/master
+    old: 9d8506cc2d7ea1f911c72c100193a3677f6668c3
+    new: d5aedd7e1b2f024ced0486aeb730bc56875e5ac9
