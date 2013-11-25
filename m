@@ -1,28 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 25 Nov 2013 09:35:00 -0000
-Message-Id: <160432545081.22617.6983227498271180340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Mon, 25 Nov 2013 10:28:03 -0000
+Message-Id: <160432545087.22617.4353028468376198208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: bonzini
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/tags/v3.12
-    old: 0000000000000000000000000000000000000000
-    new: 71572a0f766f454071277744c98cab00dad5efc9
-  - ref: refs/tags/v3.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
-  - ref: refs/tags/v3.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
-  - ref: refs/tags/v3.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
-  - ref: refs/tags/v3.13-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1c2570ad1851fffa1e34d8b74d2349b09a3e8c2a
+  - ref: refs/heads/uq/master
+    old: 607bb022f2a44797cbf40e85e84da4134e2f0e01
+    new: c1df79cd50f8e60eb0e9bebf9a27478eced69e12
+  - ref: refs/heads/uq/queue
+    old: d178ad3f66d3a5dd464fdd98856c47bded646490
+    new: ddf9534db5b9ad4aa88998c35ad10f3c75da675b
