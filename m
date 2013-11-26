@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 26 Nov 2013 23:57:06 -0000
-Message-Id: <160432547880.22617.14854112990574828020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
+Date: Tue, 26 Nov 2013 23:57:27 -0000
+Message-Id: <160432547892.22617.15175315681774077763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jesse
+repo: pub/scm/linux/kernel/git/jesse/openvswitch
 changes:
-  - ref: refs/tags/omap-for-v3.13/fixes-against-rc1
-    old: 5b7bb2c63b18633053d3c214816739f515662922
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 8ddd094675cfd453fc9838caa46ea108a4107183
+    new: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
