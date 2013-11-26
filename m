@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
-Date: Tue, 26 Nov 2013 21:31:47 -0000
-Message-Id: <160432547713.22617.5850969430099615440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 26 Nov 2013 21:33:37 -0000
+Message-Id: <160432547720.22617.16531488205348390535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vapier
-repo: pub/scm/linux/kernel/git/vapier/blackfin
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 6e4664525b1db28f8c4e1130957f70a94c19213e
-    new: 0e4b0743bbe5807535ba1b0389281f9a4c1b2bb7
+    old: 7a6da06f275d9156687e49b823bd97e31c2cf6c4
+    new: 3722e626f386e33b38e42ec9e9fe425fb283d366
