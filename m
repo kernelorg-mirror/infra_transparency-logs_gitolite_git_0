@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 26 Nov 2013 16:58:49 -0000
-Message-Id: <160432547262.22617.8661417989052243438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 26 Nov 2013 17:02:16 -0000
+Message-Id: <160432547269.22617.1635814020930487022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/testing/next
-    old: 7a160814ea3eb8cb1eea84fbe9302c5d563ef942
-    new: e1d2e31975e1e3a31ac592d5b1c5cb5d655b3f4e
+  - ref: refs/heads/omap-for-v3.13/fixes-temporary-pending
+    old: 0000000000000000000000000000000000000000
+    new: 5abc914bd0367a56dcaa456deaf6fb64ee9d784c
