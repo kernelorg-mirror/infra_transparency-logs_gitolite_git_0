@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 26 Nov 2013 17:59:07 -0000
-Message-Id: <160432547425.22617.10899741149086489769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 26 Nov 2013 18:04:00 -0000
+Message-Id: <160432547436.22617.6874714336310738393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/gadget-drop-endpoint-naming-conventions
-    old: fb4e857acd4d39f553c224c7504c78c2dec001fd
-    new: 3f66c53383d2df8485952df25fd44353096176a8
+  - ref: refs/heads/timers/urgent
+    old: 4be77398ac9d948773116b6be4a3c91b3d6ea18c
+    new: 70fe8217e17ddd058f9f043ae1cc0d86b1658a5c
