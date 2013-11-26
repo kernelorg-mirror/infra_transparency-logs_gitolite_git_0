@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 26 Nov 2013 00:03:57 -0000
-Message-Id: <160432546550.22617.4259566755681684335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 26 Nov 2013 00:29:02 -0000
+Message-Id: <160432546560.22617.926063189299180470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/fixes
-    old: c61248afa8190ae3f47ee67f46e3c9b584a73d31
-    new: 192b4bcbbe7f226a063c57c82007dbdd31739c54
-  - ref: refs/heads/for-next
-    old: 3481545add0d104b54ab8e37aff37f9363991c88
-    new: d2a0ad421c31583c741229ae64f94817dd0afcc7
+  - ref: refs/heads/for_3.14/memblock
+    old: 128d5dc1f734a5f2b2e1e907e8b6a75549118b54
+    new: 0000000000000000000000000000000000000000
