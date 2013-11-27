@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Wed, 27 Nov 2013 00:55:09 -0000
-Message-Id: <160432547970.22617.7291549156108457164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 27 Nov 2013 01:25:35 -0000
+Message-Id: <160432547981.22617.13526052081769529134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: 20b72e76c42bc4f0dd091f9faee542ea45ad6b5e
-    new: 8a56d7761d2d041ae5e8215d20b4167d8aa93f51
+  - ref: refs/heads/bleeding-edge
+    old: dec8b4d76969632c0bb0bccf21a59544c4876c32
+    new: c20243148ace9df1346027a661f04d6a8d8623cf
+  - ref: refs/heads/linux-next
+    old: dec8b4d76969632c0bb0bccf21a59544c4876c32
+    new: c20243148ace9df1346027a661f04d6a8d8623cf
