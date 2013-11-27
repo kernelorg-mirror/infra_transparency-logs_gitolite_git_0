@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 27 Nov 2013 18:32:35 -0000
-Message-Id: <160432548974.22617.14842089619004934581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Wed, 27 Nov 2013 18:44:47 -0000
+Message-Id: <160432548985.22617.6199870857541544881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
-    new: 40b13ca8dcac6227109d9df1232787d2ba98052e
+  - ref: refs/heads/master
+    old: dec677f3704efd9956cc8ea50cb9e2d79d273cc4
+    new: 6bbbee425761adff761d0f1a1d723d8f5eae93b8
