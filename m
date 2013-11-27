@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 27 Nov 2013 17:36:34 -0000
-Message-Id: <160432548745.22617.8099194449192231618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 27 Nov 2013 17:47:40 -0000
+Message-Id: <160432548755.22617.5678369078732830911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/staging-linus
-    old: 67296874eb1cc80317bf2a8fba22b494e21eb29b
-    new: 930ba4a374b96560ef9fde2145cdc454a164ddcc
+  - ref: refs/heads/driver-core-linus
+    old: 027a485d12e089314360d459b8d847104dd28702
+    new: 81440e73744446adbe5b5d1f19460203d275028f
