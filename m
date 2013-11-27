@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 27 Nov 2013 15:59:06 -0000
-Message-Id: <160432548594.22617.9992104091907081762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-regdb
+Date: Wed, 27 Nov 2013 16:22:02 -0000
+Message-Id: <160432548603.22617.1428015153608127140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-regdb
 changes:
-  - ref: refs/heads/master
-    old: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
-    new: 8ae516aa8b8161254d3e402b3348b2a9b8d1efd0
+  - ref: refs/tags/master-2013-11-27
+    old: 0000000000000000000000000000000000000000
+    new: c87a7d141f81227ebdec8db290e2146641b0f2e7
