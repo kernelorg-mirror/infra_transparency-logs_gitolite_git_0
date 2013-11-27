@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-regdb
-Date: Wed, 27 Nov 2013 16:22:05 -0000
-Message-Id: <160432548610.22617.2532050103927400825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkacur/tuna
+Date: Wed, 27 Nov 2013 16:24:10 -0000
+Message-Id: <160432548617.22617.10621140785239004834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-regdb
+user: jkacur
+repo: pub/scm/linux/kernel/git/jkacur/tuna
 changes:
-  - ref: refs/heads/master
-    old: a14052b85e5d70e37a31962a9c56c0cdbb9acafc
-    new: c87a7d141f81227ebdec8db290e2146641b0f2e7
+  - ref: refs/heads/devel
+    old: 0000000000000000000000000000000000000000
+    new: eba2672c2f6454e57c2e090375909de8b53b2302
