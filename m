@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 27 Nov 2013 23:22:05 -0000
-Message-Id: <160432549333.22617.324904076101210584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kay/libabc
+Date: Wed, 27 Nov 2013 23:23:23 -0000
+Message-Id: <160432549340.22617.17625496177910134117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: kay
+repo: pub/scm/linux/kernel/git/kay/libabc
 changes:
-  - ref: refs/heads/review-consolidate-file-handling
-    old: 0000000000000000000000000000000000000000
-    new: f6e7438191a2d8cbf36bc8ecfc3823fb00bd158a
+  - ref: refs/heads/master
+    old: 39403a433583cb91a1182623560347514b618818
+    new: 3e633f4ad80eb6f222c7aa021a6f75762a31b405
