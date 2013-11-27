@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Wed, 27 Nov 2013 08:28:09 -0000
-Message-Id: <160432548193.22617.5738587447824562406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 27 Nov 2013 09:00:16 -0000
+Message-Id: <160432548203.22617.649670246940908732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/build
-    old: 679f095ea33fb511b813dc3e40ea30f0b209d984
-    new: 8b9fa59f1f4b58dc2aa6ed41cfdc4984b8a6dbe2
+  - ref: refs/heads/master
+    old: bb712ac7913c2e0df538abe31123c3f113c54c5d
+    new: a2f5d438a6ed5792611ff5d34a4a0e82670a21ea
