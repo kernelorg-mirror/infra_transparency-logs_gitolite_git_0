@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 27 Nov 2013 16:58:23 -0000
-Message-Id: <160432548694.22617.9770509423975756805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 27 Nov 2013 17:13:51 -0000
+Message-Id: <160432548701.22617.18149262851764379193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/next
-    old: 2e7babfa892a55588467ef03b545002e32f31528
-    new: 0a00a775d2a49d16efba721c786859844184599c
+  - ref: refs/heads/topic/constraints
+    old: 8b9bbdb3fa315fd68e3128128701f15707158807
+    new: 75bc9641cadd2a3f91f9c2e7f2fdfdeb8bd4b1d6
