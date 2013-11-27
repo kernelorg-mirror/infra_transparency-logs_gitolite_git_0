@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Wed, 27 Nov 2013 22:41:44 -0000
-Message-Id: <160432549175.22617.4339499461562640561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 27 Nov 2013 22:44:31 -0000
+Message-Id: <160432549182.22617.12684256619801472369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: e1466ad5b1aeda303f9282463d55798d2eda218c
-    new: 172a894f74e090f3aada7b0347d334ad9db14a36
+  - ref: refs/tags/driver-core-3.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 340edf10deedf8eb967e8a0fbb788967214cd14d
