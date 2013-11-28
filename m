@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 28 Nov 2013 08:55:56 -0000
-Message-Id: <160432549536.22617.7341139643965025961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 28 Nov 2013 09:00:35 -0000
+Message-Id: <160432549543.22617.12906718961565553300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 40b13ca8dcac6227109d9df1232787d2ba98052e
-    new: 07a27a0047274e0ba568ce86b6416c34497a99a7
-  - ref: refs/heads/i2c/for-next
-    old: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
-    new: 07a27a0047274e0ba568ce86b6416c34497a99a7
+  - ref: refs/heads/for-next
+    old: 962648beb7db24c71f5c3d50bac08cdcf1e230b3
+    new: 418556e7743b90f35d1962257dd8ca120b656a05
