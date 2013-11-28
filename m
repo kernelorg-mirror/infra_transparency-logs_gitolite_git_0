@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y
-Date: Thu, 28 Nov 2013 14:07:38 -0000
-Message-Id: <160432549875.22617.6583261099360498325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 28 Nov 2013 14:27:19 -0000
+Message-Id: <160432549885.22617.11930950595019953470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/linux-3.2.y
-    old: 8b5ed99a4f9f2969c47501530da6dcd5a91f8f3d
-    new: 66c8d27b7084ecd4d7d17dc7a69e6f993f5a2549
   - ref: refs/heads/master
-    old: 8b5ed99a4f9f2969c47501530da6dcd5a91f8f3d
-    new: 66c8d27b7084ecd4d7d17dc7a69e6f993f5a2549
-  - ref: refs/tags/v3.2.53
-    old: 0000000000000000000000000000000000000000
-    new: b4f202575b1fb95a7575d67be68e32b1ac369d8d
+    old: 6c5dc7f8afbd2f480ebe9ff6919c6420fcf1abd6
+    new: 8ec25c51291681bd68bdc290b35f2e61fa601c21
