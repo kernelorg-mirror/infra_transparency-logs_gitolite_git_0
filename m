@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 28 Nov 2013 13:45:03 -0000
-Message-Id: <160432549845.22617.5832992497470190482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 28 Nov 2013 13:56:37 -0000
+Message-Id: <160432549855.22617.8346673317040286929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/kvm-s390-20131128
-    old: 0000000000000000000000000000000000000000
-    new: fcbbab50ade4c354eed7c567d614495cd5f80391
+  - ref: refs/heads/bleeding-edge
+    old: c20243148ace9df1346027a661f04d6a8d8623cf
+    new: 7f2d8922537c89d194e84fc83475d5e484889dd0
