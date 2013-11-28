@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 28 Nov 2013 02:08:38 -0000
-Message-Id: <160432549379.22617.2399122659563507647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 28 Nov 2013 02:47:07 -0000
+Message-Id: <160432549387.22617.4886041451414376772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: c6ce46f265b1869bb16deaaaf6694e7eb41daa1f
-    new: dfa584cda66b5f26d762b05bb85fff1f67706aa7
-  - ref: refs/tags/next-20131128
-    old: 0000000000000000000000000000000000000000
-    new: a5bb1094d54174716881d1af30246efc720c24c8
+  - ref: refs/heads/for-linus
+    old: c170bbb45febc03ac4d34ba2b8bb55e06104b7e7
+    new: e345d767f6530ec9cb0aabab7ea248072a9c6975
