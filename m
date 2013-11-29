@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Fri, 29 Nov 2013 19:38:31 -0000
-Message-Id: <160432550904.22617.14430415453300228160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Fri, 29 Nov 2013 19:44:56 -0000
+Message-Id: <160432550911.22617.6854912772781146425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/website
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/tags/v2013-11-29-01
-    old: 0000000000000000000000000000000000000000
-    new: c1a5a45ca125c618ac002d2102acdde9981b1d77
+  - ref: refs/heads/intel/v3.13-rc1
+    old: 7d6b5a0259d54783576825f8aeaa6f9803498957
+    new: 3b1732b0da30ec90cec07dfe58c6b9defbdc2a32
