@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 29 Nov 2013 06:43:16 -0000
-Message-Id: <160432550357.22617.14787032534520963611@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 29 Nov 2013 06:50:34 -0000
+Message-Id: <160432550367.22617.5976341014780178470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: be408cd3e1fef73e9408b196a79b9934697fe3b1
-    new: dff345c5c85df3c5853491b007f6b1b578dc28a4
+  - ref: refs/heads/for-linus
+    old: 31dec1327e377b6d91a8a6c92b5cd8513939a233
+    new: b0a7ed854b184231019914a94db9e949eebffdbd
