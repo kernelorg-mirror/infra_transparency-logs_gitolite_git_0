@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Fri, 29 Nov 2013 07:02:57 -0000
-Message-Id: <160432550384.22617.16541293217530449955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 29 Nov 2013 07:19:40 -0000
+Message-Id: <160432550392.22617.7343173398236390725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: ccc87e17a23bfca67035af6d7f34b550270d34c4
-    new: a87d146bb7e1b299dcb22bfeea23592d42e45216
+  - ref: refs/tags/sound-3.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 53326b35b011168dc11d49ae5eb6426debdd4896
