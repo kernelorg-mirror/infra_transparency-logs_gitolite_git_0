@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Sat, 30 Nov 2013 21:35:52 -0000
-Message-Id: <160432551649.22617.14116785781555551017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
+Date: Sat, 30 Nov 2013 21:58:28 -0000
+Message-Id: <160432551658.22617.17903727943853719556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net
 changes:
-  - ref: refs/heads/for-pci-3.14
-    old: 46170b14669319029cc0bde1904ce28e2a2ce8da
-    new: 14bebb69dfdae30f4ae67ae468f81fd5afd02714
+  - ref: refs/heads/master
+    old: 8821754704a661623083a9dedf425114199600ba
+    new: 99e872ae1eacb560152c0123cf1cef571569e681
