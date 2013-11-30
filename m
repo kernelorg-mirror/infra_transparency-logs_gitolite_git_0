@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sat, 30 Nov 2013 21:24:51 -0000
-Message-Id: <160432551643.22617.16016688523711721997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Sat, 30 Nov 2013 21:35:52 -0000
+Message-Id: <160432551649.22617.14116785781555551017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/for-next
-    old: 161bd3bf60ee2c5765455ad3e3da967d03449f4a
-    new: b8d8fccd68c36a19fef9768d06aa150bbc8cdd74
+  - ref: refs/heads/for-pci-3.14
+    old: 46170b14669319029cc0bde1904ce28e2a2ce8da
+    new: 14bebb69dfdae30f4ae67ae468f81fd5afd02714
