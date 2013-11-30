@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 30 Nov 2013 12:46:18 -0000
-Message-Id: <160432551432.22617.14519547901952436931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 30 Nov 2013 12:52:22 -0000
+Message-Id: <160432551442.22617.9964800066747820909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 2000f680e85efe93a81855f2d7539bcd1ac47c67
-    new: 52e5f60ca8ad2e84f66356c44e84e2bfaa89ffce
-  - ref: refs/tags/v3.13-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 74c87395184969ce9f20e902f756cc7256ad2c20
+  - ref: refs/heads/wip/a20
+    old: 3a04ecee863fff77070d5cc20567d291f84a1476
+    new: a0d026c16f2adf203c645e1984f7d58f11df4e35
