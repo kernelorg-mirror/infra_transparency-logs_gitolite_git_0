@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
-Date: Sat, 30 Nov 2013 07:18:59 -0000
-Message-Id: <160432551362.22617.2675822759314996014@gitolite.kernel.org>
+Date: Sat, 30 Nov 2013 07:20:03 -0000
+Message-Id: <160432551372.22617.7310214842488343946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jkirsher
 repo: pub/scm/linux/kernel/git/jkirsher/net
 changes:
   - ref: refs/heads/master
-    old: 67fc41facc02380a7df446909b2dbacbcfd64f54
-    new: 2c7a9dc1641664173211c4ebc5db510a08684c46
+    old: 2c7a9dc1641664173211c4ebc5db510a08684c46
+    new: f1d8cba61c3c4b1eb88e507249c4cb8d635d9a76
