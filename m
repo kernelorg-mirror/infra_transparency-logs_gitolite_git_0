@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 01 Dec 2013 21:44:11 -0000
-Message-Id: <160432552150.22617.13057173922344688330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Sun, 01 Dec 2013 22:18:59 -0000
+Message-Id: <160432552159.22617.7975518977718432224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/for-next-sock-nonblock
-    old: 9d0340b76cf754285f94c6763294b61e60da13c8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 500d824bdfac5086825d200d9a3bc5125043d4d4
+    new: afd932171c1e745cef9a065bfc138eb4e60b7f7b
