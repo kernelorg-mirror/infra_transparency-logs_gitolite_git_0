@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 02 Dec 2013 18:47:05 -0000
-Message-Id: <160432553423.22617.4190839452981762814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Mon, 02 Dec 2013 18:48:23 -0000
+Message-Id: <160432553433.22617.9917848812131137157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
   - ref: refs/heads/master
-    old: af91706d5ddecb4a9858cca9e90d463037cfd498
-    new: a45299e72737c528975546a0680cace5d7364d27
+    old: 6bbbee425761adff761d0f1a1d723d8f5eae93b8
+    new: 22b63709cf61a3698353adf80f5c4568ebf38dcc
