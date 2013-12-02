@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Mon, 02 Dec 2013 19:25:16 -0000
-Message-Id: <160432553543.22617.8351214454008348285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Mon, 02 Dec 2013 19:32:32 -0000
+Message-Id: <160432553550.22617.10932044271360937292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/for-usb-linus-queue
-    old: 172a894f74e090f3aada7b0347d334ad9db14a36
-    new: ba96e733af54e279f15598f59fdc4be604661860
+  - ref: refs/tags/master-2013-12-02
+    old: 0000000000000000000000000000000000000000
+    new: 4b074b07625f603d40d4d04937f8874a00415dc4
