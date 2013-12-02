@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/backports
-Date: Mon, 02 Dec 2013 13:45:56 -0000
-Message-Id: <160432552841.22617.1138979645611832606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 02 Dec 2013 13:49:35 -0000
+Message-Id: <160432552852.22617.8629825060827551491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/backports
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/linux-3.13.y
-    old: 0000000000000000000000000000000000000000
-    new: 988d789ee711fc376210f8917fb3b062b96d4de8
+  - ref: refs/heads/exynos-drm-fixes
+    old: e445420346802a12bddf685ac0efdd73fc75bd07
+    new: 0cbc330e12835fcbac44e33d5632d805b16635f2
