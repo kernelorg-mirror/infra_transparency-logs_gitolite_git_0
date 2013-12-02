@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/backports
-Date: Mon, 02 Dec 2013 10:25:30 -0000
-Message-Id: <160432552491.22617.2176545772489079629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 02 Dec 2013 10:52:48 -0000
+Message-Id: <160432552498.22617.16968102088367227768@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/backports
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: db67a3f06e3cbd0ac2196f7373e5e927fc1a866f
-    new: 74571a07a608daf241433172ee398c0b71188af8
+    old: 9a0be772208afb22457db074aa6dcf471ac9cb3b
+    new: 1f3b8a2bdeccac8abe6817b7b70cea90c93ed3e4
