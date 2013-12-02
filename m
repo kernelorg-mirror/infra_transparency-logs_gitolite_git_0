@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Mon, 02 Dec 2013 19:32:37 -0000
-Message-Id: <160432553557.22617.5233469332460507974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 02 Dec 2013 19:37:01 -0000
+Message-Id: <160432553564.22617.7004716984706529230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 9d8506cc2d7ea1f911c72c100193a3677f6668c3
-    new: 4b074b07625f603d40d4d04937f8874a00415dc4
+    old: af91706d5ddecb4a9858cca9e90d463037cfd498
+    new: a45299e72737c528975546a0680cace5d7364d27
