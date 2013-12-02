@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 02 Dec 2013 19:54:21 -0000
-Message-Id: <160432553587.22617.8888330181428876243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Mon, 02 Dec 2013 19:54:20 -0000
+Message-Id: <160432553597.22617.10246404776560691626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/for-3.14
-    old: e67adb4e669db834c1f95cbdf99bb4e9ec8455b3
-    new: 80361fa02e59cbc4ddfd4ceae18441092797149f
+  - ref: refs/heads/devel
+    old: 07d0ea496eec6d9872dfc3da9ec0719b20be8e17
+    new: 3579afc5be1d1d23e4412374bed1c90f7bae991d
   - ref: refs/heads/for-next
-    old: 019ab276829a3d2a278f7c601ef9d17ba4d3ba35
-    new: f8836ae3afa5e0fe1024206fda6828ed8a3853b5
+    old: 07d0ea496eec6d9872dfc3da9ec0719b20be8e17
+    new: 3579afc5be1d1d23e4412374bed1c90f7bae991d
+  - ref: refs/heads/master
+    old: 27b5c3f3cc9c5ce0702db1cca718c827e8b689e9
+    new: dc1ccc48159d63eca5089e507c82c7d22ef60839
