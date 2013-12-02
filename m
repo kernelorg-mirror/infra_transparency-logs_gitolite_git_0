@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 02 Dec 2013 13:19:39 -0000
-Message-Id: <160432552758.22617.14445302588266578478@gitolite.kernel.org>
+Date: Mon, 02 Dec 2013 13:38:03 -0000
+Message-Id: <160432552765.22617.1456682730353371788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/spi-v3.13-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 297722e76a41c5bcbc0955dde37004403209baff
+  - ref: refs/heads/topic/rcar
+    old: 85cfe6b64d785b170367322d9d130a530db7b276
+    new: e80b89ee2ace3a959c44c834231851fc5242eb13
