@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Mon, 02 Dec 2013 12:23:23 -0000
-Message-Id: <160432552704.22617.10088803034204128687@gitolite.kernel.org>
+Date: Mon, 02 Dec 2013 12:24:43 -0000
+Message-Id: <160432552711.22617.6828404901242189630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,33 +11,30 @@ service: git-receive-pack
 user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/v3.12-drop/common-clk-s3c64xx
-    old: 1ca2dad9588ac09310154a480f8f9cf400760a31
+  - ref: refs/heads/v3.13-next/cleanup-samsung
+    old: ae3c5d74ea0d5e2f1c32c527e5de36c7614525af
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-drop/defconfig-samsung
-    old: 0fc0c751317d68041a9b2571da39c3c2b8a7dd60
+  - ref: refs/heads/v3.13-next/common-clk-s3c64xx
+    old: 66fcbe6b7c2827866100837611c9838298a28486
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-drop/dt-s3c64xx
-    old: 75094f99b0d23d6ecdf5cc9a9d98ea670482c914
+  - ref: refs/heads/v3.13-next/dma-s3c24xx
+    old: 1fecf8958eb7f90791f2c7e99afac393b64fa976
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-drop/mach-exynos
-    old: f52616f4233d71d0fb00f06f86d046d18d2b7f3b
+  - ref: refs/heads/v3.13-next/dt-exynos
+    old: c6ad2259c629bef992be5ee82d3e74cd1e90c440
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-next/cleanup-samsung
-    old: 8c3736e20ee387acefffdfcac560ea23ee6fd4d8
+  - ref: refs/heads/v3.13-next/dt-exynos-2
+    old: 6b1e192ee91bb5a62954667dc3b0df497f07432f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-next/defconfig-samsung-v2
-    old: c3e566d941636c6b1f8849d403b23d83c0e10901
+  - ref: refs/heads/v3.13-next/dt-s3c64xx
+    old: 2ec35a4252eae3d5277af041bd1b5ae4f6183cad
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-next/dt-exynos
-    old: 6f9d02a056fff8e965da0f940a09d4c39a4fe80a
+  - ref: refs/heads/v3.13-next/irq-samsung
+    old: 8e60f6c4b76dbf3b7d1083f1373b7744c08041f3
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-next/dt-exynos-2
-    old: f408f9db7deb9ce24b4a8875fdf54483d5068627
+  - ref: refs/heads/v3.13-next/maintainer
+    old: 6f0589c8fecfb6b0b5e472a6d05d69a676258767
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-next/mach-exynos-v2
-    old: 1e9fec0e40deff9d18e4197b5f5f99f85f5d36a5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.12-samsung-fixes-1
-    old: b7f8c479e112cc09422aac2bda923a86b381fcc0
+  - ref: refs/heads/v3.13-next/samsung
+    old: f1c2beac9931f7bf94b54332c8c8a874cd27d767
     new: 0000000000000000000000000000000000000000
