@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 03 Dec 2013 19:38:57 -0000
-Message-Id: <160432555268.22617.163298554427098024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 03 Dec 2013 20:09:33 -0000
+Message-Id: <160432555276.22617.3726835433405051969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/fixes
-    old: d27a4c92af7229543d2d645fd45ed2d4f5dba5fd
-    new: d63e621c228a2c8e2e1ac09f2bef6e741b8c1cad
-  - ref: refs/heads/for-next
-    old: 84924d2dfcd567297e00dc7a77c24918c757ee6e
-    new: 14dae5685340d37ebb52cb86ace2c8f2482e0b83
+  - ref: refs/heads/togreg
+    old: 65093aee49a3b160d81d7d27393c3754ec58e60e
+    new: 43da749209b864fcd6c20b06f37407e149359a8a
