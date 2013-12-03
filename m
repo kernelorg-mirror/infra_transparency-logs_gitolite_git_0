@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/dmaengine
-Date: Tue, 03 Dec 2013 22:09:42 -0000
-Message-Id: <160432555666.22617.17989324132902724991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 03 Dec 2013 22:11:30 -0000
+Message-Id: <160432555675.22617.5735049900579023312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/dmaengine
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/fixes
-    old: d07a74a546981a09ba490936645fbf0d1340b96c
-    new: 4c1edd8a6e46da8d7574106bfb61f34762150e26
+  - ref: refs/heads/master
+    old: 1b85ee09aac2f32f24b8db72eb152089b92ace87
+    new: 988bf4f01e6a1eefdedd76e961044f01fe6a304c
