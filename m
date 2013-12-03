@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 03 Dec 2013 03:41:52 -0000
-Message-Id: <160432554074.22617.5151645803874542446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 03 Dec 2013 04:13:24 -0000
+Message-Id: <160432554084.22617.13128495541642932459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/menelaus
-    old: 5aa8479727397d0eb5c58667f9a1b084240d6e9d
-    new: 18649435bdc82e7dc04fd2ebdea4a1f8e76facd3
+  - ref: refs/heads/master
+    old: d01680c28ba7bf1e02f74aa5841247a45738f5d4
+    new: 1aa11adbc18931b9ee0239b87c25bf5885a08645
