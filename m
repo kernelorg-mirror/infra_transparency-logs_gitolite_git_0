@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 04 Dec 2013 11:47:42 -0000
-Message-Id: <160432556211.22617.16050267558356160858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 04 Dec 2013 11:50:10 -0000
+Message-Id: <160432556218.22617.17774597375808919291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/xen/tip
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/xentip/stable/for-linus-3.13
-    old: 0000000000000000000000000000000000000000
-    new: c94cae53f9e564484f906a79be5639fc66e8cb02
+  - ref: refs/heads/topic/rcar
+    old: 507d466c733e28d132a7be87040a3da126df7947
+    new: 60dbb4f17417777fc56cc909c3e89f4d338e8ca8
