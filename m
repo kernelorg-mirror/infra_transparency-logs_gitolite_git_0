@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 04 Dec 2013 11:27:58 -0000
-Message-Id: <160432556161.22617.14016856776679087411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 04 Dec 2013 11:29:26 -0000
+Message-Id: <160432556168.22617.7746548367216007486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for_next
-    old: 19a97bd6f0f00ed96d95e42ec252897d55a92e91
-    new: df4e7ac0bb70abc97fbfd9ef09671fc084b3f9db
+  - ref: refs/tags/asoc-v3.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 941c3ac4b80e58015f917f9c90ca656bfee19fdd
