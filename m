@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hzhuang1/linux
-Date: Wed, 04 Dec 2013 08:53:14 -0000
-Message-Id: <160432556108.22617.8943590007059835576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Wed, 04 Dec 2013 09:01:26 -0000
+Message-Id: <160432556116.22617.5811880465903958483@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hzhuang1
-repo: pub/scm/linux/kernel/git/hzhuang1/linux
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/hisilicon-init
-    old: 24e76b00e43f2efcdfa8e32fc3bcf13f7fea1003
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 3a41c5dbe8bc396a7fb16ca8739e945bb003342e
+    new: 46ac29568e63c9da9c15804648d3ed8c25e2dc44
