@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 04 Dec 2013 13:54:01 -0000
-Message-Id: <160432556562.22617.12062231754312884649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 04 Dec 2013 13:55:08 -0000
+Message-Id: <160432556568.22617.3126396380676846168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/gpio-v3.13-3
+  - ref: refs/heads/perf/formula_dz8
     old: 0000000000000000000000000000000000000000
-    new: f8cfed44a561196426e1d9ae8bd31e90d7261fee
+    new: 39d02c01b8c5c1c177a28e2d7d9011a928afc6b5
