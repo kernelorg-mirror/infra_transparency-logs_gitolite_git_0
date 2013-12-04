@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Wed, 04 Dec 2013 13:14:18 -0000
-Message-Id: <160432556455.22617.1614514881564162284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Wed, 04 Dec 2013 13:17:22 -0000
+Message-Id: <160432556465.22617.6066124068081147337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/for-upstream
-    old: d78a32a8fcf775111ccc9ba611a08ca5c29784b6
-    new: 201a5929c8c788f9ef53b010065c9ce70c9c06f0
+  - ref: refs/heads/master
+    old: 7a66e7559ea851a33c653d55cf0b8fbbafcf2449
+    new: c599ca2dc6f554a3042e83026b3ecf3441988915
