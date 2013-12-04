@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rwlove/fcoe
-Date: Wed, 04 Dec 2013 19:51:18 -0000
-Message-Id: <160432556853.22617.9906162422218696153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 04 Dec 2013 20:03:19 -0000
+Message-Id: <160432556864.22617.6858347666545826641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rwlove
-repo: pub/scm/linux/kernel/git/rwlove/fcoe
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 6d83619b093321fbc0d39f3e8d103c9aed168bfa
-    new: 8ecffd7914484b728799dd31968f1339fae91593
+  - ref: refs/tags/perf-core-for-mingo
+    old: 4efe0e36088235c06d030eb85e1083bb7c87f0ab
+    new: 9f33852fc45c3a39632a2d255016f835c15f979f
