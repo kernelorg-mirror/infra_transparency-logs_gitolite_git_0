@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 04 Dec 2013 00:58:17 -0000
-Message-Id: <160432555913.22617.12694812870032295467@gitolite.kernel.org>
+Date: Wed, 04 Dec 2013 01:20:40 -0000
+Message-Id: <160432555919.22617.5007860349525349632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,12 @@ service: git-receive-pack
 user: olof
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/mvebu/soc
+  - ref: refs/heads/mvebu/defconfig
     old: 0000000000000000000000000000000000000000
-    new: b12634e343bea9ce94ed3252fccbac347f8bb37f
-  - ref: refs/heads/renesas/cleanup
+    new: 9ec1acb88698d3b5f181fe8621d259c59b392e49
+  - ref: refs/heads/mvebu/dt
     old: 0000000000000000000000000000000000000000
-    new: 8af3f18b7b42e32387b54d2e2f8300589b0198e9
-  - ref: refs/heads/renesas/defconfig
+    new: bd22bb23919e6727967e90eb89bb41ab790bcd2d
+  - ref: refs/heads/next/drivers
     old: 0000000000000000000000000000000000000000
-    new: 577092b3d11530acd8467074f6ea7e2dd36b5028
-  - ref: refs/heads/ux500/dt
-    old: 0000000000000000000000000000000000000000
-    new: 089b5c9595eb3c516ab6af12802f16505cde271b
+    new: 5c748225889c0128dd8f48c45e115b0e8cc3db58
