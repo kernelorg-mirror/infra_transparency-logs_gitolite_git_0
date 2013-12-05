@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 05 Dec 2013 02:37:57 -0000
-Message-Id: <160432557193.22617.12419177276348111920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Thu, 05 Dec 2013 02:42:59 -0000
+Message-Id: <160432557199.22617.12303293752266581023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
+  - ref: refs/heads/fixes
+    old: af91706d5ddecb4a9858cca9e90d463037cfd498
+    new: 3459f11a8b16f40f9cde8e4281c2d5dd2ff1a732
   - ref: refs/heads/master
-    old: 9a96b5740489ec8410be60b7d52504c76caca49e
-    new: 213c96ce394c25bacffbf19fcb2a735bdd73338b
-  - ref: refs/tags/next-20131205
-    old: 0000000000000000000000000000000000000000
-    new: 181e75e60e2967751e95f53cea828e0700dc9ba1
+    old: dea4f48a0a301b23c65af8e4fe8ccf360c272fbf
+    new: 8ecffd7914484b728799dd31968f1339fae91593
+  - ref: refs/heads/pending-rebases
+    old: b50e0f3a7dc4eac3ce6fb14183e3db486d1bb111
+    new: b250dccbed03cf64bcb913fc66af937c1d70b20c
