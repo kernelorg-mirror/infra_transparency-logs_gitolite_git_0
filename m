@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 05 Dec 2013 08:55:57 -0000
-Message-Id: <160432557357.22617.14660048532494226187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Thu, 05 Dec 2013 09:26:02 -0000
+Message-Id: <160432557365.22617.4081510194112521555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/soc2
-    old: 516e598e5efc47f1346d865e14976af4a02619e5
-    new: 18e2f799ab734f4b664c1f241baa4fbdf9785544
-  - ref: refs/tags/renesas-devel-v3.13-rc2-20131205
-    old: 0000000000000000000000000000000000000000
-    new: a09c43ac3623ceaf1badfffbea655df05b981be0
-  - ref: refs/heads/boards2
-    old: 0000000000000000000000000000000000000000
-    new: cc4a16eea3933dec7e8976f5ccc7d902a4e32929
-  - ref: refs/heads/dt2
-    old: 0000000000000000000000000000000000000000
-    new: 1265e34c4deca772ffbca1122acc532afb5dec26
+  - ref: refs/heads/fixes
+    old: b29c7d33fa2e0b72a489934f5bf7d8802c3e787f
+    new: 3161bdb5ec0d5f10f4d877aa88dc61e5959198ed
