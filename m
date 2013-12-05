@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Thu, 05 Dec 2013 19:33:18 -0000
-Message-Id: <160432558172.22617.15885577217591758361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 05 Dec 2013 19:35:38 -0000
+Message-Id: <160432558182.22617.49983472612991187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/usb2-lpm-fix
-    old: 0fbeeb6cbc094b07fe58f157fc5fe1197e6adf7e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 53c6de50262a8edd6932bb59a32db7b9d92f8d67
+    new: ef1e4e32d595d3e6c9a6d3d2956f087d5886c5e5
