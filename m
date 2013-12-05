@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
-Date: Thu, 05 Dec 2013 17:01:46 -0000
-Message-Id: <160432557759.22617.2493459160251563976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 05 Dec 2013 17:12:26 -0000
+Message-Id: <160432557769.22617.144779692420627179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/devel
-    old: 31fbb085dfa1ad223df3fda4aa01a44ce6a0ed0b
-    new: 6d9cda75aa4d643ba8672d546030a812b9008f95
+  - ref: refs/heads/master
+    old: 336bd09d2cf9d3ded4abb828eb54742218a32b04
+    new: 11ee2ca8d497980c98c3c5a2c3be25b4724c43a0
