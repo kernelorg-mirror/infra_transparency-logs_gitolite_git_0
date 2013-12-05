@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 05 Dec 2013 14:09:46 -0000
-Message-Id: <160432557616.22617.5025656965212735752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 05 Dec 2013 14:15:22 -0000
+Message-Id: <160432557627.22617.14063082302154817147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 9e890a1f21c626cec3a8955814d36ea1879bdde6
-    new: b01711be4bff93d16ac921350d2ada1a60ecc160
+    old: 64ae4e07a4af4db2cdd1009ab484f89b4a6b9cb2
+    new: 336bd09d2cf9d3ded4abb828eb54742218a32b04
