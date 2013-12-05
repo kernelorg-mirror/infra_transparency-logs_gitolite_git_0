@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 05 Dec 2013 19:16:05 -0000
-Message-Id: <160432558083.22617.6423970848103347253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 05 Dec 2013 19:18:21 -0000
+Message-Id: <160432558092.22617.17705477990763089254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 4a58e7c38443154fce1b47910e1a9184f65c5d72
-    new: bafdc614a1f4f8be8cde41b8ab10ac17e67c1837
+    old: 8ecffd7914484b728799dd31968f1339fae91593
+    new: 53c6de50262a8edd6932bb59a32db7b9d92f8d67
