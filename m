@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Thu, 05 Dec 2013 19:22:11 -0000
-Message-Id: <160432558111.22617.11852106306099254154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 05 Dec 2013 19:23:18 -0000
+Message-Id: <160432558118.22617.10159857614398779733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/ful-command-queue-fixes
-    old: 4a1df0d67f20cc014be93933ff37b4d0d0546af1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/ful-command-queue-fixes-simple
-    old: 191b6e373f5ddb0e303b6043dba7b994f9ec911a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ftrace/urgent
+    old: 3a6919423d466b9dd3f35e5f8154aa49a9b029a6
+    new: 3ccb01239201af06a07482ec686b14cd148102a5
