@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Thu, 05 Dec 2013 20:50:35 -0000
-Message-Id: <160432558230.22617.4148359124518500275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Thu, 05 Dec 2013 20:52:01 -0000
+Message-Id: <160432558237.22617.16550929834713961203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
+  - ref: refs/heads/for-linus
+    old: 4ef38351d770cc421f4a0c7a849fd13207fc5741
+    new: 95f75e91588afecfb0090988393653d21f5d1f91
   - ref: refs/heads/master
-    old: 4b074b07625f603d40d4d04937f8874a00415dc4
-    new: 251c9ba19143caa5eb5b6ec52c77c70c9d7b3d8f
+    old: c52b4fc7817579c88db55b2029db7bf2e9d4c934
+    new: 54f05e95132bdb47fa408308d64fd293d3ffb908
+  - ref: refs/heads/next
+    old: c52b4fc7817579c88db55b2029db7bf2e9d4c934
+    new: 54f05e95132bdb47fa408308d64fd293d3ffb908
