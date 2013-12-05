@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Thu, 05 Dec 2013 10:40:24 -0000
-Message-Id: <160432557430.22617.6312229375497478806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 05 Dec 2013 10:50:55 -0000
+Message-Id: <160432557441.22617.6033980138337478672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-linus
-    old: fa18da86366641338fe7f32a1fd9eaa04b1cae3d
-    new: 9221049b8db66b3f5e7d561fbb99231d473548db
+  - ref: refs/heads/master
+    old: cf663b9f5a4f21d01a9b178f9b69ed20a26dfccf
+    new: eea8535fd214912dc6abec5e76aa9acaaaeb49b2
