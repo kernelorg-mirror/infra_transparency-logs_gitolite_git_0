@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Thu, 05 Dec 2013 16:54:35 -0000
-Message-Id: <160432557748.22617.13639168132249695638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+Date: Thu, 05 Dec 2013 17:01:46 -0000
+Message-Id: <160432557759.22617.2493459160251563976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: cmarinas
+repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
 changes:
-  - ref: refs/heads/for-next
-    old: 5a25f7bb5aa1b2f876d9df81c44b516e015022f8
-    new: 1d61cf121d7d9085145553294307e81c25586288
+  - ref: refs/heads/devel
+    old: 31fbb085dfa1ad223df3fda4aa01a44ce6a0ed0b
+    new: 6d9cda75aa4d643ba8672d546030a812b9008f95
