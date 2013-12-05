@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Thu, 05 Dec 2013 18:00:05 -0000
-Message-Id: <160432557843.22617.17092289577673851965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 05 Dec 2013 18:07:45 -0000
+Message-Id: <160432557853.22617.253092987498407826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-next
-    old: 90f2492cf9c84fd414ecfd2f40685fb5291a484e
-    new: b1a0fbfdde65dffd83c84c006f84fa12041907c5
   - ref: refs/heads/master
-    old: 6c86ae2928f9e4cbf0d5844f5fcfd549e3450b8c
-    new: 53c6de50262a8edd6932bb59a32db7b9d92f8d67
-  - ref: refs/heads/for-3.13-fixes
-    old: 0000000000000000000000000000000000000000
-    new: b1a0fbfdde65dffd83c84c006f84fa12041907c5
+    old: a2b70e833e189a4aefb2d3b668e3d7046dcc45c2
+    new: 4a58e7c38443154fce1b47910e1a9184f65c5d72
