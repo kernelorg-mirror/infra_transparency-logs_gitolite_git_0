@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-rpi
-Date: Thu, 05 Dec 2013 05:23:59 -0000
-Message-Id: <160432557274.22617.14569969346968177198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 05 Dec 2013 05:46:14 -0000
+Message-Id: <160432557282.22617.12274675845680640968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/linux-rpi
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: 7d132055814ef17a6c7b69f342244c410a5e000f
-    new: 18e3c64befe5f190944ec49d15770912b08a600c
+  - ref: refs/heads/next
+    old: c6146726fb940bb99428ef60bd4264d8da6acba1
+    new: e715696ab1b769c98909ecd215e6f16e7b91756c
