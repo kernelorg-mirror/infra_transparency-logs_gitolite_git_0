@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Fri, 06 Dec 2013 08:28:07 -0000
-Message-Id: <160432558883.22617.14235101065424490128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
+Date: Fri, 06 Dec 2013 08:37:54 -0000
+Message-Id: <160432558891.22617.4647553043596981119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net
 changes:
   - ref: refs/heads/master
-    old: a87d146bb7e1b299dcb22bfeea23592d42e45216
-    new: da3f8cfeaef27fbfcf81cb7baa0fdf427ba486cd
+    old: e1ca87bb1b64b044163e686ff3bb71405156c561
+    new: 239c78db9c41a8f524cce60507440d72229d73bc
