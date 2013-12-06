@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 06 Dec 2013 21:35:55 -0000
-Message-Id: <160432559682.22617.9183273952606728157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 06 Dec 2013 21:36:19 -0000
+Message-Id: <160432559689.22617.9221958484202517053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/omap-for-v3.13/yet-more-dt-regressions
-    old: 6d001b4ba6c816997d5aca0ae78d475859d2b761
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 53bd674915379d91e0e505332c89741b34eab05c
+    new: 5cc208becb10ca271d8a3299a09a5449490c7591
