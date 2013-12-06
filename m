@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 06 Dec 2013 21:57:46 -0000
-Message-Id: <160432559716.22617.14591191429544624964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 06 Dec 2013 21:58:47 -0000
+Message-Id: <160432559724.22617.3344564479587512020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
   - ref: refs/heads/master
-    old: 53c6de50262a8edd6932bb59a32db7b9d92f8d67
-    new: 374b105797c3d4f29c685f3be535c35f5689b30e
+    old: 5e367fe34ae67c8858bd18497691491c6e7bd731
+    new: 2bd1609dc75451588aac9658d1770411452deb84
