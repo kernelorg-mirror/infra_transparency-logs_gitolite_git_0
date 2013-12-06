@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Fri, 06 Dec 2013 03:41:22 -0000
-Message-Id: <160432558746.22617.6591575664438348213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
+Date: Fri, 06 Dec 2013 03:56:41 -0000
+Message-Id: <160432558753.22617.4018546512006130750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
   - ref: refs/heads/master
-    old: 118ab356a0b4886e9277e30dfefe60a641f07d20
-    new: 33c6126d2ea3ccd872c8160ab169e385ed7c2076
+    old: d6de94b57b1f7ce9b6e07e3f678fb83c521575a7
+    new: 8f732d946f73cbaea9bb0a13947af32adc7ecfd2
