@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Fri, 06 Dec 2013 14:51:05 -0000
-Message-Id: <160432558996.22617.12558123583578900215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 06 Dec 2013 14:54:56 -0000
+Message-Id: <160432559003.22617.16348946131811994232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 251c9ba19143caa5eb5b6ec52c77c70c9d7b3d8f
-    new: e08fd975bf26aa8063cadd245817e042f570472d
+  - ref: refs/tags/scsi-fixes
+    old: 3ce0dfc45435b5b7ce0884e62a5ac73a55c094cd
+    new: 35ac1593cd360e6d4f8182745b2f57efb0447cbe
