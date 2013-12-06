@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
-Date: Fri, 06 Dec 2013 08:37:54 -0000
-Message-Id: <160432558891.22617.4647553043596981119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Fri, 06 Dec 2013 09:25:04 -0000
+Message-Id: <160432558899.22617.4991846309713516133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
   - ref: refs/heads/master
-    old: e1ca87bb1b64b044163e686ff3bb71405156c561
-    new: 239c78db9c41a8f524cce60507440d72229d73bc
+    old: b2b9891ce6e883cd83a983ee6e94780f8b0820bc
+    new: 5676baaf3fb0aa37ad7e4de4fbd512c1f8751068
