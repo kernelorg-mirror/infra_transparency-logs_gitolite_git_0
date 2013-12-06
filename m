@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 06 Dec 2013 16:08:38 -0000
-Message-Id: <160432559048.22617.7731075772823393441@gitolite.kernel.org>
+Date: Fri, 06 Dec 2013 16:08:46 -0000
+Message-Id: <160432559058.22617.3892406052867170578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: khilman
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
   - ref: refs/heads/to-build
-    old: 931b20d2477f87c42db2a9757ff87be0e111b5ff
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 883139c998a276d2b1579b1e018f147ef0defb06
