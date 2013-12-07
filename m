@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 06 Dec 2013 23:52:26 -0000
-Message-Id: <160432559795.22617.17746834144349757859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/sfc
+Date: Sat, 07 Dec 2013 00:23:14 -0000
+Message-Id: <160432559805.22617.4651057913137280928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/sfc
 changes:
-  - ref: refs/heads/todo
-    old: f22b746dba63589a66f758bcf47ff99b4077a5a0
-    new: 8e723df8b6ff1d7fe343b64ac4a9521e5e2d4861
+  - ref: refs/heads/sfc-3.13
+    old: 0000000000000000000000000000000000000000
+    new: 6b294b8efedaa7cf7507154148e2c79766ad6f96
