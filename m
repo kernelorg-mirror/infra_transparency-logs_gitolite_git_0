@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Sat, 07 Dec 2013 15:12:10 -0000
-Message-Id: <160432560014.22617.2458004730533885218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Sat, 07 Dec 2013 16:06:32 -0000
+Message-Id: <160432560021.22617.8723106369566323271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: bbbadc4644f08cbb255f17dbc06f5dccc75a353a
-    new: c2403e9ea3ef9324a2752c23cd3b23c22ea013e0
+    old: a7535dd5c7d905567e9f70e5ca2db9c0dfcadc08
+    new: 6ec3edf0a6d54c0f28dce16c401cdf3607fee77f
