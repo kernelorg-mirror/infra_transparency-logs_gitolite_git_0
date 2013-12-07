@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Sat, 07 Dec 2013 16:06:32 -0000
-Message-Id: <160432560021.22617.8723106369566323271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Sat, 07 Dec 2013 16:10:49 -0000
+Message-Id: <160432560028.22617.8380867593107688164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
   - ref: refs/heads/master
-    old: a7535dd5c7d905567e9f70e5ca2db9c0dfcadc08
-    new: 6ec3edf0a6d54c0f28dce16c401cdf3607fee77f
+    old: 61ef996b57a808fea5b1b3797480eda1b57123a1
+    new: 4963f23fe3f5bbb9cd6f3f6345d1334dca38d0e1
