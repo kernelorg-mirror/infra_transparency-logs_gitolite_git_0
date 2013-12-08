@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 08 Dec 2013 10:09:32 -0000
-Message-Id: <160432560289.22617.6715371341634484097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 08 Dec 2013 12:41:56 -0000
+Message-Id: <160432560303.22617.12147089624728004944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/m68k-queue
-    old: bda5d2fabb1a61b813b31a04a47295d50355b8d7
-    new: d11cb5dd7665692d8966b14a5315815b42fa9927
+  - ref: refs/heads/togreg
+    old: 098d3beccfb6d678a926c4cc4f5e70c3b752fd5e
+    new: c8231a9af8147f8a401fc55931ec44abfb937660
