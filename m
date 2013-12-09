@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 09 Dec 2013 20:48:59 -0000
-Message-Id: <160432561764.22617.18323497456635905991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 09 Dec 2013 21:00:07 -0000
+Message-Id: <160432561771.22617.17088639371178526998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: d96ba66124b3038772c04918e5744cf2b2b54f70
-    new: 33649075b51603ec2811f7d502b0ed68caa6c49f
+  - ref: refs/heads/usb-linus
+    old: 2d51f3cd11f414c56a87dc018196b85fd50b04a4
+    new: 757de81e8bc86d256d05d938dfd52be72a773525
