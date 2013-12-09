@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Mon, 09 Dec 2013 21:13:15 -0000
-Message-Id: <160432561800.22617.16893391015146004519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 09 Dec 2013 21:20:24 -0000
+Message-Id: <160432561807.22617.8646486046470669140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 74c78a8c6ace3c29861b0887dcccb5de2e375536
-    new: 245b6c2b5f558f46fc3f911c38f92ec7bc2f0ecd
+  - ref: refs/heads/usb-linus
+    old: 757de81e8bc86d256d05d938dfd52be72a773525
+    new: 5a1e1456fc633da5291285b1fff75d2a7507375b
