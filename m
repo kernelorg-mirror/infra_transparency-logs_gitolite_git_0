@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Mon, 09 Dec 2013 14:55:59 -0000
-Message-Id: <160432561008.22617.14250513522401218698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Mon, 09 Dec 2013 15:12:50 -0000
+Message-Id: <160432561018.22617.5934427240178171955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
   - ref: refs/heads/master
-    old: 6ec3edf0a6d54c0f28dce16c401cdf3607fee77f
-    new: 3333baedb16c1d1a3e212b5f81b28f89efa5433a
+    old: 496322bc91e35007ed754184dcd447a02b6dd685
+    new: 3f02ff5c2c69753666787ed125708d283a823ffb
