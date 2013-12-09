@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 09 Dec 2013 16:20:34 -0000
-Message-Id: <160432561083.22617.3612446374388459808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 09 Dec 2013 17:05:50 -0000
+Message-Id: <160432561093.22617.15408120173114070498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/menelaus
-    old: f03c8150555e55dfefa5a7c76e8eacd60c21e390
-    new: a25d9c2ff639d694826374b99e3b2a323fbb54c7
+  - ref: refs/heads/topic/coldfire
+    old: 9a3ced19d8da908234fe9879ee1c0609c8ed21e8
+    new: f885135ab6047dd159067d15c9a5de1a67de4e27
