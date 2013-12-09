@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 09 Dec 2013 18:57:35 -0000
-Message-Id: <160432561569.22617.3431811983495727323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Mon, 09 Dec 2013 18:59:03 -0000
+Message-Id: <160432561579.22617.16367180471881109877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/perf/libdw_unwind1
+  - ref: refs/tags/for-v3.13-rc/hwmod-fixes-a
     old: 0000000000000000000000000000000000000000
-    new: 76e994c1143106d356990b5040d04e6cee837aae
+    new: c2999437908f083abb71fa4de425ff9e9f7e1068
