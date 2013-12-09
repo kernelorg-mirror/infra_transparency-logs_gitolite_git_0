@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 09 Dec 2013 14:28:27 -0000
-Message-Id: <160432560987.22617.80802350486735923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 09 Dec 2013 14:46:17 -0000
+Message-Id: <160432560998.22617.3499536027566484486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/v3.13-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 74c87395184969ce9f20e902f756cc7256ad2c20
-  - ref: refs/tags/v3.13-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 1ae260b036bb223c11cfcd46698ea46a90cd336c
+  - ref: refs/heads/for-3.13/upstream-fixes
+    old: 0a5f99cfff2297f6c350b7f54878cbbf1b1253d5
+    new: d81cae806af428898f63391b5d7cd7ba0d87025d
