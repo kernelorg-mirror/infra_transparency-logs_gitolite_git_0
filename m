@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 10 Dec 2013 07:44:28 -0000
-Message-Id: <160432562398.22617.16909847230101169297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Tue, 10 Dec 2013 07:47:21 -0000
+Message-Id: <160432562409.22617.8888548401746270123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/usb-next
-    old: 756a2eed67e61e9596c2b49a787441c2e0daf1e1
-    new: 40fcd88b8d49fd911518190c985112097d3a8a17
+  - ref: refs/heads/for-linus
+    old: bbf027cc1cd429cac0fa0f2ee540a4ce68ff22d8
+    new: 464b500e37a588be69ed9c9c21bca62a578ca66c
