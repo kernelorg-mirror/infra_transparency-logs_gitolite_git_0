@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 10 Dec 2013 21:57:01 -0000
-Message-Id: <160432563578.22617.902590723386226475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/syslinux/syslinux
+Date: Tue, 10 Dec 2013 22:16:53 -0000
+Message-Id: <160432563585.22617.12488665207002754688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: mfleming
+repo: pub/scm/boot/syslinux/syslinux
 changes:
-  - ref: refs/heads/thin-dev
-    old: 6d30aed85416b8458bd342edf9a30f53e1886faa
-    new: 470ecfc82634f48a22dfffbaca2f32b6e682cecf
+  - ref: refs/heads/firmware
+    old: 4c3c85630e83ed4522444c707abea6bc3db8a40b
+    new: 6e8321066866bf41a91e095fa9421d24dbb886c0
