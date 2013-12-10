@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 10 Dec 2013 17:05:50 -0000
-Message-Id: <160432562912.22617.10317946638962981509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Tue, 10 Dec 2013 17:09:39 -0000
+Message-Id: <160432562924.22617.10001808885188746299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/tags/v3.13-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 1ae260b036bb223c11cfcd46698ea46a90cd336c
+  - ref: refs/heads/master
+    old: 3ecb91bd8faca575fcd35af7d70c52d4f91508c6
+    new: f46afaeb3a445439f61d2fc3ed351159dbb1eb77
