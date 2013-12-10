@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Tue, 10 Dec 2013 17:05:25 -0000
-Message-Id: <160432562897.22617.16648617822344792979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 10 Dec 2013 17:05:39 -0000
+Message-Id: <160432562904.22617.14639804510207570542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: teigland
-repo: pub/scm/linux/kernel/git/teigland/linux-dlm
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/next
-    old: 0000000000000000000000000000000000000000
-    new: af74ec9e42923ef212526d432f3415c1df41ac87
+  - ref: refs/heads/master
+    old: 374b105797c3d4f29c685f3be535c35f5689b30e
+    new: 17b2112f332db7c2bac56926c9e627807bce3615
