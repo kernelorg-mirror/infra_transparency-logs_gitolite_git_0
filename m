@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Tue, 10 Dec 2013 15:34:36 -0000
-Message-Id: <160432562796.22617.16403403834423819092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 10 Dec 2013 15:38:52 -0000
+Message-Id: <160432562803.22617.13992526531360155605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for-next
-    old: b1a0fbfdde65dffd83c84c006f84fa12041907c5
-    new: 2362288685729099899fc69dba49b4158053cd06
-  - ref: refs/heads/master
-    old: 53c6de50262a8edd6932bb59a32db7b9d92f8d67
-    new: 17b2112f332db7c2bac56926c9e627807bce3615
-  - ref: refs/heads/for-3.14
-    old: 0000000000000000000000000000000000000000
-    new: d7d2b357c19a2518d5455497eb23cee7e3b9eddd
+  - ref: refs/heads/for_3.14/memblock
+    old: 5b4bedbb66f1542499969807d66ae39503879ddf
+    new: 4d14a00d2e8b612c1bc1f87126cb0b7add7d8abc
