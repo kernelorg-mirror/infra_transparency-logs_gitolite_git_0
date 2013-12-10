@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 10 Dec 2013 15:00:30 -0000
-Message-Id: <160432562756.22617.11949149850825080753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 10 Dec 2013 15:28:37 -0000
+Message-Id: <160432562768.22617.1886420771659721659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/remotes/linus/master
-    old: dea4f48a0a301b23c65af8e4fe8ccf360c272fbf
-    new: 17b2112f332db7c2bac56926c9e627807bce3615
-  - ref: refs/remotes/security/for-linus
-    old: af91706d5ddecb4a9858cca9e90d463037cfd498
-    new: bfb26328b9e4141dafc714c512c079c11d7c1552
-  - ref: refs/heads/for-viro
-    old: 0000000000000000000000000000000000000000
-    new: c58835513c8a734903fd037de34eadfc7b504a08
-  - ref: refs/tags/v3.13-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 1ae260b036bb223c11cfcd46698ea46a90cd336c
+  - ref: refs/heads/master
+    old: 8a5bc925c0f7cd1a7e6ca3bc653f3c36c040d3b8
+    new: ab663fe4252225689afc88f85bdcb8261e31cd63
