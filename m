@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 10 Dec 2013 16:44:06 -0000
-Message-Id: <160432562866.22617.8444248505531145541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Tue, 10 Dec 2013 17:04:58 -0000
+Message-Id: <160432562873.22617.15994699687102054600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/pci
-    old: 5a199d7c5b1f759bed89e9b8b6cef0d477ba75f7
-    new: 99e141eaa2e476ba247fe10215434b92083982f9
+  - ref: refs/heads/next
+    old: a97f4a66d8ee4faf0f31cc4ad3f4aa0baef23fc7
+    new: 0000000000000000000000000000000000000000
