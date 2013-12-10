@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 10 Dec 2013 18:49:05 -0000
-Message-Id: <160432563103.22617.6449820698606764595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 10 Dec 2013 18:51:13 -0000
+Message-Id: <160432563111.22617.17479015392648832992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 374b105797c3d4f29c685f3be535c35f5689b30e
-    new: 17b2112f332db7c2bac56926c9e627807bce3615
+  - ref: refs/heads/keys-devel
+    old: c7277090927a5e71871e799a355ed2940f6c8fc6
+    new: 62226983da070f7e51068ec2e3a4da34672964c7
+  - ref: refs/tags/keys-devel-20131210
+    old: 0000000000000000000000000000000000000000
+    new: 7b83cc4f1aaf21292a6ddeaeda5999004e38aa54
