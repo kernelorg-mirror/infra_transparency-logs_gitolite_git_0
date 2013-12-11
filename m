@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 11 Dec 2013 11:16:23 -0000
-Message-Id: <160432564301.22617.12938769627168435975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 11 Dec 2013 12:42:09 -0000
+Message-Id: <160432564311.22617.9159975185586862804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
+  - ref: refs/heads/devel
+    old: fdd6a5fe89880f1d97bbf62fea27fd7ca76f2d21
+    new: f57f98a6c0f4f3cb4d2ec9f9566b8e3f21843f03
+  - ref: refs/heads/fixes
+    old: 351cfe0fe810588bb1cc75fb4f1c1d1d01914b82
+    new: f5837ec11f8cfa6d53ebc5806582771b2c9988c6
   - ref: refs/heads/for-next
-    old: 8d4d44974cbb494f3a8fbae7acd287fbb188d310
-    new: 7c8473814a5659fc1bcfc083661c0b8175c10fd3
+    old: fdd6a5fe89880f1d97bbf62fea27fd7ca76f2d21
+    new: ab5e224b1364a7ecc5af17141c20665a921c0a2b
+  - ref: refs/heads/master
+    old: 3f02ff5c2c69753666787ed125708d283a823ffb
+    new: 9538e10086bd1301fe915683b1ba0a1de66d7483
+  - ref: refs/heads/lubbock-regression
+    old: 0000000000000000000000000000000000000000
+    new: 16fa1649161c8392979e95faa5b2db44e3265c86
