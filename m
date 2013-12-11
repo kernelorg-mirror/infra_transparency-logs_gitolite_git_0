@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
-Date: Wed, 11 Dec 2013 21:11:07 -0000
-Message-Id: <160432564815.22617.3796917234115981479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 11 Dec 2013 21:15:04 -0000
+Message-Id: <160432564826.22617.687464502380409418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/xen
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/devel/pvh.v10
-    old: 0000000000000000000000000000000000000000
-    new: 55cdd37786ed38611c9190dc50e604f6dc9be254
+  - ref: refs/heads/master
+    old: ce232ce01d61b184202bb185103d119820e1260c
+    new: 610438b74496b2986a9025f8e23c134cb638e338
