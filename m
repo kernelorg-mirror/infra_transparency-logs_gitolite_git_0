@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Wed, 11 Dec 2013 10:06:48 -0000
-Message-Id: <160432564177.22617.14111669280202822570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 11 Dec 2013 10:07:08 -0000
+Message-Id: <160432564186.22617.14286517230161435056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/boot/syslinux/syslinux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/firmware
-    old: 6e8321066866bf41a91e095fa9421d24dbb886c0
-    new: 5e59ac11d6d105591d6da742750ea2f804534d43
+  - ref: refs/heads/devel
+    old: 18334c8e18b2cea1c5c1ad4103ea1bf359a21775
+    new: daa706de0f5e7a980de52673192dff4949b15549
+  - ref: refs/heads/for-next
+    old: 18334c8e18b2cea1c5c1ad4103ea1bf359a21775
+    new: daa706de0f5e7a980de52673192dff4949b15549
