@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Wed, 11 Dec 2013 20:06:47 -0000
-Message-Id: <160432564762.22617.7282486148364138550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 11 Dec 2013 20:08:58 -0000
+Message-Id: <160432564770.22617.14041011275695410454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/review-kernfs-dir_ops
-    old: 0000000000000000000000000000000000000000
-    new: 9f1169236f249ae8aaacfad5a11a3692bedc90f9
+  - ref: refs/heads/master
+    old: d0977e2b85ab7966d1f8cd85a19ac5aa80793638
+    new: 1598f7cb4745c40467decc91ee44ec615773eb45
