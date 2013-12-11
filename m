@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 11 Dec 2013 23:02:40 -0000
-Message-Id: <160432564924.22617.3412041462591885464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 11 Dec 2013 23:12:31 -0000
+Message-Id: <160432564931.22617.565483185847672976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/asoc-dma-v3.14
-    old: 0000000000000000000000000000000000000000
-    new: 2eb679102ccc8a7908bf5bc8817dd95ee5af8a40
+  - ref: refs/heads/for-linus
+    old: 4fc9bbf98fd66f879e628d8537ba7c240be2b58e
+    new: 4a1771ffe46199b7331596f818e29d0d8ce93597
