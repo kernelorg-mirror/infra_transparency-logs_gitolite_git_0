@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 11 Dec 2013 23:42:19 -0000
-Message-Id: <160432565014.22617.12876051047094695527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Wed, 11 Dec 2013 23:47:21 -0000
+Message-Id: <160432565023.22617.1232603880244720475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 324a56e16e44baecac3ca799fd216154145c14bf
-    new: adc5e8b58f4886d45f79f4ff41a09001a76a6b12
+  - ref: refs/heads/queue
+    old: 756c1dffa2a1838c26cd4b38e2e5e106dcc77f5f
+    new: 0000000000000000000000000000000000000000
