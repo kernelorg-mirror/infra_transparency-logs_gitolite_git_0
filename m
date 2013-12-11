@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Wed, 11 Dec 2013 23:52:40 -0000
-Message-Id: <160432565046.22617.9064904226512039360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 11 Dec 2013 23:53:35 -0000
+Message-Id: <160432565057.22617.12675032387895624465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 453bba444a4e1de8efd4a36aea521ca47f04b53d
-    new: 8ae4be0ffebd669295252f31845763f08e5df2a7
+  - ref: refs/heads/pci/yijing-dev_is_pci
+    old: cbfa2196a35b1df444ed5e273f271a1c857f6a11
+    new: 09296c0bbbc107586a43e9ca7c7214153bbbefa6
