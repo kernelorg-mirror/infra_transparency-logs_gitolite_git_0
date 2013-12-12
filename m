@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Thu, 12 Dec 2013 21:49:19 -0000
-Message-Id: <160432566447.22617.12879269936542235476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 12 Dec 2013 21:50:50 -0000
+Message-Id: <160432566457.22617.17400696111863441666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 3333baedb16c1d1a3e212b5f81b28f89efa5433a
-    new: 281fb85ece223b9d079bd0be9043a29ccc354e63
+  - ref: refs/heads/testing/next
+    old: 35b16b7410e1738afac0fa17f2fa78bddddf04d7
+    new: f7f20aed6d9062c94032df6706186451841b7b65
