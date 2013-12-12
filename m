@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Thu, 12 Dec 2013 00:02:46 -0000
-Message-Id: <160432565133.22617.15497562686066966356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 12 Dec 2013 00:06:32 -0000
+Message-Id: <160432565144.22617.7278353720381457795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/for-next
-    old: 850500ad1edd3815238f2dad764037a6b16266aa
-    new: b68cefaaca5e1e9644705519d85710f6dbf39ca6
+  - ref: refs/heads/master
+    old: 94a7111043d99819cd0a72d9b3174c7054adb2a0
+    new: 63832aabec12a28a41a221773ab3819d30ba0a67
