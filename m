@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Thu, 12 Dec 2013 00:08:07 -0000
-Message-Id: <160432565157.22617.3314465026714416744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Thu, 12 Dec 2013 00:17:25 -0000
+Message-Id: <160432565169.22617.89285473004822827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/master
-    old: 9319e47c18c41f2748c4140b0ac32097a56f36c1
-    new: c45f812f0280c13f1b7992be5e0de512312a9e8f
+  - ref: refs/heads/for-pci-busn-alloc-3.14
+    old: 0000000000000000000000000000000000000000
+    new: a0ecfded11810b55d3bdd5d41e566c0080b6b152
