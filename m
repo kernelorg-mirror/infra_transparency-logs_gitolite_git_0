@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 12 Dec 2013 07:43:33 -0000
-Message-Id: <160432565665.22617.16624168321428565817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 12 Dec 2013 07:53:59 -0000
+Message-Id: <160432565672.22617.13355266519374440465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/tags/man-pages-3.55
-    old: 0000000000000000000000000000000000000000
-    new: aead3f1614a412968f34afbc68765a7b0e8bb110
+  - ref: refs/heads/queue
+    old: 800c83541e30d25e0a3daeec2cb308ce03c3577b
+    new: 0000000000000000000000000000000000000000
