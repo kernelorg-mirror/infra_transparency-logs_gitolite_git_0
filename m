@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 12 Dec 2013 01:46:06 -0000
-Message-Id: <160432565374.22617.12759814886716637351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 12 Dec 2013 01:54:00 -0000
+Message-Id: <160432565387.22617.5623802432227583368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/driver-core-next
-    old: adc5e8b58f4886d45f79f4ff41a09001a76a6b12
-    new: c637b8acbe079edb477d887041755b489036f146
+  - ref: refs/tags/fixes-for-linus
+    old: 55b8351aa3f908d6ddb9f4f8a55844f807c7e764
+    new: f8bf74d615b6d78393bff2165a84ae64f007d2fa
