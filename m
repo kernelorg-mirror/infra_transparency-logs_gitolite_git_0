@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Thu, 12 Dec 2013 21:47:17 -0000
-Message-Id: <160432566438.22617.5243496628102865863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Thu, 12 Dec 2013 21:49:19 -0000
+Message-Id: <160432566447.22617.12879269936542235476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/for-next
-    old: 9353627453d7e3fd8a05607579943b77c6205790
-    new: 9c1a21500158189d649ee125b00fe5b98bef3a4e
+  - ref: refs/heads/master
+    old: 3333baedb16c1d1a3e212b5f81b28f89efa5433a
+    new: 281fb85ece223b9d079bd0be9043a29ccc354e63
