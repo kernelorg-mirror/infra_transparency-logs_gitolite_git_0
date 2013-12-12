@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Thu, 12 Dec 2013 09:45:59 -0000
-Message-Id: <160432565740.22617.4829730550180548719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 12 Dec 2013 09:51:24 -0000
+Message-Id: <160432565750.22617.14961649081232482232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/linux-3.10.24
-    old: 0000000000000000000000000000000000000000
-    new: 6de1b1e0e1c3a30be5a9fb45043cbb8d2265ee77
-  - ref: refs/tags/linux-3.12.5
-    old: 0000000000000000000000000000000000000000
-    new: 7c8e111054456196cc1d6bb76ec909c693458c18
-  - ref: refs/tags/linux-3.4.74
-    old: 0000000000000000000000000000000000000000
-    new: 58da478b2c375ef756f4d82d7661e4ef9321943b
+  - ref: refs/heads/next
+    old: d6d63b51fe3bfea0cf596993afa480b0b3b02c32
+    new: 6dfacadd5858882eee1983995854d4e1fb1b966e
+  - ref: refs/heads/queue
+    old: 7808662bed0a5c8595408305fe75a0e9cc7693ea
+    new: 6dfacadd5858882eee1983995854d4e1fb1b966e
