@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Thu, 12 Dec 2013 22:12:56 -0000
-Message-Id: <160432566566.22617.4555501844228788556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/sfc-next
+Date: Thu, 12 Dec 2013 22:23:11 -0000
+Message-Id: <160432566575.22617.16174015867910406626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/sfc-next
 changes:
-  - ref: refs/heads/for-next
-    old: 07446a461e16996f4d82c72dddda747dd8e75b2f
-    new: a6a783079c5997506578d51ad3904d0bd9b90dc4
+  - ref: refs/heads/for-davem
+    old: 2acdb92e85412bf791a3c01f2173695b6e0a3f72
+    new: ac36baf817c39fc9b53eff190f5901610c5dc5b7
+  - ref: refs/heads/master
+    old: f7a6d2c4427790cc8695401576dc594fcce8fc80
+    new: 99691c4ac112666fe8aef30cffef1cc9f6f94f79
