@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
-Date: Thu, 12 Dec 2013 01:29:41 -0000
-Message-Id: <160432565308.22617.439359071919015166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 12 Dec 2013 01:37:14 -0000
+Message-Id: <160432565318.22617.17535335716078148541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cjb
-repo: pub/scm/linux/kernel/git/cjb/mmc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/mmc-next
-    old: e395c4387c746b4cc7aace4c44baecd7e69a3249
-    new: 3c42804dd6c04abfb57d92857b993b3e0c2b9d90
+  - ref: refs/heads/master
+    old: 1a3b50566f259eb79039b720dbfdbb97a7a1b9c5
+    new: 70f5613271744c8375d5d20a6685a58a9fdcaf8a
