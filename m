@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 13 Dec 2013 19:25:54 -0000
-Message-Id: <160432567329.22617.17781161940525820047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Fri, 13 Dec 2013 19:26:22 -0000
+Message-Id: <160432567338.22617.11933973602166208001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/thin-dev
-    old: cc847dbd3fdc419d5cfae004b1f04cb164e23a66
-    new: c09f32a1ab2ed299247d34bcec8f57044e669a5a
+  - ref: refs/heads/for-usb-next-streams
+    old: 0000000000000000000000000000000000000000
+    new: 688f4f9d0c7eb7d8569765abc410c0e010cae0ff
