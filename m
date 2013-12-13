@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
-Date: Fri, 13 Dec 2013 19:51:48 -0000
-Message-Id: <160432567429.22617.7841296530012514079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Fri, 13 Dec 2013 19:56:07 -0000
+Message-Id: <160432567439.22617.17683722835170354461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/xen
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/devel/xen-pciback.slot_and_bus.v0
+  - ref: refs/heads/for-3.14/trusted-foundations
     old: 0000000000000000000000000000000000000000
-    new: 9599a5ad38a3bb250e996ccb2cdaab6fb68aaacd
-  - ref: refs/heads/devel/pvh.v11
-    old: 0000000000000000000000000000000000000000
-    new: bfc5f3aecbacfd841aa5df8c2dc7cd9c0ca1b796
+    new: f47d41acfd65919c669921674444caa471723c87
