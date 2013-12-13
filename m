@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 13 Dec 2013 19:56:15 -0000
-Message-Id: <160432567449.22617.15400255078011102107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Fri, 13 Dec 2013 20:00:16 -0000
+Message-Id: <160432567461.22617.15591635601484688077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: konrad
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/for-next
-    old: e90ea6ea164201c207f3fcd3a2d5d1f5ec64b4cf
-    new: 0b58f130c1469072d27fb04fa34a38318dadb746
+  - ref: refs/heads/linux-next
+    old: a5d28b2c565fafe024af78f5ff7459fdab31976f
+    new: 85be9741104f96bb5b5224319ee00b3a362f6110
+  - ref: refs/heads/stable/for-linus-3.13
+    old: a7892f32cc3534d4cc0e64b245fbf47a8e364652
+    new: c1d15f5c8bc1170dafe16e988e55437245966dfe
