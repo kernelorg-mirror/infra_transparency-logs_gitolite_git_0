@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 13 Dec 2013 01:28:03 -0000
-Message-Id: <160432566704.22617.2349805656985688038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Fri, 13 Dec 2013 01:29:35 -0000
+Message-Id: <160432566715.22617.11423307494008330763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/tags/renesas-usb-r8a66597-hcd-for-v3.14
-    old: 0000000000000000000000000000000000000000
-    new: c6799150f02bc6dda9e3faf52b3d973358144ce5
+  - ref: refs/heads/for_3.14/dt
+    old: 10ee8b2adea2597a41d86f80ed521ce6d237d521
+    new: 0000000000000000000000000000000000000000
