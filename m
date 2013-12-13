@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 13 Dec 2013 16:00:06 -0000
-Message-Id: <160432567188.22617.449852696215344165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Fri, 13 Dec 2013 17:12:24 -0000
+Message-Id: <160432567197.22617.17229032718795332422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/keys-devel
-    old: 0f83bbcb9f0c71701eaed300f5b2cc88371971e5
-    new: 3cafea3076423987726023235e548af1d534ff1a
-  - ref: refs/tags/keys-devel-20131213
-    old: cf7948a21a3f3247348e3d12cfcf4d74d41153a0
-    new: 292d4548e90056af0c93071ee541cf63a67aade6
+  - ref: refs/heads/for-linus
+    old: 48bda4c56c5c5d85aa656095471f2a537ccb39af
+    new: 56f91aad69444d650237295f68c195b74d888d95
