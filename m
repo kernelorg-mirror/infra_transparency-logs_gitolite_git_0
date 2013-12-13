@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 13 Dec 2013 21:24:38 -0000
-Message-Id: <160432567515.22617.16987640804802643503@gitolite.kernel.org>
+Date: Fri, 13 Dec 2013 21:25:49 -0000
+Message-Id: <160432567522.22617.15757046205737614296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,57 +11,6 @@ service: git-receive-pack
 user: snitzer
 repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 7b6b2bc98c0303b7f043ad5b35906f833e56308d
-    new: ed9571f0cf1fe09d3506302610f3ccdfa1d22c4a
-  - ref: refs/tags/dm-3.11-fixes
-    old: 0000000000000000000000000000000000000000
-    new: d33a659a8e170b40bc0c608c056ef8e8f2187d91
-  - ref: refs/tags/dm-3.12-changes
-    old: 0000000000000000000000000000000000000000
-    new: bcdbf0d37216985803e24a993edeef3e240919a4
-  - ref: refs/tags/dm-3.12-fixes
-    old: 0000000000000000000000000000000000000000
-    new: cdefc3c81987de09c8da0edd5ec3d0179e63508d
-  - ref: refs/tags/dm-3.13-changes
-    old: 0000000000000000000000000000000000000000
-    new: 17b7c19d40b688d65d85275de850ab679cecc737
-  - ref: refs/tags/dm-3.13-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 9ed0c2dbdf4e29144088e7b8262f6158533de35d
-  - ref: refs/tags/v3.11
-    old: 0000000000000000000000000000000000000000
-    new: bedaca4e311e2c2abe0a215ee2b25c133e435211
-  - ref: refs/tags/v3.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 2ea699d98cd6f9e9b813c24542d581dedacdc659
-  - ref: refs/tags/v3.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 99c0aead9dbef77b6a09f11d34b6867f3b352efe
-  - ref: refs/tags/v3.12
-    old: 0000000000000000000000000000000000000000
-    new: 71572a0f766f454071277744c98cab00dad5efc9
-  - ref: refs/tags/v3.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c59c557446a6ddb3260df207048d7b0a876d981c
-  - ref: refs/tags/v3.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: e271e342a6202340459998d713188d1ad6d32cb6
-  - ref: refs/tags/v3.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 59ca6c45dd68f79fc0470aafcf98fc64efc0d24d
-  - ref: refs/tags/v3.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3b6a2139d8b69bfc3a95a7b5252967a548c88597
-  - ref: refs/tags/v3.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ec4b24ffb064e6fa91b61471e874027b8e9fbd2
-  - ref: refs/tags/v3.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 19ef23a1f211ed17cad3bfbe0539ec6f38c8ff63
-  - ref: refs/tags/v3.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: af03676423fe9b4beefafcb8cd4a80164d4b0bd7
-  - ref: refs/tags/v3.13-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1c2570ad1851fffa1e34d8b74d2349b09a3e8c2a
+  - ref: refs/heads/for-next
+    old: ed9571f0cf1fe09d3506302610f3ccdfa1d22c4a
+    new: c09f32a1ab2ed299247d34bcec8f57044e669a5a
