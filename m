@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Mon, 16 Dec 2013 13:10:29 -0000
-Message-Id: <160432568604.22617.13445294364496649031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 16 Dec 2013 13:15:01 -0000
+Message-Id: <160432568610.22617.12834981139353946896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: c095ba7224d8edc71dcef0d655911399a8bd4a3f
-    new: 8b5ede69d24db939f52b47effff2f6fe1e83e08b
-  - ref: refs/heads/might-rebase/h-buffer
-    old: 0000000000000000000000000000000000000000
-    new: 10adef6e383a3f91115370c3795abd06d52df274
-  - ref: refs/heads/might-rebase/nmi-locks
-    old: 0000000000000000000000000000000000000000
-    new: 1f03662bdbf3efd46c17517de7ea37816be67fff
+    old: d43c6b6e6f2fcaebf198c499716e5e24d878fdd2
+    new: 85f5819f947771439c5be386f6b89a7b32d5a4a9
