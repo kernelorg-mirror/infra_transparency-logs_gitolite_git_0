@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Mon, 16 Dec 2013 19:59:54 -0000
-Message-Id: <160432569063.22617.398432035214620165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 16 Dec 2013 20:14:04 -0000
+Message-Id: <160432569071.22617.14312059166139917262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 0c28138bfd6a37fb34bcef80984c464a584c8c89
-    new: c6752d6201b434a8234784c3ccde696f4247dee5
+  - ref: refs/heads/topic/dapm
+    old: 0000000000000000000000000000000000000000
+    new: 527659766778bcb0a2b739867ce4d95b4c57c7d7
