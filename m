@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 16 Dec 2013 05:50:58 -0000
-Message-Id: <160432568283.22617.7295796244702182394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Mon, 16 Dec 2013 06:39:05 -0000
+Message-Id: <160432568291.22617.18397857616403419107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
+  - ref: refs/heads/maint
+    old: 299cc61755f72311df002cc99dae13f469e0a198
+    new: 4727c67dc20f0c15cc8502b9bc3ee9f73d7e2c3a
   - ref: refs/heads/master
-    old: 1a63d5777d237952bb06f1a2481c3acc366aeb8d
-    new: 6a5bdec88f8825ca2f14a80ea65424611840a4ae
-  - ref: refs/tags/next-20131216
-    old: 0000000000000000000000000000000000000000
-    new: eb10174b48ed73ae27a4a050f61947e48ce35b29
-  - ref: refs/tags/v3.13-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 00c58b88ff7f7f6503e2021def13498a6846a849
+    old: 1b977a0fad7be60d444228b5802683ff6b78baf2
+    new: e4681bca170094430ef173b67345d2d8f0cfcea8
+  - ref: refs/heads/next
+    old: fb47b94fffc780807531bd99b1cd69d8083334be
+    new: e4681bca170094430ef173b67345d2d8f0cfcea8
