@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Mon, 16 Dec 2013 13:34:57 -0000
-Message-Id: <160432568632.22617.7508865155379421214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 16 Dec 2013 13:39:07 -0000
+Message-Id: <160432568639.22617.14751135351669368998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/work/dss-dt-review-1
-    old: 0000000000000000000000000000000000000000
-    new: ae3c8f86dbea30fa020dbdb9dcfe6830fa8a1596
+  - ref: refs/heads/features
+    old: 85319472381be8f87a71e218a3518be5566f914f
+    new: 61aa4884b70cdf3b2d373e18ebbbada43789eade
+  - ref: refs/heads/fixes
+    old: ca5de58ba746b08c920b2024aaf01aa1500b110d
+    new: 319e2e3f63c348a9b66db4667efa73178e18b17d
+  - ref: refs/heads/for-linus
+    old: ca5de58ba746b08c920b2024aaf01aa1500b110d
+    new: 319e2e3f63c348a9b66db4667efa73178e18b17d
+  - ref: refs/heads/master
+    old: 9538e10086bd1301fe915683b1ba0a1de66d7483
+    new: 319e2e3f63c348a9b66db4667efa73178e18b17d
