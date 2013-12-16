@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Mon, 16 Dec 2013 15:53:14 -0000
-Message-Id: <160432568753.22617.7080559846764339603@gitolite.kernel.org>
+Date: Mon, 16 Dec 2013 15:53:29 -0000
+Message-Id: <160432568759.22617.12325941068335534777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: teigland
 repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
   - ref: refs/heads/next
-    old: af74ec9e42923ef212526d432f3415c1df41ac87
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: ece35848c1847cdf3dd07954578d3e99238ebbae
