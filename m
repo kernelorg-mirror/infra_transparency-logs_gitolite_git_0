@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Mon, 16 Dec 2013 21:02:38 -0000
-Message-Id: <160432569174.22617.4266759896369011615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 16 Dec 2013 21:03:47 -0000
+Message-Id: <160432569183.22617.16379965673798828451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/for_3.14/keystone-maintainers
-    old: 0000000000000000000000000000000000000000
-    new: cffa8e3b5c7dcf7617268561397eb236651446f8
+  - ref: refs/heads/topic/core
+    old: 0c64bc1b5eace5f48dec7305b83ee4d613d58c94
+    new: 89c1f60746106755e29dcc3db9f22e37000891ef
