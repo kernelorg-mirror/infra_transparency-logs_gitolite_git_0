@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 16 Dec 2013 12:23:55 -0000
-Message-Id: <160432568583.22617.2468710242228666768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 16 Dec 2013 12:38:35 -0000
+Message-Id: <160432568590.22617.14201006891529180630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-3.14/upstream
-    old: 954bb3da814e794f546f55449c508299a127fef8
-    new: 7a5d49a33ca4b753b66c9b288dc4af60c2b787f7
-  - ref: refs/heads/for-next
-    old: 7afe6f607b7e4705f1adc026fb1821f154d0bbe3
-    new: 150369c8a31831202557dd0f42c15dd697a0dee0
+  - ref: refs/heads/master
+    old: 7907c7d33c3733b2265dadc6385fe028af72b4c7
+    new: 70dabeb74ee3bff71b65f47546dafb83edbb06b9
