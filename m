@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 17 Dec 2013 08:57:30 -0000
-Message-Id: <160432570081.22617.12630361019820454094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Tue, 17 Dec 2013 09:35:03 -0000
+Message-Id: <160432570090.22617.10988525871733966146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/devel
-    old: b5728cf766f61e8a08121315a6b6883a0a2c21b9
-    new: 37ef1d9243759ca69032be2a68d5d1a87a295fd4
   - ref: refs/heads/for-next
-    old: b5728cf766f61e8a08121315a6b6883a0a2c21b9
-    new: 37ef1d9243759ca69032be2a68d5d1a87a295fd4
+    old: 94d88d63c64a2d9420b77f5efa3f9bf2103fb9a8
+    new: ca7a97add4d4a7b0602b3bd1eff5c89da8636713
