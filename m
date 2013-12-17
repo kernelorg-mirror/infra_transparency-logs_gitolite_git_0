@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 17 Dec 2013 23:00:42 -0000
-Message-Id: <160432571415.22617.7166084230816449734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 17 Dec 2013 23:00:40 -0000
+Message-Id: <160432571427.22617.5791987962423300120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/next/boards
-    old: 4b7c0f41b112304875ac49fdf78d8dffd11e4ca0
-    new: c38183c8338aea26ad2cd1f922df63fe7f2420d8
+  - ref: refs/heads/for-next
+    old: 4b6bbe8ff4debc5acb375d05824c979b01c06114
+    new: cbcfc3bc63e9318c42526e27463430a003d53018
