@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 17 Dec 2013 02:14:59 -0000
-Message-Id: <160432569907.22617.16505271441498244348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 17 Dec 2013 03:30:39 -0000
+Message-Id: <160432569916.22617.33604256984992336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: 3ccb01239201af06a07482ec686b14cd148102a5
-    new: c4602c1c818bd6626178d6d3fcc152d9f2f48ac0
+  - ref: refs/heads/staging-next
+    old: 0462e185caa11b38bf27f77234a8e2c3e02a35c7
+    new: d4ed510a4ce84b656891f617e22d4a79a99af0c1
