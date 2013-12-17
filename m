@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/boot-wrapper-aarch64
-Date: Tue, 17 Dec 2013 14:21:36 -0000
-Message-Id: <160432570359.22617.15377057150904665221@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Tue, 17 Dec 2013 14:25:05 -0000
+Message-Id: <160432570370.22617.6808187538716542794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/boot-wrapper-aarch64
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 73ecb28f15a4c92562573efa1a701043b4a826ac
-    new: 47cdf0391af24f6d9b8eb82324f28b2086198290
+  - ref: refs/heads/misc
+    old: c6752d6201b434a8234784c3ccde696f4247dee5
+    new: 534b27fdf8745cfa20ae4839fe961309919e653c
