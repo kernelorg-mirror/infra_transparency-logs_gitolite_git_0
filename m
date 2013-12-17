@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 17 Dec 2013 21:10:35 -0000
-Message-Id: <160432571080.22617.16584180441249567452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 17 Dec 2013 21:12:57 -0000
+Message-Id: <160432571087.22617.9849682784723186247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/staging-next
-    old: a3b22220a48bd14c9ba4ca8d051b0c92d5bc3866
-    new: 1363e4fb4f460a903f3d62d7c1466ce76e31adb0
+  - ref: refs/heads/for-next
+    old: b86da10ca69290693465ac32a19883562d3603b7
+    new: 44dcd0425890a97830f3915b239c2cba18bf322e
