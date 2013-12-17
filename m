@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Tue, 17 Dec 2013 21:52:53 -0000
-Message-Id: <160432571223.22617.16887216049596572671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 17 Dec 2013 21:53:46 -0000
+Message-Id: <160432571234.22617.7740606715029456078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: 9f02561d84235608c3c97ef97e957e331a4c1d82
-    new: d96ca9c42930a2a0942b807b9afb3053f38ec9b9
+  - ref: refs/heads/fixes-togreg
+    old: e39d99059ad7f75d7ae2d3c59055d3c476cdb0d9
+    new: 83d5f3246fc05a629278240c09688fd9960b97db
