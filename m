@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 17 Dec 2013 02:02:54 -0000
-Message-Id: <160432569848.22617.15160687286280234599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 17 Dec 2013 02:04:05 -0000
+Message-Id: <160432569859.22617.3050722986640169510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/v3.8-rt
-    old: 4d81f9bebd839789f8d3672f1bf6fdcbe3a8740f
-    new: 97e7e161945d7fa1c3641d6c2f7ec1e7ef7d2eb8
-  - ref: refs/tags/v3.8.13.13-rt26
-    old: 0000000000000000000000000000000000000000
-    new: 242edb4f147012b42bf4655139f937e5cd92968b
+  - ref: refs/heads/linux-3.4
+    old: fbc6b4d3b96d315e03d6aedf82f695be0e0d96f5
+    new: 02dd69d8141d89da529476b52a26ca3d2b379069
