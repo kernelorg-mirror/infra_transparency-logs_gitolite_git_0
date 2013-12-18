@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 18 Dec 2013 02:28:47 -0000
-Message-Id: <160432571768.22617.17312488214615096279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 18 Dec 2013 02:30:08 -0000
+Message-Id: <160432571776.22617.14309428485923714662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/perf/cumulate-v3
-    old: 26a46f61653bd95d697a74e8b8ae67d601c002ba
-    new: b3c4bc8734e7b873da21d7b58f60d5df30322e02
+  - ref: refs/heads/master
+    old: 02d5cb5bb20b9d34db20860aad1891cd9b8e81d5
+    new: e3fec2f74f7f90d2149a24243a4d040caabe6f30
