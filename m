@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
-Date: Wed, 18 Dec 2013 04:05:08 -0000
-Message-Id: <160432571832.22617.5423615450483787714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
+Date: Wed, 18 Dec 2013 05:19:10 -0000
+Message-Id: <160432571843.22617.15770731938185935366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/random
 changes:
-  - ref: refs/heads/master
-    old: 319e2e3f63c348a9b66db4667efa73178e18b17d
-    new: 781069279f049508274db63bfb352e8583e5c977
+  - ref: refs/heads/dev
+    old: 8ea43ef26598b97119364b0996f01b9e4e4487d4
+    new: a9f069e38cc36d6c4ab3c831bc4bef2ae1a16e96
