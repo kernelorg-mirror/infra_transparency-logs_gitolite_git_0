@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 18 Dec 2013 21:11:25 -0000
-Message-Id: <160432573301.22617.14024646346333872265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/dmaengine
+Date: Wed, 18 Dec 2013 21:11:35 -0000
+Message-Id: <160432573311.22617.1476368115985304526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/dmaengine
 changes:
-  - ref: refs/heads/master
-    old: 8e9f03f909408a380f17218cadf3eded43c58ccb
-    new: b8d4fad7e955d867c2f19fdc1a7776caf0d19962
+  - ref: refs/tags/dmaengine-fixes-3.13-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 6305f9eeb743ae6759f9566ac3973c2a27ef51e4
