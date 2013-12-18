@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Wed, 18 Dec 2013 06:44:02 -0000
-Message-Id: <160432571865.22617.2838190478583032262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Wed, 18 Dec 2013 07:07:54 -0000
+Message-Id: <160432571873.22617.7700530005683010940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/master
-    old: 02d5cb5bb20b9d34db20860aad1891cd9b8e81d5
-    new: cd14ef54d25bcf0b8e9205e75369e33b1d188417
+  - ref: refs/heads/vrange-v10-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 9d0cad4b3763364ac414497b3108f6ece3dd3555
