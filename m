@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Thu, 19 Dec 2013 07:05:37 -0000
-Message-Id: <160432573986.22617.13056788089436785093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 19 Dec 2013 08:14:10 -0000
+Message-Id: <160432573996.22617.290584894174417425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/vrange-v10-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 8a9e1bf705a01d5f7db5e271a12014e320409ffc
+  - ref: refs/heads/master
+    old: 24fc2b639e6fe567633a60dd4d99eca36a0f1323
+    new: fe8dabaaa1eb0583e24709031ad51d5b7ff73413
