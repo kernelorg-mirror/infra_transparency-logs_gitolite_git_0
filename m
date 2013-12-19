@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Thu, 19 Dec 2013 15:36:30 -0000
-Message-Id: <160432574482.22617.13615865401200689604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 19 Dec 2013 15:37:16 -0000
+Message-Id: <160432574492.22617.10944515806959915358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: 0feb03af7f6272798cd14a3894020fa376b5f1da
-    new: 5e4fcf9d5e4c2518d6e575d045f01f8834721c6c
+  - ref: refs/heads/next/dt
+    old: 1cfe0874c1f174de9aeadd4ce680c88a26e55547
+    new: 718133a63714fb6051fa44932375ffafb44114f3
