@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Thu, 19 Dec 2013 20:44:23 -0000
-Message-Id: <160432575170.22617.2095725605167892365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Thu, 19 Dec 2013 20:46:20 -0000
+Message-Id: <160432575176.22617.8113824627532143065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/for-pci-3.14
-    old: f0d4320c28d9dc6c4a392c3e50de032f302673ea
-    new: 08658e063e1bc7d184df1ef49e8d7f3c118460f3
+  - ref: refs/heads/for-next
+    old: fa4a3857cbf744d4c0228a8e161a780fa193047c
+    new: 0da8b319041ad2fffa29708ba5634087c36dcd3a
+  - ref: refs/heads/v3.14-next/soc-exynos-2
+    old: 0000000000000000000000000000000000000000
+    new: 7a28f198735d040f4d318511827d913d4b53f355
