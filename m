@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 19 Dec 2013 00:34:10 -0000
-Message-Id: <160432573801.22617.10595317805849591152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 19 Dec 2013 00:40:05 -0000
+Message-Id: <160432573808.22617.4647274911421778982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/x86/cleanups
-    old: d8af4ce490e92adfa123ae79899332bd829903e7
-    new: 7306006f103567fcf595d23dd741da0b8642f4c5
+  - ref: refs/heads/pu
+    old: 0937cdfb69abddaf869ad83eb83a1e06e07d5c9d
+    new: d92f238e1b43d3b0fbd9e3b2087e489323206fe5
