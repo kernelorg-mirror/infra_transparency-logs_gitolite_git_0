@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Thu, 19 Dec 2013 11:48:54 -0000
-Message-Id: <160432574153.22617.10016695255571944432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 19 Dec 2013 12:05:06 -0000
+Message-Id: <160432574163.22617.13357377722435973760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: 1d61cf121d7d9085145553294307e81c25586288
-    new: 40979d327c99b20a938b2672d7e506f8fc41ddcc
+  - ref: refs/heads/master
+    old: 94d49aa07e7c9cf4f08f126230af571dc0685ec9
+    new: 303acb836469f5d93ad741a3475a91f05f80a0c9
