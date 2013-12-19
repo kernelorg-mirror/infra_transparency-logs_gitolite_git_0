@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 19 Dec 2013 16:52:12 -0000
-Message-Id: <160432574597.22617.8321091264193309982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 19 Dec 2013 16:53:03 -0000
+Message-Id: <160432574605.22617.6421568462629110536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/omap-for-v3.14/dt
-    old: adfe9361b236154215d4b0fc8b6d79995394b15c
-    new: 0f0cfc69547ea3e26f53e50eae2f25fe6ea1a77d
+  - ref: refs/heads/sched-urgent-for-linus
+    old: 9dbdb155532395ba000c5d5d187658b0e17e529f
+    new: 757dfcaa41844595964f1220f1d33182dae49976
