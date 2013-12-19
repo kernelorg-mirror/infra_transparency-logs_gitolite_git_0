@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 19 Dec 2013 15:27:33 -0000
-Message-Id: <160432574427.22617.3801002499897676721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 19 Dec 2013 15:27:35 -0000
+Message-Id: <160432574435.22617.10038640344496645157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/nomadik/dt
-    old: 0000000000000000000000000000000000000000
-    new: 6568eccd10f6d417f7e40160ca29c965a34b6254
+  - ref: refs/heads/next
+    old: 4a5ee77caad2a99b86d6bdd5f0064a60224a0760
+    new: c139e1425ff7bec7ac22ed90acbadb1b7aa091a9
