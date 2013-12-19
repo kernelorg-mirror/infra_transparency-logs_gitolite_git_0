@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 19 Dec 2013 15:46:15 -0000
-Message-Id: <160432574524.22617.14983799626615284646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 19 Dec 2013 16:01:31 -0000
+Message-Id: <160432574531.22617.16267534908450972328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-linus
-    old: 60e53a6701ca55b3399275d805d223834819d9ce
-    new: d15ee6b1a43afbe1a6cece3bd8d336a9d5cb7060
+  - ref: refs/heads/master
+    old: ac5bff2b6fcbeb6a2409ac9e79721c92b10b4fa9
+    new: 2f461da2a0ac8a02acd056e365a2ab2721f54b07
