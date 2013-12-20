@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 20 Dec 2013 18:32:12 -0000
-Message-Id: <160432576531.22617.8456316476212261790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/christoph/percpu
+Date: Fri, 20 Dec 2013 18:27:11 -0000
+Message-Id: <160432576542.22617.5874538000663574919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: christoph
+repo: pub/scm/linux/kernel/git/christoph/percpu
 changes:
-  - ref: refs/heads/topic/as3722
+  - ref: refs/heads/next
     old: 0000000000000000000000000000000000000000
-    new: bc2571f4ba375101c9d0b7d46d8c241822652433
+    new: 528d543d6e987369d6d003464c236e377142a95d
