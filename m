@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Fri, 20 Dec 2013 18:02:20 -0000
-Message-Id: <160432576446.22617.2202313144550595234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Fri, 20 Dec 2013 18:04:29 -0000
+Message-Id: <160432576457.22617.3489242349294453389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/master
-    old: 0453cce265567ea46374214a0d1224f9a12d9e52
-    new: 852ad5e631967ae2203cb08c5b6b42c26011ed63
+  - ref: refs/tags/tegra-for-3.14-defconfig-2
+    old: 0000000000000000000000000000000000000000
+    new: d4aeab8720f8af05e4db445de9c7d2762b1709aa
