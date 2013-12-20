@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
-Date: Fri, 20 Dec 2013 16:41:35 -0000
-Message-Id: <160432576190.22617.17498141648734232894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Fri, 20 Dec 2013 16:45:43 -0000
+Message-Id: <160432576198.22617.9718968904016316963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/upstream
-    old: 0a5be743e8c3c3230600fbc0cf923fb5dbefd579
-    new: 4e5e1eb89f4832136f39c8ed371e52d743c3c0dc
+  - ref: refs/heads/master
+    old: 852ad5e631967ae2203cb08c5b6b42c26011ed63
+    new: 0453cce265567ea46374214a0d1224f9a12d9e52
