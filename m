@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Fri, 20 Dec 2013 09:32:46 -0000
-Message-Id: <160432575653.22617.6249247737171905441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
+Date: Fri, 20 Dec 2013 09:39:47 -0000
+Message-Id: <160432575661.22617.17631496466893676912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+repo: pub/scm/linux/kernel/git/pablo/nf
 changes:
   - ref: refs/heads/master
-    old: 8cf4d6a224a0226987d9cba69cb46d93814fe449
-    new: 534473c6080e01395058445135df29a8eb638c77
+    old: a3adadf3018102c24754e0b53a5515c40fbaff4a
+    new: 45c2aff645c82da7b1574dad5062993cf451c699
