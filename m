@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 20 Dec 2013 17:58:29 -0000
-Message-Id: <160432576434.22617.11578264555098911030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Fri, 20 Dec 2013 18:02:20 -0000
+Message-Id: <160432576446.22617.2202313144550595234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/renesas/riic
-    old: 9d862ff7e0cca37ab7d5acb9430c9f3ab02883f5
-    new: e4350f101ecfc93d6d6f12b84deff4b3e6f88a61
+  - ref: refs/heads/master
+    old: 0453cce265567ea46374214a0d1224f9a12d9e52
+    new: 852ad5e631967ae2203cb08c5b6b42c26011ed63
