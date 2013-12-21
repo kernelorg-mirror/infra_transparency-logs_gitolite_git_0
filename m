@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 21 Dec 2013 00:07:06 -0000
-Message-Id: <160432577034.22617.15022749256172119075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Sat, 21 Dec 2013 00:25:44 -0000
+Message-Id: <160432577044.22617.9715546767311941048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/x86/x32
-    old: 31796ac4e8f0e88f5c10f1ad6dab8f19bebe44a4
-    new: 79dbbc60493f357912d5f1da5a23147ba0c01c7a
+  - ref: refs/heads/master
+    old: abf231d0f321fc46a50a96e9719a5dc05b7b5813
+    new: 70a1d9510d98b1ec3d0c84c5d8727317137fccf9
