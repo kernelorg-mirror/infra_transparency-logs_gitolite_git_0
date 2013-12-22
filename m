@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Sun, 22 Dec 2013 21:03:40 -0000
-Message-Id: <160432577837.22617.3849496146040321602@gitolite.kernel.org>
+Date: Sun, 22 Dec 2013 21:03:42 -0000
+Message-Id: <160432577850.22617.4138649889047946631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: holtmann
 repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/master
-    old: c86997223acbaf16fd064e9ec1bb79ba5fff64de
-    new: e99e52e5de15d9bd691e4a27e286079d3b1967e9
+  - ref: refs/tags/1.14
+    old: 0000000000000000000000000000000000000000
+    new: 642abd5ce2a6988f317e948c27d8180a1b129034
