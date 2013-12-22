@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sun, 22 Dec 2013 13:06:06 -0000
-Message-Id: <160432577633.22617.15676478464604489025@gitolite.kernel.org>
+Date: Sun, 22 Dec 2013 13:06:16 -0000
+Message-Id: <160432577645.22617.12038904967002250990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: nab
 repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
   - ref: refs/heads/scsi-mq
-    old: 620fe5a562440a823e7a25ae99dc19a6fbd53949
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 3d712c22114220c3fb9b7fd646bb808e7a61ce6d
