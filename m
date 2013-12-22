@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 22 Dec 2013 00:45:30 -0000
-Message-Id: <160432577545.22617.15798748533761927199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Sun, 22 Dec 2013 02:15:51 -0000
+Message-Id: <160432577556.22617.3092364637198173076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/pm-cpufreq
-    old: 2167e2399dc5e69c62db56d933e9c8cbe107620a
-    new: a27a9ab706c8f5bb8bbd320d2e9c5d089e380c6a
+  - ref: refs/heads/master
+    old: 63832aabec12a28a41a221773ab3819d30ba0a67
+    new: dcd211997ddba3229e875f5990ea14f920934729
