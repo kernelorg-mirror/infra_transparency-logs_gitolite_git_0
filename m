@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 23 Dec 2013 01:14:13 -0000
-Message-Id: <160432578112.22617.10688701854051229390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Mon, 23 Dec 2013 01:17:52 -0000
+Message-Id: <160432578120.22617.17848888400690374991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/renesas-clock-for-v3.14
-    old: afe6d42610b9bb376b4616d7ecae1f80a8f8f1e3
-    new: 5c55c0d1b157aada93766a95879330aa98d0d9ce
+  - ref: refs/heads/master
+    old: dc1ccc48159d63eca5089e507c82c7d22ef60839
+    new: 413541dd66d51f791a0b169d9b9014e4f56be13c
