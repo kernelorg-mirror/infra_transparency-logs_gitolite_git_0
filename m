@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Mon, 23 Dec 2013 05:55:53 -0000
-Message-Id: <160432578297.22617.7377056257580121144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Mon, 23 Dec 2013 06:40:51 -0000
+Message-Id: <160432578307.22617.13358769358661627799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/scsi-mq
-    old: 0000000000000000000000000000000000000000
-    new: 1b10e20b670e503e2d3324f5e7c185f7196ca1f1
+  - ref: refs/heads/master
+    old: 7207204fe90e03259f5ab55d76a079c6e5f84322
+    new: 9d35850dd82b8bca240310fa2079342f7b48f9ef
