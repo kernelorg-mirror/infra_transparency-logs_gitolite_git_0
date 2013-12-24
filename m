@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 24 Dec 2013 18:06:53 -0000
-Message-Id: <160432579605.22617.5686976614421886892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/morgan/libcap
+Date: Tue, 24 Dec 2013 18:08:29 -0000
+Message-Id: <160432579615.22617.13868330451202076334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: morgan
+repo: pub/scm/linux/kernel/git/morgan/libcap
 changes:
-  - ref: refs/heads/staging-next
-    old: 1785faacf3ac245f5e8d920197cd09a65a68f17f
-    new: 912cbd495204ee6fcb67b8704ffbda10615d1f2f
+  - ref: refs/heads/master
+    old: aed54a828a374a357847bc33b60488b402999c29
+    new: 93308182d4a8837adddb803cde4f7efda37d6273
