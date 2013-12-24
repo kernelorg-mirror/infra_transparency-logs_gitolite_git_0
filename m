@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Tue, 24 Dec 2013 09:02:16 -0000
-Message-Id: <160432579187.22617.14962672880905782551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 24 Dec 2013 11:54:19 -0000
+Message-Id: <160432579194.22617.1724116062826755209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/autofs-5.0.public
+  - ref: refs/heads/topic/blackfin
     old: 0000000000000000000000000000000000000000
-    new: b68f755b653925db8191b3c16ae69c70432e4d68
+    new: d754fa9ad18d16209c276fc6241aa2d10f819ede
