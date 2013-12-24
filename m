@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 24 Dec 2013 13:27:29 -0000
-Message-Id: <160432579350.22617.11297381144018643761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 24 Dec 2013 13:29:53 -0000
+Message-Id: <160432579359.22617.9193593346962765683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: 7c9a29c17875a14a5e9c70a774b5384b6bf1aefb
-    new: b6d23d80b063ec652620f895e9ab142e79f495bd
+  - ref: refs/tags/renesas-boards2-for-v3.14
+    old: 0000000000000000000000000000000000000000
+    new: c8228c7231cfac7be157b4bf6ba9188524191853
