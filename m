@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 25 Dec 2013 00:46:02 -0000
-Message-Id: <160432579813.22617.1089025510844620177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Wed, 25 Dec 2013 02:47:30 -0000
+Message-Id: <160432579820.22617.12005821562640567736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/master
-    old: 5e0af24cee56e75d0cb13dc072539acb52f694cf
-    new: c5fdd531b593205a0e8c1ab253dd85b764fd0ecb
+  - ref: refs/heads/test_maint
+    old: 0000000000000000000000000000000000000000
+    new: a0ec3118b6a6a8c4c12123abc6a24810c47cd781
