@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
-Date: Thu, 26 Dec 2013 10:23:17 -0000
-Message-Id: <160432580031.22617.8272979524889168143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Thu, 26 Dec 2013 11:15:37 -0000
+Message-Id: <160432580044.22617.17987680292196824722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/omap-pending
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/tags/for-v3.13-rc/hwmod-fixes-b
-    old: 0000000000000000000000000000000000000000
-    new: 6009cfbd59b2896792fe022474c0c3bf81ec0489
+  - ref: refs/heads/master
+    old: af943642b3ffe074ce072c466f9d37b89d4a9c85
+    new: b9a823cbd562b62c368fb7619a364062e8d70499
