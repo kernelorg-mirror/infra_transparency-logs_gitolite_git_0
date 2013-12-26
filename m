@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 26 Dec 2013 09:04:50 -0000
-Message-Id: <160432580020.22617.15349612478522028213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Thu, 26 Dec 2013 10:23:17 -0000
+Message-Id: <160432580031.22617.8272979524889168143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/backport/ltsi-3.4.46/h2-base-25
+  - ref: refs/tags/for-v3.13-rc/hwmod-fixes-b
     old: 0000000000000000000000000000000000000000
-    new: 26da2191ade2c627d210fc1108a42a6ecb956f18
+    new: 6009cfbd59b2896792fe022474c0c3bf81ec0489
