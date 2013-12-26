@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 26 Dec 2013 13:58:05 -0000
-Message-Id: <160432580078.22617.7899196544712774881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 26 Dec 2013 14:54:20 -0000
+Message-Id: <160432580086.22617.14059658114898140969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/topic/r7s72100
-    old: 24cfb76d4bc9cec143eb790e591f9e9bcce65eab
-    new: b9270cfec05cb1e10684bdbb2cd9eae97ab82524
+  - ref: refs/heads/perf/core
+    old: 978e41be5c2236abfee4bb8ad2d4332c717348a7
+    new: 6dd601354f14b5cd7a0a4103811e52ccec22ac53
