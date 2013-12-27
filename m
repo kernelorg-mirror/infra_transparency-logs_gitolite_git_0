@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-rpi
-Date: Fri, 27 Dec 2013 02:45:09 -0000
-Message-Id: <160432580544.22617.8379837704354856290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Fri, 27 Dec 2013 03:21:24 -0000
+Message-Id: <160432580551.22617.894717993877708170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/linux-rpi
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/for-next
-    old: 5cc6862678458650cef3db485a3455f3665569ac
-    new: 413541dd66d51f791a0b169d9b9014e4f56be13c
+  - ref: refs/heads/master
+    old: 97203abe6bc41ee020f37c902bd1a761157f22c1
+    new: 9dcbe1b87c4a8e3ed62e95369c18709541a3dc8f
