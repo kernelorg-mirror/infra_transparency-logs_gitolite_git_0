@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 27 Dec 2013 21:28:06 -0000
-Message-Id: <160432580838.22617.13206478460455161189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Fri, 27 Dec 2013 22:05:06 -0000
+Message-Id: <160432580850.22617.13882129363673107204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mricon
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/to-build
-    old: 84af0568a314429845000eaf7324ce02e6ab2423
-    new: 0a8842b2b9899d869ec35ee6941ef45c3f644af2
+  - ref: refs/heads/master
+    old: cdca16c3b238fc71f9d51a773dca49f5e4999801
+    new: ac3402cd10a32c2daa6d4c808b38a19b73213c66
