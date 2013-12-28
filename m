@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sat, 28 Dec 2013 19:31:40 -0000
-Message-Id: <160432581189.22617.6073023069961491326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
+Date: Sat, 28 Dec 2013 21:34:30 -0000
+Message-Id: <160432581197.22617.15123913504375998306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf
 changes:
-  - ref: refs/heads/defconfig
-    old: bc62204c3e77ddd33d55a4e3b9e430cd200ae542
-    new: 8ab14ab4c65b62ea85c00aa8e8d19bbdf6836cea
+  - ref: refs/heads/master
+    old: d2012975619251bdfeb7a5159faa7727ea9cddd3
+    new: 2ee0d3c80fdb7974cfa1c7e25b5048e9fcaf69b6
