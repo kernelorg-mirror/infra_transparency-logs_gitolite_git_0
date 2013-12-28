@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Sat, 28 Dec 2013 00:35:40 -0000
-Message-Id: <160432580935.22617.4603660989680410902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 28 Dec 2013 00:37:41 -0000
+Message-Id: <160432580943.22617.9999817588654809261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 0ea65ba34e8049abe6fe171ecbd165b8c57cf0f2
-    new: 7534b104f7077283646372a9839df83db59fa0d4
+  - ref: refs/tags/pm+acpi-3.13-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 162e3c3b5ca85f56a3e7c3ab1a17f183fc79ead0
