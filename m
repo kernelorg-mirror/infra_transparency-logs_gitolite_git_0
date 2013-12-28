@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 28 Dec 2013 00:37:41 -0000
-Message-Id: <160432580943.22617.9999817588654809261@gitolite.kernel.org>
+Date: Sat, 28 Dec 2013 00:46:48 -0000
+Message-Id: <160432580950.22617.4614107812103884258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: rafael
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/pm+acpi-3.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 162e3c3b5ca85f56a3e7c3ab1a17f183fc79ead0
+  - ref: refs/heads/linux-next
+    old: 2ff986bcbf969b8c3098a020de40c58a34c18f0c
+    new: bece956926601d9181d93639fe20e02af10f7a84
