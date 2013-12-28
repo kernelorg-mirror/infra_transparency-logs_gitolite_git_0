@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Sat, 28 Dec 2013 03:45:14 -0000
-Message-Id: <160432581050.22617.11306723598854419996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Sat, 28 Dec 2013 03:53:44 -0000
+Message-Id: <160432581057.22617.15160741562203358089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
   - ref: refs/heads/master
-    old: 78640291a91e40f5f0fcc7e40929c53c781e3661
-    new: 731d648d9bcf26793637a2dce428dcb64fcd5004
+    old: 1f0d7013d4a4a0801428943e914e51ba484661a9
+    new: ee81d0b1e13dec2eba5167e6ccb46e4c44a1f6db
