@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Sat, 28 Dec 2013 23:22:27 -0000
-Message-Id: <160432581238.22617.11514966112917439780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sat, 28 Dec 2013 23:45:21 -0000
+Message-Id: <160432581245.22617.5377671495848186411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 7e74031ed1b46a4a7ed4ec2f93b7499f9c370ed9
-    new: a2ce3f554ef0b9a6c40e3a21917acd0cef413475
+  - ref: refs/heads/to-build
+    old: 0a8842b2b9899d869ec35ee6941ef45c3f644af2
+    new: 9b17c16525552b247cb2d9bb8eeadc87950b36ff
