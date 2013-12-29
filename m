@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/u-boot
-Date: Sun, 29 Dec 2013 11:43:42 -0000
-Message-Id: <160432581421.22617.352885702953801585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/penberg/linux
+Date: Sun, 29 Dec 2013 11:46:12 -0000
+Message-Id: <160432581432.22617.11436973413911125467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/u-boot
+user: penberg
+repo: pub/scm/linux/kernel/git/penberg/linux
 changes:
-  - ref: refs/heads/wip/sunxi
-    old: 1b842a1ae8deed10e84a653b448c67eab2df72e7
-    new: 25ae46bbbd3d127d0476d5b66a4595f0b3479b69
+  - ref: refs/heads/slab/next
+    old: e1168c2cc4a5a5e495a53e067a6be6b4f29abfe0
+    new: 8afb1474db4701d1ab80cd8251137a3260e6913e
