@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 30 Dec 2013 01:29:29 -0000
-Message-Id: <160432581646.22617.16421863472583312151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 30 Dec 2013 01:31:01 -0000
+Message-Id: <160432581655.22617.2751275279528746272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 1f8fb96a65a6a52750bef40ff019a84df6b2a391
-    new: b7d96cc489c732ba3b7e439fd7f97a7f4f523d19
+  - ref: refs/tags/renesas-next-v3.13-rc5-20131230
+    old: 0000000000000000000000000000000000000000
+    new: fda2aec6f8c93eb806b27e53f8120f9c91d932b7
+  - ref: refs/tags/renesas-devel-v3.13-rc5-20131230
+    old: 0000000000000000000000000000000000000000
+    new: 08e639245fa92883f34ca3efbbcb16cb2acede30
