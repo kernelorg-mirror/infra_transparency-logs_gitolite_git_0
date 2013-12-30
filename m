@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 30 Dec 2013 19:40:58 -0000
-Message-Id: <160432582256.22617.15406115552991974304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 30 Dec 2013 20:52:00 -0000
+Message-Id: <160432582265.22617.14841864767682165310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
+  - ref: refs/heads/for-3.14
+    old: 27d632d27c4f4f0e9201b38f4ae70bd3050de843
+    new: a16f9a42a557dcf33eaee4c5ba3e09eb7e655c70
+  - ref: refs/heads/for-next
+    old: 27d632d27c4f4f0e9201b38f4ae70bd3050de843
+    new: a16f9a42a557dcf33eaee4c5ba3e09eb7e655c70
   - ref: refs/heads/master
-    old: 802eee95bde72fd0cd0f3a5b2098375a487d1eda
-    new: 6e4c61968beb641e8372733e4a0c0cdee720e675
+    old: b9a823cbd562b62c368fb7619a364062e8d70499
+    new: 9fb32ae433ab1a85907eacf3d19eab70d38916dd
