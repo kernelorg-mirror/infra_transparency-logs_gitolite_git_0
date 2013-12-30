@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 30 Dec 2013 12:21:23 -0000
-Message-Id: <160432582041.22617.11645991968268372236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 30 Dec 2013 12:28:02 -0000
+Message-Id: <160432582052.22617.8938407290524403748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: 9bbcd1e8d2564396d199cdca3332935ccbecbd90
-    new: eb55b052a2fb1e6abc71947c4f9c58d2f43af60d
+  - ref: refs/heads/master
+    old: df8c06486747af65b8c9cf5f03994526a695e9d8
+    new: 89d8dee407bcc4f5fdc112cb3616c326ac6f7528
