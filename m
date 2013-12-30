@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Mon, 30 Dec 2013 19:39:30 -0000
-Message-Id: <160432582245.22617.13687551670166994633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 30 Dec 2013 19:40:58 -0000
+Message-Id: <160432582256.22617.15406115552991974304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/dt-fixes-for-3.13
-    old: 746dff0d7ccb4c17e64743e435063ce5022f6b68
-    new: 05f8f7569bbef49ac51874a82d370b6f066ae0c2
+  - ref: refs/heads/master
+    old: 802eee95bde72fd0cd0f3a5b2098375a487d1eda
+    new: 6e4c61968beb641e8372733e4a0c0cdee720e675
