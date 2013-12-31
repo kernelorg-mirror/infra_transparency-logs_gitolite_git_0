@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 31 Dec 2013 17:04:25 -0000
-Message-Id: <160432582915.22617.13946416206029013759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 31 Dec 2013 17:18:14 -0000
+Message-Id: <160432582928.22617.17280277771092316374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/for-john
-    old: cf4ef65446443eb485afe9419ea82b2efbe582a7
-    new: 14648d6534477952633ee3ecadb31cf227414f13
+  - ref: refs/heads/fix/pfuze100
+    old: d886a041646f99082bc2a9fa6efc92671d0305da
+    new: 0000000000000000000000000000000000000000
