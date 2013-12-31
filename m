@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 31 Dec 2013 12:14:03 -0000
-Message-Id: <160432582600.22617.12046407988630918659@gitolite.kernel.org>
+Date: Tue, 31 Dec 2013 12:18:48 -0000
+Message-Id: <160432582607.22617.16294479548745910923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,12 @@ service: git-receive-pack
 user: ralf
 repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/linux-3.13-rc5
+  - ref: refs/tags/linux-3.10.25
     old: 0000000000000000000000000000000000000000
-    new: 263b389ad81a3f0d45446ce15e79addc7037a613
-  - ref: refs/tags/linux-3.13-rc6
+    new: 60b56c7223c549e401fa214965f18d8f3a3d7317
+  - ref: refs/tags/linux-3.12.6
     old: 0000000000000000000000000000000000000000
-    new: f309a93cb0c75688fb73aeb7dc8aa4b9992a5cb7
+    new: 8e239eeb32330f72b7f591d54a53e57ec6ff868b
+  - ref: refs/tags/linux-3.4.75
+    old: 0000000000000000000000000000000000000000
+    new: 306b1e24be4b5313a796726e0f1a7f81defdecd2
