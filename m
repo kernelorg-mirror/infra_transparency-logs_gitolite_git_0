@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 31 Dec 2013 22:23:26 -0000
-Message-Id: <160432583123.22617.13843912595540084156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Tue, 31 Dec 2013 22:25:06 -0000
+Message-Id: <160432583132.22617.15878718175725400914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/tip
-    old: 404ea3c0e036433884a2ba48f334e56744cb6848
-    new: 0f244259db2a8052daaf2618d3a9566f44c7f842
+  - ref: refs/heads/master
+    old: 0db901bd33f09b0dbf39d12261f689812e343c26
+    new: 21eb218989523b7bee28900aaec9f9296b70fa27
