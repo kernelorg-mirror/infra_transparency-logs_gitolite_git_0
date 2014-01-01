@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Wed, 01 Jan 2014 20:15:12 -0000
-Message-Id: <160432583627.22617.5750293942372381433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Wed, 01 Jan 2014 20:48:46 -0000
+Message-Id: <160432583638.22617.5408153102833549166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/for-3.13-fixes
-    old: e098f5cbe9d410e7878b50f524dce36cc83ec40e
-    new: 55c82a6c2a513de1d8a20c3b3a769129a1a14d50
-  - ref: refs/heads/for-next
-    old: 20a69053ff88fb867bd0390c59cd489aabc261fb
-    new: 96b99aaeda535a5e819de9a23218626ac757962a
+  - ref: refs/heads/for-davem
+    old: c3bd85495aef69e9df2e03a450a3a1f195c3867c
+    new: ad86c55bac643a745f480d26689d153ec0f38b04
