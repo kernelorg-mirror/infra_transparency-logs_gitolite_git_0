@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 01 Jan 2014 12:25:33 -0000
-Message-Id: <160432583464.22617.5643865950903278421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Wed, 01 Jan 2014 12:37:49 -0000
+Message-Id: <160432583483.22617.7789957686964749864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/topic/generic
-    old: a8ff94861bbf8c5f42264ba6a423ad81d3bbaf5a
-    new: 71467e46414d3bab220de77d3d085be0c0aa03e1
+  - ref: refs/heads/fixes-togreg
+    old: 83d5f3246fc05a629278240c09688fd9960b97db
+    new: e9ed104de68c345c9a827225e93c74c6894613a9
