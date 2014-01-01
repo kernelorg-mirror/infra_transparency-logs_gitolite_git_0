@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 01 Jan 2014 22:08:35 -0000
-Message-Id: <160432583703.22617.7974563884383397335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 01 Jan 2014 22:54:48 -0000
+Message-Id: <160432583714.22617.6692236725849750229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: 9a0bb2966efbf30a71c128c3af63307d8b5f5fc0
-    new: 70dbe42455047903fc24cb9cb39c3f8333e0fa76
+  - ref: refs/heads/master
+    old: 299c26a0d662cee970f5ac68e1bd355734bd64cb
+    new: a9deb5e05603a57f58a2d621326413be0605c8c6
