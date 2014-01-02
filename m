@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 02 Jan 2014 12:50:59 -0000
-Message-Id: <160432584084.22617.17067768123823263014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 02 Jan 2014 13:13:27 -0000
+Message-Id: <160432584091.22617.18387736838775471096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-3.14/sony
-    old: 0a286ef278529f2bc4f4bb27c4cf99c05999c818
-    new: 8cd5fcda24b48b162699730da7ead7329b27159e
   - ref: refs/heads/for-next
-    old: 6d36023ee16488f17ce9ad154c5d35c86d8042bd
-    new: ffdfc05fda01aca91796ef11d488c00eca1bfcb5
+    old: 52dfc249ef239c4b87179ebd4d0731a62749ac75
+    new: 2cde51fbd0f310c8a2c5f977e665c0ac3945b46d
