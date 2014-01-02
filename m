@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Thu, 02 Jan 2014 12:19:55 -0000
-Message-Id: <160432584024.22617.5960966603120810366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 02 Jan 2014 12:23:42 -0000
+Message-Id: <160432584031.22617.9602635415645593012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: steve
-repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: e6ee054c3dbbd40cc4e0589c5d3aa52d2002675c
-    new: 1bfa6e30b33218c22eed4b11bb94cfb8ba61728e
+  - ref: refs/heads/topic/s3c64xx
+    old: 95f3c4c3a6cfff2cfcee986487fa85062ed455fb
+    new: 0abd3e37e6b2c3ea77f7d8597b3f22ad42d8defc
