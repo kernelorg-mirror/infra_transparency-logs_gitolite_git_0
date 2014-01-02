@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 02 Jan 2014 20:13:27 -0000
-Message-Id: <160432585023.22617.12725440895436640753@gitolite.kernel.org>
+Date: Thu, 02 Jan 2014 20:26:10 -0000
+Message-Id: <160432585034.22617.15365175566029703716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,12 @@ service: git-receive-pack
 user: olof
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/to-build
-    old: 6e1d13fe8d1079e2eb2c2455dcc65b42107f3e36
-    new: a69b18848745b62c55e15e142c4b5a1c00629b37
+  - ref: refs/heads/depends/pinctrl-devel
+    old: 0000000000000000000000000000000000000000
+    new: 31d610f19670825a0058b70f44570e9ab21a0011
+  - ref: refs/heads/imx/soc
+    old: 0000000000000000000000000000000000000000
+    new: 48c95841110036a95840c6782f27d841ead9a583
+  - ref: refs/heads/sunxi/dt
+    old: 0000000000000000000000000000000000000000
+    new: 81ee429ffdd021626bf191bb8a3ae886dd94adcc
