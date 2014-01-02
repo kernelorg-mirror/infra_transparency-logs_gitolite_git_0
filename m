@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Thu, 02 Jan 2014 12:49:02 -0000
-Message-Id: <160432584078.22617.17178241594646248111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Thu, 02 Jan 2014 12:50:59 -0000
+Message-Id: <160432584084.22617.17067768123823263014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/for-3.14
-    old: 96f7f6bd855cc47988e3efb1efc4926404ae6f60
-    new: 3e692a942f6eb0ec0151449e6c5fb88ffc854b6d
+  - ref: refs/heads/for-3.14/sony
+    old: 0a286ef278529f2bc4f4bb27c4cf99c05999c818
+    new: 8cd5fcda24b48b162699730da7ead7329b27159e
   - ref: refs/heads/for-next
-    old: 96b99aaeda535a5e819de9a23218626ac757962a
-    new: 421f2c8280ecf0cdc63b0948b15d15d95c3b2fbf
+    old: 6d36023ee16488f17ce9ad154c5d35c86d8042bd
+    new: ffdfc05fda01aca91796ef11d488c00eca1bfcb5
