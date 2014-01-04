@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sat, 04 Jan 2014 19:57:03 -0000
-Message-Id: <160432586389.22617.9939552647440714445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sat, 04 Jan 2014 20:17:22 -0000
+Message-Id: <160432586396.22617.5616960532669027216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: a2759d546eaf2129616fb9252d40a88e49d4574e
-    new: b64c566adf5cc23a48ed0d85ff232114fcb94c18
+    old: 71ce176ee6ed1735b9a1160a5704a915d13849b1
+    new: 9a2f1aad2f5bf005560c334d6f0aebd82726315b
