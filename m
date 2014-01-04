@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Sat, 04 Jan 2014 03:10:46 -0000
-Message-Id: <160432586228.22617.4999489460157942283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sat, 04 Jan 2014 04:21:01 -0000
+Message-Id: <160432586239.22617.17777825793908133387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 8ae4be0ffebd669295252f31845763f08e5df2a7
-    new: 2fca06aeb4df10baa506764bde66de0b5df14219
+    old: 8a73184567ed2a110a1742555a2857f3ca8e996d
+    new: 4b31ab4e37977cde5953b1b734677a375b8d90fc
