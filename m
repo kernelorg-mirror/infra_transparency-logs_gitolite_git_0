@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 04 Jan 2014 22:44:22 -0000
-Message-Id: <160432586466.22617.15304632563272129151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 04 Jan 2014 22:52:21 -0000
+Message-Id: <160432586473.22617.2582169188201719466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/x86/efi-kexec
-    old: 518548abd61808ea1e31614ccbdae34d3c32dfa4
-    new: 5c12af0c41e3417e1939095325920463b5f8e726
+  - ref: refs/heads/i2c/for-next
+    old: a8763f33c55b74c26e4532e1893d2dcf6d038abe
+    new: 168e722dcb9acb77a703080d59d47d9ac3958278
