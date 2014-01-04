@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Sat, 04 Jan 2014 00:21:46 -0000
-Message-Id: <160432586037.22617.7552610413117982765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 04 Jan 2014 00:28:11 -0000
+Message-Id: <160432586045.22617.8576509595271345821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/devel
-    old: 523639e6feb83892c15208027d7f0374cfcc1961
-    new: b10b45c0a17bdad9204abb41f6aa56daba050614
-  - ref: refs/heads/for-next
-    old: 523639e6feb83892c15208027d7f0374cfcc1961
-    new: b10b45c0a17bdad9204abb41f6aa56daba050614
+  - ref: refs/heads/master
+    old: aca5f58f9ba803ec8c2e6bcf890db17589e8dfcc
+    new: 940d9d34a5467c2e2574866eb009d4cb61e27299
