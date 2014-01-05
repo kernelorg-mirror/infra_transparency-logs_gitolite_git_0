@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 05 Jan 2014 18:27:38 -0000
-Message-Id: <160432586709.22617.11626803514557239896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
+Date: Sun, 05 Jan 2014 19:43:04 -0000
+Message-Id: <160432586720.22617.4686989016764560970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/xen
 changes:
-  - ref: refs/heads/master
-    old: 9a2f1aad2f5bf005560c334d6f0aebd82726315b
-    new: d11739e6d83dc17a6b54cfa23f8d7872d9ef82e2
-  - ref: refs/tags/v3.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
+  - ref: refs/heads/devel/pvh.v13
+    old: 1d35b2cb6691717a186e6a9351ab3084b014f6f0
+    new: a71accb67e7645c68061cec2bee6067205e439fc
