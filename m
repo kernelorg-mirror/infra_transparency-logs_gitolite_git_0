@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
-Date: Sun, 05 Jan 2014 19:43:04 -0000
-Message-Id: <160432586720.22617.4686989016764560970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sun, 05 Jan 2014 19:59:17 -0000
+Message-Id: <160432586732.22617.17365094776629491518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/xen
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/devel/pvh.v13
-    old: 1d35b2cb6691717a186e6a9351ab3084b014f6f0
-    new: a71accb67e7645c68061cec2bee6067205e439fc
+  - ref: refs/heads/master
+    old: f7a6a3b42b580e64b4b863df4d437cca4906eca2
+    new: 3487d63b4c4aa5f441e830b9940abc4ed1a751c0
