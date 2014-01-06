@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/morgan/libcap
-Date: Mon, 06 Jan 2014 01:13:14 -0000
-Message-Id: <160432586819.22617.12830572988274024056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Mon, 06 Jan 2014 01:16:12 -0000
+Message-Id: <160432586828.22617.8505785536663376007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/linux/kernel/git/morgan/libcap
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
   - ref: refs/heads/master
-    old: d1f32b2ab8de169f3d6a28475bc46eb22cd6f746
-    new: 641c91e8fa16b51b8ba2f8a49d1af429361bfa9c
+    old: 16932237f2978a2265662f8de4af743b1f55a209
+    new: d11739e6d83dc17a6b54cfa23f8d7872d9ef82e2
