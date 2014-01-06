@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Mon, 06 Jan 2014 15:46:22 -0000
-Message-Id: <160432587406.22617.780590968835327225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Mon, 06 Jan 2014 15:48:20 -0000
+Message-Id: <160432587415.22617.14397920849577685395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/xen/tip
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/heads/devel/for-linus-3.14
-    old: 829efe1499297d9fc0d5fce019002931215c4117
-    new: 11c7ff17c9b6dbf3a4e4f36be30ad531a6cf0ec9
-  - ref: refs/heads/linux-next
-    old: 5d4cffc887a83b8ceb08af825f2b75f36a125d15
-    new: 11c7ff17c9b6dbf3a4e4f36be30ad531a6cf0ec9
+  - ref: refs/heads/kvmtool/arm
+    old: 077e724934fe32ba167e3d293e2ee586430b50ee
+    new: 7d559e519f59492a161e59788b89d29fd8b3f361
+  - ref: refs/heads/kvmtool/master
+    old: 8c2537c9826eac50311c57077b90961caa99d454
+    new: 9c5d351a783f722396b8582b11784ae6f41d8938
