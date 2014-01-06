@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Mon, 06 Jan 2014 10:01:55 -0000
-Message-Id: <160432587059.22617.2242903109134122850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Mon, 06 Jan 2014 10:04:46 -0000
+Message-Id: <160432587066.22617.8918243771876101305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/testing
-    old: e5f79d111fd4827b44583dc4168957561166565a
-    new: 5537a0557c26b1005a8f6e59125bfe3f4e51226a
+  - ref: refs/heads/for-next
+    old: 40979d327c99b20a938b2672d7e506f8fc41ddcc
+    new: e9a1d0165bbda4398d4a5d71736cf6390fb42c6f
