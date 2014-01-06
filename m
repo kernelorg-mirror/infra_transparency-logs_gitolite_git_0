@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Mon, 06 Jan 2014 10:04:46 -0000
-Message-Id: <160432587066.22617.8918243771876101305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 06 Jan 2014 11:08:37 -0000
+Message-Id: <160432587073.22617.111248726363786763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-next
-    old: 40979d327c99b20a938b2672d7e506f8fc41ddcc
-    new: e9a1d0165bbda4398d4a5d71736cf6390fb42c6f
+  - ref: refs/heads/master
+    old: 32db6b54dfba38aa8fa4072b2a3fc6425139166a
+    new: 194ff52d42fd0b55fe0fcfbf4586ae9d7ab1f780
