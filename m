@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/morgan/libcap
-Date: Mon, 06 Jan 2014 01:33:20 -0000
-Message-Id: <160432586867.22617.16953537059678506288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 06 Jan 2014 01:34:52 -0000
+Message-Id: <160432586878.22617.13775113144160063575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/linux/kernel/git/morgan/libcap
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 641c91e8fa16b51b8ba2f8a49d1af429361bfa9c
-    new: cc2441e4a3532aa561d194e39622cfcfbcbaff5d
-  - ref: refs/tags/libcap-2.24
-    old: 0000000000000000000000000000000000000000
-    new: d6fc3bf63f76800bc1e364438cddf90e31802e3f
-  - ref: refs/tags/libcap-korg-2.24
-    old: 0000000000000000000000000000000000000000
-    new: bae52ebc744a81e48b3671797887b6896a97b134
+    old: 965801e1eb624154fe5e9dc5d2ff0b7f1951a11c
+    new: f35f76ee76df008131bbe01a2297de0c55ee2297
