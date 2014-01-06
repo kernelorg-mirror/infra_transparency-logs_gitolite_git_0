@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-fixes
-Date: Mon, 06 Jan 2014 20:00:21 -0000
-Message-Id: <160432588038.22617.3782004601731164399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 06 Jan 2014 20:02:29 -0000
+Message-Id: <160432588049.22617.4874712280454670895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-fixes
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/nfc-fixes-3.13-1
-    old: 0000000000000000000000000000000000000000
-    new: 19e6ef16bd0e73803de3a7fe6175e799a449982a
+  - ref: refs/heads/master
+    old: deb8f675eaf33a954487d3c27759db69fc7eb221
+    new: 74ea58e9fbf384715be0b23e86e87f5243f87057
