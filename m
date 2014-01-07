@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Mon, 06 Jan 2014 23:56:18 -0000
-Message-Id: <160432588531.22617.10303789486557776599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 07 Jan 2014 00:02:46 -0000
+Message-Id: <160432588538.22617.4594104172478994957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 2c8ed4125fa5108b0d83a9068dcfeebfcd7ad746
-    new: 443cd88c8a31379e95326428bbbd40af25c1d440
+  - ref: refs/heads/pci/resource
+    old: d95eed91cf92adffc25e0edfa533d937d6c17cc6
+    new: 116605337be48b8435833818b30b17f6b1cbf9e2
