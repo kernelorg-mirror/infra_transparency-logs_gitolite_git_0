@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Tue, 07 Jan 2014 15:35:34 -0000
-Message-Id: <160432589310.22617.619932296769275299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 07 Jan 2014 15:37:56 -0000
+Message-Id: <160432589319.22617.14222200571728913368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 064fed40f1ede0c7ce0e5e65f1974f0c5cfc5a48
-    new: 8588227e28bfaebb1bace53e46c97fb6610b505b
+  - ref: refs/heads/topic/ux500
+    old: 0000000000000000000000000000000000000000
+    new: 33899b19851db3d5baf1bcde49fe90cd5f68c82c
