@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
-Date: Tue, 07 Jan 2014 15:54:26 -0000
-Message-Id: <160432589378.22617.1402496034376850441@gitolite.kernel.org>
+Date: Tue, 07 Jan 2014 15:58:57 -0000
+Message-Id: <160432589389.22617.14236449192436509484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: cjb
 repo: pub/scm/linux/kernel/git/cjb/mmc
 changes:
   - ref: refs/heads/mmc-next
-    old: 0111fc4646a6e84a432dda3e6398a8a69319e617
-    new: 229dfddd40ec0324b325458fb4c1c6eee4796f2f
+    old: 229dfddd40ec0324b325458fb4c1c6eee4796f2f
+    new: 259245a845a173124bfe768fa1a2ac88e034b5b8
