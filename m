@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 07 Jan 2014 23:23:22 -0000
-Message-Id: <160432589968.22617.14459965231028817908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 07 Jan 2014 23:29:02 -0000
+Message-Id: <160432589977.22617.16338951388055953989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/omap-for-v3.14/dt
-    old: 0f0cfc69547ea3e26f53e50eae2f25fe6ea1a77d
-    new: 3d495383648a7cda3ea51a1e2fa5d288581479aa
+  - ref: refs/heads/pci/host-designware
+    old: fce8591f73c6a30c231f220d1092362aae0b985c
+    new: 58275f2f0a6acd750b0acdc62d6457fb3e0f264e
