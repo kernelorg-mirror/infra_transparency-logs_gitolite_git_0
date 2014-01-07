@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
-Date: Tue, 07 Jan 2014 02:26:22 -0000
-Message-Id: <160432588738.22617.10846685680236938681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 07 Jan 2014 02:55:02 -0000
+Message-Id: <160432588747.22617.5229652227385052260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cjb
-repo: pub/scm/linux/kernel/git/cjb/mmc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/mmc-next
-    old: 82793a517714c53e874dd54c94c3965cc118f689
-    new: 0b7ef41e2d0eb303533e6db946aa26684d26ebd6
+  - ref: refs/heads/extcon-next
+    old: 9b84253c6a7b2a61132de171923e39f1a5810cee
+    new: 962e56bfcf0b055d00fc52948a327dead904caa3
