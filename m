@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Tue, 07 Jan 2014 15:12:45 -0000
-Message-Id: <160432589261.22617.8421218762965808868@gitolite.kernel.org>
+Date: Tue, 07 Jan 2014 15:12:55 -0000
+Message-Id: <160432589269.22617.11982410794485988529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,21 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/master
-    old: dea4f48a0a301b23c65af8e4fe8ccf360c272fbf
-    new: ef350bb7c5e0748f7d17f1d70c6b0eec5f64f446
-  - ref: refs/heads/next
-    old: 593b2c4c402b7f866c7b305d3eb24f8f3bf20a44
-    new: bb4d27ea90f091d22760975d48aaa6d3a3e6b7c9
-  - ref: refs/heads/ux500-core
-    old: 6ce4eac1f600b34f2f7f58f9cd8f0503d79e42ae
-    new: ead9e2936b071a501f7c7ff709802ea4257cd23a
+  - ref: refs/tags/ux500-devicetree-v3.14-2
+    old: 0000000000000000000000000000000000000000
+    new: c3e6e9b9bd10e4ff51cf39ad742f43d78d7dcaa0
+  - ref: refs/tags/v3.13-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1ae260b036bb223c11cfcd46698ea46a90cd336c
+  - ref: refs/tags/v3.13-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 00c58b88ff7f7f6503e2021def13498a6846a849
+  - ref: refs/tags/v3.13-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 5be6b0c63d1d45c8ad134b19053aaf79e9161218
+  - ref: refs/tags/v3.13-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 13ecbebf2553bb6c5f19457e78a6c8f2a1732151
+  - ref: refs/tags/v3.13-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
