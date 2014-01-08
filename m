@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 08 Jan 2014 19:14:01 -0000
-Message-Id: <160432591478.22617.17619381096183521595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Wed, 08 Jan 2014 19:42:45 -0000
+Message-Id: <160432591489.22617.17115931490349123088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/omap-for-v3.14/crossbar-signed
-    old: 0000000000000000000000000000000000000000
-    new: eb2b8cef0c1b7e74bf94484c8560d098ee3c7891
+  - ref: refs/heads/togreg
+    old: 6fd92d3add999fbcc7178a07cbc6360f66a306ba
+    new: 38125b2c935b0037787ca213f96a7b976eba3199
