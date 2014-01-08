@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Wed, 08 Jan 2014 19:54:47 -0000
-Message-Id: <160432591515.22617.16435969136516875827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 08 Jan 2014 20:00:22 -0000
+Message-Id: <160432591523.22617.13638928692518654473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 9005355af23856c55a5538c9024355785424821b
-    new: f2d9b991c549f159dc9ae81f77d8206c790cbfee
-  - ref: refs/tags/for-usb-next-2014-01-08
-    old: 0000000000000000000000000000000000000000
-    new: d584b7bd055d58de424c120479b3dbae607eab3e
+  - ref: refs/heads/topic/bcm2835
+    old: 3990c516de66af940c5c366a81531787aefe81ae
+    new: 053ad6a057d168f9f09006c84a4be73f35b21da9
