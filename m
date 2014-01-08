@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Wed, 08 Jan 2014 11:10:41 -0000
-Message-Id: <160432590794.22617.11190947530174557595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 08 Jan 2014 12:00:34 -0000
+Message-Id: <160432590804.22617.8990595336592181134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: a313b8fc57e1568e17763efa406bedca2d474d4b
-    new: 4330f76e3a0c967a4b86b7b3ffda3d9ec48abf3a
+  - ref: refs/heads/devel
+    old: 5c08378bda5d0cedd57720275b9787f65cb5c870
+    new: b5acc3963fae9f813bdaa6e7d44c5f7460bef8f3
