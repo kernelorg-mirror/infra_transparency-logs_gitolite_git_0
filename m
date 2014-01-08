@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 08 Jan 2014 04:49:08 -0000
-Message-Id: <160432590357.22617.1438658000263120694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 08 Jan 2014 05:00:06 -0000
+Message-Id: <160432590367.22617.11914972843628841329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/devel
-    old: 50cb3521bcab649f04a3c416c306e720218009ea
-    new: 72a85bacc100a56fb891c00b2402687f26d07d50
-  - ref: refs/heads/dt4
-    old: 428ca941d74df0a0077df198fee870cd7f03a722
-    new: 467d59fc51c523d2ed174b923452ec58834ca7b3
-  - ref: refs/tags/renesas-devel-v3.13-rc7-20140108v2
+  - ref: refs/heads/akpm
+    old: d266c60be7738ba14cfe54d035ff80fd2213b376
+    new: 277d1ad29a35f3740053dc642863308ff02aea9a
+  - ref: refs/heads/akpm-base
+    old: d746d811b5aaacd9a9a1a2aa081a125e4d799a54
+    new: 99e1c18aa9dc083156cfed252d1962eb931c73e8
+  - ref: refs/heads/master
+    old: 586777486bfcbda5ce0e1df34ecc7d411fd0d87a
+    new: 0a525982e3dd2f354541675437e4acacb3242a84
+  - ref: refs/heads/stable
+    old: f0a679afefc0b6288310f88606b4bb1f243f1aa9
+    new: ef350bb7c5e0748f7d17f1d70c6b0eec5f64f446
+  - ref: refs/tags/next-20140108
     old: 0000000000000000000000000000000000000000
-    new: ded425c53d8e746208b4751032e9d00317bf27b8
+    new: b8545bbcbd4130f99c6882c2d587521d01792e2d
