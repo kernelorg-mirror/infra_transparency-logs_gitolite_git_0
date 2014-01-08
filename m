@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 08 Jan 2014 13:18:07 -0000
-Message-Id: <160432590982.22617.15690191798543189148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 08 Jan 2014 13:30:06 -0000
+Message-Id: <160432590989.22617.11433202198701485560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: 7bfd06208a5626cda4a8f81739e71655e1938f80
-    new: 2a6fcbc35778a07895ddeb3420525ecbd3616fc0
+  - ref: refs/heads/integration
+    old: c00869f1ae6a8fa49802d5e60d843b7051a112ec
+    new: 56817eda3c10f7047e4ddfaf7de2f6abe5f85552
