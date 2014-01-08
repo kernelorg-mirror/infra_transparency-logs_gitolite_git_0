@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Wed, 08 Jan 2014 09:19:36 -0000
-Message-Id: <160432590622.22617.15527371488049641883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Wed, 08 Jan 2014 09:20:06 -0000
+Message-Id: <160432590629.22617.13973926531741328839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: 8faaaead62c3c7394fa6302303ce70e484b509ba
-    new: 6fe495e0f80ebe98e311006e6ab491643340917f
+  - ref: refs/heads/master
+    old: 80077935cad223b292d4a03e901a953b20a36593
+    new: fec5456c4eab28911e6f4fca886d90abb7051d49
