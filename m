@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 08 Jan 2014 08:49:04 -0000
-Message-Id: <160432590563.22617.8499697953586609065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 08 Jan 2014 08:51:17 -0000
+Message-Id: <160432590574.22617.13598623854074888974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/perf/cumulate-v5
-    old: 2edeb7aac2ff40ec25056821f2f0659664ba746b
-    new: f193f15fae05f1a1a9bf8e88578639d70446481a
+  - ref: refs/heads/master
+    old: ef350bb7c5e0748f7d17f1d70c6b0eec5f64f446
+    new: ceb3b0212dfc843a6abe8a6f3b4e28c1f2059e64
