@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 09 Jan 2014 13:28:44 -0000
-Message-Id: <160432592695.22617.17817453560994391524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Thu, 09 Jan 2014 13:29:26 -0000
+Message-Id: <160432592706.22617.17982048061400830911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/tags/omapdrm-3.14
-    old: 0000000000000000000000000000000000000000
-    new: 6e49a917f71498dea6bf96e9f31af287e617785a
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: 14a3303c79c456afafc15c5183135fa6ee66136b
+    new: c91a52713f9b6aca0d7b5c7189081d4bb0b0a54e
