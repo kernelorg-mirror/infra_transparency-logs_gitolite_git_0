@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 09 Jan 2014 22:03:26 -0000
-Message-Id: <160432593454.22617.3466058898120873413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 09 Jan 2014 22:10:37 -0000
+Message-Id: <160432593465.22617.6191842726865240919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 168e722dcb9acb77a703080d59d47d9ac3958278
-    new: ce5a111a1b59eeaef4f680efc78232c2cd2f70b7
+  - ref: refs/heads/ftrace/core
+    old: d2a6dded36bc9f9e9c7a7d1f2ed39496e2cc7c2e
+    new: c02ef8816ef194750b6dea4cefbb2b81f90dadeb
