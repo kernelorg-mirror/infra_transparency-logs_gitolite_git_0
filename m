@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Thu, 09 Jan 2014 04:11:15 -0000
-Message-Id: <160432592133.22617.16974651893583502615@gitolite.kernel.org>
+Date: Thu, 09 Jan 2014 04:11:21 -0000
+Message-Id: <160432592144.22617.13548531960096211257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: nab
 repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
   - ref: refs/heads/for-next
-    old: d79dc4525ad557f34e322d4c8f9d9de1b8fc9048
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: a0631b7edcb76ac58758e9e5e3bc7a223b9d1a07
