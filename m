@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 09 Jan 2014 16:58:39 -0000
-Message-Id: <160432593022.22617.133178200379246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 09 Jan 2014 17:06:11 -0000
+Message-Id: <160432593033.22617.7909539203353698096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/staging-next
-    old: 0fcaf3bc1a12d4b21d4b215f831a7bc49baf6f04
-    new: 064d5a72d0f8bc880fdbdd06a007a387919be848
+  - ref: refs/heads/master
+    old: 091616204cca0b5b8464ee2a07b4cea01c4bde4d
+    new: 0ffbc7d2c0a5409f54648bbcb97bc2582162a521
