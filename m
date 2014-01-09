@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 09 Jan 2014 14:31:51 -0000
-Message-Id: <160432592830.22617.8096610416091489094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Thu, 09 Jan 2014 14:33:01 -0000
+Message-Id: <160432592837.22617.9391050229468394339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/master
-    old: da79a4534b7dc6c75203b56ada4cf7ac761ecfb3
-    new: f8754ec28b47ccf9e044ef0a20df47f7e1df78a3
+  - ref: refs/heads/might-rebase/buggy-bios-floppy-timeouts
+    old: a8cb47b6eb019025282ba5b26138fe64a93e8375
+    new: 49cad21ad662d2e5f5d3f4c28bedd108876b74f1
