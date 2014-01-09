@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Thu, 09 Jan 2014 12:13:02 -0000
-Message-Id: <160432592555.22617.1766963163383494519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 09 Jan 2014 12:14:19 -0000
+Message-Id: <160432592565.22617.10687793152232501500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/sirf-dts-for-3.14
-    old: 0000000000000000000000000000000000000000
-    new: 1ca62f5fa1930b0813fe563b9f8484d2f595401f
+  - ref: refs/heads/master
+    old: 8d65d9c410b265c6b9d71d9a098224032f6c4b0c
+    new: 2170661260e8ca04217a4b01b88183866747429b
