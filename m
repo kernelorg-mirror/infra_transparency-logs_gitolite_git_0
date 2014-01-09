@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Thu, 09 Jan 2014 22:59:13 -0000
-Message-Id: <160432593513.22617.7959600282855929967@gitolite.kernel.org>
+Date: Thu, 09 Jan 2014 22:59:57 -0000
+Message-Id: <160432593521.22617.10875897980443401532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: joro
 repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/next
-    old: 53b173565919c3a9819eb0c97458cf0856381a62
-    new: dd1a175695edf662615e422d1c85eae875a411b2
+  - ref: refs/heads/x86/vt-d
+    old: 0f909dd2ae451942697ad426f36ff8cf79996ef9
+    new: 9f4c7448f46b881119998702530676b3400752a9
