@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
-Date: Thu, 09 Jan 2014 15:19:46 -0000
-Message-Id: <160432592883.22617.5093650843687445654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 09 Jan 2014 15:56:47 -0000
+Message-Id: <160432592890.22617.9014715514327777902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-davem
-    old: ce088848c29c08469f69ebeaa891fae574e2d18b
-    new: 0f74d82d80e653545f4190c96a25f3b6751a8370
+  - ref: refs/heads/master
+    old: f8754ec28b47ccf9e044ef0a20df47f7e1df78a3
+    new: 16c66d55853fdfa0cd7fc6a6fba23cc1fc4563be
