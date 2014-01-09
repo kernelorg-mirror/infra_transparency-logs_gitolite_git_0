@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 09 Jan 2014 12:09:51 -0000
-Message-Id: <160432592544.22617.9523034510259241413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Thu, 09 Jan 2014 12:13:02 -0000
+Message-Id: <160432592555.22617.1766963163383494519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: a78e7b11f7dd8d24e3d393a136ddd84d03415c95
-    new: b2a634e32c92f1f42bffffd449fb72bf9c1963f5
+  - ref: refs/tags/sirf-dts-for-3.14
+    old: 0000000000000000000000000000000000000000
+    new: 1ca62f5fa1930b0813fe563b9f8484d2f595401f
