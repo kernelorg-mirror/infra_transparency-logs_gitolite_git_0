@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 10 Jan 2014 05:22:55 -0000
-Message-Id: <160432593724.22617.1454680857077554293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
+Date: Fri, 10 Jan 2014 05:38:35 -0000
+Message-Id: <160432593735.22617.9276952906848735603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: tj
+repo: pub/scm/linux/kernel/git/tj/misc
 changes:
-  - ref: refs/heads/staging-next
-    old: 2783980525df12b9c49e8b4baaff06abc7f2f8f2
-    new: 4c45b1a80ee9c85aee13445b85fd55541ec26d27
+  - ref: refs/heads/kernfs-suicide
+    old: e90a4ad27d348e4c57002dd578ae20a819809d89
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/review-kernfs-suicide
+    old: 0000000000000000000000000000000000000000
+    new: 78f174cce3e97f24aa30c3b42f9daaa4123cc3c9
+  - ref: refs/heads/review-kernfs-suicide-1
+    old: 0000000000000000000000000000000000000000
+    new: e90a4ad27d348e4c57002dd578ae20a819809d89
