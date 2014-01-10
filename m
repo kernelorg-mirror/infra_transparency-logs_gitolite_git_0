@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Fri, 10 Jan 2014 16:39:06 -0000
-Message-Id: <160432594256.22617.833338024931467561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 10 Jan 2014 16:46:14 -0000
+Message-Id: <160432594267.22617.4912499813118329213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for-davem
-    old: 83111e7fe85f2dc8b61e463c71b971f4998d8e53
-    new: 235f93922878234f3d99a4205ebe3634ee955919
+  - ref: refs/heads/pci/resource
+    old: 9e2855a3c115b9a2244afbf827e4ca38be8398f6
+    new: d56dbf5bab8ce44c5407bb099f71987f58d18bb4
