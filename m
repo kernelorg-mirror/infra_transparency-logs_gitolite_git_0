@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-fixes
-Date: Fri, 10 Jan 2014 08:36:08 -0000
-Message-Id: <160432593812.22617.11012541166306233860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 10 Jan 2014 08:43:22 -0000
+Message-Id: <160432593822.22617.7778614012386636970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/mfd-fixes
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/mfd-fixes-3.13-2
-    old: 0000000000000000000000000000000000000000
-    new: f51b0c3bb39c3d37416fbec8b18b56a07c846c32
+  - ref: refs/heads/master
+    old: f5aa0d21dd5ada040ff42b4d40357285e4ace441
+    new: 852c0153df5082311f50c062275813905f39f56e
