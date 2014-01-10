@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 10 Jan 2014 11:52:32 -0000
-Message-Id: <160432593971.22617.4141976240168855747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 10 Jan 2014 11:55:52 -0000
+Message-Id: <160432593981.22617.3804115897722450606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/topic/arizona
-    old: 56d37d85438df38e150282baafe52dcd588854c7
-    new: afb6d4ed3fd88bacf8b0abcbf053c79c604f509f
+  - ref: refs/tags/mmotm-2014-01-09-16-23
+    old: 0000000000000000000000000000000000000000
+    new: 7099ce2a6306b64f2e1e667371ade9dac06e28c4
