@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 10 Jan 2014 07:49:02 -0000
-Message-Id: <160432593800.22617.3661915809776254097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/mfd-fixes
+Date: Fri, 10 Jan 2014 08:36:08 -0000
+Message-Id: <160432593812.22617.11012541166306233860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/mfd-fixes
 changes:
-  - ref: refs/heads/synaptics-rmi4
-    old: daf4e60778483b040bb3b640f9aca6d96b25802e
-    new: 83e5206ad73d8abc8ad76e4c61b3d234f492a03b
+  - ref: refs/tags/mfd-fixes-3.13-2
+    old: 0000000000000000000000000000000000000000
+    new: f51b0c3bb39c3d37416fbec8b18b56a07c846c32
