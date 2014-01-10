@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Fri, 10 Jan 2014 14:32:31 -0000
-Message-Id: <160432594165.22617.9393967311196187271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Fri, 10 Jan 2014 14:40:57 -0000
+Message-Id: <160432594172.22617.16148672448942740656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/heads/overlayfs.current
-    old: 718179606d6bab0ff86ebc71a4ff1f3b1e432a69
-    new: 602589436f88ef03564db9d1cf3183388fcab158
+  - ref: refs/heads/for-next
+    old: bfb18d824c6a6cc401b73b1da9105aed81eb6434
+    new: 9c8f6820f0d7040db2bd669f3b3cc062c6c1a635
