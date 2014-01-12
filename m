@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Sun, 12 Jan 2014 11:57:34 -0000
-Message-Id: <160432595386.22617.9439547697458542017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Sun, 12 Jan 2014 14:31:06 -0000
+Message-Id: <160432595393.22617.13542502655991971306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/for-3.14
-    old: 3e692a942f6eb0ec0151449e6c5fb88ffc854b6d
-    new: ed68a34a22ac310cbf9ea58f30f4076ca146d251
-  - ref: refs/heads/for-next
-    old: 421f2c8280ecf0cdc63b0948b15d15d95c3b2fbf
-    new: ed9ce962df913fce883170ff1197ff043593e160
+  - ref: refs/tags/ras_for_3.14_p2
+    old: 71fca869cc6cd88021471cc722236b7c17e9f401
+    new: b71c9d9d81383dda42640452ec680f21c0b51c9e
