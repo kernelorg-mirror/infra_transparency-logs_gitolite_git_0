@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 13 Jan 2014 15:54:19 -0000
-Message-Id: <160432596342.22617.18070723312910829509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Mon, 13 Jan 2014 16:11:48 -0000
+Message-Id: <160432596352.22617.7468394338057493866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/auto-latest
-    old: 99769652e0cc91dd1bed0c0cf91d1acc68c35786
-    new: 443aaa65623b27fac9c1ac408f2db70ee49c8ab4
+  - ref: refs/heads/next
+    old: 1c99f65bf7d7dd5469933c82e296cb4e3389780c
+    new: 3b90a954eae0b51627fb913460ff6e2dc71fd1f0
