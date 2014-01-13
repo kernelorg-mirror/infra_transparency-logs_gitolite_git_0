@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-ktap
-Date: Mon, 13 Jan 2014 23:09:05 -0000
-Message-Id: <160432597142.22617.1946858809712423799@gitolite.kernel.org>
+Date: Mon, 13 Jan 2014 23:10:14 -0000
+Message-Id: <160432597150.22617.18052031394032541493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -13,4 +13,4 @@ repo: pub/scm/linux/kernel/git/geoff/linux-ktap
 changes:
   - ref: refs/heads/upstream
     old: 0000000000000000000000000000000000000000
-    new: 210fd8c5c324253b0d6c852d161017aeb65f70bd
+    new: 7e22e91102c6b9df7c4ae2168910e19d2bb14cd6
