@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/penberg/linux
-Date: Mon, 13 Jan 2014 19:35:20 -0000
-Message-Id: <160432596682.22617.2856374779514640555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 13 Jan 2014 19:35:51 -0000
+Message-Id: <160432596689.22617.18238042760413927291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: penberg
-repo: pub/scm/linux/kernel/git/penberg/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/slab/next
-    old: 8afb1474db4701d1ab80cd8251137a3260e6913e
-    new: c65c1877bd6826ce0d9713d76e30a7bed8e49f38
+  - ref: refs/heads/master
+    old: 6c76a07a711165a31332aa619215f961b115071d
+    new: c139cd3b43eac8708849755ed14286d0e9d2e589
