@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 14 Jan 2014 17:48:13 -0000
-Message-Id: <160432598205.22617.6975625455161780045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Tue, 14 Jan 2014 18:11:08 -0000
+Message-Id: <160432598211.22617.7276799812272444509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/hwmon
-    old: 319e2e3f63c348a9b66db4667efa73178e18b17d
-    new: 3f9aec7610b39521c7c69d754de7265f6994c194
-  - ref: refs/heads/hwmon-next
-    old: 1d83e1cfbf43ff838bf2a5f7ce3e8eebc71e3ea7
-    new: eafb6dd7569d48dc4561c5a0f1c32537fc31b87e
-  - ref: refs/heads/hwmon-staging
-    old: a8063c0451046607d818e6030482d4ea28d8bb6e
-    new: 45f3e3c87cfebdc916ffcdb6c7c585ae80fee040
+  - ref: refs/heads/for-next
+    old: 1de6c2e202a4a72ea8dbbb86ec1627af9698f1c7
+    new: 57ced1a15040ff189efca52e9fefc25ef9340e36
