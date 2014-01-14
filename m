@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Tue, 14 Jan 2014 23:15:33 -0000
-Message-Id: <160432598790.22617.6703882814406922704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 14 Jan 2014 23:23:46 -0000
+Message-Id: <160432598798.22617.5895299361095404247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/net/debloat
-    old: ddd63f719d50be6eb7046ee9575ce4f9d5e174dc
-    new: 2ae985ca9e1f93f0b0acd8cf62fbc2cc921298c9
+  - ref: refs/heads/sunxi/core-2
+    old: 0000000000000000000000000000000000000000
+    new: 75cac6abe756fde529a000e725dceed2b908f61a
