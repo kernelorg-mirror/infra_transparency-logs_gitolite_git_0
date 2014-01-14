@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 14 Jan 2014 00:29:13 -0000
-Message-Id: <160432597388.22617.3671353909073618803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 14 Jan 2014 00:45:38 -0000
+Message-Id: <160432597400.22617.4569361106606217096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/v3.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 13ecbebf2553bb6c5f19457e78a6c8f2a1732151
+  - ref: refs/heads/next
+    old: 96702be560374ee7e7139a34cab03554129abbb4
+    new: a870614a5371f8e36676e9bb2e089f4121976135
