@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Tue, 14 Jan 2014 11:41:36 -0000
-Message-Id: <160432597812.22617.6477888727609032355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 14 Jan 2014 12:00:13 -0000
+Message-Id: <160432597819.22617.9221384222778281515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/amd_ucode_for_3.14
-    old: 0000000000000000000000000000000000000000
-    new: bb373978a2abd7976fb66ff13c81fb47ff1c7698
+  - ref: refs/heads/master
+    old: 988bfaeac2ffafa7cef80bc1b9344f9a26587faf
+    new: 8622810347b2be55570c49a44dacb4ab0de78ec7
