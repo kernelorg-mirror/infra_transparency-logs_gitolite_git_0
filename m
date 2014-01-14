@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
-Date: Tue, 14 Jan 2014 02:06:38 -0000
-Message-Id: <160432597411.22617.3334048669162980197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 14 Jan 2014 02:15:26 -0000
+Message-Id: <160432597422.22617.632508678440248462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cjb
-repo: pub/scm/linux/kernel/git/cjb/mmc
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/mmc-next
-    old: a7f2be94be9384e7a369d51484c4225753dae705
-    new: 85136b74dc7fbbcaf173b660406de8aa1dd0068a
+  - ref: refs/heads/master
+    old: e99e52e5de15d9bd691e4a27e286079d3b1967e9
+    new: c2e58405ee41190f18d6588c1626ba8dfd2a3a7e
