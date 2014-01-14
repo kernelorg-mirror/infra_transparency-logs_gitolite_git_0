@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Tue, 14 Jan 2014 20:57:44 -0000
-Message-Id: <160432598359.22617.13493739194633618082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 14 Jan 2014 20:58:53 -0000
+Message-Id: <160432598367.22617.8326195030663475910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/for-pci-sriov-3.14
-    old: 0000000000000000000000000000000000000000
-    new: 29d6e4c6cab2ab6dbf0e7a3fde35fe65ed97228a
+  - ref: refs/heads/master
+    old: ef350bb7c5e0748f7d17f1d70c6b0eec5f64f446
+    new: a6da83f98267bc8ee4e34aa899169991eb0ceb93
