@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 15 Jan 2014 12:01:03 -0000
-Message-Id: <160432599370.22617.6008636010262753717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Wed, 15 Jan 2014 12:12:48 -0000
+Message-Id: <160432599377.22617.7421260437101285574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/queue
-    old: 26a865f4aa8e66a6d94958de7656f7f1b03c6c56
-    new: 9ed96e87c5748de4c2807ef17e81287c7304186c
+  - ref: refs/heads/master
+    old: 39849d6946a84861a517c09ca0b691ce6d98c7a6
+    new: 2d9e72303d538024627fb1fe2cbde48aec12acc0
