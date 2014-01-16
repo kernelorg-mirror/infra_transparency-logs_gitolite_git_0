@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 16 Jan 2014 21:53:11 -0000
-Message-Id: <160432600838.22617.10707178952595449022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 16 Jan 2014 21:53:37 -0000
+Message-Id: <160432600848.22617.14550683439659139945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: 7ad006ef56c65d1b6428189492de34089bad6a60
-    new: 09cccbd526d93add6d6962522bd8bfed1e957f64
-  - ref: refs/heads/for-3.14/sensor-hub
+  - ref: refs/heads/davinci/soc
     old: 0000000000000000000000000000000000000000
-    new: 875e36f8a2ce6cfc2010af6c91fb5351bd530d48
+    new: 4408c26bc37fa8ada493ad41a6c7659b76fff483
