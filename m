@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Thu, 16 Jan 2014 21:59:44 -0000
-Message-Id: <160432600915.22617.11932995039118975873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Thu, 16 Jan 2014 22:00:37 -0000
+Message-Id: <160432600926.22617.5503941107445675420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/auto-next
-    old: 0000000000000000000000000000000000000000
-    new: fdd3c3ca1cdeb6b1b07f84ea428460f3707a531d
+  - ref: refs/heads/for-3.14/upstream
+    old: 42c22dbf81ebd1146960875ddfe71630cb2b3ae6
+    new: 274be3eb653c421d68514684024c6d915c94b728
+  - ref: refs/heads/for-next
+    old: 09cccbd526d93add6d6962522bd8bfed1e957f64
+    new: d79c85826a967bc17b995991b2a7b63de6917049
