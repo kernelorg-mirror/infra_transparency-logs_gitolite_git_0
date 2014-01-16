@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 16 Jan 2014 21:33:06 -0000
-Message-Id: <160432600807.22617.11657059309875617940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Thu, 16 Jan 2014 21:46:29 -0000
+Message-Id: <160432600817.22617.15396458902566633536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
+  - ref: refs/heads/for-3.14/sony
+    old: 8cd5fcda24b48b162699730da7ead7329b27159e
+    new: cad665a2a937d070e5909beec37f891a95911bef
   - ref: refs/heads/for-next
-    old: 1ca56e7dcadd865ae2c235789cbdbfebae719ffb
-    new: 7e73700ce785b13f4509b11bf3f55e2bda257540
+    old: b18c2fbc3e1a0283dc10cf5984a6b43ac0114006
+    new: 7b52b51d6e6e654482fc0cf0551725f4e4279e9d
