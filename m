@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 16 Jan 2014 13:48:01 -0000
-Message-Id: <160432600412.22617.7026952542098231722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 16 Jan 2014 13:49:03 -0000
+Message-Id: <160432600419.22617.16661006894266012576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/stable/v2.24
-    old: 531b73edfb176c949c000ee35e32c37f97031da6
-    new: 6a7d2ea0ae0c96fdea510a5cc00af1143b033326
+  - ref: refs/heads/for-next/core
+    old: 65c021bb496a46ec06264e9d5e836dffa70ef380
+    new: 883c057367014d20a14b5054e4eb0d81ce3bea5c
