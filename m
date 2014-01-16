@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 16 Jan 2014 20:09:21 -0000
-Message-Id: <160432600724.22617.15002894012884729938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Thu, 16 Jan 2014 20:13:33 -0000
+Message-Id: <160432600733.22617.3419251729992170976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/perf/core
-    old: 0e9e79a13ab9d56b86db6538305babc23b1445cc
-    new: 3178f58b989430fd0721df97bf21cf1c0e8cc419
+  - ref: refs/tags/master-2014-01-16
+    old: 0000000000000000000000000000000000000000
+    new: e4e19c031901e95dc7d1cf0a2c9c50525d71651f
