@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Thu, 16 Jan 2014 18:37:16 -0000
-Message-Id: <160432600654.22617.7279579610437908589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+Date: Thu, 16 Jan 2014 18:49:06 -0000
+Message-Id: <160432600661.22617.16998589402835382919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: cmarinas
+repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
 changes:
-  - ref: refs/heads/master
-    old: 3ea52354fd28d02c13f30da5b81d977b7faa99bb
-    new: cb8db12c571a6ae16594f16834c336084b1c8109
+  - ref: refs/heads/stable
+    old: cdc27c27843248ae7eb0df5fc261dd004eaa5670
+    new: 4ce00dfcf19c473f3dbf23d5b1372639f0c334f6
+  - ref: refs/heads/upstream
+    old: 65c021bb496a46ec06264e9d5e836dffa70ef380
+    new: 883c057367014d20a14b5054e4eb0d81ce3bea5c
