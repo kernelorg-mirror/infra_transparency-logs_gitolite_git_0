@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 16 Jan 2014 21:54:20 -0000
-Message-Id: <160432600876.22617.14282143121385085423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 16 Jan 2014 21:56:53 -0000
+Message-Id: <160432600883.22617.15126045039856387384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/next/dt
-    old: 464caefb5f2f4955662d2986b277470ef5b9c2bf
-    new: 310c85476d5047f5ace4d1c527e1bbbc0c7ad672
+  - ref: refs/heads/for-next
+    old: b2ec6d36d2713d0d469c4ff79e123c931f1909d8
+    new: f3b21322f0586ddd22c203186839a5127904de38
