@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Thu, 16 Jan 2014 14:04:53 -0000
-Message-Id: <160432600456.22617.7712820347332749925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 16 Jan 2014 14:07:55 -0000
+Message-Id: <160432600463.22617.16980044362143964013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 1b4f8a06b22aaa48af8cd55998e1e89dc60c0aa2
-    new: 8d32af39fe9e9051832ed46ef73a291d65fe9512
+  - ref: refs/heads/topic/pxa2xx
+    old: 0000000000000000000000000000000000000000
+    new: 382cebb02a68764a51a412b8affccd325059d0a5
