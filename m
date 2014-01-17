@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Fri, 17 Jan 2014 14:21:47 -0000
-Message-Id: <160432601481.22617.7335983288021659323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
+Date: Fri, 17 Jan 2014 14:22:11 -0000
+Message-Id: <160432601493.22617.16015306671841168157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc
 changes:
-  - ref: refs/heads/cross-rename
-    old: 4ac533dc12d38370684486c121c80a124a85b0a8
-    new: 1f3c2ff9b5fd16266c5f489da2705d249ea04590
+  - ref: refs/heads/mmc-next
+    old: 85136b74dc7fbbcaf173b660406de8aa1dd0068a
+    new: 7cf347bd20ec8169add381ad23f9fb25c6c076f0
