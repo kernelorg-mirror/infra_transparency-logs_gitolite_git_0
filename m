@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 17 Jan 2014 06:08:09 -0000
-Message-Id: <160432601260.22617.10184432206179089206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Fri, 17 Jan 2014 07:12:34 -0000
+Message-Id: <160432601271.22617.5668368771017182831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/master
-    old: 5a0b6dde8bcd16905712ae2e282538284e2875f5
-    new: ee8502c1320d626417b98a94e0367e9a1e269a5a
-  - ref: refs/tags/next-20140117
+  - ref: refs/heads/uprobe/trigger-v1
     old: 0000000000000000000000000000000000000000
-    new: 2ceaab3e2a0901a22bbbd2fae8d91bcfab4dc5ef
+    new: 676dd4015e121fe6a393fea9824351dc43b62f39
