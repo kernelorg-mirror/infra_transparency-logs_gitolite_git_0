@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 17 Jan 2014 14:02:40 -0000
-Message-Id: <160432601470.22617.7265438359099896057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 17 Jan 2014 14:21:47 -0000
+Message-Id: <160432601481.22617.7335983288021659323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/stable/v2.24
-    old: 6a7d2ea0ae0c96fdea510a5cc00af1143b033326
-    new: 5dfe050dd190edde923a9c096ce8e333e5370572
+  - ref: refs/heads/cross-rename
+    old: 4ac533dc12d38370684486c121c80a124a85b0a8
+    new: 1f3c2ff9b5fd16266c5f489da2705d249ea04590
