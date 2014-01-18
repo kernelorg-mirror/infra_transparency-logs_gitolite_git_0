@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 18 Jan 2014 13:13:26 -0000
-Message-Id: <160432602228.22617.4974050273708517725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sat, 18 Jan 2014 13:20:16 -0000
+Message-Id: <160432602237.22617.14908680064075130814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/acpi-3.13-fixup
-    old: ce9286558544ddf8607ef6e646620792d0e7fcbf
-    new: 5b67ba7a17b76dd078dbcdde7bc2da667c584077
+  - ref: refs/heads/master
+    old: 7adf8d09b4ba060ecb223e36fd6678aa52ab0af1
+    new: 69f4833ba96554e22a7a4812c7746a0f41c4e579
