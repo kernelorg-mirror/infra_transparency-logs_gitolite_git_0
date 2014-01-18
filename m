@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Sat, 18 Jan 2014 21:03:04 -0000
-Message-Id: <160432602402.22617.10096191969241752798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Sat, 18 Jan 2014 21:33:12 -0000
+Message-Id: <160432602412.22617.9170797550997842190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/net/debloat
-    old: 09ce17accf2ab89681fdb34c06838a3b81afe3da
-    new: 90e31fbb8ff3037e6a44ee2f47a010c5576c3977
+  - ref: refs/heads/v3.10-rt
+    old: ea577ad81c6ddb9c111de47fcd439220468627db
+    new: 57d2f2e8024d2a07272a24dcc4f8e3230f08e73b
+  - ref: refs/tags/v3.10.27-rt25
+    old: 0000000000000000000000000000000000000000
+    new: 89db2e3119e34c0d71aa344be8e6a590f79488a3
