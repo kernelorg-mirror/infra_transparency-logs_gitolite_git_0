@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Sat, 18 Jan 2014 06:26:50 -0000
-Message-Id: <160432602063.22617.14848982287368125332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 18 Jan 2014 06:54:47 -0000
+Message-Id: <160432602073.22617.18389114083809815085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/net/debloat
-    old: cac42c3e8448e18afdf0eaaebd8b50242959f863
-    new: 4104af78be9553b60cf0765f473bef8a2204a61b
+  - ref: refs/heads/master
+    old: 48ba620aab90f4c7e9bb002e2f30863a4ea0f915
+    new: 7d0d46da750a252371cb747b48ddda27d1047881
