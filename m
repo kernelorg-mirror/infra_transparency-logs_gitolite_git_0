@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Mon, 20 Jan 2014 08:22:21 -0000
-Message-Id: <160432603048.22617.14834272824808734662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Mon, 20 Jan 2014 08:32:51 -0000
+Message-Id: <160432603057.22617.14117263127250760939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/testing
-    old: abfce3ef58b6a6c95de389f9d20047a05b10e484
-    new: abb43f8b7a08e2a938c9d4c0f260133ea47caf56
+  - ref: refs/heads/for-linus
+    old: 464b500e37a588be69ed9c9c21bca62a578ca66c
+    new: 1580d0ce41d76b6cc07f3062ea4c0e1ebeb1ffff
