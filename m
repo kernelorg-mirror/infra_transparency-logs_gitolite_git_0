@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 20 Jan 2014 16:15:53 -0000
-Message-Id: <160432603899.22617.1167696449234666343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 20 Jan 2014 16:32:47 -0000
+Message-Id: <160432603907.22617.1327996327904382116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 7d0d46da750a252371cb747b48ddda27d1047881
-    new: d8ec26d7f8287f5788a494f56e8814210f0e64be
-  - ref: refs/tags/v3.13
-    old: 0000000000000000000000000000000000000000
-    new: 0e2c4c21a56b8f820bab218566b02ea728909f45
+  - ref: refs/heads/pci
+    old: de0b652ae854737c8cef01794504b828f73b3332
+    new: ad695d860fdf3b316cfc9d826077befafdd937ec
+  - ref: refs/tags/for_anthony
+    old: 8cc04d7e26d195a3228a3c9959c9adc66a7f18b9
+    new: 719bbae140a017772b2bcefddc9ce4c0264e93cf
+  - ref: refs/tags/for_autotest
+    old: 8cc04d7e26d195a3228a3c9959c9adc66a7f18b9
+    new: 719bbae140a017772b2bcefddc9ce4c0264e93cf
