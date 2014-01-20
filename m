@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Mon, 20 Jan 2014 09:00:38 -0000
-Message-Id: <160432603085.22617.16405288772500229194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 20 Jan 2014 09:10:34 -0000
+Message-Id: <160432603095.22617.13832524636242464703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: 07bda89b96e2e8e203320dc9ad7e5338a4bd8c41
-    new: cb1fbad7ec250ac408a4682d38b205958a17a02b
+  - ref: refs/heads/master
+    old: a8a9ac51b1a47e8026ea3fc476bb87fe2aabb21a
+    new: bfe073141dae90b3ae7d0ed144ea076cc9ad91c5
