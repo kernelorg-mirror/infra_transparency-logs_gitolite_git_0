@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 20 Jan 2014 14:59:49 -0000
-Message-Id: <160432603674.22617.6658090769805301875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 20 Jan 2014 15:01:16 -0000
+Message-Id: <160432603683.22617.2343865358770735086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-linus
-    old: 258753361534a40ad7180c742da813fc659e427b
-    new: 7552f34a790069a008bd3e2ab4c0954b30c2f63b
-  - ref: refs/heads/master
-    old: 83de7e7e00e9d3e5adaed2a5fe17f2b3602a3627
-    new: 2be34e6a6665b062a55549aa03d1dc93e3258303
+  - ref: refs/heads/for-next
+    old: a4c35ed241129dd142be4cadb1e5a474a56d5464
+    new: 92fdd98cf8bdec4d6b0c510e2f073ac4fd059be8
