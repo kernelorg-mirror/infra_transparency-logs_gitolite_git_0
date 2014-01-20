@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Mon, 20 Jan 2014 19:32:10 -0000
-Message-Id: <160432604124.22617.15525926901337350528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 20 Jan 2014 19:38:31 -0000
+Message-Id: <160432604135.22617.16127828349503911430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/net/debloat
-    old: 60edc5eef166d49e8739bc5a24dbfe4a4991b0d1
-    new: e176ad201e24e7dea23fcce19387b016bce6585d
+  - ref: refs/heads/x86/mpx
+    old: fb09b78151361f5001ad462e4b242b10845830e2
+    new: 741e3902cd89a7fbc04ae53f29a7ca0da452aa8e
