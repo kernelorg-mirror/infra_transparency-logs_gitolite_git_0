@@ -1,31 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 20 Jan 2014 23:37:51 -0000
-Message-Id: <160432604363.22617.17068288668421382161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Mon, 20 Jan 2014 23:45:16 -0000
+Message-Id: <160432604374.22617.8480295247502615728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/tags/v3.13
+  - ref: refs/tags/Edition.1-rc3
     old: 0000000000000000000000000000000000000000
-    new: 0e2c4c21a56b8f820bab218566b02ea728909f45
-  - ref: refs/tags/v3.13-rc4
+    new: e026278176602190ca0f1c9a5179e4fe38068c29
+  - ref: refs/tags/v2014.01.21a
     old: 0000000000000000000000000000000000000000
-    new: 00c58b88ff7f7f6503e2021def13498a6846a849
-  - ref: refs/tags/v3.13-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 5be6b0c63d1d45c8ad134b19053aaf79e9161218
-  - ref: refs/tags/v3.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 13ecbebf2553bb6c5f19457e78a6c8f2a1732151
-  - ref: refs/tags/v3.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
-  - ref: refs/tags/v3.13-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 210fd8c5c324253b0d6c852d161017aeb65f70bd
+    new: e12d6cc3d5a85ab96bf8eb7e593060facec9de54
