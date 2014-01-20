@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Mon, 20 Jan 2014 04:35:36 -0000
-Message-Id: <160432602944.22617.10020892873687283014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Mon, 20 Jan 2014 06:08:13 -0000
+Message-Id: <160432602952.22617.1187199293749224068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/zram-next
-    old: 33a77b22bd25df3ec38c184dc303102a073aeb49
-    new: d6f3469fca3106d842575fd5cb9d3039d280472f
+  - ref: refs/heads/master
+    old: 7e22e91102c6b9df7c4ae2168910e19d2bb14cd6
+    new: d8ec26d7f8287f5788a494f56e8814210f0e64be
