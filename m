@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Mon, 20 Jan 2014 08:32:51 -0000
-Message-Id: <160432603057.22617.14117263127250760939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Mon, 20 Jan 2014 08:44:33 -0000
+Message-Id: <160432603065.22617.11428909021802816952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/heads/for-linus
-    old: 464b500e37a588be69ed9c9c21bca62a578ca66c
-    new: 1580d0ce41d76b6cc07f3062ea4c0e1ebeb1ffff
+  - ref: refs/heads/master
+    old: 1aae03594ba111174ed4902a29b969a1fb145adf
+    new: 4f267323a28c3fb50fa08256517e2dae4e347b2d
