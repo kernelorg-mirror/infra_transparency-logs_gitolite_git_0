@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Tue, 21 Jan 2014 18:48:12 -0000
-Message-Id: <160432605139.22617.15867645235587830335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 21 Jan 2014 18:48:40 -0000
+Message-Id: <160432605146.22617.14799049429611226068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: e221c214347b810b14a8403398f5a1c1389a1843
-    new: 4ad0cc1212ce7be187fc7d123de8732358046554
+  - ref: refs/heads/fix/fsl
+    old: ae1f8ce1925645b047394a59d4108e27fad9a9d8
+    new: efe2ab9b0274b60327ca148e101177ba9708b9ba
