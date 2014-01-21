@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 21 Jan 2014 18:45:41 -0000
-Message-Id: <160432605118.22617.9755133725192469793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Tue, 21 Jan 2014 18:47:04 -0000
+Message-Id: <160432605124.22617.12086332580110600014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/fix/core
-    old: bd6857a0c630207484a03ddc470fab34b23f80bb
-    new: 13a4279880229240af38486611c94587492b24d3
+  - ref: refs/heads/for-next
+    old: 404fa3e48cd1669f71399014b6e12099dc560211
+    new: e221c214347b810b14a8403398f5a1c1389a1843
