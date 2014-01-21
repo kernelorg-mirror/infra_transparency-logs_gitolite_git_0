@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/paulg/init
-Date: Tue, 21 Jan 2014 22:38:34 -0000
-Message-Id: <160432605548.22617.2967845970175962376@gitolite.kernel.org>
+Date: Tue, 21 Jan 2014 22:41:46 -0000
+Message-Id: <160432605556.22617.3120867097442431739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: paulg
 repo: pub/scm/linux/kernel/git/paulg/init
 changes:
   - ref: refs/heads/master
-    old: 0a5e2b51fe746ecf611941e08a41d8ee5ce3a4e0
-    new: 76d0a622df67b4660d549ed00310200b037cce89
+    old: 76d0a622df67b4660d549ed00310200b037cce89
+    new: 2c00474bd43bf8b6bad96f18ecf4034ab6cdd242
