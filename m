@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 21 Jan 2014 09:50:23 -0000
-Message-Id: <160432604667.22617.9607202518447604453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 21 Jan 2014 09:59:45 -0000
+Message-Id: <160432604679.22617.1390016319042590896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/master
-    old: ceb3b0212dfc843a6abe8a6f3b4e28c1f2059e64
-    new: ec513b16c480c6cdda1e3d597e611eafca05227b
-  - ref: refs/heads/test-merge-3.14
-    old: 0000000000000000000000000000000000000000
-    new: 1e460fe0c8cc2fba9a6d9b15924427286555bbee
+  - ref: refs/heads/dev
+    old: 6c311ec6c2d9e015d454b4e3fda8008b5bebf316
+    new: 8f7541f925712f66598c88fd81695a20116e2b46
