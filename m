@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 21 Jan 2014 14:51:40 -0000
-Message-Id: <160432604879.22617.15464399197113899013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Tue, 21 Jan 2014 15:00:46 -0000
+Message-Id: <160432604888.22617.8358208933183809980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/master
-    old: d8ec26d7f8287f5788a494f56e8814210f0e64be
-    new: ec513b16c480c6cdda1e3d597e611eafca05227b
+  - ref: refs/tags/metag-for-v3.13
+    old: 81cab83e42053f2502771b0f7026f8e232ea3593
+    new: 0000000000000000000000000000000000000000
