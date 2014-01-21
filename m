@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 21 Jan 2014 10:00:47 -0000
-Message-Id: <160432604701.22617.12614158219841414340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Tue, 21 Jan 2014 10:07:56 -0000
+Message-Id: <160432604712.22617.2717733812288475993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/linux-3.10
-    old: 2acae2c9a9f48bd5b068a4af2838706d83ee9f98
-    new: 94b335eb273eddf140a0b225676b3a5cf15f4ae4
+  - ref: refs/heads/master
+    old: ceb3b0212dfc843a6abe8a6f3b4e28c1f2059e64
+    new: ec513b16c480c6cdda1e3d597e611eafca05227b
+  - ref: refs/heads/test-merge-3.14
+    old: 0000000000000000000000000000000000000000
+    new: 53de8e0a84030e3e8c08f022dbd1ef8f4f809beb
