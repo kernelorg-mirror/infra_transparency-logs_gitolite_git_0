@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 21 Jan 2014 22:45:47 -0000
-Message-Id: <160432605563.22617.4528995966029520327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 21 Jan 2014 22:53:04 -0000
+Message-Id: <160432605570.22617.14655948674061540236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/i2c/deprecated_class
-    old: 70881f902e5aaa2caa509010304610b3ef08b795
-    new: 2d279b57802c190b5b946192897874e57c911ba3
+  - ref: refs/heads/master
+    old: 75e4364f67d9cb996f9a6ff982ad9b3700648591
+    new: 3ea5ad27dc6791e2443c8a66fcdb04f180abf2ae
