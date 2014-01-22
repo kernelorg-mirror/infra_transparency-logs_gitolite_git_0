@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 22 Jan 2014 08:00:42 -0000
-Message-Id: <160432605989.22617.17712955162449017968@gitolite.kernel.org>
+Date: Wed, 22 Jan 2014 08:05:33 -0000
+Message-Id: <160432606000.22617.108259467912559994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,6 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/v3.13
-    old: 0000000000000000000000000000000000000000
-    new: 0e2c4c21a56b8f820bab218566b02ea728909f45
-  - ref: refs/tags/v3.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 13ecbebf2553bb6c5f19457e78a6c8f2a1732151
-  - ref: refs/tags/v3.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
-  - ref: refs/tags/v3.13-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 210fd8c5c324253b0d6c852d161017aeb65f70bd
+  - ref: refs/heads/lubbock-regression
+    old: 16fa1649161c8392979e95faa5b2db44e3265c86
+    new: 0000000000000000000000000000000000000000
