@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
-Date: Wed, 22 Jan 2014 02:42:53 -0000
-Message-Id: <160432605778.22617.14374211499517192250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 22 Jan 2014 02:52:19 -0000
+Message-Id: <160432605786.22617.3476133509347960253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/fs/squashfs/squashfs-tools
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 57372d1835026d61459f67f5b39a4bd82564a4a5
-    new: 7a81952bcbc2e914b31f932a6d45f1c88b3228a4
+    old: 03d11a0e458d7008192585124e4c3313c2829046
+    new: fbd918a2026d0464ce9c23f57b7de4bcfccdc2e6
