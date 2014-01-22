@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 22 Jan 2014 08:40:39 -0000
-Message-Id: <160432606065.22617.12388651698659075844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/sbc
+Date: Wed, 22 Jan 2014 08:50:09 -0000
+Message-Id: <160432606075.22617.15324747495409869619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: vudentz
+repo: pub/scm/bluetooth/sbc
 changes:
-  - ref: refs/heads/work/dss-dt-review-3
-    old: e9da5eb06fbafa00bde2238a9fd936cdfb6c4ef0
-    new: f53988e1b3a8b10999ca08b1a67795600d01a4f2
+  - ref: refs/heads/master
+    old: 4210339058f56c504a553cb77b853e5597cfaf7c
+    new: d56ae5945373880b1ff670314a8dc5872a361085
