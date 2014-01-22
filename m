@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 22 Jan 2014 18:03:29 -0000
-Message-Id: <160432607235.22617.1077537127305741862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Wed, 22 Jan 2014 18:37:09 -0000
+Message-Id: <160432607245.22617.3613292863989306540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/tags/scsi-for-linus
-    old: 0e25f9964a5ef2d96288ed276da6800822aefdde
-    new: f31e4d5e396f569567670d1962e8207b8f5741ed
+  - ref: refs/heads/for-next
+    old: ce128de6260f86a990ed44a697f26d0859684f28
+    new: c6f459d25c023e2722e3a93911e757c09a0119c2
