@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Wed, 22 Jan 2014 22:03:02 -0000
-Message-Id: <160432607431.22617.3490167577429302864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 22 Jan 2014 22:06:09 -0000
+Message-Id: <160432607438.22617.8472836942498362235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-usb-next-3.14
-    old: 5f352c30efef644f17603150ed1e38d90bfdba6d
-    new: 7824626e6f89e9e3865eb1c26abec404bfae0431
+  - ref: refs/heads/master
+    old: d89fbd8d9ee1a2a100a901549fbf35a78a87649b
+    new: 3bc4df1d16e809c8b56f59df2d514fc1a93f02a8
