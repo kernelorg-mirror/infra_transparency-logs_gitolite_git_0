@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 22 Jan 2014 07:01:46 -0000
-Message-Id: <160432605870.22617.8859995819155287357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Wed, 22 Jan 2014 07:02:22 -0000
+Message-Id: <160432605880.22617.17991220603190731671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/for-linus
-    old: 7552f34a790069a008bd3e2ab4c0954b30c2f63b
-    new: b75b1518a5e76f76324b371b9b0013b8e79e88ea
-  - ref: refs/heads/for-next
-    old: 7552f34a790069a008bd3e2ab4c0954b30c2f63b
-    new: b75b1518a5e76f76324b371b9b0013b8e79e88ea
   - ref: refs/heads/master
-    old: 2be34e6a6665b062a55549aa03d1dc93e3258303
-    new: 8aa04efab40dc40150448609bae01042a013f3dc
+    old: d00c456d0e90c0d1d7c927fc6769a46cca36f08e
+    new: 4e7fc5ab34bdf21d0d53257b62c28f6f513eb444
