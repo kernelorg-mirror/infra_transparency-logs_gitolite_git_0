@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 22 Jan 2014 02:01:44 -0000
-Message-Id: <160432605771.22617.8275186148829728985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Wed, 22 Jan 2014 02:42:53 -0000
+Message-Id: <160432605778.22617.14374211499517192250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/x86/build
-    old: 4cac7bb27b772924d5c6ac6caaa1ba9e929e8199
-    new: 2852657a9cf18a3bdb5842a13261bb1cc971572a
+  - ref: refs/heads/master
+    old: 57372d1835026d61459f67f5b39a4bd82564a4a5
+    new: 7a81952bcbc2e914b31f932a6d45f1c88b3228a4
