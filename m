@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/init
-Date: Wed, 22 Jan 2014 20:59:19 -0000
-Message-Id: <160432607365.22617.2669779780409031939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 22 Jan 2014 20:59:45 -0000
+Message-Id: <160432607372.22617.1261454220333980832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/init
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: c559b8cb168bda10506b9781ae38c2c6d774a487
-    new: e472f4b1e7753899e569abb036f48276ca62d5f3
+  - ref: refs/heads/irq/core
+    old: c7a730fa4624092e2d1c0cb7b750816e87c32364
+    new: b6628210ac5b2e73e8adb0bd7d3a057b7111ab08
