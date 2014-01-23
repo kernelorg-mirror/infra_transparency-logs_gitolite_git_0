@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Thu, 23 Jan 2014 11:14:21 -0000
-Message-Id: <160432608257.22617.16302614025117869224@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Thu, 23 Jan 2014 11:16:22 -0000
+Message-Id: <160432608267.22617.18015609365555693355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/heads/for-rafael
-    old: ea7f4548c93aacbac5fe3e1b4eb273d3df5f16e3
-    new: 73a528d9c7f646062bc7c5720f9ac8535a57dfb5
+  - ref: refs/heads/kvmtool/pci
+    old: 6a193cb95bd21721d35f8639a025eb3e52c3013a
+    new: 146fdd42b79a4e9d70f68a1ce1f4af4b3151a7a6
