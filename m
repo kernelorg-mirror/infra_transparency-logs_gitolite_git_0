@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 23 Jan 2014 19:52:31 -0000
-Message-Id: <160432609029.22617.17076936521380823081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Thu, 23 Jan 2014 19:53:16 -0000
+Message-Id: <160432609040.22617.5243085844368447002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/fix/ab3100
+  - ref: refs/tags/master-2014-01-23
     old: 0000000000000000000000000000000000000000
-    new: 23e21ddf6c3d9cb37aa69da496f80e8481e2c8bd
+    new: e9efca7666c572e2a01d02fcd4d5e8e6a1dc6936
