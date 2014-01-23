@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 23 Jan 2014 14:22:24 -0000
-Message-Id: <160432608436.22617.9042411599979869769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Thu, 23 Jan 2014 14:33:07 -0000
+Message-Id: <160432608444.22617.9330435728097549433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/heads/for-next
-    old: 82569e5b2236bc139f89dfd18c6088985a52c8ee
-    new: 6691a19966f04dd81e60505f9630c1a7cf148507
+  - ref: refs/heads/kvmtool/pci
+    old: 146fdd42b79a4e9d70f68a1ce1f4af4b3151a7a6
+    new: 6e60b8e4eeee20deca64c43c21f29976f0efb688
