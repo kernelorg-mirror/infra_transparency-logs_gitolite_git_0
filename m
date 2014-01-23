@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 23 Jan 2014 18:51:29 -0000
-Message-Id: <160432608808.22617.14004078493803680395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 23 Jan 2014 18:55:48 -0000
+Message-Id: <160432608817.22617.9558594687680302132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
+  - ref: refs/heads/for-davem
+    old: 0f74d82d80e653545f4190c96a25f3b6751a8370
+    new: 7d0d46da750a252371cb747b48ddda27d1047881
   - ref: refs/heads/master
-    old: 5f8d30b133bc9058dcdb195fcad10ba5f164e846
-    new: c43884350f0a66691af6da1611cc48577b9d3bc7
+    old: 2eff7c791a18a31a6ede36172258c4e05d632fac
+    new: 7d0d46da750a252371cb747b48ddda27d1047881
