@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Thu, 23 Jan 2014 18:57:11 -0000
-Message-Id: <160432608828.22617.17156503095053161828@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 23 Jan 2014 19:07:31 -0000
+Message-Id: <160432608837.22617.731166890953484019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: 443cd88c8a31379e95326428bbbd40af25c1d440
-    new: a4964cf196c0a8de08c4b5bb09f44fd3dfc6d033
+    old: c43884350f0a66691af6da1611cc48577b9d3bc7
+    new: cebbf2f2a01124ced30194df7dd2dd3687761f1a
