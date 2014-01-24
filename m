@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 24 Jan 2014 20:52:35 -0000
-Message-Id: <160432610192.22617.3944211200547665735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/init
+Date: Fri, 24 Jan 2014 21:34:16 -0000
+Message-Id: <160432610199.22617.2189732671058653349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/init
 changes:
-  - ref: refs/tags/backports-20140124
-    old: 0000000000000000000000000000000000000000
-    new: 5565c0ae4da574dea1b676f6dcef8ae61bfd76d3
+  - ref: refs/heads/master
+    old: 0150fd7af0d8688fef6091ee605e3330dc7c342c
+    new: c0f9752a216d6908e486c89ecf7acc5716f32d19
