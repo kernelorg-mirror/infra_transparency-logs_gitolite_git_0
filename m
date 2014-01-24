@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 24 Jan 2014 15:44:49 -0000
-Message-Id: <160432610069.22617.16040537554584806133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Fri, 24 Jan 2014 16:06:16 -0000
+Message-Id: <160432610076.22617.10911884360977435343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/master
-    old: 479471c409a61d01290ac9444042357b03f8d0b0
-    new: 6611e9c767bad5c903c8ac59b9ae8409315dbca2
+  - ref: refs/heads/boot-stub
+    old: 0000000000000000000000000000000000000000
+    new: b07e7c158cf9309d511b4b9ab62530ca9ca836c5
