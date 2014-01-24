@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-tizen
-Date: Fri, 24 Jan 2014 10:49:25 -0000
-Message-Id: <160432609460.22617.17703113047599352150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 24 Jan 2014 11:03:14 -0000
+Message-Id: <160432609468.22617.47341858124717737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-tizen
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/ima
+  - ref: refs/tags/fbdev-3.14
     old: 0000000000000000000000000000000000000000
-    new: 6dcf6416d4f6ecaad73d5bd7431d74c1e6b4b057
+    new: ee367ffe1f9ab24b4643b5940f6a285896b366ab
