@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sat, 25 Jan 2014 02:12:45 -0000
-Message-Id: <160432610451.22617.10394589975391357147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Sat, 25 Jan 2014 04:09:43 -0000
+Message-Id: <160432610458.22617.2818432498442221183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/ftrace/core
-    old: dced341b2d4f06668efaab33f88de5d287c0f45b
-    new: 3132e107d608f8753240d82d61303c500fd515b4
+  - ref: refs/heads/errors
+    old: fa3f3f0ebd154b0ef22cb83cd8efc50b7bbe181d
+    new: 0000000000000000000000000000000000000000
