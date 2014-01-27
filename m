@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 27 Jan 2014 19:34:40 -0000
-Message-Id: <160432612358.22617.15028086158241371336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 27 Jan 2014 19:34:46 -0000
+Message-Id: <160432612367.22617.3938742067985683189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/hwrng-seed
-    old: 78d6858fa703caf164908ac9a0be23aeb680999d
-    new: b682544c350964f7672f7ddf3043be7af52087e1
+  - ref: refs/heads/topic/ti-abb
+    old: 0000000000000000000000000000000000000000
+    new: 86eb16889fa50a7d019fd8b7970a6bda1d5859d2
