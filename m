@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 27 Jan 2014 22:29:12 -0000
-Message-Id: <160432612662.22617.12002461271259478790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
+Date: Mon, 27 Jan 2014 22:53:24 -0000
+Message-Id: <160432612669.22617.6503200262558027014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mmarek
+repo: pub/scm/linux/kernel/git/mmarek/kbuild
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: c3f2b7afd1f3bc371726bcdae3394b40a41766d8
-    new: 1d26f32cd334a96f151a701b6ae99053bf510dda
-  - ref: refs/heads/linux-next
-    old: dd5292446578f786cc74f0cfc9ff48a9a5d891fd
-    new: 1d26f32cd334a96f151a701b6ae99053bf510dda
-  - ref: refs/heads/master
-    old: 7744064731a9543105e207504e0262f883bc14c0
-    new: 09da8dfa98682d871987145ed11e3232accac860
+  - ref: refs/heads/for-next
+    old: ddbfd0b07555b63592b01d3e809e76053c265bc3
+    new: 7ec174ab9dba7657a5f9e9a403184939da333d38
+  - ref: refs/heads/kbuild
+    old: e36aaea28972c57a32a3ba5365e61633739719b9
+    new: 7db436325db821b400328563ed693b09f8c4c46c
