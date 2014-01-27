@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Mon, 27 Jan 2014 00:45:10 -0000
-Message-Id: <160432611188.22617.10969012655503548775@gitolite.kernel.org>
+Date: Mon, 27 Jan 2014 00:47:37 -0000
+Message-Id: <160432611195.22617.13412177648837916784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: paulmck
 repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
   - ref: refs/heads/master
-    old: d361c5be9295d443dac1699bc5972c1d4e700fa7
-    new: fe11c1f89d44f95ec203bae20fbb8dc58a10168d
+    old: fe11c1f89d44f95ec203bae20fbb8dc58a10168d
+    new: b1d893861f2d2b4b44d385bf8620b4c6a2548094
