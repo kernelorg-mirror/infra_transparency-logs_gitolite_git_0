@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 27 Jan 2014 12:34:18 -0000
-Message-Id: <160432611363.22617.8057794571144148963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 27 Jan 2014 13:43:01 -0000
+Message-Id: <160432611372.22617.12279177919226583224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
   - ref: refs/heads/master
-    old: 3d51a2f6ef28766e5c3512b00b20e734e14a969c
-    new: a4bd1441e5c7e8903a9ae065801d4f06f13d06e9
+    old: 413541dd66d51f791a0b169d9b9014e4f56be13c
+    new: 77d143de75812596a58d126606f42d1214e09dde
