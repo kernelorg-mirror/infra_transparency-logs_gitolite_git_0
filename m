@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/init
-Date: Tue, 28 Jan 2014 21:10:18 -0000
-Message-Id: <160432613364.22617.7958210058948952828@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 28 Jan 2014 21:40:06 -0000
+Message-Id: <160432613371.22617.11398184453243355652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/init
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 3b4c31be7177aa3ccaee29e05857f1c84667d55b
-    new: f13ff505501453aa7ae54d7571e8db2a17da51c2
-  - ref: refs/tags/next-Jan28
-    old: 0000000000000000000000000000000000000000
-    new: f13ff505501453aa7ae54d7571e8db2a17da51c2
+  - ref: refs/heads/bleeding-edge
+    old: 00b7c5cc2cb29201f4895719a35ee1efa5dd7dfa
+    new: 009c8e1b92999c9f69e492943484fde8b23babcf
+  - ref: refs/heads/linux-next
+    old: 00b7c5cc2cb29201f4895719a35ee1efa5dd7dfa
+    new: 009c8e1b92999c9f69e492943484fde8b23babcf
