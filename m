@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Tue, 28 Jan 2014 00:04:28 -0000
-Message-Id: <160432612757.22617.4274691608393629637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 28 Jan 2014 00:18:07 -0000
+Message-Id: <160432612768.22617.12968101592549554482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/network/ethtool/ethtool
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: b8dd073f5b57b3560724359cf122bfe4fb919dad
-    new: 14e98ee659a06f86664bfde4b05ea22b60be160e
-  - ref: refs/tags/v3.13
-    old: 0000000000000000000000000000000000000000
-    new: d462dbfe9bf3a8182fb9b6e05b8c06c2bdb435e1
+    old: bb9fbe2ddd6d6111c5fe5987fa1e71da7d2ab854
+    new: 66dd1c077a3f3c130d1b3f0abad364f56a3ed493
