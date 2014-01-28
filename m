@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Mon, 27 Jan 2014 23:52:16 -0000
-Message-Id: <160432612747.22617.2604502987776584246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Tue, 28 Jan 2014 00:04:28 -0000
+Message-Id: <160432612757.22617.4274691608393629637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: bwh
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/for-usb-linus-limit-no-ops
+  - ref: refs/heads/master
+    old: b8dd073f5b57b3560724359cf122bfe4fb919dad
+    new: 14e98ee659a06f86664bfde4b05ea22b60be160e
+  - ref: refs/tags/v3.13
     old: 0000000000000000000000000000000000000000
-    new: c4e4646a9374ce730824cc6f7510ed7bdcc76e51
-  - ref: refs/heads/for-usb-next-command-queue
-    old: 0000000000000000000000000000000000000000
-    new: f8480a8dea8e428b6ba1ae8f4a5ed0a7691de7ad
+    new: d462dbfe9bf3a8182fb9b6e05b8c06c2bdb435e1
