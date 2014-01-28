@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
-Date: Tue, 28 Jan 2014 07:40:20 -0000
-Message-Id: <160432612899.22617.17291618532508241519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Tue, 28 Jan 2014 10:03:32 -0000
+Message-Id: <160432612907.22617.3541795495018370710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: realmz6
-repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/for-linus
+  - ref: refs/heads/topic/hda
     old: 0000000000000000000000000000000000000000
-    new: d8ec26d7f8287f5788a494f56e8814210f0e64be
+    new: 576f41f3699ee01a995977ce1b3e59d886fca8e5
