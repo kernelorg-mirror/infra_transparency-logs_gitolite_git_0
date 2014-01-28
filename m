@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 28 Jan 2014 00:43:17 -0000
-Message-Id: <160432612801.22617.15312192363900646897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Tue, 28 Jan 2014 01:29:30 -0000
+Message-Id: <160432612812.22617.1510102546349197113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: 731073b9c99d46c6b6c01184f67ee6f75fd7a163
-    new: ce60e0c4df5f95086d5c2662c5cfa0beb8181c6d
+  - ref: refs/heads/devel
+    old: 44f17fa9218bd9730bfcdf312586ea164d844df9
+    new: 3cb6f44aedf519dce4a9106dec675b94d675c539
+  - ref: refs/heads/for-next
+    old: 44f17fa9218bd9730bfcdf312586ea164d844df9
+    new: 3cb6f44aedf519dce4a9106dec675b94d675c539
