@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Tue, 28 Jan 2014 19:57:20 -0000
-Message-Id: <160432613304.22617.14742259881153290004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Tue, 28 Jan 2014 19:58:18 -0000
+Message-Id: <160432613311.22617.10217861989679625349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/master
-    old: 3f2bd401567003d9b45d6d87749a2822cc15147d
-    new: 92b502dce7b41baa7e56a4c6f6303ddbdd39f054
+  - ref: refs/heads/3.13-td-changes-reverted
+    old: 58c05c20177f739183fa6239b32f6bfc9952ffe1
+    new: eb8304209181519a654ce2e0cd69e5958aaebcc7
