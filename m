@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Wed, 29 Jan 2014 21:08:24 -0000
-Message-Id: <160432614460.22617.12347898791972218860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 29 Jan 2014 21:12:21 -0000
+Message-Id: <160432614469.22617.10639154525418906488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/development
-    old: 832f9be74f99f617c2eaca61e71cf318c4d0ea17
-    new: 9a008accc0bbb2bd6d0783ef38f7ed46da8b17cf
+  - ref: refs/heads/master
+    old: 0789d7bf5b670265a9e55c8a14c13ab09cb0bafb
+    new: ce8ab79fc871f085a955b511effad7deb379aa92
