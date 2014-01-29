@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 29 Jan 2014 22:20:14 -0000
-Message-Id: <160432614544.22617.7920004812486914964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Wed, 29 Jan 2014 22:27:09 -0000
+Message-Id: <160432614552.22617.272030582092019869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/todo
-    old: eb8e790486ac46484a920521bbdc444853851310
-    new: dd7142c9f19b12d4bf3ff3da34d4a229a0e078d9
+  - ref: refs/heads/development
+    old: 7c6cfbdd4a953fba3567c3fa1bd157290104f15f
+    new: b75d591ec71cdfaad66136e002b803e2c42c6dcd
