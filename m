@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/init
-Date: Wed, 29 Jan 2014 22:36:37 -0000
-Message-Id: <160432614566.22617.12915636363296722885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 29 Jan 2014 22:45:16 -0000
+Message-Id: <160432614575.22617.9495897163696134447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/init
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: f13ff505501453aa7ae54d7571e8db2a17da51c2
-    new: d1ce748463c50701cbbb8e2055e8c7257315f994
-  - ref: refs/tags/next-Jan29
+  - ref: refs/heads/rcu/dev
+    old: 62d9125a2d2b3eb46b5da3bb162b5b15963bbdb8
+    new: 61304aac1b71a541fb644bc52619c84bcf3efce9
+  - ref: refs/heads/dev.2014.01.29c
     old: 0000000000000000000000000000000000000000
-    new: d1ce748463c50701cbbb8e2055e8c7257315f994
+    new: 61304aac1b71a541fb644bc52619c84bcf3efce9
