@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
-Date: Wed, 29 Jan 2014 19:43:31 -0000
-Message-Id: <160432614376.22617.7318640598083095293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/olof/chrome-platform
+Date: Wed, 29 Jan 2014 20:29:36 -0000
+Message-Id: <160432614385.22617.8395706568065272482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/linux/kernel/git/jdelvare/staging
+user: olof
+repo: pub/scm/linux/kernel/git/olof/chrome-platform
 changes:
-  - ref: refs/tags/v3.13
+  - ref: refs/tags/for-linus
     old: 0000000000000000000000000000000000000000
-    new: 0e2c4c21a56b8f820bab218566b02ea728909f45
-  - ref: refs/tags/v3.13-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 00c58b88ff7f7f6503e2021def13498a6846a849
-  - ref: refs/tags/v3.13-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 5be6b0c63d1d45c8ad134b19053aaf79e9161218
-  - ref: refs/tags/v3.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 13ecbebf2553bb6c5f19457e78a6c8f2a1732151
-  - ref: refs/tags/v3.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
-  - ref: refs/tags/v3.13-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 210fd8c5c324253b0d6c852d161017aeb65f70bd
+    new: d5ffa0a0890a3ce6cc41d03ed1cc0effb4fd4a74
