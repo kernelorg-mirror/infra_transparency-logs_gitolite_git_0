@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 29 Jan 2014 19:23:34 -0000
-Message-Id: <160432614354.22617.11801248234600807892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
+Date: Wed, 29 Jan 2014 19:28:21 -0000
+Message-Id: <160432614362.22617.14794116639863115438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nftables
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 25766f7cfae7976f87f8b3fe05c4fccd67670141
-    new: 62d9125a2d2b3eb46b5da3bb162b5b15963bbdb8
+  - ref: refs/heads/master
+    old: 847c8e2959f7f8f1462e33c0a720c6267b984ed8
+    new: 77d143de75812596a58d126606f42d1214e09dde
