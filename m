@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 29 Jan 2014 21:31:40 -0000
-Message-Id: <160432614489.22617.16716429276256995092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
+Date: Wed, 29 Jan 2014 21:36:27 -0000
+Message-Id: <160432614496.22617.11892011723296759589@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: tj
+repo: pub/scm/linux/kernel/git/tj/misc
 changes:
-  - ref: refs/heads/next
-    old: 0b1dcb534ef2691254edb3a0d66a3bdbbb849f98
-    new: 614c158afed5077691c76d341b6888596b24b9fd
-  - ref: refs/heads/pu
-    old: 207c017baf463bc649125fc5e2b3869605b164ee
-    new: e4e717fb1f89e90fd0762a91efd24851fabd6726
+  - ref: refs/heads/master
+    old: 54c0a4b46150db1571d955d598cd342c9f1d9657
+    new: 0e47c969c65e213421450c31043353ebe3c67e0c
+  - ref: refs/heads/review-kernfs-cgroup-prep
+    old: a8e5deef16e3c641feef27285b17625b50a7fb91
+    new: c33838b9a1af00e865eaa53d11e0f980196f2388
+  - ref: refs/heads/review-kernfs-suicide
+    old: a48bd28188ac90cd29292091ef5fd80ff013c47a
+    new: f834da7f195c222991246e395271db4158dd5168
+  - ref: refs/heads/review-kernfs-cgroup-prep-1
+    old: 0000000000000000000000000000000000000000
+    new: a8e5deef16e3c641feef27285b17625b50a7fb91
+  - ref: refs/heads/review-kernfs-suicide-3
+    old: 0000000000000000000000000000000000000000
+    new: a8e5deef16e3c641feef27285b17625b50a7fb91
