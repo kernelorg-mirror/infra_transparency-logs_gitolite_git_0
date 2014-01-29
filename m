@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Wed, 29 Jan 2014 16:09:35 -0000
-Message-Id: <160432614122.22617.8586416658642984885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Wed, 29 Jan 2014 16:11:32 -0000
+Message-Id: <160432614131.22617.3087843718044937521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/tags/for-linus
-    old: c484ba944ce2c84e2ebd65a002a5868a2e1fd950
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mixed-mode
+    old: 045afc632577fdd486eefaaa87d4d202348002f1
+    new: 0db40274ba3813dec948c412d189a6ffd199eaed
