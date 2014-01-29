@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 29 Jan 2014 23:41:49 -0000
-Message-Id: <160432614619.22617.11276066309892548449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Wed, 29 Jan 2014 23:43:15 -0000
+Message-Id: <160432614626.22617.4882851996746011519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 0573b77281c25cd5ae28b88f97cbb55d44baf504
-    new: 9292338f42bbb73705cddf47a8669d3af0d04cbc
-  - ref: refs/heads/dev.2014.01.29e
-    old: 0000000000000000000000000000000000000000
-    new: 9292338f42bbb73705cddf47a8669d3af0d04cbc
+  - ref: refs/heads/master
+    old: 8e5528f42f3cc546dbdb866203dec28f775fac46
+    new: 66b24573e9cb5eaa0c41dc4164f81f3b83b9cb41
