@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 29 Jan 2014 13:01:10 -0000
-Message-Id: <160432613867.22617.3631184236215541214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Wed, 29 Jan 2014 13:06:22 -0000
+Message-Id: <160432613874.22617.14800599074498730484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/for_linus
-    old: 4ea7772f828a2f1cf6fbf96a3e6f99ae149d2724
-    new: 85816794240b9659e66e4d9b0df7c6e814e5f603
+  - ref: refs/heads/linux-3.13.y
+    old: d8ec26d7f8287f5788a494f56e8814210f0e64be
+    new: 07ecf16297bbec8d94012f2dd9d615f98093fbbe
