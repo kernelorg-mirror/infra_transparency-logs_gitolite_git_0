@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 29 Jan 2014 15:44:36 -0000
-Message-Id: <160432614048.22617.15987340288566703717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 29 Jan 2014 15:46:49 -0000
+Message-Id: <160432614059.22617.16522120593519290932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-3.14/core
-    old: 381d3ee33b9ccbe93404dbeae5be435922254f71
-    new: 675675ada486dde5bf9aa51665e90706bff11a35
+  - ref: refs/heads/rcu/dev
+    old: 0812a063381cf2aac64cf7f37c8fee929d8ab64c
+    new: eeca52da5e27212886a3723c484cc25d90c40f39
