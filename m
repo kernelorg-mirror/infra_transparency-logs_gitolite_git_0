@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 30 Jan 2014 19:08:48 -0000
-Message-Id: <160432615194.22617.10849883864828185057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 30 Jan 2014 19:19:54 -0000
+Message-Id: <160432615205.22617.6487089834489656505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/pci/dead-code
+  - ref: refs/heads/wip/caches
     old: 0000000000000000000000000000000000000000
-    new: 7fe1fd9990c73d84bdf362a9fe794e4bef084ee5
+    new: 90a87f0078a84128f4f19df3332f4c7f7364d2c2
