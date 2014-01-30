@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Thu, 30 Jan 2014 18:15:13 -0000
-Message-Id: <160432615184.22617.14421715922483470349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 30 Jan 2014 19:08:48 -0000
+Message-Id: <160432615194.22617.10849883864828185057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 312be8ee038699516dfa8513102ded6455ec4447
-    new: f79cd34599ebc9fc3d40d595f854391e7fed8ec7
+  - ref: refs/heads/pci/dead-code
+    old: 0000000000000000000000000000000000000000
+    new: 7fe1fd9990c73d84bdf362a9fe794e4bef084ee5
