@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/init
-Date: Thu, 30 Jan 2014 20:59:55 -0000
-Message-Id: <160432615247.22617.4979095292091568501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 30 Jan 2014 20:59:59 -0000
+Message-Id: <160432615258.22617.5197834847784535616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/init
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/next-Jan30
+  - ref: refs/heads/rfc/trace_events/shrink
     old: 0000000000000000000000000000000000000000
-    new: 17e84863e64e35cb523966423f8209f99ac7d0a1
+    new: d9cffef5000a7611912f7f9bca84012e76b9a0dd
