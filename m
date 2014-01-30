@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/init
-Date: Thu, 30 Jan 2014 21:03:31 -0000
-Message-Id: <160432615270.22617.17931258682525542278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Thu, 30 Jan 2014 21:38:10 -0000
+Message-Id: <160432615281.22617.10309859980374712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/init
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/master
-    old: d1ce748463c50701cbbb8e2055e8c7257315f994
-    new: 17e84863e64e35cb523966423f8209f99ac7d0a1
+  - ref: refs/heads/3.13-td-changes-reverted
+    old: eb8304209181519a654ce2e0cd69e5958aaebcc7
+    new: 6d03074c85db218cd872a3abafad9182c8343a70
