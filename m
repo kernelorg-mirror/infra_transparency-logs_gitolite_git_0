@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 31 Jan 2014 01:31:41 -0000
-Message-Id: <160432615396.22617.4796110029934006984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 31 Jan 2014 02:12:32 -0000
+Message-Id: <160432615403.22617.8546096802009160345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: 6f2e6c9b451b907b693b7fe3db3792e57796ffea
-    new: 50fe03da82b48ac0e5692c2a62b39742994c2888
-  - ref: refs/heads/next
-    old: 6f2e6c9b451b907b693b7fe3db3792e57796ffea
-    new: 50fe03da82b48ac0e5692c2a62b39742994c2888
+  - ref: refs/tags/next-20131031
+    old: 1b4f06663b1ac7fe0db5160aa9037fcd004a0e0f
+    new: 0000000000000000000000000000000000000000
