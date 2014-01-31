@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 31 Jan 2014 16:31:33 -0000
-Message-Id: <160432615827.22617.14127591759451934319@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 31 Jan 2014 16:37:00 -0000
+Message-Id: <160432615835.22617.3115163963375819885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/integration
-    old: 56817eda3c10f7047e4ddfaf7de2f6abe5f85552
-    new: 31f30c99757057880c89f36b3e47eb1ec0af19d1
+  - ref: refs/heads/fix/davinci
+    old: 2c56c4c27c59edfaa779da156f6a70a38bb1f2df
+    new: fb6d208d54de2791d6d361ef258ea7d5d3427d01
