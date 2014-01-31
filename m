@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 31 Jan 2014 15:33:31 -0000
-Message-Id: <160432615763.22617.4947909656071545114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 31 Jan 2014 15:50:03 -0000
+Message-Id: <160432615771.22617.14830687079347468206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/xen/tip
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/stable/for-linus-3.14-rc0-late-tag
-    old: 0000000000000000000000000000000000000000
-    new: 467bb33029f51990ab96faf97f79f69e979cef70
+  - ref: refs/heads/master
+    old: 53d8ab29f8f6d67e37857b68189b38fa3d87dd8e
+    new: e7651b819e90da924991d727d3c007200a18670d
