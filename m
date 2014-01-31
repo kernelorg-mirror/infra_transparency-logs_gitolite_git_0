@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Fri, 31 Jan 2014 05:21:13 -0000
-Message-Id: <160432615506.22617.452573600103006028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 31 Jan 2014 06:16:35 -0000
+Message-Id: <160432615514.22617.3042377212413340572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: e1ffc9e9a0769e1f54185003102e9bec428b84e8
-    new: 178e393d3a00604143eab2889939ea13be095e03
+  - ref: refs/heads/for_3.14/fixes
+    old: 0000000000000000000000000000000000000000
+    new: d319e8634a050408baa350fc4884e0f466ead257
