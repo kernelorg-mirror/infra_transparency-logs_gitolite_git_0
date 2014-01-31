@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 31 Jan 2014 16:53:00 -0000
-Message-Id: <160432615871.22617.2621191889617110643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 31 Jan 2014 16:55:31 -0000
+Message-Id: <160432615879.22617.3078552105184054199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/for-next
-    old: 024531999da9cafeb0a1f8b169e6e55ad54bfea6
-    new: 5f07cd75e5e22d4ceb0d36321d8a1a9f74f83b1f
+  - ref: refs/heads/cross-rename.rebase
+    old: 0000000000000000000000000000000000000000
+    new: 322a6b2fe69eb70dd81b5286fbc077e3be2bbe25
