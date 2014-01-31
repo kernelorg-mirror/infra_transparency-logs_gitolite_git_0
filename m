@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 30 Jan 2014 23:54:38 -0000
-Message-Id: <160432615303.22617.17594360506662465667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Fri, 31 Jan 2014 00:13:26 -0000
+Message-Id: <160432615310.22617.10209315866336663792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 9292338f42bbb73705cddf47a8669d3af0d04cbc
-    new: 6a48f74580b05e243eb6657baf5faf6b8186201a
-  - ref: refs/heads/dev.2014.01.29f
-    old: 0000000000000000000000000000000000000000
-    new: 6a48f74580b05e243eb6657baf5faf6b8186201a
+  - ref: refs/heads/for-linus
+    old: 125d725c923527a85876c031028c7f55c28b74b3
+    new: 76b6ee272349de036dff43a992d5a3f259f47f87
