@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 31 Jan 2014 14:08:07 -0000
-Message-Id: <160432615668.22617.12378889583798691186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Fri, 31 Jan 2014 14:13:32 -0000
+Message-Id: <160432615679.22617.11506295135512907486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/master
-    old: faf98a0efdb1f103998d2bc8505e1ec0d66379a0
-    new: d95ed74c54e5c3be39a0e9e8cb0e3960b2ce5896
+  - ref: refs/heads/for-linus
+    old: 758582361976e9640a1cb9516c0af10cdf8e4753
+    new: c133baa5651294478e72dff2788b9af02e30a415
