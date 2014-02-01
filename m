@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 01 Feb 2014 21:03:39 -0000
-Message-Id: <160432616704.22617.1351479630908064882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/usb
+Date: Sat, 01 Feb 2014 21:33:48 -0000
+Message-Id: <160432616718.22617.13677871004566470053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/usb
 changes:
-  - ref: refs/heads/master
-    old: 4ba9920e5e9c0e16b5ed24292d45322907bb9035
-    new: 8a1f006ad302ea178aefb1f8c67e679c696289e9
+  - ref: refs/heads/usb3-port-power-v4
+    old: 0000000000000000000000000000000000000000
+    new: 1c303b48a8961dced797dca746f6223ad33936d2
