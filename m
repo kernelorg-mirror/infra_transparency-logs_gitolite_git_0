@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 31 Jan 2014 23:57:49 -0000
-Message-Id: <160432616170.22617.15501937370740986236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Sat, 01 Feb 2014 00:07:08 -0000
+Message-Id: <160432616420.22617.16042065349888692697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/backports-20140131
-    old: 0000000000000000000000000000000000000000
-    new: ed2cf71757d76bb00d60fea9e1e80785e5de8c5c
+  - ref: refs/heads/for-next
+    old: 1940f6d4b190bfbad2c9be8d03e4e4811dfed494
+    new: 254068f1404c24f32eb382a09cd6674e30ecc169
