@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Sun, 02 Feb 2014 01:00:13 -0000
-Message-Id: <160432616807.22617.8647147213817466817@gitolite.kernel.org>
+Date: Sun, 02 Feb 2014 01:00:45 -0000
+Message-Id: <160432616813.22617.10126450289012991376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
   - ref: refs/tags/v3.10.28-ltsi-rc1-fixes
-    old: 2c04bd709a78320f90dcbc1f108367d7d40b9e42
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 2c04bd709a78320f90dcbc1f108367d7d40b9e42
