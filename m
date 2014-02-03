@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 03 Feb 2014 02:58:46 -0000
-Message-Id: <160432617270.22617.2179440118366106273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 03 Feb 2014 04:00:23 -0000
+Message-Id: <160432617281.22617.14160472405884809370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 7e8bf24ffa6ec03e57398d9fcd0961a2cd9e8d80
-    new: 01ed8c4c63cc7bddba07cd09d123728421a168a6
-  - ref: refs/tags/next-20140203
-    old: 0000000000000000000000000000000000000000
-    new: aa216da5c043a9151f534aded7ffbd558e24ceba
+  - ref: refs/heads/fixes
+    old: f39aa2753724215706d150fac5cb4a989793faef
+    new: 8b7dfa7dc701a27ac8ea4c4dfc0dbc8dce4825de
+  - ref: refs/heads/for-next
+    old: d9edbb3657584e5399c453b50fc57e53bb905954
+    new: 034b5c9ffc37a01d9f340501fc3707ac9c7b3a00
