@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 03 Feb 2014 20:42:14 -0000
-Message-Id: <160432618731.22617.2196915248660369580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Mon, 03 Feb 2014 20:42:57 -0000
+Message-Id: <160432618739.22617.17269986976667394923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/for-john
-    old: 24b9c5906ca5aab96e127e402aa1757e970b4d14
-    new: 517d4d78f335822f9fafbc8231490d214a8b3357
+  - ref: refs/heads/for-linus
+    old: cf93da7bcf450cb4595055d491a0519cb39e68ed
+    new: 60efa5eb2e886852a0d5f9e1ffa7c896a1099da8
