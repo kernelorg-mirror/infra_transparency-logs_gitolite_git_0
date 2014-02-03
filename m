@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 03 Feb 2014 10:18:51 -0000
-Message-Id: <160432617629.22617.3064575220855271900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Mon, 03 Feb 2014 10:59:14 -0000
+Message-Id: <160432617640.22617.7733180800332841491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/for-3.15/sony
-    old: e560623050693d2550d0bfb3b092e6398249176e
-    new: 695baaa7e20dca5826eea52cf49ffe66a353628a
-  - ref: refs/heads/for-next
-    old: a06aad14a66950db498ec0fd657d73ee3c78cea5
-    new: 59b459e82f1e40e0d7c547fc3cc45958e6fcb590
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: c91a52713f9b6aca0d7b5c7189081d4bb0b0a54e
+    new: 03aed10ad98cfcb1c0f6fea60b3f34aa5ca6ce73
