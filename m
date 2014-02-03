@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Mon, 03 Feb 2014 09:59:24 -0000
-Message-Id: <160432617597.22617.5489897633332969803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 03 Feb 2014 10:03:04 -0000
+Message-Id: <160432617608.22617.9092796022914292498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: steve
-repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/origin
-    old: 7a262d2ed9fa42fad8c4f243f8025580b58cf2f6
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
+  - ref: refs/heads/for-3.14/upstream-fixes
+    old: 3db187e7bf76ace626664ef80afbc2e1501172c6
+    new: 9d27f43274e4889249dc42ca1a3989dd75c5edaf
