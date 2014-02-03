@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 03 Feb 2014 05:52:51 -0000
-Message-Id: <160432617347.22617.14250897333831472288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
+Date: Mon, 03 Feb 2014 06:04:49 -0000
+Message-Id: <160432617358.22617.6797221250185884854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: jesse
+repo: pub/scm/linux/kernel/git/jesse/openvswitch
 changes:
-  - ref: refs/heads/master
-    old: 52e57f710378e19cd96f53b4c022c5b35f282a29
-    new: eefaca767a33cb1e0dd68cb4a6c6b70eda9d11a9
+  - ref: refs/heads/fixes
+    old: 3707e80e39d021fe0caf150f94c93bac276dc6ef
+    new: dd3bceef108f99e21900c872d8b7ec632cfb88ac
