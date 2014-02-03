@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Mon, 03 Feb 2014 16:15:52 -0000
-Message-Id: <160432618293.22617.16647724034278655452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Mon, 03 Feb 2014 16:30:42 -0000
+Message-Id: <160432618304.22617.16701913483825456486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: bonzini
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/tags/v3.14-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
+  - ref: refs/heads/uq/master
+    old: b0af83b96e6b62dda614cea6a4201639c3bfacee
+    new: 9646758d6fce7d46604dc603372c93bf296e7834
