@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 04 Feb 2014 19:53:14 -0000
-Message-Id: <160432620385.22617.4887680592594456414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Tue, 04 Feb 2014 19:54:33 -0000
+Message-Id: <160432620392.22617.714504758543314546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 90804ed61f24712975fa12f8a1fc12cd46ef7d59
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
-  - ref: refs/heads/char-misc-next
-    old: 90804ed61f24712975fa12f8a1fc12cd46ef7d59
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
-  - ref: refs/heads/master
-    old: 90804ed61f24712975fa12f8a1fc12cd46ef7d59
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
+  - ref: refs/heads/for-usb-linus
+    old: 0ec24174a6394f682091d294a9547ea033122487
+    new: f7b2e4032d52deff480e0c303fbd9180276f8dfc
