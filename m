@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 04 Feb 2014 13:37:28 -0000
-Message-Id: <160432619707.22617.10625558467684118822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 04 Feb 2014 13:52:04 -0000
+Message-Id: <160432619718.22617.733649362439270036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: 23fdeed3e0388ae368b38c252df7062d8b365601
-    new: 1e4e965286c1e4779dc57162510c59c891fe6e9b
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: 03aed10ad98cfcb1c0f6fea60b3f34aa5ca6ce73
+    new: 7e7aa720bdb4d5acaf472c69ad4b941efd0e7282
