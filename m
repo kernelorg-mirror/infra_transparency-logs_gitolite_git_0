@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 04 Feb 2014 13:52:04 -0000
-Message-Id: <160432619718.22617.733649362439270036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 04 Feb 2014 13:52:36 -0000
+Message-Id: <160432619728.22617.8000490493833307953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/intel/haswell-audio-dsp
-    old: 03aed10ad98cfcb1c0f6fea60b3f34aa5ca6ce73
-    new: 7e7aa720bdb4d5acaf472c69ad4b941efd0e7282
+  - ref: refs/heads/master
+    old: 4a10c2ac2f368583138b774ca41fac4207911983
+    new: 38dbfb59d1175ef458d006556061adeaa8751b72
