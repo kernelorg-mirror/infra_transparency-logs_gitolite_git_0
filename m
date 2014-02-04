@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Tue, 04 Feb 2014 16:32:36 -0000
-Message-Id: <160432619886.22617.8361051000145726164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
+Date: Tue, 04 Feb 2014 16:32:47 -0000
+Message-Id: <160432619897.22617.12808632908909339694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc
 changes:
-  - ref: refs/heads/kvmtool/pci
-    old: 84beafc8d166335ac3f9621dae6acbb22b3589dc
-    new: 5314333edd1f28014909981b4b45b6551b26ba6f
+  - ref: refs/heads/master
+    old: 0e4b0743bbe5807535ba1b0389281f9a4c1b2bb7
+    new: 38dbfb59d1175ef458d006556061adeaa8751b72
