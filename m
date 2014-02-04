@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 04 Feb 2014 14:41:40 -0000
-Message-Id: <160432619778.22617.15199819278663351329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 04 Feb 2014 14:42:07 -0000
+Message-Id: <160432619786.22617.7666668212558095260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/v3.14-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
+  - ref: refs/heads/ber
+    old: 5780385bca9d6571a483f41850b5afaf3600c428
+    new: bcadaccbbe6fe5a617d46c0e6f13f3f3a50a08ef
