@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Tue, 04 Feb 2014 17:30:15 -0000
-Message-Id: <160432620033.22617.17226971973948685024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Tue, 04 Feb 2014 17:35:14 -0000
+Message-Id: <160432620040.22617.2484021191574414920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/test/snd-device
-    old: 644aedddfb41672bfa715e837d0510bd707452e7
-    new: d034ecbf0700478be9c8969c341b7960ca7133b7
+  - ref: refs/heads/maint
+    old: c714d024826470a010dc3ff08300f52a9ab1556c
+    new: 7efd2507579f27392c29a1e5e8408d9e0cbcb938
