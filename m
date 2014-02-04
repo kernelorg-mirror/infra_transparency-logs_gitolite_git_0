@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 04 Feb 2014 08:44:33 -0000
-Message-Id: <160432619427.22617.13983368990097028323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 04 Feb 2014 09:01:28 -0000
+Message-Id: <160432619433.22617.7736032188914196418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
+  - ref: refs/heads/master
+    old: d047cb716ee41ead450af5e8cc8e7190d2d04673
+    new: d58ad564852c1dea9cbff3272df533a1bb078030
