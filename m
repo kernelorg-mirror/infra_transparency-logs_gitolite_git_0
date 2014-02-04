@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 04 Feb 2014 06:43:51 -0000
-Message-Id: <160432619342.22617.3910455426932682357@gitolite.kernel.org>
+Date: Tue, 04 Feb 2014 06:44:42 -0000
+Message-Id: <160432619350.22617.3886590699098017166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,15 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/dt-fixes
-    old: 2450badfc19b67340d3570665cc02a22df03dfab
+  - ref: refs/heads/boards3
+    old: 99aa3568d6af89fe016367d7bf95c2a058487342
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fixes-for-v3.13
-    old: b6328a6b7ba57fc84c38248f6f0e387e1170f1a8
+  - ref: refs/heads/cpg
+    old: d5acf22ae024af49146ec5432cb254905e0cba69
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/soc-fixes-for-v3.14
-    old: db455c786886465c4d7fcd012fe2684b4c887776
+  - ref: refs/heads/defconfig2
+    old: d90831cba1f1909dc160b43c20a4cade81241329
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sh-soc
+    old: d5917ef318b850fc72bd10db438580f7d1c406d9
     new: 0000000000000000000000000000000000000000
