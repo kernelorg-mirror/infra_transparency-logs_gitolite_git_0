@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
-Date: Tue, 04 Feb 2014 16:34:15 -0000
-Message-Id: <160432619928.22617.14946517088065721275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
+Date: Tue, 04 Feb 2014 16:37:04 -0000
+Message-Id: <160432619938.22617.11014963294451174048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ericvh
-repo: pub/scm/linux/kernel/git/ericvh/v9fs
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc
 changes:
-  - ref: refs/heads/v9fs-devel
-    old: 2e7babfa892a55588467ef03b545002e32f31528
+  - ref: refs/heads/mmc-next
+    old: 945be38caa287b177b8c17ffaae7754cab6a658f
     new: 38dbfb59d1175ef458d006556061adeaa8751b72
