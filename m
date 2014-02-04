@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Tue, 04 Feb 2014 01:26:08 -0000
-Message-Id: <160432619199.22617.12144781385854748711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 04 Feb 2014 04:01:02 -0000
+Message-Id: <160432619209.22617.16986183971894512006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 0e8f9bc521498e29a7c76d64aa3d01998301a3b2
-    new: e7e5e34072d08e6c9ad4be8293e0fff91f3e5a00
+    old: d04261db142d24aae6410651101c8d184cf71244
+    new: e3719086ff578552d465e45cde0c0acdd65b881e
