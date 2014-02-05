@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 05 Feb 2014 07:33:47 -0000
-Message-Id: <160432621204.22617.777654021880269932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/website
+Date: Wed, 05 Feb 2014 07:34:06 -0000
+Message-Id: <160432621215.22617.7696595717322944615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+repo: pub/scm/docs/man-pages/website
 changes:
   - ref: refs/heads/master
-    old: fc1d1e69ed0cc7296a752095aaa5a0669397e242
-    new: dec985f92c7fbcb3eb712bfee382a0354ce27842
+    old: e3d026a4bb130e9511cd1da7bf523d95d501bfae
+    new: 6991d55b26c8239d9d22ee3d22e3fcda9c1724c6
