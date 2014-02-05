@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 05 Feb 2014 16:25:59 -0000
-Message-Id: <160432621647.22617.17835598948737384302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 05 Feb 2014 16:36:53 -0000
+Message-Id: <160432621653.22617.17836436093705556926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/hwmon-next
-    old: d303b1b5fbb688282bbf72a534b9dfed7af9fe4f
-    new: b09f76d08b205867b4e3f12f4f790b587a3c8ca0
+  - ref: refs/heads/topic/tps6507x
+    old: 0000000000000000000000000000000000000000
+    new: c6178e79de1c322e396faec02b3f9c229d3b76be
