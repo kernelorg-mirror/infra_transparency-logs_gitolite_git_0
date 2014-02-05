@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 05 Feb 2014 14:11:37 -0000
-Message-Id: <160432621527.22617.8603870292129322067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 05 Feb 2014 14:13:11 -0000
+Message-Id: <160432621538.22617.2067040766226567948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/fscache
-    old: 7c604e5d6e565f34d0156608be6e63fed5fad5c9
-    new: 800a230a307a64afcc637c9f88531fab7107f393
+  - ref: refs/heads/master
+    old: 16c6bf15d544836becd77ae73a50f508d7bbf598
+    new: 83c7a21fe4e183095ce6020d6925a5c36dc99142
