@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Thu, 06 Feb 2014 02:12:22 -0000
-Message-Id: <160432622157.22617.1291317519860224158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 06 Feb 2014 02:25:36 -0000
+Message-Id: <160432622165.22617.15450736234759844229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: 51417e8de8155ec07cd33335b61e377c496d0f3a
-    new: 858c4039c85f7c00c57925902985701b1e083555
-  - ref: refs/tags/v1.3.0
-    old: 0000000000000000000000000000000000000000
-    new: a86c9300a12f782c7980d5fbdaa0d274de2bacfb
+  - ref: refs/heads/extcon-next
+    old: 8584ed36007f24ef700d5128e33a5ff956e35b59
+    new: 38dbfb59d1175ef458d006556061adeaa8751b72
