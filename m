@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 06 Feb 2014 01:51:07 -0000
-Message-Id: <160432622143.22617.13807281181765249366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Thu, 06 Feb 2014 02:05:12 -0000
+Message-Id: <160432622150.22617.10372238461402627951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/tags/renesas-cpg-for-v3.15
-    old: 0000000000000000000000000000000000000000
-    new: 5324152ec1b29cf4ae9ba87c8bc78744ed44135d
+  - ref: refs/heads/master
+    old: 4cdc8619abb254f6d6766e8380c1383f8c5d532c
+    new: 5782c05ab0079f0814b57bcf8778e09398509d2b
