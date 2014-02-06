@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 06 Feb 2014 20:49:25 -0000
-Message-Id: <160432623051.22617.10133443767644312059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Thu, 06 Feb 2014 21:07:37 -0000
+Message-Id: <160432623058.22617.11425559585302222152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: a054b5d70eb5a120cb73e52f15ae103e396344dc
-    new: 96d74cc1b3237b404294a8cfd62ddaf4d1223880
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: a93ed47be8d6d8d29f7a4abfb52cfec4cbabca78
+    new: 700c444affa0ad85312d87411d66e96b2992be46
