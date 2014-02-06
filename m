@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 06 Feb 2014 03:35:57 -0000
-Message-Id: <160432622187.22617.11019611890733717749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 06 Feb 2014 05:20:06 -0000
+Message-Id: <160432622195.22617.11217173863216821045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 71ce88b59f52acaca05a8c4a1f6a5d3f74a731db
-    new: 0cc2aa51be9d2f2b001c0e070b2e5cdde89b39f4
-  - ref: refs/tags/next-20140206
-    old: 0000000000000000000000000000000000000000
-    new: e15a848cd6edf27150647507b3686599dffc03a8
+  - ref: refs/heads/hwmon-next
+    old: b09f76d08b205867b4e3f12f4f790b587a3c8ca0
+    new: c9e6f67cddae317786c3115ed4318cd1f51859bf
