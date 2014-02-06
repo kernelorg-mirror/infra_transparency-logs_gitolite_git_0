@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Thu, 06 Feb 2014 23:40:50 -0000
-Message-Id: <160432623254.22617.3858457477733251031@gitolite.kernel.org>
+Date: Thu, 06 Feb 2014 23:42:30 -0000
+Message-Id: <160432623264.22617.7405027628546931936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,18 +11,42 @@ service: git-receive-pack
 user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: 802eee95bde72fd0cd0f3a5b2098375a487d1eda
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
-  - ref: refs/tags/v3.13
-    old: 0000000000000000000000000000000000000000
-    new: 0e2c4c21a56b8f820bab218566b02ea728909f45
-  - ref: refs/tags/v3.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
-  - ref: refs/tags/v3.13-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 210fd8c5c324253b0d6c852d161017aeb65f70bd
-  - ref: refs/tags/v3.14-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
+  - ref: refs/tags/samsung-cleanup
+    old: 3ce811e4be5f9513ab9e6c1871285f9556f65b35
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-cleanup-2
+    old: 53f7ce72f13544092564b80cc282d155b2c1063d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-defconfig
+    old: bf7228a18807a35b7ccb13a8c56b41d1ec8f46d7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-defconfig-2
+    old: 5e89ebe935bf4ea72b7a31e872fdc330009da82f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-dev
+    old: 83d9ccda85cfdb4b22e4065965ac994209f72547
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-dt
+    old: d677c667d6d71a7edd7da9b1de6e404c8ed93853
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-dt-2
+    old: 47de7769656e0c9fd6bd2870c46b2590a4aa3deb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-dt-3
+    old: cab097b1da87148b89c418e6972af86387ac1fb3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-fixes
+    old: 72cfe1ba73ee30e0ed446055adc947e9264a1802
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-fixes-2
+    old: 86d62c6ceccc2d86c761967a5cad9caa0247cdf1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-irq
+    old: eb519c0eef69bc84e7d6af0a9eab7a3cb3f95ca0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-soc
+    old: dbc6491d42065824e63c89b77408818468c2966f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-soc-2
+    old: 0f3cc23b8d9ce952fcef47703c845c8272d30219
+    new: 0000000000000000000000000000000000000000
