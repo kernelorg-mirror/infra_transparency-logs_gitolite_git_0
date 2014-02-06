@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Thu, 06 Feb 2014 08:57:31 -0000
-Message-Id: <160432622321.22617.16750011345680113141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 06 Feb 2014 08:59:34 -0000
+Message-Id: <160432622328.22617.790430711355671181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-john
-    old: 510f54b399be0feca9110b5eebac71f3ba402a11
-    new: fab57a6cc227468ca9e6a4c7ff8d3b10727785ee
+  - ref: refs/heads/devel
+    old: d78cd8bc77db62afe56b580d6b1ded7bd49a4758
+    new: 24e3aff82497bcbdde4edc415fdf92f49b793739
