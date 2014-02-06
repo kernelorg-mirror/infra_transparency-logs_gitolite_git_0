@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Thu, 06 Feb 2014 11:18:14 -0000
-Message-Id: <160432622461.22617.18442893257209397832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 06 Feb 2014 12:26:49 -0000
+Message-Id: <160432622472.22617.8893384978258542531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/linux-arm-xen
-    old: 518e624ddfaef545408c19c30fff31bc64d6b346
-    new: 95bfbee422b9b1cfe8c2d2e27edf17ce1cc99e04
+  - ref: refs/heads/devel
+    old: 24e3aff82497bcbdde4edc415fdf92f49b793739
+    new: 0bd47d940e3d49e360219f580bc6824784124d50
