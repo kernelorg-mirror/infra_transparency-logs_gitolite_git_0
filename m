@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Thu, 06 Feb 2014 12:40:09 -0000
-Message-Id: <160432622504.22617.17510530260110094987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 06 Feb 2014 12:53:29 -0000
+Message-Id: <160432622515.22617.2785132692791265126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 77422646adb23296af8ebc6f0ab2571d6ee3bba2
-    new: 640d50f0e62256a93855a9110d5ac6429722005b
+  - ref: refs/heads/topic/davinci
+    old: 0000000000000000000000000000000000000000
+    new: b53b34f042fe17df21a431abc76896a72dbc5670
