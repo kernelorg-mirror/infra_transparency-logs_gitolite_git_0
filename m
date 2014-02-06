@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 06 Feb 2014 22:42:43 -0000
-Message-Id: <160432623151.22617.8426901936445954421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Thu, 06 Feb 2014 22:59:40 -0000
+Message-Id: <160432623160.22617.13384808048132761991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
   - ref: refs/heads/master
-    old: a18b47a2a802bec52ce7b24c6766e4ec46e7c4ce
-    new: 126be2c995203e82ebaeb39d3b41f742e98046e9
+    old: 96d74cc1b3237b404294a8cfd62ddaf4d1223880
+    new: 71f96a55e872abb38154a241bcc29793d831ba1e
