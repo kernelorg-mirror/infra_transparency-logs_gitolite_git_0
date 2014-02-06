@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 06 Feb 2014 15:28:41 -0000
-Message-Id: <160432622703.22617.11160193601422232248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 06 Feb 2014 15:36:02 -0000
+Message-Id: <160432622712.22617.16391245746233960736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/for-next
-    old: d2103bc603cde3e5d959b8aecf8ed5ab6a7b4093
-    new: d3cd022521ed44c3f729259a609b8224c5f89156
+  - ref: refs/heads/master
+    old: 2d3c627502f2a9b0a7de06a5a2df2365542a72c9
+    new: 38dbfb59d1175ef458d006556061adeaa8751b72
