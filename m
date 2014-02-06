@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 06 Feb 2014 19:55:23 -0000
-Message-Id: <160432622968.22617.3712891130536222143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 06 Feb 2014 19:56:14 -0000
+Message-Id: <160432622977.22617.3822152245240177856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 0b136d87542c40896ec869f92fd42a6905e9065c
-    new: a054b5d70eb5a120cb73e52f15ae103e396344dc
+  - ref: refs/heads/topic/sunxi
+    old: 3558fe900e8af6c3bfadeff24a12ffb19ac9b108
+    new: 7961656a6f11b69966500d7bd25273203fd930da
