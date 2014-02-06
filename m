@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 06 Feb 2014 06:15:25 -0000
-Message-Id: <160432622239.22617.9092662576738961773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Thu, 06 Feb 2014 07:07:07 -0000
+Message-Id: <160432622250.22617.11042732942240251246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/synaptics-rmi4
-    old: 500e772627d1d0428f9a3002a9530963f544724c
-    new: d72c5a77f3f10c61d742f88e27e8c9be5a93240e
+  - ref: refs/heads/next
+    old: 3b4d5c7fec0a0b1bbf56d3b8337770fa30f4d1ad
+    new: 2d6e532279ddf30188d5fbdaf00171cd311bc8a2
