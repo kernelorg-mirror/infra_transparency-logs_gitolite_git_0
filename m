@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/rt-devel
-Date: Fri, 07 Feb 2014 08:34:52 -0000
-Message-Id: <160432623656.22617.13898423987133168987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 07 Feb 2014 09:07:07 -0000
+Message-Id: <160432623664.22617.6285190650393597368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/rt-devel
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/v3.10
-    old: 0000000000000000000000000000000000000000
-    new: 32dce1201d7654969a6b28319620a02306ab199a
+  - ref: refs/heads/dev
+    old: 0edca1c1ad39983e00aff7a28fe6186c7e60d6f0
+    new: c86f36c6458ce7d72232d2e3d389c4ac76d8f107
