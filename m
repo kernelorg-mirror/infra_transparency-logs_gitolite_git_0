@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Fri, 07 Feb 2014 12:28:39 -0000
-Message-Id: <160432624005.22617.11770484135063696376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 07 Feb 2014 12:29:42 -0000
+Message-Id: <160432624012.22617.14160770854067607724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/v3.13-rc3
+  - ref: refs/heads/fix/rt5640
     old: 0000000000000000000000000000000000000000
-    new: 1ae260b036bb223c11cfcd46698ea46a90cd336c
+    new: b31b2b6d5de71c569413d8dc4f7b050cbe25a09e
