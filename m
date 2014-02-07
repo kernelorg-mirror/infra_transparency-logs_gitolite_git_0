@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 07 Feb 2014 17:44:42 -0000
-Message-Id: <160432624401.22617.17058081704013212469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 07 Feb 2014 17:47:27 -0000
+Message-Id: <160432624407.22617.12602913692936479740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: fac3275a43f43f98385ed6865e4654bdf562138b
-    new: 8da51857f0ac94004305f51de9f72a04679a5616
+  - ref: refs/heads/staging-next
+    old: 38dbfb59d1175ef458d006556061adeaa8751b72
+    new: 2eb90a757e9d953c9e2a8fce530422189992fb1b
