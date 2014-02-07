@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 07 Feb 2014 02:39:41 -0000
-Message-Id: <160432623429.22617.9940710007388843717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Fri, 07 Feb 2014 02:45:07 -0000
+Message-Id: <160432623436.22617.17027323574747812524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: 0cc2aa51be9d2f2b001c0e070b2e5cdde89b39f4
-    new: 72569d9aa91b091268775ab1cd1b99cc3906f204
-  - ref: refs/tags/next-20140207
+  - ref: refs/heads/userns-always-map-user-v151
     old: 0000000000000000000000000000000000000000
-    new: 54504fab4ad987e6c5cf1c22a0f917a65f91cf3e
+    new: d7eb936fa850669c4bc17780ab47f0f6fd8903c9
