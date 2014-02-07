@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Fri, 07 Feb 2014 09:41:33 -0000
-Message-Id: <160432623707.22617.10177376046305088822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 07 Feb 2014 09:46:37 -0000
+Message-Id: <160432623718.22617.8488143192740000489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/linux-3.10.29
-    old: 0000000000000000000000000000000000000000
-    new: d8b1985d12f6d38fe0324851b8727dd779d2a733
-  - ref: refs/tags/linux-3.12.10
-    old: 0000000000000000000000000000000000000000
-    new: 61ddc2c85e0934448830ab17663651ce3e698663
-  - ref: refs/tags/linux-3.13.2
-    old: 0000000000000000000000000000000000000000
-    new: 1cd83c95596036499c7949b49accddb9a2b51c9a
+  - ref: refs/heads/master
+    old: 63c361f5114d81db789f8f5671c76c228c35b021
+    new: b59ec8dd4394cf11e3253e849a04734be6d3d694
