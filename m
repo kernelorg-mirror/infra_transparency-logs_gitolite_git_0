@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 07 Feb 2014 19:55:17 -0000
-Message-Id: <160432624730.22617.15937648890590379243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
+Date: Fri, 07 Feb 2014 20:24:37 -0000
+Message-Id: <160432624738.22617.8934990233328409804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/keystone
 changes:
-  - ref: refs/heads/topic/pcm512x
-    old: 06d0ffcc5c12ad49786141fa9768da38485a8a61
-    new: 5be2fc20b101b5138c4f54a584dc11790ef16598
+  - ref: refs/heads/v3.13/memblock
+    old: 66b566377b01c9369ef453f3838b208fe3595f23
+    new: 0000000000000000000000000000000000000000
