@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 07 Feb 2014 17:51:11 -0000
-Message-Id: <160432624421.22617.5344833928195621104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 07 Feb 2014 17:53:09 -0000
+Message-Id: <160432624429.22617.12287744119386190837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/staging-next
-    old: de636b389d2eeb06cb91dbffb699e8dcf142910b
-    new: b6da17f31934372c982bda87258a297bc6ee8950
+  - ref: refs/tags/hwmon-for-linus
+    old: 93fb55f7a3c81c0177045bbb2b5c49fdfd5a587a
+    new: 786d053390ec8e8c5c80181e9de38579e5d43bc3
