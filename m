@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 07 Feb 2014 14:43:18 -0000
-Message-Id: <160432624105.22617.10956238783728534937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 07 Feb 2014 15:01:21 -0000
+Message-Id: <160432624114.22617.12210651749398012405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 30e6e809ed8d189cc8374df3c28cfbcab5a299b9
-    new: fac3275a43f43f98385ed6865e4654bdf562138b
+    old: f83233d295a69d585b1da39c526463d0e1091175
+    new: 82138763aab0b40ee7c7494215a8aef160623549
