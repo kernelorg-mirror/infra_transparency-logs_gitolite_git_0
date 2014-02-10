@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/virtio-text
-Date: Mon, 10 Feb 2014 10:30:54 -0000
-Message-Id: <160432626281.22617.5864524304318696856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 10 Feb 2014 10:54:19 -0000
+Message-Id: <160432626292.22617.15124053099214517184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/virtio-text
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: f88abaa0d0dc0d1f1a9ae21f8e822918e5aadfdf
+    new: ef8e39b51f24c8ac907e1f1995910ee3083375e0
   - ref: refs/heads/master
-    old: 4195f5714ad01398b36f2d620e8aaad410da3536
-    new: 3216ddc18c2fb474ed59bce56012c1f1347b1920
-  - ref: refs/tags/for_review
-    old: f85a3ee346b98259324715d03ebaae75be4ca157
-    new: 0b865b65e9fa455eecb3fecf1dbfc8887cc7ed68
+    old: f554bde5802158ecf58bdb6b8b3ea6f6c140ec29
+    new: f35dfbd2de0b403f04e3d51a6880037ccd37457a
