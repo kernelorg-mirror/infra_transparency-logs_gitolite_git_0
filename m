@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 10 Feb 2014 09:04:50 -0000
-Message-Id: <160432626158.22617.17297881754353996977@gitolite.kernel.org>
+Date: Mon, 10 Feb 2014 09:09:16 -0000
+Message-Id: <160432626167.22617.15563053932935656252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: mst
 repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/pci
-    old: 5438b8596c5a9b5e6b0e6afcd1bc71d67a9679ae
-    new: fa0354ae90391995994c76d4e443a4c63434dc18
+  - ref: refs/tags/for_autotest
+    old: 40abc7ddf89760fb8cd7dcbea0613908aa95a451
+    new: 5ca354a1f626af897bf4a95efb1ba36416220d13
+  - ref: refs/tags/for_upstream
+    old: 0000000000000000000000000000000000000000
+    new: 5ca354a1f626af897bf4a95efb1ba36416220d13
