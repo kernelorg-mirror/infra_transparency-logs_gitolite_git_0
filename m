@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Mon, 10 Feb 2014 11:44:09 -0000
-Message-Id: <160432626356.22617.3784041383652003135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 10 Feb 2014 12:06:18 -0000
+Message-Id: <160432626368.22617.833540144513067469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/fixes
-    old: 38dbfb59d1175ef458d006556061adeaa8751b72
-    new: b231e31894d21e6636f0406689ce9322773d0518
+  - ref: refs/heads/master
+    old: 4190ac1223f3da662facf8bdbdeccae698970345
+    new: d2e481c3227951064d7d2b12b23692a1a9f2dd93
