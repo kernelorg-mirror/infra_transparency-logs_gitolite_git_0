@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 10 Feb 2014 13:46:15 -0000
-Message-Id: <160432626565.22617.10355969543981883534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/nfc/neard
+Date: Mon, 10 Feb 2014 14:03:21 -0000
+Message-Id: <160432626572.22617.18250533544903577043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: sameo
+repo: pub/scm/network/nfc/neard
 changes:
-  - ref: refs/heads/for-next
-    old: 5b70be9251c84708a24ac069eb49435b1e8c3672
-    new: 6e9b9efcf4994f0fa31c965a2ce42df8acb42b0d
+  - ref: refs/heads/master
+    old: 97ce506e20bfee2136c04da1ec82d8d21502ef0e
+    new: aa5c73531f27b109d870fea4552cc8a5e985a3bf
