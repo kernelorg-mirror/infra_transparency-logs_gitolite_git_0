@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/virtio-text
-Date: Mon, 10 Feb 2014 09:33:45 -0000
-Message-Id: <160432626198.22617.3189479636955591711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 10 Feb 2014 09:47:42 -0000
+Message-Id: <160432626208.22617.5365053234065628595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/virtio-text
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 5254a82823c8155cbaf360a3ec457dbe30fe5084
-    new: 4195f5714ad01398b36f2d620e8aaad410da3536
-  - ref: refs/tags/for_review
-    old: 7f1588e00b3a0525db53abf64f90bc0033470ef1
-    new: f85a3ee346b98259324715d03ebaae75be4ca157
+  - ref: refs/heads/i2c/deprecated_class
+    old: 2d279b57802c190b5b946192897874e57c911ba3
+    new: 9a6e07ebd156cd0b5d2c931d37cb9e7c26b0cb20
