@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 10 Feb 2014 00:40:51 -0000
-Message-Id: <160432625964.22617.16924076701200600626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Mon, 10 Feb 2014 00:43:19 -0000
+Message-Id: <160432625971.22617.2217895887864018448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: 923b49ff69fcbffe6f8b2739de218c45544392a7
-    new: f743166da7e93b617dd93120cdb5edcc8b84c464
+  - ref: refs/heads/master
+    old: e2c4d3be2ee69d76e253d753508f8a99c9b4ea82
+    new: 32f856379d114eb99042302155bd14a264c6d7b3
