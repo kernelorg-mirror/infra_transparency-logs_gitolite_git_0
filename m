@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Mon, 10 Feb 2014 18:44:52 -0000
-Message-Id: <160432626850.22617.12809697097873237605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 10 Feb 2014 18:46:38 -0000
+Message-Id: <160432626858.22617.9383863701365197181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/review-moar-cleanups
-    old: 52622cb38541fcf2d32bd94e0126fe36c63b0960
-    new: db19bd1cbde68532ad891dd974b08d1746f7ebc7
-  - ref: refs/heads/review-migration-update
-    old: 0000000000000000000000000000000000000000
-    new: cab722bdcbdf7c9f936118a42ecac2a5116f68f5
+  - ref: refs/heads/fixes
+    old: 8b7dfa7dc701a27ac8ea4c4dfc0dbc8dce4825de
+    new: 46f5b96085b03f9e71a0134de77efc6a1f9d84c3
