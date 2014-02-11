@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 11 Feb 2014 15:50:02 -0000
-Message-Id: <160432628943.22617.15013198086372725359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Tue, 11 Feb 2014 16:05:32 -0000
+Message-Id: <160432628949.22617.12651821811563635458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/for-linus
-    old: 11c94444074f40b479a05f6657d935204e992f2e
-    new: 8423ae3d7a3cfe084865262cfaeba1359d405182
+  - ref: refs/heads/for-3.15
+    old: f7cef064aa01a1ac682c1945cc168b878cb118ff
+    new: 398f878789fceb51bf5e424b753a3756643513c4
