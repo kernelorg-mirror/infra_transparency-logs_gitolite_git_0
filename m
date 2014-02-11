@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 11 Feb 2014 18:55:43 -0000
-Message-Id: <160432629557.22617.4989029512069368508@gitolite.kernel.org>
+Date: Tue, 11 Feb 2014 18:57:55 -0000
+Message-Id: <160432629564.22617.1529581825654491470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: broonie
 repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
   - ref: refs/heads/topic/octeon
-    old: 0fd73763350fee019cd35d8d4c3c384f6ee493a1
-    new: 0a4e210e9965de3812df079fc70a702afc4445d2
+    old: 0a4e210e9965de3812df079fc70a702afc4445d2
+    new: 0fd73763350fee019cd35d8d4c3c384f6ee493a1
