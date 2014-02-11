@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Tue, 11 Feb 2014 17:19:22 -0000
-Message-Id: <160432629163.22617.3947314521401236666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 11 Feb 2014 17:19:43 -0000
+Message-Id: <160432629170.22617.3332004543641348705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 607d3f79097f19a279e2de83abc483202b1ff1a4
-    new: 3d4b81eda2211f32886e2978daf6f39885042fc4
+  - ref: refs/heads/for-next
+    old: c7052babf81d79ff6c9d6a26c6ea4dedbe83b770
+    new: b922c0dfe53c7297b5cc4d2ca6c13c06865a8c80
