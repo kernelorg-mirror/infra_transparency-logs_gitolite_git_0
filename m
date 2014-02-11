@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 11 Feb 2014 16:05:32 -0000
-Message-Id: <160432628949.22617.12651821811563635458@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Tue, 11 Feb 2014 16:14:20 -0000
+Message-Id: <160432628956.22617.4416142992741313562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: mricon
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/for-3.15
-    old: f7cef064aa01a1ac682c1945cc168b878cb118ff
-    new: 398f878789fceb51bf5e424b753a3756643513c4
+  - ref: refs/heads/master
+    old: 0d191fb1913732deec586c8ec5e65b5e773b9925
+    new: 88f0b0cf747be840f87abb555362dfc09deb0473
