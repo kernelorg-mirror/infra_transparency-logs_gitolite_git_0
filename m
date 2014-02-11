@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 11 Feb 2014 18:28:05 -0000
-Message-Id: <160432629458.22617.8715123014586692775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 11 Feb 2014 18:29:27 -0000
+Message-Id: <160432629466.22617.10911202331306486640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 0a38f7f3e5ce79c5c176957f01228004bf3c938b
-    new: 6260f507a5675ae2955cdae20292598529471876
+    old: c71a32904ec6371fe582d4c4c8fe2c4bf68aac0e
+    new: 53d82c77e20abbc47ddd52c935d074fd02ebbf6b
