@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 11 Feb 2014 20:38:16 -0000
-Message-Id: <160432629718.22617.18251862009057633661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 11 Feb 2014 20:40:18 -0000
+Message-Id: <160432629728.22617.15190399250056186940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/staging-next
-    old: aa6d5e4cde9cb530238807c487bd59c26ffcf8cb
-    new: 510fa4085277379436752d9cb20b2eb4135c34a0
+  - ref: refs/heads/topic/ak4671
+    old: 38dbfb59d1175ef458d006556061adeaa8751b72
+    new: 7ac5a47886ae4b211f08657d0d06027285eda2d0
