@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Wed, 12 Feb 2014 14:56:00 -0000
-Message-Id: <160432630451.22617.860506016254775315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 12 Feb 2014 15:10:19 -0000
+Message-Id: <160432630457.22617.6364769062386095309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 79b64268aee39aed16ecd5efce46868490a903ab
-    new: bc2c0b5561afc930686eaa1ee83e51b336173000
+  - ref: refs/heads/topic/intel
+    old: 0000000000000000000000000000000000000000
+    new: a355d67817eccdbe869020f8f5a3123f21f8106f
