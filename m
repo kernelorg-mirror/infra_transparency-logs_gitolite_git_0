@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
-Date: Wed, 12 Feb 2014 15:16:29 -0000
-Message-Id: <160432630474.22617.6635030742745296578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Wed, 12 Feb 2014 15:20:51 -0000
+Message-Id: <160432630482.22617.4825263272987402938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sumits
-repo: pub/scm/linux/kernel/git/sumits/dma-buf
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/for-next
-    old: 9d6dbe89a45be2ff8f0f8dcc73e38313f20bec1d
-    new: d08b3eb36bf0bd005def922931cd72e7d944e197
+  - ref: refs/tags/v3.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
+  - ref: refs/tags/v3.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
