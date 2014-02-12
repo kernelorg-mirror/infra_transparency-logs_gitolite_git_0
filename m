@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 12 Feb 2014 20:26:52 -0000
-Message-Id: <160432630966.22617.18224137756705613845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 12 Feb 2014 20:38:24 -0000
+Message-Id: <160432630973.22617.8062026721750140508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/intel/haswell-audio-dsp
-    old: 60368db6b569a44c93631865b7f5801c9b9fd114
-    new: cc0c16b6dc2ed5bcf57c1337de976bccd49b505e
+  - ref: refs/heads/master
+    old: 9900e4843c6c95cc951a642e337478831429be88
+    new: 06d181a8fd58031db9c114d920b40d8820380a6e
