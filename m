@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 12 Feb 2014 00:41:53 -0000
-Message-Id: <160432629978.22617.6417853554009032094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Wed, 12 Feb 2014 01:02:00 -0000
+Message-Id: <160432629985.22617.17630597138565196973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 859e3e5b31c6d61be797e7b1584badc641c9dc76
-    new: 878eff83ea9aa416f5b6abe0cb7fcb12713946eb
-  - ref: refs/heads/linux-next
-    old: 611f30d479804de6d89c16e19db5237aa346e9f4
-    new: 33d5d36632e44b686ed7f517fefb11a898d698b7
+  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/snapshot
+    old: 3425b74037ea5a8af5e5a13adc43fd997ea996ca
+    new: 5316d35abbba1054f9214b8ce90f08023483adad
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/snapshot2
+    old: 0000000000000000000000000000000000000000
+    new: 48a5434890381151bef8ae442e4e8583340f49dd
