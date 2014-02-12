@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Wed, 12 Feb 2014 12:34:37 -0000
-Message-Id: <160432630305.22617.13811146131938954059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 12 Feb 2014 12:52:05 -0000
+Message-Id: <160432630312.22617.13108046552284700329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: f7d80c10eb6101734b83f3c175d6a18168de0615
-    new: 79b64268aee39aed16ecd5efce46868490a903ab
+    old: 8e2a1c26b59b4d67615afc7d5ca3dc6403d445e5
+    new: 968be4037ca1b38b1a8bd1acc4007b1aa9fd4bb0
