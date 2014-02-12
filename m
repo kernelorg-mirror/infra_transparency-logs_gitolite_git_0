@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 12 Feb 2014 10:37:39 -0000
-Message-Id: <160432630233.22617.8223156619509753122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 12 Feb 2014 11:47:19 -0000
+Message-Id: <160432630243.22617.4981792763412160269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/intel/haswell-audio-dsp
-    old: 27e8efe9f224c3d05cf394c4a4df635d9b17de6d
-    new: 60368db6b569a44c93631865b7f5801c9b9fd114
+  - ref: refs/tags/regulator-v3.14
+    old: dbda9e7e48c8a619cac4bae58781f4fce9415861
+    new: 0000000000000000000000000000000000000000
