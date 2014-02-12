@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/experimental-scratch
-Date: Wed, 12 Feb 2014 08:30:15 -0000
-Message-Id: <160432630114.22617.8230062582461531205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Wed, 12 Feb 2014 08:39:10 -0000
+Message-Id: <160432630121.22617.10093439426989899477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ppwaskie
-repo: pub/scm/linux/kernel/git/ppwaskie/experimental-scratch
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
   - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 45f7fdc2ffb9d5af4dab593843e89da70d1259e3
+    old: c512865446e6dd5b6e91e81187e75b734ad7cfc7
+    new: 930e106d90ca902c8ede0a8cb206cee1ef3c5cc0
