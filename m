@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 12 Feb 2014 17:23:59 -0000
-Message-Id: <160432630621.22617.15635568045225430899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 12 Feb 2014 17:27:43 -0000
+Message-Id: <160432630630.22617.7984789971828992088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: a6d0df89507bdffad82b4f769c7ee483861f712e
-    new: 6898ecdf0e6881b331ec1322c2ff8a47a5f74b45
+    old: a0b2c69441f10659cb847cbcf6fa95efdd00289f
+    new: cb802bfbc7d24cb658ed801a75fe6a6644507d4c
