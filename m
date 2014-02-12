@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-rpi
-Date: Wed, 12 Feb 2014 05:10:18 -0000
-Message-Id: <160432630029.22617.4654012793160781626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 12 Feb 2014 05:25:43 -0000
+Message-Id: <160432630036.22617.2333490071136861156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/linux-rpi
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-next
-    old: 413541dd66d51f791a0b169d9b9014e4f56be13c
-    new: c06213a754f57e71a1be2d009b4276c073db8eb5
+  - ref: refs/tags/next-20131112
+    old: 99999f6623c10409bbb36bb95233b011fddabae9
+    new: 0000000000000000000000000000000000000000
