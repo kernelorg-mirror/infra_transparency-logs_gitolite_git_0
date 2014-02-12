@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Wed, 12 Feb 2014 08:56:56 -0000
-Message-Id: <160432630179.22617.16843497482254202831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 12 Feb 2014 09:19:26 -0000
+Message-Id: <160432630186.22617.16489283423148487363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 930e106d90ca902c8ede0a8cb206cee1ef3c5cc0
-    new: 63f1809aa672dc439e7750b551ff9926a79312e0
+  - ref: refs/heads/topic/r-car-sdhi
+    old: 0000000000000000000000000000000000000000
+    new: d269cbc77406c485313924be1f7139be18f340f8
