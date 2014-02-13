@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Thu, 13 Feb 2014 19:49:39 -0000
-Message-Id: <160432631908.22617.16047541933399839600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 13 Feb 2014 20:08:59 -0000
+Message-Id: <160432631916.22617.7066565187497577493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/misc-patches
-    old: d65de6bfd3b99d701a1a129796372d72e34b2675
-    new: 5895e27b0a364255eac922fd3319e62f67f70896
-  - ref: refs/heads/pci/generic
-    old: 463a1d3976cd4e7692b08cf7a6389edbe08fc313
-    new: ff2a7df6c05f8542284eedc122658c6251f7997f
+  - ref: refs/tags/master-2014-02-13
+    old: 0000000000000000000000000000000000000000
+    new: 6b6ee88774ae4d01fd72f25d323c9ff28fd0dabf
+  - ref: refs/tags/v3.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
+  - ref: refs/tags/v3.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
