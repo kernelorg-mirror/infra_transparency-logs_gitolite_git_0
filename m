@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
-Date: Thu, 13 Feb 2014 20:09:07 -0000
-Message-Id: <160432631924.22617.6524630440222890840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Thu, 13 Feb 2014 20:16:41 -0000
+Message-Id: <160432631931.22617.11664846688117324753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/for-davem
-    old: 0f96b860bc5e97d4776d0cb375c7ca1f4864f9e9
-    new: 738b52bb9845da183b6ff46a8f685b56a63379d1
-  - ref: refs/heads/master
-    old: 348f7d4adee97f222e3ad9ff97956ca3793d11c6
-    new: 6b6ee88774ae4d01fd72f25d323c9ff28fd0dabf
+  - ref: refs/heads/review-migration-update-v1
+    old: 0000000000000000000000000000000000000000
+    new: cab722bdcbdf7c9f936118a42ecac2a5116f68f5
+  - ref: refs/heads/review-migration-update-v2
+    old: 0000000000000000000000000000000000000000
+    new: 32940b0bad268b7a41120ab942536564883269f9
