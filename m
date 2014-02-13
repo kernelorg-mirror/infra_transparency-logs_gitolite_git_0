@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Thu, 13 Feb 2014 14:25:05 -0000
-Message-Id: <160432631634.22617.15564021537330626501@gitolite.kernel.org>
+Date: Thu, 13 Feb 2014 14:25:35 -0000
+Message-Id: <160432631645.22617.3038870768697979576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: lrg
 repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/intel/v3.11
+  - ref: refs/heads/intel/v3.12
     old: 0000000000000000000000000000000000000000
-    new: d67e5b4869e09c6e964f7bc5cb1e8507d92b6ecd
+    new: dc0c2d80dafd6161c7b551a5d077fa54e6a122e4
