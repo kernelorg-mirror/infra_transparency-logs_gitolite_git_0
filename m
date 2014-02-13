@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Thu, 13 Feb 2014 23:06:12 -0000
-Message-Id: <160432632247.22617.17650545042009528088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 13 Feb 2014 23:07:31 -0000
+Message-Id: <160432632254.22617.14709854712222966806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: fb1b5034e4987b158179a62732fb6dfb8f7ec88e
-    new: 9f9dad2f8413eb89daafc31302dffd1f9dd29a36
   - ref: refs/heads/master
-    old: 7e22e91102c6b9df7c4ae2168910e19d2bb14cd6
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
-  - ref: refs/heads/ummunot
-    old: f83ac7e3369edddd9138f181f30cb1999f784dca
-    new: 957927ba9bc793bbaef538a9cb6445b21c1b54b2
+    old: b3f0f5c357e60b7a366d2c8d739b47452451868b
+    new: ca52b6647ffc6bc0f4b80823006834646b3e4f04
