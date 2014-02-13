@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
-Date: Thu, 13 Feb 2014 10:55:05 -0000
-Message-Id: <160432631510.22617.6925760146850385192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 13 Feb 2014 11:23:42 -0000
+Message-Id: <160432631517.22617.12250850191007957345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nftables
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
   - ref: refs/heads/master
-    old: 77d143de75812596a58d126606f42d1214e09dde
-    new: 20e7c4e80dcd01dad5e6c8b32455228b8fe9c619
+    old: bc21aad4995aa6680df4e35e42e3aba8263f3ceb
+    new: 63f7535d6eb80a465d353c414d14560367c34fb2
