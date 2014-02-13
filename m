@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 13 Feb 2014 02:09:10 -0000
-Message-Id: <160432631226.22617.7123285878238811080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Thu, 13 Feb 2014 04:25:42 -0000
+Message-Id: <160432631237.22617.17858150915371012065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/master
-    old: febf218485663589d5b8b6955e6577dea49bde6f
-    new: 922bc05d28cc943a539b1c4163ad3f198c4d6dbe
+  - ref: refs/heads/synaptics-rmi4
+    old: d72c5a77f3f10c61d742f88e27e8c9be5a93240e
+    new: 616efb66e8c99eea496f44d6207fb4d9451a64c2
