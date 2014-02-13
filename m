@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 13 Feb 2014 06:13:06 -0000
-Message-Id: <160432631335.22617.11858546535013967891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Thu, 13 Feb 2014 07:03:21 -0000
+Message-Id: <160432631346.22617.2919160988604782497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/devel
-    old: 1aba83ac53197f3462a889d8b1b24ae8a5296b9b
-    new: a68d345cc0e4297eeadfb2a25539700d1ba54d52
+  - ref: refs/heads/master
+    old: 2a971354e74f3837d14b9c8d7f7983b0c9c330e4
+    new: 20e7c4e80dcd01dad5e6c8b32455228b8fe9c619
