@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Thu, 13 Feb 2014 21:25:30 -0000
-Message-Id: <160432632038.22617.8299895840622639096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 13 Feb 2014 21:35:24 -0000
+Message-Id: <160432632046.22617.12992163268752106921@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-3.14-fixes
-    old: 84604340d034a074036e86e85c4055a1c7ea5529
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
-  - ref: refs/heads/for-next
-    old: 84604340d034a074036e86e85c4055a1c7ea5529
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
   - ref: refs/heads/master
-    old: 494479038d97f1b9f76fc633a360a681acdf035c
-    new: b28a960c42fcd9cfc987441fa6d1c1a471f0f9ed
-  - ref: refs/heads/for-3.15
-    old: 0000000000000000000000000000000000000000
-    new: 38dbfb59d1175ef458d006556061adeaa8751b72
+    old: c7966b525fc6af6d18a509b33f938312f59b57f5
+    new: 64380a04deeed4720de76b086a3a4eab8dd41671
