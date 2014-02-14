@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 14 Feb 2014 07:34:16 -0000
-Message-Id: <160432632651.22617.13687884248444941733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Fri, 14 Feb 2014 07:57:52 -0000
+Message-Id: <160432632658.22617.2196744864090761209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/topic/snd-card-dev
-    old: 817ac8d9afe29149836200d4363d3c6999a6bb16
-    new: fb2051a86d4784eaef9821ebab9cc4765fff4ad4
+  - ref: refs/heads/next
+    old: 2d6e532279ddf30188d5fbdaf00171cd311bc8a2
+    new: 62eec04c7fa3a4eec0d0f5b3b79549ce0cb27c44
