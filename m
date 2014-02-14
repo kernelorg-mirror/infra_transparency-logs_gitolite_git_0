@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 14 Feb 2014 18:22:34 -0000
-Message-Id: <160432633305.22617.1692158197246243737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 14 Feb 2014 18:34:05 -0000
+Message-Id: <160432633316.22617.6990926998015368640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 926719d848fe34397c4dbd040f0df456af530d80
-    new: 22474f5d945931e6cae5639a7485ea4cc4730d04
+  - ref: refs/heads/pci/host-rcar
+    old: 0000000000000000000000000000000000000000
+    new: 25c0acf5eeadf3def7c91389f5c33ff2ce00fb0e
