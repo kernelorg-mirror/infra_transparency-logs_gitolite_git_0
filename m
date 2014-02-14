@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 14 Feb 2014 10:16:08 -0000
-Message-Id: <160432632761.22617.7698038951903652546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Fri, 14 Feb 2014 10:23:46 -0000
+Message-Id: <160432632770.22617.11968867741408310695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/tags/for-linus
-    old: d1838a458af5e37f8290e1818c25193b6bfa49ee
-    new: f5b4a54ea7400b3212e0e5af13c181c1c5c477e3
+  - ref: refs/heads/multiplatform
+    old: 0000000000000000000000000000000000000000
+    new: ff46c373089f87f0c5e586255261453bc2afb0d3
+  - ref: refs/heads/versatile-leds-device
+    old: 0000000000000000000000000000000000000000
+    new: 21a3de43c515b78e5725b5ecbf9ba90ef267d0a4
