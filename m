@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 14 Feb 2014 12:42:51 -0000
-Message-Id: <160432632824.22617.11724286997291357098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 14 Feb 2014 12:46:21 -0000
+Message-Id: <160432632835.22617.14324380553055803216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/tags/efi-urgent
-    old: 48e58704d568e31bf8395cbaa897088fd986ecce
-    new: 7591233acb2d9a334c05a2443c251e28d376f18c
+  - ref: refs/heads/cross-rename
+    old: 0a0791057a20bcaa077c3d2aec99dfb4dc467eca
+    new: 7b17391c0b48e123b7955e06f94701ed4d2d5d86
