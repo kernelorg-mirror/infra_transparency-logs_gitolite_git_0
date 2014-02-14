@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Fri, 14 Feb 2014 01:43:50 -0000
-Message-Id: <160432632483.22617.15342654877486383414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 14 Feb 2014 02:06:43 -0000
+Message-Id: <160432632490.22617.12174204325743811839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/v3.15-next/cleanup-samsung
-    old: e9d428ee80150d9320823f6fb826dfacf54a6ead
-    new: e6b07ee8d5d9d55a33edf2201954fc33459a43c6
+  - ref: refs/heads/dev
+    old: c86f36c6458ce7d72232d2e3d389c4ac76d8f107
+    new: 5946e196a6000c5014fd6ea84fb6252fd34955e6
