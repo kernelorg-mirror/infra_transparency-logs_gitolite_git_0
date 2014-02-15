@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Sat, 15 Feb 2014 14:24:18 -0000
-Message-Id: <160432634281.22617.15130749053164514481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Sat, 15 Feb 2014 16:59:59 -0000
+Message-Id: <160432634290.22617.15417761639150672181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/devel2
+  - ref: refs/heads/v3.15-next/dt-samsung
     old: 0000000000000000000000000000000000000000
-    new: 5cb599e8f60b077c64a3e9959da461666dc673a7
+    new: 720d2a84c67d0dc577f171764e5d8f5daf8771ad
