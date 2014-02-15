@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Sat, 15 Feb 2014 21:30:12 -0000
-Message-Id: <160432634623.22617.7853206507747397848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sat, 15 Feb 2014 22:17:36 -0000
+Message-Id: <160432634634.22617.7480265447960583977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-linus
-    old: a2aa75e18a21b21952dc6daa9bac7c9f4426f81f
-    new: 93de4ba86480a9e0d1062cb1d535fa97fb81af48
+  - ref: refs/heads/master
+    old: b4fadfd4f898cca75750c83b0ef6ed1b55e7799e
+    new: a9728f9730c915bcd3d3010565946195b9f19e1d
+  - ref: refs/heads/next
+    old: b4fadfd4f898cca75750c83b0ef6ed1b55e7799e
+    new: a9728f9730c915bcd3d3010565946195b9f19e1d
