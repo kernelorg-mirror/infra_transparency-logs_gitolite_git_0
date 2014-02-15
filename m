@@ -1,37 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sat, 15 Feb 2014 22:53:16 -0000
-Message-Id: <160432634650.22617.258910806959135934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 15 Feb 2014 22:55:31 -0000
+Message-Id: <160432634657.22617.10923585997062212668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/v3.13
-    old: 0000000000000000000000000000000000000000
-    new: 0e2c4c21a56b8f820bab218566b02ea728909f45
-  - ref: refs/tags/v3.13-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 00c58b88ff7f7f6503e2021def13498a6846a849
-  - ref: refs/tags/v3.13-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 5be6b0c63d1d45c8ad134b19053aaf79e9161218
-  - ref: refs/tags/v3.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 13ecbebf2553bb6c5f19457e78a6c8f2a1732151
-  - ref: refs/tags/v3.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
-  - ref: refs/tags/v3.13-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 210fd8c5c324253b0d6c852d161017aeb65f70bd
-  - ref: refs/tags/v3.14-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
-  - ref: refs/tags/v3.14-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
+  - ref: refs/heads/bleeding-edge
+    old: b526db5ba27583634f95c60485c97f6bdd6c1717
+    new: 6c6f38eba0b1eb1a146ad7e97adc07fba95657de
+  - ref: refs/heads/linux-next
+    old: d7d9d77b617ec6f4bd910114a6de172244490d9c
+    new: ce146a2eca3dff444492afca95d23bdd4014edc7
