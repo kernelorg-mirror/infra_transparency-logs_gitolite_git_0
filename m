@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 15 Feb 2014 12:28:34 -0000
-Message-Id: <160432634187.22617.16559853904996752929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Sat, 15 Feb 2014 13:19:46 -0000
+Message-Id: <160432634198.22617.14647746886593080210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/testing
-    old: 7da773e61831d677bfbe2bfcf10d39430f5a5bc2
-    new: 49d916ec2a62be865c727da0413b05b9e2bcbd65
+  - ref: refs/tags/trace-fixes-v3.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 390f3e6a6f910b3aea1cef47b9339b99d7f3576f
