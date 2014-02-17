@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 17 Feb 2014 13:59:37 -0000
-Message-Id: <160432636043.22617.2749976209073843239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 17 Feb 2014 14:02:06 -0000
+Message-Id: <160432636051.22617.7601649274384682124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-3.15/hid-core-ll-transport-cleanup
-    old: 4a76d370f0c0508b5d6580d15eae3d40b47d837c
-    new: 5318251744b2c8a288f91f4e53ed69f2a01d6412
-  - ref: refs/heads/for-next
-    old: 21862768b52432f48582342f5e8f15c099a84bfe
-    new: d8e2e7ac601105e11ced8a2383ea2e3027e6853e
+  - ref: refs/heads/master
+    old: 67ef06d71d503a5f0cd1fe8d4dccc31adc5d2831
+    new: 40e6f7a06355cba0305e987ca6536b212e0718cf
