@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Mon, 17 Feb 2014 17:18:11 -0000
-Message-Id: <160432636280.22617.16670207073649649457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Mon, 17 Feb 2014 17:42:06 -0000
+Message-Id: <160432636291.22617.18195891574772439393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: f711fd638be17ef7e82d58bc35ec1a8a123f1de4
-    new: 4f575f87335004a8ecd979b3bfa148b2ae757d11
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: cc0c16b6dc2ed5bcf57c1337de976bccd49b505e
+    new: e9ad21d6957a741baa500a085e49635ffba7d07d
