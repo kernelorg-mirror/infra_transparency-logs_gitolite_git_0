@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 17 Feb 2014 08:52:53 -0000
-Message-Id: <160432635717.22617.11069820115929114595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 17 Feb 2014 08:55:19 -0000
+Message-Id: <160432635724.22617.14819948224833915196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/v3.14-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
-  - ref: refs/tags/v3.14-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
+  - ref: refs/heads/master
+    old: cead47b5d78146aba2d11eb38bed98ae6d78abce
+    new: a9a54b5e41126f2edf6a313c63b4d8fff6298e8f
