@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 17 Feb 2014 06:43:35 -0000
-Message-Id: <160432635658.22617.14192762014935506683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 17 Feb 2014 08:12:52 -0000
+Message-Id: <160432635665.22617.8871731144657210926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/defconfig-for-v3.15
-    old: 917163578a3dcfa3bfc05cc3bfc2653e2994971b
-    new: 62f95adf45722e14338d80d2bcfce2e00ad86026
-  - ref: refs/tags/v3.14-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
+  - ref: refs/heads/pci
+    old: fa0354ae90391995994c76d4e443a4c63434dc18
+    new: d41c24140d4b69f5e3ec4af42b6f5a5c3b0ef05e
