@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 17 Feb 2014 21:06:54 -0000
-Message-Id: <160432636490.22617.7330931546694576068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 17 Feb 2014 21:13:51 -0000
+Message-Id: <160432636498.22617.9795093465106201998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/renesas/riic-3.14-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 729243380e4cdbc68d621f945270ed17b41c5315
+  - ref: refs/heads/devel2
+    old: 2359265d33d110fc3753585988cdb4cdd31a65e1
+    new: 0000000000000000000000000000000000000000
