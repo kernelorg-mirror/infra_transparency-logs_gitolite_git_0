@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 17 Feb 2014 06:20:15 -0000
-Message-Id: <160432635573.22617.2637610736126159830@gitolite.kernel.org>
+Date: Mon, 17 Feb 2014 06:20:21 -0000
+Message-Id: <160432635582.22617.13234678615714813102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/mmio-serial
-    old: 98dd8daa18eae9dfea91b6c2000efc77830dbd01
-    new: 2fb254db09347fe26668f01360b18e81dd8816b0
+  - ref: refs/heads/nak_devtmpfs-safe
+    old: 17b714355ee6a0e6cd5ed9b4cd9923b2a3e6824d
+    new: 8d0bbf590276cf7323de0e7d9be3ab5ba960ef1d
