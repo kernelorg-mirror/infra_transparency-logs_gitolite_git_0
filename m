@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 18 Feb 2014 10:03:32 -0000
-Message-Id: <160432637231.22617.12281981642030608045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 18 Feb 2014 10:18:33 -0000
+Message-Id: <160432637239.22617.15510117052451235864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/testing
-    old: 49d916ec2a62be865c727da0413b05b9e2bcbd65
-    new: 92825ff97411f0121166485798cdaf2deb6b5952
+  - ref: refs/heads/for-linus
+    old: 62813858fb5d1fb661433d7884668aa111115a35
+    new: 3ccfd0a8d7062a5590923578eea829ee582beba8
