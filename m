@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 18 Feb 2014 02:07:58 -0000
-Message-Id: <160432637021.22617.6526540394026779964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Tue, 18 Feb 2014 04:00:03 -0000
+Message-Id: <160432637029.22617.16662327141323862584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/for-next
-    old: 8a7dbc2dd48bc3c44202bd4fc24afd09d525cc87
-    new: c10139be0711c5fcaa8844675f46c501622e45ea
+  - ref: refs/heads/master
+    old: 5782c05ab0079f0814b57bcf8778e09398509d2b
+    new: 13cea3fb040fb0fb31fd886ac8efcf84039b7e60
