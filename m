@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 18 Feb 2014 02:04:39 -0000
-Message-Id: <160432636983.22617.14029641445724081639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 18 Feb 2014 02:05:11 -0000
+Message-Id: <160432636991.22617.2492107254234005552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/tags/ext4_for_linus_stable
+  - ref: refs/heads/topic/tps65090
     old: 0000000000000000000000000000000000000000
-    new: 5ad776e7acdcf9d84545ff1cad86c33604559788
+    new: 026cdfe6f8c1d6f507994814b4a725cfa5479a29
