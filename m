@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Tue, 18 Feb 2014 16:43:41 -0000
-Message-Id: <160432637476.22617.17978982958797619993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 18 Feb 2014 16:48:25 -0000
+Message-Id: <160432637483.22617.13765881551700493958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/next
-    old: e2ebc82f660351f4a04be1a6c263fe05b1b97c25
-    new: 52eaa3d1e97f850ccd926dc1eaf0f1825629bbe8
+  - ref: refs/heads/testing/fixes
+    old: 3635c7e2d59f7861afa6fa5e87e2a58860ff514d
+    new: 3823b71cd39c61d2d425ed750d46dad7cdf86346
