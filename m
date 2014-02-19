@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 19 Feb 2014 23:25:45 -0000
-Message-Id: <160432640176.22617.6041284034763346030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 19 Feb 2014 23:42:36 -0000
+Message-Id: <160432640183.22617.17443062801846497537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/kconfig-cleanup-for-3.15
-    old: 94db89fb7733988432a9961de5991a886c944369
-    new: 405e15ccf70b4554a8d920303aaf52fd93064bc8
+  - ref: refs/heads/topic/clps711x
+    old: 3e9ea4b4d51d6fce449427bb411debaa4d52397d
+    new: bf5c2e27036cffda6e20f445391a4d4e1ccc232e
