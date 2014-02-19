@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
-Date: Wed, 19 Feb 2014 21:18:57 -0000
-Message-Id: <160432640025.22617.14836238630596720684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 19 Feb 2014 21:34:26 -0000
+Message-Id: <160432640035.22617.3409755941117582854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/omap-pending
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/for-v3.14-rc/omap-fixes-a
-    old: 0000000000000000000000000000000000000000
-    new: c322938520531df411428f837a1544a565f347f5
+  - ref: refs/heads/master
+    old: 21f374c6cfbf98c1efceee0b528ce784d215935c
+    new: c8e6ad0829a723a74cd2fea9996a3392d2579a18
