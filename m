@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Wed, 19 Feb 2014 08:41:20 -0000
-Message-Id: <160432639238.22617.1709491512859064534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 19 Feb 2014 08:52:15 -0000
+Message-Id: <160432639248.22617.2327993256136229560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/build
-    old: e375d27cb1c81d466dee9ffb992ae0b09b1ea8d7
-    new: 53330e2e6bbd62c755fdb744ba1d5f3017ad0854
+  - ref: refs/heads/vti4
+    old: 1c14f26dd80b7dc0be0b6378d3329a1aa7aba590
+    new: d3623099d3509fa68fa28235366049dd3156c63a
