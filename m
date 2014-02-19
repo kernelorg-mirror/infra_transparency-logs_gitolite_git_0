@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 19 Feb 2014 15:29:25 -0000
-Message-Id: <160432639639.22617.14564405820563624113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 19 Feb 2014 15:45:23 -0000
+Message-Id: <160432639646.22617.12242157308235921087@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/topic/qup
+  - ref: refs/heads/perf/libdw_unwind10
     old: 0000000000000000000000000000000000000000
-    new: 64ff247a978facc437d40f0c9b754675846a98f0
+    new: 09bc015fad59c2a4bd70a231ca7779362124fdae
