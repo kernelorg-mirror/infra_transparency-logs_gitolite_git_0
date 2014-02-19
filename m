@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 19 Feb 2014 04:03:09 -0000
-Message-Id: <160432638890.22617.16812121037716823362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 19 Feb 2014 04:09:12 -0000
+Message-Id: <160432638900.22617.17867707712738064332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/topic/designware
-    old: 36d58e08351b96a04d55a4e219a5e14731544219
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 2c96e03def3b1ba47a5d0ec0c8ef7935a9bfb3a0
+    new: 64c7b77c124c71166d1dd49fc7e8d6fee7d9b01b
