@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 19 Feb 2014 14:34:16 -0000
-Message-Id: <160432639589.22617.7825699720180139530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 19 Feb 2014 14:52:20 -0000
+Message-Id: <160432639595.22617.18200189253948679508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/char-misc-next
-    old: c765a6dfad10b857e9681d7c4dec375ebe78db8a
-    new: 0a191749ce19112f8f20675232b951dccd4ae00e
+  - ref: refs/heads/master
+    old: cd2c5c5bc5c8876684423679a4e6f2364d95c423
+    new: 844286e94ced318a1d07eb26360704aed63f1ff4
