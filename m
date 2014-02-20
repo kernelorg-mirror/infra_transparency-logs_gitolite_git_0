@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 20 Feb 2014 14:33:26 -0000
-Message-Id: <160432641120.22617.8289883525574172982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 20 Feb 2014 14:49:19 -0000
+Message-Id: <160432641130.22617.11132139246574455521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 5834e96ad4b0c47c30420072549298f24292c007
-    new: 93d07e94429bc367afc061a32d4dc71ee5a94c39
+  - ref: refs/tags/sound-3.14-rc4
+    old: 0000000000000000000000000000000000000000
+    new: eb3ecca8c39d2c132f0daa7d0742b48704dc8048
