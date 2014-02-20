@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Thu, 20 Feb 2014 19:14:36 -0000
-Message-Id: <160432641596.22617.13686837122013901042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 20 Feb 2014 19:14:37 -0000
+Message-Id: <160432641603.22617.11549523246043187271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/for-next
-    old: b28a960c42fcd9cfc987441fa6d1c1a471f0f9ed
-    new: 9af6de4a22c5a1417bcfd3abc95d8e468a5878b2
+  - ref: refs/heads/misc
+    old: 3ce438df106826edde7ad724f3819716a3f0cf56
+    new: 960dfc4eb23a28495276b02604d7458e0e1a1ed8
