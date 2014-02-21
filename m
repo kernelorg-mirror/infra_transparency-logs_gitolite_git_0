@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 21 Feb 2014 20:38:29 -0000
-Message-Id: <160432642997.22617.8254483140060236197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 21 Feb 2014 20:45:54 -0000
+Message-Id: <160432643004.22617.8304550886219716474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/staging-next
-    old: 6777877c4f1bc650a9d04cae8cbcf0be13cbd7b7
-    new: c36d44ace681cdbed05d06df736e772a80e20992
+  - ref: refs/heads/master
+    old: 04e921846f14ff775e498cbb6aac11098ca06bd5
+    new: a0346a09cec0f0810bda5a02356fb20477f86b49
