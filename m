@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 21 Feb 2014 14:29:51 -0000
-Message-Id: <160432642741.22617.16102459699526591079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Fri, 21 Feb 2014 15:02:10 -0000
+Message-Id: <160432642750.22617.2223762553009018514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
+  - ref: refs/heads/maint
+    old: f3fa5689d7ebfb4a5d6fdb7bbfd43306af89a97c
+    new: 585bca68f89aa2a99e39f9234a10f825eb243589
   - ref: refs/heads/master
-    old: a9f523e0c3627ea2ea3c894c2d34b756ee533637
-    new: 8648ed970e283f7aa1efc081de72a8cbac7e1ae1
+    old: d5fc19fc96a03bed964c7bd995202dfc88f6c4de
+    new: dc084ab7b1952c40ef223c8f9b54457716582cd6
+  - ref: refs/heads/next
+    old: d5fc19fc96a03bed964c7bd995202dfc88f6c4de
+    new: dc084ab7b1952c40ef223c8f9b54457716582cd6
