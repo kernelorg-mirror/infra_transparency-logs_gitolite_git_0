@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
-Date: Fri, 21 Feb 2014 15:42:45 -0000
-Message-Id: <160432642816.22617.12474225051983253436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Fri, 21 Feb 2014 15:53:42 -0000
+Message-Id: <160432642826.22617.4807965484454263823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: galak
-repo: pub/scm/linux/kernel/git/galak/linux-qcom
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/qcom/all
-    old: 0000000000000000000000000000000000000000
-    new: cccd291d093c90bc718f9ae1f2bbc547c63a6572
+  - ref: refs/heads/master
+    old: f20a78e894b89cb3971264dddc049111357e2030
+    new: 779eb0dfa438ff5040a5652a7155c46083b32e43
