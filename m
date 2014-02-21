@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Fri, 21 Feb 2014 13:47:56 -0000
-Message-Id: <160432642699.22617.14160521863414550359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Fri, 21 Feb 2014 13:50:09 -0000
+Message-Id: <160432642706.22617.2075743910890430557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/development
-    old: bce5f6670f65bd0ae31326471e7c3df0478d3e66
-    new: 72f93528617e0491c091f62355ab7853d5109328
+  - ref: refs/heads/might-rebase/mlx4-use-gfp_nofs-in-tx
+    old: fa082745ad0b1d8de66812953a7d08db8f99487f
+    new: dd02358c8a06ccf9c92ef249ef8ca202fa11cbdb
