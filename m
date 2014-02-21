@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Fri, 21 Feb 2014 15:13:28 -0000
-Message-Id: <160432642762.22617.13154917602230157775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Fri, 21 Feb 2014 15:31:22 -0000
+Message-Id: <160432642773.22617.3526254478498517469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/fault_around/v3
-    old: d92f4db728133225ca4bcdfc950b5366eb3b599a
-    new: e80ea7233f16b48f15251bda9fd0bc52415dea05
+  - ref: refs/tags/qcom-drivers-for-3.15
+    old: 0000000000000000000000000000000000000000
+    new: b85cb2717458c59c7de65d6f38b7a00c43db1aac
