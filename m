@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 21 Feb 2014 04:35:43 -0000
-Message-Id: <160432642390.22617.1842605352128182898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 21 Feb 2014 05:23:18 -0000
+Message-Id: <160432642396.22617.15270979317789186812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/renesas-boards3-for-v3.15
-    old: 0000000000000000000000000000000000000000
-    new: c2b3775e948b48aa6d89fe6ac4ebabbf0bb69c18
+  - ref: refs/heads/topic/intel
+    old: afd954900af84bf66a0dd72b2648a2c15fb68f25
+    new: 6edbf73e03fd13be7583375daa2c8955eeb2ee7d
