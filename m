@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Sat, 22 Feb 2014 18:34:22 -0000
-Message-Id: <160432643522.22617.8455577349717961284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
+Date: Sat, 22 Feb 2014 18:34:34 -0000
+Message-Id: <160432643529.22617.1159852909211062904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc
 changes:
-  - ref: refs/heads/master
-    old: 343e46092a2b9c2ee24b88e66155226798bbec3f
-    new: f8c22c692bdee57a20b092e647464ff6176df3ed
+  - ref: refs/heads/mmc-next
+    old: b13d1f0f9ad64bc498ced07344495ba27321419e
+    new: c42deffd5b53c9e583d83c7964854ede2f12410d
