@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 22 Feb 2014 19:17:19 -0000
-Message-Id: <160432643559.22617.2788304557685871524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Sat, 22 Feb 2014 20:36:40 -0000
+Message-Id: <160432643567.22617.836466566324847712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/sched-urgent-for-linus
-    old: a57beec5d427086cdc8d75fd51164577193fa7f4
-    new: 995b9ea440862def83e8fcb1b498e68f93d4af59
+  - ref: refs/heads/for-3.15
+    old: b2a52b6a0a03000d07edb359b4059d4d871a7602
+    new: e708e46edac8ab2f31e7ee991aa3c5b87638e658
+  - ref: refs/heads/for-next
+    old: da82fd6e4226bdaabc4dc9df8e283bd4c83aca76
+    new: ab1293aec2833e369b9baa9e9d7a0982f6eded11
