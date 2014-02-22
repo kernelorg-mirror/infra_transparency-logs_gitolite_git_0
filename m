@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Sat, 22 Feb 2014 04:38:42 -0000
-Message-Id: <160432643278.22617.12511079267866136804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 22 Feb 2014 04:38:56 -0000
+Message-Id: <160432643286.22617.6071794109619712995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/master
-    old: 967f038e491bc0aa469c4187aab7715ee9069ae1
-    new: 10527106abec1e72a3b1f06fe58f0162603ed9df
+  - ref: refs/tags/v3.14-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
