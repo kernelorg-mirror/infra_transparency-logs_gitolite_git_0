@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Mon, 24 Feb 2014 00:56:20 -0000
-Message-Id: <160432644309.22617.12066972672002034569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Mon, 24 Feb 2014 00:57:24 -0000
+Message-Id: <160432644316.22617.14623593967339617009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/tags/backports-20140221
-    old: 0000000000000000000000000000000000000000
-    new: 44a59f6b06a177c00e0e08fff866dccc0b04febd
+  - ref: refs/heads/master
+    old: d6a65fdc8903e632aa7bf86ee0f61a73969371f6
+    new: fc272ec7a2dfe002b823c78f8ef0eb88042e2762
