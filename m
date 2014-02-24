@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Mon, 24 Feb 2014 23:34:37 -0000
-Message-Id: <160432645518.22617.3269868756294090153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Mon, 24 Feb 2014 23:39:19 -0000
+Message-Id: <160432645525.22617.10142501089527561624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: c15df2285d1e6b7cee8bd9fd23007ab23db16d82
-    new: 192d979c61719dd1a44eb845033e949dcabba3e7
+  - ref: refs/heads/vfs-detach-mounts2
+    old: 0000000000000000000000000000000000000000
+    new: 53014fca86fe95cac78506d30f48fa63b58a3ae9
