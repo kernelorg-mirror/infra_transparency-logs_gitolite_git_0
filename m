@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 24 Feb 2014 16:05:49 -0000
-Message-Id: <160432644950.22617.14243232262546246165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 24 Feb 2014 16:06:32 -0000
+Message-Id: <160432644960.22617.2146114971675323999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/intel/haswell-audio-dsp
-    old: be6f6266068518ec95fc2de8b98a3eb12e2a3ad1
-    new: 4242ee90b8e72e75496f09eec3361512fccecdc2
+  - ref: refs/heads/master
+    old: cfbf8d4857c26a8a307fb7cd258074c9dcd8c691
+    new: 7472e009a3f1e8b80c65aefd51716afc2e3bab8a
