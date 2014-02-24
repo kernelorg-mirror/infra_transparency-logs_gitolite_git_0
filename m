@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
-Date: Mon, 24 Feb 2014 14:58:55 -0000
-Message-Id: <160432644898.22617.16565743074489233411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Mon, 24 Feb 2014 15:20:18 -0000
+Message-Id: <160432644905.22617.11549151632171035123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/remoteproc
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/for-next
-    old: b9777859ec015a78dae1476e317d04f851bfdd0d
-    new: bd88acba5f9809af48f66267bb16024b9e33cf2b
+  - ref: refs/heads/tests-devel
+    old: 9209a0c8fd63afc59f644e078b40cec531409c30
+    new: 033af73990a2fef51037b91a4a943638b36c3292
