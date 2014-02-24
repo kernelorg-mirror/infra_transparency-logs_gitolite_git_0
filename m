@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Mon, 24 Feb 2014 00:18:30 -0000
-Message-Id: <160432644288.22617.5848352034671193802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Mon, 24 Feb 2014 00:56:01 -0000
+Message-Id: <160432644300.22617.9028123050527182089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/for-next
-    old: 403ead113c0c85e3c0569be3d36b7beb833f7823
-    new: a45669a9419f369ae80d77d60a79f56875026111
-  - ref: refs/heads/v3.15-next/dt-samsung
-    old: fb023e8885041e10270d1e213ae547e469c8012a
-    new: d726ca2d3316743841063a98fb113ff22a236e63
+  - ref: refs/heads/master
+    old: eea6b955fe16a63890b1bb3a5d5d02fb11ff7c05
+    new: 8e946501aef6e3dd5bac12eb45d24df8248672b0
