@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 24 Feb 2014 04:15:48 -0000
-Message-Id: <160432644386.22617.15218781046042309870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 24 Feb 2014 04:24:16 -0000
+Message-Id: <160432644392.22617.10589216746759350874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/maint
-    old: 585bca68f89aa2a99e39f9234a10f825eb243589
-    new: 118d3f0b58e9523486a88ebc214626f20256916d
-  - ref: refs/heads/master
-    old: dc084ab7b1952c40ef223c8f9b54457716582cd6
-    new: 3ba59bf649772967bcde59c6e1513937c2a0c835
-  - ref: refs/heads/next
-    old: dc084ab7b1952c40ef223c8f9b54457716582cd6
-    new: 5beff1c0cfaf59a80bbd86a4b1436b39133b2abf
+  - ref: refs/heads/clock-for-v3.15
+    old: df55f6685a04a259cf59cd3fde02212b294461cc
+    new: 9ced1d47719b5f32e4231338dd362c136518ed08
+  - ref: refs/heads/devel
+    old: 2b2aa990b515f9cf00b7139cfb7880bc1d211b93
+    new: 91b0cde5bdb30ca60a3a751955ba29c6fac814a4
+  - ref: refs/heads/dt-for-v3.15
+    old: 367aaaea1d6c6496695ffd06b49590b8cfcb8aa5
+    new: bbbc850b7b8c4bc8349c083b52babfe3c064532c
+  - ref: refs/tags/renesas-devel-v3.14-rc3-20140224v2
+    old: 0000000000000000000000000000000000000000
+    new: 846a22be439354c81da9d495f1433ac7afa5e024
