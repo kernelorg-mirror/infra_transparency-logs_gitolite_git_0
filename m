@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Mon, 24 Feb 2014 21:06:10 -0000
-Message-Id: <160432645289.22617.7165260366217237258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 24 Feb 2014 21:13:24 -0000
+Message-Id: <160432645297.22617.2587396460456472883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: 951c3fe7aa9f2293b9d108af3dd03603867d5426
-    new: a1aae2b4ff120f21a8a8d4529b26cb90e4058d6a
+  - ref: refs/heads/fixes-togreg
+    old: e194fd8a5d8e0a7eeed239a8534460724b62fe2d
+    new: 34a31914805d83e73a721afc04cdd9f718ea04b9
