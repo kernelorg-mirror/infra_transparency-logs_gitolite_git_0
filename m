@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Mon, 24 Feb 2014 04:36:13 -0000
-Message-Id: <160432644423.22617.18198101604098507629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Mon, 24 Feb 2014 05:16:16 -0000
+Message-Id: <160432644431.22617.579242749286584311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/syslinux-5.xx
+  - ref: refs/tags/davinci-for-v3.15/nand
     old: 0000000000000000000000000000000000000000
-    new: 3d70641c998fa051df83b55e51f55ba4ae16ddd6
+    new: 507777ab42ac76525a3a64e6dd7ac01242460387
