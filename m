@@ -1,31 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 23 Feb 2014 23:58:29 -0000
-Message-Id: <160432644265.22617.18125068314588312857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 24 Feb 2014 00:11:41 -0000
+Message-Id: <160432644276.22617.16357985128484601444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/rcu/dev
-    old: fa954bf822fbbe848d148e138e4f681c52c88df3
-    new: f81290ef8fa995f935d0c82baa0797fa5e931ad3
-  - ref: refs/heads/rcu/doc
-    old: 80922203c8ae81842390e0af11ffd20efff59458
-    new: 528c2771288df7f98f9224a56b93bdb2db27ec70
-  - ref: refs/heads/rcu/next
-    old: c6dc3672212ba6c0292048bd2d0da88ade3c7cb9
-    new: e9d86a3c1385d2c4bb1b9493643b1a6d7cdc64a8
-  - ref: refs/heads/dev.2014.02.23b
+  - ref: refs/heads/devel
+    old: fd358bcc7ebe9da12bca8a8f879cdff86052f9ce
+    new: 2b2aa990b515f9cf00b7139cfb7880bc1d211b93
+  - ref: refs/heads/next
+    old: 2691b9531be287c7ebfa9c48986d2bbaf94e83f4
+    new: 5ffd11e972c4ca87508884be8a452907ef80b217
+  - ref: refs/heads/soc-for-v3.15
+    old: db47204b32dd0d72454b4f841d0f7e33c44ee2b8
+    new: e7509f6eca10cff3933f8a71f4ca9d8be8447ec3
+  - ref: refs/tags/renesas-devel-v3.14-rc3-20140224
     old: 0000000000000000000000000000000000000000
-    new: f81290ef8fa995f935d0c82baa0797fa5e931ad3
-  - ref: refs/heads/doc.2014.02.23b
+    new: 27803fd7445faba8cc4d996a8a2de5a491f0538e
+  - ref: refs/tags/renesas-next-v3.14-rc1-20140224
     old: 0000000000000000000000000000000000000000
-    new: 528c2771288df7f98f9224a56b93bdb2db27ec70
-  - ref: refs/heads/next.2014.02.23b
+    new: 8ae5a34ce64a765d552f227cc910fd1f2446e397
+  - ref: refs/heads/clock-for-v3.15
     old: 0000000000000000000000000000000000000000
-    new: e9d86a3c1385d2c4bb1b9493643b1a6d7cdc64a8
+    new: df55f6685a04a259cf59cd3fde02212b294461cc
