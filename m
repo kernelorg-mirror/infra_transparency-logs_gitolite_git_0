@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Tue, 25 Feb 2014 02:44:38 -0000
-Message-Id: <160432645971.22617.14676152250818794567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-rpi
+Date: Tue, 25 Feb 2014 02:53:02 -0000
+Message-Id: <160432645981.22617.2757023167111497034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: swarren
+repo: pub/scm/linux/kernel/git/swarren/linux-rpi
 changes:
-  - ref: refs/heads/autofs-5.0
-    old: b68f755b653925db8191b3c16ae69c70432e4d68
-    new: a0230be86a5b2db48602b322dfb5ded642f789d3
+  - ref: refs/heads/for-3.15/soc
+    old: 0000000000000000000000000000000000000000
+    new: d30fe6272183f3cc8b9f3f111cd36271332e4cec
