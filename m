@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 25 Feb 2014 15:26:31 -0000
-Message-Id: <160432646709.22617.1859006409829530922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Tue, 25 Feb 2014 15:31:15 -0000
+Message-Id: <160432646717.22617.2872541524320096561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/kvms390-irqfd
-    old: 0000000000000000000000000000000000000000
-    new: ff4eaca9019087ec1843d1dd05f9c558210391e9
+  - ref: refs/heads/qcom/all
+    old: cccd291d093c90bc718f9ae1f2bbc547c63a6572
+    new: 4a40800b4462ddf5cb009e9119c8980b3794b9e3
