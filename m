@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 25 Feb 2014 20:52:13 -0000
-Message-Id: <160432647269.22617.4497191346387283455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 25 Feb 2014 20:53:59 -0000
+Message-Id: <160432647279.22617.14511458414841720132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/rcu/next
-    old: e9d86a3c1385d2c4bb1b9493643b1a6d7cdc64a8
-    new: cfa0405d34280c84b500338b30c96c197f45da49
-  - ref: refs/heads/next.2014.02.25a
-    old: 0000000000000000000000000000000000000000
-    new: cfa0405d34280c84b500338b30c96c197f45da49
+  - ref: refs/heads/dwc3-hibernation
+    old: 367d3979e3c951dbc34ff41c44edf93db8e5b413
+    new: 81ad72675fc413b7233ad8bc3f25ecc752f255d1
