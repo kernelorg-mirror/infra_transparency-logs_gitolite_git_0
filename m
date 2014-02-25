@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 25 Feb 2014 20:44:32 -0000
-Message-Id: <160432647238.22617.3181222244628711892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 25 Feb 2014 20:45:45 -0000
+Message-Id: <160432647245.22617.5154271894556197565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/intel/haswell-audio-dsp
-    old: e1b9ae1fd645dbb22e6f9a0f9c9eb5b3ae2b7a83
-    new: 8ee42acac0dcd2bee799c60e657caa51fd17709b
+  - ref: refs/heads/togreg
+    old: b91accafbb1031b80d22ad83576877ff2f8b4774
+    new: b2addb4a112eb2fbf242558e01115b4ac2f6f13b
