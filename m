@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 25 Feb 2014 19:56:48 -0000
-Message-Id: <160432647150.22617.12076657641584926569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Tue, 25 Feb 2014 20:19:49 -0000
+Message-Id: <160432647157.22617.11155333942434262667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/tags/v3.14-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 94de4401e66c81c0a55db01011f770a73eaa79c6
+  - ref: refs/heads/for-3.15/soc
+    old: a7cbe92cef278964a2bdb963c1da302a180bdf2a
+    new: 357281ed092ac5713137fa42b447cdd68a4aa56e
