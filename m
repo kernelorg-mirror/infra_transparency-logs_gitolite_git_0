@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-rpi
-Date: Tue, 25 Feb 2014 02:53:06 -0000
-Message-Id: <160432645999.22617.13155115450559393265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/usb
+Date: Tue, 25 Feb 2014 03:20:32 -0000
+Message-Id: <160432646009.22617.6213674055877768484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/linux-rpi
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 724619af236c4107a19e40f6f3b2a75b5a824fcd
-    new: 8ac06bb693ca978e5e50c2b4e0973d90e04254ca
+  - ref: refs/heads/usb3-port-power-v5
+    old: 8bc43ac4e3c15f213b01476f4dde45080948de1c
+    new: 5d44eb14e50adb6595f7ebeb7d586a3a59b1dd43
