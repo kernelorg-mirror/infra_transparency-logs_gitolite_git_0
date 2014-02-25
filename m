@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
-Date: Tue, 25 Feb 2014 15:24:41 -0000
-Message-Id: <160432646693.22617.16022675522683474788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Tue, 25 Feb 2014 15:25:08 -0000
+Message-Id: <160432646701.22617.4809632728697502602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: galak
-repo: pub/scm/linux/kernel/git/galak/linux-qcom
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/qcom/drivers
-    old: 2257ffbca73c72f3de1ba20c500f4c9fd333014b
-    new: add798a40aec3a768165055477ba8bfee21e06fc
-  - ref: refs/tags/qcom-drivers-for-3.15
-    old: b85cb2717458c59c7de65d6f38b7a00c43db1aac
-    new: add798a40aec3a768165055477ba8bfee21e06fc
+  - ref: refs/heads/master
+    old: 47ba9734403770a4c5e685b01f0a72b835dd4fff
+    new: b1ab1e44b4fa3df97a25cc9bcc3c99244ad6945b
