@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 25 Feb 2014 12:29:35 -0000
-Message-Id: <160432646598.22617.16694088662348492609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/efilinux/efilinux
+Date: Tue, 25 Feb 2014 13:01:32 -0000
+Message-Id: <160432646607.22617.9163339012662712390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mfleming
+repo: pub/scm/boot/efilinux/efilinux
 changes:
-  - ref: refs/heads/topic/samsung
-    old: 0b166d8ef686ea990f830e23f7de0590c01ed860
-    new: c3c125e294fd4276add6f80d2b333ca7c55e935d
+  - ref: refs/heads/master
+    old: ba392ad83d37890d4ec6f0f703076e2b31d350c2
+    new: a995826f9e43f1134baea61610eafd8c173bb776
+  - ref: refs/tags/efilinux-1.1
+    old: 0000000000000000000000000000000000000000
+    new: fb94495c47f816eb98b05581a6763fae22ef331c
