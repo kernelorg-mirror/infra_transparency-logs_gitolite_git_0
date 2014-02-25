@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
-Date: Tue, 25 Feb 2014 15:49:48 -0000
-Message-Id: <160432646742.22617.5520647280876896185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 25 Feb 2014 15:55:17 -0000
+Message-Id: <160432646750.22617.2159314553875671794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: galak
-repo: pub/scm/linux/kernel/git/galak/linux-qcom
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/qcom/dt
-    old: 5a229c2a59e5d42a7d670f4639aaedb272146ef1
-    new: 34edb7dde76769e4a08b9f02accb0a2ab621b68f
+  - ref: refs/heads/driver-core-linus
+    old: 6d0abeca3242a88cab8232e4acd7e2bf088f3bc2
+    new: fed95bab8d29b928fcf6225be72d37ded452e8a2
