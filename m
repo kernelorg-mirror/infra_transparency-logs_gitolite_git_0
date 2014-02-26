@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-tizen
-Date: Wed, 26 Feb 2014 12:31:46 -0000
-Message-Id: <160432648028.22617.9210136324938617028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Wed, 26 Feb 2014 12:54:13 -0000
+Message-Id: <160432648035.22617.2513616369432041937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-tizen
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/ima
-    old: e79313b71ac0ac305a0ffb072af353f806369c38
-    new: f207e94b6ec2cfc6c60d03408fc7b9c79244d339
+  - ref: refs/heads/master
+    old: ee5c23176fcc820f7a56d3e86001532af0d59b1e
+    new: 3a9016f97fdc8bfbb26ff36ba8f3dc9162eb691b
