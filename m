@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Wed, 26 Feb 2014 15:07:38 -0000
-Message-Id: <160432648250.22617.17025451596815778720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Wed, 26 Feb 2014 15:08:17 -0000
+Message-Id: <160432648259.22617.7907171539219019424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/for_3.15/dts_2
-    old: 0000000000000000000000000000000000000000
-    new: 209636b6784a1b6bd3968aebf03612467c33361c
+  - ref: refs/heads/devel
+    old: 88b1dce9f155499cea874f50ecfdc3a719a531ab
+    new: b47356f795acea491614140eacd557c879d738a9
