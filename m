@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 26 Feb 2014 14:59:53 -0000
-Message-Id: <160432648219.22617.8865897569425856665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 26 Feb 2014 15:04:49 -0000
+Message-Id: <160432648229.22617.10141671857389946534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/topic/cvt-dev-prints
-    old: e30276c74c405272bc6c5aa9481a126bb358ccb9
-    new: ded7e1743ea4676dcb90f8f794ae8f3369c75efa
+  - ref: refs/tags/pwm/for-3.14-rc5
+    old: 306b4bf153226a9683c96ea7c9a26b1e4a0615de
+    new: 0000000000000000000000000000000000000000
