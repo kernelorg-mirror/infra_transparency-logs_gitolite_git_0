@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 26 Feb 2014 12:55:26 -0000
-Message-Id: <160432648083.22617.4857990000216893177@gitolite.kernel.org>
+Date: Wed, 26 Feb 2014 12:55:39 -0000
+Message-Id: <160432648093.22617.6624808920497870795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: 4675348e78fab420e70f9144b320d9c063c7cee8
-    new: 6dba6ecba7d937e9b04b46f6cdff25e574f64857
-  - ref: refs/heads/multiplatform
-    old: ff46c373089f87f0c5e586255261453bc2afb0d3
-    new: efceabc26c9db974cadb6de91593b21b767c0a98
-  - ref: refs/heads/versatile-leds-device
-    old: 21a3de43c515b78e5725b5ecbf9ba90ef267d0a4
-    new: 4d8201f76ab3c7eed60328f69cb519c5c783f744
+  - ref: refs/tags/integrator-for-v3.15-2
+    old: 0000000000000000000000000000000000000000
+    new: b063feca8c1a034f48c508b8e246d51555bcf755
+  - ref: refs/tags/v3.14-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
+  - ref: refs/tags/v3.14-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 94de4401e66c81c0a55db01011f770a73eaa79c6
