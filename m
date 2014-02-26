@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Wed, 26 Feb 2014 04:54:24 -0000
-Message-Id: <160432647821.22617.12097470686165897818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 26 Feb 2014 07:37:00 -0000
+Message-Id: <160432647828.22617.478016286872373307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/mm/madv_free
-    old: 0000000000000000000000000000000000000000
-    new: 1048e3a8bb05bdb475deb900f3b8fedb8bf6ae61
+  - ref: refs/tags/renesas-soc2-for-v3.15
+    old: b4b38d98c910e31e5f4ce589e1bad75a0c501c1f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/renesas-soc3-for-v3.15
+    old: 4d0e8a2b4ca24eb8c459ef47b6ac9d1a997bb90a
+    new: 0000000000000000000000000000000000000000
