@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-ktest
-Date: Wed, 26 Feb 2014 20:34:38 -0000
-Message-Id: <160432648621.22617.66747377686062574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 26 Feb 2014 20:46:51 -0000
+Message-Id: <160432648628.22617.9051554113444775579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-ktest
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: 961d9caceea2d5350a15c17b7d3ffc24c08c9b09
-    new: 62183dcac539a14ed0a820b8392db353d72a7d7e
+  - ref: refs/heads/master
+    old: 8e165e20348b53583f6c6cb45865b89209f4aa13
+    new: a960ff81f0cd6390940faa75a078ac76acec7940
