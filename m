@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Wed, 26 Feb 2014 08:31:09 -0000
-Message-Id: <160432647865.22617.13429630196224113252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 26 Feb 2014 08:40:52 -0000
+Message-Id: <160432647872.22617.17907435402193671600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/next-20131126
-    old: 4059719b1ecc8b1edf3a97ee5a893221182e0ba0
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/usb-next
+    old: 823d12c95c666fa7ab7dad208d735f6bc6afabdc
+    new: f080a51bef2caa9b0f647dc430bc608d5723ac29
