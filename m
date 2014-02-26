@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Wed, 26 Feb 2014 17:40:52 -0000
-Message-Id: <160432648547.22617.16944521886418981019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 26 Feb 2014 17:50:03 -0000
+Message-Id: <160432648554.22617.16368601250478623541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/dm-integrity
-    old: 6fb61adc51796f1379c3b1432340c67d82c794e2
-    new: 4923da5375286f09e7d36a96c1784b5b7c03aec2
-  - ref: refs/heads/ima-dir-experimental
-    old: 9b84be5cf8774e1be65ae0e41b2021e83ce0d012
-    new: 1a069ded84e7b0c95e5c1ca85d90d02be9f68fe2
-  - ref: refs/heads/ima-experimental
-    old: 970c41d0ba81fe966cdf9662405bd5d8509dfde5
-    new: 639504dda233e954e0ee5b8b3d1c32156849454b
-  - ref: refs/heads/ima-special-experimental
-    old: 60e1554d3e3ad8aa1dd80542d424516b239ece7f
-    new: 6c23964ed16b8c0a02367c7f8e8757a137f559a2
+  - ref: refs/heads/for-3.15/drivers
+    old: a9df862564941f3613b26b4204af1d33aae33c24
+    new: cb3f6e218cd30ae998cc01c3822a33b076c73444
+  - ref: refs/heads/for-next
+    old: e28a3e241fb64079503e42c0195c703dfb0a4d08
+    new: a9f4f164c0362f98c53c003a96b610366eaceeb5
