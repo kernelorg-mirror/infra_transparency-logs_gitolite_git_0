@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 26 Feb 2014 12:55:39 -0000
-Message-Id: <160432648093.22617.6624808920497870795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Wed, 26 Feb 2014 13:49:55 -0000
+Message-Id: <160432648103.22617.8536921794875709779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/tags/integrator-for-v3.15-2
-    old: 0000000000000000000000000000000000000000
-    new: b063feca8c1a034f48c508b8e246d51555bcf755
-  - ref: refs/tags/v3.14-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
-  - ref: refs/tags/v3.14-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 94de4401e66c81c0a55db01011f770a73eaa79c6
+  - ref: refs/heads/for-3.15
+    old: 0d8d213703ff34696e0bdbe11b9d1e93edb53efe
+    new: d2ec147a76d0e051db19d378cac3ee7721877717
+  - ref: refs/heads/for-next
+    old: 127760ec0cbb97fc7a6fb8b89322973c7126a5d9
+    new: 2932b40efa4dede4866e1b6b2641843518d619a3
