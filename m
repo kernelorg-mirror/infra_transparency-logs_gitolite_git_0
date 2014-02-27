@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Thu, 27 Feb 2014 10:06:29 -0000
-Message-Id: <160432649211.22617.973766068340120446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+Date: Thu, 27 Feb 2014 10:32:38 -0000
+Message-Id: <160432649221.22617.1781094838795999118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
 changes:
-  - ref: refs/tags/metag-fixes-v3.14
-    old: 0000000000000000000000000000000000000000
-    new: 56a8109fa9d0cbb6e393f1045456f408add2f507
+  - ref: refs/heads/build
+    old: 9205feea4b277b1d72170d6d32391e6232761798
+    new: 42c4adb10051407b86dd18838bf2bf27eaa7d366
