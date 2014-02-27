@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Thu, 27 Feb 2014 04:06:32 -0000
-Message-Id: <160432648930.22617.8827587214521591423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 27 Feb 2014 04:14:13 -0000
+Message-Id: <160432648941.22617.5550425563984932435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/syslinux-6.03-pre3
+  - ref: refs/heads/topic/tlv320aic3x
     old: 0000000000000000000000000000000000000000
-    new: 185944170cadfb0167e1d5ca69a3a2df55a136d1
+    new: ac5630b504be8918f42f4bd62f75063e469adf8b
