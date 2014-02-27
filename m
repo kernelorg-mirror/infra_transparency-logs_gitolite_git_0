@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 27 Feb 2014 02:10:50 -0000
-Message-Id: <160432648859.22617.11138301138657387736@gitolite.kernel.org>
+Date: Thu, 27 Feb 2014 02:24:03 -0000
+Message-Id: <160432648866.22617.15022850458590776949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,9 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/v3.4-rt
-    old: d0e3791e29a3155726b7bace5115a3e7e5596f94
-    new: da3bf49cb8e7000e26cb1df0ea208ed707e8cd7a
-  - ref: refs/tags/v3.4.81-rt99
+  - ref: refs/heads/v3.4-rt-rebase
+    old: cd3dfefaae21a8abc916c91411f925dae863e232
+    new: 56d9dc8589216327604e7fb658ba5fe54d793b60
+  - ref: refs/tags/v3.4.82-rt100-rebase
     old: 0000000000000000000000000000000000000000
-    new: f15b04df7b31e84252f310378ebb8efca5df6cef
-  - ref: refs/tags/v3.4.82-rt100
-    old: 0000000000000000000000000000000000000000
-    new: 359285a23b3f07c90d7c2c6e1cf4fcb1fedf8ce4
+    new: 201d6ae2bc22a24d0f84039add8dea17c62c0fa1
