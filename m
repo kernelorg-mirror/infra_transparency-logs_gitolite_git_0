@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Thu, 27 Feb 2014 15:10:20 -0000
-Message-Id: <160432649551.22617.5659992124747763448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 27 Feb 2014 15:39:05 -0000
+Message-Id: <160432649559.22617.17226128068635228536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/dm-noqueue.v7
-    old: 0000000000000000000000000000000000000000
-    new: 1c7cecaf1f8c229888f9bea7673dd0494d0dc00e
+  - ref: refs/heads/ftrace/urgent
+    old: f06492158f4b0cdb59adec37b18d6d5e6defb0ff
+    new: dd44790df744e71674558ae7ceb9dde3ed6f419c
