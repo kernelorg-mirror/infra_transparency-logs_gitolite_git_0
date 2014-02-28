@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Fri, 28 Feb 2014 03:23:20 -0000
-Message-Id: <160432650674.22617.5124433840428036925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 28 Feb 2014 03:46:56 -0000
+Message-Id: <160432650685.22617.3417062983364414140@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot.wip
-    old: 0000000000000000000000000000000000000000
-    new: f020b39a4bc3a987575cf14e8a68f777ae0d733e
-  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot5.wip
-    old: 0000000000000000000000000000000000000000
-    new: f020b39a4bc3a987575cf14e8a68f777ae0d733e
+  - ref: refs/heads/topic/io
+    old: 56b2f349137bfdd23e498f12a97fe3d6139c097b
+    new: 9aa8210d40c2140daf655c5299557bd68362399a
