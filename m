@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 28 Feb 2014 01:54:39 -0000
-Message-Id: <160432650609.22617.3905544335370488325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 28 Feb 2014 02:21:06 -0000
+Message-Id: <160432650616.22617.1162107608305668173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 10056e55982a668e017dc5da1dcc5a98877d8141
-    new: d44cdded6ab33951b767506d84c2d35729d0db76
-  - ref: refs/heads/hwmon-staging
-    old: bd51c840b5e4378c8d800d48574dbeeffa858535
-    new: b029d46ae686dde2e8c3f2a76aeb0a699c2dda12
+  - ref: refs/heads/for-linus
+    old: 5066a4df1f427faac8372d20494483bb09a4a1cd
+    new: 17868b1e6cbf7d563ac00e0c16ef9539eda33e2a
+  - ref: refs/tags/dm-3.14-fixes-1
+    old: 0000000000000000000000000000000000000000
+    new: c0db895c99b30a8f1a9274871151a99fd2589263
+  - ref: refs/tags/v3.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
+  - ref: refs/tags/v3.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
+  - ref: refs/tags/v3.14-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
