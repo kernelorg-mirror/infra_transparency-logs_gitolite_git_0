@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
-Date: Fri, 28 Feb 2014 20:36:22 -0000
-Message-Id: <160432651813.22617.2369763681954660181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 28 Feb 2014 20:58:39 -0000
+Message-Id: <160432651823.22617.11743537895717683738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/omap-pending
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/for-v3.15/omap-hwmod-clk-prcm-a
+  - ref: refs/heads/renesas/r7s-ccf
     old: 0000000000000000000000000000000000000000
-    new: ffc298e229247e208fd82096a539a4335ab29906
+    new: 4c63d07f2e6653a9a1ad4101d52e507accd7fa52
