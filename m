@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 28 Feb 2014 23:50:03 -0000
-Message-Id: <160432652182.22617.1604476544693452998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 28 Feb 2014 23:57:21 -0000
+Message-Id: <160432652192.22617.6031774285922143455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 80e88a1d4a84cb243a84a950363c0bce8f73d300
-    new: 50b5860bcdc7dfb448c98c913203184e339756d7
+  - ref: refs/heads/omap-for-v3.15/soc
+    old: 0000000000000000000000000000000000000000
+    new: 9b91bd81fa40b4765e24721d970c26ae2e1d8b0d
