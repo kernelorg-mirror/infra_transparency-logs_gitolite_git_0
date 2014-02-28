@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Fri, 28 Feb 2014 05:49:16 -0000
-Message-Id: <160432650799.22617.1663856185035989295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 28 Feb 2014 06:15:11 -0000
+Message-Id: <160432650807.22617.3751386677262476775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/syslinux-6.03-pre4
+  - ref: refs/heads/fix/imx
     old: 0000000000000000000000000000000000000000
-    new: 70bf8271fe2401e0550b9b1a9ae5319a0f568a62
+    new: fd40dccb1a170ba689664481a3de83617b7194d2
