@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/bridge-utils
-Date: Fri, 28 Feb 2014 18:16:38 -0000
-Message-Id: <160432651641.22617.2773248493568985598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Fri, 28 Feb 2014 18:28:27 -0000
+Message-Id: <160432651653.22617.7985602887577802834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/bridge-utils
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 97d6888721f7b19a7e3e3a22ee4542fc0ac75c27
-    new: 76f97da7584a13bf52a0ca59ca748b3b36dab601
+    old: e3098be40bbde0fdd5fcfa6bf28491db421d333a
+    new: 81ad6fd9698f659dbabdc6cd3e1667a98eb2be3b
