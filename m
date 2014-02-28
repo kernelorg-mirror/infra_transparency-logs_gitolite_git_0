@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 28 Feb 2014 18:37:31 -0000
-Message-Id: <160432651664.22617.13993784502300904552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Fri, 28 Feb 2014 19:02:41 -0000
+Message-Id: <160432651676.22617.17711606237678591267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/staging-next
-    old: a6eb9af980746db1628c17b0fa134dbd04c1e91e
-    new: d1b2a11d7ad1e0f915213cad1fe78f22a285dc63
+  - ref: refs/tags/master-2014-02-28
+    old: 0000000000000000000000000000000000000000
+    new: adb07df1e039e9fe43e66aeea8b4771f83659dbb
