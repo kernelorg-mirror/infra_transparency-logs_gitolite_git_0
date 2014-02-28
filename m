@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 28 Feb 2014 17:50:26 -0000
-Message-Id: <160432651564.22617.7858616296440585553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Fri, 28 Feb 2014 17:53:53 -0000
+Message-Id: <160432651571.22617.12338641038987528101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: bc861959103cb5ca43157db6ddb83d1e17e9c38a
-    new: 07cb1c175e45b649daff5ec46012934904b8b07e
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: 7bce784f35872daf18004b70b5bf107b5983b997
+    new: 265719fdf0961cc25cf8313544cb766aa7fe9194
