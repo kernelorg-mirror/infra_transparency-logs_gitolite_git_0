@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Sat, 01 Mar 2014 08:08:05 -0000
-Message-Id: <160432652820.22617.525831669764299599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Sat, 01 Mar 2014 09:19:53 -0000
+Message-Id: <160432652829.22617.9477516194378372358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/dm-noqueue.v7
-    old: 1c7cecaf1f8c229888f9bea7673dd0494d0dc00e
-    new: 74598ef44b3d93b81f0746d8d4cae31149f5f3dc
+  - ref: refs/heads/stable-3.12-queue
+    old: 0000000000000000000000000000000000000000
+    new: b75a1a5d75da3b9feba8f8629e9f9614f3652f4b
