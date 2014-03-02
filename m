@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Sun, 02 Mar 2014 00:46:43 -0000
-Message-Id: <160432653172.22617.15387704038912651952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 02 Mar 2014 04:26:09 -0000
+Message-Id: <160432653182.22617.12544389309836689904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: hpa
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: aef4927a70728e106c5fb03395c9b908bd54abce
-    new: 821acd4c171b659a682a1aa05da641246a15d51e
+  - ref: refs/heads/x86-urgent-for-linus
+    old: 3e11e818bfd7bd4a8e1214970337bab73ffed32d
+    new: e290e8c59dbc2a15088d868170d799f763202fef
