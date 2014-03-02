@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 02 Mar 2014 00:35:05 -0000
-Message-Id: <160432653161.22617.15898158871088031722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Sun, 02 Mar 2014 00:46:43 -0000
+Message-Id: <160432653172.22617.15387704038912651952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: f0fad94d474a4e993a98a91d0e404e91ede8fcf3
-    new: 1ee3882c6d871b0e4e8c8cd90f142185bc501957
+  - ref: refs/heads/master
+    old: aef4927a70728e106c5fb03395c9b908bd54abce
+    new: 821acd4c171b659a682a1aa05da641246a15d51e
