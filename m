@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 03 Mar 2014 20:11:07 -0000
-Message-Id: <160432655220.22617.6883517632654549070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Mon, 03 Mar 2014 20:11:23 -0000
+Message-Id: <160432655229.22617.11452960832526863270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/yama-extras
-    old: cf0d6cc9a4c4c01ba6177deabd34a843bb65ae8a
-    new: ebfb4892ce4ea1c2bc2898a30fe860ea55ededdb
+  - ref: refs/heads/intel/haswell-audio-dsp
+    old: 994903e2d0276e652304ccb10cdc3b792cbabffa
+    new: 0f9bfed909d91e519fbd0129158d29b9368bf6a3
