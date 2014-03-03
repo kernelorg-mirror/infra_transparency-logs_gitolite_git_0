@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Mon, 03 Mar 2014 13:21:15 -0000
-Message-Id: <160432654579.22617.10333732805124432682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 03 Mar 2014 13:28:44 -0000
+Message-Id: <160432654588.22617.6661919665393080318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/next
-    old: a50ce20ecabdb9310fde90af31a8adb79cf0805e
-    new: 497331f480687a5c2ae3087569f2a8ea42b35ce0
+  - ref: refs/heads/exynos-drm-next-todo
+    old: 0bf9258da36f53c6ef33231266ef2609a4050228
+    new: 96741dacac0d80df9f2b6470b6e54fecd9117747
