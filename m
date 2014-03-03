@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 03 Mar 2014 10:32:10 -0000
-Message-Id: <160432654440.22617.10437085137506683024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 03 Mar 2014 11:10:17 -0000
+Message-Id: <160432654447.22617.13865138573865620676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/core/locking
-    old: d2ae2e525ec4e5d58153fb7ff0c6e5873769fa73
-    new: 03b8c7b623c80af264c4c8d6111e5c6289933666
+  - ref: refs/heads/master
+    old: 6a52473ecd877227f6f7da2b95da0b51593ffec1
+    new: 870c616d604a8a8665240dccd6691fcd5038fb43
