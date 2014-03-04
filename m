@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Tue, 04 Mar 2014 23:45:15 -0000
-Message-Id: <160432658229.22617.8028464733161335011@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Tue, 04 Mar 2014 23:49:51 -0000
+Message-Id: <160432658239.22617.2503467996865529452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/tags/efi-urgent
-    old: a67dd3823756e1030754079b8190faca843ad951
-    new: ee21a6885e2b2d2f912be94fa28d71cf0bc9d0d0
+  - ref: refs/heads/for-rafael
+    old: a7363fe778a0b61398502f40e83df59ed59077ec
+    new: 78173e4770e5a7e2306d79b4ca7013712d21769d
