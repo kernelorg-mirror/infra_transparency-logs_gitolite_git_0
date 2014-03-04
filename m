@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 04 Mar 2014 01:14:59 -0000
-Message-Id: <160432656063.22617.14528394435810537844@gitolite.kernel.org>
+Date: Tue, 04 Mar 2014 01:15:01 -0000
+Message-Id: <160432656074.22617.883585262587893931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/tip-timers-posixtimers-2008-05-26_08_52_Mon
-    old: 75d3bce2fc0a80f435fe12f2c9ed2632c8ac29e4
+  - ref: refs/tags/tip-tip-2008-05-26_08_52_Mon
+    old: f26a3988917913b3d11b2bd741601a2c64ab9204
     new: 0000000000000000000000000000000000000000
