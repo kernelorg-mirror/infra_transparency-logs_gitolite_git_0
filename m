@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 04 Mar 2014 01:16:23 -0000
-Message-Id: <160432656397.22617.12948353403534017795@gitolite.kernel.org>
+Date: Tue, 04 Mar 2014 01:16:26 -0000
+Message-Id: <160432656405.22617.3547092273067107919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/tip-x86-irq-2008-05-12-10-09-30
-    old: b67fc588ce611ca847620bd1353bf2d68fc3027f
+  - ref: refs/tags/tip-x86-irq-2008-06-16_09.27_Mon
+    old: d939d2851fd12568e2eabb2916769e8a57ba5c89
     new: 0000000000000000000000000000000000000000
