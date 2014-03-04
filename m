@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 04 Mar 2014 01:13:38 -0000
-Message-Id: <160432655740.22617.3248219449612800428@gitolite.kernel.org>
+Date: Tue, 04 Mar 2014 01:13:41 -0000
+Message-Id: <160432655748.22617.2256231402012146839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/tip-core-softlockup-2008-06-16_09.24_Mon
-    old: 8bbd54d69e9c66adbf544e21d8dcfb15fb9198f7
+  - ref: refs/tags/tip-core-stacktrace-2008-05-26_08_52_Mon
+    old: 75d3bce2fc0a80f435fe12f2c9ed2632c8ac29e4
     new: 0000000000000000000000000000000000000000
