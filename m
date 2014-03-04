@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 04 Mar 2014 01:13:43 -0000
-Message-Id: <160432655755.22617.6565116293990243776@gitolite.kernel.org>
+Date: Tue, 04 Mar 2014 01:13:45 -0000
+Message-Id: <160432655763.22617.6171345266479995357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/tip-core-topology-2008-06-16_09.13_Mon
-    old: aab2545fdd6641b76af0ae96456c4ca9d1e50dad
+  - ref: refs/tags/tip-core-urgent-2008-05-26_08_52_Mon
+    old: 75d3bce2fc0a80f435fe12f2c9ed2632c8ac29e4
     new: 0000000000000000000000000000000000000000
