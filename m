@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Tue, 04 Mar 2014 10:02:50 -0000
-Message-Id: <160432657421.22617.3137565087051929514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 04 Mar 2014 10:08:21 -0000
+Message-Id: <160432657431.22617.9127186265149107396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/for-rafael
-    old: 73a528d9c7f646062bc7c5720f9ac8535a57dfb5
-    new: a7363fe778a0b61398502f40e83df59ed59077ec
+  - ref: refs/tags/kvm-s390-20140304
+    old: 0000000000000000000000000000000000000000
+    new: b35ced6fe0a4ebc591d5692a19258b0e3302f860
