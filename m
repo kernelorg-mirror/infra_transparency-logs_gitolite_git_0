@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 04 Mar 2014 15:48:20 -0000
-Message-Id: <160432657650.22617.12867362938566296641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Tue, 04 Mar 2014 16:02:58 -0000
+Message-Id: <160432657661.22617.5474635415273417258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/intel/haswell-audio-dsp
-    old: 20a7baeaba2f36e02885bc59da8ff22e320f74d9
-    new: 0d36528fd9eb7b52e7f14027096507ec7b5fc455
+  - ref: refs/heads/master
+    old: 1ae90aa4ee05cd110302f57f857dc54551955667
+    new: 891f3365d07f1996778ade0e3428f01878a1790b
+  - ref: refs/heads/tests-devel
+    old: 1ae90aa4ee05cd110302f57f857dc54551955667
+    new: 891f3365d07f1996778ade0e3428f01878a1790b
