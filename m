@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Tue, 04 Mar 2014 17:02:24 -0000
-Message-Id: <160432657738.22617.10328711486161136079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 04 Mar 2014 17:05:23 -0000
+Message-Id: <160432657745.22617.5166717342549706410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/tests-devel
-    old: 891f3365d07f1996778ade0e3428f01878a1790b
-    new: 4464e9f978ed46bb7295a9dba70c44c0e7a0c25b
+  - ref: refs/heads/next
+    old: 7abc3c9a03872d8316a03b6f026ce4fb13146e1a
+    new: 7c28e1ff35e8ab86ce5ca1fc73915f0c31c15746
