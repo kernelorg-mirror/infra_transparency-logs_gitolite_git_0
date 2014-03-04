@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 04 Mar 2014 01:13:10 -0000
-Message-Id: <160432655628.22617.1136165271599816584@gitolite.kernel.org>
+Date: Tue, 04 Mar 2014 01:13:12 -0000
+Message-Id: <160432655635.22617.10905691381878103737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/tip-core-percpu-2008-05-26_08_52_Mon
-    old: 75d3bce2fc0a80f435fe12f2c9ed2632c8ac29e4
+  - ref: refs/tags/tip-core-percpu-2008-06-16_09.12_Mon
+    old: cfcfdff59b411249d7c660dcf08a9a3f3df9e641
     new: 0000000000000000000000000000000000000000
