@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Wed, 05 Mar 2014 07:27:51 -0000
-Message-Id: <160432658913.22617.3804477318940875243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 05 Mar 2014 08:20:54 -0000
+Message-Id: <160432658921.22617.13048966693643828591@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/keystone-soc
-    old: 0000000000000000000000000000000000000000
-    new: 54fb02492f213704190c63b6568b38f0acedf724
+  - ref: refs/heads/master
+    old: d17cf9905f436a1b38ff2248aa5279c1188b73fc
+    new: 95f8bca2d32b1bde657ddef5ebdf1b36892df075
