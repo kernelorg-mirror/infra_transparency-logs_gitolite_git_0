@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Wed, 05 Mar 2014 14:10:16 -0000
-Message-Id: <160432659379.22617.8441607634756722237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Wed, 05 Mar 2014 14:50:48 -0000
+Message-Id: <160432659386.22617.14043864081883751200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/tags/v3.10-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e6995de3dfc1b122c2ce08522909ced160c960d9
+  - ref: refs/heads/master
+    old: bc00a91d627026f08abf69bf5d0015499dd30c2a
+    new: 864a6040f395464003af8dd0d8ca86fed19866d4
