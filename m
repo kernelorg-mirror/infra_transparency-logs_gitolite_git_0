@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 05 Mar 2014 06:36:32 -0000
-Message-Id: <160432658804.22617.2520408015177117421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 05 Mar 2014 06:37:26 -0000
+Message-Id: <160432658811.22617.12431636226331794009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/topic/rcar
-    old: c82e1c8874e5abaf52f9ed886386cbe08ec98a5b
-    new: ba9c949f797aa3af56303445812a452144c61c35
+  - ref: refs/tags/next-20131205
+    old: 181e75e60e2967751e95f53cea828e0700dc9ba1
+    new: 0000000000000000000000000000000000000000
