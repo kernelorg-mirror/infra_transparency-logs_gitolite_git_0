@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 05 Mar 2014 00:05:20 -0000
-Message-Id: <160432658283.22617.7963105946680698954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/rng-tools/rng-tools
+Date: Wed, 05 Mar 2014 00:05:57 -0000
+Message-Id: <160432658291.22617.10725608293691277283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jgarzik
+repo: pub/scm/utils/kernel/rng-tools/rng-tools
 changes:
-  - ref: refs/heads/experimental
-    old: 847c09d052c83ff03f670c80719e607641d21fd2
-    new: 562773d8918587de22ecdad0cfddbd72dd0c523f
+  - ref: refs/heads/master
+    old: 908d733527a361621da88cdf931a71aa83cba430
+    new: f655a53acbb2ca6df707577d2a20cc938d61157f
