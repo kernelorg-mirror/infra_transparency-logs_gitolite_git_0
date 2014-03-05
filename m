@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Wed, 05 Mar 2014 07:21:56 -0000
-Message-Id: <160432658893.22617.7508822073633941419@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Wed, 05 Mar 2014 07:24:16 -0000
+Message-Id: <160432658903.22617.9338436355752175544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot5
+  - ref: refs/tags/keystone-dts
     old: 0000000000000000000000000000000000000000
-    new: 684b7d4f5a212cb86db3bc3ddc4acc406fcdf694
+    new: 15cf9309d8d90680e2199d3b7787875b119c63be
