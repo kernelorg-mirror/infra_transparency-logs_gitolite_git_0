@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 05 Mar 2014 19:16:34 -0000
-Message-Id: <160432659635.22617.18270397624035378365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 05 Mar 2014 19:26:31 -0000
+Message-Id: <160432659642.22617.11713961647871517613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/rdma-dif
-    old: e09db2696c2104bca55b2fcc12aac9caabb5039d
-    new: 620924fcf33d104a35a03ca000e4275e8b5d1bd0
+  - ref: refs/heads/master
+    old: 0c0bd34a142963ca3454f530e47ce1c230d8cc9d
+    new: c3bebc71c4bcdafa24b506adf0c1de3c1f77e2e0
