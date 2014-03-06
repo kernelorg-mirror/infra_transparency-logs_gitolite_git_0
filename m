@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Thu, 06 Mar 2014 23:38:14 -0000
-Message-Id: <160432661551.22617.14061602189843386053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 06 Mar 2014 23:50:16 -0000
+Message-Id: <160432661561.22617.15401900922808235036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/for-usb-next-2014-03-06
-    old: 0000000000000000000000000000000000000000
-    new: acf3d60a631134d2048a4d02880d20bbdad515a3
+  - ref: refs/heads/experimental
+    old: edbc54838094441a8adfb667e1c89c4958382d7c
+    new: 1dbf60d4c693134e1930fe4fff48a14123766eca
