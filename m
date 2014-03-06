@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Thu, 06 Mar 2014 20:36:03 -0000
-Message-Id: <160432661081.22617.7628403092184595155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 06 Mar 2014 20:41:19 -0000
+Message-Id: <160432661088.22617.672568488629242741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 5e01dc7b26d9f24f39abace5da98ccbd6a5ceb52
-    new: 2e285458e62fe202cb81b831f41779c7e7e5cbe6
-  - ref: refs/heads/stable
-    old: 2d8eedad9233d4771fb3134f50e5c5a09e28352c
-    new: 0414855fdc4a40da05221fc6062cccbc0c30f169
+  - ref: refs/heads/for-linus
+    old: e0d849fad746cb36a6822e4595d8ba9bf0adf7fa
+    new: f6d16d32797f665100b1507f6a77c4cd0acb30c5
+  - ref: refs/tags/dm-3.14-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: 03a38821bf6d66a099caa9c03019c1e36375e7e3
