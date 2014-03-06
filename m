@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 06 Mar 2014 05:03:37 -0000
-Message-Id: <160432660097.22617.15128517155888178606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 06 Mar 2014 07:52:19 -0000
+Message-Id: <160432660103.22617.3526693688063307002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/renesas-clock2-for-v3.15
-    old: 0000000000000000000000000000000000000000
-    new: 5fc2b2250e98ae7ba08f76d074ac6f7e95014a81
+  - ref: refs/heads/pci
+    old: 28556b86989ac761cdd3d8ae991424a71e7d2fa3
+    new: 84f863666ac5f07400a859df7999593274d27313
