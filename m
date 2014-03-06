@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Thu, 06 Mar 2014 19:55:37 -0000
-Message-Id: <160432661014.22617.6662177134687945065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 06 Mar 2014 19:57:09 -0000
+Message-Id: <160432661025.22617.2682932497012233736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-quintela
-    old: 0000000000000000000000000000000000000000
-    new: 6bb5d0981b1331df2150ae48ed9fabafea33d1d2
+  - ref: refs/heads/staging-next
+    old: d62994701b1e38794a6e4dfc54beb9ae98d3d822
+    new: 1fa21a79b5e3b9d5f7d6bc665079c613e1670ada
