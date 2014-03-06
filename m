@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Thu, 06 Mar 2014 14:33:07 -0000
-Message-Id: <160432660570.22617.633440778826349547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Thu, 06 Mar 2014 14:36:59 -0000
+Message-Id: <160432660577.22617.16331937216535065203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/v3.15/soc
-    old: 0000000000000000000000000000000000000000
-    new: 4b9e44f8d7c9cd166d8304b8f619741c1d59b836
-  - ref: refs/tags/davinci-for-v3.15/soc
-    old: 0000000000000000000000000000000000000000
-    new: 0814d06663f7f5d2da07ba8eb21f2ec1a226139d
+  - ref: refs/heads/tests-devel
+    old: 04a897087edd4d99ed6a09814f6d879467bcf8f8
+    new: c58bede09fd3f70b0d8bc8e76a85229192788e91
