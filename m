@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 06 Mar 2014 23:31:16 -0000
-Message-Id: <160432661541.22617.11367118851478464787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Thu, 06 Mar 2014 23:38:14 -0000
+Message-Id: <160432661551.22617.14061602189843386053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/for-next
-    old: 1fcc155351f183e5044180eeb372a8ff47710855
-    new: 2332260f2981a626043a2dd2b0fc4550b99fc2bf
+  - ref: refs/tags/for-usb-next-2014-03-06
+    old: 0000000000000000000000000000000000000000
+    new: acf3d60a631134d2048a4d02880d20bbdad515a3
