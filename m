@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 06 Mar 2014 09:27:42 -0000
-Message-Id: <160432660276.22617.1286343488145378504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 06 Mar 2014 09:30:17 -0000
+Message-Id: <160432660283.22617.17979865821405136517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/tags/kvm-s390-20140306
+  - ref: refs/heads/topic/enable
     old: 0000000000000000000000000000000000000000
-    new: 6c1a2e970fba0ba337ff51073d488519bfc26796
+    new: ca5d1b3524b4d90a2e2f1f71583c1dca6b96fd92
