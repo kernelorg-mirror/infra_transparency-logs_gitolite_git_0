@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Thu, 06 Mar 2014 13:47:48 -0000
-Message-Id: <160432660531.22617.13793087705338282102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Thu, 06 Mar 2014 13:55:09 -0000
+Message-Id: <160432660542.22617.10891303878356034180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/for-next
-    old: 7247f55381d54645a1eb47588de51bb26fa7cb7a
-    new: 631b789a579507d51861805c9a49893b3026e267
-  - ref: refs/heads/m68k-queue
-    old: 21238e68f0a4ea410cf4f0d0a82d6edbdb85f029
-    new: b3770e42702164c56db8baa03ec3c051f58e428d
+  - ref: refs/heads/for-mimi
+    old: f269455bc9504eb7f1912fa24e2f5dbdd3847a4a
+    new: 0000000000000000000000000000000000000000
