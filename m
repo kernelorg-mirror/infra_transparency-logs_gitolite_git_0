@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Thu, 06 Mar 2014 08:23:53 -0000
-Message-Id: <160432660131.22617.13825589393647014235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Thu, 06 Mar 2014 08:32:50 -0000
+Message-Id: <160432660140.22617.8850535883665022406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/tags/next-20131206
-    old: 52b49d6e7faec323ab702a4a4cdffd755ad613bc
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v2.0.6
+    old: 0000000000000000000000000000000000000000
+    new: 6161fad65abe07f96c4c65981b37ba19c1eaac95
