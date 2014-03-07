@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/swarren/linux-rpi
-Date: Fri, 07 Mar 2014 02:46:18 -0000
-Message-Id: <160432661743.22617.1685725179057661672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
+Date: Fri, 07 Mar 2014 02:47:16 -0000
+Message-Id: <160432661753.22617.8251686084340353236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/swarren/linux-rpi
+user: benh
+repo: pub/scm/linux/kernel/git/benh/powerpc
 changes:
-  - ref: refs/tags/bcm2835-for-3.15-soc
+  - ref: refs/heads/powernv-cpuidle
     old: 0000000000000000000000000000000000000000
-    new: 74b939588d98b4ea2c497788f1410e0241cd9552
+    new: 0888839c5b62c44a55ac9d28acc273ba663c65ea
