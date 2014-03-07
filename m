@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 07 Mar 2014 16:38:21 -0000
-Message-Id: <160432662407.22617.1871045784358872023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 07 Mar 2014 16:50:27 -0000
+Message-Id: <160432662415.22617.4667575390104301133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/next
-    old: 647f11f35b9d8f0748aa95d5e7631c037eae9615
-    new: 2786c8a1b4392cd1e4c4ce369c599b21b10c3f51
+  - ref: refs/heads/next-fixes
+    old: 3ada148b9f5c6de3abbbcf567cb60d9634bc6b34
+    new: cf1d841c974f496c256cd08b398de34bea1188eb
