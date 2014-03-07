@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Fri, 07 Mar 2014 16:11:04 -0000
-Message-Id: <160432662384.22617.6719379841337444230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Fri, 07 Mar 2014 16:22:59 -0000
+Message-Id: <160432662391.22617.3383275019477949832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/for-next
-    old: bf36be9dfa4b09018cef29b6ad3b36839d31f898
-    new: 0ca49345b6f489e95f8d6edeb0b092e257475b2a
+  - ref: refs/heads/master
+    old: 2e285458e62fe202cb81b831f41779c7e7e5cbe6
+    new: 620830b6954913647b7c7f68920cf48eddf6ad92
