@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 07 Mar 2014 20:25:20 -0000
-Message-Id: <160432662632.22617.13009184124538418006@gitolite.kernel.org>
+Date: Fri, 07 Mar 2014 20:25:23 -0000
+Message-Id: <160432662640.22617.7500293426695532176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: swarren
 repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/tags/tegra-for-3.15-defconfig
+  - ref: refs/tags/tegra-for-3.15-drivers
     old: 0000000000000000000000000000000000000000
-    new: e7f95fe16dd6398e4803238a065af6c032f66c54
+    new: 2bc3dabb465be434148baf316f4a8a6bcee56002
