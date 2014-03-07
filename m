@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Fri, 07 Mar 2014 16:22:59 -0000
-Message-Id: <160432662391.22617.3383275019477949832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 07 Mar 2014 16:25:41 -0000
+Message-Id: <160432662399.22617.16713664566648753847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 2e285458e62fe202cb81b831f41779c7e7e5cbe6
-    new: 620830b6954913647b7c7f68920cf48eddf6ad92
+  - ref: refs/heads/rcu/dev
+    old: 1f9c26968e1a501f3a839603c9633f21abca65b3
+    new: 73ee4651d2db40413e7e6644ddf9516ccba6d552
+  - ref: refs/heads/dev.2014.03.07a
+    old: 0000000000000000000000000000000000000000
+    new: 73ee4651d2db40413e7e6644ddf9516ccba6d552
