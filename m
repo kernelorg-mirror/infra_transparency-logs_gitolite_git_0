@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 07 Mar 2014 03:06:50 -0000
-Message-Id: <160432661820.22617.12136152837593255850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Fri, 07 Mar 2014 03:35:44 -0000
+Message-Id: <160432661829.22617.14491375876691612682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/for-next
-    old: a186b8b35091758b5fcd4f40ef4ad7524a187c82
-    new: a97b58dd14ddd8c26581a39e919c42d44985e7cf
+  - ref: refs/heads/master
+    old: 20e7c4e80dcd01dad5e6c8b32455228b8fe9c619
+    new: a4572e0c23266d01949a1c134475e3bfa7f788e1
