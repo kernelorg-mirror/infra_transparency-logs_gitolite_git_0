@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Sat, 08 Mar 2014 00:28:14 -0000
-Message-Id: <160432663199.22617.8050165848768773713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Sat, 08 Mar 2014 00:48:25 -0000
+Message-Id: <160432663209.22617.14358303657093023593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/tags/usb-for-v3.15
-    old: 0000000000000000000000000000000000000000
-    new: f87189549e6fe5b350c6584dc669839fecf2079d
+  - ref: refs/heads/master
+    old: 2062862a46b6ba35368449ec8d719cfdf467a912
+    new: 37147652cfaa20a87ead9bb04aec1834b40c5c97
