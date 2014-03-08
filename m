@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Sat, 08 Mar 2014 09:29:55 -0000
-Message-Id: <160432663393.22617.16035825052591045304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
+Date: Sat, 08 Mar 2014 09:31:31 -0000
+Message-Id: <160432663403.22617.3942950252637975149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: stefanr
+repo: pub/scm/linux/kernel/git/ieee1394/linux1394
 changes:
-  - ref: refs/heads/master
-    old: 37147652cfaa20a87ead9bb04aec1834b40c5c97
-    new: 9b143d11a43aa7c188d53a996cdc9172e5b4b4b0
+  - ref: refs/tags/firewire-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 91a99b96d62f43e30c2a570577e59fa07bfa374e
+  - ref: refs/tags/v3.14-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 5b2ddfdea1e0dc3e0ce8c427b187a86ba12c1e01
