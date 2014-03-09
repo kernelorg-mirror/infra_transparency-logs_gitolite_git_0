@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Sun, 09 Mar 2014 08:31:36 -0000
-Message-Id: <160432665676.22617.5756976114975505806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sun, 09 Mar 2014 08:34:04 -0000
+Message-Id: <160432665683.22617.898143090067779911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/kvm-queue
-    old: 2f9765ee73592dcd44c20e6a702c06ef0b72c063
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/queue
-    old: 0175c7ae2fd468c745ea5e8d0ae8b9bd92a71098
-    new: 2f9765ee73592dcd44c20e6a702c06ef0b72c063
+  - ref: refs/heads/topic/davinci
+    old: 790bb94b56249b2f40907a0cbf959ca50b4430d2
+    new: 64ebdec36a2a70dc9805c7172b50c43d868dedb6
