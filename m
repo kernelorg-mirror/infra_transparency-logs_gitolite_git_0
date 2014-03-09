@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 09 Mar 2014 06:40:11 -0000
-Message-Id: <160432664748.22617.2911831554539764030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sun, 09 Mar 2014 06:40:10 -0000
+Message-Id: <160432664760.22617.5565809038511367601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/tip-tracing-mmiotrace-mergefixups-2008-06-16_09.16_Mon
-    old: cb9aa97c21c59ad01c9514d7faf45dc166fba226
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/staging-next
+    old: 61b0f7e5b51e5b1f3625e110092d1b89627333b0
+    new: d66b744ac6f7366abf4baf22c81a570956c47fe4
