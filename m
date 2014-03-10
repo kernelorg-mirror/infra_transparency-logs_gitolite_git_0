@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 10 Mar 2014 15:51:15 -0000
-Message-Id: <160432666921.22617.14156180247672383758@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 10 Mar 2014 15:51:28 -0000
+Message-Id: <160432666928.22617.4151567089791766674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/topic/tps65910
-    old: bcb2c0d69178854b291843aaebbf0cb77382b04b
-    new: 3bf0e9e0ba27f8acb8f1c5597adde7223f3d6e38
+  - ref: refs/heads/master
+    old: 72612f1e50b88e1b22efcdbe080b908bcf3ea3f4
+    new: e01c567a1cd61302e366c728a3f5e5b11a7f1534
