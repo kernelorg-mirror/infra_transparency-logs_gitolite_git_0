@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Mon, 10 Mar 2014 10:15:12 -0000
-Message-Id: <160432666345.22617.16955581951891346822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 10 Mar 2014 10:24:35 -0000
+Message-Id: <160432666355.22617.7928272927634869664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/stable-3.12
-    old: 1e91ad229456cca04b8b98f1df805ac38a910543
-    new: 48eb9d081ad7594d9990454763912b4ecbcd7076
-  - ref: refs/tags/v3.12.14
-    old: 0000000000000000000000000000000000000000
-    new: 48eb9d081ad7594d9990454763912b4ecbcd7076
+  - ref: refs/heads/topic/max1586
+    old: aaa46b4b1af9f873cccdfe7966d3eda67e43f044
+    new: 2d45e78a9a89b099685fbe9708723f3393c10a79
