@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 10 Mar 2014 12:34:31 -0000
-Message-Id: <160432666650.22617.196523123655577059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Mon, 10 Mar 2014 12:48:36 -0000
+Message-Id: <160432666658.22617.16882444485796349777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/topic/dapm
-    old: 17282ba4310cdad05f172d4dc1ebcb63d0b5de98
-    new: 492c0a18b7b4f171b5af382541e72541de69f545
+  - ref: refs/heads/master
+    old: 3a9016f97fdc8bfbb26ff36ba8f3dc9162eb691b
+    new: 52a4c6404f91f2d2c5592ee6365a8418c4565f53
