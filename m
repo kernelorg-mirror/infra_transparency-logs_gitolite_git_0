@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/staging
-Date: Mon, 10 Mar 2014 21:06:17 -0000
-Message-Id: <160432667604.22617.5261492531252570992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 10 Mar 2014 21:13:39 -0000
+Message-Id: <160432667615.22617.2824582273765949109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ppwaskie
-repo: pub/scm/linux/kernel/git/ppwaskie/staging
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-greg
-    old: 0414855fdc4a40da05221fc6062cccbc0c30f169
-    new: 9b6f0c4b98171f2a354e1e461fefa90ec2baafa6
+  - ref: refs/tags/perf-urgent-for-mingo
+    old: c2aca0972ece299c6f17a9a967e51575fe2a24eb
+    new: 0f4b0ffb1f6ac99abc2863ff774ba2f940dec908
