@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 10 Mar 2014 09:22:59 -0000
-Message-Id: <160432666209.22617.10891481170674822746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Mon, 10 Mar 2014 09:23:49 -0000
+Message-Id: <160432666216.22617.5369785558212925099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/topic/max1586
-    old: 0000000000000000000000000000000000000000
-    new: aaa46b4b1af9f873cccdfe7966d3eda67e43f044
+  - ref: refs/heads/misc
+    old: 960dfc4eb23a28495276b02604d7458e0e1a1ed8
+    new: 492d52692ac23109e1df73381125bedfd07d66e8
