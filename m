@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 10 Mar 2014 07:31:12 -0000
-Message-Id: <160432666094.22617.6787558647403168695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Mon, 10 Mar 2014 07:33:02 -0000
+Message-Id: <160432666104.22617.8856512170526734950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/tags/v3.14-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 4a5d07cddee1adcf08db8036f32062912ae8654b
+  - ref: refs/heads/testing
+    old: 3a9016f97fdc8bfbb26ff36ba8f3dc9162eb691b
+    new: 52a4c6404f91f2d2c5592ee6365a8418c4565f53
