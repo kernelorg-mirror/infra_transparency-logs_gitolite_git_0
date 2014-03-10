@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 10 Mar 2014 15:56:14 -0000
-Message-Id: <160432666937.22617.3349095735840918765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 10 Mar 2014 16:04:17 -0000
+Message-Id: <160432666944.22617.5256175552434073781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/intel/test
-    old: 620cc50a60d6137539944b260977ccbb3caaa8b2
-    new: 0fc5183545e1d691320f39b778d3f416d5c67f2f
+  - ref: refs/heads/topic/coldfire
+    old: 2d7b4048e4e0a85f395c79d104481e8de73aeb34
+    new: 2aa237f4a1a72813f9684a0ce6e48288e75de479
