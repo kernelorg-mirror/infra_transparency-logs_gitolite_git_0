@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 10 Mar 2014 16:06:53 -0000
-Message-Id: <160432666952.22617.17583038762206957284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 10 Mar 2014 16:14:50 -0000
+Message-Id: <160432666961.22617.16588961560339471168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/topic/coldfire
-    old: 2aa237f4a1a72813f9684a0ce6e48288e75de479
-    new: 2271cf124a2763b7252887814a7fc8a844767e8f
+  - ref: refs/heads/kvm-arm64/gicv3
+    old: 7273f8f94c7fb48dc920c7cf68b6cb20008983bf
+    new: a3748ff02f47705f537ec08e93fe3c44368dd34d
