@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 10 Mar 2014 05:43:12 -0000
-Message-Id: <160432666046.22617.2596342748003053161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 10 Mar 2014 05:54:03 -0000
+Message-Id: <160432666055.22617.9081013206824776083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: holtmann
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-next
-    old: 10c9e4ac3d173a5b388f19a20c7c7000dc2f3c16
-    new: 7c79649ed7d4650b083327979ef50fb6654d010b
-  - ref: refs/heads/next/soc
-    old: 1760e4f855a2ead08a40deac9abd4fb8cdf3af32
-    new: 42dc836dbe719b0f7afef1794a12a53fa6d7f723
+  - ref: refs/heads/master
+    old: 86373b49a48158d4f6026169828f92f1000c3105
+    new: 97c31890592867cc047154bc385d97620c3bb2f0
