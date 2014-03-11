@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Tue, 11 Mar 2014 12:54:35 -0000
-Message-Id: <160432668341.22617.3770903286170417184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 11 Mar 2014 12:57:26 -0000
+Message-Id: <160432668349.22617.17186603122068753256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-3.15
-    old: d7ec165dbe640cb497424502f6ca052ce0fbed0e
-    new: f073f9229ff1137d3be20558bec3bfb77e3af2a4
-  - ref: refs/heads/for-next
-    old: 140ca9eb3af3bed7df8304e9e13f86a972799e5c
-    new: a54b24be0cf1f53b93282c9730612d36662a6070
+  - ref: refs/heads/bleeding-edge
+    old: 8328921be4459036994348abc0f7866dc155966f
+    new: 933f8cac3f2c9268042d0b4d3d88ee98e60e2fe7
+  - ref: refs/heads/linux-next
+    old: 3a09e6621965bdbe128792cc0dbf7f5cb19b1d37
+    new: 0127c4c3bc11067464aa50fdcfa4179eecb08616
