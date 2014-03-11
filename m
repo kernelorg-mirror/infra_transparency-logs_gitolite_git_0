@@ -1,19 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 11 Mar 2014 12:57:26 -0000
-Message-Id: <160432668349.22617.17186603122068753256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Tue, 11 Mar 2014 13:07:23 -0000
+Message-Id: <160432668358.22617.5343082045216408396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 8328921be4459036994348abc0f7866dc155966f
-    new: 933f8cac3f2c9268042d0b4d3d88ee98e60e2fe7
-  - ref: refs/heads/linux-next
-    old: 3a09e6621965bdbe128792cc0dbf7f5cb19b1d37
-    new: 0127c4c3bc11067464aa50fdcfa4179eecb08616
+  - ref: refs/heads/v3.15-next/cleanup-samsung-2
+    old: 0000000000000000000000000000000000000000
+    new: 19a964644f1e655c3f67d539c1e99a9fbcc4588c
+  - ref: refs/tags/v3.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
+  - ref: refs/tags/v3.14-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
+  - ref: refs/tags/v3.14-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 94de4401e66c81c0a55db01011f770a73eaa79c6
+  - ref: refs/tags/v3.14-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 5b2ddfdea1e0dc3e0ce8c427b187a86ba12c1e01
+  - ref: refs/tags/v3.14-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 4a5d07cddee1adcf08db8036f32062912ae8654b
