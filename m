@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 11 Mar 2014 11:53:17 -0000
-Message-Id: <160432668231.22617.14405312694649838016@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
+Date: Tue, 11 Mar 2014 12:22:08 -0000
+Message-Id: <160432668242.22617.14118810420961808104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tj
+repo: pub/scm/linux/kernel/git/tj/wq
 changes:
-  - ref: refs/heads/kvm-arm64/gicv3
-    old: 8b6720bdfc63db91d1dcb5215568f03148a51863
-    new: 4cd84c07a875b658da0fda12c3a7930b8abb9afe
+  - ref: refs/heads/for-3.15
+    old: f073f9229ff1137d3be20558bec3bfb77e3af2a4
+    new: d7ec165dbe640cb497424502f6ca052ce0fbed0e
+  - ref: refs/heads/for-next
+    old: a54b24be0cf1f53b93282c9730612d36662a6070
+    new: 140ca9eb3af3bed7df8304e9e13f86a972799e5c
