@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 11 Mar 2014 11:36:16 -0000
-Message-Id: <160432668197.22617.16025482323094995310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
+Date: Tue, 11 Mar 2014 11:38:52 -0000
+Message-Id: <160432668208.22617.8363073975336264602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: padovan
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
 changes:
   - ref: refs/heads/master
-    old: daecb330dfe9745b0dd20f913a6a998df0f8e90e
-    new: bd297db00bb8dfa475188cef227cf3fad839a930
+    old: 1bc5ad168f441f6f8bfd944288a5f7b4963ac1f6
+    new: d51246481c7f28bbfa1f814ded2da65e531cd4b2
