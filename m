@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/staging
-Date: Tue, 11 Mar 2014 06:41:49 -0000
-Message-Id: <160432667813.22617.13859671666119664168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/experimental-scratch
+Date: Tue, 11 Mar 2014 06:43:07 -0000
+Message-Id: <160432667823.22617.16762073932052963185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ppwaskie
-repo: pub/scm/linux/kernel/git/ppwaskie/staging
+repo: pub/scm/linux/kernel/git/ppwaskie/experimental-scratch
 changes:
-  - ref: refs/heads/for-greg
-    old: 88469522bba62f5cf2b78a19dfd70b18ef8b6e50
-    new: 5c7895c05fabbeda85cd205ae73d0523b96b098d
+  - ref: refs/heads/thread_task_merge
+    old: c8b0b2154b788d52cec70cc6b26bdbe2a1211027
+    new: 1b086141876e06d5987af21c8ecd53db954442f9
