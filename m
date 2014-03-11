@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 11 Mar 2014 00:47:02 -0000
-Message-Id: <160432667695.22617.10266369769883410168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 11 Mar 2014 00:54:44 -0000
+Message-Id: <160432667702.22617.3456362730353687873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: b0f345de53dcd9ab59aa43567ad6d1420fa7525a
-    new: 5bac463cf609d1ddf5271f4d1ce657c0daa1249d
+  - ref: refs/heads/linus-master
+    old: 0000000000000000000000000000000000000000
+    new: fa389e220254c69ffae0d403eac4146171062d08
