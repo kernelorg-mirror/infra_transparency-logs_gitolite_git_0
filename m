@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 12 Mar 2014 09:34:10 -0000
-Message-Id: <160432669736.22617.1497692465039451744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Wed, 12 Mar 2014 09:50:21 -0000
+Message-Id: <160432669743.22617.1957462671162315468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/v3.8-rt-rebase
-    old: 60da221d9010d70e06343c22d6d530125e216985
-    new: 19a7a7c4b3af7f78771643773dc30421a16bb2ca
-  - ref: refs/tags/v3.8.13.14-rt29-rebase
-    old: 0000000000000000000000000000000000000000
-    new: f8f99578badf751c6bb04a6314d89a49b7e659c4
+  - ref: refs/heads/stable-3.12-queue
+    old: 04ea7f8d985ba915d9eebec9ae724e996d1a5404
+    new: 3c46af34997879913c9505f36c7b8657feac478a
