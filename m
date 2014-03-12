@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 12 Mar 2014 08:27:19 -0000
-Message-Id: <160432669669.22617.7240006045914412879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Wed, 12 Mar 2014 08:35:12 -0000
+Message-Id: <160432669678.22617.11982899497245440019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
   - ref: refs/heads/master
-    old: f948a1474ff41762c0e213bdb502b11fc56ef1d9
-    new: c1a54286677e8fe0d44337e3acfacc3585c78a6e
+    old: 540417a0754336251faeab48291bd4cbf9eb8780
+    new: 5701fd0be8d796e9cbc0e55cc702d9327c16b8e0
