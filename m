@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Thu, 13 Mar 2014 15:18:22 -0000
-Message-Id: <160432671061.22617.8071669194555925865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Thu, 13 Mar 2014 15:30:00 -0000
+Message-Id: <160432671071.22617.13166249628453414369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/mixed-mode
-    old: 3db4cafdfd05717dc939780134e53023a3c1f15f
-    new: df5f0b6f4a64a83d3ff932dbc1484a5bef8ee80c
+  - ref: refs/heads/sched/cputime
+    old: 8b43876643a737bb74a0e1e557f634eb2453948b
+    new: 073d8224d299528778e90773becd1e890953443c
