@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Thu, 13 Mar 2014 18:26:53 -0000
-Message-Id: <160432671307.22617.15490489281230348310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 13 Mar 2014 18:28:34 -0000
+Message-Id: <160432671318.22617.4859445279102053655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 33143b7996d3ccb8cba3f4c283360e5c2f444531
-    new: a5ee670681bb244a1aecb05938a8d71dc671e0a3
+  - ref: refs/heads/for-next
+    old: 9af6de4a22c5a1417bcfd3abc95d8e468a5878b2
+    new: 0000000000000000000000000000000000000000
