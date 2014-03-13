@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Thu, 13 Mar 2014 20:25:07 -0000
-Message-Id: <160432671541.22617.2180309420113517207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 13 Mar 2014 20:38:47 -0000
+Message-Id: <160432671548.22617.17391439290286309922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/syslinux-6.03-pre8
-    old: 0000000000000000000000000000000000000000
-    new: 5aa6f83e61fd4b4228bce9f3d1b561bb815d01ef
+  - ref: refs/heads/master
+    old: de8c19867bd4ab074c0eb00068fb9d59698743e9
+    new: 9d46ed77357a5b6306494cfc6625de4f3882df52
