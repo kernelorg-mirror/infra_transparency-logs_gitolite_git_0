@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Thu, 13 Mar 2014 21:49:01 -0000
-Message-Id: <160432671625.22617.9739323619418821564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 13 Mar 2014 21:49:09 -0000
+Message-Id: <160432671635.22617.6174979165472414823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: 673f77652063aea99d60d0ac10853d28e6cd5525
-    new: 7d2ee59a3d47ed7275a86a916dca7efd7261f995
+  - ref: refs/heads/master
+    old: 71e7d19b9fdb0f047ef7e67f4ef00c45f66129ff
+    new: 13fd2d6084acb1f2d5f282296e3020c3d9d19187
