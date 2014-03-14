@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 14 Mar 2014 13:21:26 -0000
-Message-Id: <160432672210.22617.17320025600560438832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 14 Mar 2014 13:37:01 -0000
+Message-Id: <160432672216.22617.11863460377112813243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-3.15
-    old: e853a4e01ffd0962a197f61e792178b458ae4763
-    new: 761a8c2765df17ac5296e2631a16ec08d1a0cb1c
-  - ref: refs/heads/for-next
-    old: 389964fcc424363ba75be0f6f6c9a8b461ec4079
-    new: 81030995d1fb6563d225c442b5d0f7f7db41d09b
+  - ref: refs/heads/master
+    old: 5ab9740fbc204793f7129c06786badbc59f0a8a9
+    new: b62eb18e6c50ced9bcecf6adde5618f714ead98c
