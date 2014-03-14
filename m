@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Fri, 14 Mar 2014 18:01:56 -0000
-Message-Id: <160432672476.22617.12170299710647628257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 14 Mar 2014 18:09:34 -0000
+Message-Id: <160432672483.22617.4733724019329515904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/intel/test
-    old: 2521f78f5e529f4017bd60ba5174ae1cfe0d0a2c
-    new: 1562930d48cde4dab7f5b7f473460b89631f5be3
+  - ref: refs/heads/master
+    old: 8712a00514e50aafa7c9bf5cd3955fa60758e53b
+    new: c60f7d5a8e7c639de5d9dfe07e1e91d302d506e4
