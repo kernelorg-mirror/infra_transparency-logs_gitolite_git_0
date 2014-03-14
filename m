@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 14 Mar 2014 15:50:08 -0000
-Message-Id: <160432672384.22617.12637011593913020941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Fri, 14 Mar 2014 15:59:42 -0000
+Message-Id: <160432672394.22617.18136769221637705006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/tags/pm+acpi-3.14-rc7
+  - ref: refs/heads/core/workqueue-anon-sysfs
     old: 0000000000000000000000000000000000000000
-    new: a83d16e46ceaa5cb028d56c3ec922d654f79f2c2
+    new: 4f1062c4e817acec71dcecb8d2dc80f28ed2db4d
