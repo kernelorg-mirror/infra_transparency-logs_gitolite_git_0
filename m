@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 17 Mar 2014 15:46:54 -0000
-Message-Id: <160432674226.22617.4365870592479257124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 17 Mar 2014 15:53:18 -0000
+Message-Id: <160432674235.22617.8495325323261444230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/topic/core
-    old: 6ea312936d68b557766dafa9a3c4617e14ffa076
-    new: a6f87fad7b5132f026592729ccf65b995cdec35d
+  - ref: refs/heads/for-3.15-insitu-comp
+    old: 5b7f18e3ffc8549fc001032e97852b2d95fa0871
+    new: 3b72bde95fa6253cf482cc7c14dd4848e3037c86
