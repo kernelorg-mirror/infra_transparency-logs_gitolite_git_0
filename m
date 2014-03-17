@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
-Date: Mon, 17 Mar 2014 13:05:26 -0000
-Message-Id: <160432674077.22617.3834514809880356526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
+Date: Mon, 17 Mar 2014 13:06:59 -0000
+Message-Id: <160432674085.22617.3307625949250927540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tfiga
-repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc
 changes:
-  - ref: refs/heads/for_3.15/misc
-    old: 58d83cb01e2897768ea6679702ecc99e6fb4cdd5
-    new: 3299bc38e419217f498a76779f75ca320f8a1805
-  - ref: refs/heads/samsung-next
-    old: 9c14a3e1d0f98dbeebc7433f1a15acad7f4e03c3
-    new: 70d1cf1c85486753fec0c60a9a093bdfe42b89b4
+  - ref: refs/heads/mmc-next
+    old: b42b9b12e9b768884f258e31caf4f3a2a2cea2fd
+    new: 2b5cc85135279c3504c72ab51bd089d102a2f8e9
