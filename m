@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/staging
-Date: Mon, 17 Mar 2014 04:58:32 -0000
-Message-Id: <160432673680.22617.15645856187759340341@gitolite.kernel.org>
+Date: Mon, 17 Mar 2014 05:27:45 -0000
+Message-Id: <160432673690.22617.15920320831247848994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: ppwaskie
 repo: pub/scm/linux/kernel/git/ppwaskie/staging
 changes:
   - ref: refs/heads/for-greg
-    old: 9398e840994b136ce7d7cc0c0d5d5df1a7190722
-    new: 68b350073fca5c86cd9da1ba699ad9b8c459e6dc
+    old: 68b350073fca5c86cd9da1ba699ad9b8c459e6dc
+    new: cc43adab9a5b7f3b7c320ded7dbd771aca421f1a
