@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Mon, 17 Mar 2014 20:11:10 -0000
-Message-Id: <160432674671.22617.546794448361500525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 17 Mar 2014 20:46:50 -0000
+Message-Id: <160432674677.22617.1874179071687799602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-3.15
-    old: c88e006466b843260a5d50af943bed3cea83c50e
-    new: 2f69fa829cb4ca062aaffee9ab9eb44484db75b1
-  - ref: refs/heads/for-next
-    old: c88e006466b843260a5d50af943bed3cea83c50e
-    new: 2f69fa829cb4ca062aaffee9ab9eb44484db75b1
+  - ref: refs/heads/master
+    old: 7c19e6d2e540690eb1903f05ed7e416caea59c4e
+    new: 696e561c08ab4a447422325faf3ecbbda9dc4b6b
