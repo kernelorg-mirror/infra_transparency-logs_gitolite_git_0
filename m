@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Mon, 17 Mar 2014 16:33:27 -0000
-Message-Id: <160432674288.22617.5969213821574574274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 17 Mar 2014 16:54:25 -0000
+Message-Id: <160432674301.22617.10568398797364613236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/efi-for-mingo
-    old: 82e91d31456592645aac84b0e9cb817e6c5272d7
-    new: f3c7768d9229c1429f3a266bdd5dc98f3bac29cf
+  - ref: refs/heads/topic/sirf
+    old: af12a31f054f55b75c8cf4a459c7bd9d1c7726a9
+    new: bfe723f6eae285e399615d99f297d1646a6253fe
