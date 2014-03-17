@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
-Date: Mon, 17 Mar 2014 17:38:59 -0000
-Message-Id: <160432674360.22617.13043415504063526484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Mon, 17 Mar 2014 17:56:27 -0000
+Message-Id: <160432674369.22617.17993177231187084447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tfiga
-repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/for_3.15/samsung-clk
-    old: 44f83ca7744fa97b2610263bad5426f096eaa760
-    new: b4509d67cf01716d6a7067f8c17932990f17e0af
+  - ref: refs/heads/kvms390-irqfd
+    old: ff4eaca9019087ec1843d1dd05f9c558210391e9
+    new: 25de70d61ea3b411b585ec06d9ca4d5a511db650
