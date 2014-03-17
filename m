@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 17 Mar 2014 02:44:12 -0000
-Message-Id: <160432673624.22617.7066133326972254481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/staging
+Date: Mon, 17 Mar 2014 03:04:03 -0000
+Message-Id: <160432673631.22617.3800267389851308208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: ppwaskie
+repo: pub/scm/linux/kernel/git/ppwaskie/staging
 changes:
-  - ref: refs/heads/devel
-    old: 7c6376a356153cb77efcdf8804e2ffeecb6b7424
-    new: 0866819f905b8bf037bed87ef5542936f23d6b8f
-  - ref: refs/heads/dt-for-v3.16
-    old: 71448e7321e60b93150510ce7d3f63c05b90a64c
-    new: fce5cacfbb1246b9d037349f70c65bf400a72a9a
-  - ref: refs/tags/renesas-devel-v3.14-rc6-20140317
-    old: 0000000000000000000000000000000000000000
-    new: d75bed2cb75a9a4fa9463cb6d8ab21b29dd41a1d
+  - ref: refs/heads/for-greg
+    old: ac0ba3f8e46182ebc6b57922f348de62d01fa4e1
+    new: f137058f82d4e9aa1b7086dfa70428d236fd9820
