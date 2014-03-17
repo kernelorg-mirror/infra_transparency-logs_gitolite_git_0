@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Mon, 17 Mar 2014 18:20:27 -0000
-Message-Id: <160432674418.22617.4704909075628233089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Mon, 17 Mar 2014 18:22:48 -0000
+Message-Id: <160432674425.22617.12377111644632167239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/carelink
+  - ref: refs/tags/master-2014-03-17
     old: 0000000000000000000000000000000000000000
-    new: f92852ec71a4fd40ea159ab6de8e457226efb6f9
+    new: 526a2993442511c2596679fc5108b4e557b7193c
+  - ref: refs/tags/v3.14-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
