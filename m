@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 17 Mar 2014 13:20:48 -0000
-Message-Id: <160432674121.22617.291272056921755150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 17 Mar 2014 13:50:51 -0000
+Message-Id: <160432674130.22617.1257305793746854953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/fix/rcar
-    old: e1508289404ab6ca28e0dc931612600f0441c417
-    new: 313c84b2736b26c77af7c7637e7dd72afde1b6cd
+  - ref: refs/heads/dave-drm-next
+    old: 786a7828bc74b9b1466e83abb200b75f80f94121
+    new: e40d641099213145a034981e646dc2180a488152
