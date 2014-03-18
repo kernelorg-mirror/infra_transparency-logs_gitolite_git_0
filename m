@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Tue, 18 Mar 2014 14:09:31 -0000
-Message-Id: <160432675654.22617.634733688630050082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Tue, 18 Mar 2014 14:15:38 -0000
+Message-Id: <160432675661.22617.5388005428091474913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/samsung-dt-2
-    old: 0000000000000000000000000000000000000000
-    new: 53b2dd96accd078e24438db2a7d3ce2be7f912b0
+  - ref: refs/heads/usb-next
+    old: 92f2ee9a44445337f974182c9cd279d648160aff
+    new: 36904592bc0d6da0e77278d9694e5e4c66bc0a11
