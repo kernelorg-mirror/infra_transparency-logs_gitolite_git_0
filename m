@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/ras-tools
-Date: Tue, 18 Mar 2014 16:43:20 -0000
-Message-Id: <160432675873.22617.5013194031149359022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 18 Mar 2014 16:56:47 -0000
+Message-Id: <160432675884.22617.16688652090788049684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/ras-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: de00752da7c655798bc87d0a4f52af236829c55d
-    new: 73ad3885126b2e15d757594d6c693d9b9ac37b36
+  - ref: refs/heads/staging-next
+    old: f7c851d4248925f8c128865222f2f8b85737b8d2
+    new: 1a32c5ad2085f6a8a1c6e68ab1030c604a923d22
