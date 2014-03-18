@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Tue, 18 Mar 2014 05:31:23 -0000
-Message-Id: <160432675218.22617.10167174866533888954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Tue, 18 Mar 2014 05:38:13 -0000
+Message-Id: <160432675224.22617.15725252939049009261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/perf/percentage-v8
-    old: 85cebc6f8ab711190544336104eb2f2ca9b6fc67
-    new: e299934a177ffe9bb46d43a19f41d749ed0ad1cf
+  - ref: refs/heads/for-next
+    old: 2dea909444c294f55316c068906945ef38980ef3
+    new: 9fc4580d3abdaca6c1d7d54f7f697308af0dc438
