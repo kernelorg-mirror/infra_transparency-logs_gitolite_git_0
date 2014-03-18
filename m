@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 18 Mar 2014 08:28:50 -0000
-Message-Id: <160432675346.22617.7129701401053615354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 18 Mar 2014 08:29:02 -0000
+Message-Id: <160432675357.22617.5371784832138964239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/devel
-    old: 1334c5197e5f0c7b582a81a605dd64ae65abac06
-    new: 6a8a0c1d87377c6ce97de2fedc0762c2fa8233ac
-  - ref: refs/heads/for-next
-    old: 1334c5197e5f0c7b582a81a605dd64ae65abac06
-    new: 6a8a0c1d87377c6ce97de2fedc0762c2fa8233ac
+  - ref: refs/heads/work/dss-dt
+    old: ae21b041a04ad2ddbb700295fa5789a6dcdc77d7
+    new: f7d69e25c4a96d94fd5862b4c4a820d3ebb61ecc
