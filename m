@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 18 Mar 2014 18:38:52 -0000
-Message-Id: <160432676230.22617.16563756897864717289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 18 Mar 2014 18:41:12 -0000
+Message-Id: <160432676238.22617.13482275722975313776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/topic/kirkwood
-    old: 74d04c3efbc4f10990e5c4218ad3f65bfdcf3c75
-    new: cece5656901f09db13fbb569ff04f627ec2e0ab6
+  - ref: refs/heads/staging-next
+    old: 74a1fb6748ad9b66bcb073039b8ff7245f9d342d
+    new: b3f441bc91649b5f56667d6f04165daed30b02be
