@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 18 Mar 2014 07:49:05 -0000
-Message-Id: <160432675295.22617.7701247819384504402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 18 Mar 2014 08:17:06 -0000
+Message-Id: <160432675305.22617.11186916720286563305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/devel
-    old: 594a9c477fd3d582b979450b3ee7b08295f81e1e
-    new: 1334c5197e5f0c7b582a81a605dd64ae65abac06
-  - ref: refs/heads/for-next
-    old: 594a9c477fd3d582b979450b3ee7b08295f81e1e
-    new: 1334c5197e5f0c7b582a81a605dd64ae65abac06
+  - ref: refs/heads/ib-mfd-io-3.15
+    old: 0000000000000000000000000000000000000000
+    new: b2931b98cebfb30d940f248d2054b5268eae87a4
