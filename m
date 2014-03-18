@@ -1,28 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 18 Mar 2014 15:28:41 -0000
-Message-Id: <160432675804.22617.9423503843092588277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 18 Mar 2014 15:53:15 -0000
+Message-Id: <160432675816.22617.14853965090033159201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: e6f4128ad26f1711f6d3364d0b7d6fc5d8a0185c
-    new: 0a3ce8b9f611204fff904ef38e6e023b79b3ec7a
-  - ref: refs/heads/next/drivers
-    old: cda88c8be59128da05d7cd58f9ce2754a1416516
-    new: a65b5f4ccda42f416b7edf2c83ef9ccd5a8a181d
-  - ref: refs/heads/next/dt
-    old: 22261b22f425cb79e0a70cfc13b7baec07daee94
-    new: 98907c2d3d7fb0247285b079913b6038fb488048
-  - ref: refs/heads/sti/dt
+  - ref: refs/heads/master
+    old: 289f790700b2b01a148b7a7be72d028e0bb4dae0
+    new: 3623e87867a72a0b7a38bbc685fb82267e25ae74
+  - ref: refs/tags/man-pages-3.63
     old: 0000000000000000000000000000000000000000
-    new: e063735f9155826ee96a9bbc5407a1ead192f295
-  - ref: refs/heads/sti/reset
-    old: 0000000000000000000000000000000000000000
-    new: 8cd9bf18d7ffa4ffa2b8c0a5f095320026ae5d41
+    new: 3f2adc3eb12df17deca59e23d5dbffdb004cda64
