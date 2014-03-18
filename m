@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 18 Mar 2014 11:06:04 -0000
-Message-Id: <160432675468.22617.2766845342509279929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Tue, 18 Mar 2014 11:09:40 -0000
+Message-Id: <160432675478.22617.291323273273195052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/master
-    old: 6650bd50fcf4a696e089e31d2fde404f29e0ba35
-    new: 98087d8fc48183fdc2f3333b87ce1a1b900eed43
+  - ref: refs/heads/for-next
+    old: e9a1d0165bbda4398d4a5d71736cf6390fb42c6f
+    new: d3c7e5111122bc6c049e53f6761728cbac696636
