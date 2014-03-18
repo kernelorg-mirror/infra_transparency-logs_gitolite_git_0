@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 18 Mar 2014 11:05:20 -0000
-Message-Id: <160432675457.22617.9518759700437544904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 18 Mar 2014 11:06:04 -0000
+Message-Id: <160432675468.22617.2766845342509279929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/ib-mfd-regulator-3.15
-    old: 0000000000000000000000000000000000000000
-    new: ba3e31f87e8b736adf01f1dc09cd5618966ee193
+  - ref: refs/heads/master
+    old: 6650bd50fcf4a696e089e31d2fde404f29e0ba35
+    new: 98087d8fc48183fdc2f3333b87ce1a1b900eed43
