@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 19 Mar 2014 17:18:26 -0000
-Message-Id: <160432677864.22617.16676741547031340629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 19 Mar 2014 17:42:13 -0000
+Message-Id: <160432677871.22617.6641166787340917963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 09f8c0a07044bb8ac5085fcbcf82468173a1666d
-    new: 742766aac563ea1c28e9f86ed53db757a2872081
+  - ref: refs/heads/ps3-queue
+    old: 41cef93e693db2cecb65a0d45e1752b232c4b53b
+    new: 4fd6e2ece4d4a3408dd74faf481cacfe623a14a3
