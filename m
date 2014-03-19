@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luca/mac80211-next-csa
-Date: Wed, 19 Mar 2014 14:34:20 -0000
-Message-Id: <160432677591.22617.11756198566265011889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 19 Mar 2014 14:47:53 -0000
+Message-Id: <160432677598.22617.4735932459326960349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/luca/mac80211-next-csa
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/merge-wnext-w
-    old: d929d09de768e2f525409caf6d35113f159f16fb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 305564413c99514a14a49215790d96b8d71a6295
+    new: 749d32237bf39e6576dd95bfdf24e4378e51716c
+  - ref: refs/heads/master
+    old: d40db9f254146506987260a37dbea9c0852a44f9
+    new: 2dba235ce23fb54d5a289a8ad5c43e9f1933d5e6
