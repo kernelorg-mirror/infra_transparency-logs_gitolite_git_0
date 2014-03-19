@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Wed, 19 Mar 2014 11:06:21 -0000
-Message-Id: <160432677334.22617.17459469469717826434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Wed, 19 Mar 2014 11:18:09 -0000
+Message-Id: <160432677343.22617.3763538375763036271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d3c7e5111122bc6c049e53f6761728cbac696636
-    new: 2aca46ce1b5c4b7d76566de72b16640ec674c008
-  - ref: refs/heads/master
-    old: d3c7e5111122bc6c049e53f6761728cbac696636
-    new: 2aca46ce1b5c4b7d76566de72b16640ec674c008
+  - ref: refs/heads/3.15/dss-dt-dts
+    old: 0000000000000000000000000000000000000000
+    new: 1133420fe1a05789b1566f3e49f9d2e66703b93f
+  - ref: refs/heads/3.15/dss-dt
+    old: 0000000000000000000000000000000000000000
+    new: c86907b59f505863ec7839471e889330982a596e
