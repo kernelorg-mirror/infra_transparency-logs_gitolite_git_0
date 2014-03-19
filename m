@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 19 Mar 2014 10:20:10 -0000
-Message-Id: <160432677284.22617.12990095208186216815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 19 Mar 2014 10:28:24 -0000
+Message-Id: <160432677295.22617.5714645838404350325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/dbx500
-    old: 8baf3bf4945915be70d37da49a7f237fd4871e79
-    new: 80c48e72f831bbfea4bf58d8e78ff2b18c90ec17
+  - ref: refs/heads/irq/core
+    old: e9df9e221665d40928e25a02c2700ac12eda7270
+    new: d532676cc7329e1088702ccb0015942cc370b954
