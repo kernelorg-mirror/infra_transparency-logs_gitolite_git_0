@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Wed, 19 Mar 2014 04:30:22 -0000
-Message-Id: <160432677010.22617.13839637258857167054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 19 Mar 2014 04:41:12 -0000
+Message-Id: <160432677017.22617.9621900169582032943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/backport/ltsi-3.4.81/h2-base-27
-    old: 0000000000000000000000000000000000000000
-    new: 6b700fa4e5ebb8ec0d9df68fde6e78697920f97b
+  - ref: refs/heads/staging-next
+    old: 3c13b046d5d77fad6fc0f79ac382089b8ad1b6c3
+    new: 89509814dce2b8289b4aa3dd9e2e0060f00b71da
