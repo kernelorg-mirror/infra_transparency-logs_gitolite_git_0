@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Wed, 19 Mar 2014 19:33:04 -0000
-Message-Id: <160432677914.22617.17981503231079462339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 19 Mar 2014 19:41:01 -0000
+Message-Id: <160432677922.22617.9832181927624095006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: aa4a625088f9117f3bebfc21943c3d5d8a4cf81e
-    new: 474a41e94dfc85167e1761bfbb8bf180f90633b2
+  - ref: refs/heads/kvm-arm64/gicv3
+    old: 814c786fcaf7e3a88b1815211687ea57dc368dbc
+    new: ec88dda6ffd7222b333e7a5513365bbd84ed462e
