@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 19 Mar 2014 08:12:50 -0000
-Message-Id: <160432677228.22617.16983263727865731903@gitolite.kernel.org>
+Date: Wed, 19 Mar 2014 08:14:28 -0000
+Message-Id: <160432677236.22617.9913164325425167321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: pflykt
 repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: 95e2ca2446a909b16cbe4e0c703cbc30bbeafec3
-    new: ff015ea660882b8e87502cb9360306ab8c1232d4
+    old: ff015ea660882b8e87502cb9360306ab8c1232d4
+    new: 8198bb49b0887d014a8873e3e140f12cbd851f9e
