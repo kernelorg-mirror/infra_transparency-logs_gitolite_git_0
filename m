@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gong.chen/mce-test
-Date: Wed, 19 Mar 2014 06:43:49 -0000
-Message-Id: <160432677169.22617.12230096639066995336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 19 Mar 2014 06:59:19 -0000
+Message-Id: <160432677175.22617.13138431492147286599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gong.chen
-repo: pub/scm/linux/kernel/git/gong.chen/mce-test
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: b3fdfaa7a025b68f30913c9cc7a8fe4ae9c7ed7f
-    new: 2bed17bd6faeb5e9fcf24b487d22e0b21ce97c79
+  - ref: refs/tags/next-20131219
+    old: 1d1d6bb97c2d2004f6c0756619b524a9ba056ad4
+    new: 0000000000000000000000000000000000000000
