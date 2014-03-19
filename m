@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 19 Mar 2014 17:04:13 -0000
-Message-Id: <160432677850.22617.6817689953080131412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 19 Mar 2014 17:15:33 -0000
+Message-Id: <160432677857.22617.11856692100431254041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/char-misc-next
-    old: a05f8f86e49749f239c49257db1d3ac6f474f0dd
-    new: 1b3fa22e0234d613df967445cd34807e10fa54fa
+  - ref: refs/tags/pci-v3.14-fixes-3
+    old: 0000000000000000000000000000000000000000
+    new: 62b0e3d0ea9d81ddd86cdb67f0f90b44ee59a9b3
