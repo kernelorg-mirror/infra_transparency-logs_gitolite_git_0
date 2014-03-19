@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Wed, 19 Mar 2014 01:28:06 -0000
-Message-Id: <160432676934.22617.14725592946391586704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 19 Mar 2014 01:31:33 -0000
+Message-Id: <160432676941.22617.6339146320325109953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/mm/madv_free_v1r2
-    old: 0000000000000000000000000000000000000000
-    new: 12841fdcbc1f86661a4f90b7949f6188efdcc21f
+  - ref: refs/heads/bleeding-edge
+    old: 6bbbca39351d860a8a8424d30e4f75f3fd2acc3a
+    new: d800ba1dc9305e8154efed5b7aa5cd714f1e7065
