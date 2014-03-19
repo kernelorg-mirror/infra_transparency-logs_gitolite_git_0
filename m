@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Wed, 19 Mar 2014 15:22:52 -0000
-Message-Id: <160432677681.22617.3413432462447392253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 19 Mar 2014 15:31:32 -0000
+Message-Id: <160432677688.22617.17292716935191728252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: steve
-repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 428fd95d859b24fea448380fa21ad6d841b34241
-    new: f45dc26deda00d77ae96b11612c353fff7d93e09
+    old: 13ce99e3608fc4b771e94b5d846ba84969f84771
+    new: f8819b588b6a6b7e3ab14a239242e6e38c61f6bc
