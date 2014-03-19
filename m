@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Wed, 19 Mar 2014 01:11:00 -0000
-Message-Id: <160432676910.22617.9721537964384894317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Wed, 19 Mar 2014 01:25:36 -0000
+Message-Id: <160432676918.22617.14689337652336058408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/master
-    old: df2467cdc815bcb879c32cc844d1ff8d3b15eb8f
-    new: 2a0091dfbbdad8c8ecc35377b79675eaaece5dbf
+  - ref: refs/heads/mm/madv_free_v1r3
+    old: 0000000000000000000000000000000000000000
+    new: fb29bd16dd43e3bb61589f54b8bd1902aae31712
