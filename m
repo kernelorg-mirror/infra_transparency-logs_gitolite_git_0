@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Wed, 19 Mar 2014 14:44:00 -0000
-Message-Id: <160432677625.22617.9758317107319088342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Wed, 19 Mar 2014 15:04:57 -0000
+Message-Id: <160432677636.22617.10430081282173977525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/devel
-    old: 512cae160544077c15f38aa16a918f7c758d6e68
-    new: d9276280e38d82372199645120e3af7756b4e061
+  - ref: refs/heads/for-3.15-insitu-comp
+    old: 0e363dd1dada72b7fd565ab86c82406c6833a1f9
+    new: 9f4a9b9052aea8ca5108af657ddee726e033c9d9
