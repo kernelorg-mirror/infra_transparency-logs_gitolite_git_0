@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Thu, 20 Mar 2014 01:18:52 -0000
-Message-Id: <160432678307.22617.8043613663393391961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 20 Mar 2014 01:38:03 -0000
+Message-Id: <160432678317.22617.8647127356008387640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/perf/field-v3
-    old: 0000000000000000000000000000000000000000
-    new: d556f166a0b21c64ae125a61ca8ccbd241d04de5
+  - ref: refs/heads/master
+    old: d10262add48d64f55130485fd439716e06e3b196
+    new: 6e4f16b5e7a6fe12875869edf20fab64cf2d9177
