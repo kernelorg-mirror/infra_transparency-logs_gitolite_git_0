@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 20 Mar 2014 09:13:23 -0000
-Message-Id: <160432678787.22617.5619765975109450804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Thu, 20 Mar 2014 09:14:48 -0000
+Message-Id: <160432678797.22617.1717509714785230664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/work/dss-dt-pyra
-    old: 27bbe7840a7799dd8505b40f2bbe5872a76931d7
-    new: c312cba3b81a40af6fcec61a57d7687b9770d6be
+  - ref: refs/heads/lejun/mixed-mode
+    old: e3c7c69965e75836fa29a6548620096926c0641d
+    new: 60c564cd964236adf5a085e1885573072d3843fd
