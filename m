@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 20 Mar 2014 15:08:13 -0000
-Message-Id: <160432679158.22617.3561675463002098388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Thu, 20 Mar 2014 15:10:36 -0000
+Message-Id: <160432679164.22617.10026676505902639228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/master
-    old: fa389e220254c69ffae0d403eac4146171062d08
-    new: 887843961c4b4681ee993c36d4997bf4b4aa8253
-  - ref: refs/tags/v3.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
+  - ref: refs/heads/for-3.15
+    old: 1b9aba49eab5e85b0d3de8ba630cda6d68546297
+    new: e1b2dc176f2d5be7952c47a4e4e8f3b06a90db1c
+  - ref: refs/heads/for-next
+    old: 57e81d426f7fa7511df9b4e7e37556979c059744
+    new: 7a7fc4540679c652d1b4dfc597a4d1ee4a981d3a
