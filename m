@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Thu, 20 Mar 2014 18:43:58 -0000
-Message-Id: <160432679415.22617.14739809136490058810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 20 Mar 2014 18:49:45 -0000
+Message-Id: <160432679423.22617.1426695659998805279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/v3.15-next/s2r-pm-samsung-2
-    old: c4c82a7165e758b18a6ff2a1c6cbae147fa6d344
-    new: 7b7850f20b9ad2ae46bb57a4c02129797277c4c3
+  - ref: refs/heads/for-next
+    old: 266c583eb3108d1d5e8887a231168d95e7b7ed76
+    new: 2ef30d539ae450430aa5781fd9731ee46435b0be
