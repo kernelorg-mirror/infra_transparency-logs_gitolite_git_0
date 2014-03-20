@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Thu, 20 Mar 2014 11:21:20 -0000
-Message-Id: <160432678843.22617.9381786930325897829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 20 Mar 2014 11:21:45 -0000
+Message-Id: <160432678850.22617.11223151750202334192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/efivars-compat
-    old: 83b6f1d4879188722065ee4256aa382ad0ad6c4f
-    new: b0baea2289eb1c7bacb4c87871aae8a51e1edab6
+  - ref: refs/heads/kvm-arm64/gicv3
+    old: 0cfe4bad832e4330a3c0e2f9b136784ac3d1cd41
+    new: 61821279820897b44f7fb7e93b080b6141c48546
