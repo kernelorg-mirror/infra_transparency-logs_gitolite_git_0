@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 20 Mar 2014 23:32:09 -0000
-Message-Id: <160432679834.22617.4861207117700600351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 20 Mar 2014 23:52:11 -0000
+Message-Id: <160432679845.22617.4013971458936803851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/x86/cpu
-    old: 3e2ae0fed2a12ef72dea787db4c25466f9d89207
-    new: 69f2366c9456d0ce784cf5aba87ee77eeadc1d5e
+  - ref: refs/heads/master
+    old: db290902fb3e0d0e42d39c8c995072f404192beb
+    new: 1bad367a5db7fde7178da1e673a9fa6e4ab1fac7
