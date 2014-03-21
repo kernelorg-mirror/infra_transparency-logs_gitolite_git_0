@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
-Date: Fri, 21 Mar 2014 15:05:30 -0000
-Message-Id: <160432680465.22617.190222390671439248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 21 Mar 2014 15:07:45 -0000
+Message-Id: <160432680473.22617.7933769848473463957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sarah
-repo: pub/scm/linux/kernel/git/sarah/xhci
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/for-usb-next-adventure
-    old: 0000000000000000000000000000000000000000
-    new: 2f7ceb0805943781696818cc1f14af13f418ca16
+  - ref: refs/heads/untested-mnt_hash
+    old: 8be18007961a7382d1dd05769f09ea72720b9645
+    new: 79bbc437f589bf2afdfe93361685f99b63086fd6
