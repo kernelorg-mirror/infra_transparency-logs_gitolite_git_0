@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 21 Mar 2014 17:29:55 -0000
-Message-Id: <160432680627.22617.12096185386925926341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 21 Mar 2014 17:34:09 -0000
+Message-Id: <160432680635.22617.6065207226390917992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/topic/atmel
-    old: 5bdfd491a01955727a6b2382534ec7760174863e
-    new: 54f4c51cc1634ab91074389dd6809af938a72778
+  - ref: refs/heads/pending
+    old: 960dfc4eb23a28495276b02604d7458e0e1a1ed8
+    new: 55b2685cd60151d2da456ab640f41f67e4a2ed41
