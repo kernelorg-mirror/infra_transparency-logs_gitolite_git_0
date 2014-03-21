@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 21 Mar 2014 14:50:03 -0000
-Message-Id: <160432680438.22617.2185253611236172058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sarah/xhci
+Date: Fri, 21 Mar 2014 15:00:24 -0000
+Message-Id: <160432680448.22617.14137688423138202936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sarah
+repo: pub/scm/linux/kernel/git/sarah/xhci
 changes:
-  - ref: refs/heads/for-3.15/core
-    old: 676141e48af7463717896352e69c10f945ac22dd
-    new: c00d0e50d34401b4f46e8b804231ceeb4f810289
-  - ref: refs/heads/for-next
-    old: 75e14e1b3ba735ac436b91bedfd8e250dfb5e0ee
-    new: c684fdd7aff886079f3d9248459ec0f123b1975e
-  - ref: refs/heads/master
-    old: 9a15c944f76cffa5581959cefe709c7c4ea26994
-    new: 08edb33c4e1b810011f21d7705811b7b9a0535f0
+  - ref: refs/heads/for-usb-next
+    old: 7969943789df1196faa9ba67518d83fd93e4f9f6
+    new: 03d85053b611b6611e027a54fd5a1f188844cae0
+  - ref: refs/tags/for-usb-next-adventure
+    old: 0000000000000000000000000000000000000000
+    new: 76872952f4b80b4a60f41f25c705820082f0cfe2
