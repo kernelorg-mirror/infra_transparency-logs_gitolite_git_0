@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 21 Mar 2014 13:15:28 -0000
-Message-Id: <160432680312.22617.4857528552063902818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 21 Mar 2014 13:46:15 -0000
+Message-Id: <160432680322.22617.18412700447051922126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/for-next
-    old: cb1deb5fc1fded22401c0e9ca6bda056a7f1b553
-    new: d88471cb8b17a72b1edf5ab62e1704d78373c066
+  - ref: refs/heads/3.15/fbdev
+    old: 0000000000000000000000000000000000000000
+    new: b12c8a2b5cdbc7685032e1645fc4591974c0267d
+  - ref: refs/heads/3.15/fb-reorder
+    old: 0000000000000000000000000000000000000000
+    new: a1fd56fc812e29931f68acd05893f095a5ce5473
