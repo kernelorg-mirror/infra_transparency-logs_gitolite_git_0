@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Fri, 21 Mar 2014 05:26:33 -0000
-Message-Id: <160432680020.22617.4449463044963870412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 21 Mar 2014 05:28:17 -0000
+Message-Id: <160432680028.22617.18209667661018675462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/dmabuf-sync
-    old: ef1a2f98836bc634b3d1ae3813f7915d0bb05780
-    new: 4c3e562c1404891efbcb033a56ed127a458aad53
+  - ref: refs/heads/misc
+    old: 1de14f4f29842cb4a3fe4606c7d63abf7c2c142e
+    new: 302d68fe4fff79e3f5af02e89b6fcf356eba9c33
