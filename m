@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Sat, 22 Mar 2014 22:13:16 -0000
-Message-Id: <160432681656.22617.14005046555946346010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Sat, 22 Mar 2014 23:21:26 -0000
+Message-Id: <160432681662.22617.16839557386400230476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/arm-randconfig
-    old: 84b1b500893e389422d9df246e0f98e49893667d
-    new: e65d61db588a057b5cbc3ba9bc8110819e05d748
+  - ref: refs/heads/for-next
+    old: b3fd256af58b7a23fc5db0c043592538af20a5de
+    new: 0000000000000000000000000000000000000000
