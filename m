@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 24 Mar 2014 05:42:21 -0000
-Message-Id: <160432682273.22617.4372140469260501941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Mon, 24 Mar 2014 05:56:55 -0000
+Message-Id: <160432682285.22617.16255801604595846710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
-  - ref: refs/heads/experimental
-    old: 0d92cfa5172fcec8f991a1d0fe35cb53f6892f7b
-    new: 062474ceda814541816ec1240edea66ab87a5138
+  - ref: refs/heads/autofs-5.0.public
+    old: 3d4c9d156c065afd0b38491cec4367b1ecbae24a
+    new: 0000000000000000000000000000000000000000
