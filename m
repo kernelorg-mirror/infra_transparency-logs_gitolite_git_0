@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 24 Mar 2014 19:08:52 -0000
-Message-Id: <160432683105.22617.14363029302842375771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Mon, 24 Mar 2014 19:10:43 -0000
+Message-Id: <160432683116.22617.590822098200737416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/master
-    old: ebf4ad955d3e26d4d2a33709624fc7b5b9d3b969
-    new: c27f0872a3448c46e561e226b5b97f77187b06d2
+  - ref: refs/heads/mm/vrange_madv_free
+    old: e8f5a03ec89c9e812757c16309d4786d3eb530e4
+    new: 0000000000000000000000000000000000000000
