@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 24 Mar 2014 20:29:51 -0000
-Message-Id: <160432683245.22617.4700390906827044663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
+Date: Mon, 24 Mar 2014 20:30:14 -0000
+Message-Id: <160432683256.22617.14446739733759337537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/keystone
 changes:
-  - ref: refs/heads/experimental
-    old: c9197500bce0e677a2e130b456148532d6d593ee
-    new: 207c7880c844c52f1ba785b95240c4ac0adf8d12
+  - ref: refs/heads/for_3.14-rcx/clk-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 565bbdcd3b91523b4142587c00206302e091a23e
