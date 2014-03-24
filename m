@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 24 Mar 2014 17:55:22 -0000
-Message-Id: <160432682993.22617.2702914862881033422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 24 Mar 2014 18:20:34 -0000
+Message-Id: <160432683001.22617.1310080225727649287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: ad7f1757c03122506525c90d3d519a38aa1ceac2
-    new: 6d59d9d086e4ca54aeea0fff4494c344d949e6c8
+  - ref: refs/heads/perf/core_mmaps
+    old: 30dc82fcc9773052b0c5abe569c8be0f37aaa7c1
+    new: 0000000000000000000000000000000000000000
