@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Mon, 24 Mar 2014 06:05:31 -0000
-Message-Id: <160432682321.22617.13049136654304302720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Mon, 24 Mar 2014 06:30:38 -0000
+Message-Id: <160432682332.22617.10062441351591967092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/autofs-5.0
-    old: a0230be86a5b2db48602b322dfb5ded642f789d3
-    new: e3869bf9d1549988d977575fd0a9d4091873f708
+  - ref: refs/heads/master
+    old: 192c80a2499cf2571924081c646262036d841484
+    new: ccfe20d96026838c4698f70ee06add12d16855b2
