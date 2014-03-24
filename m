@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 24 Mar 2014 15:44:26 -0000
-Message-Id: <160432682902.22617.354418946630216134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Mon, 24 Mar 2014 16:05:51 -0000
+Message-Id: <160432682908.22617.12733983018776736441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: d68fa6ba694837387e8fd1840b693a655558732e
-    new: 8396215d4865d66be9cdfcec8d135862e1fd98d1
+  - ref: refs/heads/next
+    old: 5c0426dcd3868deef97c2039275ee5af0a32b28d
+    new: 47fc77cc704ea0ff839f8240894ed8e0be398adf
