@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 24 Mar 2014 09:16:55 -0000
-Message-Id: <160432682491.22617.16717604095106840922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 24 Mar 2014 09:57:11 -0000
+Message-Id: <160432682500.22617.13122228254783707926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/devel
-    old: d9276280e38d82372199645120e3af7756b4e061
-    new: d3eeee36dbb4bba51df5119d8f30d749ee038fdc
+  - ref: refs/heads/renesas-drivers
+    old: 0000000000000000000000000000000000000000
+    new: fb68de5fa4bdf8b6b9073956abeba4b7ba51f256
