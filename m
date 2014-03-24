@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 24 Mar 2014 16:54:26 -0000
-Message-Id: <160432682945.22617.11560312727201710571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/multipath/hare/multipath-tools
+Date: Mon, 24 Mar 2014 16:59:11 -0000
+Message-Id: <160432682956.22617.2748159296314519428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: hare
+repo: pub/scm/linux/storage/multipath/hare/multipath-tools
 changes:
-  - ref: refs/heads/for-upstream
-    old: 40b552aa5a0bfa785bc7ddb5c2d7965b1e0bb08d
-    new: 8396215d4865d66be9cdfcec8d135862e1fd98d1
+  - ref: refs/heads/sles11-sp3
+    old: bacff8f5d6666f8d995ad145f3f7ed4748de1306
+    new: c2686a6952d9589096e7d863ed1eb9f8e7b3a1b6
