@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Mon, 24 Mar 2014 22:25:54 -0000
-Message-Id: <160432683357.22617.4852745980806144585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Mon, 24 Mar 2014 22:31:00 -0000
+Message-Id: <160432683369.22617.9059666602894847044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/x86/amd
-    old: e8d2d82d4a73f37b3270e4fd19ba83e48b589656
-    new: a919a018cccf999aa56d7f9adeae0525b01b7434
-  - ref: refs/heads/x86/vt-d
-    old: 75f05569d0e51f6332a291c82abbeb7c8262e32d
-    new: cf04eee8bf0e842dd73a64d02cdcdcbb31b0102c
+  - ref: refs/heads/v3.4-rt-rebase
+    old: 87931f854803fc697e8ccd1d67b45dc4a8e30cab
+    new: 420c2c81f3c3845645a96ad1c674c33403a06e5b
+  - ref: refs/tags/v3.4.84-rt105-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 56ebaf659f0d38ef32436e806fa50402ccde23fd
