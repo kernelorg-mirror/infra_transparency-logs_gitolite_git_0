@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 25 Mar 2014 18:05:24 -0000
-Message-Id: <160432683942.22617.11482004572412149302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Tue, 25 Mar 2014 18:07:48 -0000
+Message-Id: <160432683949.22617.10418403779431307206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/topic/coldfire
-    old: 2271cf124a2763b7252887814a7fc8a844767e8f
-    new: 8023d384ff5c55a431c1a9a84cd76648d43ba7d8
+  - ref: refs/heads/ps3-queue
+    old: 4fd6e2ece4d4a3408dd74faf481cacfe623a14a3
+    new: 2323ae81ea953470b13fd3e717d8d1374751e421
