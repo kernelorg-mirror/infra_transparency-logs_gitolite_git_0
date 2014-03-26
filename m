@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Wed, 26 Mar 2014 06:34:14 -0000
-Message-Id: <160432684470.22617.15554597226654593573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 26 Mar 2014 06:35:15 -0000
+Message-Id: <160432684477.22617.3635632494888946147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/master
-    old: 0039167ecbd502e68fd6f68510fe6c50d5fa55ce
-    new: 892a1588f9713d943adc86fb554026a23049e932
+    old: 2e55bcaeeb29dd86419550e52848fedbe4d73c4d
+    new: a7dc2c8052bd5ab9a5305dc7106b90cf9d5a827c
