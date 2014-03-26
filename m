@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Wed, 26 Mar 2014 18:02:55 -0000
-Message-Id: <160432684973.22617.16974433847375625579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 26 Mar 2014 18:29:52 -0000
+Message-Id: <160432684983.22617.18336629782691646996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: padovan
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/master
-    old: e74dbb73271c5c3e822af3aa66c9a28bf7dbfbfd
-    new: b58ce1679add05c0754c70cc30c04b95faa20ae5
+  - ref: refs/heads/for-upstream
+    old: 8396215d4865d66be9cdfcec8d135862e1fd98d1
+    new: e8b1ab9e6d30394e0df3e4f60bf56c4dc9bf0863
