@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 26 Mar 2014 00:27:05 -0000
-Message-Id: <160432684347.22617.7975268301053562490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Wed, 26 Mar 2014 00:27:57 -0000
+Message-Id: <160432684356.22617.53402490593711103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/x86/vdso
-    old: 26f5ef2e3c3c18f1dc31461ddf1db00b014edcd4
-    new: b9a4a56c1e5c72eac92d18aa48250a8c965632be
+  - ref: refs/heads/kmod-changes
+    old: 0000000000000000000000000000000000000000
+    new: c5bf5ebe323ed06526b19ddfbb8a718fa18ca832
