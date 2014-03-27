@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 27 Mar 2014 17:02:29 -0000
-Message-Id: <160432685908.22617.9011121313785387856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 27 Mar 2014 17:12:05 -0000
+Message-Id: <160432685918.22617.30616013938334531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/core/workqueue-anon-sysfs-v2
-    old: 0000000000000000000000000000000000000000
-    new: c0142744c17e2c5a1d0f83c068bdbc5ba29f549c
+  - ref: refs/heads/master
+    old: fcb144b5df260d5005165589f958594facf1d6ae
+    new: b5b6bc32a380cf3d40dd0019e900815a06f6dc3b
