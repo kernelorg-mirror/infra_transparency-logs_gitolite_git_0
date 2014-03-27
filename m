@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 27 Mar 2014 16:51:59 -0000
-Message-Id: <160432685888.22617.8927326734007796987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 27 Mar 2014 17:00:25 -0000
+Message-Id: <160432685894.22617.9149159580180318307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/tty-omap-uart
-    old: 91103e1c067c80258e2232327c96a9b1687578bd
-    new: cc1ab662f42f30dc53d9a0bda88aafb470cabd5e
+  - ref: refs/heads/depends/sunxi-clock
+    old: 0000000000000000000000000000000000000000
+    new: fd1b22f6fb3b31980b80505ac9d86521569ed2ee
