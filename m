@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Thu, 27 Mar 2014 10:51:58 -0000
-Message-Id: <160432685505.22617.14381831032916883839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Thu, 27 Mar 2014 10:56:02 -0000
+Message-Id: <160432685511.22617.1358398180982769801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/for-next
-    old: 5f21410350bdb2805c7de66efa7c9b488d838380
-    new: cdf85bb31cde7254e3e97c991fa17827ce1c1b0c
+  - ref: refs/heads/topic/mmio
+    old: 0000000000000000000000000000000000000000
+    new: 932580409a9dacbf42215fa737bf06ae2c0aa624
