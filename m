@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Thu, 27 Mar 2014 08:25:54 -0000
-Message-Id: <160432685346.22617.1644195497932379881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 27 Mar 2014 08:39:32 -0000
+Message-Id: <160432685357.22617.17479105820742031725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/renesas-drivers-2014-03-26
-    old: 0000000000000000000000000000000000000000
-    new: d41edbab6e61a8c2285b241d977faeea9ea864c8
+  - ref: refs/heads/master
+    old: a1ff83497a4f086b28b00821cdc6e258b5a15872
+    new: 0f4187f3e5ff59ad45aef95b17d9e54ced4f8529
