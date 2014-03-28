@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 28 Mar 2014 07:56:56 -0000
-Message-Id: <160432686679.22617.6967377520958607945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Fri, 28 Mar 2014 08:12:48 -0000
+Message-Id: <160432686690.22617.3449398516880973882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: f2a67d0c27c5c018ed592116f1e1577aa041d73d
-    new: a9965d73fdc9684bb55ae8be4f0ddc8067dca1c8
+  - ref: refs/heads/master
+    old: f42544234239ecb6985e2b47c53a3c6b547a6599
+    new: 9aa55d37dad31e45da074642171f14907a2da8fa
