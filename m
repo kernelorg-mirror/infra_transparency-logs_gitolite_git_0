@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Fri, 28 Mar 2014 03:48:39 -0000
-Message-Id: <160432686515.22617.6994862893133034766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 28 Mar 2014 03:49:20 -0000
+Message-Id: <160432686522.22617.5470204495314751037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/master
-    old: e1560a18f78378bdeb53c8815184b6ec22b49e78
-    new: 07660f41faec73a19a80ba477aab26a34b1e81eb
+  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot
+    old: 48e5fa3dc99db0f76cbf2fb886b0dcfb0166ebce
+    new: 6c4e5701d5b5c83bd2b0d5273a7581988ecfe9a4
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot8
+    old: 0000000000000000000000000000000000000000
+    new: ade90be318654351320076858f1bcec36d14b7fa
