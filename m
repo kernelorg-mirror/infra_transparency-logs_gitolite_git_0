@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
-Date: Fri, 28 Mar 2014 22:12:02 -0000
-Message-Id: <160432687691.22617.12095727750267410866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 28 Mar 2014 22:12:04 -0000
+Message-Id: <160432687702.22617.15204169250177391737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesse
-repo: pub/scm/linux/kernel/git/jesse/openvswitch
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: c5a098c9419b69e781c9330bb2f15a121f3f3d1b
-    new: 0ac889bf0544512819d2c71ab175208bcf17890c
+  - ref: refs/heads/security/no_new_privs/docs_v1
+    old: 3ac371af9b91f4b70177f58ee7ee965597ead15e
+    new: 0000000000000000000000000000000000000000
