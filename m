@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 28 Mar 2014 23:21:57 -0000
-Message-Id: <160432687863.22617.10691049447136836152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Fri, 28 Mar 2014 23:52:43 -0000
+Message-Id: <160432687875.22617.7878425452211004253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/vdso/cleanups
-    old: b8b9bd85c40a81ac05a8921c28e16d09751831a2
-    new: 07414ce4b8ab1c86099c21a5ff1014415230e689
+  - ref: refs/heads/master
+    old: f217c44ebd41ce7369d2df07622b2839479183b0
+    new: 49d8137a4039c63c834827f4bfe875e27bb9c521
