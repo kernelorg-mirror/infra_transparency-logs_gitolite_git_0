@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 28 Mar 2014 02:38:29 -0000
-Message-Id: <160432686482.22617.10087119301488982963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Fri, 28 Mar 2014 02:53:26 -0000
+Message-Id: <160432686492.22617.2874184057510991353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
-  - ref: refs/heads/for-3.15
-    old: e638433b5021f59aacbfe15597beca1e706773fb
-    new: 03803ef66d22702af124d21552f90ac32da9fef5
-  - ref: refs/heads/for-next
-    old: 52cb2a129538cbf377c3c1f15781d119044bf08c
-    new: 935c4533263ec059cb12aab2a69a6b2c39d0d9ff
+  - ref: refs/heads/autofs-5.0
+    old: e3869bf9d1549988d977575fd0a9d4091873f708
+    new: 6ea6e680822376d982f92102493b90131fd011b0
