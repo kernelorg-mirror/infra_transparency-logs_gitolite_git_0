@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Fri, 28 Mar 2014 22:45:55 -0000
-Message-Id: <160432687821.22617.9822210095009519310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
+Date: Fri, 28 Mar 2014 22:52:44 -0000
+Message-Id: <160432687830.22617.13972871955419277365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/keystone
 changes:
-  - ref: refs/heads/wip/arm64-nohz
+  - ref: refs/heads/keystone/net-10g-2
     old: 0000000000000000000000000000000000000000
-    new: e10c766f758e7ca43119fa8d11c7a6a761ce8760
+    new: 68c745c61f64e34c4d1a3a442e3be97a239fca1d
