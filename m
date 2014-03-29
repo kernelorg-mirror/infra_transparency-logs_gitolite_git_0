@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Sat, 29 Mar 2014 00:36:07 -0000
-Message-Id: <160432687920.22617.7384764894891578934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Sat, 29 Mar 2014 01:42:09 -0000
+Message-Id: <160432687931.22617.5273028851027040620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 5f2feca20e0f4878fa16787bd50fcd82fb365be7
-    new: 49d8137a4039c63c834827f4bfe875e27bb9c521
+  - ref: refs/heads/for-3.15/hid-core-ll-transport-cleanup
+    old: 6fd182028c43baf1c7d017d52b0134ecadbdc447
+    new: c3d77fab51f40821de91a744e4b514e9e4e76a7c
+  - ref: refs/heads/for-next
+    old: df31872aa93ed1301da820c6e1e6fa68392140a1
+    new: 0e6c18776c2c3a8aa903bda45cffd983f0a779ea
