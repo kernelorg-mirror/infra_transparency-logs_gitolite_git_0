@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sat, 29 Mar 2014 20:14:32 -0000
-Message-Id: <160432688262.22617.2915042236589169861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Sat, 29 Mar 2014 20:17:41 -0000
+Message-Id: <160432688272.22617.7646760328285655950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/vdso/for_3.15
-    old: 0000000000000000000000000000000000000000
-    new: 0a869bce03d25619565b1eee7d69a4fd15fd203a
+  - ref: refs/heads/master
+    old: bfd2793c9559ae73ae021797f1d4b097c27f24be
+    new: c3f0dd38996d5f4e7c681099ba18cc1587155edb
