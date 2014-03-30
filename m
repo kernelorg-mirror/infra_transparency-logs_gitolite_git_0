@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Sun, 30 Mar 2014 23:36:41 -0000
-Message-Id: <160432688685.22617.13866528568388526263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Sun, 30 Mar 2014 23:37:20 -0000
+Message-Id: <160432688695.22617.6601384088093181963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
   - ref: refs/heads/master
-    old: 1e19efd1b9440c34077a59f91a72f45de39f0d20
-    new: 40d55fa51f5d95a6f055fd152fe684e7bf0e52f9
+    old: 630ed9cb39823359c1148b57e5befbc65a4dadb2
+    new: e79106fee82963daafbdf0af20a4f4c0bf64f48d
