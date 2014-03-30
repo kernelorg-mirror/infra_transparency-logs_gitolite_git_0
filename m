@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Sun, 30 Mar 2014 11:36:08 -0000
-Message-Id: <160432688515.22617.12298554255492003152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sun, 30 Mar 2014 16:19:22 -0000
+Message-Id: <160432688524.22617.927304277130642163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 896d82e9100e3bdc1cc67dd68b545052d1d4e6dd
-    new: 6125c94e6972fca79214809a43eb60e27feff3ee
+  - ref: refs/heads/dave-drm-next
+    old: 63ac07cdee6e1f2bf748ac3f28662e3c01a72496
+    new: 60f2b4af1258c05e6b037af866be81abc24438f7
