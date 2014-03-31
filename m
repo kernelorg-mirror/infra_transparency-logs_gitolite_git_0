@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 31 Mar 2014 20:30:02 -0000
-Message-Id: <160432690125.22617.9079194095985873131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 31 Mar 2014 20:32:59 -0000
+Message-Id: <160432690135.22617.4470271467786601848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: hpa
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/pci-v3.15-changes
-    old: 0000000000000000000000000000000000000000
-    new: 963ff659f6b1c688db5a013f20b9afd18480ca5f
+  - ref: refs/heads/x86-asmlinkage-for-linus
+    old: 07ba06d9d293d3c0a512f1cb9189645c6e0424e2
+    new: ef178f9238b142cc1020265e176b20d27fd02ba9
