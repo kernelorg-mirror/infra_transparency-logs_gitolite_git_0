@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 31 Mar 2014 23:29:40 -0000
-Message-Id: <160432690386.22617.3685930595033974457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Mon, 31 Mar 2014 23:34:43 -0000
+Message-Id: <160432690397.22617.5066028894570104958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/for-linus
-    old: e4e027ea2d7a59819a0384c2d1031aafc5833903
-    new: f64410ec665479d7b4b77b7519e814253ed0f686
+  - ref: refs/heads/master
+    old: 0b70195e0c3206103be991e196c26fcf168d0334
+    new: bc0c715167c68ac2e737e221a80fc2a413f48155
