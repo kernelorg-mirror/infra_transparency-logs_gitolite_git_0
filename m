@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 31 Mar 2014 18:22:00 -0000
-Message-Id: <160432689926.22617.14722784487882392694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 31 Mar 2014 18:23:01 -0000
+Message-Id: <160432689942.22617.4102389070164998493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/next
+  - ref: refs/heads/fix/omap2-mcspi
     old: 0000000000000000000000000000000000000000
-    new: e32634f5d57f1dce88624b70a6d625915f6ea09e
+    new: 4bf5887ca9f0dd2dcfadf94f0623c6d52dba667f
