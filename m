@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 31 Mar 2014 11:49:18 -0000
-Message-Id: <160432689299.22617.17302017047126721414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 31 Mar 2014 12:21:13 -0000
+Message-Id: <160432689306.22617.7501115707927352310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/x86-apic-for-linus
-    old: 5b4d1dbc24bb6fd7179ada0f47be34e27e64decb
-    new: ea7bdc65bca8cf837a63e0ff7b75daed83222511
+  - ref: refs/heads/stable-3.12-queue
+    old: 262cbba78a2c4bd05f58bb3a794c142175536507
+    new: 28aefe571433dabe4cc650f4fe10b547326e6dad
