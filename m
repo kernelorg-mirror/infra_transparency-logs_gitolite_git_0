@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Mon, 31 Mar 2014 23:34:43 -0000
-Message-Id: <160432690397.22617.5066028894570104958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Mon, 31 Mar 2014 23:45:35 -0000
+Message-Id: <160432690407.22617.7949420316533261346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/master
-    old: 0b70195e0c3206103be991e196c26fcf168d0334
-    new: bc0c715167c68ac2e737e221a80fc2a413f48155
+  - ref: refs/heads/crash-virtconsole
+    old: 0000000000000000000000000000000000000000
+    new: c55df415154e6331a1dc96a5e2ffcf5c684fc2f9
