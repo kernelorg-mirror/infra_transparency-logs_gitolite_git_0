@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Mon, 31 Mar 2014 23:28:10 -0000
-Message-Id: <160432690376.22617.5251308368190814924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 31 Mar 2014 23:29:40 -0000
+Message-Id: <160432690386.22617.3685930595033974457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 8ec1dd51ea6ac0d85ccac3ff7127410a19e012c5
-    new: 6c077a1b7ded3f15ce79136f501f9bd237383295
+  - ref: refs/heads/for-linus
+    old: e4e027ea2d7a59819a0384c2d1031aafc5833903
+    new: f64410ec665479d7b4b77b7519e814253ed0f686
