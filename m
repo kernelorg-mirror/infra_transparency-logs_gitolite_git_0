@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 31 Mar 2014 16:33:25 -0000
-Message-Id: <160432689728.22617.5681622650057435226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 31 Mar 2014 16:50:38 -0000
+Message-Id: <160432689735.22617.7924042244894920784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/pstore
-    old: 3bd11cf56e4d9c9a79c0c1a4ebe381c674ec9709
-    new: c78d3e96231759d0d3872ec96f78eac204649ff3
+  - ref: refs/tags/please-pull-cmci-storm
+    old: 0000000000000000000000000000000000000000
+    new: b2e014af0eef3ca2c290e1c9282a77e2b8835968
