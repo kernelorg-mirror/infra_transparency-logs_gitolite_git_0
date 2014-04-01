@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 01 Apr 2014 21:16:30 -0000
-Message-Id: <160432692087.22617.11600602540469222766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Tue, 01 Apr 2014 21:37:57 -0000
+Message-Id: <160432692096.22617.9490578700809520955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/tags/v3.14
-    old: 0000000000000000000000000000000000000000
-    new: f2378b14895ac79c325abe3c933744a26465e570
-  - ref: refs/tags/v3.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
-  - ref: refs/tags/v3.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 38b8c3135dd6ee173ba865c772162375bb4b6ab0
+  - ref: refs/heads/master
+    old: bc0c715167c68ac2e737e221a80fc2a413f48155
+    new: 01d32f6e5a3f709a90aadbb73723e77a96d67cb2
