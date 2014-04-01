@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 01 Apr 2014 21:16:21 -0000
-Message-Id: <160432692080.22617.14135104651559884849@gitolite.kernel.org>
+Date: Tue, 01 Apr 2014 21:16:30 -0000
+Message-Id: <160432692087.22617.11600602540469222766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,12 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: c60f7d5a8e7c639de5d9dfe07e1e91d302d506e4
-    new: 455c6fdbd219161bd09b1165f11699d6d73de11c
-  - ref: refs/heads/h3600
+  - ref: refs/tags/v3.14
     old: 0000000000000000000000000000000000000000
-    new: 681f6878e9c0b3379f773188dccec98a0afe3cfb
+    new: f2378b14895ac79c325abe3c933744a26465e570
+  - ref: refs/tags/v3.14-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
+  - ref: refs/tags/v3.14-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 38b8c3135dd6ee173ba865c772162375bb4b6ab0
