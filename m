@@ -1,22 +1,37 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Tue, 01 Apr 2014 03:50:59 -0000
-Message-Id: <160432690889.22617.7024948271918109769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
+Date: Tue, 01 Apr 2014 04:17:58 -0000
+Message-Id: <160432690898.22617.3443230778925178378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: vapier
+repo: pub/scm/linux/kernel/git/vapier/blackfin
 changes:
-  - ref: refs/heads/master
-    old: fedc1ed0f11be666de066b0c78443254736a942e
-    new: 01d5f3b598b18a5035426c30801adf65822dbd0c
-  - ref: refs/heads/modules-next
-    old: 57673c2b0baa900dddae3b9eb3d7748ebf550eb3
-    new: 22c9bcad859d5c969289b3b37084a96c621f8f2c
-  - ref: refs/heads/pending-rebases
-    old: ad248fcb9789e224250928e58c96cb22ba123bbe
-    new: 142f43572b95f50e8af70297b0609d2e3d16f23e
+  - ref: refs/tags/v3.14
+    old: 0000000000000000000000000000000000000000
+    new: f2378b14895ac79c325abe3c933744a26465e570
+  - ref: refs/tags/v3.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
+  - ref: refs/tags/v3.14-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
+  - ref: refs/tags/v3.14-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 94de4401e66c81c0a55db01011f770a73eaa79c6
+  - ref: refs/tags/v3.14-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 5b2ddfdea1e0dc3e0ce8c427b187a86ba12c1e01
+  - ref: refs/tags/v3.14-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 4a5d07cddee1adcf08db8036f32062912ae8654b
+  - ref: refs/tags/v3.14-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
+  - ref: refs/tags/v3.14-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 38b8c3135dd6ee173ba865c772162375bb4b6ab0
