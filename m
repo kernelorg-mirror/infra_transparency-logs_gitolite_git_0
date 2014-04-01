@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 01 Apr 2014 08:40:29 -0000
-Message-Id: <160432691102.22617.15533652897224803439@gitolite.kernel.org>
+Date: Tue, 01 Apr 2014 08:45:30 -0000
+Message-Id: <160432691111.22617.12717432546620715789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/timers-nohz-for-linus
-    old: c2e7fcf53c3cb02b4ada1c66a9bc8a4d97d58aba
-    new: 073d8224d299528778e90773becd1e890953443c
+  - ref: refs/heads/x86-threadinfo-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 6cce16f99d7be23cec7cabdf32a8166eec6e5393
