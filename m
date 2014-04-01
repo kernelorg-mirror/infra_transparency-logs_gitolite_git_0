@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Tue, 01 Apr 2014 07:44:24 -0000
-Message-Id: <160432691020.22617.7746663483450574542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Tue, 01 Apr 2014 07:53:58 -0000
+Message-Id: <160432691028.22617.1927390748648349871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
   - ref: refs/heads/master
-    old: 7698bae699639892d639b8a9c270efdb8c46725c
-    new: 6e71132697e13a56625bac0bc51392e8f819c6de
+    old: ca145a6c3601e973ea384e93ac371ecc4a4b7f18
+    new: 30824850c9a3e13f65f579299661d8435c5d2358
