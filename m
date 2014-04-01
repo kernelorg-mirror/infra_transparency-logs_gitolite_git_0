@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 01 Apr 2014 09:14:20 -0000
-Message-Id: <160432691202.22617.1380141048516238359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Tue, 01 Apr 2014 09:24:36 -0000
+Message-Id: <160432691211.22617.11404142279662399031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/irq-core-for-linus
-    old: 0668d3065128d39449c097e62dbdb5707820137d
-    new: 1b422ecd27866985b9f35d0d2b5ae6e9122dd4c0
+  - ref: refs/heads/master
+    old: ee97dc7db4cbda33e4241c2d85b42d1835bc8a35
+    new: 8ceee72808d1ae3fb191284afc2257a2be964725
