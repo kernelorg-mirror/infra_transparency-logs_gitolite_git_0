@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 01 Apr 2014 08:32:51 -0000
-Message-Id: <160432691080.22617.14637285124283295929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 01 Apr 2014 08:33:13 -0000
+Message-Id: <160432691091.22617.10280080712538834213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/x86-cpufeature-for-linus
-    old: e7d820a5e549b3eb6c3f9467507566565646a669
-    new: da4aaa7d860c63a1bfd3c73cf8309afe2840c5b9
+  - ref: refs/heads/master
+    old: 3b933c950f8435cf2a2c2c2720007a1a7aa83cff
+    new: adaf6d26ceca142517813bc8de91b7bc54d2a55a
