@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 02 Apr 2014 20:09:44 -0000
-Message-Id: <160432695142.22617.2902149221330946254@gitolite.kernel.org>
+Date: Wed, 02 Apr 2014 20:09:49 -0000
+Message-Id: <160432695150.22617.7734759442225323174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/speed
-    old: 3c604de496d7568b3fddb9f2531630aa89908186
+  - ref: refs/heads/topic/spidev
+    old: 4189a728ae26832edfabca300313e7fef2818d6f
     new: 0000000000000000000000000000000000000000
