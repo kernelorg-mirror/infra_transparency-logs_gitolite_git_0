@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y
-Date: Wed, 02 Apr 2014 00:00:34 -0000
-Message-Id: <160432692250.22617.11796462544216012801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 02 Apr 2014 00:11:31 -0000
+Message-Id: <160432692261.22617.10178235729236128529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/linux-3.2.y
-    old: 39716f2c8648f3d26934c44a79c14a4e6298a920
-    new: e08e9457eeba01608645e398c7e69b2fb40e31a9
   - ref: refs/heads/master
-    old: 39716f2c8648f3d26934c44a79c14a4e6298a920
-    new: e08e9457eeba01608645e398c7e69b2fb40e31a9
-  - ref: refs/tags/v3.2.56
-    old: 0000000000000000000000000000000000000000
-    new: b946d875e24d6d8a537d78c351a1c941cdd5c03b
+    old: c00869f1ae6a8fa49802d5e60d843b7051a112ec
+    new: 00fdf13a2e9f313a044288aa59d3b8ec29ff904a
