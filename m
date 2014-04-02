@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 02 Apr 2014 19:33:37 -0000
-Message-Id: <160432693257.22617.9778924164572279602@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
+Date: Wed, 02 Apr 2014 19:35:09 -0000
+Message-Id: <160432693267.22617.14349578022951950517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nftables
 changes:
-  - ref: refs/heads/for-next
-    old: acd977c5f2d8b07070cc3f7db97d4844cd2d36de
-    new: 098a6fedd186f5ddab73f8c4d1818f88fdc66afe
+  - ref: refs/heads/master
+    old: 896d82e9100e3bdc1cc67dd68b545052d1d4e6dd
+    new: 2c96c25d114083c7661936ad4d27e6a2c46c527d
