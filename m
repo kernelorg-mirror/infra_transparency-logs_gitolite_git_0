@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 02 Apr 2014 17:52:18 -0000
-Message-Id: <160432693042.22617.17105931207460453048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Wed, 02 Apr 2014 17:58:38 -0000
+Message-Id: <160432693053.22617.7700424636241464455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/tags/v3.14
-    old: 0000000000000000000000000000000000000000
-    new: f2378b14895ac79c325abe3c933744a26465e570
-  - ref: refs/tags/v3.14-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 4a5d07cddee1adcf08db8036f32062912ae8654b
-  - ref: refs/tags/v3.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
-  - ref: refs/tags/v3.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 38b8c3135dd6ee173ba865c772162375bb4b6ab0
+  - ref: refs/heads/master
+    old: 7a263df8d3df27213c77bfb2c58a86de92fd6d17
+    new: dcec009c41a1b6822b78c87671f2ce1ad64a9504
