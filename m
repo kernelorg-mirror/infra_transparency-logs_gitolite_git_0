@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Wed, 02 Apr 2014 16:01:43 -0000
-Message-Id: <160432692875.22617.12091119408836339546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Wed, 02 Apr 2014 16:19:40 -0000
+Message-Id: <160432692886.22617.87062750045711110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/timers/nohz-ipi-for-mingo
-    old: 0000000000000000000000000000000000000000
-    new: 5a51fba02660c2e483a016575d8d7b1faa4ad3fa
+  - ref: refs/heads/for-3.15-fixes
+    old: 9c23f2cf7f6e107e85eef57fdf3049a93b6e157c
+    new: b33ce442993865180292df2a314ee5251ba38b50
+  - ref: refs/heads/for-next
+    old: 9c23f2cf7f6e107e85eef57fdf3049a93b6e157c
+    new: b33ce442993865180292df2a314ee5251ba38b50
