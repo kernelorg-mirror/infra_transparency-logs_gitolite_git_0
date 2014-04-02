@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Wed, 02 Apr 2014 15:49:24 -0000
-Message-Id: <160432692848.22617.14192532731219899781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josh/rcuhashbash
+Date: Wed, 02 Apr 2014 15:50:20 -0000
+Message-Id: <160432692855.22617.3506342173944648843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: josh
+repo: pub/scm/linux/kernel/git/josh/rcuhashbash
 changes:
-  - ref: refs/heads/devel
-    old: ae66fade660eba900d74f07222fdf47e07773d2f
-    new: 1f5aab700fb1e11cedb74d1f3e859643fe07b7f7
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: c0208be53ab9565f1694587c25db51afa6a1956d
