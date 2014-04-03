@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 03 Apr 2014 10:16:56 -0000
-Message-Id: <160432695590.22617.17558128086814029938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 03 Apr 2014 10:21:28 -0000
+Message-Id: <160432695596.22617.572674033801315108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/linux-3.10
-    old: 925bf202b9a490e2e8f4b4b0309cd9ad3070df4e
-    new: 7114f9823b40a8de279a3e64fe1f64b3471110ad
+  - ref: refs/heads/fix/omap2-mcspi
+    old: 4bf5887ca9f0dd2dcfadf94f0623c6d52dba667f
+    new: a6f936db640f56066d0728bc135c1acd4cd9e56e
