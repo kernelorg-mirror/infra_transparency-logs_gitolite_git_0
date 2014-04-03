@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 03 Apr 2014 15:28:15 -0000
-Message-Id: <160432695991.22617.6152955294089947398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Thu, 03 Apr 2014 15:30:27 -0000
+Message-Id: <160432696003.22617.3328028021845921501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/fixes
-    old: 26b0c6dd6490e338540c11b3b65e5ba9de352977
-    new: 69c0f2a16ab4e6048d252b9e4cba42b77b3c7967
   - ref: refs/heads/for-next
-    old: 26b0c6dd6490e338540c11b3b65e5ba9de352977
-    new: 69c0f2a16ab4e6048d252b9e4cba42b77b3c7967
+    old: b2b5c2f19fefca64194a978495b29aadb2ed1fa8
+    new: f7eaa7ed8fd46542275cf249cd934a366f6556bb
