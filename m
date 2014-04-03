@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 03 Apr 2014 06:35:25 -0000
-Message-Id: <160432695434.22617.5155284341265652284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 03 Apr 2014 06:58:08 -0000
+Message-Id: <160432695441.22617.7270670874072622129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/linux-3.4
-    old: 023903ba3dc004d6e2431dcf979f11f2e4e3fb81
-    new: 3a230ec1ab17e1fd91546df5778e043862c525ea
+  - ref: refs/heads/master
+    old: e920bfb1e8a5917e7b0f360d1c51d200db3acbfd
+    new: ddfea6b54cfa8f8f6c970d970318568c8a8a4c78
