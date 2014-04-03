@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 03 Apr 2014 11:48:17 -0000
-Message-Id: <160432695679.22617.1012037468390510907@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 03 Apr 2014 11:49:33 -0000
+Message-Id: <160432695690.22617.13066854086759538189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 596f3142d2b7be307a1652d59e7b93adab918437
-    new: 7cbb39d4d4d530dff12f2ff06ed6c85c504ba91a
-  - ref: refs/heads/next
-    old: 7227fc0666606b0df2c0d2966a7f4859b01bdf74
-    new: 7cbb39d4d4d530dff12f2ff06ed6c85c504ba91a
-  - ref: refs/heads/queue
-    old: 7227fc0666606b0df2c0d2966a7f4859b01bdf74
-    new: 7cbb39d4d4d530dff12f2ff06ed6c85c504ba91a
+  - ref: refs/heads/exynos-drm-next
+    old: 57314ca66d87e2a814e22a2ee74155e6cbfed8c1
+    new: 7ffebf62d87ef7df09e73f85f890b1832e5a6128
