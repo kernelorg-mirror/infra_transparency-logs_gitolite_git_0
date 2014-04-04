@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 04 Apr 2014 09:57:41 -0000
-Message-Id: <160432696933.22617.17910679586820355030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 04 Apr 2014 10:00:55 -0000
+Message-Id: <160432696940.22617.5891849173706774204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/fbdev-main-3.15
-    old: 32aa231ef831dffefa0657cd84498cd1931a6ada
-    new: 72449f51377e1e75eafde68b20021d3519e62b6c
+  - ref: refs/heads/topic/fsl-ssi
+    old: a6c2a6075b62364c8c90cde15b61790f93fabfd3
+    new: 72f954369d368a6685c4414b68f330fa486a15a2
