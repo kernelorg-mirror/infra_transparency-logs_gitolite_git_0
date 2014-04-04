@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 04 Apr 2014 07:50:38 -0000
-Message-Id: <160432696805.22617.7560992960222897820@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 04 Apr 2014 07:49:04 -0000
+Message-Id: <160432696813.22617.15893292434738352476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/work/dss-dt-pyra
-    old: c312cba3b81a40af6fcec61a57d7687b9770d6be
-    new: 8103b2212417a8e12189ca521013c8fd130db65d
+  - ref: refs/tags/renesas-drivers-v3.14-2014-04-03
+    old: 0000000000000000000000000000000000000000
+    new: a54d3e11cbeb2f75d907fd1d813416bcf8513db0
