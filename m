@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 04 Apr 2014 09:51:40 -0000
-Message-Id: <160432696924.22617.7049929913727310406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 04 Apr 2014 09:57:41 -0000
+Message-Id: <160432696933.22617.17910679586820355030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/kvmtool/fixes-3.14
-    old: acbd92c4f808adc19a3443ad6b4e7680e3937cc7
-    new: 90da14ae862a3bd65e7f1f38000ad2c4c1455054
+  - ref: refs/tags/fbdev-main-3.15
+    old: 32aa231ef831dffefa0657cd84498cd1931a6ada
+    new: 72449f51377e1e75eafde68b20021d3519e62b6c
