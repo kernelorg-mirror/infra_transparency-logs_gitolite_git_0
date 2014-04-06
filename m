@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 06 Apr 2014 06:54:51 -0000
-Message-Id: <160432698029.22617.11976460880720754975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sun, 06 Apr 2014 07:22:47 -0000
+Message-Id: <160432698040.22617.3629948229153978144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
   - ref: refs/heads/master
-    old: cc82e457b20b6d8aa0884a9087b77c28f2d1a554
-    new: 7c4a9780ae97da11b6e74432b01a2073d2686326
-  - ref: refs/tags/man-pages-3.64
-    old: 0000000000000000000000000000000000000000
-    new: ea3f42b90b2d80f78b233f274d6df518085f5662
+    old: 34c295c2b3da1a71269303645ded043a6c6de23b
+    new: 0e01f3fcc1567e5425db2fe6a106a4af234ac65e
