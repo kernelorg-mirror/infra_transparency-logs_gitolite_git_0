@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 07 Apr 2014 19:42:59 -0000
-Message-Id: <160432699398.22617.10748545683937756001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 07 Apr 2014 19:46:19 -0000
+Message-Id: <160432699407.22617.6316870938478853152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/experimental
-    old: 04535d273ee3edacd9551b2512b4e939ba20277f
-    new: a26c8bbc431b9a1b0928dff93cccb3a66736897e
+  - ref: refs/heads/staging-next
+    old: f004e559470518e7c1bf47379ee5f6d624541440
+    new: b0e2796029d26f4541e9cb1e9f54e1a7020618c6
