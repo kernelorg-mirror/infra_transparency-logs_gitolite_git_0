@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Mon, 07 Apr 2014 17:43:05 -0000
-Message-Id: <160432699068.22617.5400797738697727737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+Date: Mon, 07 Apr 2014 17:47:13 -0000
+Message-Id: <160432699080.22617.6747804608149730068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: cmarinas
+repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
 changes:
-  - ref: refs/heads/integration
-    old: c4a050bbbb5d7dab03aa720af36d8e91ed7f2ec8
-    new: 36523e95129c0e69bf1592cd009261b1c6d96e77
+  - ref: refs/heads/devel
+    old: 6ae8cfccbee46fa7542bfef4825b393749593227
+    new: fb275d98acb5fcb26c2c43d912157189aa2a87c1
+  - ref: refs/heads/upstream
+    old: ff268ff7f32bf5388b7422f0c0773d88add23423
+    new: 0420fa9426ed795eee6a5a4656da6c578b0425a9
