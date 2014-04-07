@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
-Date: Mon, 07 Apr 2014 13:56:26 -0000
-Message-Id: <160432698754.22617.5413019330089234623@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Mon, 07 Apr 2014 13:57:11 -0000
+Message-Id: <160432698762.22617.18119543870017670313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nftables
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/trans2
-    old: 0000000000000000000000000000000000000000
-    new: 5ab94a5476f1b6f56eb23dce169599049fefeb64
+  - ref: refs/heads/master
+    old: 49d8e0b59052999de577ab732b719cfbeb89504d
+    new: 29bc329f550644aa034b1581fd1ccbb6ab787d4b
