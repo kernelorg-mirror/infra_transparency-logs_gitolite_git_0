@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 07 Apr 2014 08:30:01 -0000
-Message-Id: <160432698475.22617.3875469662901330403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Mon, 07 Apr 2014 08:49:42 -0000
+Message-Id: <160432698483.22617.12842704678658691949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/mfd-for-linus-3.15
-    old: 0000000000000000000000000000000000000000
-    new: cdeca7148d58a9273f79eb959c22062501d55f3e
+  - ref: refs/tags/fbdev-omap-3.15
+    old: 0f5d9d2e7d234acb26bc98dd820cc8dd178774d6
+    new: 849034ed5dd8a7e6c832e69e960ad26338fdbc51
