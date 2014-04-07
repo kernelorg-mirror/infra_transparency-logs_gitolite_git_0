@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 07 Apr 2014 07:18:49 -0000
-Message-Id: <160432698417.22617.893866805199739346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Mon, 07 Apr 2014 07:38:47 -0000
+Message-Id: <160432698425.22617.8844191575168276332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/testing
-    old: d80e773f16f66a610e04f6875d4da84e74a8fb6c
-    new: a4859043dd41c8c1f9306da4c53d9ea019aedc94
+  - ref: refs/tags/fbdev-omap-3.15
+    old: 0000000000000000000000000000000000000000
+    new: 0f5d9d2e7d234acb26bc98dd820cc8dd178774d6
