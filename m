@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 07 Apr 2014 14:02:13 -0000
-Message-Id: <160432698780.22617.15848968578849429400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Mon, 07 Apr 2014 14:13:39 -0000
+Message-Id: <160432698791.22617.10484531449604227560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
   - ref: refs/heads/master
-    old: 29bc329f550644aa034b1581fd1ccbb6ab787d4b
-    new: 04c0956e207e3b27a700494f8dc77f902cd53731
+    old: 00fdf13a2e9f313a044288aa59d3b8ec29ff904a
+    new: c4dc06bca09bb592ce275ccbaa0c2a65cbad2022
