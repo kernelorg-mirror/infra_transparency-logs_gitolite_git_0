@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Mon, 07 Apr 2014 13:19:57 -0000
-Message-Id: <160432698715.22617.718479924401778181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Mon, 07 Apr 2014 13:42:12 -0000
+Message-Id: <160432698723.22617.2668551384277788637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/tags/stable/for-linus-3.15-tag2
-    old: 0000000000000000000000000000000000000000
-    new: 71355ead08cb2605fd80a8a50839e666f34383d2
+  - ref: refs/heads/integration
+    old: 00fdf13a2e9f313a044288aa59d3b8ec29ff904a
+    new: c4dc06bca09bb592ce275ccbaa0c2a65cbad2022
