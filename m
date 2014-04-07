@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 07 Apr 2014 20:25:53 -0000
-Message-Id: <160432699467.22617.18319263889494385488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 07 Apr 2014 20:46:13 -0000
+Message-Id: <160432699477.22617.7819176084192723154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/staging-next
-    old: 806192c07d889ab4821e396793bbcc4c7f2fad94
-    new: dda26427bd5252cbea876fe8a80050943c0dc642
+  - ref: refs/heads/cves
+    old: 1bcd40a313ab732168937f63a680948beaf60d82
+    new: 8b720a130d6ae13a526d837014bb79d923b432f5
+  - ref: refs/heads/pci
+    old: b89834f4d79070a26536cb73fe5216a2364551eb
+    new: 3d84561e84c5be90c014eaf8d5e6f922b82e353c
+  - ref: refs/tags/for_autotest
+    old: b19fd1d1e90756c7524da17248a46353dfcae83e
+    new: 5e347020ff6d94a3a9269aacc3c91c6451e93f68
+  - ref: refs/tags/for_upstream
+    old: b19fd1d1e90756c7524da17248a46353dfcae83e
+    new: 5e347020ff6d94a3a9269aacc3c91c6451e93f68
