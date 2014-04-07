@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 07 Apr 2014 20:46:13 -0000
-Message-Id: <160432699477.22617.7819176084192723154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Mon, 07 Apr 2014 20:56:55 -0000
+Message-Id: <160432699488.22617.15096711596873538927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/cves
-    old: 1bcd40a313ab732168937f63a680948beaf60d82
-    new: 8b720a130d6ae13a526d837014bb79d923b432f5
-  - ref: refs/heads/pci
-    old: b89834f4d79070a26536cb73fe5216a2364551eb
-    new: 3d84561e84c5be90c014eaf8d5e6f922b82e353c
-  - ref: refs/tags/for_autotest
-    old: b19fd1d1e90756c7524da17248a46353dfcae83e
-    new: 5e347020ff6d94a3a9269aacc3c91c6451e93f68
-  - ref: refs/tags/for_upstream
-    old: b19fd1d1e90756c7524da17248a46353dfcae83e
-    new: 5e347020ff6d94a3a9269aacc3c91c6451e93f68
+  - ref: refs/heads/for-3.15-fixes
+    old: c6b3d5bcd67c75961a1e8b9564d1475c0f194a84
+    new: 49957f8e2a43035a97d05bddefa394492a969c0d
+  - ref: refs/heads/for-next
+    old: c6b3d5bcd67c75961a1e8b9564d1475c0f194a84
+    new: 49957f8e2a43035a97d05bddefa394492a969c0d
+  - ref: refs/heads/master
+    old: 4a4389abdd9822fdf3cc2ac6ed87eb811fd43acc
+    new: b8780c363d808a726a34793caa900923d32b6b80
