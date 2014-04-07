@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Mon, 07 Apr 2014 17:47:49 -0000
-Message-Id: <160432699087.22617.317755318183661627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 07 Apr 2014 18:10:44 -0000
+Message-Id: <160432699096.22617.6083254339384250527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/for-next/core
-    old: ff268ff7f32bf5388b7422f0c0773d88add23423
-    new: 0420fa9426ed795eee6a5a4656da6c578b0425a9
+  - ref: refs/heads/testing
+    old: d913971ecaf31d7d5a6836224b669e1972469445
+    new: e20d6090e314fa52f25e4a257de3672aa474122c
