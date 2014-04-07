@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 07 Apr 2014 08:53:05 -0000
-Message-Id: <160432698498.22617.15014709918474220691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 07 Apr 2014 08:57:10 -0000
+Message-Id: <160432698506.22617.290653285700451976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/testing
-    old: a4859043dd41c8c1f9306da4c53d9ea019aedc94
-    new: 5596732fa8c14139018ecda8356eabbfb599d830
+  - ref: refs/heads/stable-3.12
+    old: acbf4c08b347d3a405319212aa6c9f85ea3edfab
+    new: 2acf1c25b979aaae983bfd7c0c4dd04b31ccfc01
