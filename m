@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 08 Apr 2014 11:52:04 -0000
-Message-Id: <160432700385.22617.17805766712994173207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Tue, 08 Apr 2014 12:15:11 -0000
+Message-Id: <160432700401.22617.7148777695378672278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/heads/fix/samsung
+  - ref: refs/heads/rtl8723au-next
     old: 0000000000000000000000000000000000000000
-    new: 71e5222cbea124d737e1fe7de8e255253c12cd29
+    new: 37b9250b00b0f85a26c4f1cb3f0c845c68e6f455
