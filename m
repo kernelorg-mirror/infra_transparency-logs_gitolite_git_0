@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 08 Apr 2014 12:23:00 -0000
-Message-Id: <160432700432.22617.17969412478629890056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Tue, 08 Apr 2014 12:32:13 -0000
+Message-Id: <160432700448.22617.14050022194447941250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/pci
-    old: 3d84561e84c5be90c014eaf8d5e6f922b82e353c
-    new: f2ccc311df55ec026a8f8ea9df998f26314f22b2
-  - ref: refs/tags/for_autotest
-    old: 808f080167d60d2d8f0c0b9f748d447e73bf8b35
-    new: 9ce66b14803d573bc148e50861a1cb14bc8a25be
-  - ref: refs/tags/for_upstream
-    old: 808f080167d60d2d8f0c0b9f748d447e73bf8b35
-    new: 9ce66b14803d573bc148e50861a1cb14bc8a25be
+  - ref: refs/heads/for-3.15-fixes
+    old: 27aa64b9d1bd0d23fd692c91763a48309b694311
+    new: f5f85ee065f2e243f4165d7dd7d1a4a95daa1801
+  - ref: refs/heads/for-next
+    old: 27aa64b9d1bd0d23fd692c91763a48309b694311
+    new: f5f85ee065f2e243f4165d7dd7d1a4a95daa1801
+  - ref: refs/heads/master
+    old: b33ce442993865180292df2a314ee5251ba38b50
+    new: a7963eb7f4c4b5df84d5dd5083734278ad75bafb
