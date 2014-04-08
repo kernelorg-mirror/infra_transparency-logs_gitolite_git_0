@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Tue, 08 Apr 2014 12:15:11 -0000
-Message-Id: <160432700401.22617.7148777695378672278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 08 Apr 2014 12:21:21 -0000
+Message-Id: <160432700417.22617.11405058019199496136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/rtl8723au-next
-    old: 0000000000000000000000000000000000000000
-    new: 37b9250b00b0f85a26c4f1cb3f0c845c68e6f455
+  - ref: refs/tags/for_autotest
+    old: 5e347020ff6d94a3a9269aacc3c91c6451e93f68
+    new: 808f080167d60d2d8f0c0b9f748d447e73bf8b35
+  - ref: refs/tags/for_upstream
+    old: 5e347020ff6d94a3a9269aacc3c91c6451e93f68
+    new: 808f080167d60d2d8f0c0b9f748d447e73bf8b35
