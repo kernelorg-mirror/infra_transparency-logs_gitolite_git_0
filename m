@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 08 Apr 2014 18:01:05 -0000
-Message-Id: <160432700869.22617.11259542637025491788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 08 Apr 2014 18:03:04 -0000
+Message-Id: <160432700881.22617.2569065869992081062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/fix/davinci
+  - ref: refs/heads/nohzfull.2014.04.08a
     old: 0000000000000000000000000000000000000000
-    new: 74ddd8c40d8ac747ec780be3da40b37641a9b396
+    new: ae5a244a9f168f942b8591b2473183dc34f9e0aa
