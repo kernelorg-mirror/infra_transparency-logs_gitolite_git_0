@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 08 Apr 2014 01:04:07 -0000
-Message-Id: <160432699657.22617.14239207107184690605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 08 Apr 2014 01:11:11 -0000
+Message-Id: <160432699666.22617.4198479543675925310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: dc5ed40686a4da95881c35d913b60f867755cbe2
-    new: a7963eb7f4c4b5df84d5dd5083734278ad75bafb
+  - ref: refs/heads/for-next
+    old: d211f177b28ec070c25b3d0b960aa55f352f731f
+    new: 0d7d90f86f83f29a442b37c78172870f8ee28c58
