@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Tue, 08 Apr 2014 04:54:27 -0000
-Message-Id: <160432700077.22617.11671183302211056565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 08 Apr 2014 06:49:57 -0000
+Message-Id: <160432700090.22617.8127553253943053975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/exynos-drm-next-todo
-    old: a4521cbc01a711e78e22155885f991bcb96496de
-    new: 8b4d4427419c49bf02bfe750c967eccb39041d50
+  - ref: refs/heads/3.15/omapdrm-fixes
+    old: 0000000000000000000000000000000000000000
+    new: ee2a9e593b0e065905deb79fb7fd81ecff99f116
