@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 08 Apr 2014 01:30:55 -0000
-Message-Id: <160432699841.22617.12425053838542626363@gitolite.kernel.org>
+Date: Tue, 08 Apr 2014 01:31:01 -0000
+Message-Id: <160432699853.22617.11170591770985076547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/nak_devtmpfs-safe
-    old: 8345a00f434058e3f3cdbacbc94eaeab3126ad99
-    new: af911ae5b29588f1e946907c27139e28be0270a5
+  - ref: refs/heads/nak_fw-relative
+    old: 0465e39fe77ff774e7284ebca86ca2deea695065
+    new: f2fbc887f16024b1546d52f3ff42cd2bf4c9ddff
