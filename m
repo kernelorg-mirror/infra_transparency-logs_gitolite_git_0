@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 09 Apr 2014 12:30:40 -0000
-Message-Id: <160432701663.22617.13817641799275231657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 09 Apr 2014 12:33:49 -0000
+Message-Id: <160432701673.22617.6396914242948459705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/arm/smmu-fixes-3.15
-    old: 0000000000000000000000000000000000000000
-    new: a1b10277530d4df09feffe9243f766aef945684e
+  - ref: refs/heads/master
+    old: ebff016a19b655ff8c087c3cbe42cb8061cc8f97
+    new: 81ed13edf8e8edb1feb1b4782d4805b0cd4e6774
