@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
-Date: Wed, 09 Apr 2014 06:28:55 -0000
-Message-Id: <160432701314.22617.7341428347036142272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Wed, 09 Apr 2014 06:31:57 -0000
+Message-Id: <160432701325.22617.17950327197056413437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/master
-    old: 6859e7df6d9045a461412777e63bd8cef12f9705
-    new: ce7613db2d8d4d5af2587ab5d7090055c4562201
+  - ref: refs/heads/3.15/fb-reorder-merged
+    old: 0000000000000000000000000000000000000000
+    new: 89f6b640b0467abd761e6f04b70d84a6639b276d
+  - ref: refs/heads/3.15/fb-reorder-rebased
+    old: 0000000000000000000000000000000000000000
+    new: eb2a27e1ef4a8f0840a1c1fd5ca081716bb4a76e
