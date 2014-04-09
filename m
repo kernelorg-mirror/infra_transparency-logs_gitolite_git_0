@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 09 Apr 2014 17:50:03 -0000
-Message-Id: <160432702010.22617.9863170842220188403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Wed, 09 Apr 2014 17:52:29 -0000
+Message-Id: <160432702020.22617.9262094036332256934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/for-3.16/core
-    old: 4cfd1e19cfe93eebe3ddb536ee364fe6cca60981
-    new: cb2da43e3d02b745408252fe4c447b23b1f4fc7b
+  - ref: refs/tags/v3.14
+    old: 0000000000000000000000000000000000000000
+    new: f2378b14895ac79c325abe3c933744a26465e570
+  - ref: refs/tags/v3.14-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 4a5d07cddee1adcf08db8036f32062912ae8654b
+  - ref: refs/tags/v3.14-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
+  - ref: refs/tags/v3.14-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 38b8c3135dd6ee173ba865c772162375bb4b6ab0
