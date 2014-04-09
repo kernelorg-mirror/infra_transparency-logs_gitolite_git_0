@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/crda
-Date: Wed, 09 Apr 2014 19:37:13 -0000
-Message-Id: <160432702204.22617.14939537722616172439@gitolite.kernel.org>
+Date: Wed, 09 Apr 2014 19:39:09 -0000
+Message-Id: <160432702212.22617.17264578974010018679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mcgrof
 repo: pub/scm/linux/kernel/git/mcgrof/crda
 changes:
-  - ref: refs/tags/v3.13
-    old: 0000000000000000000000000000000000000000
-    new: 42e9c4d560239d1c57e92467c81bd23f14a6f131
+  - ref: refs/tags/l-
+    old: 67c40d928a3c3567530b2b002abb01e7408c7863
+    new: 0000000000000000000000000000000000000000
