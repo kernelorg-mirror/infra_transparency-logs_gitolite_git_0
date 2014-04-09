@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/backports
-Date: Wed, 09 Apr 2014 01:26:21 -0000
-Message-Id: <160432701174.22617.17108956295593041027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 09 Apr 2014 01:37:55 -0000
+Message-Id: <160432701183.22617.5355142145620936363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/backports
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 74571a07a608daf241433172ee398c0b71188af8
-    new: 31bc2b35602cdf27b68f5dccbd450023faa44e56
-  - ref: refs/heads/linux-3.14.y
-    old: 0000000000000000000000000000000000000000
-    new: 369d49a955f325dcc9aa64e97999ab5e22dcf845
+    old: ce7613db2d8d4d5af2587ab5d7090055c4562201
+    new: 75ff24fa52f0cc512ceee4c377632b91a3a80811
