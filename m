@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Wed, 09 Apr 2014 23:32:24 -0000
-Message-Id: <160432702651.22617.5237923375532399890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Wed, 09 Apr 2014 23:42:15 -0000
+Message-Id: <160432702661.22617.1277070699689727063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/backports/backports
+user: hpa
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/tags/v3.14-1
-    old: 0000000000000000000000000000000000000000
-    new: 5fad092b8a4a56a51e295f72f9c7991ef4f5c1d9
+  - ref: refs/heads/master
+    old: aed6821b52456a4c538c9097999adba451e49248
+    new: e845d9b10c5699ef5f2f41a117f2211508f3d6bf
