@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 09 Apr 2014 17:13:40 -0000
-Message-Id: <160432702001.22617.16373124226788406269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 09 Apr 2014 17:50:03 -0000
+Message-Id: <160432702010.22617.9863170842220188403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/intel/broadwell-adsp-audio-iommu
-    old: 0000000000000000000000000000000000000000
-    new: 6fb86a80a168e76cbaeae97b4969a382c2e06c46
+  - ref: refs/heads/for-3.16/core
+    old: 4cfd1e19cfe93eebe3ddb536ee364fe6cca60981
+    new: cb2da43e3d02b745408252fe4c447b23b1f4fc7b
