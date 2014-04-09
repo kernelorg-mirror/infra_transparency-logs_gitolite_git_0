@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
-Date: Wed, 09 Apr 2014 16:30:17 -0000
-Message-Id: <160432701905.22617.263993134869679325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Wed, 09 Apr 2014 16:35:08 -0000
+Message-Id: <160432701915.22617.3541147051861471077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ericvh
-repo: pub/scm/linux/kernel/git/ericvh/v9fs
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/for-linus-3.15
-    old: 0000000000000000000000000000000000000000
-    new: 0405e71b5cae92657b93e76148f433784ab9c1fe
+  - ref: refs/heads/master
+    old: 26cfbe87b32e5ed7db2d2499452ee922a4aceb6e
+    new: d74f9eace723961bd54984c66fa40e1f8c44ab24
