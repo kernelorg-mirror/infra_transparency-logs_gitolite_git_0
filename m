@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Wed, 09 Apr 2014 09:29:53 -0000
-Message-Id: <160432701545.22617.14451583720925587604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 09 Apr 2014 10:12:42 -0000
+Message-Id: <160432701556.22617.5101941473145405435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/rtl8723au-20140409
+  - ref: refs/tags/kvm-s390-20140409
     old: 0000000000000000000000000000000000000000
-    new: d5dc6bf14fb9b0cb1225608f21b97a474601c59f
+    new: 6eace1f2a7576fd6e1660660ea75391468be1f9d
