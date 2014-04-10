@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 10 Apr 2014 22:09:44 -0000
-Message-Id: <160432703447.22617.8683604814310199299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 10 Apr 2014 22:11:10 -0000
+Message-Id: <160432703460.22617.10267911657239520002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/iov_iter-2
-    old: 331838604ac1e9809ea83d63b7c7c5352cccdc0c
-    new: 459e1574218a2c8d6f1992e1a2b33794364f0677
+  - ref: refs/heads/fix/bcm590xx
+    old: 0000000000000000000000000000000000000000
+    new: 1e7914058e3533d905618dd00a36499c8d29e7be
