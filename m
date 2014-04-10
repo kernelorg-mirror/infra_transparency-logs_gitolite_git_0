@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
-Date: Thu, 10 Apr 2014 01:50:46 -0000
-Message-Id: <160432702736.22617.7474488199187796867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 10 Apr 2014 02:50:03 -0000
+Message-Id: <160432702745.22617.1604047856345564797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/fs/squashfs/squashfs-tools
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: c9d812740a556626130c6088e8bc7eb228586476
-    new: 6ff139e90c7bb89c34eb19cf1ef3404fc079bfd0
+  - ref: refs/heads/for-linus
+    old: e69f18f06b97ed29645d020500222bfcec2b42b2
+    new: 64ccb51a598a863e0cfbd5252786a89b0ffe5c31
