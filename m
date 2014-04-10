@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 10 Apr 2014 08:28:46 -0000
-Message-Id: <160432702928.22617.15132965085840092960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 10 Apr 2014 08:54:02 -0000
+Message-Id: <160432702938.22617.16558302232551155091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/perf/core_new
-    old: 0000000000000000000000000000000000000000
-    new: 2831d49b02813fd5414fb3bfd8c3aeede9ffa056
+  - ref: refs/heads/master
+    old: dc6ab90eec6b5b92b86e312b3f605a12094c1797
+    new: 1fa74415135f4a2ad199073edca11a5cc14d43cf
