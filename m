@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
-Date: Thu, 10 Apr 2014 20:36:28 -0000
-Message-Id: <160432703382.22617.15758380627931034024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Thu, 10 Apr 2014 20:37:54 -0000
+Message-Id: <160432703394.22617.7412434256840250284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/keystone
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/for_3.16/wip/net-qmss2
+  - ref: refs/heads/test/compile-error
     old: 0000000000000000000000000000000000000000
-    new: b6520be6a66f07048a5249bba2825be5afd02fbc
+    new: ba9e94bddca7dc2f15adb1f72c789184121cb6ab
