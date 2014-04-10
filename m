@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 10 Apr 2014 22:50:03 -0000
-Message-Id: <160432703502.22617.16747065830795766752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
+Date: Thu, 10 Apr 2014 23:09:54 -0000
+Message-Id: <160432703510.22617.604047832113140582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/keystone
 changes:
-  - ref: refs/heads/master
-    old: dfe11fd1e8249a52c42f34c9e9e6b910ab6b05c5
-    new: 25a4e78bf7a20802fc64dc4368a821be7dc529c3
+  - ref: refs/heads/for_3.16/wip/net-qmss3
+    old: 0000000000000000000000000000000000000000
+    new: e638da3865e7094a8b0a6495e1e57a12a317053d
