@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Thu, 10 Apr 2014 23:28:57 -0000
-Message-Id: <160432703518.22617.4098015921736712951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Thu, 10 Apr 2014 23:36:30 -0000
+Message-Id: <160432703528.22617.4766218814066538039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/test/compile-error
-    old: ba9e94bddca7dc2f15adb1f72c789184121cb6ab
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 00fdf13a2e9f313a044288aa59d3b8ec29ff904a
+    new: 0723a0473fb48a1c93b113a28665b64ce5faf35a
