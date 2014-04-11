@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
-Date: Fri, 11 Apr 2014 13:16:15 -0000
-Message-Id: <160432704021.22617.3029321242243871442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 11 Apr 2014 13:35:12 -0000
+Message-Id: <160432704028.22617.17344636488905328375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/remoteproc
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/remoteproc-3.15-cleanups
-    old: 0000000000000000000000000000000000000000
-    new: 658119a4d406969d905ef280e221da3b8a89b968
+  - ref: refs/heads/master
+    old: 893b030795095d60f2d3bb25d201cb1484366837
+    new: 3c4953d22f97ac4b50e8f744652d0bf05662c9fa
