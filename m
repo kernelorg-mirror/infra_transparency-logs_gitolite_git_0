@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sat, 12 Apr 2014 07:06:19 -0000
-Message-Id: <160432704704.22617.15969689081602137540@gitolite.kernel.org>
+Date: Sat, 12 Apr 2014 07:06:25 -0000
+Message-Id: <160432704714.22617.15156686268112488270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/word-oob-read
-    old: a0b6cddfca3ee9a7b501a2a568e330ab9e475ece
-    new: 1ca08a20e27161a5d4e7a39665abebbb8fe7b855
+  - ref: refs/heads/yama
+    old: 39de65aa2c3eee901db020a4f1396998e09602a3
+    new: b7e70ca9c7d7f049bba8047d7ab49966fd5e9e9d
