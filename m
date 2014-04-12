@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 12 Apr 2014 12:30:02 -0000
-Message-Id: <160432704751.22617.6008650036604942681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sat, 12 Apr 2014 14:40:23 -0000
+Message-Id: <160432704762.22617.12114901622433204966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/for-linus
-    old: 7fc5aaa083922420e2dec5d985420cb5f959b1ce
-    new: a786c06d9f2719203c00b3d97b21f9a96980d0b5
-  - ref: refs/heads/proposed-merge
-    old: 0000000000000000000000000000000000000000
-    new: 3e11d3af2a2b97392bfa3b0e15666165d306dc2b
+  - ref: refs/heads/exynos-drm-next
+    old: 9f97ba806a9cb8e828baca71eca8b684939053d8
+    new: c39b06951f1dc2e384650288676c5b7dcc0ec92c
