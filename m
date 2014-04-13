@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Sun, 13 Apr 2014 12:58:28 -0000
-Message-Id: <160432705564.22617.3430255910168830804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 13 Apr 2014 13:01:20 -0000
+Message-Id: <160432705573.22617.14406687257328133917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: 59a7b6bb544230ebffeb1e6e5ff20de684a3bc3f
-    new: f59913dfbb8ce07d7fb527f67b26791aa849aa1c
+  - ref: refs/heads/for-next
+    old: 496252f787560df18a65fdc74dc3180f7cd2c723
+    new: 0ef36bd2b37815719e31a72d2beecc28ca8ecd26
