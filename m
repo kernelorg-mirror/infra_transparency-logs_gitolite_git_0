@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 13 Apr 2014 22:13:18 -0000
-Message-Id: <160432705716.22617.9597952695293749392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 13 Apr 2014 22:27:34 -0000
+Message-Id: <160432705727.22617.10530414806909669912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/dev
-    old: ba5d121847af5aeb473b94d0c06082d58de2ab3d
-    new: 021b5a00821aafbe5374a82b4602946f450e6f84
-  - ref: refs/heads/unstable
-    old: 99b245881c5e3b088b0b883d49b1b2c5d43eedca
-    new: a0e5e4765e51e5ff0eb9e6194395d0e98cd9d4a8
+  - ref: refs/heads/master
+    old: 321d03c86732e45f5f33ad0db5b68e2e1364acb9
+    new: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
+  - ref: refs/tags/v3.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 8e3557db5cb41a5f92cd3535c48a553376614b8d
