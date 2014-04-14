@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 14 Apr 2014 01:13:41 -0000
-Message-Id: <160432705818.22617.3336752999064749112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 14 Apr 2014 01:19:49 -0000
+Message-Id: <160432705826.22617.541533157438243109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/drbg_randomness
-    old: 0000000000000000000000000000000000000000
-    new: 4a60fbe90c491763deda39c754ed51357d79b1c0
+  - ref: refs/heads/master
+    old: 455c6fdbd219161bd09b1165f11699d6d73de11c
+    new: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
