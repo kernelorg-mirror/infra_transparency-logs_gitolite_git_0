@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 14 Apr 2014 13:48:31 -0000
-Message-Id: <160432707055.22617.2774648168621781557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Mon, 14 Apr 2014 13:48:34 -0000
+Message-Id: <160432707065.22617.17796110490338814197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/master
-    old: 01a543d69af06ecfd29f1f7d2a06021f522afd83
-    new: 2e957b031d221666ecfc73c65f6e5f00b8f38f95
+  - ref: refs/heads/origin
+    old: 38dbfb59d1175ef458d006556061adeaa8751b72
+    new: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
