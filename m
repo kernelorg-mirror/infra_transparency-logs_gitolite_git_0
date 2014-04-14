@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 14 Apr 2014 19:50:03 -0000
-Message-Id: <160432707987.22617.7824929652042134551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 14 Apr 2014 20:00:40 -0000
+Message-Id: <160432707995.22617.2499364987704832051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 814917be52d33d09a6143a801955d7b75229e1b5
-    new: 7d8ea97047830947ae9a06c0925ecc8ae1d362bd
+  - ref: refs/heads/topic/cadence
+    old: 0000000000000000000000000000000000000000
+    new: 205d52756f4091ffcf526f9d14853b18e3ca8d6f
