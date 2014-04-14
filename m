@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 14 Apr 2014 15:50:03 -0000
-Message-Id: <160432707316.22617.16341577150842237406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 14 Apr 2014 15:53:44 -0000
+Message-Id: <160432707324.22617.4938053806828814933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 9a61ca608cf64433691c8486f468eb202ad653a7
-    new: 0956264f3dca6a0467092fe9ef335f3cae1c6177
+  - ref: refs/heads/perf/core_mmaps
+    old: 76ff6c4ca4edf997bd0e7cb230045b245f47da74
+    new: 0000000000000000000000000000000000000000
