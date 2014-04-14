@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 14 Apr 2014 08:47:16 -0000
-Message-Id: <160432706459.22617.8312493198460692912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Mon, 14 Apr 2014 09:00:27 -0000
+Message-Id: <160432706466.22617.11190301537380355621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/tags/v3.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8e3557db5cb41a5f92cd3535c48a553376614b8d
+  - ref: refs/heads/cascaded-irq
+    old: a045f67316e4348b781874579c50ccd8317925f7
+    new: 0000000000000000000000000000000000000000
