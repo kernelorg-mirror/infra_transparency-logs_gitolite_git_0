@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 14 Apr 2014 13:43:02 -0000
-Message-Id: <160432706966.22617.5661262365697867216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Mon, 14 Apr 2014 13:45:51 -0000
+Message-Id: <160432706977.22617.6209426990051979688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: de9cabf8bc848148d8e226d388038dbd78c18b73
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/linux-3.13.y
+    old: bf061ff726972b1f2e3c0e369f096405243c3a0f
+    new: f994ec5a5d8094a195c23b08d373b055ef0044aa
