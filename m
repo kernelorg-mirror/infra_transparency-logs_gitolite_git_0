@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 14 Apr 2014 13:49:16 -0000
-Message-Id: <160432707079.22617.5140742337791229599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Mon, 14 Apr 2014 13:52:05 -0000
+Message-Id: <160432707087.22617.2457425813537803271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 0000000000000000000000000000000000000000
-    new: 1a2688e6383ed015e1213e263d9b24beb9b273a1
+  - ref: refs/heads/nmw
+    old: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
+    new: 0000000000000000000000000000000000000000
