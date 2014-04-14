@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 14 Apr 2014 01:21:39 -0000
-Message-Id: <160432705848.22617.762893180681045874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 14 Apr 2014 01:32:30 -0000
+Message-Id: <160432705859.22617.5022855197712711730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/extcon-linus
-    old: 455c6fdbd219161bd09b1165f11699d6d73de11c
-    new: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
+  - ref: refs/heads/next
+    old: ecd740c6f2f092b90b95fa35f757973589eaaca2
+    new: b13cebe70775e67323e1c2eff20e1cd174e430a4
