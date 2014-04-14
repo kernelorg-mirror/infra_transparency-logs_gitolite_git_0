@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Mon, 14 Apr 2014 06:00:55 -0000
-Message-Id: <160432706165.22617.8512003032541217137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 14 Apr 2014 06:03:41 -0000
+Message-Id: <160432706175.22617.13673701015483964551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: dd1c6be4d34079bcc72443e9dcba6e0fa9a80912
-    new: d4a30145d0dfcad5217442672e43db2f211a2d1e
+  - ref: refs/heads/exynos-drm-next-todo
+    old: 8aff051768a72d0543b35842f1beb6d9ca29d50d
+    new: 8ed525a625d24da85188cd6054e288051fdd9c5c
