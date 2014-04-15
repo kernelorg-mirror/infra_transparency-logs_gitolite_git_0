@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 15 Apr 2014 11:17:17 -0000
-Message-Id: <160432708843.22617.5529933981043300570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 15 Apr 2014 11:18:34 -0000
+Message-Id: <160432708850.22617.6471454537677314065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/topic/cadence
-    old: 205d52756f4091ffcf526f9d14853b18e3ca8d6f
-    new: 25dbe04a24516cdfd6bd215c1caaf28916b91a82
+  - ref: refs/heads/master
+    old: b233dcb6ffa9a880882d58f85162ff97cede050f
+    new: a61618987ab2d7bb5e1954871dc574dbee89a92b
