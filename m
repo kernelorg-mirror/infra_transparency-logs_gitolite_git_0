@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Tue, 15 Apr 2014 01:01:18 -0000
-Message-Id: <160432708369.22617.12944418688182709524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Tue, 15 Apr 2014 02:50:02 -0000
+Message-Id: <160432708376.22617.5489647769376482412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot.wip
-    old: e7ba0e5cdf81779a1a84439534eddf89cce79d56
-    new: fc71cbfa867e3b3526327379767cdf46a8bc7edd
-  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot9.wip2
-    old: 0000000000000000000000000000000000000000
-    new: fc71cbfa867e3b3526327379767cdf46a8bc7edd
+  - ref: refs/heads/master
+    old: 7d8ea97047830947ae9a06c0925ecc8ae1d362bd
+    new: fb73340c52bcab712dfb175dafbcb5156abdda12
