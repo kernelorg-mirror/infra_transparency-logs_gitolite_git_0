@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 15 Apr 2014 07:07:08 -0000
-Message-Id: <160432708543.22617.284440721134157129@gitolite.kernel.org>
+Date: Tue, 15 Apr 2014 07:08:16 -0000
+Message-Id: <160432708552.22617.11594959025863195224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: ralf
 repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/linux-3.10.37
-    old: 0000000000000000000000000000000000000000
-    new: af5c1d4fa8066df1fcb220a23b8b6b49d9eecfe0
-  - ref: refs/tags/linux-3.13.10
-    old: 0000000000000000000000000000000000000000
-    new: 0d34b0638dc401e2a8359849da8705e0e1dbab99
-  - ref: refs/tags/linux-3.14.1
-    old: 0000000000000000000000000000000000000000
-    new: 6d23b04294e1dc9b7a5d27e2fd94135f5369f9d0
-  - ref: refs/tags/linux-3.4.87
-    old: 0000000000000000000000000000000000000000
-    new: b3461dc0993b083d160ac82d08cf425360ca6ed1
+  - ref: refs/heads/linux-3.10-stable
+    old: badec6d6a83754a25f26dd7469f5ce2f3b919da3
+    new: 21735cb581015e6c5815d273a71addb7d9d6cdfe
+  - ref: refs/heads/linux-3.13-stable
+    old: 02a1d2c16de83706de688c543e0a3f0545c693d4
+    new: bbdc9abb715024f3eaef64720ec1fcd11ce797b2
+  - ref: refs/heads/linux-3.14-stable
+    old: fda1e7b2a25315e6a4acbd521bd48e2772976b74
+    new: 026960583e78702619fc49556403e9cf77d8864f
+  - ref: refs/heads/linux-3.4-stable
+    old: 737e6ed512cd170c4ab4645d30362f594ef7cec6
+    new: 7434c28208d018a15e197766690a5c10036f2e52
