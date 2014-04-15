@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 15 Apr 2014 13:26:05 -0000
-Message-Id: <160432708970.22617.1492178487412063150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 15 Apr 2014 13:38:51 -0000
+Message-Id: <160432708982.22617.2735369162663793259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/master
-    old: a61618987ab2d7bb5e1954871dc574dbee89a92b
-    new: ee75308c3182045dedc7f26dc4348a7c1e7619ac
+  - ref: refs/heads/3.15/omapdrm-fixes
+    old: 38e5597a03d2d1499a785230031c4f48e1d9c6b7
+    new: b2e8306fd2929b2386594386c278b1249d5a3dff
