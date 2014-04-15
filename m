@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 15 Apr 2014 11:19:37 -0000
-Message-Id: <160432708860.22617.1445490824074369147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Tue, 15 Apr 2014 11:25:40 -0000
+Message-Id: <160432708870.22617.14770214110819577703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 46fe70e5884466bf373dd5499d2f81147ba04578
-    new: 85c8488887720cae3bbcb90171a8b018242420ed
+  - ref: refs/heads/for-joerg/arm-smmu/fixes
+    old: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
+    new: aca1bc4595c5757f01167ab5bfef2a4f8edfcf4f
+  - ref: refs/heads/iommu/devel
+    old: b7879d9e8ef720870fadfa49bd3bcf9d16777cc8
+    new: 93ccc43b9ae7a332445ee2ab10931ba9e6b34bab
+  - ref: refs/heads/iommu/staging
+    old: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
+    new: aca1bc4595c5757f01167ab5bfef2a4f8edfcf4f
