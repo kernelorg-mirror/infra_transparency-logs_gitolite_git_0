@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 16 Apr 2014 02:52:06 -0000
-Message-Id: <160432709595.22617.1541080306691798018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Wed, 16 Apr 2014 03:49:34 -0000
+Message-Id: <160432709602.22617.7883714763230441895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/perf/field-v4
+  - ref: refs/heads/vfs-detach-mounts4
     old: 0000000000000000000000000000000000000000
-    new: a913fb51d8a7d1d7f88482ac5d233063c8abd2a0
+    new: 3efe1ac78e996da8e141b86667cc15758aad4366
