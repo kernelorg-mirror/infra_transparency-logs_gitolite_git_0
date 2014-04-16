@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 16 Apr 2014 05:42:40 -0000
-Message-Id: <160432709682.22617.11457803767063574718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 16 Apr 2014 05:47:54 -0000
+Message-Id: <160432709693.22617.10195100120898499137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 0b60c6451579c20242537fec0fba1dafdd14707e
-    new: 34e95597f8dbc465cf20968b6806c1fafc994b14
+  - ref: refs/tags/renesas-defconfig-for-v3.16
+    old: 0000000000000000000000000000000000000000
+    new: 978261dd0da7d792d017bcd9f5a5780540925256
