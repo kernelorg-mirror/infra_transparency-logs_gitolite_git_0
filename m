@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Wed, 16 Apr 2014 11:57:40 -0000
-Message-Id: <160432710067.22617.843897077714653845@gitolite.kernel.org>
+Date: Wed, 16 Apr 2014 12:27:06 -0000
+Message-Id: <160432710078.22617.13359036964202884571@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jirislaby
 repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
   - ref: refs/heads/devel
-    old: ee860ce60ba0d3054d57d5f60d4e49216563c9d7
-    new: 51831758a1eabbeee7f716ad4850f529fc93caf5
+    old: 51831758a1eabbeee7f716ad4850f529fc93caf5
+    new: e4edcbad17bb8bf8aeae9f3dd507620911d8c392
