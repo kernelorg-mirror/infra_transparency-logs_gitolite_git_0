@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 16 Apr 2014 20:07:45 -0000
-Message-Id: <160432710956.22617.10336933299713276152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Wed, 16 Apr 2014 20:12:33 -0000
+Message-Id: <160432710962.22617.6024920803902693491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/staging-linus
-    old: 9452bf560273e4de2395ffdd79024debfb0c1290
-    new: 33c84bc14c25074ac14644cf7db75a57e9abaf1a
+  - ref: refs/heads/for-3.16
+    old: 7a56c0ba266844d7b1964694c47eff2199986e83
+    new: db6186a9a76b87922dbf39faa5fd03b7826aa2d4
+  - ref: refs/heads/for-next
+    old: 73ff0e9080ed7e5fd0d03b5b8cd12529fb6c58fc
+    new: 076e21a67a6b55bed64e8d38283f2a107c5e8da2
