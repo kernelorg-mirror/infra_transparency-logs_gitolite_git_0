@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 16 Apr 2014 12:40:57 -0000
-Message-Id: <160432710107.22617.3752486267321490863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Wed, 16 Apr 2014 12:44:29 -0000
+Message-Id: <160432710114.22617.17840446708476339835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/fixes
-    old: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
-    new: 354ea2fda82eab209d1544cde3b5fed5e6a86c4a
+  - ref: refs/heads/ima-control-experimental
+    old: f15655854cd0ccaee3aa0577fa2f0c5e80ee414a
+    new: 1f0b5d12cb0b9dff2e002680572e5a43c4616515
+  - ref: refs/heads/ima-dir-experimental
+    old: 20aec037807d5b23331a97851bf369ff485b25c6
+    new: 4fc935f04bd833a12b4d87b2aab139a5a9e0b4bf
+  - ref: refs/heads/ima-special-experimental
+    old: fddf408dbebc0577f312dc249fbcd0f4dc3ef274
+    new: 97a372ff86dc64643c1344d27e64848ad1116c88
