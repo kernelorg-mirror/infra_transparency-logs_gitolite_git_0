@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 16 Apr 2014 14:35:44 -0000
-Message-Id: <160432710268.22617.17110088001745721039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Wed, 16 Apr 2014 14:38:56 -0000
+Message-Id: <160432710281.22617.12786969070453779534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/topic/cs42l51
-    old: ea53bf77d147e7e560ac007fdaa30fb98c37c712
-    new: a1253ef6d3fabfe60838cd417b0624ab53df285e
+  - ref: refs/heads/stmpe
+    old: 4c40b126674f7b70ba12d379f23b5fb8f33b3235
+    new: cc8b4f8a02b0a1e8f4aa2a4506554191f6e6fc20
