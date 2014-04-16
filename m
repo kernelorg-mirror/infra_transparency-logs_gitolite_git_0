@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 16 Apr 2014 15:51:25 -0000
-Message-Id: <160432710452.22617.15031591210401617859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Wed, 16 Apr 2014 15:55:13 -0000
+Message-Id: <160432710459.22617.17214037500975961098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/dwc3-role-switch
-    old: b8deca3494dda1e3dde91e12308d0f2c5cec769f
-    new: c847a3cb40d5a1d45247ab3c14b2a8117ae1240a
+  - ref: refs/heads/dev
+    old: b0d4deff91b120e985fc1e6ac21831ec26ce6598
+    new: dd346d66aa92865e01b2511eff937f3e9a3af613
