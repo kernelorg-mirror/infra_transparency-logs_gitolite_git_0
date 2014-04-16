@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 16 Apr 2014 05:53:36 -0000
-Message-Id: <160432709713.22617.4317784352307271184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 16 Apr 2014 06:01:37 -0000
+Message-Id: <160432709723.22617.9486826893055577435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/renesas-soc-for-v3.16
-    old: 0000000000000000000000000000000000000000
-    new: 561e993ac65022e85d987f51fe21e2cec171e96a
+  - ref: refs/heads/master
+    old: 6d0abeca3242a88cab8232e4acd7e2bf088f3bc2
+    new: 10ec34fcb100412ab186c141a9c3557d1270effd
