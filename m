@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 16 Apr 2014 08:53:38 -0000
-Message-Id: <160432709919.22617.14366563517520369003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 16 Apr 2014 09:08:48 -0000
+Message-Id: <160432709930.22617.11504610505152935522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/fbdev-fixes-3.15
-    old: 0000000000000000000000000000000000000000
-    new: c547aa81069d55c73fe62e77e88c9352849d765b
+  - ref: refs/heads/next
+    old: 88e670fe9d240c751fd9735ae3ee2906ed68e63d
+    new: 10ec34fcb100412ab186c141a9c3557d1270effd
