@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Tue, 15 Apr 2014 23:56:18 -0000
-Message-Id: <160432709539.22617.8135762250351622649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
+Date: Wed, 16 Apr 2014 01:08:48 -0000
+Message-Id: <160432709546.22617.14392135361552362786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net
 changes:
-  - ref: refs/heads/mm/madv_free_v1r6
-    old: 0000000000000000000000000000000000000000
-    new: 6153f7580413da1e69653ee5b96d24b0fbe1c4c3
+  - ref: refs/heads/master
+    old: 5b7af02c26d84cf56dfd7e6906e244e31e92d593
+    new: 6f1d7210376727d090e04b8635e6dda4d7eb7b0c
