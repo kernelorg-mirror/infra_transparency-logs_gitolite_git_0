@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 17 Apr 2014 20:25:12 -0000
-Message-Id: <160432712596.22617.7914642645166945867@gitolite.kernel.org>
+Date: Thu, 17 Apr 2014 20:25:18 -0000
+Message-Id: <160432712604.22617.814982579715859903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/lsm-mnt-restrict
-    old: 95d07a1c0f7c3465a117df32d9c0a8e79b385e7d
-    new: 4f66d2ef07bef8bd0a31793f9f94ec46f85deb55
+  - ref: refs/heads/lsm-mod-pin
+    old: 1c37cdf91a51a543058887179234c74ca6251c4e
+    new: 5d27c06706d4401772bed45bb7460357fbbcbfd9
