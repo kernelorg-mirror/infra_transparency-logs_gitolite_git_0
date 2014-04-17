@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Thu, 17 Apr 2014 14:58:59 -0000
-Message-Id: <160432711850.22617.9551413715149345591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Thu, 17 Apr 2014 15:06:40 -0000
+Message-Id: <160432711861.22617.7384329603588423404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/kvmtool/arm
-    old: 1a09a4956352eff1e1e763a2bc0ab825067bb319
-    new: d43b1daf5c67f82acb02d21b0375db82852dc729
-  - ref: refs/heads/kvmtool/master
-    old: 1a09a4956352eff1e1e763a2bc0ab825067bb319
-    new: d43b1daf5c67f82acb02d21b0375db82852dc729
-  - ref: refs/heads/kvmtool/pci
-    old: 348c1c5f4ad0fbc0ffc6250785a1327254f88ad5
-    new: 6dfbe8d41f9806c98fb2bab2a1b524962cb0ca0b
+  - ref: refs/heads/intel/broadwell-adsp-audio-iommu
+    old: be96b898efc13a4527bb43dcc21f6ade26b10ee7
+    new: c62c1e79fa3a7aa35410c2049d280db83bcf4d33
