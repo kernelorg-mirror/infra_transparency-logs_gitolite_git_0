@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Thu, 17 Apr 2014 09:48:29 -0000
-Message-Id: <160432711684.22617.15491912602581280980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 17 Apr 2014 09:52:06 -0000
+Message-Id: <160432711690.22617.13296928680847233450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/ima-control-experimental
-    old: a49bcc930b11c1638b5465b56b10400cf6a27f04
-    new: eea4e09fa3ebc92ac46820cbfc660c7ef26f666c
-  - ref: refs/heads/ima-dir-experimental
-    old: a64c27dd45accc46d464d78567954312926ddff0
-    new: 50dd7d07652a85aa9bcfe7a4b7a85be858b2e222
-  - ref: refs/heads/ima-experimental
-    old: 4afbceaab22c98e31bf1d4e475d09cb3306b371a
-    new: 8a003c2ac352800071e5d803a65d1ec120c4f3c1
-  - ref: refs/heads/ima-special-experimental
-    old: 8d0d597a6e711110f49f757e9240a29368d25749
-    new: c03c5f559b557221f8fa1e2c9f37558c38253762
+  - ref: refs/heads/perf/core
+    old: fbdd17ec5ce2e5e4027356fcfde769b88d15702f
+    new: b3d5fc3c297fd379956689dc4d7d6af077ac35c2
+  - ref: refs/heads/perf/urgent
+    old: ad466db5b0c302e85ad96c42a43194c234cbd862
+    new: 6381c24cd6d5d6373620426ab0a96c80ed953e20
+  - ref: refs/heads/x86/urgent
+    old: 5be44a6fb1edb57d7d2d77151870dcd79c8c0e58
+    new: ea431643d6c38728195e2c456801c3ef66bb9991
