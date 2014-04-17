@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 16 Apr 2014 23:51:53 -0000
-Message-Id: <160432711355.22617.10664633956664278883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 17 Apr 2014 00:21:00 -0000
+Message-Id: <160432711362.22617.13942525261525737562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 17cf7db27b3af29ebbc14466785236878aad98eb
-    new: 6ca2a88ad820af56535ed1e6936e0490cb6ec6dc
+  - ref: refs/tags/renesas-fixes-for-v3.15
+    old: 0000000000000000000000000000000000000000
+    new: 2373c4101f78e7025ec1f635970a11593a180e64
