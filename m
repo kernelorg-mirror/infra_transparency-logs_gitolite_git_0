@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Thu, 17 Apr 2014 07:44:38 -0000
-Message-Id: <160432711639.22617.17053369861152579216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 17 Apr 2014 07:47:04 -0000
+Message-Id: <160432711646.22617.298194832456845798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/perf/percentage-v9
-    old: 0000000000000000000000000000000000000000
-    new: 4baa99b817bd63ba76b2cf9f75be12ad7d3a1f4d
+  - ref: refs/heads/master
+    old: d2c3d8a829461ed03e09eacf8de1319336e2de90
+    new: 2b23ecbdea2456baac995d68f4afffa069927861
