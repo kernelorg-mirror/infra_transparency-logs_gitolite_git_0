@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Fri, 18 Apr 2014 06:42:02 -0000
-Message-Id: <160432712880.22617.13131889859436068418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 18 Apr 2014 07:07:50 -0000
+Message-Id: <160432712891.22617.16115081084346187403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/exynos-drm-next-todo
-    old: 0c2f2be5ca1b6e5dbc19115f451ee121c7df8621
-    new: 1da12fad93302a9e0bcb05a8da47f2612f60051b
+  - ref: refs/heads/master
+    old: 9324dab74e0fc7fc2740d24660aca3b85cecc7bf
+    new: f3c012c6c6d7b0512bfb5a5afcd921e15aa55f50
