@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 17 Apr 2014 23:40:48 -0000
-Message-Id: <160432712825.22617.6315612984812639637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Fri, 18 Apr 2014 00:32:24 -0000
+Message-Id: <160432712832.22617.983226545607728522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/tags/trace-fixes-v3.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cda50faf0eace20c60940638a550ecd5e9eac4c1
+  - ref: refs/heads/queue
+    old: 84197a36e9d78213da17b96fb838afcca4e150ea
+    new: 0000000000000000000000000000000000000000
