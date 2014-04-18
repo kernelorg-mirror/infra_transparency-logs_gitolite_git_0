@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
-Date: Fri, 18 Apr 2014 17:36:44 -0000
-Message-Id: <160432713588.22617.11566588436878449645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 18 Apr 2014 17:41:16 -0000
+Message-Id: <160432713599.22617.9342416064059870253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/keystone
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/for_3.16/wip/rebase/net-qmss8
+  - ref: refs/heads/topic/arizona
     old: 0000000000000000000000000000000000000000
-    new: 5a28399c5e5426f61189b1d96ba40e46c46e8fce
+    new: 2cce4be9e6b885c595816c45a80bcce95dae6d30
