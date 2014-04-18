@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 18 Apr 2014 02:42:46 -0000
-Message-Id: <160432712852.22617.5565889168971184809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/syslinux/syslinux
+Date: Fri, 18 Apr 2014 03:44:19 -0000
+Message-Id: <160432712859.22617.15974830428515265978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: hpa
+repo: pub/scm/boot/syslinux/syslinux
 changes:
-  - ref: refs/heads/tty-linus
-    old: 1e7da0530423a232747d64c2113ace55b01e5754
-    new: 12de375ec493ab1767d4a07dde823e63ae5edc21
+  - ref: refs/tags/syslinux-6.03-pre10
+    old: 0000000000000000000000000000000000000000
+    new: 5c176f7633e7ab7c0af5e239927a5787c793d070
+  - ref: refs/tags/syslinux-6.03-pre11
+    old: 0000000000000000000000000000000000000000
+    new: d50e058062a3bf59b1a2f22f121b9f4ed5f5f9b9
