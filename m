@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Fri, 18 Apr 2014 05:49:35 -0000
-Message-Id: <160432712870.22617.6032663469421897690@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Fri, 18 Apr 2014 06:42:02 -0000
+Message-Id: <160432712880.22617.13131889859436068418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 38d1124ec5cd10e117e320e25a55305dca0899b6
-    new: f11dd94ea7eaf505d27b313f6e2eb72eeee5d013
+  - ref: refs/heads/exynos-drm-next-todo
+    old: 0c2f2be5ca1b6e5dbc19115f451ee121c7df8621
+    new: 1da12fad93302a9e0bcb05a8da47f2612f60051b
