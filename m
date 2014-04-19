@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 19 Apr 2014 22:47:16 -0000
-Message-Id: <160432714276.22617.8296209943146011863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Sat, 19 Apr 2014 23:03:25 -0000
+Message-Id: <160432714283.22617.13644479191381005073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/x86/efi
-    old: 204b0a1a4b92612c957a042df1a3be0e9cc79391
-    new: e33655a386ed3b26ad36fb97a47ebb1c2ca1e928
+  - ref: refs/heads/master
+    old: b7d985d699bed31df8c3869f800706b5706eb537
+    new: ac7997c9b0f905383e8675a766efc8c8305ce1f1
