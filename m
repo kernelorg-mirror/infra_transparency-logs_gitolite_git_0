@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Sat, 19 Apr 2014 13:07:44 -0000
-Message-Id: <160432714153.22617.16644053498752502142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Sat, 19 Apr 2014 13:58:19 -0000
+Message-Id: <160432714160.22617.1587910937070618396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo
+  - ref: refs/heads/for_3.16/kestone/highaddr-space.3
     old: 0000000000000000000000000000000000000000
-    new: b3f18d0cc8b00b502fef7da3d5cf69e933a53139
+    new: db4a4b046daae6775b3e9b573b8c4ebc6808f867
+  - ref: refs/heads/for_3.16/dma-ranges-v3
+    old: 0000000000000000000000000000000000000000
+    new: 54be167bd4e0cbd9ae82fea9f24086c8856eeb54
