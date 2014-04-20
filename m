@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Sat, 19 Apr 2014 23:03:25 -0000
-Message-Id: <160432714283.22617.13644479191381005073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 20 Apr 2014 07:59:17 -0000
+Message-Id: <160432714291.22617.9766728657834895750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: b7d985d699bed31df8c3869f800706b5706eb537
-    new: ac7997c9b0f905383e8675a766efc8c8305ce1f1
+  - ref: refs/heads/perf-urgent-for-linus
+    old: 24223657806a0ebd0ae5c9caaf7b021091889cf2
+    new: fd741edc25600e1660abd00b5c1bbe967018c6a0
