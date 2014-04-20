@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Sun, 20 Apr 2014 18:53:21 -0000
-Message-Id: <160432714486.22617.3025345342191713463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
+Date: Sun, 20 Apr 2014 19:19:48 -0000
+Message-Id: <160432714497.22617.10762743302943238918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc
 changes:
-  - ref: refs/tags/syslinux-6.03-pre11
-    old: 0000000000000000000000000000000000000000
-    new: 885157871ca6d62973bb267dcf11e53ce98147c6
+  - ref: refs/heads/mmc-next
+    old: c67480173f72e883235dd0ad09d90156c8f87600
+    new: a798c10faf62a505d24e5f6213fbaf904a39623f
