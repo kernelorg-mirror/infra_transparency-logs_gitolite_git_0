@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 20 Apr 2014 18:20:42 -0000
-Message-Id: <160432714436.22617.14662754838320776589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/syslinux/syslinux
+Date: Sun, 20 Apr 2014 18:40:15 -0000
+Message-Id: <160432714444.22617.10144298561152918765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: hpa
+repo: pub/scm/boot/syslinux/syslinux
 changes:
   - ref: refs/heads/master
-    old: 6d4596905b65bf4c63c1a008f50bf385fa49f19b
-    new: a798c10faf62a505d24e5f6213fbaf904a39623f
-  - ref: refs/tags/v3.15-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaede3609686fa034e9eb1c7928de40437817147
+    old: fcfcd100c71e2f384d9c253e725c4f602c047b15
+    new: a74e5d87c3c1b38a678f0cd8f366841b0d985682
