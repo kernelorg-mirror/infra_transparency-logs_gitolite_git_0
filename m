@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Sun, 20 Apr 2014 21:59:43 -0000
-Message-Id: <160432714580.22617.13748978453512446609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Mon, 21 Apr 2014 00:03:04 -0000
+Message-Id: <160432714590.22617.2715585524016608207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
   - ref: refs/heads/master
-    old: ebfc45ee7004088d610cd399d2dee6d95f87199b
-    new: 6d4596905b65bf4c63c1a008f50bf385fa49f19b
+    old: a4572e0c23266d01949a1c134475e3bfa7f788e1
+    new: 1dd333f470b4e1767c9c0a14b05b5104e56b2930
