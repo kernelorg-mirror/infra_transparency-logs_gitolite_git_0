@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 22 Apr 2014 12:38:51 -0000
-Message-Id: <160432715869.22617.9025998494696949206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 22 Apr 2014 12:44:39 -0000
+Message-Id: <160432715880.22617.3875466994366998978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/topic/component
-    old: 111c0cf566777ebbe026228b72df95788e771831
-    new: 907fe36a2cd572fe58d98be01457b945c47b996e
+  - ref: refs/heads/master
+    old: 0b7bdea54675c54d50229f1d0b44e7b4ef260916
+    new: 59e88474558a538ee8bcecb6a40f0a1535336313
