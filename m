@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
-Date: Tue, 22 Apr 2014 19:17:37 -0000
-Message-Id: <160432716329.22617.15141701320076522393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Tue, 22 Apr 2014 19:27:04 -0000
+Message-Id: <160432716336.22617.13015721136165177654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/kgraft
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/kgraft
-    old: fb4ab820d3e8bb13d4316a3b149c11370aafa6f2
-    new: af08b14160c414b28982325fa3d4b5911f66e52e
+  - ref: refs/tags/master-2014-04-22
+    old: 0000000000000000000000000000000000000000
+    new: 644aa4d62096039a79987e13062c6fc656ea380c
