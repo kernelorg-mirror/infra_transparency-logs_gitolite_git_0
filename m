@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 22 Apr 2014 21:50:02 -0000
-Message-Id: <160432716479.22617.6957364324367667625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 22 Apr 2014 21:51:20 -0000
+Message-Id: <160432716489.22617.15837062709426816591@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-3.16/core
-    old: 8876e140ec7b9c57ab5a5dc39b7bb9815f96e3f5
-    new: 7410b3c6c5c919d1ca432fb47ce75a8092729eae
+  - ref: refs/heads/devel
+    old: 3dede034ffa10f88d744a0ff00aacac564f6ce84
+    new: 9995bde8dc4a176d3327447476aad2aba1650463
+  - ref: refs/heads/fixes
+    old: b5539fa2d59d697b7b8e28b4d08da844ff60f7cf
+    new: 8904cb5c79d4b940629d7f6aa44aac7ecee4a565
   - ref: refs/heads/for-next
-    old: e2a61a1bd0c3dd3f30c1ebc93413ab3b42d7438c
-    new: 35bfe60ae8ba2d88daff40db7798db002047d09c
+    old: da150898c98287d36a05edec6910cb2a04550f95
+    new: bb2439c3d446174ad52bde2adc8803a922023ca7
