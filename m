@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 22 Apr 2014 18:30:13 -0000
-Message-Id: <160432716270.22617.10760200470584788055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
+Date: Tue, 22 Apr 2014 18:55:16 -0000
+Message-Id: <160432716277.22617.10128144853698656575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/keystone
 changes:
-  - ref: refs/heads/master
-    old: 0c727cbc490684c43a77c74bd3a2265ef63cf368
-    new: e0a1abf0ab865b642025ca5f04536ad1c64064f8
+  - ref: refs/heads/for_3.16/rebase/net-integrated-v2
+    old: 0000000000000000000000000000000000000000
+    new: f973cca1c3413cf92a968dd17346c6ca907f6f8d
