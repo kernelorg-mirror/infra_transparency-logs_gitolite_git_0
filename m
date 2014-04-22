@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 22 Apr 2014 14:39:48 -0000
-Message-Id: <160432716009.22617.4085769596030655902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 22 Apr 2014 15:05:44 -0000
+Message-Id: <160432716019.22617.2162264192863878246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/tty-omap-uart
-    old: cc1ab662f42f30dc53d9a0bda88aafb470cabd5e
-    new: ce2dc22df20b84f27c72a071b08f64a8e598c21e
+  - ref: refs/heads/kvmtool/fixes-3.14
+    old: 90da14ae862a3bd65e7f1f38000ad2c4c1455054
+    new: 2b3c650857155774cff2514d1298d03594ae94d4
