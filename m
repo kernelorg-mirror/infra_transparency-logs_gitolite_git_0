@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 22 Apr 2014 10:59:48 -0000
-Message-Id: <160432715679.22617.13884184945961233530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 22 Apr 2014 11:01:25 -0000
+Message-Id: <160432715689.22617.9674810050104781990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/renesas-drivers-v3.15-rc2-2014-04-22
-    old: 0000000000000000000000000000000000000000
-    new: 61a46ec3548c6ff3625e4ed8ab86516580a88777
+  - ref: refs/heads/topic/omap
+    old: 5601174ff89f174b36437f7125785552e9c0b0c0
+    new: a09f06401239ae4d52c4726f8469e7cd2eb2dae8
