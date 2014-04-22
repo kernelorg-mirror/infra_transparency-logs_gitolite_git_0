@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc
-Date: Tue, 22 Apr 2014 11:07:32 -0000
-Message-Id: <160432715730.22617.16060123058271056578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 22 Apr 2014 11:25:06 -0000
+Message-Id: <160432715740.22617.2470762881834280531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cjb
-repo: pub/scm/linux/kernel/git/cjb/mmc
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/mmc-next
-    old: 830c9d9733038a8af3012a9daea857b2e1bd0b70
-    new: 865042c0163792aedb05ad3428b70d9904643a8e
+  - ref: refs/heads/kvms390-features
+    old: f566a90a9a18a0d536f901873a32684ba35fa4e8
+    new: e325fe69aa37b485635521568651642791d6d140
