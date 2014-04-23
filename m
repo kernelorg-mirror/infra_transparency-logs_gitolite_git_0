@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 23 Apr 2014 13:13:29 -0000
-Message-Id: <160432717447.22617.9795457705940768506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Wed, 23 Apr 2014 13:15:00 -0000
+Message-Id: <160432717458.22617.5487444304420879221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/tags/ib-mfd-extcon-3.16
-    old: 0000000000000000000000000000000000000000
-    new: 7b4a2212db5cebb3f5fd452774ada1d71d8b4235
+  - ref: refs/heads/devel
+    old: d283c5c14ccccedab0d901a6c7ac4730c4ac9384
+    new: 0de150016657cc77d6c51e5655e875823e83ccaf
