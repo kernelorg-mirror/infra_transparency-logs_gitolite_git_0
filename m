@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
-Date: Wed, 23 Apr 2014 13:52:51 -0000
-Message-Id: <160432717523.22617.7818706490902938526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Wed, 23 Apr 2014 14:09:02 -0000
+Message-Id: <160432717531.22617.93436986033481805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/kgraft
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/kgraft
-    old: 2286a8b7ff312dcb4b4d3cd85604182d27940581
-    new: 1fbaa3dc1958f0bf2ea72630186e1f8f5f02ac0f
+  - ref: refs/heads/for-next
+    old: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
+    new: 3c27f314c676ee31eafd423ce2c640ed129cd5e0
