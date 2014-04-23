@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Wed, 23 Apr 2014 21:06:58 -0000
-Message-Id: <160432717843.22617.15582565282374573724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Wed, 23 Apr 2014 21:08:09 -0000
+Message-Id: <160432717850.22617.16643006570707708156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: 2ebb15820ef72b45846c1f5fcc5462f63aefe0b8
-    new: 573be693ce72753c71cb957c2d38fd9cc6d9f568
+    old: c5cb639325ed42cf33b44540419aa1b3d81dd1b1
+    new: 03349ee1a98422d028fb9da9e86babf0382afcd9
