@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 23 Apr 2014 21:26:28 -0000
-Message-Id: <160432718012.22617.1878181409047392356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Wed, 23 Apr 2014 21:54:13 -0000
+Message-Id: <160432718019.22617.478063247382512535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/yama-extras
-    old: bfa370ca938164697115c76b780f7f72027334c2
-    new: 07f12bac050e189851c641032e13020871a35d88
+  - ref: refs/heads/master
+    old: 84ca55a04fe8a445328f914b98bc8c34f43810f3
+    new: 573be693ce72753c71cb957c2d38fd9cc6d9f568
