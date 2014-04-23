@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 23 Apr 2014 14:59:14 -0000
-Message-Id: <160432717606.22617.10804470010770190698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
+Date: Wed, 23 Apr 2014 15:00:18 -0000
+Message-Id: <160432717613.22617.1568396061549592353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/keystone
 changes:
-  - ref: refs/heads/for-next
-    old: d73c7c209651596881ed4860e5b0e547e2bd4d77
-    new: 4d7d8f9aca49cf8a1fc9755f4a833a533a21ad09
+  - ref: refs/heads/for_3.16/rebase/navigator_drivers_v2
+    old: 0000000000000000000000000000000000000000
+    new: d452e3fa84de94942aa5c05ea333840a654cb43a
