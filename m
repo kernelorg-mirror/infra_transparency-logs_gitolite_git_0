@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Wed, 23 Apr 2014 11:45:54 -0000
-Message-Id: <160432717291.22617.13763106485309026451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 23 Apr 2014 11:46:05 -0000
+Message-Id: <160432717301.22617.3411617948491490418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/fixes
-    old: 92aab0fa32be9942fac427c7e30c1f41f9680d8b
-    new: eaede3609686fa034e9eb1c7928de40437817147
+  - ref: refs/tags/ib-mfd-regulator-3.16
+    old: 0000000000000000000000000000000000000000
+    new: fd3653418ff6e4cfb73779062da10526c7c2d6d8
