@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 24 Apr 2014 10:23:06 -0000
-Message-Id: <160432718335.22617.14809801649421508986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Thu, 24 Apr 2014 10:28:04 -0000
+Message-Id: <160432718342.22617.1670155536387719293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/fix/audmux
-    old: 0000000000000000000000000000000000000000
-    new: b8909783a22b4f169ade830e0aa6dafe313426f1
+  - ref: refs/heads/master
+    old: 573be693ce72753c71cb957c2d38fd9cc6d9f568
+    new: 02d490649df7f30bba8c9ae3819cb6b72b14ba72
