@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Thu, 24 Apr 2014 21:26:06 -0000
-Message-Id: <160432719012.22617.13995792688626715486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 24 Apr 2014 21:48:18 -0000
+Message-Id: <160432719023.22617.16852435301362950510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/rtl8723au-devel
-    old: dd410ad018ef259ee53bd8b1dbf37551a52257a2
-    new: d5ea6796d199814eba873a69275a56d7e1fa8d89
+  - ref: refs/heads/to-build
+    old: f9c071fd7dd97d8f22bac437fef90aeb507bebb6
+    new: 1fc52762e33cc905331681364d79424d921f60f2
