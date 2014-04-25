@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 25 Apr 2014 01:45:38 -0000
-Message-Id: <160432719164.22617.7156693271638368304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 25 Apr 2014 01:47:12 -0000
+Message-Id: <160432719171.22617.7166907398517712204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/v3.10-rt-rebase
-    old: 763defa3f0389f68b70bd68aa917f1747e802821
-    new: 4be2441d54d4d93cf4e886ae29775bd5984e1231
-  - ref: refs/tags/v3.10.37-rt37-rebase
+  - ref: refs/heads/backport/v3.10.31-ltsi/for-greg/ak4642
     old: 0000000000000000000000000000000000000000
-    new: dec4157be85277bd0b42be303ff1c486632a2f16
+    new: c7131db3b3e8770bacb07225a21306359c16a10f
+  - ref: refs/tags/backport/v3.10.31-ltsi/for-greg/ak4642-to-v3.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 7db425daa3fb081d97f79b454037c4ea21fb36f5
