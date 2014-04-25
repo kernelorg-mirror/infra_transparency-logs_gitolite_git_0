@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Fri, 25 Apr 2014 05:09:19 -0000
-Message-Id: <160432719283.22617.2005815386154118963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 25 Apr 2014 05:43:46 -0000
+Message-Id: <160432719295.22617.8822476722951926375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/master
-    old: 2f229b89a7756be7df9f36f232b7b0901c1c6e53
-    new: a35529fce0c5171562ec0ebebcc6120d1604924b
+  - ref: refs/tags/backport/v3.10.31-ltsi/for-greg/cpg-to-v3.15-rc1-v2
+    old: 0000000000000000000000000000000000000000
+    new: adc31f19951baa6398fb6194f92859e804203040
