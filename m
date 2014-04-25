@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Fri, 25 Apr 2014 16:25:35 -0000
-Message-Id: <160432719885.22617.2512142277203823036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 25 Apr 2014 16:31:26 -0000
+Message-Id: <160432719893.22617.10270948315611490592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/pstore
-    old: 0000000000000000000000000000000000000000
-    new: 6322ec8cbc8ff49392537dc89b3790adfc4127aa
+  - ref: refs/heads/master
+    old: 46d537245d8db96a4c282b449f8b582a71e5ec13
+    new: 8eca1fb692cc9557f386eddce75c300a3855d11a
