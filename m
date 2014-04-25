@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 25 Apr 2014 00:11:49 -0000
-Message-Id: <160432719121.22617.11761329497348218771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Fri, 25 Apr 2014 00:44:39 -0000
+Message-Id: <160432719129.22617.14526754092498609341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/pci/misc
-    old: 866d54177b4e671cd52bed1fb487d140d7b691f5
-    new: c1309040967e200d3ea6415ae54cf6a69d7ad996
+  - ref: refs/heads/master
+    old: 39643abaedc3a45a89207c4c19b7c4d1a60e8252
+    new: 64df62873443eb3080c059fd366f1f38d3c380d4
