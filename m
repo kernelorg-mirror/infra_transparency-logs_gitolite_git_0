@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Fri, 25 Apr 2014 06:05:04 -0000
-Message-Id: <160432719324.22617.7541955493878395496@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 25 Apr 2014 06:28:05 -0000
+Message-Id: <160432719331.22617.5019716166800226909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 508e671957f991cd3f7790deac370a3dabc31c40
-    new: ca8dfaeaf1d0db14746c35b8ff4b86f44b78ab43
+  - ref: refs/tags/backport/v3.10.31-ltsi/for-greg/cpg-to-v3.15-rc1-v2
+    old: 03a53ecaa7793414f723698873f114240cab9774
+    new: 0000000000000000000000000000000000000000
