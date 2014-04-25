@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 25 Apr 2014 02:26:09 -0000
-Message-Id: <160432719259.22617.8224433208184004501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 25 Apr 2014 02:27:18 -0000
+Message-Id: <160432719267.22617.12672157408560308485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/tty-next
-    old: 8ef0ed95ee040a5cd25325dddcb8292c34bec33e
-    new: 2aafb3864b9fa5ce83250537d940f973ef37b8dc
+  - ref: refs/heads/v3.2-rt-rebase
+    old: 7d8ae5ce6631dce8f50bc893e2c3419426717085
+    new: 62c9d63593d49be5aaa74841e2482628f579a22a
+  - ref: refs/tags/v3.2.57-rt83-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 47b1e9b6fc3c67b24c48218cced269fccf792bf0
