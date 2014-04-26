@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Sat, 26 Apr 2014 16:39:19 -0000
-Message-Id: <160432720692.22617.214010896788493152@gitolite.kernel.org>
+Date: Sat, 26 Apr 2014 16:52:07 -0000
+Message-Id: <160432720699.22617.3774745658199144457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jes
 repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/heads/rtl8723au-devel
-    old: 1bcd9004dee06ab28b403cbde9dec7f3b7d3526c
-    new: a7bcb15d0dd92be374c3f9475f852afa534f602a
+  - ref: refs/heads/rtl8723au-next
+    old: 8c976ae840887a6d4f5449073f152a6d8d97eaa2
+    new: c3a13fe3cc4c752d3732943fb85b8853eb08e10f
