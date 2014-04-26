@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sat, 26 Apr 2014 07:00:43 -0000
-Message-Id: <160432720420.22617.16735499860326708178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
+Date: Sat, 26 Apr 2014 08:53:29 -0000
+Message-Id: <160432720430.22617.232932918910220040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: stefanr
+repo: pub/scm/linux/kernel/git/ieee1394/linux1394
 changes:
-  - ref: refs/heads/master
-    old: a560ef5ef07a8bc363bec7eef3f0dc2270bcbed3
-    new: 0aa21e226149fc204ccaa6271b10f9ae8cb2759c
-  - ref: refs/heads/next
-    old: a560ef5ef07a8bc363bec7eef3f0dc2270bcbed3
-    new: 0aa21e226149fc204ccaa6271b10f9ae8cb2759c
+  - ref: refs/tags/firewire-fixes
+    old: 91a99b96d62f43e30c2a570577e59fa07bfa374e
+    new: 0000000000000000000000000000000000000000
