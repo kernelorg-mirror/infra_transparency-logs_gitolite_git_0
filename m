@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Sat, 26 Apr 2014 11:28:27 -0000
-Message-Id: <160432720568.22617.9531189620074775938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Sat, 26 Apr 2014 13:03:38 -0000
+Message-Id: <160432720578.22617.1970368708187964446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/tags/linux-3.12.18
-    old: 0000000000000000000000000000000000000000
-    new: 73c3029bfb3df8ef98a4679ce92b2b3d6d39a1c0
-  - ref: refs/tags/linux-3.13.11
-    old: 0000000000000000000000000000000000000000
-    new: c4240da9e49a4ca6818d81bc956379e59b47796a
+  - ref: refs/heads/master
+    old: b656c478c66371a267d3f8d2da5c9a824878049a
+    new: 518d10c1ae3d976eb477a6e92140bdab42dfb60c
