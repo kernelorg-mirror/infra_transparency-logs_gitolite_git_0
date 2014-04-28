@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
-Date: Mon, 28 Apr 2014 14:54:42 -0000
-Message-Id: <160432721969.22617.16085601871077312448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 28 Apr 2014 15:00:22 -0000
+Message-Id: <160432721980.22617.5000650510542511682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nftables
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: f5efc696cc711021cc73e7543cc3038e58459707
-    new: 4c1f7818e4002ceb0498ef48cb7efa7a9597d210
+  - ref: refs/heads/for-next
+    old: 16a988700163ee466f50de217a08474d5af41ec5
+    new: 9795762e2a7eeab191bfae9bc91aa8ad9b509f51
+  - ref: refs/heads/for-3.16/upstream
+    old: 0000000000000000000000000000000000000000
+    new: f362e690e5530dd8ace289da991bda558731678e
