@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
-Date: Mon, 28 Apr 2014 14:50:04 -0000
-Message-Id: <160432721959.22617.4922719486817970849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
+Date: Mon, 28 Apr 2014 14:54:42 -0000
+Message-Id: <160432721969.22617.16085601871077312448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/fs/squashfs/squashfs-tools
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nftables
 changes:
   - ref: refs/heads/master
-    old: aa759ce59837c1b709d3cba88762db1cd4c698b0
-    new: a4f95d1b9e3f8ff5a7af37437f0b35b6e1b8f2b7
+    old: f5efc696cc711021cc73e7543cc3038e58459707
+    new: 4c1f7818e4002ceb0498ef48cb7efa7a9597d210
