@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Mon, 28 Apr 2014 10:48:53 -0000
-Message-Id: <160432721645.22617.10843463165730408735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Mon, 28 Apr 2014 10:49:15 -0000
+Message-Id: <160432721656.22617.1945199204741630418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: 2e094b20a6875fdb0a7ef8772e3d7688ad91c036
-    new: 48b7ab1b35adf1f3f09f883ef14ea0a3fba1e468
+  - ref: refs/heads/intel/broadwell-adsp-audio-iommu
+    old: b3cc3da387f1d46893fc2c40b63f1f3867e8f651
+    new: 0eb3014a81ce4e41a1126e0b653bc65bfb6ef3e6
