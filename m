@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 29 Apr 2014 07:16:40 -0000
-Message-Id: <160432722638.22617.9942580149958566143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 29 Apr 2014 07:18:46 -0000
+Message-Id: <160432722645.22617.6988684180628426257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
   - ref: refs/heads/master
-    old: 5bd4e10b96ce20271688aa31d8bd739441249152
-    new: 7cd285faa449eac8d93a3770581b6cf5f157c4bd
-  - ref: refs/tags/next-20140429
-    old: 0000000000000000000000000000000000000000
-    new: 9381f5223116f27c1432555a011a0e7ae47c6200
-  - ref: refs/tags/v3.15-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 42cb88a8267096a0a1a05209dabf41a320555e4f
+    old: 4e4468fac4381b92eb333d94256e7fb8350f3de3
+    new: f2ae85b2ab3776b9e4e42e5b6fa090f40d396794
