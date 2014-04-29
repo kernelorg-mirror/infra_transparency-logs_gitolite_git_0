@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 29 Apr 2014 19:09:46 -0000
-Message-Id: <160432723224.22617.16482875011025537707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Tue, 29 Apr 2014 19:12:51 -0000
+Message-Id: <160432723232.22617.13491627169376441029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
-  - ref: refs/heads/topic/samsung
-    old: d66eac3e2b09690e28f9ac405969d6857325ee9d
-    new: 31c26a6a842d541ca475a482112dda5993df2374
+  - ref: refs/heads/master
+    old: 7473506c725e211d5dc4ea2e46fee75724735bed
+    new: f768e5bdefe1ec9adbf7a116dfb156b73cacb582
