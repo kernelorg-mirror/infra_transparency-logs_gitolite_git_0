@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Tue, 29 Apr 2014 00:31:58 -0000
-Message-Id: <160432722364.22617.2986178604438408508@gitolite.kernel.org>
+Date: Tue, 29 Apr 2014 00:32:14 -0000
+Message-Id: <160432722371.22617.4186620674313964952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
   - ref: refs/heads/wip/arm64-nohz
-    old: 0ba2724469e83ecded75f30161e70041e869adb5
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 4fee5c2ab96976c17d3c662c043d1fc30afa3e29
