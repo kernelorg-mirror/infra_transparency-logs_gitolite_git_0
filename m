@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hpa/espfix64
-Date: Tue, 29 Apr 2014 22:19:23 -0000
-Message-Id: <160432723301.22617.1051209439872621030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 29 Apr 2014 22:22:20 -0000
+Message-Id: <160432723309.22617.1654579130775165267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/hpa/espfix64
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/espfix
-    old: d3a020d204e76c8637077c0deac930c69c57d5b5
-    new: 6fe05e31c10a56301a82bd05405e6a30584432cc
+  - ref: refs/heads/topic/omap
+    old: a09f06401239ae4d52c4726f8469e7cd2eb2dae8
+    new: a7d52028551b8be6eaeac93ade8fccba9783c682
