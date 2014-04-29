@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 29 Apr 2014 22:08:22 -0000
-Message-Id: <160432723293.22617.13332132696390718778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hpa/espfix64
+Date: Tue, 29 Apr 2014 22:19:23 -0000
+Message-Id: <160432723301.22617.1051209439872621030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: hpa
+repo: pub/scm/linux/kernel/git/hpa/espfix64
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: f0259e2c63adf92a2f80d1b54248a750eb4e6877
-    new: 3c18338fd962afb878174bd9ddaf6d09960e7e44
+  - ref: refs/heads/espfix
+    old: d3a020d204e76c8637077c0deac930c69c57d5b5
+    new: 6fe05e31c10a56301a82bd05405e6a30584432cc
