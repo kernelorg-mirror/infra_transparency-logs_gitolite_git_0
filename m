@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 30 Apr 2014 16:20:22 -0000
-Message-Id: <160432724043.22617.18072322958958269940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Wed, 30 Apr 2014 16:21:45 -0000
+Message-Id: <160432724053.22617.2283512371266728168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/v3.8-rt-rebase
-    old: 3cfab6090f831e3f39a0de3d25841b3efb235ee1
-    new: e932de2626596da085088a2aa2ec963b2d1776a1
-  - ref: refs/tags/v3.8.13.14-rt31-rebase
+  - ref: refs/tags/master-2014-04-30
     old: 0000000000000000000000000000000000000000
-    new: ee4e863e7fdbb4f95ba3bffb4727154c7ffd317d
+    new: 48d11dc37977614a461bfedddc52d1c651bc279f
