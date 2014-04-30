@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 30 Apr 2014 15:36:27 -0000
-Message-Id: <160432723969.22617.16698940864930188734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
+Date: Wed, 30 Apr 2014 15:41:26 -0000
+Message-Id: <160432723977.22617.307318919014340727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mmarek
+repo: pub/scm/linux/kernel/git/mmarek/kbuild
 changes:
-  - ref: refs/heads/master
-    old: ed8c37e158cb697df905d6b4933bc107c69e8936
-    new: 8aa9e85adac609588eeec356e5a85059b3b819ba
+  - ref: refs/heads/kbuild
+    old: a86fe3537350613c0181ce936884036a9695ceea
+    new: 3fbb43df983acf6f10a122e43e73daf6528ad7ed
