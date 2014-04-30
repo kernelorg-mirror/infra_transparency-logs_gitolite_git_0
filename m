@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 30 Apr 2014 18:57:32 -0000
-Message-Id: <160432724246.22617.2330085725540352158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 30 Apr 2014 19:14:14 -0000
+Message-Id: <160432724256.22617.15334422456893966273@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/arm64/efi-stub
-    old: 0000000000000000000000000000000000000000
-    new: 345c736edd07b657a8c48190baed2719b85d0938
+  - ref: refs/tags/usb-3.15-rc3
+    old: 6991dddc22186c48268154d3b53a80ffd00b0d5d
+    new: 0000000000000000000000000000000000000000
