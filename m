@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Thu, 01 May 2014 23:02:09 -0000
-Message-Id: <160432725847.22617.3441432203129061755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 01 May 2014 23:25:46 -0000
+Message-Id: <160432725853.22617.985416908793140765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-x86-irq-3.16
+  - ref: refs/heads/ms_noconnectipc
     old: 0000000000000000000000000000000000000000
-    new: 3121d0ddb704298d97ea3f5ba38723ca5aba6e4c
+    new: c4006d98a202e5a9db57e24dd7922704d78ae60f
