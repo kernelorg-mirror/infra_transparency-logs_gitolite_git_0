@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 01 May 2014 00:46:10 -0000
-Message-Id: <160432724916.22617.76639299745419114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
+Date: Thu, 01 May 2014 00:54:23 -0000
+Message-Id: <160432724927.22617.5445476997038946619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tfiga
+repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
 changes:
-  - ref: refs/heads/master
-    old: 8f54c4e4b193d8aed1c3fcdb2c74e0c66addbbb8
-    new: b1797ed3d8f1a4e02f1d04999b14b543b82a8c2e
+  - ref: refs/heads/for_3.16/exynos5260
+    old: 0000000000000000000000000000000000000000
+    new: 8c0a1425dd80d890d38223e1711fd261a73ee639
