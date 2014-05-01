@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 01 May 2014 09:17:13 -0000
-Message-Id: <160432725220.22617.15294690273852302161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Thu, 01 May 2014 10:47:57 -0000
+Message-Id: <160432725228.22617.11194617571403234019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/master
-    old: ce430f41fe5c0b2406809010aa6a7732ffdb0200
-    new: 22956293a221756ee0b6c38abcb46550d6e15e81
+  - ref: refs/heads/barriers
+    old: 4dada09a295b45bf21111b5bc0de934b44318d55
+    new: feb28d7a2f5a36972a63e7e85ce14da72a0625bc
