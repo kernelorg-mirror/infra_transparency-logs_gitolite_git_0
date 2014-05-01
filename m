@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 01 May 2014 03:30:53 -0000
-Message-Id: <160432724970.22617.14349908117036047019@gitolite.kernel.org>
+Date: Thu, 01 May 2014 03:31:34 -0000
+Message-Id: <160432724979.22617.14298274143222889142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
   - ref: refs/heads/topic/samsung
-    old: 31c26a6a842d541ca475a482112dda5993df2374
-    new: 01c2cb67eaa37f86196e3e6074dea096fe46511a
+    old: 01c2cb67eaa37f86196e3e6074dea096fe46511a
+    new: 1aa91b6dd44a9517dee42913ecf9f51650b32cb6
