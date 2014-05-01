@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 01 May 2014 03:38:38 -0000
-Message-Id: <160432725058.22617.13934878957204387565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Thu, 01 May 2014 03:46:00 -0000
+Message-Id: <160432725068.22617.18201479323573232374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/for-next
-    old: da7459e9e8e9c2ef36207bc67f2641d53030f6ea
-    new: 889393d7a0473fdf4e9c793f79335fa0d71f6578
+  - ref: refs/heads/topic/core
+    old: f5727cd31283aa478f7f9396c6eb7b5aceebb869
+    new: b48d13988bee440e43a510ea8878f1f329cee189
