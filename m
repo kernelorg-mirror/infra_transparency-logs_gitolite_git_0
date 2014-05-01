@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 01 May 2014 16:29:05 -0000
-Message-Id: <160432725291.22617.13115496335450988908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Thu, 01 May 2014 17:26:28 -0000
+Message-Id: <160432725301.22617.13856088313419905579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/master
-    old: d1db0eea852497762cab43b905b879dfcd3b8987
-    new: 8aa9e85adac609588eeec356e5a85059b3b819ba
+  - ref: refs/heads/for-3.16/defconfig
+    old: 9e511e480548511f25d077de73b8284b9f31c8a7
+    new: 4dee647e98b61826e767d9b25d9ed398ba255f91
