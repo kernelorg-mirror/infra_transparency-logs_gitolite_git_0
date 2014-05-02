@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 02 May 2014 18:55:37 -0000
-Message-Id: <160432726357.22617.5088665167146510240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 02 May 2014 19:00:24 -0000
+Message-Id: <160432726364.22617.1865820380528987201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: hpa
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/fast-return-to-kernel
-    old: b9275ca17901081d914120d1956f361c5ae0cec2
-    new: 210a076ea197ae384705d2c02cfff12a951a62f8
+  - ref: refs/heads/x86-urgent-for-linus
+    old: ea431643d6c38728195e2c456801c3ef66bb9991
+    new: 39025ba38278f3003ee538409f7c98970620ef49
