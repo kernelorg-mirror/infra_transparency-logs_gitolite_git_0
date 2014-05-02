@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 02 May 2014 12:56:39 -0000
-Message-Id: <160432726046.22617.8976850276029457031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 02 May 2014 13:00:55 -0000
+Message-Id: <160432726053.22617.5671133854465679193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/since-3.14
-    old: 7b4a859dacf132fc2ecf04f2e48150d2ea810b1d
-    new: df96cb1e7b8bafd6271f9fbeb3dce795c56950ca
+  - ref: refs/heads/for-next
+    old: a798c10faf62a505d24e5f6213fbaf904a39623f
+    new: ee3468739ed83d862dbbd90397aff5258f8f2c8e
