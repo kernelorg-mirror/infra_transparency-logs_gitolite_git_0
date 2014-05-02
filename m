@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Fri, 02 May 2014 16:23:30 -0000
-Message-Id: <160432726170.22617.988486589445181831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 02 May 2014 16:33:55 -0000
+Message-Id: <160432726177.22617.18416579027501896887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: d6dc0c880a731ef7e12e85455110f49497e11165
-    new: 57dde706aea2797ce625d57b342bcd2a2e4721c1
+  - ref: refs/heads/topic/tps65090
+    old: 7b9014948eefe01d9eea8945aa48f9f307ed7298
+    new: c122c5b68273cf0153d1dc510889728cf71e8ce3
