@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 02 May 2014 16:33:55 -0000
-Message-Id: <160432726177.22617.18416579027501896887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Fri, 02 May 2014 16:40:45 -0000
+Message-Id: <160432726184.22617.416794415219772581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/topic/tps65090
-    old: 7b9014948eefe01d9eea8945aa48f9f307ed7298
-    new: c122c5b68273cf0153d1dc510889728cf71e8ce3
+  - ref: refs/heads/master
+    old: 5eb0bdf84433eb7b7ad4ba92a80aac57ad4b46ea
+    new: 3af1ea5a2e8ff7ac7ffea3cff1f93914f3cc211d
