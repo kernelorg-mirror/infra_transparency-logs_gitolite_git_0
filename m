@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/rt-devel
-Date: Sat, 03 May 2014 17:01:33 -0000
-Message-Id: <160432726681.22617.6602102601022876657@gitolite.kernel.org>
+Date: Sat, 03 May 2014 17:01:42 -0000
+Message-Id: <160432726689.22617.16089775426470637540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,12 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/bigeasy/rt-devel
 changes:
-  - ref: refs/heads/master
-    old: e48219339cd66ef4ac170cc74f1870dab781bec0
-    new: 410fd2ebec3e7602f3b18d6ee2461195773593c9
+  - ref: refs/tags/v3.14.0-rt1
+    old: 0000000000000000000000000000000000000000
+    new: a8caf24ff37331618908f4fe24f1a4618a81d21b
+  - ref: refs/tags/v3.14.2-rt2
+    old: 0000000000000000000000000000000000000000
+    new: e75f36c74d3c3ceecf439e40d84fb6d300ae4f4e
+  - ref: refs/tags/v3.14.2-rt3
+    old: 0000000000000000000000000000000000000000
+    new: 427d26e7b48ec197a514bac6af2d0efebdedd1fb
