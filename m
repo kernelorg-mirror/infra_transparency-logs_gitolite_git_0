@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Sat, 03 May 2014 12:53:54 -0000
-Message-Id: <160432726630.22617.15635609907369705052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 03 May 2014 13:06:34 -0000
+Message-Id: <160432726641.22617.3533703011078614992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/efi-next
-    old: 1ca81d82d559801d0de69b0bb926a4c8bc26e349
-    new: d0ff30fe0e11949dc835912e7a32582b6575c635
+  - ref: refs/heads/master
+    old: 9563aa33c8f4facebc691fcdbe2dee4f1485c8b7
+    new: e6a46bf827ba6ef09fc1ea097aeb2d8a7ec1764e
