@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Sun, 04 May 2014 19:29:33 -0000
-Message-Id: <160432727004.22617.779405515902824434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 04 May 2014 20:15:23 -0000
+Message-Id: <160432727014.22617.12952290978085419808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/for-3.16
-    old: 8612b4b4f964b935029c3388c8484a66e41bf71e
-    new: a3464ed2f14d19ba923930f7c0c284499d64eb5b
-  - ref: refs/heads/for-next
-    old: b1c90b952f6c5c6cbbaf92081eb863ddf9a7b8c3
-    new: 496ab37bfbae53bb6cb8297827080367dd317169
+  - ref: refs/heads/master
+    old: ba6728f596a60c4b161722c825883692a3606011
+    new: 0384dcae2b18db80c49117ac57ea15211ca48751
