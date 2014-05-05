@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Mon, 05 May 2014 23:28:00 -0000
-Message-Id: <160432728263.22617.17481074879235789708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Mon, 05 May 2014 23:30:53 -0000
+Message-Id: <160432728270.22617.13919889243593148079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/wip/arm64-nohz-kjh
-    old: 0000000000000000000000000000000000000000
-    new: 70dec50dfc12b16f3cccb821f4a0bb4c6faff687
+  - ref: refs/heads/master
+    old: 24bb4e1d689f68e54a7205fb7c50098127b35cdc
+    new: d2b99a081384572b1e7dec63bb409e8c57e73c00
