@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 05 May 2014 14:24:20 -0000
-Message-Id: <160432727581.22617.4354327028269715582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Mon, 05 May 2014 14:40:52 -0000
+Message-Id: <160432727591.22617.7029400667147263910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/tags/v3.15-rc4
+  - ref: refs/tags/kconfig-cleanups
     old: 0000000000000000000000000000000000000000
-    new: d75c1fc4bcb7a77ad05a6ade92604781b52cc8c4
+    new: 0e30459d180b6515deefe1c5f7c869e4555534c6
