@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/libs/infiniband/libibverbs
-Date: Mon, 05 May 2014 18:57:22 -0000
-Message-Id: <160432727873.22617.16472076442140124612@gitolite.kernel.org>
+Date: Mon, 05 May 2014 18:57:28 -0000
+Message-Id: <160432727884.22617.5885511431067542902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: roland
 repo: pub/scm/libs/infiniband/libibverbs
 changes:
-  - ref: refs/heads/master
-    old: cbf2a35162afcc9e97870b7b18d6477133a8dfa2
-    new: 990ca025d0ad967b6f266bae700bf82a4ceaff1a
+  - ref: refs/tags/libibverbs-1.1.8
+    old: 0000000000000000000000000000000000000000
+    new: 8c91f54b3918b4922b982a9f3575287dfa01cc64
