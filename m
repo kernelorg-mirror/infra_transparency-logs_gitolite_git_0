@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 05 May 2014 04:51:38 -0000
-Message-Id: <160432727112.22617.190310715116733035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 05 May 2014 05:42:46 -0000
+Message-Id: <160432727123.22617.11764649354337900156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 3f8dd30a7605f7a14567dad78c619f846d0d5172
-    new: 1008a2d5ba8e6cdb611dadbb5cb15cce85621e75
+  - ref: refs/heads/fixes
+    old: 12e8e5952598714faa6f202ab028bcd291337cce
+    new: 1a7adf2e2334cccb664fcacafa17898e142085c8
+  - ref: refs/heads/for-next
+    old: 1fc52762e33cc905331681364d79424d921f60f2
+    new: 9abc9daefa9e634b7df5bdab19a43dd01d19ab37
+  - ref: refs/heads/next/cleanup
+    old: 0000000000000000000000000000000000000000
+    new: f375964d34f8f5447dbe7a3b72c071a1d3491bca
+  - ref: refs/heads/versatile/leds
+    old: 0000000000000000000000000000000000000000
+    new: 9b58d187fdce9df05fd331ad5790bf503d7e3dfe
