@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 05 May 2014 21:36:48 -0000
-Message-Id: <160432728100.22617.16458801672878916033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/keystone
+Date: Mon, 05 May 2014 21:49:21 -0000
+Message-Id: <160432728106.22617.2944989265045447667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/keystone
 changes:
-  - ref: refs/tags/v3.15-rc3
+  - ref: refs/heads/for_3.16/dma-ranges_v3
     old: 0000000000000000000000000000000000000000
-    new: 42cb88a8267096a0a1a05209dabf41a320555e4f
-  - ref: refs/tags/v3.15-rc4
-    old: 0000000000000000000000000000000000000000
-    new: d75c1fc4bcb7a77ad05a6ade92604781b52cc8c4
+    new: 6a36f107c22c0bea7253c3eea4c20519251fbc39
