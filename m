@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 05 May 2014 13:57:43 -0000
-Message-Id: <160432727519.22617.9516582763826679191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Mon, 05 May 2014 14:00:04 -0000
+Message-Id: <160432727527.22617.8742584039277010424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: bonzini
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/heads/for-3.15/upstream-fixes
-    old: 19e4ec525b37cdecbdb4f86edaae7f56a67339ee
-    new: 2f433083e854ec72c19dc9b0e1cebcc8e230fd75
+  - ref: refs/heads/uq/master
+    old: 37951a472d689baa3167647cb977ac373b012d67
+    new: 53bc645a598dee016ee2a442a8313de64d9d1c8e
