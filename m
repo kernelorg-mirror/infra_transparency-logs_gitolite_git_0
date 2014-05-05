@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 05 May 2014 10:00:38 -0000
-Message-Id: <160432727310.22617.7528051655074937416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Mon, 05 May 2014 10:18:03 -0000
+Message-Id: <160432727318.22617.6998024115329851797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/togreg
-    old: b4a2d475ae9baf8fcaa311ba62a404ba1efad147
-    new: cd5b700f998d9e1d8e6dbc62aeb0351bb2216e22
+  - ref: refs/heads/intel/broadwell-adsp-audio-iommu-v3.14
+    old: 0000000000000000000000000000000000000000
+    new: c62c1e79fa3a7aa35410c2049d280db83bcf4d33
