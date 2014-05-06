@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 06 May 2014 19:07:37 -0000
-Message-Id: <160432729256.22617.18042945127646371589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 06 May 2014 19:08:39 -0000
+Message-Id: <160432729266.22617.15481805389097679934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: e03bbb62cfdf539ae8110b297493c685f9d12774
-    new: 869692e9508325ff670404bfcc969a7a73222779
+  - ref: refs/heads/for-linus
+    old: e87e9ed231622102ddc80f679d592302094875c8
+    new: 39f1f78d53b9bcbca91967380c5f0f2305a5c55f
