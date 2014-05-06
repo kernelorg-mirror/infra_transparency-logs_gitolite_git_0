@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 06 May 2014 12:17:37 -0000
-Message-Id: <160432728717.22617.4249820582735060526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 06 May 2014 12:34:45 -0000
+Message-Id: <160432728728.22617.6893041263983952250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/intel/broadwell-adsp-audio-rt5640
-    old: 0000000000000000000000000000000000000000
-    new: 5c6c6974eb28db61d20009b97b686084d28b38ea
+  - ref: refs/heads/master
+    old: 1dd3ac5875ee7756dd1b10e0ac50bf20e0ff011d
+    new: be0e4f04cb2d9e024474e6a0d68c36c638e8312d
