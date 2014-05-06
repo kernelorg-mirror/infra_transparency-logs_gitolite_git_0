@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 06 May 2014 01:16:29 -0000
-Message-Id: <160432728387.22617.2283622846050003540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Tue, 06 May 2014 01:22:38 -0000
+Message-Id: <160432728393.22617.9996701268979262893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/for-next
-    old: 076c2bdfe8f09256ad57cb1a49a8cf5dc9523ff5
-    new: 69e5cb2ed5fe2e0ed5354fa30fdd60a7f1260e8e
+  - ref: refs/heads/for-x86-irq-3.16
+    old: 3121d0ddb704298d97ea3f5ba38723ca5aba6e4c
+    new: 2ef7460ddbbf09249f5fcacced8ca8e275d889cd
