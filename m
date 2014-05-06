@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Tue, 06 May 2014 11:49:57 -0000
-Message-Id: <160432728703.22617.2531684036029263755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 06 May 2014 12:01:15 -0000
+Message-Id: <160432728710.22617.12470404609118750391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 283f69960a41a47353c8c93505b20ffe928ed1e8
-    new: d0d9946da0e36c161334daf658455b055063d8a4
+  - ref: refs/heads/intel/broadwell-adsp-audio-dma
+    old: 0000000000000000000000000000000000000000
+    new: fa64e280c1e66bb7ae905e6834d6cd212bac8c20
