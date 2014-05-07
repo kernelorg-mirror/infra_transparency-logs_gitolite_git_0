@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Wed, 07 May 2014 13:30:35 -0000
-Message-Id: <160432729860.22617.8490049919978688929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Wed, 07 May 2014 13:35:59 -0000
+Message-Id: <160432729868.22617.7659563503176835053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: 4e58a1ffc760e5c54e6cae5924a2439cae196848
-    new: 636cc1ef634704ffc5e037961b6fb8ede3203977
+  - ref: refs/tags/dt-dma-properties-for-arm
+    old: 0000000000000000000000000000000000000000
+    new: eca049993680a6cdc7f432ce630e03541e25bdfe
