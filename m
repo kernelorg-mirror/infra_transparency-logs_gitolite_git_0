@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Wed, 07 May 2014 08:43:08 -0000
-Message-Id: <160432729668.22617.11909759095193605995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 07 May 2014 09:04:30 -0000
+Message-Id: <160432729678.22617.17728109985436832740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 257462dbf3ed233de0dc2e489dcc58579535b33f
-    new: 89c0339e0aa097384b3efed894b23820814c21d3
+  - ref: refs/heads/fix/intel
+    old: e9024f0ba38a994c805743bc523693c5c7d7ccbc
+    new: 2b39aab18a84b2fa348d42d894ef986b290d67a0
