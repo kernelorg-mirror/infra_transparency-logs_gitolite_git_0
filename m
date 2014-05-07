@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Wed, 07 May 2014 13:35:59 -0000
-Message-Id: <160432729868.22617.7659563503176835053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 07 May 2014 14:12:47 -0000
+Message-Id: <160432729876.22617.13764545122203737526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/dt-dma-properties-for-arm
-    old: 0000000000000000000000000000000000000000
-    new: eca049993680a6cdc7f432ce630e03541e25bdfe
+  - ref: refs/heads/perf/core
+    old: a4179ffed6cb5f69960b6c397fdef46f65f025d5
+    new: 919ee80b8c7bcb82088b3484a245d91334d5c6ab
