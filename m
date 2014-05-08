@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
-Date: Thu, 08 May 2014 17:28:55 -0000
-Message-Id: <160432731076.22617.1896941700276843536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
+Date: Thu, 08 May 2014 17:56:49 -0000
+Message-Id: <160432731083.22617.2913989480665503713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tfiga
-repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux
 changes:
-  - ref: refs/heads/samsung-next
-    old: 70d1cf1c85486753fec0c60a9a093bdfe42b89b4
-    new: af86224c9aa1f656883404880ce7f2e3cd9b1218
+  - ref: refs/heads/liblockdep-fixes-3.15
+    old: 0000000000000000000000000000000000000000
+    new: ad3b564deb91c67ff9621255307ed31da870c8f7
