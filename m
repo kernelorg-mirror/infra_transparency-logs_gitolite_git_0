@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 08 May 2014 09:43:04 -0000
-Message-Id: <160432730651.22617.17309591742836866696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Thu, 08 May 2014 09:45:27 -0000
+Message-Id: <160432730660.22617.703845360599673535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
+  - ref: refs/heads/ima-control-experimental
+    old: af8a339a6c59627b31206ec41506fc3668ee4773
+    new: ef3005c9e6d94017492785c211a7ed38921c9adc
   - ref: refs/heads/master
-    old: 9c17409585561dc8115ceb33aecf4f7f180429c3
-    new: 726663fd9d6cb62f4749b5acc2f5e316c0c799a5
+    old: 30321c7b658a5661eea715b33e82a5fd3e33e180
+    new: 9f1eb57dc706b98bd775d613570f157b6d888c35
