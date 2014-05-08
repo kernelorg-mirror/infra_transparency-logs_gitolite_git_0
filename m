@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Thu, 08 May 2014 10:19:14 -0000
-Message-Id: <160432730676.22617.17708548084687306512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Thu, 08 May 2014 10:21:49 -0000
+Message-Id: <160432730684.22617.16905865462389144268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/master
-    old: d1db0eea852497762cab43b905b879dfcd3b8987
-    new: 89ca3b881987f5a4be4c5dbaa7f0df12bbdde2fd
+  - ref: refs/heads/ima-control-experimental
+    old: ef3005c9e6d94017492785c211a7ed38921c9adc
+    new: bdf3d925fb6f8ec9112b8892a7a18a10b6d12f5e
