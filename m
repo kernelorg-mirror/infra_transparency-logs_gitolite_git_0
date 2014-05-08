@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 08 May 2014 15:09:41 -0000
-Message-Id: <160432730914.22617.8125945095798265272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 08 May 2014 15:11:15 -0000
+Message-Id: <160432730925.22617.7326288169157446702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/irq/core
-    old: 1e77d0a1ed7417d2a5a52a7b8d32aea1833faa6c
-    new: 9faa8321e8ff15799c684270e9b15aa294c2e676
+  - ref: refs/heads/for-davem
+    old: cf79961d40d0785a7c111ff7290cc0e6a1be4824
+    new: 23a456f05353035d1a2b3f1b9a92707acdc036e0
