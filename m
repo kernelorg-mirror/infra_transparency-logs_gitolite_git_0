@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 09 May 2014 21:56:06 -0000
-Message-Id: <160432732630.22617.12522109135791287126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 09 May 2014 22:21:52 -0000
+Message-Id: <160432732637.22617.14026086593563102938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/ftrace/next-3.17
-    old: ab8534c64c8f553f2960caa77a2b31a25536c837
-    new: 5d9b97f21e2c81c5e26258c44d84f83d4693e605
+  - ref: refs/heads/experimental
+    old: 5ef6c757f1b175dfc29e558ca8c6aa5033cce28e
+    new: aa7ca8fa766df8a5fb9f4cb8b6fcb7db42972b10
