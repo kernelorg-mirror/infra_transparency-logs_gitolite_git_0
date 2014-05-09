@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 09 May 2014 12:24:33 -0000
-Message-Id: <160432732018.22617.13022438019228124368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Fri, 09 May 2014 12:35:22 -0000
+Message-Id: <160432732028.22617.11661590365854327155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 9e9a19974aab4ba9eb7a946dc3d0e754e6c210c8
-    new: cac74bcff07d685deede2fdf4fd28bccc6c1479a
+  - ref: refs/heads/rtl8723au-next
+    old: c3a13fe3cc4c752d3732943fb85b8853eb08e10f
+    new: 364476364e1dde43441254edb026d66371d6a114
