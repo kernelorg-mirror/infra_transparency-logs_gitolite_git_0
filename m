@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 09 May 2014 19:23:08 -0000
-Message-Id: <160432732315.22617.9555866276054866300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Fri, 09 May 2014 19:37:46 -0000
+Message-Id: <160432732326.22617.2816544706043327829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 68e918b24c15a220c6f2ab56d823b12228137f67
+  - ref: refs/heads/master
+    old: ce3436ca05ee2a9f4bf4c5b10eb25638865772cb
+    new: 4b726cb1762f3255726d4dd6843c33d3ab07bf83
