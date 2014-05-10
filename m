@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Sat, 10 May 2014 16:24:27 -0000
-Message-Id: <160432732813.22617.13731429241749816746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sat, 10 May 2014 18:25:38 -0000
+Message-Id: <160432732823.22617.11215031656569668491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/n900-modem-support-4
-    old: 8983a3391c6ca2eef1f794250347acc9aaac2125
-    new: 5e5715dbd5612c664c711ef16dc6914a948b7b7f
+  - ref: refs/heads/master
+    old: d25cbd3c70d5cd813157c1ba821f65e7acb564b8
+    new: abfd5dc6b6ce9b10d923b38031477d17aa252890
