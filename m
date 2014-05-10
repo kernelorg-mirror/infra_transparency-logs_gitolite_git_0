@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
-Date: Sat, 10 May 2014 06:48:28 -0000
-Message-Id: <160432732711.22617.2942993162728737866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 10 May 2014 11:47:33 -0000
+Message-Id: <160432732719.22617.7471933581727279163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/qemu-kvm
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/uq/master
-    old: 53bc645a598dee016ee2a442a8313de64d9d1c8e
-    new: 12474c96368ec3a01ad95c81fe9d00bd33e01877
+  - ref: refs/tags/v3.16-rockchip-dt
+    old: 0000000000000000000000000000000000000000
+    new: baa8c19b23dc2a7f35da0eaa3267d8574ebb5668
