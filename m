@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
-Date: Sat, 10 May 2014 02:50:37 -0000
-Message-Id: <160432732700.22617.2380506639985078945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Sat, 10 May 2014 06:48:28 -0000
+Message-Id: <160432732711.22617.2942993162728737866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/fs/squashfs/squashfs-tools
+user: bonzini
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/heads/master
-    old: d2b99a081384572b1e7dec63bb409e8c57e73c00
-    new: 3d4405c0efb623eeed77ef695b867d53d9742fde
+  - ref: refs/heads/uq/master
+    old: 53bc645a598dee016ee2a442a8313de64d9d1c8e
+    new: 12474c96368ec3a01ad95c81fe9d00bd33e01877
