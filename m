@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Sun, 11 May 2014 19:54:35 -0000
-Message-Id: <160432733099.22617.7176976800240989937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/petitboot
+Date: Sun, 11 May 2014 20:02:53 -0000
+Message-Id: <160432733106.22617.12899593546037864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/petitboot
 changes:
   - ref: refs/heads/master
-    old: 1982466a96d743b75cc1680272b5bb6c4a5ef8db
-    new: 551fceb0bbcf1802d28c52859b810839f3a09fd8
+    old: e61e64c785de0809fb69cd160e8317f2de25793e
+    new: 4caf65688fd16934235139cfa5e885a62f8f7370
