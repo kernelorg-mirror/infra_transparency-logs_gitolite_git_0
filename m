@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Sun, 11 May 2014 22:57:20 -0000
-Message-Id: <160432733121.22617.7382949965518623935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Sun, 11 May 2014 23:22:35 -0000
+Message-Id: <160432733132.22617.12695642850512770216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/v3.16-next/soc-exynos
-    old: 81141a027c5d0c49373e4af7d068b0ca5ad6442a
-    new: 95f11b1c8190e4dc1dca16c5da7e20657d512bec
+  - ref: refs/heads/timers/nohz-irq-work
+    old: 0000000000000000000000000000000000000000
+    new: 05eeab4c571db4c22253200c8cd1571abf6ffe13
