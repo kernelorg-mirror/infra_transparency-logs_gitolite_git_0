@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 12 May 2014 13:50:46 -0000
-Message-Id: <160432733676.22617.8020407483353051678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Mon, 12 May 2014 13:53:23 -0000
+Message-Id: <160432733683.22617.11927471826764343090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/devel
-    old: 99f94a17e63cce774562e1ef2d289bbb7c6f4c38
-    new: 060816dd178685edc2c458b585e8ee8d62787630
+  - ref: refs/tags/sirf-soc-for-3.16
+    old: 0000000000000000000000000000000000000000
+    new: 51dfc1806d2593ae215f4f9e30fcc80c45c43d0a
