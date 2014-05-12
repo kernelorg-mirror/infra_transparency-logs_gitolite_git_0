@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Mon, 12 May 2014 21:06:55 -0000
-Message-Id: <160432734314.22617.100362919975840147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 12 May 2014 21:08:41 -0000
+Message-Id: <160432734321.22617.3301134822070975089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: dd896dd8cdd40742aa4cacd25036cef010a60ffa
-    new: e1b8ec6ec6c3d286ad98d3fab487d0deea03282a
+  - ref: refs/heads/topic/core
+    old: db88a8e3ca38b840c768e65a3ddb952cf1bf258f
+    new: 797f283b61e43c54f37d20c1ef3f9682837ef67a
