@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 12 May 2014 03:29:11 -0000
-Message-Id: <160432733195.22617.2864986196281252524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hzhuang1/linux
+Date: Mon, 12 May 2014 03:36:57 -0000
+Message-Id: <160432733205.22617.1395722505432653772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: hzhuang1
+repo: pub/scm/linux/kernel/git/hzhuang1/linux
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 28b92e09e25bdc0ae864b22eacf195a74f861389
-    new: 7a5091d58419b4e5222abce58a40c072786ea1d6
+  - ref: refs/tags/clk-hisi
+    old: 796ee811d2f7e55674fb1affda05d9a10c9e4ae9
+    new: 0000000000000000000000000000000000000000
