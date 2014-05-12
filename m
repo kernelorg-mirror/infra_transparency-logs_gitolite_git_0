@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 12 May 2014 15:06:26 -0000
-Message-Id: <160432733818.22617.6525840348216851908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 12 May 2014 15:12:48 -0000
+Message-Id: <160432733825.22617.6375083849419455812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-next
-    old: d42c8d63582ed223081549384c7476528cb01e7c
-    new: 3ec7d839fb22cfd74df1fa5924442892f11b297c
+  - ref: refs/heads/ftrace/core
+    old: f51d86838fa3f254290cab41f03280c80178616c
+    new: 1486eb859d525a8be763530c3318293b9b81abc0
