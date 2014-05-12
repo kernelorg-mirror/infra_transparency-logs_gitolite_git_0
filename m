@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tfiga/dtc
-Date: Mon, 12 May 2014 00:13:25 -0000
-Message-Id: <160432733174.22617.12152666490172243128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Mon, 12 May 2014 00:51:25 -0000
+Message-Id: <160432733184.22617.15967593422500836429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tfiga
-repo: pub/scm/linux/kernel/git/tfiga/dtc
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/expressions
-    old: 827ac8eca016c39b13fc916bbdb16f9f2fe3c34c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 3b42e899745f0d5cd092458de94317676ce00fff
+    new: 9add1cf306a18fad1dc2c07e34fdb759ade0e19a
