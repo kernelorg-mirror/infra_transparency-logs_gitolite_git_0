@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Mon, 12 May 2014 13:32:39 -0000
-Message-Id: <160432733662.22617.14684710166126313881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Mon, 12 May 2014 13:44:03 -0000
+Message-Id: <160432733669.22617.7659679297881162101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/next
-    old: fe04e4297e6eab014a2cf152319b9f361df07faf
-    new: 3fc03f3d729d0ea2e69074cd5c16513ab59bd849
+  - ref: refs/heads/master
+    old: 30321c7b658a5661eea715b33e82a5fd3e33e180
+    new: 7e338c9991ecee9c2ac7a4cee2c2e11ecb563d02
+  - ref: refs/heads/next_master
+    old: dcd3a22e133bb4b2e8454aa32fc23345e2f8c002
+    new: 93d9fcc0ec9f9447a94e440cf9d96a6edaa3a219
