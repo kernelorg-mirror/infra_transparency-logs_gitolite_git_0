@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 12 May 2014 18:05:47 -0000
-Message-Id: <160432734049.22617.15276993593992911769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Mon, 12 May 2014 18:10:09 -0000
+Message-Id: <160432734060.22617.12701689197029036730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
   - ref: refs/heads/master
-    old: 9add1cf306a18fad1dc2c07e34fdb759ade0e19a
-    new: 651b33d451efe7494c52c2a13b10c923d7bacbb3
+    old: 0462005297c9d3fc87551d71625180479ca922b7
+    new: 7e338c9991ecee9c2ac7a4cee2c2e11ecb563d02
