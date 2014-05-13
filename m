@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Tue, 13 May 2014 11:09:50 -0000
-Message-Id: <160432735001.22617.10174579067974625129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 13 May 2014 11:18:04 -0000
+Message-Id: <160432735009.22617.15791739900552649255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/kvmtool/arm
-    old: d9147fb1615289a2f999e65f7b62b6da543f4498
-    new: 1c566f82f44e12a04cdf09f301a309fa2812f3b5
+  - ref: refs/heads/master
+    old: c03c62114c13efb6f58ce0ffd5dd3daf7221e611
+    new: 9a3bb8b74b8b99bb36560f97ccac609eb9117440
