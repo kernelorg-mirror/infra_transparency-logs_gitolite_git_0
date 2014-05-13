@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 13 May 2014 13:23:50 -0000
-Message-Id: <160432735297.22617.15503045507826684417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Tue, 13 May 2014 13:25:49 -0000
+Message-Id: <160432735309.22617.13722191518214804591@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/master
-    old: 9e147794ca344e2e8151fd742662cbd2977459be
-    new: 0f283438bfdf7b6e6e916b63a2c317d938b1463a
+  - ref: refs/heads/for-john
+    old: 83f7a85f1134c6e914453f5747435415a23d516b
+    new: b538b8ce76f69f7fa225bc0817bbb361b877ea23
