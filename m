@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 13 May 2014 15:47:44 -0000
-Message-Id: <160432735596.22617.8009335918505162948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Tue, 13 May 2014 15:54:19 -0000
+Message-Id: <160432735603.22617.12565210526759144423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
   - ref: refs/heads/master
-    old: f6837ba8c98afcf28ec25f6863a8597274aeefd6
-    new: 8c48b50a1a888ac5511fe856d63f72fb688c6bb4
+    old: 3af1ea5a2e8ff7ac7ffea3cff1f93914f3cc211d
+    new: e540e835f89c3cfa0eca5d909047224c78c874a8
