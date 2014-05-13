@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 13 May 2014 12:03:22 -0000
-Message-Id: <160432735166.22617.10277352470630906971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Tue, 13 May 2014 12:06:06 -0000
+Message-Id: <160432735175.22617.14034555083039470963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: c35bba5735fc0c315a7cc2c4d4e4b4161a4e1a4b
-    new: 83972fdfec4407f6900b1eb42b86a8f072259532
-  - ref: refs/heads/linux-next
-    old: 70dcf9a77f9ae84856969f62b60e54d2ee42a107
-    new: 10696a7206fb08115e1b3595499743dbb3d094fc
+  - ref: refs/heads/master
+    old: 64793110ad4d82e18d88a33307749c6562a6dd04
+    new: b538b8ce76f69f7fa225bc0817bbb361b877ea23
