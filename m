@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/ibft
-Date: Tue, 13 May 2014 18:57:35 -0000
-Message-Id: <160432735844.22617.9390886233680637374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Tue, 13 May 2014 19:09:41 -0000
+Message-Id: <160432735852.22617.14835687382034217718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/ibft
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/stable/for-linus-3.15
+  - ref: refs/tags/master-2014-05-13
     old: 0000000000000000000000000000000000000000
-    new: 629c27aa0c930b9c67188cfc625bf6cdd2af6764
-  - ref: refs/tags/stable/for-linus-3.15-rc5-tag
-    old: 0000000000000000000000000000000000000000
-    new: 4f1500e62f36233026826f4d4a1da9ce5abf91e6
+    new: 209f6c37540a6cc1c74333a7ede0da729488a8cd
