@@ -1,76 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
-Date: Tue, 13 May 2014 08:13:18 -0000
-Message-Id: <160432734703.22617.3597378101829874039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 13 May 2014 08:17:54 -0000
+Message-Id: <160432734710.22617.4060253861037443537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/sfr/next-fixes
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: b0031f227e47919797dc0e1c1990f3ef151ff0cc
-    new: 0be9d8b61c0c1f3c8f86292c6e237ff26acd392d
-  - ref: refs/remotes/origin/master
-    old: b0031f227e47919797dc0e1c1990f3ef151ff0cc
-    new: 7e338c9991ecee9c2ac7a4cee2c2e11ecb563d02
-  - ref: refs/tags/v3.13
+  - ref: refs/heads/devel
+    old: 6ee80a6a6da3687e502e9a67f6f255e147aa6fa7
+    new: c6af87275d40665adedbcc71013c043b8ee73539
+  - ref: refs/heads/next
+    old: aad5ca11697b989a5f1693f2a03d9bd6eba8e983
+    new: 92d4913a93991841c62270487c6774231b6b025e
+  - ref: refs/heads/soc-cleanup-for-v3.16
+    old: 595e9b00fb81f971d84ff451861423d02c39d060
+    new: 34b9fa401eeef4e388bb7563110733c73c452c80
+  - ref: refs/tags/renesas-devel-v3.15-rc5-20140513v2
     old: 0000000000000000000000000000000000000000
-    new: 0e2c4c21a56b8f820bab218566b02ea728909f45
-  - ref: refs/tags/v3.13-rc5
+    new: d319404a1ec4413fc87eafd405b89390acff44e5
+  - ref: refs/tags/renesas-next-v3.15-rc1-20140513v2
     old: 0000000000000000000000000000000000000000
-    new: 5be6b0c63d1d45c8ad134b19053aaf79e9161218
-  - ref: refs/tags/v3.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 13ecbebf2553bb6c5f19457e78a6c8f2a1732151
-  - ref: refs/tags/v3.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 66d8d623aca0b26934afe85f5b05eb930d0166d0
-  - ref: refs/tags/v3.13-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 210fd8c5c324253b0d6c852d161017aeb65f70bd
-  - ref: refs/tags/v3.14
-    old: 0000000000000000000000000000000000000000
-    new: f2378b14895ac79c325abe3c933744a26465e570
-  - ref: refs/tags/v3.14-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 08499ec1a4c8d859c71564d56890442f2f1ac8ed
-  - ref: refs/tags/v3.14-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 97112cce341931fb992ce6afc9d3a9beff9ad81c
-  - ref: refs/tags/v3.14-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 0f0e0c41b94db3caa68d5111347e699f6cf84e70
-  - ref: refs/tags/v3.14-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 94de4401e66c81c0a55db01011f770a73eaa79c6
-  - ref: refs/tags/v3.14-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 5b2ddfdea1e0dc3e0ce8c427b187a86ba12c1e01
-  - ref: refs/tags/v3.14-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 4a5d07cddee1adcf08db8036f32062912ae8654b
-  - ref: refs/tags/v3.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
-  - ref: refs/tags/v3.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 38b8c3135dd6ee173ba865c772162375bb4b6ab0
-  - ref: refs/tags/v3.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8e3557db5cb41a5f92cd3535c48a553376614b8d
-  - ref: refs/tags/v3.15-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaede3609686fa034e9eb1c7928de40437817147
-  - ref: refs/tags/v3.15-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 42cb88a8267096a0a1a05209dabf41a320555e4f
-  - ref: refs/tags/v3.15-rc4
-    old: 0000000000000000000000000000000000000000
-    new: d75c1fc4bcb7a77ad05a6ade92604781b52cc8c4
-  - ref: refs/tags/v3.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: f79f332993983a0eacd3712d2558b695fafac835
+    new: eaf83515b5fb6a16c0fa8dd574e54db3a478c6e6
