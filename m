@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Tue, 13 May 2014 21:08:36 -0000
-Message-Id: <160432736030.22617.6536812288912404236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 13 May 2014 21:25:52 -0000
+Message-Id: <160432736037.22617.11372374896589674387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/keystone/master
-    old: f4d4492ccdb2cd681f418b71827bd914cbce2db7
-    new: 700fd53727e42f09dcb8b1b71a888bc11e01b7f2
+  - ref: refs/heads/for-next
+    old: 1466e422445fd2d7fd21e73376c269abe1836a41
+    new: a18e0c3c434427a95931518abdba95f769a3beec
