@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/konrad/ibft
-Date: Tue, 13 May 2014 19:23:37 -0000
-Message-Id: <160432735904.22617.1369199051201428018@gitolite.kernel.org>
+Date: Tue, 13 May 2014 19:31:58 -0000
+Message-Id: <160432735910.22617.13258398924206926611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: konrad
 repo: pub/scm/linux/kernel/git/konrad/ibft
 changes:
-  - ref: refs/heads/linux-next
-    old: 935a9fee51c945b8942be2d7b4bae069167b4886
-    new: 629c27aa0c930b9c67188cfc625bf6cdd2af6764
+  - ref: refs/heads/master
+    old: 486cf46f3f9be5f2a966016c1a8fe01e32cde09e
+    new: 455c6fdbd219161bd09b1165f11699d6d73de11c
