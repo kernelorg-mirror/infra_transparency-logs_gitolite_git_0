@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 13 May 2014 07:21:07 -0000
-Message-Id: <160432734601.22617.6563553430014808712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 13 May 2014 07:22:48 -0000
+Message-Id: <160432734607.22617.4245245534473009182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: e96a2cb241debd7a65971d30f28e903b9a1da49b
-    new: 4141c90712858c7fd6a1dd2ee0e80acbab2e19c1
+  - ref: refs/heads/sh-drivers-for-v3.16
+    old: 3c90c55dcde745bed81f6447f24ba96bda43d984
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sh-drivers-for-v3.15
+    old: 0000000000000000000000000000000000000000
+    new: 3c90c55dcde745bed81f6447f24ba96bda43d984
