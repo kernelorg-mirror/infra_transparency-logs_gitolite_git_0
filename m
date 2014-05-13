@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 13 May 2014 14:44:03 -0000
-Message-Id: <160432735528.22617.4875235096206554563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Tue, 13 May 2014 15:21:36 -0000
+Message-Id: <160432735535.22617.8776291336016218886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/for-3.16/rmi4
-    old: f15475c397f496c0907be5e95f8556c8f5908d54
-    new: dcce583792d2b9a83dd9cb62551831f09f971fda
-  - ref: refs/heads/for-next
-    old: 2b4e38ac01973b4d4a06f6edca5cecd9544f8640
-    new: 6708023ab72e3d16dc45b6009dec9b285e0437cd
+  - ref: refs/heads/n900-modem-support-5
+    old: 4461899fd0b27a5060fe13d11cdd3545530b591c
+    new: 52fea508ad3f20aa609ad18ec617413e4aeb5a56
