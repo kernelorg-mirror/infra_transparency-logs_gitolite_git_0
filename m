@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 13 May 2014 21:05:54 -0000
-Message-Id: <160432736022.22617.3869740890192975669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 13 May 2014 21:08:36 -0000
+Message-Id: <160432736030.22617.6536812288912404236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/rcu/torture
-    old: f9873b1cc1c7017c18c7b6fa692aacd10b99c82c
-    new: 5627a9a310a32a032dedf24211431e8d138a9fdb
-  - ref: refs/heads/torture.2014.05.13b
-    old: f9873b1cc1c7017c18c7b6fa692aacd10b99c82c
-    new: 5627a9a310a32a032dedf24211431e8d138a9fdb
+  - ref: refs/heads/keystone/master
+    old: f4d4492ccdb2cd681f418b71827bd914cbce2db7
+    new: 700fd53727e42f09dcb8b1b71a888bc11e01b7f2
