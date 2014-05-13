@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Tue, 13 May 2014 13:31:02 -0000
-Message-Id: <160432735460.22617.8047579661372416233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 13 May 2014 13:39:06 -0000
+Message-Id: <160432735470.22617.2110964655537277901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-linus-3.2
-    old: 142349f541d0bb6bc3e0d4563268105aada42b0b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci
+    old: 937251408051e0489f78e4db3c92e045b147b38b
+    new: 2766dba4209c2038b7d241342baceaa4d5c8a544
+  - ref: refs/tags/for_autotest
+    old: 016e706beb66fccac11bc3a833a1a2d4eb45b6b3
+    new: 01f68e6e4fa4f9d4aff3602c50dfedd10b85608d
+  - ref: refs/tags/for_upstream
+    old: 016e706beb66fccac11bc3a833a1a2d4eb45b6b3
+    new: 01f68e6e4fa4f9d4aff3602c50dfedd10b85608d
