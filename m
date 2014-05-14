@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Wed, 14 May 2014 20:53:18 -0000
-Message-Id: <160432737505.22617.447719092148246253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Wed, 14 May 2014 20:58:43 -0000
+Message-Id: <160432737514.22617.2347323066107022965@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
   - ref: refs/heads/for-next
-    old: 4fc90e122992b030b7ffe69161aa89d8630b8e75
-    new: 5366c855e0d8646bcdb5a6e5286cbf300688859f
-  - ref: refs/heads/kbuild
-    old: 3fbb43df983acf6f10a122e43e73daf6528ad7ed
-    new: 9da0763bdd82572be243fcf5161734f11568960f
-  - ref: refs/heads/misc
-    old: a8d9c9f1f12978eb597fa4d75f412b34825941e7
-    new: 79c704a87834164259b7aa7469d426d6ba351eec
+    old: f1d1c1a19a938af69589fd5a8a36378980481eb2
+    new: 8071e23f71dbbb4fde5a87af65750829c60e1894
+  - ref: refs/heads/v3.16-next/clk-s3c24xx-2
+    old: 892347b055c865c9a0f95011021acd14c8629a1f
+    new: 2916f9a2c6d9200b4c840a613cd1fa1dad04240f
+  - ref: refs/heads/v3.16-next/clk-s3c24xx-3
+    old: 0000000000000000000000000000000000000000
+    new: 34c453ce16633539a94a2e876faeb731ac1be899
