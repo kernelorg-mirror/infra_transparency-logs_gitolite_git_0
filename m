@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 14 May 2014 11:43:52 -0000
-Message-Id: <160432736600.22617.18126507826602194813@gitolite.kernel.org>
+Date: Wed, 14 May 2014 11:46:13 -0000
+Message-Id: <160432736607.22617.18031680309154699557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/asoc-v3.15-rc5-drivers
-    old: 0000000000000000000000000000000000000000
-    new: 3f5616812d34b0a569c71d09d68336f100e980b9
+  - ref: refs/heads/fix/alc5623
+    old: 8aaa414fadaec2b682168a5c937a3950a77956bf
+    new: 0000000000000000000000000000000000000000
