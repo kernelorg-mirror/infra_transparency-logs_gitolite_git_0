@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Wed, 14 May 2014 14:06:34 -0000
-Message-Id: <160432736884.22617.2955201743529057799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Wed, 14 May 2014 14:11:37 -0000
+Message-Id: <160432736892.22617.3901623892885620868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/integration
-    old: 0f39c9bb67bf83404c092648e41e2feca630e6cb
-    new: aa3b663afed30b55e3d5363b6004c0ea50447695
+  - ref: refs/heads/next
+    old: 4fc8a4e65fda3271357bbea933206851736894da
+    new: eadd43123933e8c0a55245c51de68668e620e27f
