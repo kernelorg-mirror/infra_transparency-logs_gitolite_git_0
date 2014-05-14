@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 14 May 2014 12:29:01 -0000
-Message-Id: <160432736745.22617.12916360716623540910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 14 May 2014 12:31:49 -0000
+Message-Id: <160432736752.22617.125509713417196753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 7189eb9b8f7962474956196c301676470542f253
+    new: ff2354bc6e54cc7e024744b7b4065a081fd87f6e
   - ref: refs/heads/master
-    old: c84651f6686e67027033d86af03c4d13122dc48c
-    new: 55996470e3d160e1d6f3ec250da7f6f29ba7c80b
+    old: e15c6e207d03032a9942e9ceac89fdce8fb6209e
+    new: 5682157b3bf6f89e39508c0dd394fe715aa2a3bf
