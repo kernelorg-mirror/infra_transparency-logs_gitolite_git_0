@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 14 May 2014 14:43:13 -0000
-Message-Id: <160432736920.22617.1963398444286224990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 14 May 2014 14:50:03 -0000
+Message-Id: <160432736929.22617.7740339537982454770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/testing/next
-    old: 60b6dbeffb8c253d1f80527b28611e5e236dec51
-    new: 7419485f197c436d41535df78ddea1085042d271
+  - ref: refs/heads/for-3.16/drivers
+    old: ffc771b3ca8b2c03e5e9faa6335b4862108f111f
+    new: 9acf03cfb1fbecc058d3f223323e3ed97763f1e6
+  - ref: refs/heads/for-next
+    old: 0b777dca2682c7fb49aa50352bab28e03deb277c
+    new: 35c6b0f43b1d9557e6341362b5bce2dff1cd25a0
