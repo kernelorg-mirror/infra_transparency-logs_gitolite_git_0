@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Wed, 14 May 2014 17:47:42 -0000
-Message-Id: <160432737198.22617.7006437012196317591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
+Date: Wed, 14 May 2014 17:48:48 -0000
+Message-Id: <160432737205.22617.10517038839906283255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: tfiga
+repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
 changes:
-  - ref: refs/tags/v3.15-rc5
+  - ref: refs/heads/kgene/v3.16-next/clk-s3c24xx-2
     old: 0000000000000000000000000000000000000000
-    new: f79f332993983a0eacd3712d2558b695fafac835
+    new: 2916f9a2c6d9200b4c840a613cd1fa1dad04240f
