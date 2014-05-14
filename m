@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 14 May 2014 16:01:32 -0000
-Message-Id: <160432737081.22617.2600995607237790252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Wed, 14 May 2014 16:05:23 -0000
+Message-Id: <160432737094.22617.2690017448883415576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/master
-    old: ed3913f2767e50e343b4cdba756906b8aeff96dd
-    new: 506081dd046988e4af39c0b9013a211313803819
+  - ref: refs/heads/next
+    old: dc8868c606bd96db48bcd5f34cfc00daa79ef733
+    new: 4a40277d217df87276c7862338668957106a4359
