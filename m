@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
-Date: Thu, 15 May 2014 10:39:06 -0000
-Message-Id: <160432737995.22617.6130158240990902863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
+Date: Thu, 15 May 2014 10:48:51 -0000
+Message-Id: <160432738003.22617.13371765464381712487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/kgraft
 changes:
-  - ref: refs/heads/cqm/pj
-    old: b6135b54e65c4886b3602a0b18085fce8f0b9ec9
-    new: 3de5bc871f24141d70896e7c668ec36348b943f3
+  - ref: refs/heads/kgraft
+    old: 95461591c1b548dab9708e4bc071c4582c85338a
+    new: 5b35ac5d000be910eba5861d7655b8f62860b393
