@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 15 May 2014 12:50:12 -0000
-Message-Id: <160432738049.22617.10824709828374595891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 15 May 2014 12:51:18 -0000
+Message-Id: <160432738058.22617.17699992421299851155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/thp/migration/v1
-    old: 0000000000000000000000000000000000000000
-    new: 453aa58200f082f9bd26ee461029682dca407fec
+  - ref: refs/heads/master
+    old: 67ae07a109f3d518085e3b81aa48740e8c5cc3f7
+    new: 00ec75fc5a6499d8fdeb6ec9f8f5df68b9291c74
