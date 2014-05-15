@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 15 May 2014 20:51:59 -0000
-Message-Id: <160432738714.22617.15043808404198824252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Thu, 15 May 2014 21:06:31 -0000
+Message-Id: <160432738721.22617.14587790881951880994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/staging-next
-    old: 62ca89a1d014623b1a59aa60b6055d022f1f8836
-    new: f3c5261e04b9ace521e9392f7b6a28f62b28b9fc
+  - ref: refs/heads/v3.16-next/soc-exynos
+    old: 8430466a08341994c39396eb79b68e59ecc127e8
+    new: 090cd08a9638cf1ef057423c4eb160d3bd557954
