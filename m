@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 14 May 2014 23:45:24 -0000
-Message-Id: <160432737589.22617.15210607823897752482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Thu, 15 May 2014 00:04:30 -0000
+Message-Id: <160432737599.22617.5582092332355144298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/omap-for-v3.16/dt
-    old: 3fdb77174a2c173e0e69f2499b836a0e412f6c4d
-    new: 4c1fc4a23511e19bc06ef33e2548f854a9ffdd2c
+  - ref: refs/tags/metag-for-v3.15-2
+    old: 0000000000000000000000000000000000000000
+    new: c17a51f3a81c492453163e3ce11180f48946cecf
