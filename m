@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
-Date: Thu, 15 May 2014 13:39:23 -0000
-Message-Id: <160432738110.22617.131631264929254227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Thu, 15 May 2014 13:54:21 -0000
+Message-Id: <160432738118.22617.7367289776262221532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/heads/for-upstream
-    old: 1fb4e09a7e780b915dbd172592ae7e2a4c071065
-    new: 40b9397a1a61a37917b93e7d57e6f2faf3a086b4
+  - ref: refs/heads/rtl8723au-devel
+    old: 57d788bc52daeb3132c7182c8ac8981fdabf8aaf
+    new: 7dc831cd981ddde1fdf275ec5172d2c71238dd84
