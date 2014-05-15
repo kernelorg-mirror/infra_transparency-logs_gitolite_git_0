@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 15 May 2014 01:59:17 -0000
-Message-Id: <160432737670.22617.14902725863999341095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/website
+Date: Thu, 15 May 2014 03:23:10 -0000
+Message-Id: <160432737681.22617.17015168655473638545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mtk
+repo: pub/scm/docs/man-pages/website
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 1fd3c728a4f07e1edd2086121130e16f0a92e2bb
-    new: 163f3a1f0af1f7cb0477e1b984cf5b18a5cd1543
-  - ref: refs/tags/watchdog-for-wim-3.16
-    old: a21e904e1ef2b9e4f51de0835c8017350bb789e0
-    new: 7d7d90ec586fe63e63b42318b554a4a5dc524bd4
+  - ref: refs/heads/master
+    old: 03a2f3970c5cca9a5f239e976879e2b363999df5
+    new: 19d7cf9a7b48398ac9950d4a07e35f150ff3e778
+  - ref: refs/tags/v2014-05-15
+    old: 0000000000000000000000000000000000000000
+    new: 4f4a5ee5b9f226ccd042064d8afb80cb54233d42
