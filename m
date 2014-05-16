@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Fri, 16 May 2014 17:12:11 -0000
-Message-Id: <160432739491.22617.5815784932938798528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 16 May 2014 17:15:23 -0000
+Message-Id: <160432739498.22617.16070490016129001231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-3.16
-    old: 141fdfadf18c10fed33624bbd414fcc0cb74d7ca
-    new: c606e676933d80fdaffec3024997e84a9b8e8cda
-  - ref: refs/heads/for-next
-    old: 141fdfadf18c10fed33624bbd414fcc0cb74d7ca
-    new: c606e676933d80fdaffec3024997e84a9b8e8cda
+  - ref: refs/heads/for-next/core
+    old: eb631bb5bf5b042202aaaee4a8dd8f863ba2a900
+    new: b9acc49ee9464f8f8232a790045d057eb158e869
+  - ref: refs/tags/arm64-fixes
+    old: a8a94dd8b7a1076c6782174ed4ba87c2b1e82f04
+    new: 3c8a90b01bfc4f4f713f5416630cfc219bf9fc59
