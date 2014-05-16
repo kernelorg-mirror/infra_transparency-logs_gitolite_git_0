@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 16 May 2014 19:50:44 -0000
-Message-Id: <160432739794.22617.12330438102815394220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Fri, 16 May 2014 19:56:05 -0000
+Message-Id: <160432739804.22617.16682973244704857014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/master
-    old: fde0133b9cfa4e01b275e942ffc32fd78e27d27c
-    new: 202630b445d2618d94e4f099567fcee5618dab27
+  - ref: refs/heads/for-linus
+    old: 3bd58143bafc56dbc07f4f085e4d7e018d332674
+    new: f140662f35a7332b5c3188ee667856323783ed5a
