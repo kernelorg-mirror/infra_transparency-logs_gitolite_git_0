@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 16 May 2014 18:15:59 -0000
-Message-Id: <160432739554.22617.10648117042699830172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Fri, 16 May 2014 18:24:09 -0000
+Message-Id: <160432739564.22617.1655213055219771476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/parisc-3.15-4
+  - ref: refs/tags/tegra-for-3.16-soc
     old: 0000000000000000000000000000000000000000
-    new: c776cd89fc705fc8b5c2e5ad906bf5d791620fed
+    new: 7f7cca9f11d515cf7d5cb51b67239bc2895e394c
