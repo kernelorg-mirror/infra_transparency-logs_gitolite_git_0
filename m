@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Fri, 16 May 2014 12:57:43 -0000
-Message-Id: <160432739243.22617.12936652622264983219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Fri, 16 May 2014 12:58:19 -0000
+Message-Id: <160432739253.22617.11572485282253291003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/kvms390-features
-    old: 99ef5ee48e916a5a1a05b83798cc28ec945f66f8
-    new: fda902cb8347da121025c4079b9e87748228a27e
+  - ref: refs/heads/master
+    old: 664ddfeb4b3ad284c0a05e0a80fdad3416e437bc
+    new: 63eb41597615708dfc2812fe09cb39053b1e4f03
