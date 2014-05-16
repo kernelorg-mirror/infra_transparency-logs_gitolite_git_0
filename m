@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 16 May 2014 20:33:47 -0000
-Message-Id: <160432739841.22617.12035094100249600606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesse/openvswitch
+Date: Fri, 16 May 2014 20:37:14 -0000
+Message-Id: <160432739849.22617.17260515315371950442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: jesse
+repo: pub/scm/linux/kernel/git/jesse/openvswitch
 changes:
-  - ref: refs/heads/master
-    old: 202630b445d2618d94e4f099567fcee5618dab27
-    new: 2f67cc87d662e935d2cfaea5a3fb7138ac35c5de
+  - ref: refs/heads/fixes
+    old: f9b8c4c8baded129535d82d74df8e87a7a369f54
+    new: 455c6fdbd219161bd09b1165f11699d6d73de11c
