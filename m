@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Thu, 15 May 2014 23:01:09 -0000
-Message-Id: <160432738825.22617.3212758183600573469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Fri, 16 May 2014 00:14:23 -0000
+Message-Id: <160432738832.22617.3333347570563710397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/for-next
-    old: 84d93b5e605324679cffb6d28c7339dd18165fd4
-    new: eafaebd987fcd001e2c123c050939a29c625d673
+  - ref: refs/heads/master
+    old: 4d8a9929fab84dd233b581b5b7d3a169d9bc7c63
+    new: 07b8dae38b09bcfede7e726f172e39b5ce8390d9
