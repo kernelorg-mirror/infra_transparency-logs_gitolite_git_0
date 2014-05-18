@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 18 May 2014 17:12:37 -0000
-Message-Id: <160432740501.22617.9952387941819248930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Sun, 18 May 2014 18:07:13 -0000
+Message-Id: <160432740512.22617.36423409253240382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/staging-next
-    old: 7f03de97b6f14e6548593425a5d9adc09260f32b
-    new: 50667c67dbefea289460dc3e2b4ebc307fd88000
+  - ref: refs/heads/master
+    old: 63eb41597615708dfc2812fe09cb39053b1e4f03
+    new: e19246c86a8653550d25de72100818ffd0a7b617
