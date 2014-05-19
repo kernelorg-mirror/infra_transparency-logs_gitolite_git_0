@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
-Date: Mon, 19 May 2014 10:11:21 -0000
-Message-Id: <160432740823.22617.12573056145707120276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 19 May 2014 11:14:58 -0000
+Message-Id: <160432740831.22617.8903563667491711029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nftables
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 4c1f7818e4002ceb0498ef48cb7efa7a9597d210
-    new: c7c32e72cbe23cea97c5d87ffcf6e23cc1ec1a65
+    old: 889c3c03ad7f4da36925e490e20f78f729562d5b
+    new: 86a7a090e4692756a6c8adee658de4acdb2e7f9a
