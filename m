@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 19 May 2014 16:19:42 -0000
-Message-Id: <160432741275.22617.16591625518384937710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 19 May 2014 16:20:43 -0000
+Message-Id: <160432741285.22617.12466795655638847782@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/topic/dapm-init
-    old: 0000000000000000000000000000000000000000
-    new: d77a14b579f6bfe2d149d3bcc5bd306e20d2d652
+  - ref: refs/heads/perf/urgent
+    old: b69cf53640da2b86439596118cfa95233154ee76
+    new: 40c34d07dc34e657f4370e2d0171b6f44d3e3f27
