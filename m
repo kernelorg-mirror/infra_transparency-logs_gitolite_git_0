@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Sun, 18 May 2014 23:59:36 -0000
-Message-Id: <160432740560.22617.16264497624783243423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 19 May 2014 00:09:58 -0000
+Message-Id: <160432740567.22617.3243818963063771746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/pending-rebases
-    old: 4ee67d6c2b64fba0d999f26652362514a18e9025
-    new: 281bf35c8c407813be372ace74e952788125cd56
-  - ref: refs/heads/virtio-next
-    old: 08e53fbdb85c0f6f45c0f7c1ea3defc1752a95ce
-    new: a17597d3b418ca5a394d14724ccfc295cb3186c8
+  - ref: refs/heads/master
+    old: 33fcc5e05ea2b43ce0c6d356424ee5e25406f4c2
+    new: d4f0e0958dbacaa1c678d88bf02a4794c66fb832
