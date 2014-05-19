@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-regdb
-Date: Mon, 19 May 2014 18:38:58 -0000
-Message-Id: <160432741505.22617.4764707742732796965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 19 May 2014 18:50:03 -0000
+Message-Id: <160432741515.22617.7854284689084249581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-regdb
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: c87a7d141f81227ebdec8db290e2146641b0f2e7
-    new: 6b8a877df0ecad2262de2f98a6b1f1a1729bdff2
+  - ref: refs/heads/for-3.16/core
+    old: 1429d7c9467e1e3de0b0ff91d7e4d67c1a92f8a3
+    new: 39a9f97e5ea99e048c4980c23cf197f6e77995cb
+  - ref: refs/heads/for-next
+    old: ddbabbe8d6ede3322e8762ddbcc3a5efd52cb16b
+    new: 9bf9f80cec3313da04af51aff626b6181a2183ab
