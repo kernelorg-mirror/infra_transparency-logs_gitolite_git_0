@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/phonesim
-Date: Mon, 19 May 2014 15:06:04 -0000
-Message-Id: <160432741108.22617.5390193169627683882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 19 May 2014 15:06:33 -0000
+Message-Id: <160432741115.22617.14108067774955548663@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/phonesim
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/master
-    old: 81600fde7072d904ff72849f9c102df0a4330154
-    new: a198c8e742673934498c980d4f661698f73e8513
+  - ref: refs/heads/perf/urgent
+    old: cf30d52e2d11523c42048ab89ed4215b5021526a
+    new: 7e5cf0d8014d36ced3e567a4e6b55c2cb7e9860b
