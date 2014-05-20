@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 20 May 2014 02:09:54 -0000
-Message-Id: <160432742456.22617.17329277224057879715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 20 May 2014 02:14:39 -0000
+Message-Id: <160432742463.22617.6382796653589757504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/omap-for-v3.16/tmp-merge-2014-05-19
+  - ref: refs/heads/v3.16-extcon-next
     old: 0000000000000000000000000000000000000000
-    new: 35567d93640cfb31f6dbaf5375c59fe91acb785f
+    new: 3f79a3fb5f41e8f2229e5bf8aa725eaa79686f14
