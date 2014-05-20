@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 20 May 2014 16:59:42 -0000
-Message-Id: <160432743463.22617.5511027789581895341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 20 May 2014 17:45:27 -0000
+Message-Id: <160432743470.22617.15127424414525788671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/tags/pci-v3.15-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: d1f3085f24bd7a13097e8dcfc3459779fbca94f0
+  - ref: refs/heads/for-mfd-next
+    old: 804101e9421ff8d453de0883e87ec156de937505
+    new: 463eb599929709d6b53bf6f3bea1189292cd8456
