@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Tue, 20 May 2014 14:40:05 -0000
-Message-Id: <160432743130.22617.14763755025422206745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 20 May 2014 14:39:59 -0000
+Message-Id: <160432743140.22617.7466317092829020062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/rtl8723au-devel
-    old: 7bed017dfbe43e3aceeef9128f2c496bb0e885a6
-    new: c8c996c58baee546dd56d78660702d5d06db4987
+  - ref: refs/heads/for-3.15/upstream-fixes
+    old: 825747bb85634a2a7b7dce4e373831e211ab1644
+    new: 1b15d2e5b8077670b1e6a33250a0d9577efff4a5
