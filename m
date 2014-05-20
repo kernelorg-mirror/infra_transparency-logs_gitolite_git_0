@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 20 May 2014 05:31:44 -0000
-Message-Id: <160432742610.22617.5007033467652101982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Tue, 20 May 2014 05:37:08 -0000
+Message-Id: <160432742617.22617.14039262026577796516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/for-next
-    old: dc58adae36c6af94c18a0bd2e5c792c8107b2f88
-    new: a65c5c57db952b6cf7bc7a758b7faf8407ec0465
+  - ref: refs/tags/sirf-soc-for-3.16
+    old: 0831d46d3cb79d5b176ad4416df65f0277f46e30
+    new: be7b7b82887fa7b28a835a16971c2b3057b3b180
