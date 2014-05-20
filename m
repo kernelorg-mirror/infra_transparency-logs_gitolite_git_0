@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Tue, 20 May 2014 07:25:25 -0000
-Message-Id: <160432742699.22617.17741677034203193008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 20 May 2014 07:41:22 -0000
+Message-Id: <160432742706.22617.7275330554859555261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-next
+    old: 052c233e9800b1f7da4c18cb1660576249486a73
+    new: 3c320f3f5649667874d754e59bdd84dab185fe04
   - ref: refs/heads/master
-    old: 14186fea0cb06bc43181ce239efe0df6f1af260a
-    new: 6ed8bf82fe44752f748bdc19567f79a961cf916c
+    old: 18bb01d7f42b550ac2e021fa4e7a4466dc95e882
+    new: dfb0165597810c6671c7c334501bcedcf64f2857
