@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 20 May 2014 12:03:11 -0000
-Message-Id: <160432742948.22617.9865578859852983979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Tue, 20 May 2014 12:36:39 -0000
+Message-Id: <160432742956.22617.18330968008647109305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 12829b5d800cd2f5aa8bc705f82aa752a7df19e9
-    new: 7aae9625d61cbadb92e37fa933d2ca55fa03f0d1
+  - ref: refs/heads/master
+    old: 38dbfb59d1175ef458d006556061adeaa8751b72
+    new: 14186fea0cb06bc43181ce239efe0df6f1af260a
