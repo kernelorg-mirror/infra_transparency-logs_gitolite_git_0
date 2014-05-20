@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 20 May 2014 22:49:34 -0000
-Message-Id: <160432743834.22617.10132019835466083217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 20 May 2014 23:04:46 -0000
+Message-Id: <160432743845.22617.7365634262214357777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/pci/misc
-    old: 1e358f94c00570f88a590cabe718daf835440cc9
-    new: bca5bbaa2e5f3752afa88daf51bca104de005199
+  - ref: refs/heads/for-next
+    old: dfaad70639240b93034fb1526b8d9b657d49bfbf
+    new: ed35ef8b1a43190fc939ea4ae24e8ba7dcbe1183
