@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 21 May 2014 20:12:02 -0000
-Message-Id: <160432744846.22617.16645536604482474138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 21 May 2014 20:19:58 -0000
+Message-Id: <160432744857.22617.18353816641765388090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: fba69f042ad99f68c0268ef1c012f3199f898fac
-    new: 989d216f86bbef47059c10aca77be9f56305a7ec
+    old: 9bbc98651f286764d2edd99143f42408b0381430
+    new: 35feae07e50f89ea3c42566c765f501ec768bd44
