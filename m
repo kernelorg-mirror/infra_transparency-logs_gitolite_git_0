@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 21 May 2014 09:43:26 -0000
-Message-Id: <160432744414.22617.1954975961724192869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Wed, 21 May 2014 09:45:48 -0000
+Message-Id: <160432744425.22617.2578463539761350259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/tags/mfd-regulator-v3.16-1
-    old: 0000000000000000000000000000000000000000
-    new: 57e5f4899b2c43c0252d33a7c354c1899452c411
+  - ref: refs/heads/master
+    old: 19fe2484171038414b536ce3df4be871ffa2cb2a
+    new: 7bacc782270ff7db3b9f29fa5d24ad2ee1e8e81d
