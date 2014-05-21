@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 21 May 2014 22:22:16 -0000
-Message-Id: <160432745026.22617.12147323380718353802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 21 May 2014 22:24:03 -0000
+Message-Id: <160432745034.22617.3925803734661688040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/x86/vdso
-    old: 96f3dd1330faa20bc9c38697e703f340bde6517a
-    new: 2b6f2e649f7376d9871df63a9aa0b41efd464d74
+  - ref: refs/tags/usb-for-v3.16
+    old: 0000000000000000000000000000000000000000
+    new: be2acb891d2eed19eb26f642b4041973b33fbbfd
