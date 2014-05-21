@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Wed, 21 May 2014 11:07:40 -0000
-Message-Id: <160432744497.22617.12617444833690475645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 21 May 2014 11:17:33 -0000
+Message-Id: <160432744505.22617.6092996103473591559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: 3ea57ea6691241ccdf58d9735f85e49b6174990c
-    new: 54b02347d71802a010ceace3dd25ed3774ba8a1e
+  - ref: refs/heads/master
+    old: 7670a1ec7e56afbfdc9ee5c0cfbbe5444f06f6b6
+    new: 73686e91a9810ae989fffaa9f9474e69f5929b8b
+  - ref: refs/tags/man-pages-3.67
+    old: 0000000000000000000000000000000000000000
+    new: 242a6b912fe2083313076985392a89e62b8a74ce
