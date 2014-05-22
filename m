@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
-Date: Thu, 22 May 2014 17:52:21 -0000
-Message-Id: <160432746320.22617.15501179823877168631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 22 May 2014 17:54:59 -0000
+Message-Id: <160432746327.22617.10638572761703721945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/linux
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/cqm/mfleming
-    old: 2809db63e335fb63fb8adae071f94725749342f9
-    new: 898f75c8791da23bf9127ddaf214f9d91f339637
+  - ref: refs/tags/master-2014-05-22
+    old: 0000000000000000000000000000000000000000
+    new: 2c316e699fa40f2fc161ebb770b6e2845db4f3b0
