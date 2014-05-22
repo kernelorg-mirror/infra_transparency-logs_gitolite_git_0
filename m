@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Thu, 22 May 2014 07:31:31 -0000
-Message-Id: <160432745594.22617.2658776920711745614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 22 May 2014 07:56:36 -0000
+Message-Id: <160432745602.22617.11737493710118470200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 797f7256c3acfe6e31112b394c90a95f40da8092
-    new: 4a8e8fd2426ceaed382890e3f2e501dbed4e3b07
+  - ref: refs/heads/perf-urgent-for-linus
+    old: 399f0c220a0ee97a5a9ea1a699a58fe2aacf2983
+    new: b69cf53640da2b86439596118cfa95233154ee76
