@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 21 May 2014 23:36:01 -0000
-Message-Id: <160432745160.22617.14013601325169574767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 22 May 2014 00:23:48 -0000
+Message-Id: <160432745169.22617.14973750580054393328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/x86/vdso
-    old: acbe2c4251021d8cab12927f2e19d3d7e9187ead
-    new: ac49b9a9f26b6c42585f87857722085ef4b19c13
+  - ref: refs/heads/master
+    old: 14186fea0cb06bc43181ce239efe0df6f1af260a
+    new: 4b660a7f5c8099d88d1a43d8ae138965112592c7
