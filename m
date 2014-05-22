@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Thu, 22 May 2014 16:27:49 -0000
-Message-Id: <160432746203.22617.12863125804729342938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 22 May 2014 16:31:21 -0000
+Message-Id: <160432746209.22617.419145588582302452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/dt-dma-properties-for-arm
-    old: eca049993680a6cdc7f432ce630e03541e25bdfe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone-dts
-    old: bd5d43c6b3530435fd437103ff55428fd9b8353c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone-soc
-    old: d873382342138cf3fd254d48fbe2f334ff77534e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/queue
+    old: d9f89b88f5102ce235b75a5907838e3c7ed84b97
+    new: 1f854112553a1d65363ab27d4ee3dfb4b27075fb
