@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Thu, 22 May 2014 08:49:32 -0000
-Message-Id: <160432745652.22617.5457002547974728349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 22 May 2014 09:04:00 -0000
+Message-Id: <160432745660.22617.5230820692971992011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/tags/v3.15-rc6-dts
-    old: 0000000000000000000000000000000000000000
-    new: 16ce6143dbd54a85c5934c2d068d001e959affee
+  - ref: refs/heads/exynos-drm-next
+    old: 8af1aee2ff023d136f81e0d87ab20a16fcf8626d
+    new: 699d6da07d577369626daf5d1f094fac066c6c53
