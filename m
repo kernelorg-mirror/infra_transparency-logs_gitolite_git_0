@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 22 May 2014 15:19:56 -0000
-Message-Id: <160432746098.22617.17068412246856950459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 22 May 2014 15:32:30 -0000
+Message-Id: <160432746108.22617.7613357292402394999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/next-trusted-keys
-    old: 217091dd7a7a1bdac027ddb7c5a25f6ac0b8e241
-    new: 5958f1e5a0752f15d0d3dfac2ca5444526868b7a
+  - ref: refs/tags/asoc-v3.16
+    old: 0000000000000000000000000000000000000000
+    new: bafafbce63a8561e9a3dc1a2d0643f88373b11ca
