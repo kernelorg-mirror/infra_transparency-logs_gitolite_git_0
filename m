@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Thu, 22 May 2014 15:15:52 -0000
-Message-Id: <160432746089.22617.5871685719084414921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 22 May 2014 15:19:56 -0000
+Message-Id: <160432746098.22617.17068412246856950459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/dave-drm-next
-    old: 444c9a08bf787e8236e132fab7eceeb2f065aa4c
-    new: 263432b021cd252570001c10404367e948ac10f0
+  - ref: refs/heads/next-trusted-keys
+    old: 217091dd7a7a1bdac027ddb7c5a25f6ac0b8e241
+    new: 5958f1e5a0752f15d0d3dfac2ca5444526868b7a
