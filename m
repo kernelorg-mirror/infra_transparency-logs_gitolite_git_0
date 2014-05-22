@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/scottwood/linux
-Date: Thu, 22 May 2014 23:24:38 -0000
-Message-Id: <160432746821.22617.13425316960819259448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 22 May 2014 23:30:06 -0000
+Message-Id: <160432746829.22617.18396369413079202112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: scottwood
-repo: pub/scm/linux/kernel/git/scottwood/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/next
-    old: f9eb581c63b2acce827570e105205c0789360650
-    new: e83eb028bb980cecc85b050aa626df384723aff2
+  - ref: refs/heads/fixes-base
+    old: d1db0eea852497762cab43b905b879dfcd3b8987
+    new: 0c8482ac92db5ac15792caf23b7f7df9e4f48ae1
