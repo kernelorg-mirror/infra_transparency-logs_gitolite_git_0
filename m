@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 22 May 2014 00:24:23 -0000
-Message-Id: <160432745228.22617.8397448782670243088@gitolite.kernel.org>
+Date: Thu, 22 May 2014 00:24:29 -0000
+Message-Id: <160432745239.22617.14611450358068865279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/iio-trigger-sysfs
-    old: 3ad5649d66aba1331e3aa1d8f9696ed103bc33d6
-    new: 607099482baf94565ef9b8fb6017b88d8ba58fe0
+  - ref: refs/heads/kaslr
+    old: 485150d190d50105a11c467fecdac414e2e7f9ba
+    new: d32cfa5239e1ead81a3a240d90c1b547ac0f9469
