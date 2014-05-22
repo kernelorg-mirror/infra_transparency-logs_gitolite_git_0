@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/dmaengine
-Date: Thu, 22 May 2014 22:59:13 -0000
-Message-Id: <160432746802.22617.5040025652941115116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
+Date: Thu, 22 May 2014 23:18:29 -0000
+Message-Id: <160432746812.22617.7652577102502923694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/dmaengine
+user: pshelar
+repo: pub/scm/linux/kernel/git/pshelar/openvswitch
 changes:
-  - ref: refs/tags/dmaengine-fixes-3.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d5e6306bf0655548663912797932ef58710b8751
+  - ref: refs/heads/master
+    old: b3f7a7b48f429e52f3d3dc36d253627c2a73803b
+    new: 091b64868b43ed84334c6623ea6a08497529d4ff
