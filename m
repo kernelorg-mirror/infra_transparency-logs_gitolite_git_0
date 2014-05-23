@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 23 May 2014 19:50:37 -0000
-Message-Id: <160432747847.22617.17654944917680204336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Fri, 23 May 2014 19:51:44 -0000
+Message-Id: <160432747855.22617.9380169900303404028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/tags/watchdog-for-wim-3.16
-    old: 7d7d90ec586fe63e63b42318b554a4a5dc524bd4
-    new: b3b16d518cc8c3409d77ba69739377d1eda87334
+  - ref: refs/heads/rtl8723au-devel
+    old: 6e54175441f58dc2969128bd368b7296e0d4149e
+    new: d70a361590d4c680719a63e3f932537585aa44e1
