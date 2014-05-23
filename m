@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/tuna/tuna
-Date: Fri, 23 May 2014 08:59:32 -0000
-Message-Id: <160432747166.22617.16286101684633129486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+Date: Fri, 23 May 2014 09:00:15 -0000
+Message-Id: <160432747174.22617.7585789606238964936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkastner
-repo: pub/scm/utils/tuna/tuna
+user: cmarinas
+repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
 changes:
-  - ref: refs/tags/59d306b04fb09b14a24cb7c4265339af6f275e3d
+  - ref: refs/tags/v3.14
     old: 0000000000000000000000000000000000000000
-    new: 2cb0d5619a907cac929568afefda347bedfdfd16
-  - ref: refs/tags/v0.12
-    old: 0000000000000000000000000000000000000000
-    new: 2cb0d5619a907cac929568afefda347bedfdfd16
+    new: f2378b14895ac79c325abe3c933744a26465e570
