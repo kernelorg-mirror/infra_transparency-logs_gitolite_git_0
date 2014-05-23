@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 23 May 2014 19:32:39 -0000
-Message-Id: <160432747812.22617.10214077393443238075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Fri, 23 May 2014 19:33:50 -0000
+Message-Id: <160432747819.22617.12889915894192464137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: ece80490e2c1cefda018b2e5b96d4f39083d9096
-    new: ebb0531ba22042db78348906b7b39d194d5d927f
+  - ref: refs/tags/samsung-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: ad2951367deacc16b9bf1f6ee836d255f37104f8
