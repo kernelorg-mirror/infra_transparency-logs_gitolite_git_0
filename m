@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 23 May 2014 13:26:51 -0000
-Message-Id: <160432747420.22617.9413945022534698700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Fri, 23 May 2014 13:39:41 -0000
+Message-Id: <160432747427.22617.16435257401746542293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: 67af9811539be83dbdc0739215d29af23c870405
-    new: 8ff90a8db630b25b8a8a30708572521e648676fa
+  - ref: refs/heads/next
+    old: b17191583568f6f02e39965a69c1431f8e3f6ba6
+    new: c9eaa447e77efe77b7fa4c953bd62de8297fd6c5
