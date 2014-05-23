@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 23 May 2014 21:43:52 -0000
-Message-Id: <160432747980.22617.13349913331237237924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 23 May 2014 21:47:14 -0000
+Message-Id: <160432747987.22617.11360308676735423411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/arm64-efi
-    old: 7104d7bf2ff05a9e84a6593afb3fa6bc89a68cc9
-    new: 74bcc2499291d38b6253f9dbd6af33a195222208
+  - ref: refs/tags/v3.16-rockchip-smp-method
+    old: 0000000000000000000000000000000000000000
+    new: e4feef77d3c6589b517e8056030aa9d2e3d2b1de
