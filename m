@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Fri, 23 May 2014 08:31:42 -0000
-Message-Id: <160432747112.22617.3258128052021278671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Fri, 23 May 2014 08:43:35 -0000
+Message-Id: <160432747122.22617.10867461150483927423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/overlayfs.current
-    old: ce10fc3a9247ab8ae65c9e3e23c4410d4d263ec3
-    new: 9e30b91a06a6dda9bdac026bf724e7d6f18325e8
+  - ref: refs/heads/ib-mfd-gpio-3.16
+    old: 3ba1d516d5feddba3e13d30d31a70da130a3ee0e
+    new: 9e9dc7d9597bd6881b3e7ae6ae3d710319605c47
