@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 23 May 2014 12:57:07 -0000
-Message-Id: <160432747392.22617.16652585306247083366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 23 May 2014 12:57:44 -0000
+Message-Id: <160432747399.22617.817865955949859154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-next
-    old: 97da2a3f2649caac4c3a49846c9f346e56b0cef6
-    new: 5e8c0b91d3ec39c448d1d96e8b79ec5b7da25a55
+  - ref: refs/heads/master
+    old: 1e9c04cb5b3aed3b14f2f17103e86c5d9560cd82
+    new: 6c43977809084fa0bbc2ca6a4327a470fd21bde2
