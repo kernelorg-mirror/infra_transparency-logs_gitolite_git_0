@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 23 May 2014 22:25:54 -0000
-Message-Id: <160432748026.22617.11691784524258747311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 23 May 2014 22:27:21 -0000
+Message-Id: <160432748033.22617.1591046445095628560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-next
-    old: c9a4adcebd237345893080a0a6db4a20e5969340
-    new: e7c189d71f75ff9e8497ef8b54350b698fd57883
-  - ref: refs/heads/next/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 11fd0a41cdb7e113919076c029cafe674c6d8eb3
-  - ref: refs/heads/sunxi/defconfig2
-    old: 0000000000000000000000000000000000000000
-    new: e397a78589e03ce920e0b4e5f8cc2cfa49027058
-  - ref: refs/heads/mvebu/defconfig2
-    old: 0000000000000000000000000000000000000000
-    new: 0105c9990291587a3b1fecb576f4d9b6728f1191
-  - ref: refs/heads/qcom/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: f604759ec025e21d0c29a6d0addd53bbc60eb12e
+  - ref: refs/heads/staging-next
+    old: a3709f7a143d9522ede046d23ed46b7f4fe67102
+    new: 1808bc67b1f00a54b3b5a23c51c361fd618796eb
