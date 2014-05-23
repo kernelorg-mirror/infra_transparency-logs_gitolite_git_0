@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 23 May 2014 08:45:00 -0000
-Message-Id: <160432747144.22617.18218986086628266757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/tuna/tuna
+Date: Fri, 23 May 2014 08:57:46 -0000
+Message-Id: <160432747151.22617.9396176679355278308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: jkastner
+repo: pub/scm/utils/tuna/tuna
 changes:
-  - ref: refs/tags/ib-mfd-gpio-v3.16
-    old: 0000000000000000000000000000000000000000
-    new: c6dcf1a145565be6a9c176d54f87e33bd1df381c
+  - ref: refs/heads/master
+    old: 2cb0d5619a907cac929568afefda347bedfdfd16
+    new: 59d306b04fb09b14a24cb7c4265339af6f275e3d
