@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 24 May 2014 00:08:27 -0000
-Message-Id: <160432748107.22617.2077050229529968409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Sat, 24 May 2014 00:53:51 -0000
+Message-Id: <160432748115.22617.16953196156394791537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/timers/core
-    old: 2779ac167b1a1bf8153dca9f3a141c6148c6b89f
-    new: 309179fabddd074f7da63c5602bc32cb6de677f9
+  - ref: refs/heads/master
+    old: 41457f64da53112996d2ac607fbb2681e71a9e97
+    new: be65de7174123e02477bd488db1a657caf0f9947
