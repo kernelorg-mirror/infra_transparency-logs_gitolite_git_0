@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Sat, 24 May 2014 09:00:02 -0000
-Message-Id: <160432748187.22617.16796545887628848474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Sat, 24 May 2014 09:05:00 -0000
+Message-Id: <160432748196.22617.12022978415841047513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/for-rafael
-    old: 4b660a7f5c8099d88d1a43d8ae138965112592c7
-    new: 26d518530b19c62dd8165165958d7429db4cd1fe
+  - ref: refs/heads/v3.16/edma
+    old: 5352e73aa1b80d7bfb51791f87058e3c27d9bdc7
+    new: 903ed4913c7fe78d2746445564634264291c7493
