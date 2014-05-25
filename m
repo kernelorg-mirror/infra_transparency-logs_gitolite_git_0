@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 25 May 2014 11:22:16 -0000
-Message-Id: <160432748537.22617.32986296991754639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 25 May 2014 12:50:02 -0000
+Message-Id: <160432748544.22617.9324448257015287513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/iio-for-3.16c
-    old: 0000000000000000000000000000000000000000
-    new: 96900110d99b0ff119a5f2117a3062279d4f7ba3
+  - ref: refs/heads/bleeding-edge
+    old: 2c08aa4f65e0262294e396959444e4933a9a9bd2
+    new: 5a711e12274d764791d8d73b714793673f694463
