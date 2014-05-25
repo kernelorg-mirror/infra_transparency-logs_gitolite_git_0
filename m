@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 25 May 2014 08:37:42 -0000
-Message-Id: <160432748479.22617.4543065444094077310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Sun, 25 May 2014 08:50:31 -0000
+Message-Id: <160432748486.22617.13471420807078118934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 61f1b57d6f22037e8bdfbf7f82d5bb2d000890ec
-    new: ab7b71ad497ecc3c1e9e1ef5b227a322023426c5
+  - ref: refs/heads/master
+    old: ea5930f4e1328cad5893d4f0a90edb2ff5693206
+    new: 506724c463fcd63477a5e404728a980b71f80bb7
