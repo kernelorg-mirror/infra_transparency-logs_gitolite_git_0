@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Sun, 25 May 2014 22:49:33 -0000
-Message-Id: <160432748814.22617.18409875704967419226@gitolite.kernel.org>
+Date: Sun, 25 May 2014 22:55:49 -0000
+Message-Id: <160432748823.22617.6987443953183817421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,42 +11,6 @@ service: git-receive-pack
 user: sameo
 repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/tags/master-2014-04-22
-    old: 0000000000000000000000000000000000000000
-    new: 644aa4d62096039a79987e13062c6fc656ea380c
-  - ref: refs/tags/master-2014-04-24
-    old: 0000000000000000000000000000000000000000
-    new: bb0f8609ba9a41aa7a24109926a0f540dc2a7c6d
-  - ref: refs/tags/master-2014-04-30
-    old: 0000000000000000000000000000000000000000
-    new: 48d11dc37977614a461bfedddc52d1c651bc279f
-  - ref: refs/tags/master-2014-05-06
-    old: 0000000000000000000000000000000000000000
-    new: 7a42e4e74b71576d06d59c0937225e37471dc2fd
-  - ref: refs/tags/master-2014-05-07
-    old: 0000000000000000000000000000000000000000
-    new: d294d0286af8afbb714e046a7cb9caa4c44fe133
-  - ref: refs/tags/master-2014-05-08
-    old: 0000000000000000000000000000000000000000
-    new: 0d770a82ad8a46b12d706cf11cd11e274fe92302
-  - ref: refs/tags/master-2014-05-13
-    old: 0000000000000000000000000000000000000000
-    new: 5f407acbb7d6a92841c455b37a6ad4833757740e
-  - ref: refs/tags/master-2014-05-16
-    old: 0000000000000000000000000000000000000000
-    new: f8b8a47e06a0d07219629c83de2a3b7ff1d5aa65
-  - ref: refs/tags/master-2014-05-19
-    old: 0000000000000000000000000000000000000000
-    new: 20e6f7f0437d6e1f2d459d5fc2ed1e242afcee16
-  - ref: refs/tags/master-2014-05-20
-    old: 0000000000000000000000000000000000000000
-    new: 24acfc632b7ba55bbc2a9305e8df31c8e41178b6
-  - ref: refs/tags/master-2014-05-20-1
-    old: 0000000000000000000000000000000000000000
-    new: 96810471673393c931595a013f0f3094b564b1e9
-  - ref: refs/tags/master-2014-05-22
-    old: 0000000000000000000000000000000000000000
-    new: ef1b075c15d55c71200c63450756a9bb51ce2a60
-  - ref: refs/tags/v3.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8e3557db5cb41a5f92cd3535c48a553376614b8d
+  - ref: refs/heads/master
+    old: 4ea7ceea5189f018800b9ed3b354bb4e2c39cd1a
+    new: db3287da347ad29ec8bd9e43f0386f987e9d8f98
