@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 26 May 2014 13:39:23 -0000
-Message-Id: <160432749320.22617.13993409454778054283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 26 May 2014 13:39:59 -0000
+Message-Id: <160432749327.22617.17783071054152778327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/fix/pxa
-    old: 0000000000000000000000000000000000000000
-    new: 4c715c758c72ec5885ccfadf4e98ca76262ba619
+  - ref: refs/heads/m68k-queue
+    old: ab7b71ad497ecc3c1e9e1ef5b227a322023426c5
+    new: 1e7a95e3ff0190d57cce65c0f63f179b9b283d9c
