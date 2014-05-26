@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Mon, 26 May 2014 16:52:25 -0000
-Message-Id: <160432749591.22617.14248583984313358118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 26 May 2014 17:30:50 -0000
+Message-Id: <160432749598.22617.15256474131618820916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/dev
-    old: 0a9efd1f76c0fcd09f3ac69f2ba706df2da4126c
-    new: 30f902f3886fbefe89641e9edc06d1f0e2fc2280
+  - ref: refs/heads/staging-next
+    old: ef71c9b86d392f025b7c46cea6dcafea0f750fc1
+    new: 9c73b46af4f74c255fbc26edebef8b2a61f2b7e4
