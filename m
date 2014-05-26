@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 26 May 2014 08:16:35 -0000
-Message-Id: <160432748978.22617.8987503868798143099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 26 May 2014 08:27:24 -0000
+Message-Id: <160432748985.22617.3464918211459880594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: 2483209a9c22a7528166d69a3138b689a29b3a52
-    new: b331e0d0b7bdff7b3868d2b4f382b3a7413482fc
+    old: 8ff90a8db630b25b8a8a30708572521e648676fa
+    new: 4821ca9fc8882b7e578f6e14aabb10d9b63f9005
