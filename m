@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
-Date: Mon, 26 May 2014 01:28:32 -0000
-Message-Id: <160432748881.22617.14416990359071984736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Mon, 26 May 2014 01:30:13 -0000
+Message-Id: <160432748889.22617.14229163832669237391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/fs/squashfs/squashfs-tools
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/master
-    old: ac9504779069cc2cf47dbe6a289f2b4f8068b8aa
-    new: 92312b4fe33e72d02c27878909ed820d3a714470
+  - ref: refs/tags/ipvs-fixes-for-v3.15
+    old: 0000000000000000000000000000000000000000
+    new: 949aac09e62a43fc99e15e1a120c991fff5b2b45
