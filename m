@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 26 May 2014 20:50:10 -0000
-Message-Id: <160432749720.22617.8437457630633179701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/dynticks-testing
+Date: Mon, 26 May 2014 21:24:06 -0000
+Message-Id: <160432749727.22617.16796898457533544473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/dynticks-testing
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 1e7a95e3ff0190d57cce65c0f63f179b9b283d9c
-    new: 5c72fcd74ab0c04f48d48a491b1443d93890ea7d
+  - ref: refs/heads/master
+    old: 49c96d4c1806745f7ba9cceff1b6316e7bbf88c4
+    new: 9b39ab06956d484d5311e0678e1fba8104a8e2e3
