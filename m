@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Mon, 26 May 2014 18:50:28 -0000
-Message-Id: <160432749649.22617.8378875551987847482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 26 May 2014 19:24:17 -0000
+Message-Id: <160432749656.22617.2045806243787586109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: f4dfa2d330f56577d811350e416322cf0f28c18b
-    new: f6150793f77435959c1a27d4f0675adb0a09bf45
+  - ref: refs/heads/fixes
+    old: 3aae97c8b1dbefb23217d193e2818d1490651c95
+    new: 5644b4277fa1d8697479468ad404426a8644149b
