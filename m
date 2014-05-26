@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 26 May 2014 19:33:30 -0000
-Message-Id: <160432749685.22617.3190328791822487517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/linux
+Date: Mon, 26 May 2014 19:54:31 -0000
+Message-Id: <160432749692.22617.28949807807744610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/linux
 changes:
-  - ref: refs/heads/next/fixes-non-critical
+  - ref: refs/heads/integrity-3.16
     old: 0000000000000000000000000000000000000000
-    new: 6580ad3fc1297b63a1248b6f8d6c2fac3d447cd1
+    new: 519afc3726c7797520f3a07eaacfff704d77d288
