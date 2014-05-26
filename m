@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 26 May 2014 20:33:45 -0000
-Message-Id: <160432749706.22617.12963571786024880715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 26 May 2014 20:49:40 -0000
+Message-Id: <160432749713.22617.5592289746003672765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/to-build
-    old: 30bec9e6d9eb232d1756faafbcd6ed9a78f9bf5b
-    new: b9b8e3e12d099f7d62e51c35db3b2c3deaaa259a
+  - ref: refs/heads/for-next
+    old: 50be9eba831da114e1979726f4119d342698e651
+    new: aa1a21df651c9916c4131e7c1ed9ef405971a823
+  - ref: refs/heads/master
+    old: cf95fc86e72a1eb115ffbe1668a4da1be45b49f5
+    new: df2bbb444228f755d56eabbd14cedb803dcbcd7c
