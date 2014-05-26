@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 26 May 2014 09:44:04 -0000
-Message-Id: <160432749109.22617.1705905940023518452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 26 May 2014 09:55:38 -0000
+Message-Id: <160432749116.22617.2715454669640447412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: ac6a37c8631f36c13e48d638e6a6785557496f26
-    new: 4ea79d96903b488d2f03bce8febee73681303cd2
+  - ref: refs/tags/renesas-drivers-v3.15-rc7-2014-05-26
+    old: 0000000000000000000000000000000000000000
+    new: 4b0c60e24e882d6d076ddcd226e6302a9a61fb1b
