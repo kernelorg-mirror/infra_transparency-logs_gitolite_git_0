@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 26 May 2014 14:28:55 -0000
-Message-Id: <160432749342.22617.7436648842644978968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 26 May 2014 14:32:43 -0000
+Message-Id: <160432749349.22617.2097982634546256591@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/core
-    old: eee668a92bc775030178c8a7f0d0abe9cce441d7
-    new: 80874d8c9e9cbfa195572dfea46f2314098b3869
+  - ref: refs/heads/topic/omap
+    old: 0596f70069bb5ab34eea980c14fad1041f2abae5
+    new: 87c1936426d13d4f0dba29430c792e6d3562f2be
