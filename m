@@ -1,16 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 26 May 2014 22:14:03 -0000
-Message-Id: <160432749785.22617.3257985637131588679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 26 May 2014 22:27:36 -0000
+Message-Id: <160432749792.22617.3761463996116516341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 4953238ca6f76065c9e660f91e353c8cc59ab060
-    new: 881c2be8544295e0859e27bc36e6a94734a356ed
+  - ref: refs/heads/berlin/dt
+    old: 0000000000000000000000000000000000000000
+    new: 3047086dfd5642660fd411ea5fec093bc477f009
+  - ref: refs/heads/berlin/soc
+    old: 0000000000000000000000000000000000000000
+    new: 03dac26a831c51e544dc95ba12ea9e3520829e7e
+  - ref: refs/heads/davinci/boards
+    old: 0000000000000000000000000000000000000000
+    new: ea56785629494394b9e567c0a43690d6c972e137
+  - ref: refs/heads/davinci/edma
+    old: 0000000000000000000000000000000000000000
+    new: 903ed4913c7fe78d2746445564634264291c7493
+  - ref: refs/heads/depends/dma-ranges
+    old: 0000000000000000000000000000000000000000
+    new: 597537730bfc24f61189bac197884d50e1e42248
+  - ref: refs/heads/depends/vinod-edma
+    old: 0000000000000000000000000000000000000000
+    new: b0cce4ca3e740b5224d75634aa9d9abe9dfceabb
+  - ref: refs/heads/omap/boards
+    old: 0000000000000000000000000000000000000000
+    new: 77c2f02edbeda9409a7cf3fd66233015820c213a
+  - ref: refs/heads/omap/dt
+    old: 0000000000000000000000000000000000000000
+    new: d712ff63b18309c939396f593510fbcccbafb9e4
+  - ref: refs/heads/omap/fixes-not-urgent
+    old: 0000000000000000000000000000000000000000
+    new: e610c9d3aeca8d7335803f816ae2e39e5103233e
+  - ref: refs/heads/omap/l3-noc
+    old: 0000000000000000000000000000000000000000
+    new: 27b7d5f3cc49f2e5cd6c005d73696058b7140c5c
+  - ref: refs/heads/omap/pm
+    old: 0000000000000000000000000000000000000000
+    new: 57b05572267581c2320462e9b606709fa6da4c5a
+  - ref: refs/heads/omap/prcm
+    old: 0000000000000000000000000000000000000000
+    new: ea351c1603df0607b68eb4663b82ba7a70519d2e
+  - ref: refs/heads/omap/soc
+    old: 0000000000000000000000000000000000000000
+    new: 733d20eeeeb31587aacd917fb0aaf2888c26a4b5
+  - ref: refs/heads/reset/fixes
+    old: 0000000000000000000000000000000000000000
+    new: e3ec0a8c6eea4f22d5468f01c065caca4dd1ecca
+  - ref: refs/heads/sirf/dt
+    old: 0000000000000000000000000000000000000000
+    new: b01c5905c29d7d5748a24267bb2486e4a1605fda
+  - ref: refs/heads/socfpga/dt2
+    old: 0000000000000000000000000000000000000000
+    new: a98b60571938ed5cc79992dacb09460f15b6a175
+  - ref: refs/heads/sunxi/dt2
+    old: 0000000000000000000000000000000000000000
+    new: c690d80b82d96f32b8880a5d0b84a3d8509b17eb
+  - ref: refs/heads/zynq/dt
+    old: 0000000000000000000000000000000000000000
+    new: e1e22df1380d689209ddfab061847cc541941667
