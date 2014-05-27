@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 27 May 2014 17:10:36 -0000
-Message-Id: <160432750709.22617.17205686427800711193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Tue, 27 May 2014 17:21:29 -0000
+Message-Id: <160432750716.22617.17061343791706091152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/dev
-    old: 940d11f6f59d033a7397c948688ab3cf2525b2de
-    new: 4e1ca652f91226f59b85aab5b20be04a8bb8426c
+  - ref: refs/heads/master
+    old: 4230096682840e835c5841a68f01cbd1a6b2c7fc
+    new: ab74c0907150029716ef0a36b2f472c1de833030
+  - ref: refs/heads/next
+    old: 4230096682840e835c5841a68f01cbd1a6b2c7fc
+    new: ab74c0907150029716ef0a36b2f472c1de833030
