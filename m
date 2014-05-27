@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 27 May 2014 19:40:12 -0000
-Message-Id: <160432751153.22617.11148789016877518462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 27 May 2014 19:50:18 -0000
+Message-Id: <160432751161.22617.1412412674171836672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 5cbb00cc4aae56378bf5376a62b4df3b89c28f92
-    new: 1bb6c08abfb653ce6e65d8ab4ddef403227afedf
+  - ref: refs/heads/topic/kirkwood
+    old: 9800ca72381e0483fd84d525da2c951a2d654899
+    new: 0000000000000000000000000000000000000000
