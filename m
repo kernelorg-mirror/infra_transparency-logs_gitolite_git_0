@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Tue, 27 May 2014 19:37:18 -0000
-Message-Id: <160432751146.22617.7661043389321941502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 27 May 2014 19:40:12 -0000
+Message-Id: <160432751153.22617.11148789016877518462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: f2032ea3f7f4c282c185e84015b2e44d39b172b6
-    new: 9cd303662a84fee5ffd60677adbeeb0dcb6c97c8
+  - ref: refs/heads/driver-core-next
+    old: 5cbb00cc4aae56378bf5376a62b4df3b89c28f92
+    new: 1bb6c08abfb653ce6e65d8ab4ddef403227afedf
