@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 27 May 2014 19:06:25 -0000
-Message-Id: <160432750899.22617.8941224952691039141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 27 May 2014 19:07:51 -0000
+Message-Id: <160432750909.22617.2251494743113052226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/v3.15-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 6b80f7f7e624b97f196fb7e69a70f5dbc60f8fb8
+  - ref: refs/heads/net-next/recvmmsg-timeout
+    old: 73fe206a94de1bf59cc7a91b1ef2825a2df988ba
+    new: 370d6ac73d53c582086f959d659e2e021f58d122
