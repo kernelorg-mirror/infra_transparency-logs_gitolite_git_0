@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 27 May 2014 19:07:51 -0000
-Message-Id: <160432750909.22617.2251494743113052226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 27 May 2014 19:14:25 -0000
+Message-Id: <160432750919.22617.11176193997395034913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/net-next/recvmmsg-timeout
-    old: 73fe206a94de1bf59cc7a91b1ef2825a2df988ba
-    new: 370d6ac73d53c582086f959d659e2e021f58d122
+  - ref: refs/heads/master
+    old: 4b660a7f5c8099d88d1a43d8ae138965112592c7
+    new: c7208164e66f63e3ec1759b98087849286410741
