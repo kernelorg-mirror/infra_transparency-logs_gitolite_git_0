@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Wed, 28 May 2014 15:01:40 -0000
-Message-Id: <160432752491.22617.17788587452592348201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 28 May 2014 15:03:03 -0000
+Message-Id: <160432752500.22617.10583721723619707593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/cmci-storm3
-    old: 55babd8f41f122f5f4c7cebf520c766c983282c6
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: fcea126c6c52e704b8ac405219d0eff3f3825de7
+    new: 956088f4af15209c0a9869b7e7cc1b112d32b0ad
