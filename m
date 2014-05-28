@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 28 May 2014 07:12:58 -0000
-Message-Id: <160432751954.22617.4077448889964825860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 28 May 2014 07:19:08 -0000
+Message-Id: <160432751965.22617.8934607779551705752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/renesas/rcar-cleanup
-    old: 01c5b87a01bae3d54785a6e407cd6345affafe62
-    new: 66d554a671c023c0f644e51946eefd9cc21ff6fb
+  - ref: refs/heads/master
+    old: f37b357b47a4329f578722b193d4aa070057a04f
+    new: d6ef7d6c69201190d9623885d418f9bdcf31642e
