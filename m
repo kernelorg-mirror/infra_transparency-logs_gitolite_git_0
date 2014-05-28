@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 28 May 2014 20:35:13 -0000
-Message-Id: <160432753065.22617.18237220569926139305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 28 May 2014 20:39:20 -0000
+Message-Id: <160432753071.22617.2956162168065157763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-next
-    old: b8b7a79f6b1d4cd79bfb0b117e71bef7fa93fec4
-    new: be8a3a859d34f3f09e1f53a208cbd1251f7b1c94
+  - ref: refs/heads/driver-core-next
+    old: 26fc9cd200ec839e0b3095e05ae018f27314e7aa
+    new: cda43576afa641d83ae268cb9795ae2a549d53d9
