@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 28 May 2014 20:34:19 -0000
-Message-Id: <160432753057.22617.11322483815668578927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 28 May 2014 20:35:13 -0000
+Message-Id: <160432753065.22617.18237220569926139305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/tty-next
-    old: 4061f4987b45d8d4126a57c8333cb3a8aeb3e08a
-    new: 91727b16d571155286cae941f35c752287ec49cf
+  - ref: refs/heads/for-next
+    old: b8b7a79f6b1d4cd79bfb0b117e71bef7fa93fec4
+    new: be8a3a859d34f3f09e1f53a208cbd1251f7b1c94
