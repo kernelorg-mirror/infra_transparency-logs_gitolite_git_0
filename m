@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 28 May 2014 07:08:18 -0000
-Message-Id: <160432751927.22617.4010537604656497511@gitolite.kernel.org>
+Date: Wed, 28 May 2014 07:08:37 -0000
+Message-Id: <160432751934.22617.7263893720646599799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: lee
 repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/ib-mfd-omap-3.16
-    old: a613b739b8c08eab811e677810045cc0522fc3e6
-    new: 43fef47f94a1ae46fb2720dada32fa3b5547bee2
+  - ref: refs/tags/mfd-omap-v3.16-1
+    old: 0000000000000000000000000000000000000000
+    new: 27229e28da9add1bfd43565f17b91fe6037802c5
