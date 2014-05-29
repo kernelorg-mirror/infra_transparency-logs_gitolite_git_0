@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 29 May 2014 20:38:02 -0000
-Message-Id: <160432754006.22617.9589566499624076405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 29 May 2014 20:46:52 -0000
+Message-Id: <160432754013.22617.5536488817092562955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/staging-next
-    old: f9de4a30a5e647bff71509d6f5d419f6967ba291
-    new: 0cd2dc4db3ba23ff8ab38b8ae81b126626f795d5
+  - ref: refs/heads/for-next
+    old: d5a89dc8c1b21ccb5eec3670ba92cd6bf3aa0638
+    new: 936663c3549a6f99ed341ccc379331bd48a0c7ff
+  - ref: refs/heads/next/defconfig
+    old: 263c08af44741697202b85e631a964ee85200eb0
+    new: 4cff2a24797ea63d57dcbcdbea8d5020876ee51d
