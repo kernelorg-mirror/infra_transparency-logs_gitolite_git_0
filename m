@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Thu, 29 May 2014 00:11:12 -0000
-Message-Id: <160432753316.22617.15163979030344175961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Thu, 29 May 2014 00:36:18 -0000
+Message-Id: <160432753325.22617.11871704427936657357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/master
-    old: 6e2e5ec28bad4561c534adf4f22b2706e385c71d
-    new: f0f4ab600b5a9d1f718c8812e20dffe61ca95989
+  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot
+    old: 36d933a7daffb8c3e634a14e783832e05c103d38
+    new: 5d88a949bec3bfc00ee54f19eda0e4b4ed02656b
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot12
+    old: 0000000000000000000000000000000000000000
+    new: 1708da79ddfe69c41db9192e42c47777fefb151e
