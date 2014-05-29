@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Thu, 29 May 2014 17:50:52 -0000
-Message-Id: <160432753829.22617.13858476867338684529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Thu, 29 May 2014 18:00:12 -0000
+Message-Id: <160432753836.22617.14442722769491946902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/master
-    old: 4ec0ffde42b79cfde698e4f31cd6d0b72d735574
-    new: 468dec75a5455563610bc8ec31991caa71484096
+  - ref: refs/tags/master-2014-05-29
+    old: 0000000000000000000000000000000000000000
+    new: f5babe4e2289886c9bdad24af64bf004d1b82726
