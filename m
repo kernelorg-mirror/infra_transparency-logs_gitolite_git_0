@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 29 May 2014 22:12:16 -0000
-Message-Id: <160432754070.22617.18359389248783694182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Thu, 29 May 2014 22:55:44 -0000
+Message-Id: <160432754077.22617.3245568211032058687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/pci/host-generic
+  - ref: refs/tags/nfc-next-3.16-2
     old: 0000000000000000000000000000000000000000
-    new: 4ee96a2979e8df796e32b0a3cdc2b5e18e5bbbce
+    new: 49dea250b00a4e8e53e180f0ca5882d432bb8246
