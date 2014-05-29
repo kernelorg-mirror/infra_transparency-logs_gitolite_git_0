@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Thu, 29 May 2014 04:09:43 -0000
-Message-Id: <160432753377.22617.12224232136097791190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 29 May 2014 04:17:16 -0000
+Message-Id: <160432753384.22617.16096641038087771573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v3.14
-    old: 0000000000000000000000000000000000000000
-    new: f2378b14895ac79c325abe3c933744a26465e570
-  - ref: refs/tags/v3.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0722b25c4f25a8e9af18044f6e907c85e24272cf
-  - ref: refs/tags/v3.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 38b8c3135dd6ee173ba865c772162375bb4b6ab0
-  - ref: refs/tags/v3.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8e3557db5cb41a5f92cd3535c48a553376614b8d
-  - ref: refs/tags/v3.15-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaede3609686fa034e9eb1c7928de40437817147
-  - ref: refs/tags/v3.15-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 42cb88a8267096a0a1a05209dabf41a320555e4f
+  - ref: refs/heads/master
+    old: 87faf53de504557bd0218a05725296adb13a5ed0
+    new: 68f80dc660aa80f499258331aa7233a93b201267
