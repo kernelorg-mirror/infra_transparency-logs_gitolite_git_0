@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 29 May 2014 18:25:05 -0000
-Message-Id: <160432753884.22617.15993306702935868870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 29 May 2014 18:28:22 -0000
+Message-Id: <160432753893.22617.10625885135200625864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/tty-next
-    old: 58eb97c99da6a82c556ddec70683eb3863d4f617
-    new: bd71a1c08807966636daf52138119108c12c6061
+  - ref: refs/heads/for-next
+    old: a9d1f5910a93a893a5bf4d7c26ac482b95a778df
+    new: e2b43d2d41d9afbf7f1720c4f9f1671fe8b5f355
