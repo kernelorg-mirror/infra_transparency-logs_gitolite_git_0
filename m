@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Fri, 30 May 2014 05:25:11 -0000
-Message-Id: <160432754215.22617.2258353371522181216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 30 May 2014 06:07:35 -0000
+Message-Id: <160432754224.22617.15049105799243417315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 8b1bac3073907193f226f45cf24ddab989281743
-    new: 0c41d96cbed0ae895fd7da425f755a8684558e1c
+    old: 8a2f6243438d2f88feaac652b5598bf2977946b0
+    new: f8f65a0926b7167a9164a19bab4620e2e7e20936
