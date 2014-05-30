@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
-Date: Fri, 30 May 2014 16:35:00 -0000
-Message-Id: <160432754937.22617.18050936030872711467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+Date: Fri, 30 May 2014 16:38:46 -0000
+Message-Id: <160432754949.22617.18340797235914904410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: galak
-repo: pub/scm/linux/kernel/git/galak/linux-qcom
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
 changes:
-  - ref: refs/tags/qcom-soc-for-3.16-2
-    old: 0000000000000000000000000000000000000000
-    new: fc5da11688b425e4524787c30b8e6c3645a58bc0
+  - ref: refs/heads/build
+    old: 1a74c3dd36642304e4cafa44fd9e40ce73e57584
+    new: 3c6549f3253cb5b883b9d0020fdf1054a933d2c9
