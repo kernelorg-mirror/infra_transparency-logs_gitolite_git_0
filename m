@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 30 May 2014 01:11:49 -0000
-Message-Id: <160432754152.22617.6117243284468165144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 30 May 2014 01:32:48 -0000
+Message-Id: <160432754162.22617.7512247758573331176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/perf/kvm-pebs-slm
-    old: 0000000000000000000000000000000000000000
-    new: b4639895849a8485fd18d79f601b72a4a6967997
+  - ref: refs/heads/extcon-next
+    old: 68386459ca586acad3380f6f65929262e1a276eb
+    new: df8579151085a04be953156d416b983c49497669
