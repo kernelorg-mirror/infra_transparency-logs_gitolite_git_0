@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/morgan/libcap
-Date: Sat, 31 May 2014 20:21:31 -0000
-Message-Id: <160432755894.22617.13061237972359503414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Sat, 31 May 2014 21:01:52 -0000
+Message-Id: <160432755901.22617.11293770268486668904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: morgan
-repo: pub/scm/linux/kernel/git/morgan/libcap
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: aefbe6a08325798814932efe6c390417468c1e25
-    new: 0ee94211e95096750ede752acd13b163aa6d5046
+  - ref: refs/heads/linux-3.14.y
+    old: 7261684765e4411dff5ec5ffbad52f5009a2941b
+    new: 03140572475f22e638d88aaa9410007317f376b4
