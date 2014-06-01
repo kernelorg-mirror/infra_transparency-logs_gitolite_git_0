@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sun, 01 Jun 2014 21:17:26 -0000
-Message-Id: <160432756731.22617.5051808699172846985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Sun, 01 Jun 2014 22:24:13 -0000
+Message-Id: <160432756739.22617.4548437809903112515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
   - ref: refs/heads/master
-    old: e6a46bf827ba6ef09fc1ea097aeb2d8a7ec1764e
-    new: 4d30237f7aae4b8eb85885c7e1384188b25d0a27
+    old: 44554cd57d0016c52aeed2ce4f27081b9d9c915f
+    new: 919b972a79eed145e46526724139e7a5a3c82ea8
