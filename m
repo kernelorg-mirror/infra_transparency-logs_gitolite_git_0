@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 02 Jun 2014 10:39:52 -0000
-Message-Id: <160432757102.22617.9111936983341492331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Mon, 02 Jun 2014 10:45:30 -0000
+Message-Id: <160432757113.22617.7561340401435792628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/master
-    old: f3fb0b58c85666f73139963a7a04d7878f3d22c9
-    new: 8a96f3cd22878fc0bb564a8478a6e17c0b8dca73
+  - ref: refs/tags/hsi-for-3.16
+    old: 0000000000000000000000000000000000000000
+    new: 9ae5f50f2ec2ce3922e38fb25dafba58b8e5e657
