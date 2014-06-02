@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Mon, 02 Jun 2014 05:20:54 -0000
-Message-Id: <160432756946.22617.9374948388292390406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 02 Jun 2014 05:23:15 -0000
+Message-Id: <160432756957.22617.3830398581373157805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/multi-v1-tags
-    old: 0000000000000000000000000000000000000000
-    new: 17dab7023959256224e800dd77cae57d8ecfaec0
+  - ref: refs/heads/master
+    old: 019ee792d7861fde33e6c2331a8b32a2b975e865
+    new: c532cea97ae4b936cc634fa5e3ca04e57b106235
