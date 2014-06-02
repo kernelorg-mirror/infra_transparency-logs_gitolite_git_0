@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Mon, 02 Jun 2014 22:18:26 -0000
-Message-Id: <160432758062.22617.15927195046733497739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 02 Jun 2014 22:19:26 -0000
+Message-Id: <160432758071.22617.17845125152711744650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for-next
-    old: 7ddbc84d95d5acf82b5e0377ae2f32ed4de0bf85
-    new: aecd533a41b056a6f8570270f68560eaf34e9c6c
+  - ref: refs/heads/next
+    old: 617b4157a5c82ab3e9509aa388bfd3d47e0e623a
+    new: 0eeb4f2af5f71f64ba6362df33ddc1f218075c52
