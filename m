@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Tue, 03 Jun 2014 06:07:12 -0000
-Message-Id: <160432758588.22617.2794499315139299223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 03 Jun 2014 06:13:26 -0000
+Message-Id: <160432758599.22617.17790685188916323151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: 73b878af35148015273fb09b4a4af80c770ff763
-    new: 1d7a2b28962870d3311fc6b10033d5f2ca631a9f
+  - ref: refs/heads/master
+    old: 418c96ac151a16a5094a95d14252c92c1d47ec67
+    new: cae61ba37b4c2672704cbd8a626fbd85be7e67d9
