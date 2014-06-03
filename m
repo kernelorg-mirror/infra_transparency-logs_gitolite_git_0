@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Tue, 03 Jun 2014 10:28:55 -0000
-Message-Id: <160432758924.22617.1764653038380764803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 03 Jun 2014 10:33:27 -0000
+Message-Id: <160432758935.22617.6429190651843840862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 0fa5dbedc5b222435f51f7460a81232ee120c4e1
-    new: 83c9ff7dbb465bedb10119bb2883d34266922180
+  - ref: refs/tags/regulator-v3.16
+    old: 0000000000000000000000000000000000000000
+    new: b6e213a4b5dbcb6a72733d164f8090d04123f429
