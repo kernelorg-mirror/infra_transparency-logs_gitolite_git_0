@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/linux
-Date: Tue, 03 Jun 2014 00:56:00 -0000
-Message-Id: <160432758434.22617.6783156304063142067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 03 Jun 2014 00:59:05 -0000
+Message-Id: <160432758445.22617.16302785126616938540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/xcopy-3.16
-    old: 89ef35e48e5ba4d5d9251965440fdcb19ef1ea06
-    new: 0e868691769c9eaf85d9e494b23f1256b76aed6b
+  - ref: refs/heads/master
+    old: 74e8ce34ae300d899cd2346065c6d85253f15701
+    new: 41c389d72cf0756957450c25c1dbc7d026324df8
