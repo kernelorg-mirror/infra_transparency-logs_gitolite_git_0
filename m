@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Tue, 03 Jun 2014 20:59:54 -0000
-Message-Id: <160432760008.22617.13371405910582751918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 03 Jun 2014 21:01:34 -0000
+Message-Id: <160432760016.22617.2975167869924355033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/firewire-fixes
-    old: 4eca375dbfbdef120576743a7df1019386aa2cb1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/firewire-updates
-    old: 0000000000000000000000000000000000000000
-    new: afd1a0dbe23eb2f201973dbc3365fd50e4c5b862
+  - ref: refs/heads/master
+    old: db81c0af95909e83b1f1875c6b7c78585042905c
+    new: f2edee6f8442aeab16795f006e111a077341de04
