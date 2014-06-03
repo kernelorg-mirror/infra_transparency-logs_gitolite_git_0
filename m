@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 03 Jun 2014 10:33:27 -0000
-Message-Id: <160432758935.22617.6429190651843840862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 03 Jun 2014 10:41:11 -0000
+Message-Id: <160432758946.22617.18358082400202134779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/regulator-v3.16
-    old: 0000000000000000000000000000000000000000
-    new: b6e213a4b5dbcb6a72733d164f8090d04123f429
+  - ref: refs/heads/master
+    old: 2316c1ebe43c650b51911a95ed28e4a211d013ad
+    new: 48519c78b63a762cc53e20ffd591ec0f30b5fa1c
