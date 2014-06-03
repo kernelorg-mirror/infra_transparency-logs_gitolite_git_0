@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 03 Jun 2014 10:25:28 -0000
-Message-Id: <160432758913.22617.1090017845017714155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 03 Jun 2014 10:28:55 -0000
+Message-Id: <160432758924.22617.1764653038380764803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/aarch64/devel
-    old: 0000000000000000000000000000000000000000
-    new: 572a2b4cc8df046199455658397c96bae2f1c4d9
-  - ref: refs/heads/aarch64/context-tracking
-    old: 0000000000000000000000000000000000000000
-    new: 9e22b4b58092b675b732e11e5f6282c4588d63b5
+  - ref: refs/heads/master
+    old: 0fa5dbedc5b222435f51f7460a81232ee120c4e1
+    new: 83c9ff7dbb465bedb10119bb2883d34266922180
