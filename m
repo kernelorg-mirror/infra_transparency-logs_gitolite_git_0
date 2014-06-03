@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 03 Jun 2014 12:08:59 -0000
-Message-Id: <160432759152.22617.15722904046518046805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
+Date: Tue, 03 Jun 2014 12:17:59 -0000
+Message-Id: <160432759162.22617.4250376032110747157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/linux
 changes:
-  - ref: refs/heads/x86-asm-for-linus
-    old: a740576a4abf933de8f50787f24f24456cebd761
-    new: 577ed45ec56e9c43269df1c4a05c59ed19ea8e6a
+  - ref: refs/heads/experimental/cqm/pj
+    old: 2da640ed49fe02cf53528c3551f7d5e268d22449
+    new: e3d14a744674d731fb475c2bd5ce662a07c5783e
