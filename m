@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 03 Jun 2014 05:42:38 -0000
-Message-Id: <160432758581.22617.4862106196349517412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Tue, 03 Jun 2014 06:07:12 -0000
+Message-Id: <160432758588.22617.2794499315139299223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/tags/usb-3.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: e9302006c4a4013379d0e9fc93b1e064c1d7c04a
+  - ref: refs/heads/for-next
+    old: 73b878af35148015273fb09b4a4af80c770ff763
+    new: 1d7a2b28962870d3311fc6b10033d5f2ca631a9f
