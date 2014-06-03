@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Tue, 03 Jun 2014 02:53:25 -0000
-Message-Id: <160432758511.22617.9260487512835059542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 03 Jun 2014 03:52:41 -0000
+Message-Id: <160432758521.22617.448990589086529422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/syslinux-6.03-pre13
-    old: 0000000000000000000000000000000000000000
-    new: c7ff63be9f616ef3558b3207711875ec49bc2165
+  - ref: refs/tags/hwmon-for-linus
+    old: 873af5e96f79482083d37661e15a39f5a6a0699b
+    new: aff70cccc01c1285787185047c462f364e8f42c5
