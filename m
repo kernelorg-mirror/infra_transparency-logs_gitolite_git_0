@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 03 Jun 2014 12:49:52 -0000
-Message-Id: <160432759212.22617.5015985543440257305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 03 Jun 2014 13:06:32 -0000
+Message-Id: <160432759222.22617.300259259885545630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/v3.15-rc8-dts
-    old: 0000000000000000000000000000000000000000
-    new: fcd3fe1aa6dcae1af5615b77ae17accadbefc7a1
+  - ref: refs/heads/bleeding-edge
+    old: b0784d1a3ac13d43c77a125f97098115b060cfec
+    new: 6d2a6661afe9dd5fe704ca726ed630cf5a17212b
+  - ref: refs/heads/linux-next
+    old: d67e1cc8509b161b391c48cb9e13fad7da86499b
+    new: 6d2a6661afe9dd5fe704ca726ed630cf5a17212b
