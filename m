@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 03 Jun 2014 10:48:41 -0000
-Message-Id: <160432758968.22617.13453130742326353637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 03 Jun 2014 10:51:37 -0000
+Message-Id: <160432758979.22617.14970902111097366107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/tags/spi-v3.16
-    old: 0000000000000000000000000000000000000000
-    new: d193a94761ac1ac3088526010f29d20a886de906
+  - ref: refs/heads/master
+    old: 83c9ff7dbb465bedb10119bb2883d34266922180
+    new: 28f3f537c4ffb101c26def41c9a6a0278f9b4437
