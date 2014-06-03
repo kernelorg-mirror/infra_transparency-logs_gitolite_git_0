@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 03 Jun 2014 00:38:31 -0000
-Message-Id: <160432758414.22617.6625874662482754128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 03 Jun 2014 00:50:01 -0000
+Message-Id: <160432758422.22617.2702506750224177410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/extcon-next-v2-for-3.16
-    old: c95c86a293c55b20990690e4755322aebef43d26
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 3aab01d800eb195de3f273d9a195fe070a507d56
+    new: 418c96ac151a16a5094a95d14252c92c1d47ec67
