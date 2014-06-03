@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Tue, 03 Jun 2014 06:25:25 -0000
-Message-Id: <160432758640.22617.10754235165107122237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Tue, 03 Jun 2014 06:35:54 -0000
+Message-Id: <160432758649.22617.4539866099911851778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/mm/asap_reclaim-v1r1
-    old: 0000000000000000000000000000000000000000
-    new: 13e341d2644fe698aa5b1ad8edfa746f84592cf3
+  - ref: refs/heads/master
+    old: 7d507ac28ab9a17f28fd8c8be82f9255a1f72834
+    new: a68ab98e6c7ab0955babcdc45ca446886f3bfb25
