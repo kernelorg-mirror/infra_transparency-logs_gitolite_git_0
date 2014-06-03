@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
-Date: Tue, 03 Jun 2014 12:25:07 -0000
-Message-Id: <160432759177.22617.13689302954575865682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 03 Jun 2014 12:37:46 -0000
+Message-Id: <160432759184.22617.5695403868165397127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/experimental/cqm/pj
-    old: db1e2ed8a39e57cc7929896b4d9fb91427ed1395
-    new: 077238783de294d34e53a3005e6245a0fa3751f1
+  - ref: refs/heads/x86-boot-for-linus
+    old: 04999550f93234bf05597a9b7d26e2bfe27ba883
+    new: a9a17104a112a67a7bf0679b734704c130eb5faa
