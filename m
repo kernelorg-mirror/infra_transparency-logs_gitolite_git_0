@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 04 Jun 2014 15:17:55 -0000
-Message-Id: <160432761557.22617.2164614276804772445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 04 Jun 2014 15:33:48 -0000
+Message-Id: <160432761565.22617.422431012821635786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/sched_ipi
-    old: 50a6bc8882ceb4260b67a48a5c61a85e6d0a06cd
-    new: ce06f8b02e7e337be63e97597fc4b248d3aa6f9b
+  - ref: refs/heads/fix/core
+    old: 0000000000000000000000000000000000000000
+    new: b14903e10a06347234b387f7364f86aa07252d9f
