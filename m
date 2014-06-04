@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 04 Jun 2014 12:53:27 -0000
-Message-Id: <160432761456.22617.9692784611381379098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Wed, 04 Jun 2014 13:42:35 -0000
+Message-Id: <160432761463.22617.6639610314356308597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo
-    old: 0000000000000000000000000000000000000000
-    new: dd4db751bd53b6a214f67ac8acb30c528115a0f5
+  - ref: refs/heads/timers/nohz-irq-work-v6
+    old: 26c186f48e31f3ce7001e580b4e18559ae66588c
+    new: 6145d55a74dcee76801fbc0efc67ff6cf5870eac
