@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 04 Jun 2014 16:22:17 -0000
-Message-Id: <160432761671.22617.12274667265420619061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Wed, 04 Jun 2014 16:42:53 -0000
+Message-Id: <160432761680.22617.5388087155941616176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 3091b9f8211d0bd79747c7f9ef8bb12ac7a8b5c4
-    new: 53f7c624ee048f8c412d1807765b81696233b0c4
+  - ref: refs/tags/efi-urgent
+    old: a0614e31493f4b250e58ce0b9aefa0b9c869391c
+    new: ebb40e2283703a5f270bf07d90578e1008de1cf9
