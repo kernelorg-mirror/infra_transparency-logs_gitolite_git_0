@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 04 Jun 2014 08:17:16 -0000
-Message-Id: <160432760676.22617.11169242750417525321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 04 Jun 2014 08:21:32 -0000
+Message-Id: <160432760687.22617.17477295183338054737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/next
-    old: 1f854112553a1d65363ab27d4ee3dfb4b27075fb
-    new: 820b3fcdeb80d30410f4427d2cbf9161c35fdeef
-  - ref: refs/heads/queue
-    old: 53ea2e462e1b5b898d244bb113993df709107e32
-    new: 820b3fcdeb80d30410f4427d2cbf9161c35fdeef
+  - ref: refs/tags/next-20140303
+    old: 6ade860a2d3c31bb7b98d743eb02b626e5e585c0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20140304
+    old: fe62e4d73730dbfe1b4c288035d3ec48a8746954
+    new: 0000000000000000000000000000000000000000
