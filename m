@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Wed, 04 Jun 2014 12:40:08 -0000
-Message-Id: <160432761434.22617.12075487213774778316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 04 Jun 2014 12:50:13 -0000
+Message-Id: <160432761441.22617.12587071175419848435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/sound-3.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: d2011687566063a090194d8b2cae4d12e426db21
+  - ref: refs/heads/perf/urgent
+    old: 399f0c220a0ee97a5a9ea1a699a58fe2aacf2983
+    new: 082f96a93eb5ba9bf771518a0dda590624568e8e
