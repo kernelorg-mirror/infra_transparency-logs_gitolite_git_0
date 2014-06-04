@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 04 Jun 2014 15:17:14 -0000
-Message-Id: <160432761551.22617.3866394582540484934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 04 Jun 2014 15:17:55 -0000
+Message-Id: <160432761557.22617.2164614276804772445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/tags/devicetree-for-3.16
-    old: 0000000000000000000000000000000000000000
-    new: f23a3e7d3afd68d766c535a7ddb0e2fd86065c0e
+  - ref: refs/heads/sched_ipi
+    old: 50a6bc8882ceb4260b67a48a5c61a85e6d0a06cd
+    new: ce06f8b02e7e337be63e97597fc4b248d3aa6f9b
