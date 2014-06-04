@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 04 Jun 2014 10:01:47 -0000
-Message-Id: <160432760802.22617.1388576642783467035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 04 Jun 2014 10:13:51 -0000
+Message-Id: <160432760813.22617.8475351970412920165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/fbdev-omap-3.16
-    old: 0000000000000000000000000000000000000000
-    new: 2afb15b12516d33ef21dc17774d1a13ac4070e52
+  - ref: refs/heads/master
+    old: 2d5f743734bd55fcac47b8d5ff8537767cba068f
+    new: 682fb9d341acd9ae02282282ed8e134b67875070
