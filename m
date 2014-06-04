@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 04 Jun 2014 10:49:25 -0000
-Message-Id: <160432760902.22617.16209800487557244304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 04 Jun 2014 11:10:35 -0000
+Message-Id: <160432760910.22617.6083623656464729885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 6c43977809084fa0bbc2ca6a4327a470fd21bde2
-    new: fa7141ae55aadbe8faacb0cba2b1f864a2f20bf9
+  - ref: refs/heads/for-linus
+    old: 825747bb85634a2a7b7dce4e373831e211ab1644
+    new: beea3f4a29e76561a3aa02cf5314c91a06150f60
