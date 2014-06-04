@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 04 Jun 2014 15:45:41 -0000
-Message-Id: <160432761589.22617.2933594076983515344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 04 Jun 2014 15:50:03 -0000
+Message-Id: <160432761598.22617.1957965685490306098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/topic/samsung
-    old: 88ce1465ec471cfb978744ab2ab40460c6b96b4c
-    new: f1c162b72b8f8954339749ad6534331f14dc0c1c
+  - ref: refs/heads/for-linus
+    old: ff87bcec197774f938fbd1fe996068005f3dfb3c
+    new: f899fed4421d6b098ed6a9d69303c70e590bf2c0
