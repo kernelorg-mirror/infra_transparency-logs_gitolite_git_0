@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 05 Jun 2014 09:57:31 -0000
-Message-Id: <160432762749.22617.6038236559008616138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 05 Jun 2014 10:03:00 -0000
+Message-Id: <160432762756.22617.10543614519098609556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/tags/renesas-drivers-v3.15-rc8-2014-06-05
+  - ref: refs/tags/mfd-for-linus-3.16
     old: 0000000000000000000000000000000000000000
-    new: 78c9ba9ad24dc2c610c5cdae12ecdcbc1734da5f
+    new: c17d491566149318866284115a89285d05ca34c6
