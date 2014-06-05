@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Thu, 05 Jun 2014 10:12:34 -0000
-Message-Id: <160432762763.22617.14200487567258183413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 05 Jun 2014 10:31:27 -0000
+Message-Id: <160432762770.22617.10554894526787105604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: ebbe495f19d565bb39be31ca28126a222b6a66dd
-    new: 41a9e55c89be851dfc2aaae58881371b8df5360a
+    old: 78c982667a6e7855f28540bd914c249e6c53dfa9
+    new: ba9f3d33266d472f2cefa43a2453b9f6fce53cc9
