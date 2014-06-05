@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Thu, 05 Jun 2014 13:39:17 -0000
-Message-Id: <160432762936.22617.10364941883047514160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Thu, 05 Jun 2014 13:53:13 -0000
+Message-Id: <160432762947.22617.7603831220668628306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/stable/for-linus-3.16
-    old: 77945ca73e9a66cae25882fcab33ae0c6692763f
-    new: 562658f3dc7c95c4a918841731e3e91c9fced4d3
+  - ref: refs/heads/for-3.16
+    old: 1f779fb28aa07350d72976d304591d216ca86f0e
+    new: c731ae1d0f02a300697a8b1564780ad28a6c2013
+  - ref: refs/heads/for-next
+    old: 1f779fb28aa07350d72976d304591d216ca86f0e
+    new: c731ae1d0f02a300697a8b1564780ad28a6c2013
