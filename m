@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
-Date: Fri, 06 Jun 2014 21:36:47 -0000
-Message-Id: <160432764753.22617.3341437466699293487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Fri, 06 Jun 2014 21:44:13 -0000
+Message-Id: <160432764764.22617.16762176177202160400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sage
-repo: pub/scm/linux/kernel/git/sage/ceph-client
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/dparent
-    old: f3722944a8565edf434ee44bdfa37715ae0d91cd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-stable-3.10.24
-    old: df5f7b6abd0dacf6fa60acd570c978b8a3aa1cd7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-stable-3.12.5
-    old: 202d715a0b73a925bd268a8951bb78fb1edac310
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/wip-3.4-stable
-    old: b2980af7974e38de2db64094fd6a90c8f0f06d08
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: e19246c86a8653550d25de72100818ffd0a7b617
+    new: 042ead4b3fc93ac97006e0f112b9fc8f2f1f09c5
