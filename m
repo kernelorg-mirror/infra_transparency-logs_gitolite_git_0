@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Fri, 06 Jun 2014 16:05:03 -0000
-Message-Id: <160432764527.22617.384794567861408020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Fri, 06 Jun 2014 16:31:06 -0000
+Message-Id: <160432764534.22617.5671607015390580098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: bonzini
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/heads/master
-    old: 7a2d0e6187b37d3f7f5f5153018695d35740afa2
-    new: 5963c36da3a80106a1157ab22958f8b8e405c883
+  - ref: refs/heads/uq/master
+    old: 79b6f2f651d64a122dd647c1456635d5a6a176ac
+    new: 3ffd07fba952e29a347faf15b3f78bf94ff5b9c5
