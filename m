@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 06 Jun 2014 17:58:04 -0000
-Message-Id: <160432764583.22617.8178741874916185287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Fri, 06 Jun 2014 18:38:56 -0000
+Message-Id: <160432764591.22617.13429748478634699616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/next
-    old: 2b03adc1911d1c84cb7fad8b424234f589547cb3
-    new: cc07aabc53978ae09a1d539237189f7c9841060a
+  - ref: refs/heads/for-next
+    old: 6a041148c3ac2f8c57536805d2a444327bcba52e
+    new: 50bc58c4b0ea8a310f0e6b8a7a95e664c9b3a35f
