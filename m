@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 06 Jun 2014 09:10:07 -0000
-Message-Id: <160432763747.22617.3685714038242266275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 06 Jun 2014 09:47:46 -0000
+Message-Id: <160432763756.22617.3567623465433160874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/devel
-    old: d517e4b83d2da31c2786a2ac62680745274e9b8e
-    new: 07bb5024d6d81105d900a24712f3c2b0165a89a4
-  - ref: refs/heads/dt-for-v3.17
-    old: df40f256b18300e14fe0d7dcf2b64ce07ef06045
-    new: 51bd451848766f558c05e4229764601f9efbe9c9
-  - ref: refs/tags/renesas-devel-v3.15-rc8-20140606
+  - ref: refs/tags/rcar-gen2-6/v0.8.0
     old: 0000000000000000000000000000000000000000
-    new: 21539a3f68638c73868c1a0023d112f0beb4cb51
-  - ref: refs/heads/soc-cleanup-for-v3.17
+    new: 35451fd53b364d1720402340ffdb085339600c7f
+  - ref: refs/heads/bsp/ltsi-3.4.81/rcar-gen2-8
     old: 0000000000000000000000000000000000000000
-    new: 0855aedb5558234bac836bd254b1967cd4dd5739
+    new: f9a7635bfd356ab8cb391ac45c5e4226bc19a998
