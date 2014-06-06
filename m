@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 06 Jun 2014 22:43:19 -0000
-Message-Id: <160432764867.22617.18148932801005820687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git-htmldocs
+Date: Fri, 06 Jun 2014 22:44:12 -0000
+Message-Id: <160432764878.22617.867669765626479523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: junio
+repo: pub/scm/git/git-htmldocs
 changes:
-  - ref: refs/heads/x86-vdso-for-linus
-    old: c191920f737a09a7252088f018f6747f0d2f484d
-    new: bdfb9bcc25005d06a9c301830bdeb7ca5a0b6ef7
+  - ref: refs/heads/master
+    old: b051caf02ee59e3c9d1da4a61339f667f28754d1
+    new: e1aeb5ef657d0c4fdff12a9c7503431edd9cd128
