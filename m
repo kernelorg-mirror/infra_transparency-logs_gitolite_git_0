@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Fri, 06 Jun 2014 02:47:11 -0000
-Message-Id: <160432763550.22617.3964486751664465787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 06 Jun 2014 04:07:03 -0000
+Message-Id: <160432763558.22617.12016234459473981859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: 7c7ab946fd5c7f7131a43cffb406bd3e3aff1cf9
-    new: 805338963dd9360aa2e8457f55fb88e65bf0bfe7
+  - ref: refs/heads/master
+    old: 000d8538f71909323732eadd4c55b63581df655b
+    new: 4e486830c8698754a522085946f14c821caf16a7
