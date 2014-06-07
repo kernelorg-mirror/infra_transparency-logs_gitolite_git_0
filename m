@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sat, 07 Jun 2014 16:23:36 -0000
-Message-Id: <160432772319.22617.1780133464501922044@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sat, 07 Jun 2014 16:24:27 -0000
+Message-Id: <160432772327.22617.14302280077988784616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/arm-mm
-    old: 167678b598883900b9a50ad51a72e3d05fd485a0
-    new: 738a95c6594f94d0dc72616ced50e14f49cba8ee
+  - ref: refs/heads/iwldvm_stalls
+    old: 0000000000000000000000000000000000000000
+    new: 4705fdc56fad0170f2d5754bb817d39db7e2c19f
