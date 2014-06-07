@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sat, 07 Jun 2014 18:04:08 -0000
-Message-Id: <160432772411.22617.7864618871380261092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Sat, 07 Jun 2014 18:15:23 -0000
+Message-Id: <160432772418.22617.8788599963392183249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 2363d196686e44c0158929e7cf96c8589a24a81b
-    new: f1453773514bb8b0bba0716301e8c8f17f8d39c7
+  - ref: refs/heads/mmio-serial
+    old: 6ecdc1ecb43f5b1eadd66d937733327f3037c2ad
+    new: 5c1c965d60f8f805c3844d92eb2b54a21937988a
