@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sat, 07 Jun 2014 16:28:14 -0000
-Message-Id: <160432772388.22617.10211518583377842652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 07 Jun 2014 16:32:02 -0000
+Message-Id: <160432772397.22617.15201069600176404865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: hpa
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/lsm-mod-pin
-    old: d28b61ca2186c6a3a9f8cbcb8423c894f31b3ddc
-    new: 52abd95982862c0cd569eac22a7c96cce4234699
+  - ref: refs/heads/x86/urgent
+    old: 177875423eb01179738f6badcbb9eef4be789a0e
+    new: 745c51673e289acf4d9ffc2835524de73ef923fd
