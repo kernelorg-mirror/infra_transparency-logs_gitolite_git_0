@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
-Date: Sun, 08 Jun 2014 20:52:44 -0000
-Message-Id: <160432773251.22617.12184078644512839110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Sun, 08 Jun 2014 21:14:16 -0000
+Message-Id: <160432773258.22617.15437239810016898699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ericvh
-repo: pub/scm/linux/kernel/git/ericvh/v9fs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/for-linus-3.16-merge-window
-    old: 0000000000000000000000000000000000000000
-    new: f8d08377529e4073848212e31b44e5a354aeb297
+  - ref: refs/heads/master
+    old: fff1f59b1773fcbb563c503ad9c7ace54062144b
+    new: 8063968af9e3b96da3b19992a7d580d8ce921562
