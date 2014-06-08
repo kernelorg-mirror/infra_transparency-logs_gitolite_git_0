@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Sun, 08 Jun 2014 15:09:46 -0000
-Message-Id: <160432773074.22617.4697116522589594863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 08 Jun 2014 15:34:21 -0000
+Message-Id: <160432773084.22617.8634912162909269447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/pci
-    old: 7a3af0813f900bf5faa96f966dba7c19353ed2e1
-    new: 53b41929786fbb2f810a7d62de4eac0ff0538740
-  - ref: refs/heads/vhost
-    old: 0000000000000000000000000000000000000000
-    new: 53b41929786fbb2f810a7d62de4eac0ff0538740
+  - ref: refs/tags/v3.15-rockchip-fixes1
+    old: 60c5a009cc7ec388177e980d77c720992319c424
+    new: 0000000000000000000000000000000000000000
