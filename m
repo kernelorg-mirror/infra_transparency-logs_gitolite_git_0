@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Sun, 08 Jun 2014 13:11:40 -0000
-Message-Id: <160432773021.22617.9845421794557458237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Sun, 08 Jun 2014 13:17:14 -0000
+Message-Id: <160432773031.22617.4129786620549715990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/power-supply-for-3.16
+  - ref: refs/heads/numa
     old: 0000000000000000000000000000000000000000
-    new: 7aea4b03412fc1d4dff9cb6d4b7c30c0b8827b4e
+    new: 0b85e768de158cf815003638df228ba1424c6c3b
