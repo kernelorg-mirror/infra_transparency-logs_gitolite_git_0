@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 08 Jun 2014 11:27:27 -0000
-Message-Id: <160432772948.22617.1078403556397299360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Sun, 08 Jun 2014 12:31:12 -0000
+Message-Id: <160432772958.22617.10432252315493578301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/tags/v3.13-rockchip-boards
-    old: d487d7dfc1056b539ba6f314cf8557bd362b4c53
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rtl8723au-devel
+    old: 3d6e7759691cac9bcff50a298aff2bc6feb656b9
+    new: 61fec6169fad5b3e2fd48fd4072f0a12e59d12af
