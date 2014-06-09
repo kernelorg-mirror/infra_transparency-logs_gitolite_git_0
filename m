@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 09 Jun 2014 13:27:40 -0000
-Message-Id: <160432773811.22617.16244712619488952528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/boot-wrapper-aarch64
+Date: Mon, 09 Jun 2014 13:34:25 -0000
+Message-Id: <160432773819.22617.17317452451500868502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: cmarinas
+repo: pub/scm/linux/kernel/git/cmarinas/boot-wrapper-aarch64
 changes:
-  - ref: refs/heads/vhost-review
-    old: 0000000000000000000000000000000000000000
-    new: 484c3d144f4dc469ed9e1275a39e5cbb663fbde1
+  - ref: refs/heads/master
+    old: 2ff0b45423226d3de898a52a81b8e90b20fecd60
+    new: 09d7031d5642ff1d81c0dede9b86822d67b6b52a
