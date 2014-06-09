@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 09 Jun 2014 01:25:52 -0000
-Message-Id: <160432773338.22617.17590710085322957431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 09 Jun 2014 02:50:03 -0000
+Message-Id: <160432773348.22617.15952141489635136411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/devel
-    old: 07bb5024d6d81105d900a24712f3c2b0165a89a4
-    new: c515fbd5b5867a07ac19542ccb18e201289ab76c
-  - ref: refs/tags/renesas-devel-v3.15-20140609
-    old: 0000000000000000000000000000000000000000
-    new: 60c8cef75ba2dd0e05cf0ee74a6fc84a31ed5e7f
-  - ref: refs/tags/v3.15
-    old: 0000000000000000000000000000000000000000
-    new: 8a4cee2f8086eee3cb0971e6ff46579e87d843eb
+  - ref: refs/heads/for-linus
+    old: f45c40a92d2c6915a0e88ff8a947095be2ba1c8e
+    new: de83953f9d710f84c4a162a1d498a73475c07d98
+  - ref: refs/heads/for-next
+    old: f45c40a92d2c6915a0e88ff8a947095be2ba1c8e
+    new: de83953f9d710f84c4a162a1d498a73475c07d98
+  - ref: refs/heads/master
+    old: fad01e866afdbe01a1f3ec06a39c3a8b9e197014
+    new: 963649d735c8b6eb0f97e82c54f02426ff3f1f45
