@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Mon, 09 Jun 2014 12:52:39 -0000
-Message-Id: <160432773720.22617.8360176294263042378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 09 Jun 2014 12:56:54 -0000
+Message-Id: <160432773728.22617.14759991654120965340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: f6150793f77435959c1a27d4f0675adb0a09bf45
-    new: 474fc18fa434b3fd0f7d6a49f6d2dc22712cd3ee
+  - ref: refs/heads/emulator-speedups
+    old: 12093a01e6cb17e250c7c7249c040490ef18e9c4
+    new: 4cbb6a6fd79adc18a0a27a99a1b3fde58f159489
