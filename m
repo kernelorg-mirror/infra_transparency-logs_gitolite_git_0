@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 09 Jun 2014 09:20:38 -0000
-Message-Id: <160432773523.22617.1397250508120153999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 09 Jun 2014 09:23:50 -0000
+Message-Id: <160432773530.22617.478510480167299184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/devel
-    old: 9925463e58b226061ecdb3357e3964d5dd333557
-    new: e66443304aa9ce21e18530a6c99323ab22802c65
-  - ref: refs/heads/dt-for-v3.17
-    old: 7dff9ab44e4bffe800b3f415021099c7bc98be7a
-    new: 9eec56d4d8fe6522a919e31319390589d20fd2ab
-  - ref: refs/tags/renesas-devel-v3.15-20140609v3
-    old: 0000000000000000000000000000000000000000
-    new: 1d7679562364a142d1cb383ff143f36015d87172
+  - ref: refs/heads/master
+    old: 7b4db86bcc1c84d2a13e0148b19aefdd234087e1
+    new: 07850402d4513f0ba06417234bffa49e66831672
