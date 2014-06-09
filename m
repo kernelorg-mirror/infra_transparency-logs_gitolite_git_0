@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Mon, 09 Jun 2014 14:16:09 -0000
-Message-Id: <160432773889.22617.883186024308162920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 09 Jun 2014 14:33:54 -0000
+Message-Id: <160432773896.22617.6685537854482519361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/dev
-    old: bd9db175dde14b606265e0d37e8319d96fe1a58f
-    new: f8409abdc592e13cefbe4e4a24a84b3d5741e85f
-  - ref: refs/heads/origin
-    old: 9ac03675010a69507c0a9d832d6a722e07d35cc6
-    new: f8409abdc592e13cefbe4e4a24a84b3d5741e85f
+  - ref: refs/heads/stable-3.12-queue
+    old: 9a595ca308b4780d685d5b2267e47ffff3504fd3
+    new: 5a7f6623138e51784bf13a4e2f83bb9b3f207098
