@@ -1,22 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 10 Jun 2014 06:41:36 -0000
-Message-Id: <160432774663.22617.780856470737980124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 10 Jun 2014 06:58:12 -0000
+Message-Id: <160432774670.22617.14427087180535594795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/master
-    old: db206f33b3332450f7a98cabaf93d4ab78300534
-    new: 27a4e439fe5cd92b70137ae237c7aa6888c07b5a
-  - ref: refs/tags/next-20140610
-    old: 0000000000000000000000000000000000000000
-    new: dedfe4fa0be286fe8331884ad1d1d3a87a09d4c5
-  - ref: refs/tags/v3.15
-    old: 0000000000000000000000000000000000000000
-    new: 8a4cee2f8086eee3cb0971e6ff46579e87d843eb
+  - ref: refs/heads/3.15/dss-dt
+    old: c86907b59f505863ec7839471e889330982a596e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/3.15/dss-dt-dts
+    old: 1133420fe1a05789b1566f3e49f9d2e66703b93f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/3.15/fb-reorder
+    old: a1fd56fc812e29931f68acd05893f095a5ce5473
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/3.15/fb-reorder-merged
+    old: 89f6b640b0467abd761e6f04b70d84a6639b276d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/3.15/fb-reorder-rebased
+    old: eb2a27e1ef4a8f0840a1c1fd5ca081716bb4a76e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/3.15/fbdev
+    old: b12c8a2b5cdbc7685032e1645fc4591974c0267d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/3.15/fbdev-fixes
+    old: c26ef3eb3c11274bad1b64498d0a134f85755250
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/3.15/omapdrm-fixes
+    old: f2d022aa421ca903a30f63b04528064b7eceaf5e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/omap-for-v3.16/dt-v2
+    old: d712ff63b18309c939396f593510fbcccbafb9e4
+    new: 0000000000000000000000000000000000000000
