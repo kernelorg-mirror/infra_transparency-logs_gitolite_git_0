@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 10 Jun 2014 15:22:57 -0000
-Message-Id: <160432775281.22617.1387542415707619024@gitolite.kernel.org>
+Date: Tue, 10 Jun 2014 15:23:05 -0000
+Message-Id: <160432775292.22617.4977070828053980566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/seccomp-tsync-sighand
-    old: ea5fe0662de9636cac15f5803500ae833bb09937
-    new: 331c1369ecf3d5119d7b2b3ee192e8703efd399a
+  - ref: refs/heads/sysctl-chunking
+    old: e1bb913a15f65686591cc0a573e5e2af2b519063
+    new: 76d316996a7ee27ffe1e2c1d017a85fb83f080cf
