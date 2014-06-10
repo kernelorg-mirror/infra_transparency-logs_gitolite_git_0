@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/crda
-Date: Tue, 10 Jun 2014 21:51:48 -0000
-Message-Id: <160432775665.22617.17486822125021247792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 10 Jun 2014 22:13:44 -0000
+Message-Id: <160432775673.22617.842911793803094333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/crda
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 2cabb2588da56735369131b709f191453c080be0
-    new: 0091c6eb383121fc66be74fe85519b0edb87bddc
+  - ref: refs/heads/pu
+    old: 7228f7143cee1c158362c80758d5e8cf104a7097
+    new: 16067c9ba45c199e445b6ea59e5a5c8f7c09d402
