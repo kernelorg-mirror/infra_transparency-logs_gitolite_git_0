@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 10 Jun 2014 10:51:05 -0000
-Message-Id: <160432774869.22617.9730198635299133141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 10 Jun 2014 11:03:31 -0000
+Message-Id: <160432774880.22617.8694078817262706599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 180b3a7e4735666046845634ed90ae24d0a14114
-    new: 20e1c3dc03399d6988ef35dedc1364cfc12e9263
+  - ref: refs/heads/pci
+    old: c0c294d303c196cce3be1fff6bea61f877c24374
+    new: 1329fd56cde71066224201e7b10421b935e2db3d
