@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Wed, 11 Jun 2014 13:32:11 -0000
-Message-Id: <160432776429.22617.7389002470764750689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 11 Jun 2014 13:34:00 -0000
+Message-Id: <160432776438.22617.17508732420045290828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/tags_for_linus
+  - ref: refs/tags/soc2-for-3.16
     old: 0000000000000000000000000000000000000000
-    new: 2e7c4a6ac30dbee7b2e3fb53233d1cce3bdc434e
+    new: a2956d8995492769f4bcb1b749bbc1ff9e94d15c
