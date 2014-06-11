@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 11 Jun 2014 03:42:51 -0000
-Message-Id: <160432775873.22617.8136356082666128787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Wed, 11 Jun 2014 03:55:57 -0000
+Message-Id: <160432775884.22617.2898157107274124610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/x86/seccomp-fastpath
-    old: 99ce87df99ef6eaeb06b9a88630b23aed13823a2
-    new: c37d497e8e95b5e9817f3dffa74268608bb59bde
+  - ref: refs/heads/master
+    old: 55f7ba830d40d438f0b0663a505e0c227fc68b6b
+    new: 604b607d8ac91eb8afc0b6e3d917d5c073096103
