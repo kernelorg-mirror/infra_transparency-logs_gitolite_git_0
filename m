@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Wed, 11 Jun 2014 13:39:55 -0000
-Message-Id: <160432776482.22617.1522164357078568835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Wed, 11 Jun 2014 14:55:40 -0000
+Message-Id: <160432776491.22617.5544072636218612731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/tags/for_linus
-    old: 0000000000000000000000000000000000000000
-    new: 2e7c4a6ac30dbee7b2e3fb53233d1cce3bdc434e
+  - ref: refs/heads/tmp/cb2-fixes
+    old: e68130b4a2193dca0f2eee9485666706522e654e
+    new: 0000000000000000000000000000000000000000
