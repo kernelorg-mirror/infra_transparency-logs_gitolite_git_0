@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 11 Jun 2014 00:54:22 -0000
-Message-Id: <160432775819.22617.17585312611248929015@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Wed, 11 Jun 2014 01:37:29 -0000
+Message-Id: <160432775826.22617.4181318741075485971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/x86/seccomp-fastpath
-    old: 859fc2be53f9b61295940d2afa25e85dd6d466cb
-    new: 8ec5c90ae2ddc2b0738f393882234c9f074be90f
+  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot.wip
+    old: d1dc6cf3a564eca7b81ae1a7da27bb4af60384fd
+    new: 0091064f6b5b1900c35d9df5f1b4486c65fa3856
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot13.wip3
+    old: 0000000000000000000000000000000000000000
+    new: 0091064f6b5b1900c35d9df5f1b4486c65fa3856
