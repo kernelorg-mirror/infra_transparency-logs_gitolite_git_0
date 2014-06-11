@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Wed, 11 Jun 2014 14:55:40 -0000
-Message-Id: <160432776491.22617.5544072636218612731@gitolite.kernel.org>
+Date: Wed, 11 Jun 2014 14:55:44 -0000
+Message-Id: <160432776498.22617.16029817809364422131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
   - ref: refs/heads/tmp/cb2-fixes
-    old: e68130b4a2193dca0f2eee9485666706522e654e
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: e1221254f94ba7f362f8f23cad70d9d09d9ae544
