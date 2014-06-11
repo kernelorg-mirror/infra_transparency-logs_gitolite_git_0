@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Wed, 11 Jun 2014 16:02:17 -0000
-Message-Id: <160432776621.22617.17461635672484323278@gitolite.kernel.org>
+Date: Wed, 11 Jun 2014 16:04:23 -0000
+Message-Id: <160432776628.22617.7554095227146814817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,24 @@ service: git-receive-pack
 user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/samsung-fixes-1
-    old: 702b691e4a711e699cf3cccba879c1d945665c0d
+  - ref: refs/heads/v3.16-next/cleanup-samsung
+    old: be1f7c8d7e2bc8b8c76846aa6f276e8d2ef8975a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/samsung-fixes-2
-    old: 68d0e40298f064a5cff40670caded0480274d4b2
+  - ref: refs/heads/v3.16-next/clk-s3c24xx
+    old: 3c27f314c676ee31eafd423ce2c640ed129cd5e0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.16-next/dt-samsung
-    old: b5839bd87f197e133a0025c36df286eab6e1d858
+  - ref: refs/heads/v3.16-next/clk-s3c24xx-2
+    old: 2916f9a2c6d9200b4c840a613cd1fa1dad04240f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.16-next/dt-samsung-2
-    old: 3c8977f17796f0b8816a1a283b0b80b71c83d416
+  - ref: refs/heads/v3.16-next/clk-s3c24xx-3
+    old: 34c453ce16633539a94a2e876faeb731ac1be899
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.16-next/dt-samsung-3
-    old: 345e9bf08276395bd6620dfab56d1b679136d2ce
+  - ref: refs/heads/v3.16-next/cpuidle-exynos
+    old: cd245f59aae5d6ef265f46aa6cea78354d61b629
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.16-next/mcpm-exynos
-    old: ccf5511797cd4b48d20a85fa1778f5608eac9fd7
+  - ref: refs/heads/v3.16-next/drivers-samsung
+    old: 93bfb769752babdc4d3665a1fb166bb4e3ff927b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.16-next/mcpm-exynos-2
-    old: 7c5688e7fd722690e636c64630ad56babb589e96
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.16-next/platform-exynos
-    old: 9dfa92ec4033c348aae6bafc1881e07229fabaa6
+  - ref: refs/heads/v3.16-next/drivers-samsung-2
+    old: 4c8d819343461d3c3b8d99874cb2ae0ec59ad34a
     new: 0000000000000000000000000000000000000000
