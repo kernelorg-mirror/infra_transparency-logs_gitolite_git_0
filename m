@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Wed, 11 Jun 2014 16:14:07 -0000
-Message-Id: <160432776651.22617.3396434113163167387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 11 Jun 2014 16:16:17 -0000
+Message-Id: <160432776662.22617.9337753642703431043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/v3.16-next-fixes
-    old: ec80e0770f9bf84204b00b8fa6ef1299fa1d8cd6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.16-samsung-fixes-1
+  - ref: refs/heads/x86/vdso_install
     old: 0000000000000000000000000000000000000000
-    new: cfc00759884af37d3982cb9a2e8aa61f256ce3c5
+    new: fe51e9f5c338d33b1a8b20813441538df5e17add
