@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 12 Jun 2014 19:49:40 -0000
-Message-Id: <160432778133.22617.5461408083145240423@gitolite.kernel.org>
+Date: Thu, 12 Jun 2014 19:49:47 -0000
+Message-Id: <160432778140.22617.3826642003886192065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/nak_tcp-simult
-    old: 503e1afa2bf3a341cacf891350ac17306f9714b3
-    new: 3028416218d937609108635476e9362137202d0f
+  - ref: refs/heads/ptdump
+    old: 9e7f0433464549c05b6eebf92e781e5c5fc01a65
+    new: 16bf79835d695f67635a5558d58a0b8f016ed4b4
