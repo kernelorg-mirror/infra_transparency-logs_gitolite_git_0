@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 12 Jun 2014 21:04:15 -0000
-Message-Id: <160432778402.22617.3596623854131329747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 12 Jun 2014 21:18:30 -0000
+Message-Id: <160432778409.22617.18154123365770753660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/yama-extras
-    old: 96304904b35f3a514ad82acf455551f473278f02
-    new: 0f1b4a976455682570e834ff8e694e5940cbb1cd
+  - ref: refs/heads/next
+    old: 87514cea7590f8dcee4cc85aa52cd72eae417d1b
+    new: 56a9afcc4dc5ff536eabb090b72ade8e8605f89d
