@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Thu, 12 Jun 2014 22:16:03 -0000
-Message-Id: <160432778464.22617.266638300571487680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 12 Jun 2014 22:24:06 -0000
+Message-Id: <160432778475.22617.2242400594923512134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/serge-next-2
-    old: 0000000000000000000000000000000000000000
-    new: 0430e49b6e7c6b5e076be8fefdee089958c9adad
+  - ref: refs/heads/master
+    old: a6572f4c57199d89bf1a627dfdea2c9ec7ef0893
+    new: 6287cc6b07368465d633b1d1b3a98aaab58b4784
