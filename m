@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 12 Jun 2014 11:26:04 -0000
-Message-Id: <160432777635.22617.15015373509859759691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 12 Jun 2014 11:30:41 -0000
+Message-Id: <160432777643.22617.14975414962660426191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/sched-core-for-linus
-    old: 096aa33863a5e48de52d2ff30e0801b7487944f4
-    new: f602d0632755be4f7eddfdd6c0af13216790177b
+  - ref: refs/heads/master
+    old: 85a71aa4e1209f123701bae1455debbcf4aadcce
+    new: 1f27eabeca71d7ad1253caa098c671a1a76d3fa2
