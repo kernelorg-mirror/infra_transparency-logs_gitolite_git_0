@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
-Date: Thu, 12 Jun 2014 09:18:31 -0000
-Message-Id: <160432777483.22617.9949946946459324869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 12 Jun 2014 09:28:47 -0000
+Message-Id: <160432777490.22617.14268389419309256648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: realmz6
-repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/blackfin-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: e2818c72d8fa7c11c6bfb20a7d42c505d7514e92
+  - ref: refs/heads/for-linus
+    old: ebc6cb92bfeddf25462842f64604bc9fd2aab5b0
+    new: c2338f2dc7c1e9f6202f370c64ffd7f44f3d4b51
