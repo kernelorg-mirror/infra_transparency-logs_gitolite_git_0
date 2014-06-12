@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 12 Jun 2014 01:06:34 -0000
-Message-Id: <160432777212.22617.11925671895454469302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Thu, 12 Jun 2014 01:11:39 -0000
+Message-Id: <160432777224.22617.4245581002783459625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/master
-    old: b20dcab9d4589ef9918a13c888c5493945adfc13
-    new: 3c81bdd9e7ec5c7e28bedf7c7bd3b8911ffee94a
+  - ref: refs/tags/virtio-next-for-linus
+    old: be9ddfbb4e053279699cfdf9f2953c992d71c62f
+    new: 27e3db3af7c9e9ce32dcd6cb03bbc6d56de63708
