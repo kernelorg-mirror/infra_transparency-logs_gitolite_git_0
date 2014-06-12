@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 12 Jun 2014 11:06:05 -0000
-Message-Id: <160432777594.22617.12286812812544333067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 12 Jun 2014 11:10:06 -0000
+Message-Id: <160432777605.22617.1072416788814364818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: c4f4fdc964cc5ddfaa9b56984d7f6178dbe8503c
-    new: 85a71aa4e1209f123701bae1455debbcf4aadcce
+  - ref: refs/heads/locking-core-for-linus
+    old: 3cf2f34e1a3d4d5ff209d087925cf950e52f4805
+    new: bd01ec1a13f9a327950c8e3080096446c7804753
