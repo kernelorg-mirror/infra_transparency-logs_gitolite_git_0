@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 13 Jun 2014 15:28:54 -0000
-Message-Id: <160432779307.22617.13075942688753049889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 13 Jun 2014 15:39:01 -0000
+Message-Id: <160432779316.22617.3204977829793917572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/efi/reboot
-    old: b2618611fcb083fb86778ca9eeadf9259538b0f6
-    new: 3346f13dc6b506a6c1154cc43fff670939e0f4a3
+  - ref: refs/heads/fixes
+    old: 1b0fe6be858d47e7e80fe0adc47c7366f5924244
+    new: e869f7f690c5a33678d1cac5c8cf4c513c9732c6
