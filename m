@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Fri, 13 Jun 2014 11:42:10 -0000
-Message-Id: <160432779089.22617.16718382585472750531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 13 Jun 2014 12:09:28 -0000
+Message-Id: <160432779098.22617.5424945827923957290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/ep_reset_halt_test
-    old: 40fecc6f6a7891eb47d620ff2420a7faf8b8616b
-    new: 0c4853fe1a80e9f087428e11676f4a040005613f
+  - ref: refs/tags/sound-fix-3.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 83630a769b31f26ec32e3ad5d742f9f79a2e7e9f
