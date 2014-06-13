@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Fri, 13 Jun 2014 06:30:17 -0000
-Message-Id: <160432778930.22617.1589237642968233427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 13 Jun 2014 06:50:52 -0000
+Message-Id: <160432778938.22617.14537653144286627729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/ftrace/nograph-v3
-    old: 207751c3c41b1e85f70f005863324a407e33886a
-    new: 5b497440fe55f58ba7492add9b43736a15507dda
+  - ref: refs/tags/next-20140313
+    old: 99f9172be986bf968e1afba73660e83e56e1667a
+    new: 0000000000000000000000000000000000000000
