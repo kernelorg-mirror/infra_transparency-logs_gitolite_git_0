@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 13 Jun 2014 17:01:00 -0000
-Message-Id: <160432779345.22617.2440474859272417623@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 13 Jun 2014 17:32:23 -0000
+Message-Id: <160432779356.22617.11264385663672923610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/integration
-    old: e880c0fee4dfa12d9cfd3d18a300849bfe3fa20f
-    new: 47a306a74842248dcd537b85f9a36c7b156c59a9
+  - ref: refs/heads/vdso/cleanups
+    old: d10618176c4bd39b457a5e85c497295c90cab1bc
+    new: 0000000000000000000000000000000000000000
