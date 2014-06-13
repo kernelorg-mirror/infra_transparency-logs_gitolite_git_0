@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 13 Jun 2014 04:34:02 -0000
-Message-Id: <160432778859.22617.4459220707442589005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 13 Jun 2014 05:43:17 -0000
+Message-Id: <160432778870.22617.2315746562937358257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 8841c8b3c4c4d9a9f2a6d30b463ad8d2c6e2f0ea
-    new: c1fdb2d3389c5a1e7c559a37a4967c1d2580e75c
+  - ref: refs/heads/hwmon-next
+    old: 9d311eddf3565ed0e05b3cb5a22db41fa74d9d86
+    new: 78cebd0889c7b8b92f43e7667efc16636b858c34
