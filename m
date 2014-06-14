@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Sat, 14 Jun 2014 18:10:47 -0000
-Message-Id: <160432779754.22617.12990369226003250347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sat, 14 Jun 2014 18:11:24 -0000
+Message-Id: <160432779762.22617.8154499262327646619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/userfault
-    old: ad63e848a630ea45107acaf3d81f3dd0208f2486
-    new: 718d02ebe3f770b71948467763eb2975bcbc85fc
+  - ref: refs/heads/x86/vdso_entry
+    old: 0000000000000000000000000000000000000000
+    new: 965725522edc00c60b7e72c66970eb2844d0911b
