@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 14 Jun 2014 21:04:50 -0000
-Message-Id: <160432779823.22617.8570383353005010885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 14 Jun 2014 21:06:13 -0000
+Message-Id: <160432779833.22617.11337085743834394821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/info_mask_split
-    old: 1cde8419da59aff6932e2ddee48cfebcd65c3a02
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 0614ab6b070b3af44bb7aabf4c2fedc3d1fe1e0c
+    new: e0d3ff8aeb1c849c087caa2b98e9d57360e231fa
