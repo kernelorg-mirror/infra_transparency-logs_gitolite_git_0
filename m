@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sun, 15 Jun 2014 06:47:59 -0000
-Message-Id: <160432779974.22617.6511743771914966241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 15 Jun 2014 07:29:54 -0000
+Message-Id: <160432779985.22617.6642272949634876948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/x86/vdso_findsym
-    old: d551777baf21028ff9468e9e5a1c577948013090
-    new: b10d3cc89d7b42b9294c43e1e16dbc18dde23533
+  - ref: refs/heads/for-linus
+    old: a292241cccb7e20e8b997a9a44177e7c98141859
+    new: 31972f6e517d82a4f60de4994908724b7b47e337
