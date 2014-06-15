@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Sun, 15 Jun 2014 05:05:36 -0000
-Message-Id: <160432779964.22617.13651279626317461239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sun, 15 Jun 2014 06:47:59 -0000
+Message-Id: <160432779974.22617.6511743771914966241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/dev
-    old: 3d954a56279e0a8e168b609a0c44042c9a6684b0
-    new: 53f52341d87bcc10c04c8db148b4f3c7d57c2354
+  - ref: refs/heads/x86/vdso_findsym
+    old: d551777baf21028ff9468e9e5a1c577948013090
+    new: b10d3cc89d7b42b9294c43e1e16dbc18dde23533
