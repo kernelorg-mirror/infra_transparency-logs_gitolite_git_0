@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Mon, 16 Jun 2014 17:43:12 -0000
-Message-Id: <160432780957.22617.10407762602989390853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 16 Jun 2014 17:50:03 -0000
+Message-Id: <160432780965.22617.1597733185400353144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-next
-    old: ae3caacb703dd13fb3e2719cd7ae776607253b27
-    new: 7171511eaec5bf23fb06078f59784a3a0626b38f
+  - ref: refs/heads/for-linus
+    old: 95ed068165d8edf6a81f9a73df0bb05c38602c3c
+    new: d891fa70876b37941a5c5bed813e73beb53ebcf7
