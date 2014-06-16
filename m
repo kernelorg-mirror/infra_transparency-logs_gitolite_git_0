@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Mon, 16 Jun 2014 20:13:50 -0000
-Message-Id: <160432781190.22617.8409048885203131094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 16 Jun 2014 20:15:19 -0000
+Message-Id: <160432781201.22617.6843156569956564618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/tegra-for-3.17-dt-cros-ec-kbd
-    old: 0000000000000000000000000000000000000000
-    new: cd679aa06e953a17c3aea0a580305249f0f7dc33
+  - ref: refs/heads/testing
+    old: 3b60f3cdd600858142daaf8071501cbe72a9e2b9
+    new: 88f6da779a37a3579e580296776ba86d6c6bd980
