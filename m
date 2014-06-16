@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Mon, 16 Jun 2014 17:17:36 -0000
-Message-Id: <160432780916.22617.15766211175187113902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Mon, 16 Jun 2014 17:17:37 -0000
+Message-Id: <160432780924.22617.15411658686505314898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/master
-    old: 60b5f90d0fac7585f1a43ccdad06787b97eda0ab
-    new: 7171511eaec5bf23fb06078f59784a3a0626b38f
+  - ref: refs/heads/userfault
+    old: dd36b9bfdf7337d28fffe70be8362a193f15288f
+    new: 308853f879da7273f8873f3393a94487ab30c593
