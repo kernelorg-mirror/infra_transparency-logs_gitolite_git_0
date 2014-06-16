@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 16 Jun 2014 15:06:24 -0000
-Message-Id: <160432780734.22617.978726108218854919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 16 Jun 2014 15:09:18 -0000
+Message-Id: <160432780745.22617.14644289096947996002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-next
-    old: d63944c8b9b22644444d7cda122d2bfb07f3c4fa
-    new: 55b9fc3c1f6cf571466fd3398dcc8afd67c3765f
+  - ref: refs/heads/pci
+    old: 7edeb0187c9eb95106b63a578984d0a8de7a5dd0
+    new: 1eab789f820c7ff0ab83c9bd47711b5c00daa4c4
+  - ref: refs/heads/numa
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vhost
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
