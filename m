@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Mon, 16 Jun 2014 12:02:20 -0000
-Message-Id: <160432780570.22617.6882238333560582590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 16 Jun 2014 12:08:00 -0000
+Message-Id: <160432780579.22617.18053702224373783079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 98ca74f4d5b44e58d926a38ae160f1ff9573687e
-    new: 945b2b2d259d1a4364a2799e80e8ff32f8c6ee6f
+  - ref: refs/tags/for_autotest
+    old: cb3a4588711b246cce8cde5bcfca3bc3dc7e7990
+    new: 1b448a76f7353cf69fddced624573b57a7a85c04
+  - ref: refs/tags/for_autotest_next
+    old: cb3a4588711b246cce8cde5bcfca3bc3dc7e7990
+    new: 1b448a76f7353cf69fddced624573b57a7a85c04
+  - ref: refs/tags/for_upstream
+    old: cb3a4588711b246cce8cde5bcfca3bc3dc7e7990
+    new: 1b448a76f7353cf69fddced624573b57a7a85c04
+  - ref: refs/heads/numa
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vhost
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
