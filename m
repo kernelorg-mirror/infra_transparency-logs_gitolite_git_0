@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 16 Jun 2014 13:03:08 -0000
-Message-Id: <160432780618.22617.14382066061597611768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 16 Jun 2014 13:09:27 -0000
+Message-Id: <160432780626.22617.6449223689531273608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/omap-for-v3.16/fixes
-    old: 0000000000000000000000000000000000000000
-    new: b7196ab07890bb1bc8f364dc341ee1251919111b
+  - ref: refs/heads/master
+    old: 5f7c9ffd76887b0473d66443ac6b3a2454ba2887
+    new: a36ee4a4eecb4fc5f3667ce1c3304092f414909b
