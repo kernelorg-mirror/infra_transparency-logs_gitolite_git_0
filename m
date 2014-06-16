@@ -1,16 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Mon, 16 Jun 2014 15:14:21 -0000
-Message-Id: <160432780753.22617.16625294397648910922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Mon, 16 Jun 2014 15:24:39 -0000
+Message-Id: <160432780764.22617.50643656195205929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/timers/nohz-irq-work-v7
-    old: 722eea0d4748e68b431e3476731aa1a4eb1633ec
-    new: 3882ec643997757824cd5f25180cd8a787b9dbe1
+  - ref: refs/tags/v3.15
+    old: 0000000000000000000000000000000000000000
+    new: 8a4cee2f8086eee3cb0971e6ff46579e87d843eb
+  - ref: refs/tags/v3.15-rc2
+    old: 0000000000000000000000000000000000000000
+    new: eaede3609686fa034e9eb1c7928de40437817147
+  - ref: refs/tags/v3.15-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 42cb88a8267096a0a1a05209dabf41a320555e4f
+  - ref: refs/tags/v3.15-rc4
+    old: 0000000000000000000000000000000000000000
+    new: d75c1fc4bcb7a77ad05a6ade92604781b52cc8c4
+  - ref: refs/tags/v3.15-rc5
+    old: 0000000000000000000000000000000000000000
+    new: f79f332993983a0eacd3712d2558b695fafac835
+  - ref: refs/tags/v3.15-rc6
+    old: 0000000000000000000000000000000000000000
+    new: e13ef130784db89eb073c51d2c64173031f72521
+  - ref: refs/tags/v3.15-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 6b80f7f7e624b97f196fb7e69a70f5dbc60f8fb8
+  - ref: refs/tags/v3.15-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 822729b4fa5db475925a364b454c0e701a2f74f1
+  - ref: refs/tags/v3.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b79831e695f2e100b056794ed586eca25ee13ddb
