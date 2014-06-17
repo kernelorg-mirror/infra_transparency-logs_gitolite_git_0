@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Tue, 17 Jun 2014 04:05:51 -0000
-Message-Id: <160432781726.22617.15973340724869024086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 17 Jun 2014 05:46:04 -0000
+Message-Id: <160432781736.22617.7774946726625004538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/syslinux-6.03-pre17
-    old: 0000000000000000000000000000000000000000
-    new: 1e9b4a6c4b6ee1e827bf288e97d73d9fb7e34a36
+  - ref: refs/heads/master
+    old: 7171511eaec5bf23fb06078f59784a3a0626b38f
+    new: 2f18423d7ebf8044a9edaca840be5ae199fb32f6
