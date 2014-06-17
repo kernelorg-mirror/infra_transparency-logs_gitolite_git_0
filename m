@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 17 Jun 2014 23:08:32 -0000
-Message-Id: <160432783736.22617.11664766491339513367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Tue, 17 Jun 2014 23:09:14 -0000
+Message-Id: <160432783744.22617.9934952552584898487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 7171511eaec5bf23fb06078f59784a3a0626b38f
-    new: b29f680c4fe305902d02c1d5aa4968fe13a45fe6
+  - ref: refs/heads/for-next
+    old: 1d80415db64b54141ef02ae58bd2f273d0ac3c38
+    new: c0c3c3590d0d178cd461f0c29aca0e83294c4bc4
+  - ref: refs/heads/v3.16-samsung-fixes-1
+    old: 1d80415db64b54141ef02ae58bd2f273d0ac3c38
+    new: c0c3c3590d0d178cd461f0c29aca0e83294c4bc4
