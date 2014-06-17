@@ -1,16 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 17 Jun 2014 15:23:21 -0000
-Message-Id: <160432782507.22617.15378364737990260746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 17 Jun 2014 15:31:06 -0000
+Message-Id: <160432782520.22617.4043417769817656294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: caeb93fc14699c65e88660e8d11b6b00b4516c4b
-    new: 9a252cdd35e0b209f6ee83e29382c2dd40e1cf46
+  - ref: refs/heads/pci
+    old: c6278b53c39f76270e9c3aca480c80988b5faa51
+    new: 06d746ea91af349148b67a99ae9b765ea24cab1e
+  - ref: refs/tags/for_autotest
+    old: fcb06a2d15a827fd16efe53743e715813f808908
+    new: 3387d5dea7845d645d6a17a9796ac2648a5a180b
+  - ref: refs/tags/for_autotest_next
+    old: fcb06a2d15a827fd16efe53743e715813f808908
+    new: 3387d5dea7845d645d6a17a9796ac2648a5a180b
+  - ref: refs/tags/for_upstream
+    old: fcb06a2d15a827fd16efe53743e715813f808908
+    new: 3387d5dea7845d645d6a17a9796ac2648a5a180b
+  - ref: refs/heads/numa
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vhost
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
