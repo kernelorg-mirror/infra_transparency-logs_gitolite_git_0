@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 17 Jun 2014 10:13:02 -0000
-Message-Id: <160432781895.22617.6526772414095297654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
+Date: Tue, 17 Jun 2014 10:14:07 -0000
+Message-Id: <160432781906.22617.17464189271598935231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net
 changes:
-  - ref: refs/tags/linux-3.10.44
-    old: 0000000000000000000000000000000000000000
-    new: 267e427fb36271407037adaa6182f7a190485109
-  - ref: refs/tags/linux-3.14.8
-    old: 0000000000000000000000000000000000000000
-    new: 854e4a48b571722cb22284a6fb991ff3e34de5e5
-  - ref: refs/tags/linux-3.15.1
-    old: 0000000000000000000000000000000000000000
-    new: e79dd0ab763596c0f96b8b6d5ded9558a0ebd06c
-  - ref: refs/tags/linux-3.4.93
-    old: 0000000000000000000000000000000000000000
-    new: d2e2ef839c8380b360db0111ebf9556773936856
-  - ref: refs/tags/linux-3.4.94
-    old: 0000000000000000000000000000000000000000
-    new: 682d168fed7884cd3704512750a244972aa044d9
+  - ref: refs/heads/master
+    old: f9da455b93f6ba076935b4ef4589f61e529ae046
+    new: 2f18423d7ebf8044a9edaca840be5ae199fb32f6
