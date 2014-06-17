@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Tue, 17 Jun 2014 07:55:49 -0000
-Message-Id: <160432781760.22617.12937919576146120703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 17 Jun 2014 08:11:11 -0000
+Message-Id: <160432781772.22617.8999320023599952999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/might-rebase/smep-oops-printk
-    old: b2b64ac5d27538904a6303d946543726f6ca47a6
-    new: b0347a2ddcc4e555a4e21da98cc22f7dabdc8a00
-  - ref: refs/heads/might-rebase/speculative-stores
-    old: d7bdec7ab83b7b6d3359a89a87e856d325d449e3
-    new: f098547a8f1afac0252ed94a19d1dc3102d52a19
+  - ref: refs/heads/perf/core_tmp
+    old: ce807d43cd849e5d86080d08aad032f6a30172a2
+    new: 9fbf2a8616ddbc34fafc838ff57b54f12b85b35d
