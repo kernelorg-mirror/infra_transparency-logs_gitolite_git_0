@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Tue, 17 Jun 2014 23:09:14 -0000
-Message-Id: <160432783744.22617.9934952552584898487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 17 Jun 2014 23:12:44 -0000
+Message-Id: <160432783754.22617.3903246216515030272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 1d80415db64b54141ef02ae58bd2f273d0ac3c38
-    new: c0c3c3590d0d178cd461f0c29aca0e83294c4bc4
-  - ref: refs/heads/v3.16-samsung-fixes-1
-    old: 1d80415db64b54141ef02ae58bd2f273d0ac3c38
-    new: c0c3c3590d0d178cd461f0c29aca0e83294c4bc4
+  - ref: refs/heads/master
+    old: 3feca13e9a44a714f06415a18cf8e6f50b0c74db
+    new: 5bc102877c8fdae0b203dab72f0978027b8e80d4
