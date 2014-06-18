@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 18 Jun 2014 22:26:24 -0000
-Message-Id: <160432785558.22617.3297178196858245040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 18 Jun 2014 22:27:48 -0000
+Message-Id: <160432785569.22617.13980524735510071343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: hpa
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/staging-next
-    old: c79386368edab72ae54c639150a1390e4e7c7a3e
-    new: 6eaf07883cb0513f1ecdafbbc73feacb62895a3e
+  - ref: refs/heads/x86/cpufeature
+    old: 6229ad278ca74acdbc8bd3a3d469322a3de91039
+    new: 9b13a93df267af681a66a6a738bf1af10102da7d
