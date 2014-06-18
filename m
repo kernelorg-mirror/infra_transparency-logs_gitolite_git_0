@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 18 Jun 2014 15:02:13 -0000
-Message-Id: <160432784495.22617.13469649002659654174@gitolite.kernel.org>
+Date: Wed, 18 Jun 2014 15:11:04 -0000
+Message-Id: <160432784504.22617.18191028176478992298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: shawnguo
 repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/imx/dt
-    old: 34d9ae992d191bb97353f73994f4b5201aad847b
-    new: 4ba16cdfa61d11c0409c3021efcb63cb04ecc573
-  - ref: refs/heads/imx/soc
-    old: d4347ee8931c96f1deda0dd29d86ea7f831abcca
-    new: e3eca4aa38d4d24c1d5c1ba4ce2d38b471acf171
+  - ref: refs/heads/for-next
+    old: ba0ec8db354342362fa97d009bce4c83a21d2fed
+    new: 1bee3d4b1624d8169dc32e7c6f4dee185b23d5c0
