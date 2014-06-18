@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Wed, 18 Jun 2014 20:54:44 -0000
-Message-Id: <160432785011.22617.12892703589531295303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 18 Jun 2014 20:55:48 -0000
+Message-Id: <160432785021.22617.16764706486751549797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/v3.16-rc1-1
-    old: 0000000000000000000000000000000000000000
-    new: 32c61c6176b6b6468a83cb5dce15cffcd2b8366e
+  - ref: refs/heads/staging-next
+    old: 54ddd2266a429e801382a32733177ec33384c8a0
+    new: 8ab7bdba0ddb0f6a9ca93562f2d6065b1350802e
