@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 18 Jun 2014 16:25:49 -0000
-Message-Id: <160432784629.22617.7830219895199906784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 18 Jun 2014 16:31:32 -0000
+Message-Id: <160432784636.22617.15939414620277974512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/intel/broadwell-adsp-audio
-    old: bd7f5830915a338fd7a3bcfc05d23d71dc0fd73a
-    new: b534331c522e5dcfd26f88919c7737a3c87fff37
+  - ref: refs/heads/perf-urgent-for-linus
+    old: 22c91aa23547a4363fd2a9ffddde95c899ac8aa0
+    new: cf230918cda19532e4a5cc4f0d5c82fa7e5e94f6
