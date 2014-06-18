@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
-Date: Wed, 18 Jun 2014 17:34:59 -0000
-Message-Id: <160432784694.22617.1882908069862059120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 18 Jun 2014 17:37:45 -0000
+Message-Id: <160432784705.22617.16196393371689745428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 09d7031d5642ff1d81c0dede9b86822d67b6b52a
-    new: 877b6eea207b0d89a236abc152a301cdb5f0d358
+  - ref: refs/heads/staging-linus
+    old: c44b33b72133aeb6c3972847444cc45f18642259
+    new: e28642c04a19b934e6832a218ccc9e54977f0213
