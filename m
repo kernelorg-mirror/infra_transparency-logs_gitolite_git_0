@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 19 Jun 2014 15:03:28 -0000
-Message-Id: <160432787057.22617.1297295349659021184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 19 Jun 2014 15:06:52 -0000
+Message-Id: <160432787068.22617.3632506019337556733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/v3.12-rt-rebase
-    old: 1054689dd300fabbdc9f73d67e66ab9d6a3b3593
-    new: 73b49d178226252227e77dae60c916c5b4c74915
-  - ref: refs/tags/v3.12.22-rt34-rebase
-    old: 0000000000000000000000000000000000000000
-    new: acccf5d9b06d1382add96c880d42084f729ba23e
+  - ref: refs/heads/fixes
+    old: dca981e2d1ed5055dd77bb337d1177078c7472b1
+    new: 14574b546d87a282cc9ea0f43935cee6bfc97bf8
