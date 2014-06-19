@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 19 Jun 2014 09:15:52 -0000
-Message-Id: <160432786331.22617.3344067355607394919@gitolite.kernel.org>
+Date: Thu, 19 Jun 2014 09:16:49 -0000
+Message-Id: <160432786341.22617.14941011918112158959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
