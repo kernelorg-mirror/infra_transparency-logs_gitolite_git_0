@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 19 Jun 2014 21:05:36 -0000
-Message-Id: <160432787450.22617.15622144310969273068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 19 Jun 2014 21:07:55 -0000
+Message-Id: <160432787460.22617.13449599456786788396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 3364f0c12795713e89ae1209081c60d64bfb4ca1
-    new: 7d2a01b87f1682fde87461864e6682031bfaa0a9
+  - ref: refs/tags/perf-core-for-mingo
+    old: dbaf376b78d6444c40e3bfb1f942b40515d1543e
+    new: 89b80b571b1394ffbc5720f3c31c90219b7c1c23
