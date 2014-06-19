@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 19 Jun 2014 09:23:51 -0000
-Message-Id: <160432786697.22617.2907634665378433711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 19 Jun 2014 09:23:49 -0000
+Message-Id: <160432786706.22617.3580579102750372253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/renesas-drivers-v3.16-rc1-2014-06-19
-    old: f9886385d1825bc2bf5d911b4ab3455b982bd4ed
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 62db8f2ff62883a97ada1a80baa0fc3356e60740
+    new: 34b3b37155d8e9076f343996670d11d143eaf3a4
