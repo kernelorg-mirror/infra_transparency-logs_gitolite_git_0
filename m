@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 20 Jun 2014 20:39:21 -0000
-Message-Id: <160432789054.22617.4928211181185697673@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 20 Jun 2014 21:00:36 -0000
+Message-Id: <160432789062.22617.4721811423825607966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/debian-3.14.7
-    old: fce5b5fc495819be9eef7d4d41a9659b2968c7ea
-    new: 6f9c865529ebcbebf482495ded0520207001a373
+  - ref: refs/heads/for-next
+    old: a27595b04b918f87718d69b7507a5214aed3849a
+    new: 50cb596dbdf56aaab459dd21769a99150928d2aa
