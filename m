@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 20 Jun 2014 21:00:36 -0000
-Message-Id: <160432789062.22617.4721811423825607966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Fri, 20 Jun 2014 21:13:16 -0000
+Message-Id: <160432789069.22617.8852100433334463925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/for-next
-    old: a27595b04b918f87718d69b7507a5214aed3849a
-    new: 50cb596dbdf56aaab459dd21769a99150928d2aa
+  - ref: refs/heads/for-x86-initramfs-initrd
+    old: 0000000000000000000000000000000000000000
+    new: 7272c4c5ae9218abbc200c73ec948443e1007d31
