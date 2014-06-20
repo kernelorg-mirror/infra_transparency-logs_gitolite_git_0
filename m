@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 20 Jun 2014 22:34:01 -0000
-Message-Id: <160432789142.22617.11097682104369064884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/olof/misc
+Date: Fri, 20 Jun 2014 23:23:36 -0000
+Message-Id: <160432789151.22617.3325666129162654855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: olof
+repo: pub/scm/linux/kernel/git/olof/misc
 changes:
-  - ref: refs/heads/pu
-    old: e816ddff40848e325d4f5bbac8a154eb4b16bc10
-    new: a3a4bd94946d7c89afc4c6845118d6d2f7739d5b
+  - ref: refs/heads/to-build
+    old: f59cdf519b7cc091224b65a1064dadcb853875b3
+    new: 1b0fe6be858d47e7e80fe0adc47c7366f5924244
