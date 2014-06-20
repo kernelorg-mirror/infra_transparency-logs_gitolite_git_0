@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Fri, 20 Jun 2014 18:23:05 -0000
-Message-Id: <160432788867.22617.12243569086513254848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 20 Jun 2014 18:27:24 -0000
+Message-Id: <160432788874.22617.6131621256546910135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/kvmtool/vfio
-    old: c1a5c5819c8f282868f3f28a48dbd6e14a6dcfba
-    new: 3860e9f00c64bb520c420b2d1360bc3757934a7d
+  - ref: refs/heads/master
+    old: 7d9a1daf316877b0bf17753d5440d5a60cfe4f00
+    new: 72db1adb9d721c1ad1a2b0e77bde9629d74f48bf
