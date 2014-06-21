@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Sat, 21 Jun 2014 10:46:30 -0000
-Message-Id: <160432789566.22617.687448193464623705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 21 Jun 2014 10:48:55 -0000
+Message-Id: <160432789577.22617.15851025635128278183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/v3.16-samsung-fixes-1
-    old: c0c3c3590d0d178cd461f0c29aca0e83294c4bc4
-    new: 7cbcb9d46f9194eb1f88c253a08c0292b2883acc
+  - ref: refs/heads/testing
+    old: 88f6da779a37a3579e580296776ba86d6c6bd980
+    new: 1b791fadf3a1749505b6cf04d4ef58d278ee42cd
