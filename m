@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 21 Jun 2014 10:48:55 -0000
-Message-Id: <160432789577.22617.15851025635128278183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Sat, 21 Jun 2014 11:00:44 -0000
+Message-Id: <160432789587.22617.16641647237802212335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/testing
-    old: 88f6da779a37a3579e580296776ba86d6c6bd980
-    new: 1b791fadf3a1749505b6cf04d4ef58d278ee42cd
+  - ref: refs/heads/topic/orion
+    old: 0000000000000000000000000000000000000000
+    new: c85012addd800d8fd135b9a871d5ce9b8e8c4081
