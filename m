@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 21 Jun 2014 10:35:21 -0000
-Message-Id: <160432789478.22617.5587659169111070952@gitolite.kernel.org>
+Date: Sat, 21 Jun 2014 10:37:45 -0000
+Message-Id: <160432789489.22617.8982507582531334214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/fix/arizona
-    old: 0000000000000000000000000000000000000000
-    new: b60f363b7f226daf40025ab13972dc82e6780be3
+  - ref: refs/heads/topic/atmel
+    old: 53e3030b4ba10ef50bbae2c7bd344fcb10539299
+    new: dfaf535665faa4b5aba4b59633f6b724a467c96e
