@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sat, 21 Jun 2014 11:50:54 -0000
-Message-Id: <160432789613.22617.562737010233880600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Sat, 21 Jun 2014 12:50:42 -0000
+Message-Id: <160432789621.22617.10354184844613616770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
   - ref: refs/heads/for-next
-    old: ea73c79e33c45e1fa0071e216f06fd5682314490
-    new: 4d4c9cc839a308be3289a361ccba4447ee140552
+    old: 7cbcb9d46f9194eb1f88c253a08c0292b2883acc
+    new: 053341b6993a3e838cfa35c9f594fb94ee3da9ce
+  - ref: refs/heads/v3.16-next/dt-samsung
+    old: 0000000000000000000000000000000000000000
+    new: 522c8ff5c3204f566f10388b96d0c6e6c51e69fe
