@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 23 Jun 2014 21:13:24 -0000
-Message-Id: <160432791827.22617.18026264259637459920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Mon, 23 Jun 2014 21:21:36 -0000
+Message-Id: <160432791836.22617.18303514379465023469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/CVE-2014-4508
+  - ref: refs/tags/tegra-for-3.17-pcie-regulators
     old: 0000000000000000000000000000000000000000
-    new: 00c0bb2621eb43822d61c27d5785511f6f8a9ec5
+    new: 54647433ced9ed5b013c7a69137247d89b30e5e8
