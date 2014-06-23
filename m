@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Mon, 23 Jun 2014 10:36:27 -0000
-Message-Id: <160432790981.22617.6238948694590431485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 23 Jun 2014 10:43:42 -0000
+Message-Id: <160432790991.22617.16248849599915638894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/usb-next
-    old: 7171511eaec5bf23fb06078f59784a3a0626b38f
-    new: a497c3ba1d97fc69c1e78e7b96435ba8c2cb42ee
+  - ref: refs/heads/stable-3.12-queue
+    old: 8d8a2761521c01f70f79fdc69d8209f98ecd9458
+    new: 61844d8e25eb8899b0836afa9796fa239db80f1f
