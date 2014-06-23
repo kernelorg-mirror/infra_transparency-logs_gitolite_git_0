@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
-Date: Mon, 23 Jun 2014 12:30:08 -0000
-Message-Id: <160432791093.22617.18011810526077009479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 23 Jun 2014 12:36:55 -0000
+Message-Id: <160432791101.22617.6494882249493255465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/experimental/cqm/mfleming
-    old: 0d94e74aa0f40b6acbacbf309431db5448f19517
-    new: 3bd38f04d11d4145651b90457093a416294753bb
+  - ref: refs/heads/for-mfd-next
+    old: 832e081eb2432fe0734f88ed7d9cdd73336df346
+    new: 1df2c087a4ca04e0eba4ce7e6bf372a7344da645
