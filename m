@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Mon, 23 Jun 2014 09:03:23 -0000
-Message-Id: <160432790825.22617.16111413122176445245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Mon, 23 Jun 2014 09:09:20 -0000
+Message-Id: <160432790834.22617.17157069774522185582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/master
-    old: dcb5fa626f42236091edb674864870f851a398d5
-    new: 744462a91ecf5d1ec64857488bf99000ef626921
+  - ref: refs/heads/tick/lowres-go-tickless
+    old: fc106f20886a07c7cafd251ff24cb1f7e93b96fc
+    new: dc667639d0ba8476094164b65b58ae0090ac774f
