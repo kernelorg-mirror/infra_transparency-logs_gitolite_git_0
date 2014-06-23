@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Mon, 23 Jun 2014 21:31:05 -0000
-Message-Id: <160432791886.22617.1985305939765726813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 23 Jun 2014 21:31:34 -0000
+Message-Id: <160432791893.22617.1217417299843411244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: f0d2a24107667f57b209a6024157bfe374662f04
-    new: 0748be00f121804db062a3ef6f8f174e75cca957
+    old: 027cebade3be63a5c6e1a3712c6129e542b7a77b
+    new: 02f860140dd78a55ff3227d82bb4438f8a2362b8
