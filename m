@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 23 Jun 2014 08:38:58 -0000
-Message-Id: <160432790783.22617.493912106223096346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Mon, 23 Jun 2014 08:47:23 -0000
+Message-Id: <160432790795.22617.2453331701048687034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/tags/v3.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d2d9c4d67d98c18cbe96b84ba8cb3edc2a1eb59e
+  - ref: refs/heads/tick/oneshot-stopped
+    old: d73189bf85624118692746f266ee668d7139781d
+    new: 36eb8c9ec2345d85059c8576086a301f7db116af
