@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Mon, 23 Jun 2014 06:54:34 -0000
-Message-Id: <160432790683.22617.11671984713912905282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 23 Jun 2014 06:56:35 -0000
+Message-Id: <160432790691.22617.11553993587782873325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/tick/oneshot-stopped
-    old: 0000000000000000000000000000000000000000
-    new: d73189bf85624118692746f266ee668d7139781d
+  - ref: refs/heads/master
+    old: 155780f210baac6ed21b549d2c7e582f3febd23f
+    new: cdbee918b9c0200908f2870254f91f3d11775de9
