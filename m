@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 23 Jun 2014 12:36:55 -0000
-Message-Id: <160432791101.22617.6494882249493255465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 23 Jun 2014 12:39:39 -0000
+Message-Id: <160432791110.22617.14995635980293935032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 832e081eb2432fe0734f88ed7d9cdd73336df346
-    new: 1df2c087a4ca04e0eba4ce7e6bf372a7344da645
+  - ref: refs/heads/exynos-drm-fixes
+    old: 6b626abd12fe185cac6d536c155a69f1ca377e52
+    new: 18088132a38d879b3e4e796efbf1a820a4deaa74
