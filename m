@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 23 Jun 2014 18:11:34 -0000
-Message-Id: <160432791418.22617.9119469172940624882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 23 Jun 2014 18:19:21 -0000
+Message-Id: <160432791428.22617.17279831232772426835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/am437x-starterkit
-    old: defe5477bc9d48bebb5709b71963d2b77b04b785
-    new: 2072735a8c9d64c3515c3e26569f3fbd8d05b2c9
+  - ref: refs/heads/driver-core-linus
+    old: 7171511eaec5bf23fb06078f59784a3a0626b38f
+    new: 206204a1162b995e2185275167b22468c00d6b36
