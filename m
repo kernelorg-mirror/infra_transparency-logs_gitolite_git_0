@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Mon, 23 Jun 2014 12:39:39 -0000
-Message-Id: <160432791110.22617.14995635980293935032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 23 Jun 2014 12:47:00 -0000
+Message-Id: <160432791119.22617.10518754269100377107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 6b626abd12fe185cac6d536c155a69f1ca377e52
-    new: 18088132a38d879b3e4e796efbf1a820a4deaa74
+  - ref: refs/heads/master
+    old: 974901a3f316ec9e56f7a6b0af913c05bbd1adf0
+    new: ee10f2c779b28c1d6e87ac3e1bbb1aa8b62fa891
