@@ -1,19 +1,73 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 24 Jun 2014 07:54:53 -0000
-Message-Id: <160432792141.22617.10861010722524689733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Tue, 24 Jun 2014 08:33:07 -0000
+Message-Id: <160432792148.22617.13552619613762043044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/fixes
-    old: 9cbf3d2b7ea16e04f026cafbec2733cc1291999d
-    new: f340a59f38b59ac77f6c2cce86f5690c1d2ecc7a
-  - ref: refs/heads/for-next
-    old: 9cbf3d2b7ea16e04f026cafbec2733cc1291999d
-    new: f340a59f38b59ac77f6c2cce86f5690c1d2ecc7a
+  - ref: refs/tags/iommu-fixes-for-v3.13-rc4
+    old: 0000000000000000000000000000000000000000
+    new: ca116cc08ed8741cf7f7ec49ccdc08480df2645f
+  - ref: refs/tags/iommu-fixes-v3.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5143ec7b71c1d9e0a558be144f8575b376cfacd1
+  - ref: refs/tags/staging-3.15-rc8
+    old: 0000000000000000000000000000000000000000
+    new: e8edebf46c6e1e599f81c82f3784692d03c763ee
+  - ref: refs/tags/staging-3.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 23295514416d0f435b9bb262b51a73b376a06571
+  - ref: refs/tags/v3.15
+    old: 0000000000000000000000000000000000000000
+    new: 8a4cee2f8086eee3cb0971e6ff46579e87d843eb
+  - ref: refs/tags/v3.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b79831e695f2e100b056794ed586eca25ee13ddb
+  - ref: refs/tags/vfio-for-v3.10
+    old: 0000000000000000000000000000000000000000
+    new: c9d9b6bcdcb4bc9a7fa7f1b08dc602439a410c93
+  - ref: refs/tags/vfio-for-v3.8-rc5
+    old: 0000000000000000000000000000000000000000
+    new: e665050996a8f599e0ce5568026704caab7ae763
+  - ref: refs/tags/vfio-for-v3.8-v2
+    old: 0000000000000000000000000000000000000000
+    new: 5ff57b5e5c0ed9850cb223e0e37d32dba45781bd
+  - ref: refs/tags/vfio-v3.10-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 67577d2ca5c9f3fbfd6c9a07b8343b940ecd26c1
+  - ref: refs/tags/vfio-v3.11
+    old: 0000000000000000000000000000000000000000
+    new: d474b9a826148e9adfdd8fe044e296f985975a28
+  - ref: refs/tags/vfio-v3.11-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e8deca2fdb87d9a0cca259877926b87876802bd0
+  - ref: refs/tags/vfio-v3.12-rc0
+    old: 0000000000000000000000000000000000000000
+    new: 02b6ff1d47f0bbc9b8773323155f3e1dd011f746
+  - ref: refs/tags/vfio-v3.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d4c8ecc9ba4d37a440bfba7042061f89393a5c00
+  - ref: refs/tags/vfio-v3.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 00723ffcfabf532b2322bf61557f219b91c02c89
+  - ref: refs/tags/vfio-v3.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: f50da83091e8870e37376c9f6d67c6502934a40d
+  - ref: refs/tags/vfio-v3.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b872b9664351f9c56454a74a02ff6cf499ee0c73
+  - ref: refs/tags/vfio-v3.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2a3fe266a455b364af55b9aee386709cb8221144
+  - ref: refs/tags/vfio-v3.9-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 794f0897da74916c9e912ef9cbc78d300ca4e899
+  - ref: refs/tags/vfio-v3.9-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 40a2837302c4163d679ee6a5a45fa430a309fad8
