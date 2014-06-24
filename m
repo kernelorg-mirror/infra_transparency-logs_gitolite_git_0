@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 24 Jun 2014 09:50:31 -0000
-Message-Id: <160432792222.22617.13820841849301734463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Tue, 24 Jun 2014 10:01:31 -0000
+Message-Id: <160432792229.22617.4709024733722512360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/master
-    old: 162f3f64db06edb682bc3a4f34dacc565abc3f71
-    new: a0ad13ddd2778c35ebbcdc4341dbc393d13c0fc3
+  - ref: refs/heads/ima-next
+    old: ce794ff88aeda05b6b41264d64903d204c1a008b
+    new: 667bd8d31d6f8e6034e9fb5f81fd80881b777cff
