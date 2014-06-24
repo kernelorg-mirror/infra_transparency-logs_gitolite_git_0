@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 24 Jun 2014 05:16:40 -0000
-Message-Id: <160432792062.22617.14686779957257758189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 24 Jun 2014 05:25:20 -0000
+Message-Id: <160432792070.22617.7884119472182767750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/master
-    old: 58ae500a03a6bf68eee323c342431bfdd3f460b6
-    new: 3ab63dc6b2912b76632e34889ec26355096aaead
-  - ref: refs/tags/next-20140624
-    old: 0000000000000000000000000000000000000000
-    new: 479ff0a5cef6d844f38a2120e75a48caf568e248
+  - ref: refs/heads/tick/oneshot-stopped
+    old: 36eb8c9ec2345d85059c8576086a301f7db116af
+    new: b0a33930c1dec38f6257dff69bae728bd4482a3f
