@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 24 Jun 2014 19:28:49 -0000
-Message-Id: <160432793195.22617.2718390598945130051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Tue, 24 Jun 2014 19:33:25 -0000
+Message-Id: <160432793202.22617.8634454441823524655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/tags/versatile-for-3.17
-    old: 0000000000000000000000000000000000000000
-    new: 7ef20c285a903d329cd2ec8b9c371d8a9bf9af7d
+  - ref: refs/heads/for-john
+    old: 7bacc782270ff7db3b9f29fa5d24ad2ee1e8e81d
+    new: a42c9fcc4a88cdd246fab3bcf06c4487afee3d88
