@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
-Date: Wed, 25 Jun 2014 17:16:49 -0000
-Message-Id: <160432794342.22617.8425166758086745160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 25 Jun 2014 18:28:19 -0000
+Message-Id: <160432794349.22617.11633160456150571826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sage
-repo: pub/scm/linux/kernel/git/sage/ceph-client
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-linus
-    old: 22001f619f29ddf66582d834223dcff4c0b74595
-    new: 9638556a276125553549fdfe349c464481ec2f39
+  - ref: refs/heads/fixes
+    old: a90a3caf2ba1e2bdf8c2fab581ca5d3d589bf961
+    new: 6c9d16178870315846faa1f59697b801e3fe0531
+  - ref: refs/heads/for-next
+    old: a90a3caf2ba1e2bdf8c2fab581ca5d3d589bf961
+    new: 6c9d16178870315846faa1f59697b801e3fe0531
