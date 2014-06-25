@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 25 Jun 2014 12:51:47 -0000
-Message-Id: <160432794087.22617.17513750077766030916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 25 Jun 2014 12:52:37 -0000
+Message-Id: <160432794094.22617.16948111141802040546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
   - ref: refs/heads/for-next
-    old: f340a59f38b59ac77f6c2cce86f5690c1d2ecc7a
-    new: 44909517caec9a0436df178f703e828c355f99f1
+    old: 21d7216ca2e3e1027904077bf698a83a093d5f0a
+    new: db8e8a9dc97224b016461e596721ebbcfed9c08d
+  - ref: refs/heads/master
+    old: 72e8c739e74ebf6190f2610fca323cc7308aaeab
+    new: ef3c3d7ff59d01e8b65e028502a770261d41db6c
