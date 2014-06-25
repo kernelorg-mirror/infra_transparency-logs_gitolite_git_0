@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
-Date: Wed, 25 Jun 2014 12:41:19 -0000
-Message-Id: <160432794053.22617.5116171856919704656@gitolite.kernel.org>
+Date: Wed, 25 Jun 2014 12:43:46 -0000
+Message-Id: <160432794060.22617.4811899692731312596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: mfleming
 repo: pub/scm/linux/kernel/git/mfleming/linux
 changes:
   - ref: refs/heads/experimental/cqm/mfleming
-    old: 764827183a2591290f11a5fb1328987ca816c5ca
-    new: b519b11a9b732b05a06f33f97f41999291895a2e
+    old: b519b11a9b732b05a06f33f97f41999291895a2e
+    new: ead25af2e49bd6c24ccc2af10a1a6b812596354c
