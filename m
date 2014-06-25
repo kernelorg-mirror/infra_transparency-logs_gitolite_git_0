@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 25 Jun 2014 19:18:24 -0000
-Message-Id: <160432794440.22617.6202654256187833511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 25 Jun 2014 19:22:56 -0000
+Message-Id: <160432794452.22617.16786932506619185227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/next
-    old: 4bf7111f50167133a71c23530ca852a41355e739
-    new: e32828881252de0e858091f4c4665a7518e249b3
+  - ref: refs/heads/for-next
+    old: 8e4cfb08c53283fadc1ef8d1d28cd21029a65140
+    new: 9f731400c662676511c5ba62a7a551a9656815f3
+  - ref: refs/heads/for-3.17/sony
+    old: 0000000000000000000000000000000000000000
+    new: ab030726b64382d3548fd157db0a1c678c792122
