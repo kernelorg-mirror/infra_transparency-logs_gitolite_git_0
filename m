@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 25 Jun 2014 13:48:48 -0000
-Message-Id: <160432794158.22617.14272057071660577738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 25 Jun 2014 13:47:42 -0000
+Message-Id: <160432794165.22617.8055497000577093654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: 9a252cdd35e0b209f6ee83e29382c2dd40e1cf46
-    new: 899b2c5b652f41cf17a570ff87dffa175ede6f9a
+  - ref: refs/heads/master
+    old: e60b244281cfe03ddd7c5c15c4e6b6d6316bb530
+    new: bba11c05e8e5d5decf3eeea1a3fd1bba6e681369
