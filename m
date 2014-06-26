@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Thu, 26 Jun 2014 19:06:23 -0000
-Message-Id: <160432795777.22617.11069139099681533804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 26 Jun 2014 19:10:28 -0000
+Message-Id: <160432795787.22617.14805850736088254656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/x86/entry
+  - ref: refs/heads/rfc/remove-function-trace-stop
     old: 0000000000000000000000000000000000000000
-    new: 55466fbd36df1d011876135cf7ca5d40c05029c7
+    new: e3710350a4dbb84a7363b24fa01e453ff421f701
