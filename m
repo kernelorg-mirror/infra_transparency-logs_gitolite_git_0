@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 26 Jun 2014 11:06:33 -0000
-Message-Id: <160432795307.22617.4307649050534316966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/smb/linux-2.6.32.y-drm33.z
+Date: Thu, 26 Jun 2014 11:39:53 -0000
+Message-Id: <160432795314.22617.8698383849195345362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: smb
+repo: pub/scm/linux/kernel/git/smb/linux-2.6.32.y-drm33.z
 changes:
   - ref: refs/heads/master
-    old: b7f3f147f24f377c63c80f3aca38e2881774fa08
-    new: 14c9b680965eede7e95aa8b5934be0b686685c27
+    old: bab32dd63982a081c7e480decd90e579e192601e
+    new: 806278a42a22cb2e65f3fc7299b9dfa1a5001808
+  - ref: refs/tags/v2.6.32.63.26
+    old: 0000000000000000000000000000000000000000
+    new: 1563ee4ecb7e41074e6c5ae3dfe041932a5d8b22
