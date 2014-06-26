@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Thu, 26 Jun 2014 01:49:49 -0000
-Message-Id: <160432794725.22617.12360990577149627911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Thu, 26 Jun 2014 01:51:15 -0000
+Message-Id: <160432794732.22617.5734066360335555176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/userfault
-    old: 74dab796e2ae84c892ab2786243d76ddd81daa79
-    new: 1f637d450b8f364818be9d0cf01e49557cff292d
+  - ref: refs/heads/master
+    old: 25941f94ba2dbb0b8e451a917aa12a547994c738
+    new: a6eacef7fba7834da4d22762ea0d8524df3993a8
