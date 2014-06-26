@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Thu, 26 Jun 2014 18:26:34 -0000
-Message-Id: <160432795734.22617.14951012300774994340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-edac
+Date: Thu, 26 Jun 2014 18:41:41 -0000
+Message-Id: <160432795745.22617.3777489786995644495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-edac
 changes:
-  - ref: refs/heads/kvmtool/vfio
-    old: 8bb40667dcd33180bc8c8b4b88ebebfa6b8cb1d8
-    new: e49798b7bc4b90de89124c4992beec248016abb2
+  - ref: refs/heads/linux_next
+    old: 49856dc973cd95d85ac1cab6c70410d8331e5c04
+    new: 113b2d2d6f1c6bd0665318db8b99de79e8142fcf
