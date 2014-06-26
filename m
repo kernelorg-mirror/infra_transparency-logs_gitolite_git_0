@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 26 Jun 2014 08:47:15 -0000
-Message-Id: <160432795197.22617.14563555844967607229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 26 Jun 2014 08:55:56 -0000
+Message-Id: <160432795204.22617.7533821191691179560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/work/hdmi-infoframe
-    old: 6eadc12141763d977ce06f75f783f2cd89a69562
-    new: fed40b5298e2a4ada618762b0c7560c5411df1d0
+  - ref: refs/heads/kvms390-fixes
+    old: 5a5e65361f01b44caa51ba202e6720d458829fc5
+    new: d09a08e030acbb41aadf7fee7b31cb1c5391bb96
