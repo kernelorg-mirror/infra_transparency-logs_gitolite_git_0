@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 26 Jun 2014 07:02:26 -0000
-Message-Id: <160432795028.22617.2926436326832703560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Thu, 26 Jun 2014 07:39:45 -0000
+Message-Id: <160432795039.22617.14737384254410587251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/master
-    old: 1d51224800afec1c9048cc11fd5afd3555970df0
-    new: 51a029f4445b69fe2843f3baed034fb2d52cefc6
+  - ref: refs/heads/next
+    old: 8922cc07b558b167bc8f9e176c1a0b49acc5694f
+    new: 3b6519ad740c91bc17b925cbdc4b5f70cde5756b
