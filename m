@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 26 Jun 2014 20:59:28 -0000
-Message-Id: <160432795874.22617.7921108406717569043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 26 Jun 2014 21:49:24 -0000
+Message-Id: <160432795885.22617.1218852933044584358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 89b80b571b1394ffbc5720f3c31c90219b7c1c23
-    new: bc56f54de756a7f14cbda0f2e85417708abe7502
+  - ref: refs/heads/master
+    old: c47372d3a8a9fb7892cc1aa5cc5df7b6c1e61751
+    new: ea0e524ebd60f87546a9998e447d307d3f51a3e3
+  - ref: refs/heads/next
+    old: ec3bb2a0fbf25100a129fb6afd027db85e45c87b
+    new: 2fd69c3c8efbb671c0151b34525ef25f1f782297
+  - ref: refs/heads/pu
+    old: 8aacf08b8686bc55ec02e1b2caabefce07c5efb3
+    new: 3cb3678e5e393fbf78178931650963e3d574c09d
