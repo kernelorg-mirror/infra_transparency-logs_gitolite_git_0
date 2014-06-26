@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Thu, 26 Jun 2014 16:41:00 -0000
-Message-Id: <160432795568.22617.9645157175836617907@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 26 Jun 2014 17:36:35 -0000
+Message-Id: <160432795575.22617.10358095700482263941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: steve
-repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/master
-    old: 3ce4d19ce57923e277d638580dc8ccb24d03cc1f
-    new: 7b596840397a23cf6a08fd786064fcd863e9e712
+  - ref: refs/tags/master-2014-06-26
+    old: 0000000000000000000000000000000000000000
+    new: e055a6e20a9105551295da164c31179b82c6227e
