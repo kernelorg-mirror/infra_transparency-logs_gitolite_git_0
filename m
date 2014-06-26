@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Thu, 26 Jun 2014 17:48:57 -0000
-Message-Id: <160432795604.22617.6239443024220837851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 26 Jun 2014 17:55:30 -0000
+Message-Id: <160432795613.22617.10164342839064007853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
   - ref: refs/heads/master
-    old: e932392b9073f6e99c6d247113505891239615de
-    new: 29da3523b093e51c15efed5bc9503e67079a6901
+    old: 456febd299999d268342edf3ad4130075f0fe680
+    new: d7933ab727ed035bdf420d7381b831ba959cecc5
