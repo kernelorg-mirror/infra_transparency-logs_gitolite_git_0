@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Thu, 26 Jun 2014 16:34:59 -0000
-Message-Id: <160432795561.22617.4656395574909418475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Thu, 26 Jun 2014 16:41:00 -0000
+Message-Id: <160432795568.22617.9645157175836617907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
   - ref: refs/heads/master
-    old: 1532cc5ce695491d30a4abf9c2bdd4b2ddedcc89
-    new: c1f7977774c6df281ceb6b3169c50eac11d6a8a0
+    old: 3ce4d19ce57923e277d638580dc8ccb24d03cc1f
+    new: 7b596840397a23cf6a08fd786064fcd863e9e712
