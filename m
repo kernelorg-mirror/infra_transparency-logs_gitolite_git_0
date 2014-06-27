@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 27 Jun 2014 06:27:15 -0000
-Message-Id: <160432796067.22617.1397752097672185617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Fri, 27 Jun 2014 06:27:55 -0000
+Message-Id: <160432796074.22617.15630519384670343430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/fixes
-    old: 6c9d16178870315846faa1f59697b801e3fe0531
-    new: bfda90cbb8933aa280b22e8ae087e2a850a01288
-  - ref: refs/heads/for-next
-    old: 6c9d16178870315846faa1f59697b801e3fe0531
-    new: 3464a486dcc15974eacb722a742ec832248dbc5d
+  - ref: refs/heads/master
+    old: 6d088b0d67288eb54f983be38a45b3ede8690c21
+    new: 7eb0b20149d0648e6af01945454c83221a9c4481
