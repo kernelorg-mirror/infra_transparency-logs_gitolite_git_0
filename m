@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Fri, 27 Jun 2014 06:13:48 -0000
-Message-Id: <160432796046.22617.8453383944850123675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/efilinux/efilinux
+Date: Fri, 27 Jun 2014 06:24:45 -0000
+Message-Id: <160432796056.22617.2972037855684954529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: mfleming
+repo: pub/scm/boot/efilinux/efilinux
 changes:
-  - ref: refs/tags/backport/v3.14.8/snapshot1
-    old: 0000000000000000000000000000000000000000
-    new: 6ec680778dc4ea533b3c85b55fb80e3174bd67cd
-  - ref: refs/heads/backport/v3.14.8/snapshot
-    old: 0000000000000000000000000000000000000000
-    new: 027e429c77523a35848028e4a977645fb7437fd7
+  - ref: refs/heads/master
+    old: 668ace1207f208260711a37a5b7877101eb0cd0b
+    new: 2b4828627c04e0e4449dc3f795384e32df08f4c9
