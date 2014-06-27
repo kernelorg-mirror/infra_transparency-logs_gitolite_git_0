@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Fri, 27 Jun 2014 13:45:42 -0000
-Message-Id: <160432796443.22617.6054132571703744807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Fri, 27 Jun 2014 14:05:04 -0000
+Message-Id: <160432796454.22617.5599443823272176584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 4fd94293dcb77f33c4635deb5d15b2869187116a
-    new: 1117b9bee6a3f0f2ad2c572fc61543fbfa24b006
+  - ref: refs/heads/for-3.16/upstream-fixes
+    old: a278e26830a2aa6dee1bd4f0ed5ff2bdea4d8887
+    new: 66e5482752386786c4346f4f4b214b0998639702
