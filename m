@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
-Date: Fri, 27 Jun 2014 17:10:53 -0000
-Message-Id: <160432796710.22617.4305059635084101973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 27 Jun 2014 17:17:05 -0000
+Message-Id: <160432796721.22617.64268837138114578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nftables
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 31f8441c328b1c038c3e44bec740fb29393a56ad
-    new: 09d27b88f15f08fcfbaf57d9b0b4489816264815
+  - ref: refs/heads/perf/attach_6
+    old: 0000000000000000000000000000000000000000
+    new: cd21e3ac7f0d0f0bf5481432f622fc602b6917f5
