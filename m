@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Sat, 28 Jun 2014 01:21:08 -0000
-Message-Id: <160432797653.22617.8285813961493848268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 28 Jun 2014 01:31:19 -0000
+Message-Id: <160432797663.22617.6141307229977727025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/compress-3.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 028d0078a197d8425d87888ded924cdda75d6786
+  - ref: refs/heads/master
+    old: cf0d135649784179c6599f831a01c57a42e31136
+    new: 772205d8e4d87f22e74d9a6c05cf0e217a0e5f46
