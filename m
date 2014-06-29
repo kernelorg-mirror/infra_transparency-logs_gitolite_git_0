@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sun, 29 Jun 2014 15:11:37 -0000
-Message-Id: <160432798351.22617.9344456559717436847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Sun, 29 Jun 2014 16:38:03 -0000
+Message-Id: <160432798361.22617.7178682207132085460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-next
-    old: 7b087756e28d60086798b4877110514e7ee09770
-    new: 63be6d54de54e8a12619e63794537248b9747be1
-  - ref: refs/heads/imx/dt
-    old: 86cc520a87bf9f88d5223b862e147a44dc1d0cc9
-    new: 6ce9aa47542fe8b23a22eb1ffd7872cdef11e7c4
+  - ref: refs/heads/pci
+    old: c4f5cdc53f181f6fe84a0f1bf99914598934a8a6
+    new: f472c597918afd5e58be7f477f4207c5dddfa3e5
+  - ref: refs/tags/for_autotest
+    old: d7b5336f61470a8ed460ee298c2ecafc0cb453c9
+    new: 0a0bf4912daff8953d70e0dbeba60d6ab11f593f
+  - ref: refs/tags/for_autotest_next
+    old: d7b5336f61470a8ed460ee298c2ecafc0cb453c9
+    new: 0a0bf4912daff8953d70e0dbeba60d6ab11f593f
+  - ref: refs/tags/for_upstream
+    old: d7b5336f61470a8ed460ee298c2ecafc0cb453c9
+    new: 0a0bf4912daff8953d70e0dbeba60d6ab11f593f
