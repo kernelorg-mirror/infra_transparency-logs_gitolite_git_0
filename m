@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Sun, 29 Jun 2014 13:48:02 -0000
-Message-Id: <160432798299.22617.13966784477634983493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 29 Jun 2014 14:22:22 -0000
+Message-Id: <160432798308.22617.10188046587566175137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: 5535c4e87d429367eaffb592fee6012e02dd4bd8
-    new: a089fdbb16b4e415e39c5aef4447c810eb7d80f8
+  - ref: refs/heads/testing
+    old: fc167f62483325aea9137e70e6773fe7ad1ca2ac
+    new: 9dd4694dafbd8b44ac4ca740beede18ca67d725f
