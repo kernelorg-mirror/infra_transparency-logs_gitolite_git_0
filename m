@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 30 Jun 2014 16:00:14 -0000
-Message-Id: <160432799234.22617.15729441683249201158@gitolite.kernel.org>
+Date: Mon, 30 Jun 2014 16:15:11 -0000
+Message-Id: <160432799240.22617.13327646223500610776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,9 @@ service: git-receive-pack
 user: maz
 repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/gicv3/base
-    old: 378425a8334137bd6486c8243d7cdce2a41682e3
-    new: adfa8ade8734f2b4ed3c788ed2170773bb7904fc
-  - ref: refs/heads/gicv3/its
-    old: 02691bc6d08f8c288486e9e42c643d57636157d6
-    new: a25afeecd5f1892c8845c1417917bbf57eb55e23
-  - ref: refs/heads/gicv3/pm
-    old: d9431ae7b01bf304bd00ec6b61984e89cf9ea7b4
-    new: 18b79adcc6cd1755c460035d8caa6b0512c5fac9
+  - ref: refs/heads/gicv3/kvm-guest
+    old: cc6503483107bbea434e8aa0a3b5224f791b528a
+    new: 8b256bf34ae346526a185faf805b43a25ea7636e
+  - ref: refs/heads/kvm-arm64/vgic-dyn
+    old: c82f1d4fdbe93846ecae3dffc1d4146cebc5ee8b
+    new: 63ddec1ee21d460d097a46d9baf2864bb8dd7069
