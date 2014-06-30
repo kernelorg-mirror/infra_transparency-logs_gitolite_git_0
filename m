@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 30 Jun 2014 09:25:08 -0000
-Message-Id: <160432798850.22617.1109798550595176797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 30 Jun 2014 09:34:29 -0000
+Message-Id: <160432798857.22617.7627006894793384636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: d7933ab727ed035bdf420d7381b831ba959cecc5
-    new: a0e5ef53aac8e5049f9344857d8ec5237d31e58b
+    old: 14893bb954012301908a0d48c81bb1163d022ab1
+    new: b3372a4c485723669a52f61410e4bc41642e0c44
