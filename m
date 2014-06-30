@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Mon, 30 Jun 2014 04:37:32 -0000
-Message-Id: <160432798649.22617.6250687289228832662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 30 Jun 2014 04:49:11 -0000
+Message-Id: <160432798659.22617.1157648462101453699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/tick/oneshot-stopped
-    old: b0a33930c1dec38f6257dff69bae728bd4482a3f
-    new: 138e990825604de5eee10bf3f409b3b8282dbc38
+  - ref: refs/heads/for-next
+    old: 2328af0c9ce89d3ec121ba832c4e6faeff9e70ac
+    new: 4c834452aad01531db949414f94f817a86348d59
