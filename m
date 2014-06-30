@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Mon, 30 Jun 2014 16:41:53 -0000
-Message-Id: <160432799282.22617.8572112986911362027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 30 Jun 2014 16:54:03 -0000
+Message-Id: <160432799290.22617.7074037254628533978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/please-pull-extlog-trace
-    old: 0000000000000000000000000000000000000000
-    new: 3ead7f89b0641f26412503292f146f555d07c469
+  - ref: refs/heads/master
+    old: e9d55bcbbef30ed3e2cf3e5a7e74d0749346926e
+    new: f77a6b22daf894543de7ee5bf58d5a3f3c4887b1
