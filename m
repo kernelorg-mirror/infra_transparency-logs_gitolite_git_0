@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Mon, 30 Jun 2014 12:22:42 -0000
-Message-Id: <160432799010.22617.15319047639952987654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
+Date: Mon, 30 Jun 2014 12:50:10 -0000
+Message-Id: <160432799020.22617.14507783704373882916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: tfiga
+repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
 changes:
-  - ref: refs/tags/sound-3.16-rc3
+  - ref: refs/heads/v3.16-samsung-clk-fixes-1
     old: 0000000000000000000000000000000000000000
-    new: 809962f951d85144f9eaac0ce8d773e49795a835
-  - ref: refs/tags/v3.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: dee9ef9e4858ca40b659cbec3204f3dd2ab4acca
+    new: 44ff0254b89079a8a95e652635e760d93196ac1f
