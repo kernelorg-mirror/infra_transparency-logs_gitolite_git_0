@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Mon, 30 Jun 2014 18:57:50 -0000
-Message-Id: <160432799658.22617.1342798422240471207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 30 Jun 2014 18:59:10 -0000
+Message-Id: <160432799665.22617.4006673145831672806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/next-trusted-keys
-    old: c1803cadc6317e13aa2e55c97654d5285292ea00
-    new: 9ec4ee187f0bf694d59e39a7ff3ad44adce45bbc
+  - ref: refs/heads/topic/sh-msiof
+    old: b0d0ce8b6b91a0f6f99045b6019fc4c824634fb4
+    new: 19dee0d2c9f36a04387d8d0d7e531ab94eef6dc0
