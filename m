@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Tue, 01 Jul 2014 09:12:18 -0000
-Message-Id: <160432800868.22617.2848029756230918358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
+Date: Tue, 01 Jul 2014 09:23:29 -0000
+Message-Id: <160432800878.22617.4017880622232115476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/hda-emu
 changes:
   - ref: refs/heads/master
-    old: 70dddb56d4912193bc128799a11c92cac59913d2
-    new: 2aaea553cc86f8c53473d1e5849f6a44065b7a79
+    old: 5b80a482bda5a716556303c0cc013e70aaaedef1
+    new: c9b23c1a71a35e7fb5f455f996622d21fdd9619e
