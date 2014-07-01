@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 01 Jul 2014 03:50:02 -0000
-Message-Id: <160432800608.22617.6024309295175201790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
+Date: Tue, 01 Jul 2014 03:55:32 -0000
+Message-Id: <160432800620.22617.8986945521785688503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: pshelar
+repo: pub/scm/linux/kernel/git/pshelar/openvswitch
 changes:
-  - ref: refs/heads/master
-    old: 5eba33ea5b502bd42d3505075fa94501abbae2b1
-    new: ae5888523480f094ce04375a45797e111273ab22
+  - ref: refs/heads/net_ovs_fixes
+    old: ad55200734c65a3ec5d0c39d6ea904008baea536
+    new: 4a46b24e147dfa9b858026da02cad0bdd4e149d2
