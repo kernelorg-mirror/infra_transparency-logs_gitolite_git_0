@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Tue, 01 Jul 2014 09:25:49 -0000
-Message-Id: <160432800896.22617.8296020285134074150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 01 Jul 2014 09:34:13 -0000
+Message-Id: <160432800905.22617.7532950937745302315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 8f9de571d7210ddcffbaa64ffc2d141d33c36799
-    new: 36d64e769cc4ccd8e1ecf6f5f7665b257e69e7c7
+  - ref: refs/tags/renesas-drivers-2014-07-01-v3.16-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 3192ac34d30e1ec0d34ee4387b40b09173088c3c
