@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Tue, 01 Jul 2014 01:19:15 -0000
-Message-Id: <160432800447.22617.563977805001800209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Tue, 01 Jul 2014 03:07:43 -0000
+Message-Id: <160432800454.22617.3670588141011099927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 77dca0cf139c72f94de8d22556444fa074085f99
-    new: a2e39cceadcd942eafb36db619ac1bf47aa13c51
+  - ref: refs/heads/linux-3.4.y
+    old: 12470e74f393b006a133f7169416f7e1af59e542
+    new: 3e3d5f6146c3f684f4b7bd71feffc31e1c668754
