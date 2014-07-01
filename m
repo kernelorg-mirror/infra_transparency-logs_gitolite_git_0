@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 01 Jul 2014 17:55:35 -0000
-Message-Id: <160432801350.22617.6778447972708967795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 01 Jul 2014 18:31:21 -0000
+Message-Id: <160432801360.22617.16263467177088541946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: e32e15e791fd0696569ee67bc3ec7b00ac897b89
-    new: 6032d041f9caf770bf31ddb7eb137a6822b0d1ba
+  - ref: refs/heads/x86/seccomp-fastpath-old
+    old: 0000000000000000000000000000000000000000
+    new: d187c446185b5144a99547aa11b91577df6fa489
