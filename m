@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 01 Jul 2014 08:05:59 -0000
-Message-Id: <160432800803.22617.4651851434651258161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Tue, 01 Jul 2014 08:23:16 -0000
+Message-Id: <160432800814.22617.6417477469681988365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/master
-    old: 3db24561f87c7a94d98a3ec4ea00bed6c3ce50f3
-    new: 302236e75379c7c1c8e452607e269477480f0863
+  - ref: refs/heads/sunxi-next
+    old: 1d5a89546a473fbf3a7f4649883fa145b253cc3d
+    new: 6e30a67c513fdc080857f568cc3ae775ece6f56d
+  - ref: refs/heads/sunxi/dt-for-3.17
+    old: 04089927981f295b42cd695485383b2d11283d59
+    new: 4a5c586127253bdfa4d8b5bc72be1a9ad6ba5585
+  - ref: refs/heads/sunxi/for-next
+    old: 1d5a89546a473fbf3a7f4649883fa145b253cc3d
+    new: 6e30a67c513fdc080857f568cc3ae775ece6f56d
