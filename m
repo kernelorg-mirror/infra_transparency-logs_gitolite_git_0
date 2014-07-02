@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 02 Jul 2014 07:31:08 -0000
-Message-Id: <160432801823.22617.267694216754547616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 02 Jul 2014 07:31:51 -0000
+Message-Id: <160432801829.22617.12284333236578754168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/master
-    old: eb608d2b99d993a4b4ee9cb70e6cf66f96bb1168
-    new: d9daa24720891a88bedb93928f57767da96e5c80
+  - ref: refs/heads/RHEL-6
+    old: 40586a2b7b272d273b5d5815c90254501336b8dc
+    new: 95dfe9d02ba099700b612f71b5dabeca27cd8736
