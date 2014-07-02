@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 02 Jul 2014 05:42:45 -0000
-Message-Id: <160432801706.22617.3479464125920700681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 02 Jul 2014 06:07:34 -0000
+Message-Id: <160432801716.22617.1608783153850203904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/fixes
-    old: 035fa55c063a84c4cc11603b7c5fe05adf3cae8e
-    new: adcf9c3beb1efa205b768e08c2fb5c8868f2cd7c
+  - ref: refs/heads/usb-linus
+    old: 8ae587e5df6db3a950c2f417d48ce0a8d55b1792
+    new: e4adcff09ca39ecbcc4851d40d0f0a5458e7b77a
