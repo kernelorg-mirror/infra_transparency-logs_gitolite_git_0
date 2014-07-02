@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Wed, 02 Jul 2014 16:23:58 -0000
-Message-Id: <160432802142.22617.15408540938069425297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 02 Jul 2014 16:28:53 -0000
+Message-Id: <160432802149.22617.15756447295716707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
-    old: 8eec8a12841a41823e4a9d95b93ec8f486f4b202
-    new: 545617fb69e4a2ee88a4b8031a9e8abaa993f342
+  - ref: refs/heads/kvm-arm64/be
+    old: 0000000000000000000000000000000000000000
+    new: fd7c01d03838acaa1715511a7abf6b0231249893
