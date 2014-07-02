@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 02 Jul 2014 00:12:08 -0000
-Message-Id: <160432801664.22617.9982760088904439198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Wed, 02 Jul 2014 00:18:13 -0000
+Message-Id: <160432801675.22617.15875129532332344165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/master
-    old: 07b0f00964def8af9321cfd6c4a7e84f6362f728
-    new: 16f62d9bed0cdee5f9341b64cc7144869282122d
+  - ref: refs/heads/mm/asap_reclaim-v1r4
+    old: 0000000000000000000000000000000000000000
+    new: d219de90edf2b1fec4b62c7d8190732b73289453
