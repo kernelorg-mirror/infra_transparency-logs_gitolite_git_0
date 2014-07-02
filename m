@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 02 Jul 2014 11:50:29 -0000
-Message-Id: <160432801989.22617.16356461196751640444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Wed, 02 Jul 2014 12:52:25 -0000
+Message-Id: <160432801997.22617.9478516182197314953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/omap-for-v3.17/dt
-    old: 4a45787dec8a15b211110be807b4f4aad2828385
-    new: b675d1ecced015f180d5d43056bed94cda87d80f
+  - ref: refs/heads/ima-next
+    old: 667bd8d31d6f8e6034e9fb5f81fd80881b777cff
+    new: 72410de40ed1000e5b5ee7d50fafcc66f942a15c
