@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Thu, 03 Jul 2014 12:56:15 -0000
-Message-Id: <160432802985.22617.14383809078297858307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 03 Jul 2014 13:05:05 -0000
+Message-Id: <160432802992.22617.8118210803465339547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 6bad237b306cfd43083952b96cf2e617d4fc1308
-    new: c921eba5e79e8ee552bcd41c286b302aa8922ff9
+    old: 8ca5e8c319c3e44bbd06d8c0da429d2df221707b
+    new: fecc1d69e5a12c305d93e7dca64bd690a1fe8ff5
