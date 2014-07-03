@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Thu, 03 Jul 2014 13:39:23 -0000
-Message-Id: <160432803067.22617.9409908537315713710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Thu, 03 Jul 2014 13:39:42 -0000
+Message-Id: <160432803073.22617.3611314562442515793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/tags/v3.15
-    old: 0000000000000000000000000000000000000000
-    new: 8a4cee2f8086eee3cb0971e6ff46579e87d843eb
+  - ref: refs/heads/userfault
+    old: 1cf5b4a5465597f5de8284609e58dd32e2155214
+    new: d2424b2e4a23a1a268eeee1c884246b0e889a58b
