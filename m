@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Thu, 03 Jul 2014 17:44:02 -0000
-Message-Id: <160432803375.22617.16094042121898655926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Thu, 03 Jul 2014 17:51:02 -0000
+Message-Id: <160432803383.22617.3542960323175526717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/togreg
-    old: 3dc50c1af30bf79c4fca3065acfb34adf05e90c2
-    new: 14b596c9d80bf63da3f0fcbddfd67eb62197afb4
+  - ref: refs/heads/master
+    old: 43d826ca5979927131685cc2092c7ce862cb91cd
+    new: eebe48b329e34eb48fd8f83fb3ee98eb8eb2ad83
