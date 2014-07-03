@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Thu, 03 Jul 2014 18:21:16 -0000
-Message-Id: <160432803419.22617.8635666149737783375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 03 Jul 2014 18:38:34 -0000
+Message-Id: <160432803426.22617.7238675933489041531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/master
-    old: 3850e18a4ef13c37dcd35e2ebccf30d123abbfb4
-    new: f76a10668168e220fdb8d09a0dd7952002bc8f57
+  - ref: refs/tags/master-2014-07-03
+    old: 0000000000000000000000000000000000000000
+    new: 701a9e619347ac06d59481db14bbc4df99763270
