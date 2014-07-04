@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 03 Jul 2014 23:21:29 -0000
-Message-Id: <160432803810.22617.10633593331126338984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 04 Jul 2014 00:02:53 -0000
+Message-Id: <160432803821.22617.2014251819904775134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/driver-core-linus
-    old: ecca47ce8294843045e7465d76fee84dbf07a004
-    new: 4a3a99045177369700c60d074c0e525e8093b0fc
+  - ref: refs/heads/pci/msi
+    old: 0000000000000000000000000000000000000000
+    new: 31ea5d4dfe21fb50276dcd70ce268e58d57eccb4
