@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hzhuang1/linux
-Date: Fri, 04 Jul 2014 13:19:50 -0000
-Message-Id: <160432804203.22617.2753529958655924092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 04 Jul 2014 13:21:32 -0000
+Message-Id: <160432804215.22617.5506174007273437459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hzhuang1
-repo: pub/scm/linux/kernel/git/hzhuang1/linux
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/mmp-for-v3.17
-    old: 0000000000000000000000000000000000000000
-    new: 630f3c2afd61dc88eaf35ebc9b7e377fd4aa7dbf
+  - ref: refs/heads/master
+    old: 708ec91af779e4d8b51ad57c7eb718231561e692
+    new: 73529e535d7d1d8b8d5264dd5a2763972489845a
