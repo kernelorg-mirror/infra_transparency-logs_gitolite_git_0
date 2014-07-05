@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sat, 05 Jul 2014 19:38:34 -0000
-Message-Id: <160432805120.22617.12879407728231062406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 05 Jul 2014 19:42:17 -0000
+Message-Id: <160432805131.22617.6395768559862119786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: 91d2d02bf71dfd1fa5e3e85b40c859d67c48595f
-    new: f13140fbb89450582c94fd77612ac7fd6c20ea7c
+  - ref: refs/heads/irq/urgent
+    old: 4f4366033945419b0c52118c29d3057d7c558765
+    new: 8844aad89ed61545b4db6a3467e1b21ca1c49460
