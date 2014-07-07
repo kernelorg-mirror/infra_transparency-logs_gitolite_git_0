@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 07 Jul 2014 10:35:23 -0000
-Message-Id: <160432806095.22617.9050510086240386433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 07 Jul 2014 10:36:54 -0000
+Message-Id: <160432806106.22617.10356398633568429409@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/topic/act8865
-    old: 2e722113ccf4d385cfcf434abd245ad6f9e1fb6a
-    new: ec517a2f58881d47618f61748f594e84f776d484
-  - ref: refs/heads/fix/act8865
-    old: 0000000000000000000000000000000000000000
-    new: 732714d0da4f3273e4b9a9dbe3e7556ea1188e36
+  - ref: refs/heads/master
+    old: 7e899c94939b928173d76d1e5a7c0675f44813f5
+    new: ae23ada43d7d644e563a23d4c2cd2aa828be1431
