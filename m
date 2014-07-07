@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 07 Jul 2014 07:08:52 -0000
-Message-Id: <160432805873.22617.17524892613971339676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 07 Jul 2014 07:44:56 -0000
+Message-Id: <160432805883.22617.6244225888941405058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 6351139b47c39d80f65b3bfbcc02ff240bfa9eec
-    new: 91d4de6683afa2f1d92e41beef794ef712b9e763
+  - ref: refs/heads/devel
+    old: 6745a41d668775f769a3fe1929385b9cb2fb9fb9
+    new: b52064f86ec4b91b9268320903efbb6d0b32e755
+  - ref: refs/tags/renesas-devel-v3.16-rc4-20140707
+    old: 0000000000000000000000000000000000000000
+    new: bff128a9c5a05fa348a6df1e80207f579bbfef1d
+  - ref: refs/tags/v3.16-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f55a97431e1c38ecfcaf7a7657443b2ae0c1fe5
