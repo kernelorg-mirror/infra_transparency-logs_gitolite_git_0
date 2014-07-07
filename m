@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 07 Jul 2014 16:19:31 -0000
-Message-Id: <160432806535.22617.1941097027969722454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Mon, 07 Jul 2014 16:19:58 -0000
+Message-Id: <160432806542.22617.936554228299257311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/testing
-    old: f0787580c73c73227447f9decad333b694b2b4eb
-    new: e704a21fca729130a2faa8398c0fec11e3e60d42
+  - ref: refs/heads/next
+    old: d73a6d722a675dbba8f6b52c964a7076a24a12c1
+    new: 355c27cab0f86c656a3d6f06d853783235d7dc25
