@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
-Date: Mon, 07 Jul 2014 22:24:15 -0000
-Message-Id: <160432807384.22617.8069023149595800501@gitolite.kernel.org>
+Date: Mon, 07 Jul 2014 22:24:27 -0000
+Message-Id: <160432807395.22617.11038518596999592768@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: legion
 repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
-  - ref: refs/heads/master
-    old: 5c470d6ed7f141e17d731dad48d1f2762ba3b1d7
-    new: 64ff5f27e34da54d9b406163f2670f895a7a70b1
+  - ref: refs/tags/2.0.2
+    old: 0000000000000000000000000000000000000000
+    new: 6e8fdb3800d7ce6560dd92035eff4ebe1b1c88d4
