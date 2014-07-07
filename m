@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Mon, 07 Jul 2014 12:28:57 -0000
-Message-Id: <160432806268.22617.6351203796993433763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 07 Jul 2014 12:41:58 -0000
+Message-Id: <160432806280.22617.12004271788347842156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/randconfig-next
-    old: 18d2675b19cc3d093c093ec058ba2895b4c07980
-    new: ba01de8b8b9c9703594dc0d03d2b4c9248a2f653
+  - ref: refs/heads/bleeding-edge
+    old: e1f283e00e2394f478a32d97f71ab86a5628d59d
+    new: 4d0409282df3c2ee9cac8d801ba126e4a6eb26c8
