@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-modsign
-Date: Tue, 08 Jul 2014 18:09:06 -0000
-Message-Id: <160432808639.22617.1701718346665146557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 08 Jul 2014 18:22:39 -0000
+Message-Id: <160432808650.22617.2078550172289495420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-modsign
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/devel-pekey
-    old: 3ab410e6b3ceb82859ea65b0886623a656524c23
-    new: 170dec90e9c3a4a1cc38a9684a1c7748f77476e8
+  - ref: refs/heads/testing/mustang
+    old: e5aba25e03e39a0d83dc3d47282a86b67a19fa9a
+    new: d0ca533309c616aa74de788b0dd1542d8f971f5c
