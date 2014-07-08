@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 08 Jul 2014 11:38:01 -0000
-Message-Id: <160432808222.22617.450457365440247639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Tue, 08 Jul 2014 12:14:10 -0000
+Message-Id: <160432808232.22617.7666216713188398196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/master
-    old: 9f3accdd82a75f2fcb730ad1a8f5bfd6b4fb47e4
-    new: 0439194ed0c5a90f61dbef86d9a51307764da2d7
+  - ref: refs/heads/stable
+    old: 39942d3ba417bc2e3b05826d1411b67ed2587326
+    new: 6621969e6245f03f3f01ef43633dc8589249ee1f
