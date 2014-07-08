@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Tue, 08 Jul 2014 10:42:41 -0000
-Message-Id: <160432808184.22617.14685673284157819883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 08 Jul 2014 10:50:02 -0000
+Message-Id: <160432808191.22617.18348114950294900400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: b8c202c3e8de50f705877c113a52bc38fe8a8ad7
-    new: 53c6aea9345cf930b438bf81e99f68fe31ad8318
+  - ref: refs/heads/for-linus
+    old: 54ed4ed8f9a5071a3bbae2e037376d8c02b9629b
+    new: d45b3279a5a2252cafcd665bbf2db8c9b31ef783
