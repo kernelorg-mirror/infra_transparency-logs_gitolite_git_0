@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Tue, 08 Jul 2014 11:06:54 -0000
-Message-Id: <160432808205.22617.6687884259796653647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Tue, 08 Jul 2014 11:16:04 -0000
+Message-Id: <160432808211.22617.3326165070919878566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/build
-    old: 13cfce4a76b0f40216f2156d80a88823f083d1bc
-    new: 66efea407305a9de716bc9da7b7dbf7afe8e6700
+  - ref: refs/heads/ima-next
+    old: 5fb7d6b759bfdf8bd573872de67e47acfe099b95
+    new: 3b35b2926bea08029ad2ab29d0d32a547eed695d
