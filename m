@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 08 Jul 2014 13:43:48 -0000
-Message-Id: <160432808307.22617.12257083914427949051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 08 Jul 2014 13:44:52 -0000
+Message-Id: <160432808315.22617.9649730732557866234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/handle_domain_irq
-    old: eb1d58f05bc14cf62c7fe9f8810b22b36356a730
-    new: 5738c23de895a87e464f9bd15d53a850a1195b62
+  - ref: refs/heads/master
+    old: 6df64cd1a950c0aa5cf45c0a3920100ec99c0b4f
+    new: 1f3e30f1ba07b9424bf09493d8a298106d4dc3df
