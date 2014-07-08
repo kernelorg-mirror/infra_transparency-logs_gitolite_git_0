@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/oprofile
-Date: Tue, 08 Jul 2014 14:00:48 -0000
-Message-Id: <160432808387.22617.12321027829284564814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 08 Jul 2014 14:08:23 -0000
+Message-Id: <160432808398.22617.4272014770212792638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/oprofile
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/persistent-v3.15
-    old: 0000000000000000000000000000000000000000
-    new: 6d4b0eafe2767ed236e63e7c18f8dc08ba281d6b
+  - ref: refs/heads/tick/remove-stale-hrtimer_active
+    old: f5c33c81b021313a1c5fdacd79affeab9b5abd74
+    new: 9591404666c218e3bd4757accb30fbf8e2b0b52e
