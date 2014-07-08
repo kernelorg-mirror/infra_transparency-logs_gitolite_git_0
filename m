@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Tue, 08 Jul 2014 07:17:48 -0000
-Message-Id: <160432808032.22617.10401764951027302506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 08 Jul 2014 08:11:44 -0000
+Message-Id: <160432808042.22617.8601406507830204331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/mm/madv_free_v11
-    old: 0000000000000000000000000000000000000000
-    new: 413fa406ed6856bd895f2ac58158baf11996b3d7
+  - ref: refs/heads/kvm-arm64/be
+    old: e85f41a5175cb8f734f38828a4cfb94a8aba199e
+    new: 00dc3cbf8661e34b9d9b598bf266e11e59a2601c
