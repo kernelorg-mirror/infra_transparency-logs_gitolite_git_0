@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Tue, 08 Jul 2014 09:10:38 -0000
-Message-Id: <160432808113.22617.1746446126117045282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 08 Jul 2014 09:19:15 -0000
+Message-Id: <160432808123.22617.7681180662771212367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 4e776381e0ea81500129ebaa213048e257d79e69
-    new: 52d14c6661bc08ed51c271a5a9ff3210abef98b4
+  - ref: refs/heads/soc-for-v3.17
+    old: bfe4cfa8ae21628267f2b879b4396ee17ea4fd3a
+    new: d358c99838f3cf63ad7536124be4318cc84b11fa
