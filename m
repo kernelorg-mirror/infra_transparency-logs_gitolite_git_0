@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 08 Jul 2014 20:20:48 -0000
-Message-Id: <160432808769.22617.8200020874827870780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 08 Jul 2014 20:23:45 -0000
+Message-Id: <160432808777.22617.10369611844970715165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 2a58b4f88e3e51619916e9d090cbd1bb8d12b632
-    new: baa3c65298c089a9014b4e523a14ec2885cca1bc
+  - ref: refs/heads/driver-core-next
+    old: 606b23ad609c71cfb37eeb972ea4c901034edd3c
+    new: 3aac4502fd3f80dcf7e65dbf6edd8676893c1f46
