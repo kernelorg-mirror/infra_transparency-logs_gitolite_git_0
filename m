@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Tue, 08 Jul 2014 10:38:27 -0000
-Message-Id: <160432808170.22617.9305520268001054047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 08 Jul 2014 10:42:08 -0000
+Message-Id: <160432808177.22617.4647395002282031557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/tick/remove-stale-hrtimer_active
-    old: 0000000000000000000000000000000000000000
-    new: f5c33c81b021313a1c5fdacd79affeab9b5abd74
+  - ref: refs/heads/for-linus
+    old: 525549d7342fca7fca9fc11298b5ab3617b6f730
+    new: 91947d8cc553b3147140334a295218499b77ea92
+  - ref: refs/heads/for-next
+    old: 549d87823564e6edbd2077c2e6c979d17841f691
+    new: 50dd9050e45ce11c575eabcaee8a914caf78fb74
+  - ref: refs/heads/master
+    old: f3935ee356f67b08476bfc436b7bf1cdffe4f4ed
+    new: 3701c5648a251dd04a469731f572bfb5c89366c2
