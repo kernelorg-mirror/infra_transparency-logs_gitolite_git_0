@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 09 Jul 2014 10:25:01 -0000
-Message-Id: <160432810051.22617.12468158975471553068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 09 Jul 2014 10:25:45 -0000
+Message-Id: <160432810061.22617.13187765499016505565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/omap-for-v3.16/tmp-merge-2014-05-19
-    old: 1b6434a177ebb0a3604227649066ec6964077890
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: cd7ca0ec5e046c570497b387332560eb42908cc4
+    new: a55bd29d522729e0cb125474396acdc2a107d4d9
