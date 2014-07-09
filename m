@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/klibc/klibc
-Date: Wed, 09 Jul 2014 18:26:40 -0000
-Message-Id: <160432810858.22617.8487188954507442062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Wed, 09 Jul 2014 18:32:59 -0000
+Message-Id: <160432810866.22617.6492779525504624773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/libs/klibc/klibc
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/master
-    old: 7763dd33e5b8eed4b9e3c583c02c10176fd550d3
-    new: 68848113de73373a7a7ed3aec4ce8d1213e18b35
-  - ref: refs/tags/klibc-2.0.4
-    old: 0000000000000000000000000000000000000000
-    new: a6091eab82b40523699dcffd0ce1083ec951a3f4
+  - ref: refs/heads/for-rmk/perf
+    old: 7171511eaec5bf23fb06078f59784a3a0626b38f
+    new: 4b2974fa6a4a32d390a50e23381a2270a2e0d444
