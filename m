@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Wed, 09 Jul 2014 13:50:09 -0000
-Message-Id: <160432810366.22617.12679441647529388933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 09 Jul 2014 13:54:43 -0000
+Message-Id: <160432810378.22617.985613891706243393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: padovan
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/overlayfs.current
-    old: 17eb601eb5dbc8a2e200872380c03400813d4f1a
-    new: 3e24c881d004f46a1fac2b255f8abe846c42ddcc
+  - ref: refs/heads/for-upstream
+    old: 8a96f3cd22878fc0bb564a8478a6e17c0b8dca73
+    new: 6fea7ad1d338dba592d65423427a997f1b7ff485
