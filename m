@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 09 Jul 2014 20:39:07 -0000
-Message-Id: <160432811080.22617.14438703105966312633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 09 Jul 2014 21:05:13 -0000
+Message-Id: <160432811092.22617.13880617487483923544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/x86/vsyscall
-    old: 8ca75d0afde8d048352f134fa2f240137cbab9d9
-    new: 465c34985bb9823bb4536eb6751197f2d295ca32
+  - ref: refs/heads/master
+    old: a497c3ba1d97fc69c1e78e7b96435ba8c2cb42ee
+    new: 191d385f253a317ed905b06137b48e5990e700cf
