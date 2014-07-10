@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 10 Jul 2014 13:53:21 -0000
-Message-Id: <160432812421.22617.1677555120864074984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Thu, 10 Jul 2014 14:06:04 -0000
+Message-Id: <160432812430.22617.8293626548935505722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/experimental
-    old: f83bf4f34042be29bd51cd4fc678eb012852c763
-    new: af72a9957a8211300d046d6b432c4cc91ac81001
+  - ref: refs/heads/ima-next
+    old: 3b35b2926bea08029ad2ab29d0d32a547eed695d
+    new: c24beb8d1cc2cc0c4986f430eb0c84fe28470f66
