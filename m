@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 10 Jul 2014 18:48:46 -0000
-Message-Id: <160432812833.22617.17724247484644351876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 10 Jul 2014 19:26:45 -0000
+Message-Id: <160432812843.22617.18446162125878282100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/yama-extras
-    old: 4dee00575bcf72eea2fcd79fe662eb9a3c2f22ec
-    new: 7762bba66a84ce746dabd452e7f7b64e3e7f9ded
+  - ref: refs/heads/master
+    old: f43d33858d633746f458cfec8fe68e43295bd700
+    new: 424bfc77b8cb007d180d7c43e0b7154c8ec0e493
