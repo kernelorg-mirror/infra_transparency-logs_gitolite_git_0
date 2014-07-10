@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 10 Jul 2014 13:27:31 -0000
-Message-Id: <160432812391.22617.7657610265581440723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 10 Jul 2014 13:38:54 -0000
+Message-Id: <160432812401.22617.15395461001538071032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/am437x-starterkit
-    old: 11030b30e440458df19736364649f72fcf9797d5
-    new: c70ca974e74948c106a13993a6724e8efd27212f
+  - ref: refs/heads/master
+    old: 2e84d8db91e45964c2b54ccc7da1f9b4bfb1222b
+    new: 12aa4f0a3d0576c554efc770a6e16c8bb897b966
