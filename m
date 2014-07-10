@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 10 Jul 2014 20:50:03 -0000
-Message-Id: <160432812949.22617.17099348507523704429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 10 Jul 2014 20:49:50 -0000
+Message-Id: <160432812956.22617.9229640481526177383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-3.17/drivers
-    old: 6a27b656fc0210e976db362e1368c56db05c8f08
-    new: bf0d6e4a1138e71cafdbbb99cde430eee50c4ff1
   - ref: refs/heads/for-next
-    old: 49b3f10e2cf5c1c25d2ce33ab255cff8a8096ce6
-    new: b0adcfe80363b0981565b4427e55d8eff6adbf53
+    old: ae1c1bfdf8e13ce13b15938d2a558fbefce7ffce
+    new: 6d8ab3edc3ea5552f3964cfd005936744c701b57
