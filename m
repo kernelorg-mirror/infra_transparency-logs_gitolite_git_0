@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 10 Jul 2014 20:21:39 -0000
-Message-Id: <160432812930.22617.16597209034169444238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 10 Jul 2014 20:24:05 -0000
+Message-Id: <160432812941.22617.7651647323943711929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/tglx/timers/core
-    old: 0000000000000000000000000000000000000000
-    new: be11e6d86081aa6328eaa4fe6dd14ccf39a023c8
+  - ref: refs/heads/drop_request_and_ioremap
+    old: 2b700c4758528c82d1a410b090cb3930b6162aa3
+    new: 0000000000000000000000000000000000000000
