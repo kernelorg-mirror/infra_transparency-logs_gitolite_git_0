@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
-Date: Thu, 10 Jul 2014 06:51:37 -0000
-Message-Id: <160432811868.22617.6741932543297561675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Thu, 10 Jul 2014 06:55:34 -0000
+Message-Id: <160432811877.22617.7796598903849244816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/master
-    old: d9daa24720891a88bedb93928f57767da96e5c80
-    new: a12f78c582b5a7a549fbee1a58d5778e651764ad
+  - ref: refs/heads/spear/pcie-support-v9
+    old: 0000000000000000000000000000000000000000
+    new: 934b66b07a4b7ad8c3f884337a5a2991a003be56
