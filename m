@@ -1,37 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Thu, 10 Jul 2014 10:32:34 -0000
-Message-Id: <160432812235.22617.9052553560203313821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 10 Jul 2014 10:34:11 -0000
+Message-Id: <160432812243.22617.1868911492119529614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/ux500-devicetree-v3.16-1
-    old: 0000000000000000000000000000000000000000
-    new: 1cf3a6e4f1fd964b2086b941b2fe3af3daa50cc3
-  - ref: refs/tags/v3.15
-    old: 0000000000000000000000000000000000000000
-    new: 8a4cee2f8086eee3cb0971e6ff46579e87d843eb
-  - ref: refs/tags/v3.15-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 6b80f7f7e624b97f196fb7e69a70f5dbc60f8fb8
-  - ref: refs/tags/v3.15-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 822729b4fa5db475925a364b454c0e701a2f74f1
-  - ref: refs/tags/v3.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b79831e695f2e100b056794ed586eca25ee13ddb
-  - ref: refs/tags/v3.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d2d9c4d67d98c18cbe96b84ba8cb3edc2a1eb59e
-  - ref: refs/tags/v3.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: dee9ef9e4858ca40b659cbec3204f3dd2ab4acca
-  - ref: refs/tags/v3.16-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5f55a97431e1c38ecfcaf7a7657443b2ae0c1fe5
+  - ref: refs/heads/perf/core
+    old: 8b5b584daf3b92fc5cdc83919e64231817d2f5a7
+    new: d243144af0b52fc5164a0823194f29a5979e236c
