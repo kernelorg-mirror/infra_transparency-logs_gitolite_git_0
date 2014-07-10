@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
-Date: Thu, 10 Jul 2014 15:07:27 -0000
-Message-Id: <160432812477.22617.18434827799855658592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 10 Jul 2014 15:54:17 -0000
+Message-Id: <160432812486.22617.12367021493107147703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/qemu-kvm
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/uq/master
-    old: dbb832225a40fdc4f518466a6e34817ee6e59988
-    new: 0a58991a5f7efd6eb8a66643f4fd894b9c6874b7
+  - ref: refs/heads/rcu/dev
+    old: 9b3fa981692c47399a15d050be64f53f2a4ee95a
+    new: af72a9957a8211300d046d6b432c4cc91ac81001
+  - ref: refs/heads/rcu/next
+    old: 9b3fa981692c47399a15d050be64f53f2a4ee95a
+    new: af72a9957a8211300d046d6b432c4cc91ac81001
+  - ref: refs/heads/dev.2014.07.09c
+    old: 0000000000000000000000000000000000000000
+    new: af72a9957a8211300d046d6b432c4cc91ac81001
