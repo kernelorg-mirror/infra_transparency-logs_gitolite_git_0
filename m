@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Thu, 10 Jul 2014 20:07:30 -0000
-Message-Id: <160432812916.22617.1321638028526194287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 10 Jul 2014 20:21:39 -0000
+Message-Id: <160432812930.22617.16597209034169444238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/maint
-    old: 30db7954c7165bc77693054f135a1466f2594027
-    new: 599915f080dc0f62a3e800c5bc8fe31ae8b45707
+  - ref: refs/heads/tglx/timers/core
+    old: 0000000000000000000000000000000000000000
+    new: be11e6d86081aa6328eaa4fe6dd14ccf39a023c8
