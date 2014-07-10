@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Thu, 10 Jul 2014 16:34:53 -0000
-Message-Id: <160432812520.22617.14388743928503025187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 10 Jul 2014 16:41:37 -0000
+Message-Id: <160432812529.22617.2487427900970037348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/dynamic_fw
-    old: 8bb495e3f02401ee6f76d1b1d77f3ac9f079e376
-    new: aca11bcbd2fb06dbd2225b34556901e635f0b5ad
+  - ref: refs/heads/testing/next
+    old: b6680c156f134a0ad78b73328f80261ccba16c46
+    new: 66847062a6e33fa54b98714c7c954353e2596645
