@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Thu, 10 Jul 2014 23:24:11 -0000
-Message-Id: <160432813287.22617.14972023805204619370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 10 Jul 2014 23:24:52 -0000
+Message-Id: <160432813297.22617.4611694942009060510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/for-next
-    old: b468ba0ec8e11c623deef5cffa7e268e6a381d63
-    new: 1858942aece6024929079d14ed9f49060a8f66a0
-  - ref: refs/heads/v3.16-samsung-fixes-3
-    old: be0b420ad6123e587738a67a9eff3ec213a57604
-    new: bed7118988ef48063c72f67cc2701c72663b3870
-  - ref: refs/heads/v3.17-next/cleanup-samsung
-    old: fa2c524272b3b1cf5ebbf9f77a2ff4c8e156cfa6
-    new: 61644d62b3cde17448150560657b332cb8d72206
+  - ref: refs/heads/maint
+    old: c2f7b1026e33e308782fcb1b60e3d7af107fdc18
+    new: 8693e1cc2f0778954eb8aef5af9d98ac7b0c7dbb
+  - ref: refs/heads/master
+    old: 81e776d92bb19a4fab12dcc537adfd543468d7d0
+    new: 66f467c3e6aa9c1e28eaf7b71cea5e452fc104e8
+  - ref: refs/heads/next
+    old: 1239da9a9c5008afd6d0ee04721dd7785372258c
+    new: 89667f204ba3d1427489ea6073d301d30b203fd7
+  - ref: refs/heads/pu
+    old: 6715b30e8600e0130a3511340acf1dadfab7171f
+    new: 6cd2bc0d20777a0d6d586dfe11b91b9b72d723da
