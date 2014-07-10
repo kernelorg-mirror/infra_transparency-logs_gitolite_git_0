@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 10 Jul 2014 22:18:27 -0000
-Message-Id: <160432813140.22617.1684964559902101094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 10 Jul 2014 22:34:32 -0000
+Message-Id: <160432813147.22617.5349216389613287670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 6f8a1031eeaf2a7e2994cd39086793270aff0a44
-    new: 1db121d6584166a9a8ef4a6c52e23151c764d5b5
+  - ref: refs/heads/x86/vdso_sections
+    old: 43195c947d64c1e5c2c5889751d0212801248675
+    new: 1caebe8aaa63a9fb2937f41bbe59af284ddcf6c2
