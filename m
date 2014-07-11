@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 11 Jul 2014 13:37:57 -0000
-Message-Id: <160432813892.22617.7669653512362452276@gitolite.kernel.org>
+Date: Fri, 11 Jul 2014 13:38:15 -0000
+Message-Id: <160432813900.22617.7573449659840148586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: thierry.reding
 repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/for-3.17/dt
-    old: 1dc1d52610802e5b0743dd044fa3a4fb1aa22999
-    new: 5beb41575bc03c9a9992a0d98e561dc8ebb641b4
+  - ref: refs/heads/for-next
+    old: 545617fb69e4a2ee88a4b8031a9e8abaa993f342
+    new: bbcfcc8541a433d76d2f6da5a303ee5c48e82666
