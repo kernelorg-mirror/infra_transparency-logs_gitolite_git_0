@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Fri, 11 Jul 2014 15:01:58 -0000
-Message-Id: <160432814034.22617.16185125785907695255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 11 Jul 2014 15:25:09 -0000
+Message-Id: <160432814041.22617.1482115955840108688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/for-next
-    old: 39fd3f99aba3f7683fc9b62e916e4c886a1cb6b0
-    new: eae266a284f370d40c50dbed7a988a744bab0d44
+  - ref: refs/tags/rcar-gen2/v1.5.0
+    old: 0000000000000000000000000000000000000000
+    new: 592972bc772aafe5e186ce75082fbdd8158e42a1
+  - ref: refs/heads/bsp/v3.10.31-ltsi/rcar-gen2-1.5.0
+    old: 0000000000000000000000000000000000000000
+    new: d18a39b9b72ea70493f3e459d54182a810e6f033
