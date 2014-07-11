@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 11 Jul 2014 18:31:19 -0000
-Message-Id: <160432814316.22617.10559813113944223553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Fri, 11 Jul 2014 18:31:27 -0000
+Message-Id: <160432814325.22617.1461829273302704214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/hle315/abort-fixes
-    old: 9c94f2bc5c883f0ac7939d342267f512897115a9
-    new: 06f618cfb0af567edb98200894a7c9d6aca1e677
-  - ref: refs/heads/hle315/combined
-    old: e617f6c7ee74e8113b6b342aa64de4ce68cc607c
-    new: 34f786e47a1a60d82e65b4cc32d370589d521b99
+  - ref: refs/heads/pci
+    old: 3f0838ab8557c6071a5931183b2d7fed568cd35c
+    new: 75902802c26267b7d1d6948d81c907e2432f0a94
