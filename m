@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
-Date: Fri, 11 Jul 2014 06:20:36 -0000
-Message-Id: <160432813481.22617.8866880662910686765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 11 Jul 2014 07:07:29 -0000
+Message-Id: <160432813488.22617.15261504957237706012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/kgraft
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/kgraft
-    old: c21ae441f3c7d2afdc1d6bb9a0d3788d056f01a8
-    new: b3af390425d4791412fab46ab3e3c715eae30e1d
+  - ref: refs/tags/next-20140411
+    old: bc3b0729b5108a12e3639d394cac616dfff60e8c
+    new: 0000000000000000000000000000000000000000
