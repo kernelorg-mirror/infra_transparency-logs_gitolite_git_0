@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y
-Date: Fri, 11 Jul 2014 12:35:16 -0000
-Message-Id: <160432813740.22617.13235558663922283257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Fri, 11 Jul 2014 12:36:31 -0000
+Message-Id: <160432813751.22617.405886638724054142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/linux-3.2.y
-    old: 6b3965a54357210adb2c5cf15a42083ef31aab56
-    new: e9b1a5ca4be235d1eef84c754f78f53b1ca1a242
   - ref: refs/heads/master
-    old: 6b3965a54357210adb2c5cf15a42083ef31aab56
-    new: e9b1a5ca4be235d1eef84c754f78f53b1ca1a242
-  - ref: refs/tags/v3.2.61
-    old: 0000000000000000000000000000000000000000
-    new: 459a2a83e2b5133dc74e054672f95798ca0dda46
+    old: 8d04581b7fe39c3613768bf424314a796aab1a0b
+    new: f8f5426b10e8d5104e262ccd270f41b65fbff7d3
