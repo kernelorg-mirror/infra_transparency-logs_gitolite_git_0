@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 11 Jul 2014 21:04:55 -0000
-Message-Id: <160432814501.22617.16137112230663250064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 11 Jul 2014 21:08:27 -0000
+Message-Id: <160432814512.22617.17839509513356943185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/hle315/abort-fixes
-    old: b075df0c8d8796367e2e52ef8e46fb35e32693c2
-    new: 3af0f3052f75c196d0279bb74474445937f888fe
-  - ref: refs/heads/hle315/combined
-    old: 34f786e47a1a60d82e65b4cc32d370589d521b99
-    new: 7e37bf60dfa313a71e7fca51727a4d3294b397a6
+  - ref: refs/heads/master
+    old: 5e6438db34d522ee1c78b5d4c1c35a4a3bbd5054
+    new: a2f983f83b0f66a74a045d36eb84e2f01bb950c7
