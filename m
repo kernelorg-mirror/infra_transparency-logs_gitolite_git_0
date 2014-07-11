@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Fri, 11 Jul 2014 12:36:31 -0000
-Message-Id: <160432813751.22617.405886638724054142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 11 Jul 2014 12:39:56 -0000
+Message-Id: <160432813762.22617.13189840692898094064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 8d04581b7fe39c3613768bf424314a796aab1a0b
-    new: f8f5426b10e8d5104e262ccd270f41b65fbff7d3
+  - ref: refs/heads/topic/efm32
+    old: 0000000000000000000000000000000000000000
+    new: 10ed7e9847b62043ab488dbb3ff6cd9f26038568
