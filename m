@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 11 Jul 2014 13:43:16 -0000
-Message-Id: <160432813940.22617.8456495103851820303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 11 Jul 2014 13:44:32 -0000
+Message-Id: <160432813949.22617.1730734182678500611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-next
-    old: fac810e1487c6601f4eca780f28926bed2fe0ede
-    new: fdc82f81a4e752b853ee02a7efff2899acd09b97
+  - ref: refs/heads/for-linus
+    old: 09869de57ed2728ae3c619803932a86cb0e2c4f8
+    new: 7a7a3b45fed9a144dbf766ee842a4c5d0632b81d
