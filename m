@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sat, 12 Jul 2014 01:43:20 -0000
-Message-Id: <160432814903.22617.16986831616755133377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Sat, 12 Jul 2014 02:02:32 -0000
+Message-Id: <160432814910.22617.36676190134225504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/staging-next
-    old: 568414f1ee340626482fa3bbeb2786525835d0c4
-    new: f81d2eaa558b5134d70682f5781064a930793de6
+  - ref: refs/heads/master
+    old: c248232b6b7917739603a8f56f9a6b9b45c672d2
+    new: 726c23d51ab00cf56787a1a4f52d15d08eb2f364
