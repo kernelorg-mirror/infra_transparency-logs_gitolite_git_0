@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Sat, 12 Jul 2014 00:52:33 -0000
-Message-Id: <160432814761.22617.2730461954890127635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Sat, 12 Jul 2014 01:04:05 -0000
+Message-Id: <160432814773.22617.6317084498736946046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/driver-core-next
-    old: b23b35445ec82cde8afac8ba86b57a66a5fa1734
-    new: d8e1e01289316552bd5037aaa1f5a0e8d22b0eb3
+  - ref: refs/heads/linux-3.15
+    old: 0000000000000000000000000000000000000000
+    new: 15f9506c53b22968f5af8eaae525b1cbd069b622
