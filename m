@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Sat, 12 Jul 2014 21:49:15 -0000
-Message-Id: <160432815275.22617.14848482891332687074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
+Date: Sat, 12 Jul 2014 21:52:17 -0000
+Message-Id: <160432815284.22617.65711315526659769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: pshelar
+repo: pub/scm/linux/kernel/git/pshelar/openvswitch
 changes:
   - ref: refs/heads/master
-    old: 5182dc7c3df8897aaff42515b1ef9964b984757d
-    new: 3672e43fe62a335a765a3191842bc8c1eb4afd60
+    old: 0c200ef94c9492205e18a18c25650cf27939889c
+    new: 279f64b7a771d84cbdea51ac2f794becfb06bcd4
