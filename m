@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sat, 12 Jul 2014 20:35:04 -0000
-Message-Id: <160432815232.22617.8573373682390430124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sat, 12 Jul 2014 20:37:26 -0000
+Message-Id: <160432815239.22617.6437397533985667135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/for_linus_stable
+  - ref: refs/tags/usb-3.16-rc5
     old: 0000000000000000000000000000000000000000
-    new: bf40c92635d63fcc574c52649f7cda13e0418ac1
+    new: 051cfda6727b95e0a1e795a61447f743cad7e5c3
