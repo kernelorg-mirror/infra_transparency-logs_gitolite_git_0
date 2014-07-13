@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sun, 13 Jul 2014 22:50:21 -0000
-Message-Id: <160432816154.22617.6246937136956479832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 13 Jul 2014 23:18:32 -0000
+Message-Id: <160432816163.22617.5758595236837578890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v3.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
+  - ref: refs/heads/master
+    old: 11725e12d7ed86787f11b8ff3253bb8cdb22add8
+    new: 7b773e794bc037eb525849257c724e08bcb270fc
