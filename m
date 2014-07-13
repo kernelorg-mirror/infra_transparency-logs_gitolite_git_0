@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 13 Jul 2014 15:48:40 -0000
-Message-Id: <160432815639.22617.10246389310126878857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Sun, 13 Jul 2014 17:01:41 -0000
+Message-Id: <160432815650.22617.18241582894928343542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/rcu/dev
-    old: af72a9957a8211300d046d6b432c4cc91ac81001
-    new: ea23b09aad1aca412d01398b237b396bf232d21b
-  - ref: refs/heads/rcu/next
-    old: af72a9957a8211300d046d6b432c4cc91ac81001
-    new: ea23b09aad1aca412d01398b237b396bf232d21b
-  - ref: refs/heads/dev.2014.07.13a
-    old: 0000000000000000000000000000000000000000
-    new: ea23b09aad1aca412d01398b237b396bf232d21b
+  - ref: refs/heads/for-next
+    old: dd5ac96be8eb7baa458f54696c67a732075d426d
+    new: e082dbeccab6dfa703b6f0a27a66c17fd53ed8aa
