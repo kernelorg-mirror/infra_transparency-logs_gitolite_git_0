@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 13 Jul 2014 22:30:21 -0000
-Message-Id: <160432816068.22617.2820999719123476942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sun, 13 Jul 2014 22:32:11 -0000
+Message-Id: <160432816078.22617.8398821669631185638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/v3.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d2d9c4d67d98c18cbe96b84ba8cb3edc2a1eb59e
-  - ref: refs/tags/v3.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: dee9ef9e4858ca40b659cbec3204f3dd2ab4acca
-  - ref: refs/tags/v3.16-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5f55a97431e1c38ecfcaf7a7657443b2ae0c1fe5
-  - ref: refs/tags/v3.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
+  - ref: refs/heads/master
+    old: cd3de83f147601356395b57a8673e9c5ff1e59d1
+    new: 1795cd9b3a91d4b5473c97f491d63892442212ab
+  - ref: refs/heads/staging-linus
+    old: bdac8ca90e07edde8bbef5396784f7011e6e5b8d
+    new: 1795cd9b3a91d4b5473c97f491d63892442212ab
+  - ref: refs/heads/staging-next
+    old: db7c17ecbf4d6328597047c4e4d6e8914945477c
+    new: 589e1d10ff27c61669cc74a43620e6e769ea79dd
