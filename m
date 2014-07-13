@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sun, 13 Jul 2014 18:28:43 -0000
-Message-Id: <160432815705.22617.5840790934733308051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 13 Jul 2014 18:40:11 -0000
+Message-Id: <160432815716.22617.3282478210472997583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: 5692888bf12b10cde4d5b9b64acf20c0fa30427d
-    new: 387cf0340311cc2a9571977dee15229e8c2418e0
+  - ref: refs/heads/master
+    old: 4d6c705bbd9e845bcfbe119bb017a5653c0d9efb
+    new: e03ab5199df597d3f1737ef638a7f692daaaef9f
