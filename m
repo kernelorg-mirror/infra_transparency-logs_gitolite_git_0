@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
-Date: Sun, 13 Jul 2014 22:16:51 -0000
-Message-Id: <160432816002.22617.2522113521170300265@gitolite.kernel.org>
+Date: Sun, 13 Jul 2014 22:17:00 -0000
+Message-Id: <160432816013.22617.4925353016590709232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: rw
 repo: pub/scm/linux/kernel/git/rw/misc
 changes:
   - ref: refs/heads/signal_v3
-    old: cbb0cd8c56fad4f1290fc5ea1efb1eea2a4c5fd9
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: c5bd5b88252415f7bed9fb9b58a9c829a525dba3
