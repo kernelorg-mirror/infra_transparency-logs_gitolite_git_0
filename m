@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Sun, 13 Jul 2014 18:59:46 -0000
-Message-Id: <160432815747.22617.6371772198334669823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 13 Jul 2014 19:01:15 -0000
+Message-Id: <160432815757.22617.5801636545826163608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/firewire-updates
-    old: ad704b7de228d93a5df9920ad98fb1119b7d2968
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/togreg
+    old: 77a533c73f032050be8b447828358a228a0a5736
+    new: 90c5f2d1b8212dde11a3dcc9e87ba3593beeb3ac
