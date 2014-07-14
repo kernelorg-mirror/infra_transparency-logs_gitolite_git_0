@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Mon, 14 Jul 2014 05:38:09 -0000
-Message-Id: <160432816280.22617.3395954318553104687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 14 Jul 2014 05:49:59 -0000
+Message-Id: <160432816287.22617.3378299187173967412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/spear/pcie-support-v10
-    old: 0000000000000000000000000000000000000000
-    new: f6e670a3b62d23722d04e801244a068755a45b7a
+  - ref: refs/heads/master
+    old: 279f64b7a771d84cbdea51ac2f794becfb06bcd4
+    new: 66568b392539fc8224f4d7070a55d56e9d13c150
