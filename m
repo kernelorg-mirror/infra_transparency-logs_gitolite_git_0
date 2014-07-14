@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Mon, 14 Jul 2014 15:29:30 -0000
-Message-Id: <160432816658.22617.16814205817370698108@gitolite.kernel.org>
+Date: Mon, 14 Jul 2014 15:29:45 -0000
+Message-Id: <160432816668.22617.16888904829828059063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: tj
 repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/master
-    old: d91d66e88ea95b6dd21958834414009614385153
-    new: 4f440cd534359f689cb577c68f8491d1eddf0b76
-  - ref: refs/heads/review-dfl_files-v2
-    old: 0000000000000000000000000000000000000000
-    new: b1e8173ee1881253e5d2fd5a5e19c4cc78303567
+  - ref: refs/heads/tmp
+    old: 9c5bd80c2be7dbc18b94e4ed1bb6ac33f8563406
+    new: 5b1e0e5d182a87c1b97c942b9a08c4ce2a77c42d
