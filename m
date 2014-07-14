@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 14 Jul 2014 17:28:59 -0000
-Message-Id: <160432816840.22617.9098053496064412917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Mon, 14 Jul 2014 17:26:42 -0000
+Message-Id: <160432816847.22617.17477609578497952283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/topic/rockchip
-    old: 1b21572f8fd791f5b54e5989bc8e0cc5308d2e6c
-    new: 4c5258acfe7115382808a6697596b5efb91e2380
+  - ref: refs/heads/next
+    old: e32634f5d57f1dce88624b70a6d625915f6ea09e
+    new: 0000000000000000000000000000000000000000
