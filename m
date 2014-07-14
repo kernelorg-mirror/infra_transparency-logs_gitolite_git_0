@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 14 Jul 2014 18:36:09 -0000
-Message-Id: <160432817120.22617.11057144434387724085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Mon, 14 Jul 2014 18:39:19 -0000
+Message-Id: <160432817127.22617.12484750591324727938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: e67d1d165a79c4b2222f5cf21a22b5b2d43d3dff
-    new: 15638af6045af4d5ceed142b201eb09c3698b887
+  - ref: refs/heads/intel/adsp-v3.16-dev
+    old: a1430ba1a278b1a05d7acb7fec6cec977119352f
+    new: 1355e2f89614d1c638d8751d9aa9e0253c74b40d
