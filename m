@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 14 Jul 2014 07:52:41 -0000
-Message-Id: <160432816343.22617.16723664111444163131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 14 Jul 2014 09:07:39 -0000
+Message-Id: <160432816351.22617.15010798020434095401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/linux-3.14
-    old: 7e1d43be3f16ee83a85fa1037434f640fe237c7d
-    new: b3018b7466b8093a44d11c9f0771ccbb710af5c3
+  - ref: refs/heads/next
+    old: a497c3ba1d97fc69c1e78e7b96435ba8c2cb42ee
+    new: 7c474f71b786c665ecd17f7267a4e4d05a2b7cfe
