@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 15 Jul 2014 07:52:00 -0000
-Message-Id: <160432817815.22617.187612137022873519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Tue, 15 Jul 2014 08:18:44 -0000
+Message-Id: <160432817825.22617.16664304096494311804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/perf/core
-    old: d243144af0b52fc5164a0823194f29a5979e236c
-    new: bac6010318ce0ff3111035ff9ab962ea006d14ee
+  - ref: refs/heads/testing
+    old: 1759389e8af46d724220785bf710b7bdbebdfa48
+    new: 07a0561f6f9753a47af2b4d5882a993ab72ce7f5
