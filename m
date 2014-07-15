@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Tue, 15 Jul 2014 20:11:18 -0000
-Message-Id: <160432818725.22617.9871951096158830115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Tue, 15 Jul 2014 20:18:59 -0000
+Message-Id: <160432818735.22617.1438612915706831284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
   - ref: refs/heads/master
-    old: 646ae6cb1f259f96958868d69de8d7c762ad7478
-    new: 57bb768ff5236b01ea48d2c305af862edd5aa71d
+    old: 9c30595275d2539a8c390d9838f23f5963631743
+    new: 75e777a0eec1d97071a47b3c6efcf21520e588e4
