@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Tue, 15 Jul 2014 16:09:36 -0000
-Message-Id: <160432818477.22617.4197413988600371082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 15 Jul 2014 16:20:43 -0000
+Message-Id: <160432818484.22617.7305071573054103144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/next
-    old: b50a7cee9532e9b17e8a90b022121188c9fc718c
-    new: 997cea56672faf5521cd5718281b99d4e6afdb2d
+  - ref: refs/heads/x86/sigcontext
+    old: a13ebdd57378120348f40cbe12d9b1705d189434
+    new: 08bf951548224b92c0316c93cf0064d90e392578
