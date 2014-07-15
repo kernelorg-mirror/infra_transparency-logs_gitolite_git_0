@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 15 Jul 2014 13:20:01 -0000
-Message-Id: <160432818171.22617.11848625579528291001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 15 Jul 2014 13:22:06 -0000
+Message-Id: <160432818181.22617.5705317754242372938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/kvm-s390-20140715
-    old: 49b3235867a7412c85962b136d19e2e5b8660cfe
-    new: b9ce12ddfe46910b4fe58db3e5af9944581882db
+  - ref: refs/tags/trace-fixes-v3.16-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 90ffef3444676e11fa1e3850cd375504e6726412
