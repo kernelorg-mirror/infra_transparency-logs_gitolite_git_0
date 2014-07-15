@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 15 Jul 2014 15:59:30 -0000
-Message-Id: <160432818463.22617.4768754145309525721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
+Date: Tue, 15 Jul 2014 16:01:40 -0000
+Message-Id: <160432818470.22617.836047009733884914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: pshelar
+repo: pub/scm/linux/kernel/git/pshelar/openvswitch
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: 5f8bf2d263a20b986225ae1ed7d6759dc4b93af9
-    new: f0160a5a2912267c02cfe692eac955c360de5fdf
+  - ref: refs/heads/net_next_ovs
+    old: 3dec4774b6343e5db5d346f1f05c6a883e0069db
+    new: 0000000000000000000000000000000000000000
