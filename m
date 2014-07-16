@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 16 Jul 2014 13:01:29 -0000
-Message-Id: <160432819738.22617.15894102470846170462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 16 Jul 2014 13:12:16 -0000
+Message-Id: <160432819746.22617.17989200424247378731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/next-new-file
-    old: 0000000000000000000000000000000000000000
-    new: 5f3a05b903322921f3672601bdd406afb3f9023c
+  - ref: refs/heads/master
+    old: 97ea25442bbc61d245ce562758a69afd134ec660
+    new: 0f1ef1e0030b2b8d8b3eb318a68d72545d2330e2
