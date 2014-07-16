@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 16 Jul 2014 15:22:25 -0000
-Message-Id: <160432819898.22617.17324947217110423236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
+Date: Wed, 16 Jul 2014 15:24:35 -0000
+Message-Id: <160432819906.22617.1526421559438606041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mmarek
+repo: pub/scm/linux/kernel/git/mmarek/kbuild
 changes:
-  - ref: refs/heads/cleanup-boards-for-v3.17
-    old: 892bbc041b126fd388eab2d493e3c5bc3a04a4fa
-    new: 53b04e7fb3b28517ff86a7ac9fcff86101fe6d5a
-  - ref: refs/heads/defconfig-for-v3.17
-    old: 9118a3aeb7bf9d873ca385fd7f9b18d26f7a774d
-    new: 92db2b7af591d3c3212183a34856b4cb190b6999
-  - ref: refs/heads/devel
-    old: 56102801cfb7b3a9fe04dbe898c888f70af12fd1
-    new: 935874d72330cac926a45c1864e2481ed0efff9f
-  - ref: refs/heads/next
-    old: 3c0731f079879d8b0397d1878193087eb8ef5e13
-    new: 1b6ff88403adcd5a62b72bde48f14509d64448f2
+  - ref: refs/heads/for-next
+    old: 6296fcc8a6691c2450a607eef68af1995ba33f35
+    new: cf207dde8ee1c6b8b4d871307c535c7469e3dfa1
+  - ref: refs/heads/kbuild
+    old: 9d5db8949f1ecf4019785b04d8986835d3c0e99e
+    new: 1791ff7179f689cb54182a1215686f8138850412
+  - ref: refs/heads/misc
+    old: 7171511eaec5bf23fb06078f59784a3a0626b38f
+    new: 3f1d9a6cec011b0a25a5dff5d9e5012a459ef02f
