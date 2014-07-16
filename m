@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/virtio-serial
-Date: Wed, 16 Jul 2014 09:03:54 -0000
-Message-Id: <160432819540.22617.12275704471605836077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 16 Jul 2014 09:04:22 -0000
+Message-Id: <160432819548.22617.1670360168781262794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/virtio-serial
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-2.1
-    old: 505ac20a4baa22acc3276bccec5aae3b0256edfe
-    new: 57d84cf35302fe51789c18354bf09a521bb603df
+  - ref: refs/heads/master
+    old: 2d3c2260e7ef0b21f7f0db0fbfee0b092e1202f8
+    new: e804d25d4a07c0ff9e5e1c58ea5ee67232aa9af8
