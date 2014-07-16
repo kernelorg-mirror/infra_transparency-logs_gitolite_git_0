@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 16 Jul 2014 17:41:30 -0000
-Message-Id: <160432820024.22617.12231159498236304311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 16 Jul 2014 17:51:17 -0000
+Message-Id: <160432820032.22617.4584737820530734415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/sync_rand_seed
-    old: 8702907e2f52f456ce009b8a9b2b22ac499f76db
-    new: 41bda972a30681c0e7a2cd8a34e9d64ee8e275c1
+  - ref: refs/heads/testing/next
+    old: 8ecef00fe1f33658ee36e902dba6850b51312073
+    new: 55f7840ac4c6224263d88014b69f8cd35fa66817
