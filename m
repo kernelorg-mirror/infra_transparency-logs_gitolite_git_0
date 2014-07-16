@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 16 Jul 2014 21:52:57 -0000
-Message-Id: <160432820580.22617.9523136217237794804@gitolite.kernel.org>
+Date: Wed, 16 Jul 2014 21:53:04 -0000
+Message-Id: <160432820591.22617.7317201553949385436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/format-security
-    old: e1bf25837e18e59e5f10f71d2f4badde06fe60cb
-    new: 219037c4b74c61dfcf03e2e6c0af1a96e9d411b7
+  - ref: refs/heads/fw-restrict
+    old: 3803210148104c93f69b210d9d6d8c5eb1e001db
+    new: 594a2461d081a07c1b945120895069e3236a8d20
