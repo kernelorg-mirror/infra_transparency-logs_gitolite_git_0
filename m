@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 16 Jul 2014 04:56:20 -0000
-Message-Id: <160432819153.22617.11432274256478558603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
+Date: Wed, 16 Jul 2014 05:34:30 -0000
+Message-Id: <160432819164.22617.5484915687166584553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: pshelar
+repo: pub/scm/linux/kernel/git/pshelar/openvswitch
 changes:
-  - ref: refs/heads/staging-next
-    old: 33e9ab3d4dc00ea67ae1267060de42e949326347
-    new: a2c14e9712252fb6fd365b6cde3df4eaa1950ef6
+  - ref: refs/heads/net_next_ovs
+    old: 1f67a679172387feef0ff84e9cda53a7fc52e575
+    new: 0000000000000000000000000000000000000000
