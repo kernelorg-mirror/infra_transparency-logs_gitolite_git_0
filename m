@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
-Date: Wed, 16 Jul 2014 06:55:26 -0000
-Message-Id: <160432819221.22617.5181312480229662640@gitolite.kernel.org>
+Date: Wed, 16 Jul 2014 07:01:07 -0000
+Message-Id: <160432819233.22617.18254598495094916973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: realmz6
 repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
 changes:
   - ref: refs/heads/for-linus
-    old: 51fdc6bf98802eb7019ec94dfd82f0e6cd1c82a8
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 19ba66d4c2692590d6ffc4fafddbedf4f3f04cd2
