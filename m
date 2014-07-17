@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
-Date: Thu, 17 Jul 2014 22:27:29 -0000
-Message-Id: <160432821761.22617.4373256359426342070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 17 Jul 2014 22:47:01 -0000
+Message-Id: <160432821769.22617.12122326036615927532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pshelar
-repo: pub/scm/linux/kernel/git/pshelar/openvswitch
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 279f64b7a771d84cbdea51ac2f794becfb06bcd4
-    new: 9cc63db5e1f2f1c387f1a4c9983cf1364fe4ef95
+  - ref: refs/heads/tglx/timers/core
+    old: 80e33839be68d4d0975096827df25fc0606f3d49
+    new: cd5618ce6d03000bc92f193f8b0f9f45dc730e39
