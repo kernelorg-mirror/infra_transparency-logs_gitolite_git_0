@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Thu, 17 Jul 2014 10:00:02 -0000
-Message-Id: <160432821151.22617.37900902467091618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 17 Jul 2014 10:14:26 -0000
+Message-Id: <160432821162.22617.16942528421384302047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/wilson/capsule
-    old: 0000000000000000000000000000000000000000
-    new: 588b8cec81aa745df75bde63bbd828f10b9ec08d
+  - ref: refs/heads/master
+    old: 02f3e25457915728624b976b0382601b5605ad64
+    new: 093facf3634da1b0c2cc7ed106f1983da901bbab
