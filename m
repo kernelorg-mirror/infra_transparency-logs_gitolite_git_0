@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 17 Jul 2014 13:47:04 -0000
-Message-Id: <160432821325.22617.11021872950093888884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 17 Jul 2014 14:37:53 -0000
+Message-Id: <160432821333.22617.5780862280247727712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 35618935f0c008b891a1585939b0c357e40d42e6
-    new: a5911a51c65730f5a9ca47ac34f59df6966b7a96
+  - ref: refs/heads/master
+    old: fecc1d69e5a12c305d93e7dca64bd690a1fe8ff5
+    new: f4eb0d98048d51a0782d4a7137f699de174a65e4
