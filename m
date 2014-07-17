@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 17 Jul 2014 14:48:53 -0000
-Message-Id: <160432821342.22617.17457317749881473985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 17 Jul 2014 15:12:13 -0000
+Message-Id: <160432821349.22617.2930331639915080341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/for-next
-    old: d048a8c7b509f35dd351e1415fe49fa99e4cb7ef
-    new: f621b560eaa4bd139421b2515bfd16043bf56848
+  - ref: refs/heads/v3.12-rt
+    old: 09523f99794f9ec158411c6565162d8432303d8a
+    new: e0c7cbcada84aa70709673b0d0fba0ca5d11cb01
+  - ref: refs/tags/v3.12.24-rt38
+    old: 0000000000000000000000000000000000000000
+    new: d93b8236f25f663d4d5248475a27347361ecb2bb
