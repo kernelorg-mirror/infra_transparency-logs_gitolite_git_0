@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 18 Jul 2014 07:40:49 -0000
-Message-Id: <160432822523.22617.1949568797168301193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 18 Jul 2014 07:48:57 -0000
+Message-Id: <160432822531.22617.11925787307248581622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: 0000000000000000000000000000000000000000
-    new: ff9c5422d8ebae60bafedf8608ec54d4d87a6bc0
+  - ref: refs/heads/master
+    old: 97dc94f1d933c9df2c0b327066ea130c0e92083f
+    new: 1d4cc30c86301543a09ff4118a36044546c7cfa1
