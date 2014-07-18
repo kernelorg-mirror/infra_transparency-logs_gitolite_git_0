@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 18 Jul 2014 18:58:29 -0000
-Message-Id: <160432823250.22617.555824980329624832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 18 Jul 2014 18:58:46 -0000
+Message-Id: <160432823257.22617.12891553711505391820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 918179699e4a9b5e42ae66fc179f3b9e6f97c33d
-    new: 770d957ee3bb7ea0b9402f8b508c647855faf264
-  - ref: refs/heads/rcu/next
-    old: 918179699e4a9b5e42ae66fc179f3b9e6f97c33d
-    new: 770d957ee3bb7ea0b9402f8b508c647855faf264
-  - ref: refs/heads/dev.2014.07.18a
-    old: 0000000000000000000000000000000000000000
-    new: 770d957ee3bb7ea0b9402f8b508c647855faf264
+  - ref: refs/remotes/linus/master
+    old: b6603fe574af289dbe9eb9fb4c540bca04f5a053
+    new: 59ca9ee42838d0f597137cf811e47eaf42fdcb69
+  - ref: refs/remotes/security/next
+    old: b6b8a371f5541c2b839caba84fede693f3fcc43d
+    new: 32c2e6752ff0f48fe03b9e1c7c64bde580a840d2
