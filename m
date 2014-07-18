@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Fri, 18 Jul 2014 18:03:33 -0000
-Message-Id: <160432823164.22617.17852690208514273065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Fri, 18 Jul 2014 18:20:12 -0000
+Message-Id: <160432823171.22617.13568875904142151450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: f95f59fe5d2b05a0333214eeba78690081ee5f70
-    new: 1d9e954e8b522ae37c7c0fdd791b5736321684a0
+  - ref: refs/heads/v3.17-next/cleanup-samsung
+    old: 22240128870350a4c29e1a23ac20a5d172b392d3
+    new: 6b13c5170d7b369982f15bb12bf00c5d385c10be
+  - ref: refs/heads/v3.17-next/mct-exynos
+    old: 699b90f20a7580244257424ad1a145aaf3544cc3
+    new: 1a631118c1d085fe162f3b6d44f710c72206ef2d
