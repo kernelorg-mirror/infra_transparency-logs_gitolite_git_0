@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Fri, 18 Jul 2014 18:20:12 -0000
-Message-Id: <160432823171.22617.13568875904142151450@gitolite.kernel.org>
+Date: Fri, 18 Jul 2014 18:21:36 -0000
+Message-Id: <160432823178.22617.10167477369507453447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/v3.17-next/cleanup-samsung
-    old: 22240128870350a4c29e1a23ac20a5d172b392d3
-    new: 6b13c5170d7b369982f15bb12bf00c5d385c10be
-  - ref: refs/heads/v3.17-next/mct-exynos
-    old: 699b90f20a7580244257424ad1a145aaf3544cc3
-    new: 1a631118c1d085fe162f3b6d44f710c72206ef2d
+  - ref: refs/heads/v3.17-next/dt-samsung
+    old: d51cad7df87119ab625ad8ba15eb3e8f9ea44fc9
+    new: 6f4b82a3568ea6dc721dc611754053846dca5781
+  - ref: refs/heads/v3.17-next/mach-exynos
+    old: fff97484c3edd2edc328ecb4f72308dbfba12826
+    new: 0000000000000000000000000000000000000000
