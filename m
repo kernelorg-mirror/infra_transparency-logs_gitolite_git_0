@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Fri, 18 Jul 2014 18:52:18 -0000
-Message-Id: <160432823224.22617.14161886387002652111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 18 Jul 2014 18:54:59 -0000
+Message-Id: <160432823231.22617.10312746197842820121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/v3.17-next/mach-s5pv210
-    old: 34af9d55beba0856e450278b7f8287afab10764a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-security-next-seccomp
+    old: 0000000000000000000000000000000000000000
+    new: 363bce9ff9dcd481bb5384c222b33cc2ee620879
