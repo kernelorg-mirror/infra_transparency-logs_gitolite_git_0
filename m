@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 18 Jul 2014 17:58:01 -0000
-Message-Id: <160432823145.22617.17536520013134652432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Fri, 18 Jul 2014 18:03:24 -0000
+Message-Id: <160432823155.22617.3730708813486015615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 31972f6e517d82a4f60de4994908724b7b47e337
-    new: 67f4aef20055afec73e37e7752bc6cc74fa01dea
-  - ref: refs/heads/master
-    old: 68807a0c2015cb40df4869e16651f0ce5cc14d52
-    new: 128bb95debc8302a999a495dd21726ca422da12a
-  - ref: refs/heads/next
-    old: 68807a0c2015cb40df4869e16651f0ce5cc14d52
-    new: 128bb95debc8302a999a495dd21726ca422da12a
+  - ref: refs/tags/master-2014-07-18
+    old: 0000000000000000000000000000000000000000
+    new: 1d9e954e8b522ae37c7c0fdd791b5736321684a0
+  - ref: refs/tags/v3.16-rc3
+    old: 0000000000000000000000000000000000000000
+    new: dee9ef9e4858ca40b659cbec3204f3dd2ab4acca
+  - ref: refs/tags/v3.16-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5f55a97431e1c38ecfcaf7a7657443b2ae0c1fe5
+  - ref: refs/tags/v3.16-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
