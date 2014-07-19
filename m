@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sat, 19 Jul 2014 19:25:29 -0000
-Message-Id: <160432823993.22617.15406492328848285337@gitolite.kernel.org>
+Date: Sat, 19 Jul 2014 19:57:21 -0000
+Message-Id: <160432824004.22617.13675317823785726361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,35 +12,35 @@ user: olof
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
   - ref: refs/heads/for-next
-    old: 487a4e8e424dc28187a31489c7151120358737f7
-    new: 1cf1577315581ef62a186b155fad95444a2c87cc
+    old: 1cf1577315581ef62a186b155fad95444a2c87cc
+    new: c206e91c85e10411734d3915eebb0488325195c6
+  - ref: refs/heads/next/cleanup
+    old: 4cfab57e47079482dd0350a1912b0c38823f76aa
+    new: c6b659c0050429c36e3e805529d68d8680956e1a
   - ref: refs/heads/next/defconfig
-    old: 203f0801ad2147d026d0ff73c604f1c1f04a88c0
-    new: 0d29db01b3ba4cf7bb57c74b11f4ead4ca2910a6
+    old: 0d29db01b3ba4cf7bb57c74b11f4ead4ca2910a6
+    new: a67f02c98e2471176eaf8a02f85e3b706ab9c5f2
+  - ref: refs/heads/next/drivers
+    old: 25f003285b7a0c212f1f6dbf5e07ed4471677a0f
+    new: b776eec135d1f9dfca7e2fb9f53754cf0ec1ceb5
   - ref: refs/heads/next/dt
-    old: 412a9bbd1291e6ef0f71bfdf9fbffaac349d5130
-    new: 15bebad68e9ed75ce14c93dbff8123633d9f7481
-  - ref: refs/heads/next/soc
-    old: 9b03c6041c4e47a5d2c2eca3c2dd2239e7ae6ce6
-    new: 7b2a428a33411dd9d79ee836b6e72fad2dbbb365
-  - ref: refs/heads/imx/dt
+    old: 15bebad68e9ed75ce14c93dbff8123633d9f7481
+    new: 223f93ed7e8942a250c1a7ea99ede72f5fd4cc70
+  - ref: refs/heads/tegra/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 69603fbbc4798e8d02cb822edf5dce3f8a625427
-  - ref: refs/heads/imx/soc
+    new: dff15d4c2b1a4f3992a670b445e2131a400aef76
+  - ref: refs/heads/tegra/drivers
     old: 0000000000000000000000000000000000000000
-    new: 4349c4298f676815bf7ad146cf37e76843054783
-  - ref: refs/heads/keystone/dts
+    new: 122ee17dc2adb5c4a63d3a29af9f4e6e331087e5
+  - ref: refs/heads/tegra/dt
     old: 0000000000000000000000000000000000000000
-    new: 6592f671a4e6ee6308ddd67c2459dd71836770df
-  - ref: refs/heads/renesas/defconfig4
+    new: 2236927d9820199bb6f29f2a89b1783c4513d34f
+  - ref: refs/heads/tegra/fuse-move
     old: 0000000000000000000000000000000000000000
-    new: 92db2b7af591d3c3212183a34856b4cb190b6999
-  - ref: refs/heads/sunxi/core
+    new: 2fa937a767bd0933dfe6017cabd038ce52594171
+  - ref: refs/heads/tegra/soc
     old: 0000000000000000000000000000000000000000
-    new: 5ba1657ecdee507df4adcd05b533d09e9934fc11
-  - ref: refs/heads/sunxi/dt
+    new: 7232398abc6a7186e315425638c367d50c674718
+  - ref: refs/heads/tegra/xusb-padctrl
     old: 0000000000000000000000000000000000000000
-    new: c220aec2bb793bf5a1fb451fd3e4db87654c5ba5
-  - ref: refs/heads/zynq/dt
-    old: 0000000000000000000000000000000000000000
-    new: 8fe9346b945d76ddb3f08c00e34d701174c62fa0
+    new: dc0a3938668706f3a63cde4ceb431e9189fb2a0a
