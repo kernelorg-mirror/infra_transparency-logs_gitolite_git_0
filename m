@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sat, 19 Jul 2014 01:16:57 -0000
-Message-Id: <160432823739.22617.6663765633996783669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Sat, 19 Jul 2014 02:34:02 -0000
+Message-Id: <160432823748.22617.5478183012938804336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 2bbf8906d20471c45e801fcbbc1142e5f62712f7
-    new: ba1afef6a47c4133831fefcad4e0d7bf1d0ee99e
+  - ref: refs/heads/master
+    old: 726c23d51ab00cf56787a1a4f52d15d08eb2f364
+    new: 4b8f1fbf086198bcd0847b5464eb1d17b49a7aec
