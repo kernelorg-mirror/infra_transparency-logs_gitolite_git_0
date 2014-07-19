@@ -1,61 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Sat, 19 Jul 2014 05:47:49 -0000
-Message-Id: <160432823805.22617.14332490817699471345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 19 Jul 2014 06:41:25 -0000
+Message-Id: <160432823816.22617.17664183669487096525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/random_for_linus_stable
-    old: 0000000000000000000000000000000000000000
-    new: 2bf56db36f00e4b957ee1cc1598c2ed01cd62ebf
-  - ref: refs/tags/v2.6.35.13
-    old: 0000000000000000000000000000000000000000
-    new: d611c0b824540ef090b4e472464ab9ba29483739
-  - ref: refs/tags/v3.10.43
-    old: 0000000000000000000000000000000000000000
-    new: 281d19ee2cfca9a11b34fdff6c0a9df79c47e41c
-  - ref: refs/tags/v3.10.44
-    old: 0000000000000000000000000000000000000000
-    new: dd48c861e235d577a798afedb0676ed8465ce762
-  - ref: refs/tags/v3.12.22
-    old: 0000000000000000000000000000000000000000
-    new: 663effc997116b454f28586826c158f3ff862de5
-  - ref: refs/tags/v3.14.7
-    old: 0000000000000000000000000000000000000000
-    new: 35cb6fd5eb4f6296f3c75d63c969bb697e24aede
-  - ref: refs/tags/v3.14.8
-    old: 0000000000000000000000000000000000000000
-    new: d0d0983e38c730f4b0c5906703c100bb827d98ee
-  - ref: refs/tags/v3.15.1
-    old: 0000000000000000000000000000000000000000
-    new: 1e7e339fb0e29c9fdea0a1d536309589220aabbc
-  - ref: refs/tags/v3.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b79831e695f2e100b056794ed586eca25ee13ddb
-  - ref: refs/tags/v3.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d2d9c4d67d98c18cbe96b84ba8cb3edc2a1eb59e
-  - ref: refs/tags/v3.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: dee9ef9e4858ca40b659cbec3204f3dd2ab4acca
-  - ref: refs/tags/v3.16-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5f55a97431e1c38ecfcaf7a7657443b2ae0c1fe5
-  - ref: refs/tags/v3.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
-  - ref: refs/tags/v3.2.60
-    old: 0000000000000000000000000000000000000000
-    new: d399c59d9142869d9c696c232d03033f7a2b901a
-  - ref: refs/tags/v3.4.93
-    old: 0000000000000000000000000000000000000000
-    new: 3a597769f31b76c7f17b45ad98dfa502b8304860
-  - ref: refs/tags/v3.4.94
-    old: 0000000000000000000000000000000000000000
-    new: 16d0c48aabdc5355dbe4ab3f746d72adebc4b2e1
+  - ref: refs/heads/master
+    old: f83971912231fe5390d2357442b6c25bb8076d9b
+    new: b579fcca32b7eaef7c346dff55adc953b56bb1a8
