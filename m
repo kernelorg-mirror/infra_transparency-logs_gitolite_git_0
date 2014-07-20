@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Sun, 20 Jul 2014 22:18:08 -0000
-Message-Id: <160432824340.22617.16663918541846683440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Sun, 20 Jul 2014 22:20:15 -0000
+Message-Id: <160432824347.22617.14504420981279015001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/network/ethtool/ethtool
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/tags/v3.15
-    old: 0000000000000000000000000000000000000000
-    new: c223ec0bd54c7a74c5c864b2403ea8ea08bb589c
+  - ref: refs/heads/master
+    old: 34d2b749ea10ec4d492b4b727e87fede5c3cde5d
+    new: 1d9e954e8b522ae37c7c0fdd791b5736321684a0
