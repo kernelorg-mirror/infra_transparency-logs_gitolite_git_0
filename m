@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 20 Jul 2014 18:47:56 -0000
-Message-Id: <160432824210.22617.3199092847592794633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
+Date: Sun, 20 Jul 2014 19:09:07 -0000
+Message-Id: <160432824220.22617.13654209728030821780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: ak
+repo: pub/scm/linux/kernel/git/ak/linux-misc
 changes:
-  - ref: refs/tags/iio-fixes-for-3.16e
+  - ref: refs/heads/scale/rcu-symlink
     old: 0000000000000000000000000000000000000000
-    new: acc45f6ca0bd1a8d2a311f1912a2dbb623db21b2
+    new: c0902b93f0f427427f6cb75cb5074288f8001d5d
