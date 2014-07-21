@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Mon, 21 Jul 2014 16:59:13 -0000
-Message-Id: <160432825024.22617.1176828796969767918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 21 Jul 2014 17:05:44 -0000
+Message-Id: <160432825030.22617.12247199523157111566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: 9ad61c51a262ea6326c8a991e4f835571d3104fd
-    new: 5e2a157f78c29e87332a6edbc878a98ae1c19d9d
+  - ref: refs/tags/driver-core-3.16-rc6
+    old: 7d801fc3a2e8669450f91b2cdb18f6d7889fbc33
+    new: 0000000000000000000000000000000000000000
