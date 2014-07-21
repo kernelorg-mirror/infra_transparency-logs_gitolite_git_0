@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 21 Jul 2014 18:35:16 -0000
-Message-Id: <160432825195.22617.17754327099216593843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Mon, 21 Jul 2014 18:35:39 -0000
+Message-Id: <160432825202.22617.14171658135322355082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/usb-next
-    old: 499b3803d3e2f062f73bf22372b38393369ffcbf
-    new: 61fe2d75f138992f116ee70e83f10ff2d7e79143
+  - ref: refs/heads/clk-3.17
+    old: 0000000000000000000000000000000000000000
+    new: 413401b0fca62028b968d4f94215a7ae7e981d9d
