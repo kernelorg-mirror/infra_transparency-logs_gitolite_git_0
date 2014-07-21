@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Mon, 21 Jul 2014 17:39:11 -0000
-Message-Id: <160432825102.22617.8965885441653944867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 21 Jul 2014 17:59:25 -0000
+Message-Id: <160432825109.22617.8181609569304694020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 09c8fb63fb976f77af54f10a5ec2e3bb30dfc86f
-    new: 3974037039e925a9645e70e1dc91735d28faad95
-  - ref: refs/heads/next
-    old: 09c8fb63fb976f77af54f10a5ec2e3bb30dfc86f
-    new: 3974037039e925a9645e70e1dc91735d28faad95
+  - ref: refs/heads/staging-linus
+    old: 9a3c4145af32125c5ee39c0272662b47307a8323
+    new: 1f31c3f0e1f3a272a95fa2026505a6c13c80488e
