@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 21 Jul 2014 05:34:03 -0000
-Message-Id: <160432824433.22617.16069358142064482165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 21 Jul 2014 06:12:12 -0000
+Message-Id: <160432824441.22617.11490028510299601902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/master
-    old: 653bbf199db43722d52b521275f7cb220af94154
-    new: 640d7efe4c08f06c4ae5d31b79bd8740e7f6790a
+  - ref: refs/heads/next
+    old: 8368ba90162c4e9b66cca634667f1ea0dbbf3137
+    new: 24d513b9b85a21a0ac28bed38d46b66860e67ee1
