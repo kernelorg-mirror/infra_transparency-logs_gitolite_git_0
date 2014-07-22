@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 22 Jul 2014 15:32:16 -0000
-Message-Id: <160432826302.22617.8333302168260032693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+Date: Tue, 22 Jul 2014 15:32:25 -0000
+Message-Id: <160432826309.22617.16326582053104223221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: cmarinas
+repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
 changes:
-  - ref: refs/heads/for-linus
-    old: 4da63c6fc426023d1a20e45508c47d7d68c6a53d
-    new: eb12f72ee7245ca207818b9efd10be2641494502
+  - ref: refs/heads/devel
+    old: c84911026c64106c14f60edba7c365f7d23a65ef
+    new: bdd6d28be90d4951108a6abcb432efcb22824e34
   - ref: refs/heads/master
-    old: 531afc95ec729ec869988f1636a935224d12f26f
-    new: 6e04542dfb8eca180f63caf098e9d206bae29d7c
+    old: 1795cd9b3a91d4b5473c97f491d63892442212ab
+    new: b6603fe574af289dbe9eb9fb4c540bca04f5a053
+  - ref: refs/heads/pgtable-4levels
+    old: e1f3871c50f346e1fc302e8fe902d7ecdfd40195
+    new: 63d2c41253de2b6a036632d1040eaa638f873e9a
