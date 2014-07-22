@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 22 Jul 2014 08:28:16 -0000
-Message-Id: <160432825941.22617.3818006048652035812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 22 Jul 2014 08:37:17 -0000
+Message-Id: <160432825948.22617.711954395984033696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: ea46e944eef690481f9846fa77c44800bfa403e6
-    new: b6852aeff786a83eab47f103ce6602171fe5e982
+    old: 7c5a343ac17f071f010b5a3860d786b0379c5efc
+    new: 602c8ad3a0a98165493b03fe621adb122ee9acef
