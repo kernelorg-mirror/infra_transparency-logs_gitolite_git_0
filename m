@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Tue, 22 Jul 2014 23:23:52 -0000
-Message-Id: <160432827222.22617.13425598951617123922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Tue, 22 Jul 2014 23:27:37 -0000
+Message-Id: <160432827233.22617.13822508344980188352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: 1892bf844ea0261736bd5e75546fc996e9daeedf
-    new: bf30a67c947ed57c1cf7c68a47dc24331458037e
+  - ref: refs/heads/for-next
+    old: f85178487732484053823bc30ffbbe1cb5ff0e9e
+    new: 848a3200f8643167dd78154b14e2ed28dc0785ec
+  - ref: refs/heads/v3.17-next/power-exynos
+    old: 3b04c15ea17d04fc215d0b208d49563fb2258c4c
+    new: 6887d9e5682886b5d9fe81217ff2f1410724cdb9
+  - ref: refs/tags/v3.16-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 3274219cbad6f00ba16bde698ca6bea1270d044a
