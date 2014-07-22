@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
-Date: Tue, 22 Jul 2014 10:45:51 -0000
-Message-Id: <160432826108.22617.563971047928355272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 22 Jul 2014 10:49:14 -0000
+Message-Id: <160432826119.22617.9759275304977944714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/qemu-kvm
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/uq/master
-    old: fa666c10f2f3e15685ff88abd3bc433ddce012d6
-    new: cbe087e5e9deb3920538b76f8c9f8ab49c6ce143
+  - ref: refs/heads/for-next
+    old: c1ab70c10b17ce816367efdd8adb1464456242f0
+    new: 9dc12862da9d56ef4da646ba540c4f58b78738fc
+  - ref: refs/heads/master
+    old: c1f18d7aa1f60a1de25e76c387516ab2a0460fa7
+    new: 3f07d2f00c843767c07c02e8facd7c115568ac4f
