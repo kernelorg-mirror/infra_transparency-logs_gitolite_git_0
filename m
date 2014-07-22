@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 22 Jul 2014 22:42:03 -0000
-Message-Id: <160432827110.22617.14450436675875458133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 22 Jul 2014 22:46:57 -0000
+Message-Id: <160432827117.22617.10785224051452985704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-linus
-    old: a3c4e4207716731dbdcfa403d11b9b063c695a87
-    new: 45ccaf4764278f6544db412d38a1bae056ee3acc
-  - ref: refs/tags/urgent-slab-fix
-    old: bccfdd2d887f1ed587e80d088b6afb1c8004c463
-    new: 69255fed4e942fd2c8478e2317a1354cecc1e081
+  - ref: refs/heads/staging-next
+    old: 7a43ba4221aba096aedda5bf136c4b767d335c9b
+    new: 011cdca0025f1b85ae6cebb9b1a60c47f25c671e
