@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Tue, 22 Jul 2014 23:41:15 -0000
-Message-Id: <160432827298.22617.10052352781488062999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 22 Jul 2014 23:43:06 -0000
+Message-Id: <160432827308.22617.4578734630669866298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/v3.17-next/cleanup-samsung-2
-    old: 0000000000000000000000000000000000000000
-    new: f2dd86bd3b57a2b911dad95893ea08ee7c37bc9c
+  - ref: refs/heads/tty-next
+    old: aef9a7bd9b676f797dd5cefd43deb30d36b976a9
+    new: 48479148a2f5311a45867469ae43c983bf3b6c88
