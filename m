@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Tue, 22 Jul 2014 21:45:22 -0000
-Message-Id: <160432826984.22617.447422931104686750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 22 Jul 2014 21:57:12 -0000
+Message-Id: <160432826991.22617.2562905209055653234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
+  - ref: refs/heads/devel
+    old: 38ed0187d2da7f219f9f84d8921b5c95b266b34b
+    new: 9f5132ae82fdbb047cc187bf689a81c8cc0de7fa
+  - ref: refs/heads/fixes
+    old: ef8290ac727b1718417a781412fb6c25e97b5389
+    new: 59ca9ee42838d0f597137cf811e47eaf42fdcb69
+  - ref: refs/heads/for-next
+    old: b45d1c62672f1da498ccf159753c1fc21bee43b1
+    new: 9f5132ae82fdbb047cc187bf689a81c8cc0de7fa
   - ref: refs/heads/master
-    old: b57309e79f294cc486760afc240b5f2b891078e8
-    new: 5443c1bd33b43d98f37fc0df29e7c12bfc18cd85
+    old: 1795cd9b3a91d4b5473c97f491d63892442212ab
+    new: 59ca9ee42838d0f597137cf811e47eaf42fdcb69
