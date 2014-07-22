@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 22 Jul 2014 07:27:43 -0000
-Message-Id: <160432825899.22617.3948371214719426187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Tue, 22 Jul 2014 07:34:13 -0000
+Message-Id: <160432825906.22617.645085309026825115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/v3.16-rc6
+  - ref: refs/tags/for_3.17
     old: 0000000000000000000000000000000000000000
-    new: 3274219cbad6f00ba16bde698ca6bea1270d044a
+    new: e583157c4072b5d81b3f676a0584246b8c7e9136
