@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 22 Jul 2014 22:16:17 -0000
-Message-Id: <160432827027.22617.1095193855626082263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 22 Jul 2014 22:17:23 -0000
+Message-Id: <160432827034.22617.13871035709056478130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/topic/component
-    old: 659dd0a8c69dc41572a5d22e4c56863df74e0e17
-    new: 0f2780ad4c2a398528c7bb1572158d6e894e5dd2
+  - ref: refs/heads/v3.17-next/rk-smp-hotplug
+    old: 0000000000000000000000000000000000000000
+    new: 8fd99e9c84fccc6ef08adda649d57a5e213ea489
