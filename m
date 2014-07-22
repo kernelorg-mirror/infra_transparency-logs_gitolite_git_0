@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
-Date: Tue, 22 Jul 2014 16:44:49 -0000
-Message-Id: <160432826391.22617.5623147641915257631@gitolite.kernel.org>
+Date: Tue, 22 Jul 2014 16:47:16 -0000
+Message-Id: <160432826402.22617.13612175578971216193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: pshelar
 repo: pub/scm/linux/kernel/git/pshelar/openvswitch
 changes:
   - ref: refs/heads/net_next_ovs
-    old: d585f4e31fa44d77ec3b06022c20781bd7af18cb
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: bc5dd8ec98f2020778f02b53ab94f042a6eefc45
