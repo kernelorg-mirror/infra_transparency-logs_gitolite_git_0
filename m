@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Wed, 23 Jul 2014 20:57:36 -0000
-Message-Id: <160432828361.22617.7113638042798458789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 23 Jul 2014 21:00:23 -0000
+Message-Id: <160432828369.22617.6243271564201828129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/testing
-    old: d3f1621960223799b19bca9b503c333a3833d7f7
-    new: e6ca2d848c9b7b292d22cbf6fe10019ccab72345
+  - ref: refs/heads/for-next
+    old: 0c3b388fd6dc6a648f5c06e930468ed3de9020a9
+    new: eaada20f5515c3c85073d57cc77731901bc939bd
+  - ref: refs/heads/next/soc
+    old: f37ac9e5a47d72eab5185b0ddc14dfc943cc9589
+    new: 60c70c8c58d8cde3813e730d4e753531f292a1f0
+  - ref: refs/heads/mediatek/soc
+    old: 0000000000000000000000000000000000000000
+    new: afaedea451149ab8f08c37ce688c8021ed347811
