@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 23 Jul 2014 12:51:37 -0000
-Message-Id: <160432827890.22617.3897053489428330318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Wed, 23 Jul 2014 13:06:04 -0000
+Message-Id: <160432827897.22617.13839430245793124335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/tags/pinctrl-v3.16-3
+  - ref: refs/heads/mmu-notifier
     old: 0000000000000000000000000000000000000000
-    new: 27d5b2d05ee9e8f9e272d43c0eb2291f9849adc0
+    new: eb8cfba5b14affe14cd942ec8b5a263569969a5e
