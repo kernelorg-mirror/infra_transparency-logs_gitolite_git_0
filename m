@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 23 Jul 2014 00:09:59 -0000
-Message-Id: <160432827404.22617.1212066354081436487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 23 Jul 2014 00:20:27 -0000
+Message-Id: <160432827412.22617.4350853747322409239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/lretq-to-userspace
-    old: 9d55bd76bb16faec13f6f3f59997c2d4041a4d90
-    new: 44b9b3e23ac59a12ecdfe4650db5a29e7366ec5f
+  - ref: refs/heads/master
+    old: 555ef95eb4c1c2a208f00350630a372e84ea37cc
+    new: 007dad2d20bdfc87fadf8424da1929b5d7330884
