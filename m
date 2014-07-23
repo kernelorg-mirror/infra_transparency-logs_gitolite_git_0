@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 23 Jul 2014 09:42:00 -0000
-Message-Id: <160432827798.22617.109693916561958759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ido/linux
+Date: Wed, 23 Jul 2014 09:51:13 -0000
+Message-Id: <160432827808.22617.1740789540257437304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: ido
+repo: pub/scm/linux/kernel/git/ido/linux
 changes:
-  - ref: refs/heads/v3.17-next/rk-smp-hotplug
-    old: 8fd99e9c84fccc6ef08adda649d57a5e213ea489
-    new: f54b91fdfa7a1b5603d6d00f9972765662a4e6ef
+  - ref: refs/heads/master
+    old: 8b8f5d9715845f9ae2b89ce406e71877965b29ca
+    new: 15ba2236f3556fc01b9ca91394465152b5ea74b6
