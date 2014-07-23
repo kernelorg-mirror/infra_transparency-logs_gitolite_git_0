@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Wed, 23 Jul 2014 09:26:37 -0000
-Message-Id: <160432827787.22617.4721176571809667192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 23 Jul 2014 09:42:00 -0000
+Message-Id: <160432827798.22617.109693916561958759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/since-3.15
-    old: 03692c9eec5c409092f02a7ae7da531b38902823
-    new: 97d761664ff8e30ed3a4ec8651f2bc78e22e8c4d
+  - ref: refs/heads/v3.17-next/rk-smp-hotplug
+    old: 8fd99e9c84fccc6ef08adda649d57a5e213ea489
+    new: f54b91fdfa7a1b5603d6d00f9972765662a4e6ef
