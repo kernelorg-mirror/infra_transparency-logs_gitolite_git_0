@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-modsign
-Date: Wed, 23 Jul 2014 18:32:49 -0000
-Message-Id: <160432828248.22617.6062246935060223758@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 23 Jul 2014 18:44:55 -0000
+Message-Id: <160432828256.22617.9585311235815710467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-modsign
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/pgp-parser
-    old: 0000000000000000000000000000000000000000
-    new: 0b14f6dba2c2e3a5c2c16094458e1e8f930a02fb
+  - ref: refs/heads/hwmon
+    old: de12d6f4b10b21854441f5242dcb29ea96181e58
+    new: 99a110f62707d6583f5fcb9b377ef0e2fab0cbf9
+  - ref: refs/heads/hwmon-next
+    old: 7785fea904f1785ad32ed39beb218e7b2966796f
+    new: 2694ad06694982e0b752e59385ac6a601cd67d2c
+  - ref: refs/heads/hwmon-staging
+    old: 5fe2935e6d998a539c31ea306081b6f4f90e1994
+    new: f025a3ae4ceb4fb08784d23049758d7364bdd5dc
