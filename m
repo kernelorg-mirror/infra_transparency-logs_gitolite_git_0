@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Wed, 23 Jul 2014 07:42:34 -0000
-Message-Id: <160432827695.22617.16434077856990273767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 23 Jul 2014 08:31:57 -0000
+Message-Id: <160432827707.22617.8424355486606017107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/v3.16-rc5
+  - ref: refs/heads/omap-for-v3.17/mailbox
     old: 0000000000000000000000000000000000000000
-    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
-  - ref: refs/tags/v3.16-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 3274219cbad6f00ba16bde698ca6bea1270d044a
+    new: cbf14f3ab9bd6295b345fc812f08ddd844fb183e
