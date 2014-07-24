@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Thu, 24 Jul 2014 18:46:01 -0000
-Message-Id: <160432829586.22617.2510896849613071819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 24 Jul 2014 19:13:56 -0000
+Message-Id: <160432829596.22617.1075530003846168599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/x86/vsyscall
-    old: dc7bf54f364095875bcbeecf92338ddf72b2b147
-    new: 172a38c1309bcb0e4b852f75342eef793c5ba78d
+  - ref: refs/tags/iio-for-3.17d
+    old: 0000000000000000000000000000000000000000
+    new: 406396a3af897fbd90cda132a24917ba2a082149
