@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 24 Jul 2014 03:16:38 -0000
-Message-Id: <160432828968.22617.16353143784458765261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/ricoh-sp100
+Date: Thu, 24 Jul 2014 03:23:04 -0000
+Message-Id: <160432828976.22617.16740299185950013999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/ricoh-sp100
 changes:
-  - ref: refs/heads/driver-core-next
-    old: d2168146c222d607bf4baeaaaa990f39411d1567
-    new: 0542ad88fbdd81bbd53f48bff981a9867e0f0659
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: 861adb5717a07cb4e21e56c197fd35db5391991b
