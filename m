@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 24 Jul 2014 01:45:34 -0000
-Message-Id: <160432828836.22617.10527616794721300119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 24 Jul 2014 01:46:07 -0000
+Message-Id: <160432828847.22617.15083545317402210749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/staging-next
-    old: 64f488fb1c536e95414296112cb76cbb72089754
-    new: 53b903093b5e63c45a7ad46385794a59a1d69a8b
+  - ref: refs/tags/renesas-cleanup-boards-for-v3.17
+    old: ba872b4600730e65c9040c7aee9b8d813e791aab
+    new: 0000000000000000000000000000000000000000
