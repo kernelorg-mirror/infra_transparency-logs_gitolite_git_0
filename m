@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Thu, 24 Jul 2014 11:37:16 -0000
-Message-Id: <160432829364.22617.17947548455570735836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 24 Jul 2014 11:42:37 -0000
+Message-Id: <160432829374.22617.6988270863373717863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/next
-    old: 6d6f3328422a3bc56b0d8dd026a5de845d2abfa7
-    new: 4ca332e11df42604e784bd7da9e483160636d05e
+  - ref: refs/tags/omap-for-v3.16/fixes-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 630a3c1dc2485d43ec9065f3797f8c1ac2c791f3
