@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 24 Jul 2014 01:46:07 -0000
-Message-Id: <160432828847.22617.15083545317402210749@gitolite.kernel.org>
+Date: Thu, 24 Jul 2014 01:47:02 -0000
+Message-Id: <160432828858.22617.15920129604044421943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
   - ref: refs/tags/renesas-cleanup-boards-for-v3.17
-    old: ba872b4600730e65c9040c7aee9b8d813e791aab
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 9b64f4875a3965a3d316154debc5b5c27e1d9864
