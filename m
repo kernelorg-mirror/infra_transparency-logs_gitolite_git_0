@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/ricoh-sp100
-Date: Thu, 24 Jul 2014 03:23:04 -0000
-Message-Id: <160432828976.22617.16740299185950013999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Thu, 24 Jul 2014 03:41:19 -0000
+Message-Id: <160432828984.22617.5249924214972928161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/ricoh-sp100
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
   - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 861adb5717a07cb4e21e56c197fd35db5391991b
+    old: 092b6ad258fa50a512b9f0779ee50c55327e8e7b
+    new: b1727dbcc23cbfcfb3fe167bdc480299b898f323
