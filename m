@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 24 Jul 2014 10:54:59 -0000
-Message-Id: <160432829328.22617.12342873574620775990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 24 Jul 2014 11:02:06 -0000
+Message-Id: <160432829335.22617.16706019435295287468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 9c3dda041bcc3b4f3f0bbcfcbeac4e2ad923f42f
-    new: e5e1b4e682ae2ddd72c622c18d18bc5467ffc101
+  - ref: refs/heads/next
+    old: fd33c43677a7965624b46352a686a7c1e72ae4aa
+    new: 6d6f3328422a3bc56b0d8dd026a5de845d2abfa7
