@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Thu, 24 Jul 2014 06:58:06 -0000
-Message-Id: <160432829053.22617.13256784120432378143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 24 Jul 2014 07:59:22 -0000
+Message-Id: <160432829061.22617.12044985301307422916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/hrtimer/drop-hrtimer-active-calls-v2
-    old: 0ec2930a3866b0d4b912b3fe932ac3483df93dfc
-    new: 32a5ca13bfd65118d7bb097ea1dda3713786bd5c
+  - ref: refs/heads/master
+    old: 573c8fb1289c20fd15fa9e120735d586e8c5fb66
+    new: 7f236b911b1cbb7ac7a0500e375a4ea329d8b2fb
