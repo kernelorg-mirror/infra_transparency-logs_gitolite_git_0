@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
-Date: Thu, 24 Jul 2014 16:43:02 -0000
-Message-Id: <160432829523.22617.10158525075547128702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 24 Jul 2014 17:22:07 -0000
+Message-Id: <160432829533.22617.1360634999519287718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pshelar
-repo: pub/scm/linux/kernel/git/pshelar/openvswitch
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/net_next_ovs
-    old: 0000000000000000000000000000000000000000
-    new: d9e0ecb81417c34ef8c02a6880d23c362300cda0
+  - ref: refs/heads/togreg
+    old: db38587128ba527a9d791dd78b78e535cc760fda
+    new: e6ca2d848c9b7b292d22cbf6fe10019ccab72345
