@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 25 Jul 2014 23:34:19 -0000
-Message-Id: <160432831405.22617.7206897990183853218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/usb
+Date: Fri, 25 Jul 2014 23:42:50 -0000
+Message-Id: <160432831413.22617.11960757643941697237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/linux/kernel/git/tip/tip
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/usb
 changes:
-  - ref: refs/heads/x86/vdso
-    old: ac379835e820de27429b5c4eadf4c1b40320cff4
-    new: 53b884ac3745353de220d92ef792515c3ae692f0
+  - ref: refs/heads/td-fragments-v1
+    old: 61d9c2ad31b11b87c319bbc2a963040742bac77c
+    new: 3a4bcb2074d18b6542bf58e7193c17ec16448bc4
