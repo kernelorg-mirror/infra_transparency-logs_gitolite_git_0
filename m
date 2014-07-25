@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-modsign
-Date: Fri, 25 Jul 2014 10:25:21 -0000
-Message-Id: <160432830417.22617.1977516914427383924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 25 Jul 2014 11:11:19 -0000
+Message-Id: <160432830425.22617.2432711333202642012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-modsign
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/pgp-parser
-    old: 6c93b74dd0946f9aebff177bf3432225927b2096
-    new: 046cabedb6aeb3cd51cd052b95380b74377dbd5b
+  - ref: refs/heads/master
+    old: 5cbbdfbfe8618f64990ed321e1174e2ba9456601
+    new: e9b6e76a267760bf821ae3c815b0f09874a016db
