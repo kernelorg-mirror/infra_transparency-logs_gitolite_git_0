@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Fri, 25 Jul 2014 17:41:52 -0000
-Message-Id: <160432830824.22617.17881466451756032320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 25 Jul 2014 17:43:54 -0000
+Message-Id: <160432830831.22617.17558356818958544684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 092e3d9da37796daf439e94141c57886d6fc6e50
-    new: 92a65a44e5637b1f86f5d6e10cb058b6aa21db41
+  - ref: refs/heads/topic/getreg
+    old: 0000000000000000000000000000000000000000
+    new: 04eca28cde52cdf9eb91e127cc358ad79a8ec53b
