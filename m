@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
-Date: Fri, 25 Jul 2014 15:59:16 -0000
-Message-Id: <160432830737.22617.1180089749752941183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Fri, 25 Jul 2014 16:07:28 -0000
+Message-Id: <160432830747.22617.6677707384966143497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/linux-aarch64
+user: konrad
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/devel
-    old: a16e6af614368fb11ae5ed67bb5df2de49a32309
-    new: 1dfcf6430420e5b88f006fe0d380561b63c1e71a
-  - ref: refs/heads/master
-    old: b6603fe574af289dbe9eb9fb4c540bca04f5a053
-    new: 82e13c71bc655b6dc7110da4e164079dadb44892
-  - ref: refs/heads/pgtable-4levels
-    old: 265340d3b4da69b5a70d734c1892b4dc6a891429
-    new: 08d1883172678a8c26292bbf63a5e28feb882a32
+  - ref: refs/heads/devel/for-linus-3.17
+    old: 438b33c7145ca8a5131a30c36d8f59bce119a19a
+    new: a91c7775e3469821711c1eadf15149b3ba2c82c9
+  - ref: refs/heads/linux-next
+    old: 65f513aa75b12ee98dcf9868a8ef032e3420debd
+    new: 28d4ce7322cf4d8448486825fe0a23fd6005bb76
