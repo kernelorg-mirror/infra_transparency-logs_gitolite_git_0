@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 25 Jul 2014 16:41:08 -0000
-Message-Id: <160432830764.22617.2130712275314994138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 25 Jul 2014 16:48:11 -0000
+Message-Id: <160432830771.22617.10949413087103954339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/topic/ak4642
+  - ref: refs/heads/dwc3-tracepoints
     old: 0000000000000000000000000000000000000000
-    new: 12f43cf11a0a4cbcf667bddcc0e4ca9e976e704e
+    new: 84d74ca8b94cc294260cbf2f45cdf9ca028713e9
