@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Fri, 25 Jul 2014 12:44:40 -0000
-Message-Id: <160432830478.22617.14318989847643624384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Fri, 25 Jul 2014 12:51:32 -0000
+Message-Id: <160432830488.22617.8350173540623472012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/master
-    old: 2627b7e15c5064ddd5e578e4efd948d48d531a3f
-    new: 76f084bc10004b3050b2cff9cfac29148f1f6088
+  - ref: refs/tags/for-v3.17/omap-clock-b
+    old: 0000000000000000000000000000000000000000
+    new: cc517f9aec15316a80e7b1d778d0e41fc05b97c1
