@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Fri, 25 Jul 2014 23:46:52 -0000
-Message-Id: <160432831435.22617.7157068776769911315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
+Date: Sat, 26 Jul 2014 00:08:23 -0000
+Message-Id: <160432831442.22617.349871232081242590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: realmz6
+repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
 changes:
-  - ref: refs/tags/v3.17-rockchip-rk3288
-    old: 0000000000000000000000000000000000000000
-    new: 3a45c0640064d1b747e8ef86f30ef852f60ea77a
+  - ref: refs/heads/master
+    old: d58ef0e4fd9f24163ac4044c1075b6623da9e9f8
+    new: ed82f1904b14ac48b1eb63c4e80ad38d0c81aec0
