@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Sun, 27 Jul 2014 20:52:04 -0000
-Message-Id: <160432832241.22617.1529440567485117402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 27 Jul 2014 21:59:42 -0000
+Message-Id: <160432832250.22617.4933208789771046720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/lto-3.16
-    old: 0000000000000000000000000000000000000000
-    new: 9dd5f06469cc90f96b5774ca77533556e483ddf8
+  - ref: refs/heads/bleeding-edge
+    old: 66f6ac05db0b356fbe0b09f98d0d622c33a8e5ce
+    new: dc4d5a77e0cd371d65eded76204e91989b63f2ed
+  - ref: refs/heads/linux-next
+    old: 746e28b8aa2192ead4d6e5343c2f697fd6a47425
+    new: dc4d5a77e0cd371d65eded76204e91989b63f2ed
+  - ref: refs/heads/master
+    old: 9a3c4145af32125c5ee39c0272662b47307a8323
+    new: 64aa90f26c06e1cb2aacfb98a7d0eccfbd6c1a91
