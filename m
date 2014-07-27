@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 27 Jul 2014 10:41:16 -0000
-Message-Id: <160432831892.22617.9589728546765545036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
+Date: Sun, 27 Jul 2014 10:48:45 -0000
+Message-Id: <160432831899.22617.15355452125066755564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: ohad
+repo: pub/scm/linux/kernel/git/ohad/remoteproc
 changes:
-  - ref: refs/heads/v3.17-next/rk3xxx-dts
-    old: 9545a26e838a6aef19a4bc3661405fd3ebc9c453
-    new: 08567053f5cc4255ab53b75277b6102a3202bd75
+  - ref: refs/heads/for-next
+    old: bd88acba5f9809af48f66267bb16024b9e33cf2b
+    new: 1803fe93b63bb1978dfff048cfb83af56f118796
