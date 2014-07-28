@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 28 Jul 2014 15:19:15 -0000
-Message-Id: <160432833093.22617.3032663601995642026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 28 Jul 2014 15:27:07 -0000
+Message-Id: <160432833101.22617.18401153101413198875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/v3.10.50
+  - ref: refs/heads/next/soc
+    old: 39fbf984089e27ec102e246a03c247b7bbd063bd
+    new: 21b9554e7b5388c84400334683e6e4cc821bdb3e
+  - ref: refs/heads/bcm/soc
     old: 0000000000000000000000000000000000000000
-    new: 87a079a5956aec7d6b67ea4d789bd7bfec77ead4
-  - ref: refs/tags/v3.14.14
-    old: 0000000000000000000000000000000000000000
-    new: a2c3faa0d3e0fa3dfa4193dbd09440fd954f3a58
-  - ref: refs/tags/v3.15.7
-    old: 0000000000000000000000000000000000000000
-    new: 0d4227bf2c299c3d05c8d0706ce706b8f73ab96a
+    new: 2df94fd66a1135f887bfabef413b568969f5d77b
