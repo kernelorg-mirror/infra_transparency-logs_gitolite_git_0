@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 28 Jul 2014 21:09:33 -0000
-Message-Id: <160432833282.22617.14108365367992366432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Mon, 28 Jul 2014 21:20:27 -0000
+Message-Id: <160432833296.22617.4762231324047718769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/omap-fix-intc
-    old: 787ec44e345620644fef9c16e08e3ada54cd619a
-    new: e2c0695935cd9768b9f1389fd06f1b1a51fac90a
+  - ref: refs/heads/for-next
+    old: 453304652ef565a490cc8b51e0301fa29b659ff9
+    new: 6bebbb75b1dcf9bb5d995ca1a23983c6ab37badd
+  - ref: refs/heads/v3.17-next/dt-samsung-2
+    old: 0000000000000000000000000000000000000000
+    new: 22ead0d7024c7aa477118c83d865e773a05ef25d
