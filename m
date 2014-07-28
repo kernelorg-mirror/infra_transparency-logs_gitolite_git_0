@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Mon, 28 Jul 2014 11:52:16 -0000
-Message-Id: <160432832789.22617.5995627638270476584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 28 Jul 2014 12:04:54 -0000
+Message-Id: <160432832798.22617.6036365519376123289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/pending-rebases
-    old: 2062afb4f804afef61cbe62a30cac9a46e58e067
-    new: 1e33cdfc5b73bbda12539d7f8f148d7f99e6aa6a
+  - ref: refs/heads/devel
+    old: c71dfd972affe350c62a017bf34274655a0696e5
+    new: aa4698656750e8906e441673bdd807980c19a545
+  - ref: refs/heads/next
+    old: ff4a19f3dc1459a1d645e0b4cd56bc4a654896ec
+    new: 8eec2c263543613a812206877c61c02cdc870460
+  - ref: refs/heads/shdma-for-v3.17
+    old: 4d4d8bccd90a3cefa1cec077c8545702a0308157
+    new: f54b6772cd8d3abdc22141a9a355dcf287bab7e5
+  - ref: refs/tags/renesas-next-v3.16-rc3-20140728
+    old: 0000000000000000000000000000000000000000
+    new: cef1fe574af1166266e58222b1898d3c743dc39d
+  - ref: refs/tags/renesas-devel-v3.16-rc6-20140728
+    old: 0000000000000000000000000000000000000000
+    new: 11efd8f879a6b3bff43d7d14ab152401806a0533
