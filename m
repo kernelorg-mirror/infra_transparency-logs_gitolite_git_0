@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 28 Jul 2014 13:11:16 -0000
-Message-Id: <160432832878.22617.3665534126082489271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 28 Jul 2014 13:36:52 -0000
+Message-Id: <160432832885.22617.17517708607529012012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/local/fixes-for-v3.16-rc1
-    old: 7635dd189e6f3d8fb007c7a2e3bf93957a82d009
-    new: 25c1926261a7e2fc58493e06f5e55ea37cf74b99
+  - ref: refs/heads/next
+    old: 00a588f9d27fc64f0c64dcd4abc8e35ed331afb8
+    new: 5e37195f30cc31e6a1052cbc282254e127c1b8c7
