@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Tue, 29 Jul 2014 09:15:04 -0000
-Message-Id: <160432833860.22617.3173847688621739965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 29 Jul 2014 09:24:29 -0000
+Message-Id: <160432833872.22617.4316863587438275144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot.wip
-    old: 7f7b963d607e2639403d6f099f5cca2d7a6cc6e9
-    new: 742e45acc13671e3224b3ffcc839765edc93a5d1
-  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot15.wip4
+  - ref: refs/heads/imx/dt
+    old: 69603fbbc4798e8d02cb822edf5dce3f8a625427
+    new: 40da702198fcff086fad5da4990dec92731fe173
+  - ref: refs/heads/imx/soc
+    old: 4349c4298f676815bf7ad146cf37e76843054783
+    new: e516aad86ddf4c73385dddc275c32f9e706cdd01
+  - ref: refs/heads/imx/cleanup
     old: 0000000000000000000000000000000000000000
-    new: d949afa893a4ef5873888679a27bc4dbc9e63f3c
+    new: 916f89540d5502633496c79f363cf2a729b2d2e4
+  - ref: refs/heads/imx/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 55410939aac5e8bbe3945991f7bc280c7edfe32b
