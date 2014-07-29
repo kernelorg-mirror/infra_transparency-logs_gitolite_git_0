@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
-Date: Tue, 29 Jul 2014 14:36:39 -0000
-Message-Id: <160432834294.22617.16212866554164135788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 29 Jul 2014 14:40:25 -0000
+Message-Id: <160432834303.22617.9134541838624248907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-next
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 9a244409d0b0cf3b1e46f1dc331f2c718597fae0
-    new: 568ba389be505f505b7fbeedb9ab4ece27603fc9
+  - ref: refs/heads/omap-fix-intc
+    old: e2c0695935cd9768b9f1389fd06f1b1a51fac90a
+    new: e87754d92994b8024d11c544d77d8ea216f18f6d
