@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Tue, 29 Jul 2014 14:04:44 -0000
-Message-Id: <160432834213.22617.10015671711992483977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 29 Jul 2014 14:04:55 -0000
+Message-Id: <160432834223.22617.7844422469069540137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/master
-    old: 9c9d98b7facd0227083345c9117b53974d8de520
-    new: eaf1a52f3e6feda5bdecc742692f54cee1a070fc
+  - ref: refs/heads/dev
+    old: 9d847950770da7102d4efc02d0939ce28e3a7dd0
+    new: 1e667f9d1012c29f3bbe5691832faced723729fb
