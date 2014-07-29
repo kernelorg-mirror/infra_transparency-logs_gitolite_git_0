@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/christoph/percpu
-Date: Tue, 29 Jul 2014 21:16:00 -0000
-Message-Id: <160432834751.22617.3834719320887885670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Tue, 29 Jul 2014 21:48:25 -0000
+Message-Id: <160432834763.22617.9936578801937455189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: christoph
-repo: pub/scm/linux/kernel/git/christoph/percpu
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/percpu
+  - ref: refs/tags/please-pull-apei
     old: 0000000000000000000000000000000000000000
-    new: 7954d1a3773e7cf736b70e1825b6c0710fd6ed93
+    new: f0b105d68f4256ecb4050b5182da08bfb1d30bb7
