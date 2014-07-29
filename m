@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 29 Jul 2014 18:07:27 -0000
-Message-Id: <160432834505.22617.4651246721937257210@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 29 Jul 2014 18:09:28 -0000
+Message-Id: <160432834513.22617.11318115797622693912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 3948354f296b6c36efb55cfe3135e2abb5544f4c
-    new: cc7ecfff4ee63164da3b6f42bac0a47a341d4b0e
+  - ref: refs/heads/queue
+    old: d329de09333aeee127aaf22eb7cee9c2dc4cf475
+    new: 2fcbdab1a3e97024ca1189ee01a4be9050f432a8
