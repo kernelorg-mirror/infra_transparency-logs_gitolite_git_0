@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 29 Jul 2014 08:53:52 -0000
-Message-Id: <160432833837.22617.13688074783435012572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 29 Jul 2014 08:59:58 -0000
+Message-Id: <160432833847.22617.9961354089241578107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 30a2af3a320d5c0598cde08ba6e5d22a724f82e4
-    new: 55ad43c834c4e9d340a6b52d454adb2080286e93
+  - ref: refs/heads/master
+    old: 6a5ac14cb2dea91e0308953410d0a0c7a675b732
+    new: 323fe45fb70f654e5c01dac61df4cec7c09e0ea5
