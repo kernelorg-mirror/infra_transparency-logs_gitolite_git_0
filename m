@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 29 Jul 2014 19:40:04 -0000
-Message-Id: <160432834724.22617.1021032349428578638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 29 Jul 2014 21:10:17 -0000
+Message-Id: <160432834736.22617.8160457903285998095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: 5ce0bcfdcc2de2ae4d98a728b7fabd41abf9b948
-    new: 62d47f874a87defa84beb014b0460e4209a19ffe
+  - ref: refs/heads/experimental
+    old: 3d2b58b27ffa2bd19f7ae81363231f264321b4f4
+    new: e0459b3eace2a767e9ed416355703c3117ef1681
