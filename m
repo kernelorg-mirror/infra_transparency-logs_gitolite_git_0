@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Tue, 29 Jul 2014 14:48:30 -0000
-Message-Id: <160432834328.22617.16655551953860225918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 29 Jul 2014 14:50:17 -0000
+Message-Id: <160432834340.22617.6751715800791031516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/next
-    old: 208cd822a19e683bc890f6708786f2420e172d76
-    new: a020279ee611c31ac163c00b21b975e7ecbb2e9c
+  - ref: refs/heads/master
+    old: bf4739b408c762a99da3ffecfded963f92a09f97
+    new: 8179a079b7b11df5798ce7c5241a609262df4331
