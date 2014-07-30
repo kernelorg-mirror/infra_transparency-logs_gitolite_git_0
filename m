@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 30 Jul 2014 14:43:07 -0000
-Message-Id: <160432835559.22617.161329617693745876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
+Date: Wed, 30 Jul 2014 14:51:22 -0000
+Message-Id: <160432835567.22617.6190731477866026370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: rric
+repo: pub/scm/linux/kernel/git/rric/linux
 changes:
-  - ref: refs/heads/restart-staging
-    old: ae58277bb49c0b9c7fa8bff3a88100aff9c608b0
-    new: b7bcde7c204ee17c6da76c4768f3d344053239db
+  - ref: refs/heads/edac
+    old: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
+    new: 1860e379875dfe7271c649058aeddffe5afd9d0d
+  - ref: refs/heads/for-next
+    old: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
+    new: 1860e379875dfe7271c649058aeddffe5afd9d0d
+  - ref: refs/heads/master
+    old: 9b415b3a3c4e146564a92381c4ddcbd9337469ce
+    new: 1860e379875dfe7271c649058aeddffe5afd9d0d
