@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Wed, 30 Jul 2014 14:36:32 -0000
-Message-Id: <160432835551.22617.13483111811413450726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 30 Jul 2014 14:43:07 -0000
+Message-Id: <160432835559.22617.161329617693745876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/thunder/init
-    old: 0000000000000000000000000000000000000000
-    new: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
-  - ref: refs/heads/thunder/master
-    old: 0000000000000000000000000000000000000000
-    new: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
-  - ref: refs/heads/thunder/next
-    old: 0000000000000000000000000000000000000000
-    new: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
+  - ref: refs/heads/restart-staging
+    old: ae58277bb49c0b9c7fa8bff3a88100aff9c608b0
+    new: b7bcde7c204ee17c6da76c4768f3d344053239db
