@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 30 Jul 2014 18:47:55 -0000
-Message-Id: <160432835744.22617.3328869693028556901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 30 Jul 2014 19:37:59 -0000
+Message-Id: <160432835752.22617.7751904094835702744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/for-next
-    old: 62d47f874a87defa84beb014b0460e4209a19ffe
-    new: f385f18d5191f020c2d56fedd1533f90939811e6
+  - ref: refs/heads/perf/core_ordered_events
+    old: e3d809caeddad8e840cfb0f4eb987e8332d6258b
+    new: 0000000000000000000000000000000000000000
