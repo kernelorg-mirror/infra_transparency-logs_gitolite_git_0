@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/tftp/tftp-hpa
-Date: Thu, 31 Jul 2014 23:26:07 -0000
-Message-Id: <160432837829.22617.8466821580901027840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 31 Jul 2014 23:46:54 -0000
+Message-Id: <160432837839.22617.17249570976362684247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/network/tftp/tftp-hpa
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 8ddf0d87d7463c21e28dd2bea6f3f42d4c92cb1d
-    new: ff819b108a14f40612ebfb15937ae4a1b632bab9
+    old: 7c909b09372d5b064651202bf236b63caddd1777
+    new: 6f0928036bcbd8dd2ebee9201580da8bcc0a81af
