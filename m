@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Thu, 31 Jul 2014 09:31:12 -0000
-Message-Id: <160432836760.22617.6133696973341388975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 31 Jul 2014 09:39:56 -0000
+Message-Id: <160432836770.22617.17415461396214607079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/intel/adsp-v3.16-fw-rework
-    old: a461217326a00524dafe76f5b736e9e1f75cad43
-    new: 89bee1804990a7919a9d6d4ae86303c148a9d9d4
+  - ref: refs/heads/local/clock-fixes-for-v3.17
+    old: 0000000000000000000000000000000000000000
+    new: 2c3758b01aa6f11382d2b018614b5d48ecf30350
