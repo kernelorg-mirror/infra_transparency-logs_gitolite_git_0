@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 31 Jul 2014 23:09:34 -0000
-Message-Id: <160432837773.22617.6547221398015656138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
+Date: Thu, 31 Jul 2014 23:11:15 -0000
+Message-Id: <160432837783.22617.9022245423062442766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: pshelar
+repo: pub/scm/linux/kernel/git/pshelar/openvswitch
 changes:
-  - ref: refs/heads/experimental
-    old: ca25d320e70c8764ffa4d554cd456c6bb15e420e
-    new: d93376d75d21f0e8c0fbbee2cf6eea86bf5bbaf9
+  - ref: refs/heads/net_next_ovs
+    old: 0000000000000000000000000000000000000000
+    new: 4955f0f9cbefa73577cd30ec262538ffc73dd4c2
