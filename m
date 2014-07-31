@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Thu, 31 Jul 2014 19:11:30 -0000
-Message-Id: <160432837283.22617.13690705219256994869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 31 Jul 2014 19:18:14 -0000
+Message-Id: <160432837295.22617.8757667867535877508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 525ee75dcc66b4209a2c08e2d6644b8d1236ced7
-    new: 7d5570ca8972aad58de0b4ad03a5e991c41d4ce2
+  - ref: refs/heads/topic/intel
+    old: 30bba67c43c0dd36696d1209c19afc3f25f2f3f3
+    new: 2741d43a1edd13c81a50ceb63f4edbf5fedb53ce
