@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
-Date: Thu, 31 Jul 2014 23:11:15 -0000
-Message-Id: <160432837783.22617.9022245423062442766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Thu, 31 Jul 2014 23:19:42 -0000
+Message-Id: <160432837793.22617.5625179181504207968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pshelar
-repo: pub/scm/linux/kernel/git/pshelar/openvswitch
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/net_next_ovs
-    old: 0000000000000000000000000000000000000000
-    new: 4955f0f9cbefa73577cd30ec262538ffc73dd4c2
+  - ref: refs/heads/next
+    old: e2045c68c4b6f5e7141d4be0a45d2790aafa7fe7
+    new: 4c5e9d9f0ddf5d4ba9c51eee2ef1a4d6e93ccf56
