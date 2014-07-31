@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 31 Jul 2014 23:23:27 -0000
-Message-Id: <160432837821.22617.4398973822921713145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/tftp/tftp-hpa
+Date: Thu, 31 Jul 2014 23:26:07 -0000
+Message-Id: <160432837829.22617.8466821580901027840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: hpa
+repo: pub/scm/network/tftp/tftp-hpa
 changes:
-  - ref: refs/heads/linux-next
-    old: dad3624f47debccefad8f832750e985f7ef725af
-    new: 193455830d31575ef8642e587c4442e5fd0a3558
+  - ref: refs/heads/master
+    old: 8ddf0d87d7463c21e28dd2bea6f3f42d4c92cb1d
+    new: ff819b108a14f40612ebfb15937ae4a1b632bab9
