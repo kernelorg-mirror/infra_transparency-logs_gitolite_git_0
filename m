@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 01 Aug 2014 11:17:41 -0000
-Message-Id: <160432838525.22617.6068392848287345869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 01 Aug 2014 11:42:00 -0000
+Message-Id: <160432838536.22617.4560000900551155194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/master
-    old: eab9b75c8a9b106d2f35faae0af51ab1c66e8da1
-    new: 2db6d7111870c5d16d812d9cddc23558f3f4a202
+  - ref: refs/heads/features
+    old: 55e4283c3eb1d850893f645dd695c9c75d5fa1fc
+    new: 112738b7a2c30fb7a59678cd67a9dbaa052280ac
