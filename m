@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 01 Aug 2014 12:17:19 -0000
-Message-Id: <160432838582.22617.1254662574916276272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 01 Aug 2014 12:21:14 -0000
+Message-Id: <160432838589.22617.14142186881349417471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/perf/core_orphans_removal
+  - ref: refs/heads/conflict-resolution-for-linus
     old: 0000000000000000000000000000000000000000
-    new: 9e3f69829842f40c69dca2a500d5e19bf95cde3c
+    new: 19690a1119a0d65fa24b7864ad0f5d93dffab6c0
