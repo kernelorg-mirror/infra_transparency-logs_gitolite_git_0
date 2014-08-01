@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 01 Aug 2014 18:39:18 -0000
-Message-Id: <160432838987.22617.3477909677957105770@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 01 Aug 2014 19:40:47 -0000
+Message-Id: <160432838998.22617.8588768082560902893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/rcu/rcu_tasks
-    old: 7104a0bf18b26f48080314e92bc06d36036baa82
-    new: c49742dcfe1e966b6e6d3a106fc2a8f0dd3df871
-  - ref: refs/heads/rcu_tasks.2014.08.01b
-    old: 0000000000000000000000000000000000000000
-    new: c49742dcfe1e966b6e6d3a106fc2a8f0dd3df871
+  - ref: refs/heads/master
+    old: cb9064f3ab69349ee313c2a94c70057d479b202f
+    new: 359da8471758583349cade765ea24755ba8a4c9e
