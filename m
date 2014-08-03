@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Sun, 03 Aug 2014 04:04:31 -0000
-Message-Id: <160432839505.22617.8190649243186206869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sun, 03 Aug 2014 07:53:35 -0000
+Message-Id: <160432839512.22617.8066099432084403548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/maint
-    old: 9c2c1e9a3d12563c68d6817b609bbfec0af149cb
-    new: bf140bf29866991a3711688a5182fc5b1ae7c7cd
-  - ref: refs/heads/master
-    old: 5543f45eeaebfdeb1301146eb90ffcecbae527ba
-    new: 14207cf60e0f53b57ef8252a8ae3f6a124465b64
-  - ref: refs/heads/next
-    old: 5543f45eeaebfdeb1301146eb90ffcecbae527ba
-    new: 1a27630fcffd3cddbbee7b38e0e5eff710dce85a
+  - ref: refs/heads/exynos-drm-next
+    old: 2efc53734cc5e87f4f29cc7e2fb2b850aa33f49f
+    new: 9c9ff44222e1f9c8233c544ce3cd0a070d1c34a9
