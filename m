@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 04 Aug 2014 07:34:48 -0000
-Message-Id: <160432839649.22617.10608625988096161009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Mon, 04 Aug 2014 07:42:33 -0000
+Message-Id: <160432839658.22617.6816103563589630374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/tags/v3.16
+  - ref: refs/tags/edac_for_3.17
     old: 0000000000000000000000000000000000000000
-    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
+    new: 6d30bedca5b011e4b9c2156472dd1c0671e45ab7
