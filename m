@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 04 Aug 2014 09:20:39 -0000
-Message-Id: <160432839830.22617.6728628448602277474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 04 Aug 2014 09:22:51 -0000
+Message-Id: <160432839839.22617.12825379999427254037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/v3.16
+  - ref: refs/heads/for-next
+    old: 914b9e7fdb8d30563eaa3d0463c27f8c253da1ab
+    new: 71095593b5d890f733c27b150ca0c78ac4696d3a
+  - ref: refs/heads/for-3.17/hyperv
     old: 0000000000000000000000000000000000000000
-    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
-  - ref: refs/tags/v3.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
-  - ref: refs/tags/v3.16-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 3274219cbad6f00ba16bde698ca6bea1270d044a
-  - ref: refs/tags/v3.16-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 895deb688afba7cec559697f632e97337c152f06
+    new: f1210455e78a610c7b316389b31c162c371d888c
