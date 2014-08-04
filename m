@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Mon, 04 Aug 2014 13:49:50 -0000
-Message-Id: <160432840250.22617.15667872871808142743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 04 Aug 2014 14:01:11 -0000
+Message-Id: <160432840258.22617.4918123259877634634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
   - ref: refs/heads/master
-    old: 9a3c4145af32125c5ee39c0272662b47307a8323
+    old: 64aa90f26c06e1cb2aacfb98a7d0eccfbd6c1a91
     new: 19583ca584d6f574384e17fe7613dfaeadcdc4a6
-  - ref: refs/heads/test-merge-for-3.17
+  - ref: refs/tags/v3.16
     old: 0000000000000000000000000000000000000000
-    new: fe573448403c244ad2f3d1015a92fe43fea96093
+    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
