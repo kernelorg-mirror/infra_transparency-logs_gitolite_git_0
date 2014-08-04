@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Mon, 04 Aug 2014 17:33:02 -0000
-Message-Id: <160432840550.22617.12735720597874268747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Mon, 04 Aug 2014 17:34:48 -0000
+Message-Id: <160432840561.22617.8941056432786393609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/master
-    old: aeb14eb0b2649ae6048b9cc0a10152079035ee92
-    new: 656111b2f9c5932350e697a1aaa70ba2d9b40bc7
+  - ref: refs/tags/please-pull-misc-3.17
+    old: 0000000000000000000000000000000000000000
+    new: 27bb3544f7ceaa732f4632cc15ecead2694dcad9
