@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Mon, 04 Aug 2014 09:34:25 -0000
-Message-Id: <160432839875.22617.7302459294972263121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 04 Aug 2014 09:38:58 -0000
+Message-Id: <160432839881.22617.5072789864424251318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-2.2
-    old: 0000000000000000000000000000000000000000
-    new: 32ce1b4817e8341f55906dc003cc09ae22502ea7
+  - ref: refs/heads/locking-core-for-linus
+    old: bd01ec1a13f9a327950c8e3080096446c7804753
+    new: 3a6bfbc91df04b081a44d419e0260bad54abddf7
