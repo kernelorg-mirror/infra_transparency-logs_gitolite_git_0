@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 04 Aug 2014 19:05:58 -0000
-Message-Id: <160432840685.22617.11011465322622482460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Mon, 04 Aug 2014 19:17:02 -0000
+Message-Id: <160432840692.22617.12906059406914188945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/tags/usb-3.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 066b1fb941454d7c71a0ac95f5b4e7e2f0606ff0
+  - ref: refs/heads/master
+    old: a8d8bb6c1d4a83fe7fd5589501994cba0920fa1c
+    new: 22c21d0a2d406f6d8f5ac05aec1fad5f55e75494
