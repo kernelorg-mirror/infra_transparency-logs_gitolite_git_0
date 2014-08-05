@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Tue, 05 Aug 2014 08:13:12 -0000
-Message-Id: <160432841293.22617.11115273577453396670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Tue, 05 Aug 2014 08:16:11 -0000
+Message-Id: <160432841302.22617.15409954365663695044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/zram/mem_limit
-    old: 0000000000000000000000000000000000000000
-    new: 10319d4a04ca35264e6f9950cb9ec53e30ea03b9
+  - ref: refs/heads/master
+    old: 2a7e19af94104b270d675c52bba2ca1bc20efa70
+    new: 67a24ac18b0262178ba9f05501b2c6e6731d449a
