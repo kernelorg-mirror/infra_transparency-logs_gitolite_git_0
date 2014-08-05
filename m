@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 05 Aug 2014 14:42:16 -0000
-Message-Id: <160432841619.22617.12024360188860809845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Tue, 05 Aug 2014 14:42:43 -0000
+Message-Id: <160432841626.22617.7490856424041289653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/for_linus
-    old: d68aab6b8f572406aa93b45ef6483934dd3b54a6
-    new: 4381bdbc0a74ce512b4b55f58cf3e6f57529952d
-  - ref: refs/heads/for_next
-    old: 3f1be4f9c9dc926c1b96f14f88e91b8b0d1f88fd
-    new: 4381bdbc0a74ce512b4b55f58cf3e6f57529952d
+  - ref: refs/heads/wilson/capsule
+    old: 1ac1e706c9f71951939b5cc31abac2bf7bedbebd
+    new: 67192c245357ef35637584eaaa24c374dabb491b
