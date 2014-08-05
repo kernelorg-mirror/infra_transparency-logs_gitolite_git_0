@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Tue, 05 Aug 2014 14:48:12 -0000
-Message-Id: <160432841642.22617.726910910135433103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 05 Aug 2014 14:54:08 -0000
+Message-Id: <160432841648.22617.1473128271473356395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: e2a7ee8f2f250bc476ce9b836168f9876b8e5bbc
-    new: 18e11d8d330b92b1546aff8e9403818f80c41520
+  - ref: refs/heads/master
+    old: 6df15b54156e9492aaab7a130fe44eb1ae2af973
+    new: 1750153b67b852d6feef82bdd97d59468627bf47
