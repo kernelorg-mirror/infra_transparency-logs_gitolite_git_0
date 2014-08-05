@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 05 Aug 2014 18:19:48 -0000
-Message-Id: <160432842040.22617.10741971578078829380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 05 Aug 2014 18:24:04 -0000
+Message-Id: <160432842046.22617.3273402860758937578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: kyle
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
   - ref: refs/heads/master
-    old: 3fc06953d407eb222b46aaf3dee57c57ae73478f
-    new: 2db1863b9614487eb2650e0fa46aa917606e831e
+    old: 6bce2b094c9fa7b08369e97511bc63a52ba04b11
+    new: 932454d582e8923e2dd485e07a16cd31a39bc413
