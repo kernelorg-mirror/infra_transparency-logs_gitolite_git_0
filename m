@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Wed, 06 Aug 2014 01:09:24 -0000
-Message-Id: <160432842687.22617.17002138294162877541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 06 Aug 2014 01:30:49 -0000
+Message-Id: <160432842696.22617.12520781701688358062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 2062afb4f804afef61cbe62a30cac9a46e58e067
-    new: 91c2ff7708d4edf73ef1f0abb3ea4a44b4b0cf1d
-  - ref: refs/heads/modules-next
-    old: 2e3a10a1551d6ceea005e6a62ca58183b8976217
-    new: ba987e9b8ab19d71efbf95ea1ac132251e2b5439
-  - ref: refs/heads/pending-rebases
-    old: 1e33cdfc5b73bbda12539d7f8f148d7f99e6aa6a
-    new: d083291a50ddedfec1ce7523a241f2b6ae8b0f24
+  - ref: refs/heads/rcar-audmapp-for-v3.17
+    old: caf18c27ddb2fb8ae2a7591b908e7efb7484e459
+    new: 84fd82a23742e2d716a1ccb7ad9ef21165dc30bc
+  - ref: refs/tags/renesas-devel-v3.16-20140806
+    old: 0000000000000000000000000000000000000000
+    new: d5e16bdbc01bcedc6ed16a63514ba6a7031069f1
+  - ref: refs/heads/maintainers-for-v3.18
+    old: 0000000000000000000000000000000000000000
+    new: 025fc69355c68f69b6489de1aa6d710cd4816137
