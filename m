@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Wed, 06 Aug 2014 06:07:31 -0000
-Message-Id: <160432842893.22617.15007885505166736921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Wed, 06 Aug 2014 06:10:07 -0000
+Message-Id: <160432842904.22617.13412404483528156340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,53 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
   - ref: refs/heads/master
-    old: 053126503b1947b295f15687ff4c32f27af6c98b
-    new: c728752cfaab72e58895c0d6cb8387aede76ce7c
+    old: 7db1e7b9f8af12bc5ad2e98c723ba1c4d0cd30ec
+    new: ba24eb7c8288b1b21cbf00146a6740b2d3fd3128
+  - ref: refs/tags/Release-1_0_0
+    old: 0000000000000000000000000000000000000000
+    new: f91dde66407c83f701aa0cff03c03fb30c20cfee
+  - ref: refs/tags/XFS-1_3_0pre1
+    old: 0000000000000000000000000000000000000000
+    new: 8ebd072285708c43b9b157f50ca831d345b9456b
+  - ref: refs/tags/v3.1.10
+    old: 0000000000000000000000000000000000000000
+    new: e620e77ac162a4729d724a6324eed04b5b9d1568
+  - ref: refs/tags/v3.1.11
+    old: 0000000000000000000000000000000000000000
+    new: d58021b532b89302714db7aa842baadbfcdc2dbc
+  - ref: refs/tags/v3.1.8
+    old: 0000000000000000000000000000000000000000
+    new: a8f3df9313cd3496b01ac6759635accb8ea83ae1
+  - ref: refs/tags/v3.1.9
+    old: 0000000000000000000000000000000000000000
+    new: 5bf5c686670a1176952961049134f89e03397f93
+  - ref: refs/tags/v3.1.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: f326ab5155bced9b670c2374f764a9e1106bcfb6
+  - ref: refs/tags/v3.1.9-rc2
+    old: 0000000000000000000000000000000000000000
+    new: a2f40cadf213c417f713d18f07aa0e83bbf33958
+  - ref: refs/tags/v3.2.0
+    old: 0000000000000000000000000000000000000000
+    new: 9f140aac2d758a01da51dd839efc57914345c1dc
+  - ref: refs/tags/v3.2.0-alpha1
+    old: 0000000000000000000000000000000000000000
+    new: bff27077d8316e5a2f346d1876368c3351930de3
+  - ref: refs/tags/v3.2.0-alpha2
+    old: 0000000000000000000000000000000000000000
+    new: 47f139a74f6bf94248241567b4e47b59f1c93af4
+  - ref: refs/tags/v3.2.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c9c1cdf88aa5f7d305ba173fca132ccc496c73de
+  - ref: refs/tags/v3.2.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 00a060a8383cdcf6320c411fa0da6c191db2132e
+  - ref: refs/tags/v3.2.0-rc3
+    old: 0000000000000000000000000000000000000000
+    new: fb5a9c17754ae1f12f5087f76449e0a38cf8609c
+  - ref: refs/tags/v3.2.1
+    old: 0000000000000000000000000000000000000000
+    new: ea5f70b37233c951f1203fa970cfade1532ea83f
