@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 06 Aug 2014 16:55:49 -0000
-Message-Id: <160432843458.22617.3001742154141239478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y
+Date: Wed, 06 Aug 2014 17:08:26 -0000
+Message-Id: <160432843466.22617.8065638245924797348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y
 changes:
+  - ref: refs/heads/linux-3.2.y
+    old: e9b1a5ca4be235d1eef84c754f78f53b1ca1a242
+    new: 73886aa084e0c32293a609532b629f813eb42fdd
   - ref: refs/heads/master
-    old: 243ae6177f2ccb8ad60d452ae9042f25e06891ab
-    new: 41e5bb1058056d2a8d56d6f57386b79a845a362f
+    old: e9b1a5ca4be235d1eef84c754f78f53b1ca1a242
+    new: 73886aa084e0c32293a609532b629f813eb42fdd
+  - ref: refs/tags/v3.2.62
+    old: 0000000000000000000000000000000000000000
+    new: 5f9736172e3b27be1566e0a39f92387b0a40468a
