@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Wed, 06 Aug 2014 06:54:14 -0000
-Message-Id: <160432842945.22617.3769818573124334850@gitolite.kernel.org>
+Date: Wed, 06 Aug 2014 06:54:23 -0000
+Message-Id: <160432842954.22617.12578405141016197712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: minchan
 repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
   - ref: refs/heads/zram/mem_limit
-    old: 10319d4a04ca35264e6f9950cb9ec53e30ea03b9
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 279c406b5a8eabd03edca55490ec92b539b39c76
