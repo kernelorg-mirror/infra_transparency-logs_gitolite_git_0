@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Wed, 06 Aug 2014 21:48:22 -0000
-Message-Id: <160432844803.22617.9381265637003549262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Wed, 06 Aug 2014 21:51:13 -0000
+Message-Id: <160432844811.22617.6972807099337788163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/tags/please-pull-getrandom
-    old: 0000000000000000000000000000000000000000
-    new: 344ff903a7decc8ccb3b2ff31b7e66acf86dc766
+  - ref: refs/heads/master
+    old: 551d57ff225b43f239808216468e962bcea2edb2
+    new: caa9199b0efda9fb45f6cf5b5dd5d1be79337d7e
