@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 06 Aug 2014 18:30:50 -0000
-Message-Id: <160432843559.22617.15047183523669184897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 06 Aug 2014 18:52:03 -0000
+Message-Id: <160432843570.22617.8121703923273373100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: b6328a07bd6b3d31b64f85864fe74f3b08c010ca
-    new: 7ef97e0e3a0f4b02601dde384127cc85d27e46e2
-  - ref: refs/tags/pm+acpi-3.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 26dab6145ddc73d44c1dbd3cc6dc5aba55711238
+  - ref: refs/heads/i2c/for-3.17
+    old: 741d3589e2213be4343529f57904521c6b846b10
+    new: 3cf357dfb40b4a594a704f05b629cb5db97cc7fb
