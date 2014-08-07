@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 07 Aug 2014 14:21:33 -0000
-Message-Id: <160432845985.22617.17795743163726337321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 07 Aug 2014 14:52:54 -0000
+Message-Id: <160432845996.22617.8602561290361053262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/trace-fixes-3.16
-    old: 0000000000000000000000000000000000000000
-    new: e90e7aae9b49c7d55f1ac4275f1a425d0bfc0bb2
+  - ref: refs/heads/stack-protector
+    old: 476b83187d47d27fa26ffdfab066d01fd7b4d7f3
+    new: 0000000000000000000000000000000000000000
