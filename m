@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 07 Aug 2014 15:22:34 -0000
-Message-Id: <160432846221.22617.15695940523851969090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Thu, 07 Aug 2014 15:56:03 -0000
+Message-Id: <160432846228.22617.10166997864996563439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 3fc06953d407eb222b46aaf3dee57c57ae73478f
-    new: 70d538b957c27f695c59f95ac5c015a49a6907c7
+  - ref: refs/heads/for_linus
+    old: 4381bdbc0a74ce512b4b55f58cf3e6f57529952d
+    new: f95d14a1308ffc448a338fce469b9e556898fcd7
+  - ref: refs/heads/for_next
+    old: 4381bdbc0a74ce512b4b55f58cf3e6f57529952d
+    new: f95d14a1308ffc448a338fce469b9e556898fcd7
+  - ref: refs/heads/for_testing
+    old: 4381bdbc0a74ce512b4b55f58cf3e6f57529952d
+    new: 78528a3ac1816d593c0ea7e6dbcafad2f67335f7
