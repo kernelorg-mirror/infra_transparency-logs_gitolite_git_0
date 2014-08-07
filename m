@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 07 Aug 2014 17:46:06 -0000
-Message-Id: <160432846331.22617.7676401479518704162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 07 Aug 2014 17:56:44 -0000
+Message-Id: <160432846338.22617.13502090689672687509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/topic/fsl-ssi
-    old: 0000000000000000000000000000000000000000
-    new: cf4f7fc3e7336e2e946880890e60ed36178889ea
+  - ref: refs/heads/master
+    old: 41e5bb1058056d2a8d56d6f57386b79a845a362f
+    new: 799fe963a15f0bd893d2905b0d0db08e8a319e2b
