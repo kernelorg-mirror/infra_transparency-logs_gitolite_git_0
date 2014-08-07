@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 07 Aug 2014 21:50:02 -0000
-Message-Id: <160432846514.22617.12370471115883993714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Thu, 07 Aug 2014 22:01:31 -0000
+Message-Id: <160432846525.22617.9780479186809405462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master
-    old: ae7e055f755e77dfa71ae9040250ce8eec238721
-    new: b7f5c00db0d450aff09b35301bedf16e26e25d3a
+  - ref: refs/heads/mmci-fix
+    old: 0570e96d898af8c6f9436390e85fc6b6e358b7d0
+    new: 0000000000000000000000000000000000000000
