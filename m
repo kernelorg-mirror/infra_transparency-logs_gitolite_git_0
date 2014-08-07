@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Thu, 07 Aug 2014 04:53:04 -0000
-Message-Id: <160432844935.22617.13387664252389120627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 07 Aug 2014 05:00:54 -0000
+Message-Id: <160432844946.22617.17723483225310259440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/next
-    old: 2194dc27bd845d69ea169fb95c1536002904967e
-    new: 537e5400a0a05c4efe70e7b372c19cfcd0179362
-  - ref: refs/heads/test
-    old: 7689c1786b7e6e4636b1fd0cfc033a3e4f030280
-    new: fec5d1d9b7c174e018839ecbd8bb3f6e5cbdfdf3
+  - ref: refs/heads/master
+    old: ebfe478d8133a348cb2835e566837414975e677a
+    new: 3368e0e88dd767c202cdc698e225100a1a2ed3db
