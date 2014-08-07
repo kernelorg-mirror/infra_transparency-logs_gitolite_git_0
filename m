@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Thu, 07 Aug 2014 10:10:56 -0000
-Message-Id: <160432845112.22617.12003842879882299568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 07 Aug 2014 10:12:53 -0000
+Message-Id: <160432845120.22617.3257574942500580232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: 2188a988bb87db7e2934ed388994e6dd96de4242
-    new: 87464cdba2aeec196e75908fbbeaf4a26753637a
+  - ref: refs/heads/topic/fsl-sai
+    old: 0000000000000000000000000000000000000000
+    new: c47ebb58f1d4f4023c2a282caff0878ecda92c88
