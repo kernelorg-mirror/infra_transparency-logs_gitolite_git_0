@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Thu, 07 Aug 2014 13:44:47 -0000
-Message-Id: <160432845945.22617.2329862773543616186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 07 Aug 2014 14:12:49 -0000
+Message-Id: <160432845955.22617.8775209609075276772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/testing
-    old: 7144045d2ac4cfa9594f392c6468c3d384041c06
-    new: 913b864686746e10c32ed65c04f70d886c4c0c76
+  - ref: refs/heads/for-linus
+    old: 1141b7e95aa1d5c328c719bc405714d90c167a50
+    new: cfc6abc3f1ee01dec27a6166f518f084544e4387
+  - ref: refs/heads/next
+    old: 1141b7e95aa1d5c328c719bc405714d90c167a50
+    new: cfc6abc3f1ee01dec27a6166f518f084544e4387
