@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Thu, 07 Aug 2014 13:16:42 -0000
-Message-Id: <160432845917.22617.10187898699811579225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Thu, 07 Aug 2014 13:20:14 -0000
+Message-Id: <160432845925.22617.12641429416304375476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: 19583ca584d6f574384e17fe7613dfaeadcdc4a6
-    new: 58157aef534874f5eeda2f559c3cbc9e12b40f76
+  - ref: refs/heads/for-next
+    old: eae266a284f370d40c50dbed7a988a744bab0d44
+    new: 4b13aedd59c4ec18c537058f43a669affe0b12ee
