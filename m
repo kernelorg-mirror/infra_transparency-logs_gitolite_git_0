@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 07 Aug 2014 16:50:03 -0000
-Message-Id: <160432846276.22617.4034764480041592707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 07 Aug 2014 16:50:57 -0000
+Message-Id: <160432846282.22617.13039621861220562371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: e7fda6c4c3c1a7d6996dd75fd84670fa0b5d448f
-    new: 33caee39925b887a99a2400dc5c980097c3573f9
+  - ref: refs/heads/testing
+    old: 44d6f2ef94f9825e6eb9072f1611e0ea4cd81fa1
+    new: 145b0a5d18565615724045dbc2ada32324faa395
