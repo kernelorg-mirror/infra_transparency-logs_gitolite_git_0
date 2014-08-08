@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 08 Aug 2014 17:08:05 -0000
-Message-Id: <160432847423.22617.15354222686211117083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 08 Aug 2014 17:28:36 -0000
+Message-Id: <160432847431.22617.16440618313355498296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/perf/poll_4
-    old: 8fdc12a6336a588aa72e6cd8d0ea3e000c9f63d7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: a1f7d81b735cdd682b0e7c81bb2c6821cbbf8060
+    new: 945a36761fd7877660f630bbdeb4ff9ff80d1935
