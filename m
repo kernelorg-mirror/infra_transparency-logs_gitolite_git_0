@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 08 Aug 2014 14:43:34 -0000
-Message-Id: <160432847249.22617.7988700492538863851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 08 Aug 2014 14:54:33 -0000
+Message-Id: <160432847258.22617.1355070184897318972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/for-next
-    old: 6386b361ccf0f5bd48b8b6adccbdbb5013eccd68
-    new: 45ed695ac10a23cb4e60a3e0b68b3f21a8670670
+  - ref: refs/heads/perf/poll_4
+    old: 0000000000000000000000000000000000000000
+    new: 8fdc12a6336a588aa72e6cd8d0ea3e000c9f63d7
