@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 08 Aug 2014 14:27:33 -0000
-Message-Id: <160432847211.22617.16590384233475896563@gitolite.kernel.org>
+Date: Fri, 08 Aug 2014 14:27:40 -0000
+Message-Id: <160432847218.22617.3980502143577317333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/locking/arch
+  - ref: refs/heads/tmp/trinity
     old: 0000000000000000000000000000000000000000
-    new: 18b590f5e41461f4705ea3e044474c5669d41735
+    new: 6c4090d4276144e3fd20cf5fa3c42db03c61ed88
