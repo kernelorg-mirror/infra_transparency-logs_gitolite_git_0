@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Fri, 08 Aug 2014 08:26:09 -0000
-Message-Id: <160432846937.22617.18096185672954872448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 08 Aug 2014 09:15:04 -0000
+Message-Id: <160432846944.22617.3866402633616152824@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/backport/v3.14.14/snapshot2
-    old: e3434e43f8f4b5a0637d8935a1beb88d9319638e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/backport/v3.14.15/snapshot2
-    old: 0000000000000000000000000000000000000000
-    new: 1447512cd4c35ae09135f4caf6be851e2d799a7e
+  - ref: refs/heads/x86/apic
+    old: 5e3bf215f4f2efc0af89e6dbc5da789744aeb5d7
+    new: 3eec595235c17a74094daa1e02d1b0af2e9a7125
