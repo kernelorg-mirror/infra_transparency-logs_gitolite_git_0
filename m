@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Fri, 08 Aug 2014 16:42:29 -0000
-Message-Id: <160432847362.22617.10415767403075698024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 08 Aug 2014 16:51:04 -0000
+Message-Id: <160432847368.22617.2837883423854661421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/devel
-    old: 2f13ddb5bda4f26c9e6ceee0697120392b585f5b
-    new: 8e1aec6582b6b98011aeddf47d65de7d317e5b69
+  - ref: refs/heads/i2c/for-3.17
+    old: 64bdfbfc76999ab0dd7da0db7b2edea4f73ed228
+    new: ebba48b702ab11bbb76e357a7246bc2f19ad02bc
