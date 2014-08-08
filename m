@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 08 Aug 2014 06:26:09 -0000
-Message-Id: <160432846860.22617.13012716903506995204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 08 Aug 2014 06:26:38 -0000
+Message-Id: <160432846870.22617.2680042390635745441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/perf/poll_1
-    old: 0000000000000000000000000000000000000000
-    new: 19c6269b90cda351d612d0b2e566f6b343cc624f
+  - ref: refs/heads/for-linus
+    old: 5e2aa2ed08e2e280121dc7cf5609c87d464f12ef
+    new: c704b4ef1a819b053fd33617e861da1932077314
