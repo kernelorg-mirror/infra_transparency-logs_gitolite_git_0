@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Sat, 09 Aug 2014 13:09:14 -0000
-Message-Id: <160432847879.22617.6338151603490322862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 09 Aug 2014 13:15:20 -0000
+Message-Id: <160432847890.22617.3694544470853251994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
-    new: 8840afefa96aedfd3417dad4220bf6fe703118be
   - ref: refs/heads/master
-    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
-    new: 8840afefa96aedfd3417dad4220bf6fe703118be
-  - ref: refs/heads/thunder/init
-    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
-    new: 9333508b87943e10efc87396da08a18c9b6a2681
-  - ref: refs/heads/thunder/master
-    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
-    new: 8840afefa96aedfd3417dad4220bf6fe703118be
+    old: 89f795d7b453acf347c0b293d09746a8c0d48d12
+    new: f3f1bfd73abdd5ed6bf2be11f328fa02463241fa
