@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 09 Aug 2014 09:00:19 -0000
-Message-Id: <160432847854.22617.11165634931185286466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sat, 09 Aug 2014 10:47:08 -0000
+Message-Id: <160432847862.22617.15586343493837882026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/for-eric
+  - ref: refs/heads/perf/poll_5
     old: 0000000000000000000000000000000000000000
-    new: 59a9e42f2f7dea48e3dbec25caf163822e632c0b
+    new: 5df6dc06f5a4a03922431aad81a0aa136e807265
