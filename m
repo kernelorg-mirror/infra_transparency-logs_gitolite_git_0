@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Sat, 09 Aug 2014 13:07:43 -0000
-Message-Id: <160432847869.22617.655495479991613284@gitolite.kernel.org>
+Date: Sat, 09 Aug 2014 13:09:14 -0000
+Message-Id: <160432847879.22617.6338151603490322862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: rric
 repo: pub/scm/linux/kernel/git/rric/linux
 changes:
-  - ref: refs/heads/thunder/ahci
-    old: 0000000000000000000000000000000000000000
-    new: a9c2d0eeb30b9927df718e4a64e516271a0556c0
-  - ref: refs/heads/thunder/gicv3-its-fixes
-    old: 0000000000000000000000000000000000000000
-    new: e38894891f5571444493e13df76f32a35abe2f4e
-  - ref: refs/heads/thunder/net
-    old: 0000000000000000000000000000000000000000
-    new: 361ba940435dfc94dc8d974615b73e7faf039ebc
-  - ref: refs/heads/thunder/pci
-    old: 0000000000000000000000000000000000000000
-    new: c66ebf97e8020a85a9fc4671871b228c88c8450a
+  - ref: refs/heads/for-next
+    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
+    new: 8840afefa96aedfd3417dad4220bf6fe703118be
+  - ref: refs/heads/master
+    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
+    new: 8840afefa96aedfd3417dad4220bf6fe703118be
+  - ref: refs/heads/thunder/init
+    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
+    new: 9333508b87943e10efc87396da08a18c9b6a2681
+  - ref: refs/heads/thunder/master
+    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
+    new: 8840afefa96aedfd3417dad4220bf6fe703118be
