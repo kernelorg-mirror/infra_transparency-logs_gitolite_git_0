@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/olof/chrome-platform
-Date: Sun, 10 Aug 2014 05:11:13 -0000
-Message-Id: <160432848039.22617.965519880157973364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Sun, 10 Aug 2014 06:20:48 -0000
+Message-Id: <160432848047.22617.5243528181802440042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/olof/chrome-platform
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/for-linus
-    old: 9456d25a12ab223627a3a84137721952d01dac9a
-    new: 879c69adc6d65bdfb7c2d63687c054ef416c6bd7
+  - ref: refs/heads/master
+    old: 91e8839b907e48fc073a1925ee0653ea9ce07d22
+    new: dd8a99552bfce965d31553415a0950e550ab1ce5
