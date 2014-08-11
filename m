@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/fbtest
-Date: Mon, 11 Aug 2014 21:00:43 -0000
-Message-Id: <160432849296.22617.9062059557192185158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 11 Aug 2014 21:21:17 -0000
+Message-Id: <160432849303.22617.9677093328257653048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/fbtest
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 9c39c42be99692aad037334323d7d683e86cc457
-    new: 29ab066e07e124aaf189dccd28c9c9a43a0af4c1
+  - ref: refs/heads/bleeding-edge
+    old: a0de506506e74274c6521b52ddaac0728bbec5e3
+    new: 52c5494186889ff8e2d9cf9be05e3c09f4f19dba
+  - ref: refs/heads/linux-next
+    old: c6465dedd6f9f29a7899ad26402ba64b83fae45d
+    new: af5b7e84d022fdea373038d831bb4ca2c0e82108
