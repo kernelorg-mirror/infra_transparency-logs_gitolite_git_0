@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 11 Aug 2014 02:54:48 -0000
-Message-Id: <160432848408.22617.8194264155820372647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 11 Aug 2014 02:54:59 -0000
+Message-Id: <160432848419.22617.1166549332239488942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/cleanup-for-v3.18
-    old: 45a804d61ccf2a5771ddacae84c0d370d4fd4edc
-    new: 8a6ff8af28b30b9e0d7171e26bf1c2094ed413e8
-  - ref: refs/heads/devel
-    old: d576ae76bf14386f66d7298f0cfa9af60c82e3d9
-    new: 67e88ab0a29d152ea0c91c24fa25a4e82f92c8c1
-  - ref: refs/tags/renesas-devel-v3.16-20140811
-    old: 0000000000000000000000000000000000000000
-    new: 1217cab13331e8cbcb61b887045980aaf1ce67d5
+  - ref: refs/heads/experimental
+    old: 8a35184fd82cc9adfe811eff13a1b8c7f549edd5
+    new: a2c89d9d802b66186ac60a5546264cda0f2893f4
