@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Mon, 11 Aug 2014 16:09:21 -0000
-Message-Id: <160432848831.22617.13558027856704363392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 11 Aug 2014 16:28:25 -0000
+Message-Id: <160432848841.22617.4484906406660278952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 520a00e349cafcf43b0414d6bdbb890085af4f36
-    new: e84683d617b89cf819847df2047c64e0007a2f5f
+  - ref: refs/heads/for-linus
+    old: 6d2b6170c8914c6c69256b687651fb16d7ec3e18
+    new: 12a5b5294cb1896e9a3c9fca8ff5a7e3def4e8c6
