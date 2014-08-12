@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 12 Aug 2014 14:59:35 -0000
-Message-Id: <160432849731.22617.15258702313522728739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 12 Aug 2014 15:10:43 -0000
+Message-Id: <160432849738.22617.12382570317999504643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/gicv3/its
-    old: 4238c7d03fe688b327a66e1ddf59c85ad9ee1ff9
-    new: ffa283477f41b5a8ffda506f7a0849367fb081b7
-  - ref: refs/heads/gicv3/kvm-guest
-    old: 860f1515163fc4de391d40d023be38124b19a59c
-    new: d66d36da8f5566ec31c62415acc90098b656093f
+  - ref: refs/tags/perf-core-for-mingo
+    old: 92b8e0dffc0ae05b3e94d48b583f69e44e740576
+    new: bcad101ecaa378a3db982b030b0a7050703b68db
