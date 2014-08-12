@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Tue, 12 Aug 2014 15:12:20 -0000
-Message-Id: <160432849753.22617.4196169160443703051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 12 Aug 2014 17:47:29 -0000
+Message-Id: <160432849761.22617.3451615475552895061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/master
-    old: dd8a99552bfce965d31553415a0950e550ab1ce5
-    new: 3b2341fa90b291d130062a07ed7d8f224068d38b
+  - ref: refs/heads/for-linus
+    old: c704b4ef1a819b053fd33617e861da1932077314
+    new: a6b48699ae50ccce700506ced863ba1f5ce2af11
