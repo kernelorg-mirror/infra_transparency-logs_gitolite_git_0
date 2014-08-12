@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Tue, 12 Aug 2014 23:07:07 -0000
-Message-Id: <160432849982.22617.10304174697248867848@gitolite.kernel.org>
+Date: Tue, 12 Aug 2014 23:07:08 -0000
+Message-Id: <160432849989.22617.13108159339942225117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/tags/cleanup
-    old: 581411345f274e115a445a6bb064ed87acf48b36
+  - ref: refs/tags/cleanup-initcall
+    old: e770d00e94623d149f5cf11ed17e0fa11ab296ca
     new: 0000000000000000000000000000000000000000
