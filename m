@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Tue, 12 Aug 2014 00:17:30 -0000
-Message-Id: <160432849435.22617.6087964028265005774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Tue, 12 Aug 2014 00:23:48 -0000
+Message-Id: <160432849442.22617.13280082603090294586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 32778896bf69db2e5146931be31a2f5c278dccc5
-    new: f3afbe4a4703209e197d3f8f83c6c3523d8ede92
+  - ref: refs/heads/master
+    old: 54c2dacb069e86a8578b9b7d32ee25d6de258c0d
+    new: b1328f804aaa7f10ea4a808608931745d4711d6e
