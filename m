@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 12 Aug 2014 19:04:56 -0000
-Message-Id: <160432849806.22617.16364006488583110066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 12 Aug 2014 19:10:32 -0000
+Message-Id: <160432849813.22617.10822471246780488123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/handle_domain_irq
-    old: cc7352b71f1cf400f46b7a0d06c712431207865f
-    new: 538d0cd63390bde3b6302ffb42afe1e18595dfa5
+  - ref: refs/heads/sync_rand_seed
+    old: 3aa0b464e9aba9609de4d4118e4be7526f6dbab9
+    new: cdd551915b5db2e121f9ef2056deb90b0485abaa
