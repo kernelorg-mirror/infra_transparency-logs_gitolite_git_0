@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Tue, 12 Aug 2014 05:24:01 -0000
-Message-Id: <160432849537.22617.7425186153636082440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Tue, 12 Aug 2014 05:36:11 -0000
+Message-Id: <160432849544.22617.4979069173308145706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/testing
-    old: 453e645b3a2dbb162831786e9f45bad5e98623b6
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v3.16
+    old: 0000000000000000000000000000000000000000
+    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
+  - ref: refs/tags/v3.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b79831e695f2e100b056794ed586eca25ee13ddb
