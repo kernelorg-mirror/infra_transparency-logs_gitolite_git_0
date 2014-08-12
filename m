@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 12 Aug 2014 21:44:28 -0000
-Message-Id: <160432849866.22617.2837933893261006926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 12 Aug 2014 21:52:49 -0000
+Message-Id: <160432849874.22617.6868812471835076949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/fix/arizona
-    old: 0000000000000000000000000000000000000000
-    new: d114e5f73b1191a6c323eb1f25fd5084db6539cc
+  - ref: refs/heads/hwmon-staging
+    old: a0f1b5f759d0e723ce70970c441e9b9b681f03d4
+    new: d0c6a275fcef4c7613a9092dc83322fba859340c
