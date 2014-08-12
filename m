@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 12 Aug 2014 10:01:54 -0000
-Message-Id: <160432849629.22617.5632590192271503094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Tue, 12 Aug 2014 10:10:50 -0000
+Message-Id: <160432849637.22617.1973123797312902132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/togreg
-    old: 7557138a943bf460e56972b8b9f45d535a473a3c
-    new: e5e35f2b1c144f3fb75c0f5cf6e4dd93f2119846
+  - ref: refs/heads/master
+    old: 85dd33d23c05442505b56893f2b4a5722fd875f6
+    new: 6b70c54a69dfe670eba8c5d3d43ecf24be0e1e51
