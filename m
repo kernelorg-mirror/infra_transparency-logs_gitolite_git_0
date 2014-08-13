@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 13 Aug 2014 18:07:43 -0000
-Message-Id: <160432854603.22617.9345474426329067349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 13 Aug 2014 18:46:09 -0000
+Message-Id: <160432854612.22617.15663143691599381386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/arm/ro-nx
-    old: fc0206d157846a1a376d3c11c858fd127710a4bf
-    new: 8e2156dc18deab26956c5d7ae1aaa1a9665a64c7
+  - ref: refs/heads/topic/da9211
+    old: 0000000000000000000000000000000000000000
+    new: 864812fdf6da7ab139236865e22476cbf286dfed
