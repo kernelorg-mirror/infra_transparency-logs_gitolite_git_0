@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 13 Aug 2014 14:42:13 -0000
-Message-Id: <160432854422.22617.14730221744416269223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Wed, 13 Aug 2014 15:04:50 -0000
+Message-Id: <160432854429.22617.17494501964942284453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/tmp.perf/pollfd
-    old: dd36a6900b7ac37503893c9005691ad6351a4acc
-    new: a9b94b6432bf3742c3987ae64f2ab95b6e54c84f
+  - ref: refs/heads/intel/adsp-v3.16-pm-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 1a53525dcdbbd30be784c7fa3ce94730f4d5bb19
