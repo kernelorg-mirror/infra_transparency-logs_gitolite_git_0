@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 13 Aug 2014 13:33:25 -0000
-Message-Id: <160432854321.22617.8564968933214789645@gitolite.kernel.org>
+Date: Wed, 13 Aug 2014 13:33:42 -0000
+Message-Id: <160432854332.22617.1392378318256419976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,21 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/h3600
-    old: 3ece82aa2177792e227160965264e08b3f16353a
-    new: 0e43809214e38e5f4759435059aed39080e71dc4
-  - ref: refs/heads/impd1-mmci
-    old: 83c602e9a4f7ca4a1466540eff8826f95f73e7dc
-    new: 8f1581862e717fb4c60e6cf7cc1fc7ee3ce56150
-  - ref: refs/heads/master
-    old: 10b5b5361a3c2a7fff9dbfa0f127adc2531e7732
-    new: c8d6637d0497d62093dbba0694c7b3a80b79bfe1
-  - ref: refs/heads/realview-dt
-    old: 8edbbedaf54b574e6e17476f9b39d200b1ab8ca0
-    new: bef3d5a87124ca01f4ca2052130cca8f891c0d91
-  - ref: refs/heads/msm8660
+  - ref: refs/tags/v3.16
     old: 0000000000000000000000000000000000000000
-    new: 0476eb8b9b0d0cee9233ba4f97f90f84c744b9fb
-  - ref: refs/heads/multiplatform
+    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
+  - ref: refs/tags/v3.16-rc3
     old: 0000000000000000000000000000000000000000
-    new: 99eb634d619c7717ce66a11a698a131c15e6a800
-  - ref: refs/heads/multiplatform-debug
+    new: dee9ef9e4858ca40b659cbec3204f3dd2ab4acca
+  - ref: refs/tags/v3.16-rc4
     old: 0000000000000000000000000000000000000000
-    new: 7eedbf126fcb0eb57b07802859094ef7103fbd7a
+    new: 5f55a97431e1c38ecfcaf7a7657443b2ae0c1fe5
+  - ref: refs/tags/v3.16-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
+  - ref: refs/tags/v3.16-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 3274219cbad6f00ba16bde698ca6bea1270d044a
+  - ref: refs/tags/v3.16-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 895deb688afba7cec559697f632e97337c152f06
