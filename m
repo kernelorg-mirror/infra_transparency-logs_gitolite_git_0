@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 13 Aug 2014 08:54:26 -0000
-Message-Id: <160432854115.22617.1703496345983423416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 13 Aug 2014 09:17:38 -0000
+Message-Id: <160432854125.22617.17788819289309140990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/handle_domain_irq
-    old: 538d0cd63390bde3b6302ffb42afe1e18595dfa5
-    new: 9e259c28c9e125f958644812f42547dbdcb3808e
+  - ref: refs/heads/master
+    old: b4116446cee4384cc70fe884a923c06059e1592d
+    new: be5df379611462c7141ab64e4b9d27552d32288c
