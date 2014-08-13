@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 13 Aug 2014 15:41:07 -0000
-Message-Id: <160432854492.22617.15830600164820797945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 13 Aug 2014 15:51:03 -0000
+Message-Id: <160432854500.22617.12774185761047927894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: ad96973d35645f34d16b2940493ace32d715d982
-    new: e2d807741bdaa676c80f34ab01cbd2677a664e60
+  - ref: refs/heads/master
+    old: 210ea612b3ab96b451e2a24900098939f2381fbc
+    new: 3e886ecf573f02f2a88991444ac472639d9b56d5
