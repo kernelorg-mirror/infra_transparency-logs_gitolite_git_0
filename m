@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Wed, 13 Aug 2014 13:34:50 -0000
-Message-Id: <160432854396.22617.8985057588105991274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 13 Aug 2014 14:30:26 -0000
+Message-Id: <160432854406.22617.4149560719216854727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/v3.16
-    old: 0000000000000000000000000000000000000000
-    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
-  - ref: refs/tags/v3.16-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 895deb688afba7cec559697f632e97337c152f06
+  - ref: refs/heads/master
+    old: bf672a2808513c94a59bc891277a6e2d50aaee08
+    new: 87a957998a4dfad55a26007b94950928d82b54a6
