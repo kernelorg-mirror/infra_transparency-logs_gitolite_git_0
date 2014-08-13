@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Wed, 13 Aug 2014 02:23:17 -0000
-Message-Id: <160432853951.22617.17748397946469063565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 13 Aug 2014 02:38:38 -0000
+Message-Id: <160432853964.22617.9868626201339783510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: c728752cfaab72e58895c0d6cb8387aede76ce7c
-    new: f7d0a306291ade6f2b91c1073e11fe5a663d6266
+  - ref: refs/heads/tmp.perf/pollfd
+    old: 0000000000000000000000000000000000000000
+    new: fa1b6db20f15c77133a7078873b8f8003622bfbe
