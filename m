@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 14 Aug 2014 15:11:15 -0000
-Message-Id: <160432855388.22617.1139783312855428543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 14 Aug 2014 15:19:53 -0000
+Message-Id: <160432855399.22617.10763508965344748207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 4b581988b0c5fcd35f73c0a5c5d9dd35ca03fbff
-    new: 58a2c3c0b6f5f96f1905d1f7b4ffb7fa69142ebb
+    old: f0094b28f3038936c1985be64dbe83f0e950b671
+    new: ba368991f63f020afe4ee9d5b647c5397cf3c7f2
