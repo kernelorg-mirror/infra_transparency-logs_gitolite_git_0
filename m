@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 14 Aug 2014 00:10:12 -0000
-Message-Id: <160432854764.22617.10017336084939557433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 14 Aug 2014 00:13:13 -0000
+Message-Id: <160432854771.22617.1336803652088295897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: f6f993328b2abcab86a3c99d7bd9f2066ab03d36
-    new: dc1cc85133120e49c223f36aa77d398b8abac727
+  - ref: refs/heads/extcon-test
+    old: a7312f66498f0c14abe8b5db79cdefec11351d21
+    new: bda0d9e5ddf6a3a298825e6045a6bf2372d6bcb2
