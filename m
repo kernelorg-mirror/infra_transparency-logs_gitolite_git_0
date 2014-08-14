@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Thu, 14 Aug 2014 05:51:03 -0000
-Message-Id: <160432855094.22617.18393163785847874863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
+Date: Thu, 14 Aug 2014 05:52:15 -0000
+Message-Id: <160432855102.22617.16299963709874489439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: benh
+repo: pub/scm/linux/kernel/git/benh/powerpc
 changes:
-  - ref: refs/heads/perf/caller-chain-v1
-    old: 0000000000000000000000000000000000000000
-    new: 41c90b3159bbfd50b272c1554a5bc36c82ed9687
+  - ref: refs/heads/next
+    old: 537e5400a0a05c4efe70e7b372c19cfcd0179362
+    new: 9e813308a5c18c58f9ccae1ec72ed4e14eaf9025
+  - ref: refs/heads/test
+    old: fec5d1d9b7c174e018839ecbd8bb3f6e5cbdfdf3
+    new: d263f7bc3be8d32831f2225a9441606c9d3c03f9
