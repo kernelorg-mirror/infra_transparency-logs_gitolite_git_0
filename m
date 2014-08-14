@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 14 Aug 2014 01:45:55 -0000
-Message-Id: <160432854897.22617.9661411211774086234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Thu, 14 Aug 2014 01:54:51 -0000
+Message-Id: <160432854905.22617.17480424927920447467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/tags/v3.14.17
+  - ref: refs/heads/mm/madv_free_v14
     old: 0000000000000000000000000000000000000000
-    new: 878ba74eb2defd271666e30ee363c24c594264f0
+    new: abcb76a8f42b6a8c193dcaa5a1b43a2b754068ae
