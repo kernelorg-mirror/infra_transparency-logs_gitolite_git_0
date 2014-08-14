@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 14 Aug 2014 15:50:39 -0000
-Message-Id: <160432855431.22617.14062877763925506860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Thu, 14 Aug 2014 15:58:25 -0000
+Message-Id: <160432855441.22617.5094559284566669802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/for-linus
-    old: e24aa0a4c5ac92a171d9dd74a8d3dbf652990d36
-    new: 61074c1a2d798be90e149a9ed4ce0e3596c00a38
-  - ref: refs/heads/master
-    old: b1ccf89c07fad823f2e20a294aeb66a258b97876
-    new: 4dfde1b14aeefbe0862bf930a1017f51c49fd68e
+  - ref: refs/heads/for-next
+    old: 1332bc88edf6e50caf7d311a2c7cd64c333866d7
+    new: d087f6ad724dfbcdc3df8e0191b80d9d8d839e71
