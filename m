@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egrumbach/linux-firmware
-Date: Thu, 14 Aug 2014 17:40:32 -0000
-Message-Id: <160432855664.22617.15972255136815235579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 14 Aug 2014 17:41:21 -0000
+Message-Id: <160432855675.22617.9287441463936560451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/egrumbach/linux-firmware
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
+  - ref: refs/heads/hwmon
+    old: 6ddd855c13bcd324a2d9756134e6b57c659cfde6
+    new: 899552d6e84babd24611fd36ac7051068cb1eb2d
   - ref: refs/heads/master
-    old: d29b1eac08c4bdf5d8d06bbce17ebf3b559c417e
-    new: 13dfdae12b8a8018abed2224db6ad1856817ab05
+    old: f0094b28f3038936c1985be64dbe83f0e950b671
+    new: 899552d6e84babd24611fd36ac7051068cb1eb2d
