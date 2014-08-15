@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Fri, 15 Aug 2014 16:25:31 -0000
-Message-Id: <160432856999.22617.6674094643379683693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 15 Aug 2014 16:37:15 -0000
+Message-Id: <160432857007.22617.13488641398867908789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/aarch64/context-tracking
-    old: a4c31bf24be855b598e482a13bae52c70698f805
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/misc-patches
-    old: 08817aeefb102f7a7ddd855109b456949e70d1f7
-    new: be9ac9b553d51b5a42f4f32b85cef0e55bff3e8d
+  - ref: refs/tags/perf-core-for-mingo
+    old: 07fd57b03eff5f9ee9f45fe0dac015d4072bf8be
+    new: df5dd030756aa6b41c0fea9698540cb2fb8dbda5
