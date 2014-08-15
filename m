@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 15 Aug 2014 12:04:10 -0000
-Message-Id: <160432856808.22617.17212212220524077621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 15 Aug 2014 12:31:31 -0000
+Message-Id: <160432856816.22617.17917239280027603522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: 80626ded3e849ba840ddd64c1713be5abb1c7449
-    new: 99128f2b64775313866b1d4edd3cd6220be937f8
+    old: 956b4f47cacec5353a8363595661768a47ffe0d3
+    new: 24da64b64f7b6761534502324e276663dd5f5128
