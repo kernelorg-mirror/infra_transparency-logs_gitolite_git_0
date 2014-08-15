@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rt-tests
-Date: Fri, 15 Aug 2014 12:41:48 -0000
-Message-Id: <160432856838.22617.14786345888672421003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 15 Aug 2014 12:42:22 -0000
+Message-Id: <160432856845.22617.12680668515958593190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/linux/kernel/git/jkacur/rt-tests
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/v0.89-devel
-    old: dd01e7dab9a4eb7adf752d6fc7706b7ebe2b2f2c
-    new: f7d0393d7bdea84ce4c7fb140805f8ce5ef1df99
+  - ref: refs/heads/master
+    old: 8ef328e84bacdcfb45e3c4437f60ae088cad2d02
+    new: adc1cd730aa7801b259a5d4036c44570b36c9961
