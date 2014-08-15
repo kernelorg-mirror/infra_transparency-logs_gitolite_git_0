@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Fri, 15 Aug 2014 13:43:23 -0000
-Message-Id: <160432856884.22617.6826520490568265465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 15 Aug 2014 14:06:05 -0000
+Message-Id: <160432856891.22617.16051989526526452997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 39add2c21b34bf78bbf218dae43cee91f8c2049c
-    new: f016cb2573a455fce99c2c7b233282946cfad6a9
+    old: bc140a0b299d6f873f6d583d85cbdbc40afbc964
+    new: 504c0a8feca7d7ef470e4483a68cbaf9cb7df2bf
