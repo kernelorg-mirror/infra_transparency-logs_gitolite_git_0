@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 15 Aug 2014 08:56:05 -0000
-Message-Id: <160432856661.22617.3777188717189128301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
+Date: Fri, 15 Aug 2014 09:21:43 -0000
+Message-Id: <160432856673.22617.8961065688652970294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: realmz6
+repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
 changes:
-  - ref: refs/heads/for-3.17/upstream-fixes
-    old: daebdd7ee30b4ec7dd6a4e90f1f66c86ec113bbc
-    new: 29ff66571d38f01c5a5d3af871401b8a65323422
+  - ref: refs/heads/for-linus
+    old: 19583ca584d6f574384e17fe7613dfaeadcdc4a6
+    new: 1e3bc3e86be63183eddcc937198f5f0b1bea3e4f
