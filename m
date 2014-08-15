@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
-Date: Fri, 15 Aug 2014 03:02:50 -0000
-Message-Id: <160432856481.22617.4179811687519995124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 15 Aug 2014 03:34:13 -0000
+Message-Id: <160432856492.22617.4805602838241498063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: realmz6
-repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 19583ca584d6f574384e17fe7613dfaeadcdc4a6
+  - ref: refs/tags/next-20140515
+    old: 2ff10455df1abd63b6a735c7d02edd646bb14e29
+    new: 0000000000000000000000000000000000000000
