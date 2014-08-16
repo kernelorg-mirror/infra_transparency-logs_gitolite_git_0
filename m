@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Sat, 16 Aug 2014 12:59:20 -0000
-Message-Id: <160432857484.22617.13141272211900285341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Sat, 16 Aug 2014 13:09:11 -0000
+Message-Id: <160432857495.22617.4977135665416099620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
   - ref: refs/heads/for-3.17-fixes
-    old: 849f5169097e1ba35b90ac9df76b5bb6f9c0aabd
-    new: 3189eddbcafcc4d827f7f19facbeddec4424eba8
-  - ref: refs/heads/for-3.18
-    old: c9d26423e56ce1ab4d786f92aebecf859d419293
-    new: 88ec63d6f85ccf40988ddae8b430dcb07355b29b
+    old: 3a39337ed27369efd3016e89a83df84f30971851
+    new: cb6d82a178448fdc3fc9ca6de97409d4af52ca1c
   - ref: refs/heads/for-next
-    old: 849f5169097e1ba35b90ac9df76b5bb6f9c0aabd
-    new: 3189eddbcafcc4d827f7f19facbeddec4424eba8
-  - ref: refs/heads/master
-    old: c9d26423e56ce1ab4d786f92aebecf859d419293
-    new: 88ec63d6f85ccf40988ddae8b430dcb07355b29b
+    old: 61f5a729908923ff6a4cd62f04823c6e841e4828
+    new: e0ebb58703e518d66c65f8a5b7667acf1755c267
