@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 16 Aug 2014 22:03:54 -0000
-Message-Id: <160432857936.22617.1288970602254487336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Sat, 16 Aug 2014 22:04:47 -0000
+Message-Id: <160432857944.22617.13129739467775339875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/topic/fsl
-    old: 1380fdec7235d8d9f1fde87409ff909abbee9047
-    new: 708b4351f08c08ea93f773fb9197bdd3f3b08273
+  - ref: refs/heads/tty-next
+    old: c489d98c8c81a898cfed6bec193cca2006f956aa
+    new: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
