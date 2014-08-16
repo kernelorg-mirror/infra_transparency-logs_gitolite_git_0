@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Fri, 15 Aug 2014 23:01:52 -0000
-Message-Id: <160432857344.22617.5791223887283352317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 16 Aug 2014 00:40:24 -0000
+Message-Id: <160432857351.22617.17628474562164480051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 68083287ae95dce9b610c94b28f95cb702d4c98f
-    new: aef977196a9ab297ce274951f3d8edd8434a96d4
-  - ref: refs/heads/next
-    old: 68083287ae95dce9b610c94b28f95cb702d4c98f
-    new: aef977196a9ab297ce274951f3d8edd8434a96d4
+    old: c9d26423e56ce1ab4d786f92aebecf859d419293
+    new: 88ec63d6f85ccf40988ddae8b430dcb07355b29b
