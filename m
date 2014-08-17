@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Sun, 17 Aug 2014 13:55:21 -0000
-Message-Id: <160432858195.22617.10677019863811708322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sun, 17 Aug 2014 13:57:05 -0000
+Message-Id: <160432858203.22617.13086407736358156774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/topic/da9211
-    old: 005547e0828ce9064afebb1e6d56a18efd80e7a3
-    new: 1d3e6a6985c14f0510ebbd81fb9e8c02b24f8791
+  - ref: refs/heads/dave-drm-fixes
+    old: e898c791e1a4c27fa1f221058b29b0ad06ddf8b0
+    new: 251964845fbf539781dd2c6406cb2ba1bf9eddd0
