@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 17 Aug 2014 20:27:18 -0000
-Message-Id: <160432858747.22617.6862404286821535478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 17 Aug 2014 21:36:01 -0000
+Message-Id: <160432858755.22617.6982196051215571971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 84f65eef567df9a147073bcc240f8821af966cef
-    new: 41c280bbeaf88ad6bc5ab8638a5cbc5df09e917b
+  - ref: refs/heads/master
+    old: 13cac15296afe7e42088ecfcd0f1d4b658248c46
+    new: 6b790e51ffb3d2ece0e60b1f4252b08d4d0f547b
