@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 17 Aug 2014 16:53:27 -0000
-Message-Id: <160432858654.22617.18407528736331334547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/christoph/percpu
+Date: Sun, 17 Aug 2014 17:09:08 -0000
+Message-Id: <160432858663.22617.16143179405546637436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: christoph
+repo: pub/scm/linux/kernel/git/christoph/percpu
 changes:
-  - ref: refs/heads/staging-next
-    old: 2fd2914a2e456048e2a176185cb8e7576def452c
-    new: ed7f92da59f24dd966555efef978fe14085b3318
+  - ref: refs/heads/percpu
+    old: 0000000000000000000000000000000000000000
+    new: af535eb838234be10c720a4aec3745d7df9bd5c3
