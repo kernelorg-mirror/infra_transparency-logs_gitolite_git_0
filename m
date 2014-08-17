@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sun, 17 Aug 2014 14:42:20 -0000
-Message-Id: <160432858415.22617.7290751203518851788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Sun, 17 Aug 2014 14:43:35 -0000
+Message-Id: <160432858426.22617.10965036454813180558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/tegra
-    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
+  - ref: refs/heads/fix/topcliff-pch
+    old: 2b16069a7af4a4e6f6c2e599afe1301d0655487e
     new: 0000000000000000000000000000000000000000
