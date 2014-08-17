@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sun, 17 Aug 2014 14:38:40 -0000
-Message-Id: <160432858384.22617.11955454622356369425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Sun, 17 Aug 2014 14:40:12 -0000
+Message-Id: <160432858394.22617.3075955954027943780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
   - ref: refs/heads/topic/cadence
-    old: e67f04c9187b76c9824c31b4aeb7b79dd36cb735
-    new: 0000000000000000000000000000000000000000
+    old: cbef691bfe56b98798e53a29611d883fdd850f96
+    new: e67f04c9187b76c9824c31b4aeb7b79dd36cb735
   - ref: refs/heads/topic/rspi
-    old: e825b8dd2b363e9134006fb141825518a11b2bf4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: 7a9f957b395fc08edc47620c01e8bb5b798caddb
-    new: 0000000000000000000000000000000000000000
+    old: dae25e7a48d96567815fa8ec78fbe904e80074c9
+    new: e825b8dd2b363e9134006fb141825518a11b2bf4
