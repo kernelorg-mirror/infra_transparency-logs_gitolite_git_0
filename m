@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Mon, 18 Aug 2014 13:25:27 -0000
-Message-Id: <160432859787.22617.5457746875243959484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Mon, 18 Aug 2014 13:28:03 -0000
+Message-Id: <160432859796.22617.16389420599215922220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/iommu/fixes
-    old: 3170447c1f264d51b8d1f3898bf2588588a64fdc
-    new: 9b29d3c6510407d91786c1cf9183ff4debb3473a
-  - ref: refs/heads/master
-    old: ba60c7a15e0aa98c19f6b8f806bc34fa88dd2c4a
-    new: 043e87806425d8019d349ac6236ec500bb7b2f98
+  - ref: refs/heads/for-next
+    old: a88f152a33ea9844f39f659636088e8c27e5b190
+    new: f6105c0808880c2c432b79bc81b37cc244c300c8
