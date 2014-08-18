@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Mon, 18 Aug 2014 18:10:03 -0000
-Message-Id: <160432860233.22617.7442702867557171607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Mon, 18 Aug 2014 18:36:17 -0000
+Message-Id: <160432860246.22617.7272020762099739118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: 5024cf77a3551c0905c7bf796140cddeb3153ec6
-    new: c82c937213c6e6f2c3fae55d3ff7c9bf57e36e2f
+  - ref: refs/heads/for-next
+    old: 44027ef6eb8d748c63e06986b8cf81500e1ce8dd
+    new: 1a56efac74c964d715f73d90b025b750d449c020
+  - ref: refs/heads/v3.18-next/dt-samsung
+    old: d1479537d2a4f58d388b97d69d1960a6db603e59
+    new: aa853b3c0654a3da8d2a404bbd570000b02a925c
