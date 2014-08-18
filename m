@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Mon, 18 Aug 2014 11:11:14 -0000
-Message-Id: <160432859709.22617.9035428479964802483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 18 Aug 2014 11:31:35 -0000
+Message-Id: <160432859719.22617.17036765689899757907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/usb-linus
-    old: 59fccb255552182cc1486db101acfe7ef30232f4
-    new: 646907f5bfb0782c731ae9ff6fb63471a3566132
+  - ref: refs/heads/master
+    old: b6bfed3c5b36066d63a6b128b672ea1e36a6cc97
+    new: d32c25e0c18c500034c3bf3d051915f1e03b7ad7
