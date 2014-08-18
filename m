@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 18 Aug 2014 18:03:08 -0000
-Message-Id: <160432860210.22617.16286160582228540287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Mon, 18 Aug 2014 18:07:35 -0000
+Message-Id: <160432860221.22617.17334824398370742401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/please-pull-memfd_create
+  - ref: refs/tags/linux-3.17-rc1
     old: 0000000000000000000000000000000000000000
-    new: 4b826b5435b2ba2a307ddf7531ce1cfd342749ea
+    new: be5aa0841d86aeed94fa44c66a2160364d4e4a20
