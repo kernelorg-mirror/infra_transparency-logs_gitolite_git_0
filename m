@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 18 Aug 2014 21:41:32 -0000
-Message-Id: <160432860341.22617.8167652341253415833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwessel/kgdb
+Date: Mon, 18 Aug 2014 21:41:11 -0000
+Message-Id: <160432860352.22617.16096421548256806870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: jwessel
+repo: pub/scm/linux/kernel/git/jwessel/kgdb
 changes:
-  - ref: refs/heads/for-3.17-fixes
-    old: 4dc7c76cd500fa78c64adfda4b070b870a2b993c
-    new: 2a13772a144d2956a7fedd18685921d0a9b8b783
-  - ref: refs/heads/for-next
-    old: d4473345e611bc5bc5ff07b627de67f5c00ba6a0
-    new: 7dd78d02692d73fa6ee87d40d002f878b3bd00fe
+  - ref: refs/heads/kgdb-next
+    old: 6bedf31c25dd93c4f70a28e9ab94a239a5fb592c
+    new: 662bfa325be19ac98af0bc6b31fe142f09033301
