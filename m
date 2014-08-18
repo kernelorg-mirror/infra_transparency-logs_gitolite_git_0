@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Mon, 18 Aug 2014 14:40:46 -0000
-Message-Id: <160432859935.22617.10838544822519599493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 18 Aug 2014 14:43:27 -0000
+Message-Id: <160432859942.22617.13865145413905095243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 9a3c4145af32125c5ee39c0272662b47307a8323
-    new: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
+  - ref: refs/heads/topic/fsl-dspi
+    old: 0000000000000000000000000000000000000000
+    new: c99428d035908b9c0b8be452f9b091bc5e090256
