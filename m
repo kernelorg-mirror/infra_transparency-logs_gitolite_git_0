@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Tue, 19 Aug 2014 19:42:39 -0000
-Message-Id: <160432861316.22617.10833508154509801543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 19 Aug 2014 19:43:19 -0000
+Message-Id: <160432861323.22617.12240463075136104982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: caa8ad94edf686d02b555c65a6162c0d1b434958
-    new: 1e8430f30b55a1f3f6925c9f37f8cc9afd141d2e
+  - ref: refs/heads/restart-staging
+    old: a4237bfd507bbf16bbc284b6eb823610fc1a4daf
+    new: be4f0bc077a6d95e28e813ae118d1d6209a59196
