@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 19 Aug 2014 19:34:27 -0000
-Message-Id: <160432861292.22617.2442568131448779554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
+Date: Tue, 19 Aug 2014 19:38:50 -0000
+Message-Id: <160432861300.22617.17661607192455820891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf
 changes:
-  - ref: refs/heads/testing/fixes
-    old: fd4f636f5b6194f8c3a507d2007f090b04bd32cd
-    new: 75bea997f3762821f2a7025c8c817d53ce58afd2
+  - ref: refs/heads/master
+    old: 609ccf087747de48ef52160f93e0df864c532a61
+    new: caa8ad94edf686d02b555c65a6162c0d1b434958
