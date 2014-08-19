@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Tue, 19 Aug 2014 21:41:09 -0000
-Message-Id: <160432861605.22617.10347518110019377045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Tue, 19 Aug 2014 21:50:42 -0000
+Message-Id: <160432861613.22617.15469502970370048989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/stable
-    old: 6621969e6245f03f3f01ef43633dc8589249ee1f
-    new: 2bdf42e7ee5839b505f792384804988cc4d048ae
+  - ref: refs/heads/master
+    old: 93497466b0ca3054c90667dcbf808ee32ece298c
+    new: ceaa9eaf857d6c98f84545c1cf8e8112b948d85a
