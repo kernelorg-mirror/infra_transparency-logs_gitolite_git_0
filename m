@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 19 Aug 2014 22:02:12 -0000
-Message-Id: <160432861621.22617.1889203838958915653@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Tue, 19 Aug 2014 22:21:57 -0000
+Message-Id: <160432861628.22617.76437991023620360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/heads/dwc3-tracepoints
-    old: 1c493eb58742c8a87468a17d79bef3bbfa188ded
-    new: 513ba489d66ff81eca056b41fda0cc965e6fe3ed
+  - ref: refs/heads/master
+    old: f381590f8005c0d3abaaa6637eacbfe1098f0d4d
+    new: 949554d19675e5d1336e0693bc3ed042e1c1729f
