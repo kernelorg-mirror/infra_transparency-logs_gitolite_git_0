@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 19 Aug 2014 19:09:21 -0000
-Message-Id: <160432861241.22617.9515913763361431145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 19 Aug 2014 19:13:58 -0000
+Message-Id: <160432861248.22617.5601869204324640457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/dwc3-tracepoints
-    old: 84d74ca8b94cc294260cbf2f45cdf9ca028713e9
-    new: 1c493eb58742c8a87468a17d79bef3bbfa188ded
+  - ref: refs/heads/togreg
+    old: e5e35f2b1c144f3fb75c0f5cf6e4dd93f2119846
+    new: f0d61161620019599868a5840df16a9d483a96cf
