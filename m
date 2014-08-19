@@ -1,16 +1,97 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
-Date: Tue, 19 Aug 2014 20:29:34 -0000
-Message-Id: <160432861450.22617.9322001150359063733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 19 Aug 2014 20:33:02 -0000
+Message-Id: <160432861458.22617.922463306190999513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/uml
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/smp
-    old: 0000000000000000000000000000000000000000
-    new: 3df140fd824b47852a0a973df333639d6c36ddfc
+  - ref: refs/tags/boards-3.15
+    old: 283a3d2828db13effc3c16213fa265f1880e67db
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/boards-for-3.16
+    old: 374c8bc16bf6af2e0fb8e64c92fb885df304d37a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/boards-for-3.17
+    old: 6c304b7dc7d941b5638a92a6aabe048c6a24fbe9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/cleanup-3.15
+    old: 42d5daf1cdf08fef1c932e782fe60edc87e55721
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/cleanup-for-3.16
+    old: 74e8e6a3c96656c558da6e620926e8ebee81229e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/cleanup-for-3.17
+    old: 686f89e4cd1c7f08afcb0e9ca071885625011ac1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/cleanup3-3.15
+    old: e031d3759975dde084732c133b3bbdee80da0beb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/defconfig-for-3.16
+    old: 732996b40c98a1f1c98ac7e30e3dcc7afd469533
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/defconfig-for-3.17
+    old: 3c9c1350d6c5d0c8d0533a9636f5cdc8f235af40
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/drivers-3.15
+    old: 089fe81532d977f2cbea39e79425e47c44056495
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/drivers-for-3.16
+    old: 80eca667008d165417b946528a623130bbaa5ee9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/drivers-for-3.17
+    old: f0d5aabc6932e0d70cd7fc5f02b4209c03605e96
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/dt-3.15
+    old: a428a0520c4b338e0d39de96fa2c5bbe13d5f1de
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/dt-3.15-resolved
+    old: ee5d8f088fb53b0698cdd889f9ba362ec9f747d5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/dt-for-3.16
+    old: 679ee732c09ab0c79a9ebdbf9c81db24bffa0069
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/dt-for-3.17
+    old: 84fbd230f3c7b7757cdb916b437cc223335b3aca
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/fixes-3.15-rc3
+    old: 16253c357cf750e00ab58f2e35933279ff3c1e34
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/fixes-for-3.15
+    old: 7a23e3e614ee2ef04a9d2f3d64f07167d4bcf6bd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/fixes-for-3.16
+    old: 0925e6371d4a3ddea883fe3d0f68c3e8184df12f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/fixes-for-linus
+    old: 18f0606392f4505d4de6f4f676acaadab883d8a5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/fixes-non-critical-3.15
+    old: 143c14ddbd936ae2806ee058e316ab63b1ba2e54
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/for-linus-3.15
+    old: 030fe5554423fb33a968aad87499097097ed61cb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/sh-3.15
+    old: d8d2cd6d12a7e07e21c670d35d45e0cb04b6f2a0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/soc-3.15
+    old: e296faf0c780d6313e807924919e86566dcd5f9a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/soc-for-3.16
+    old: a3af7e353ad04d38d499028b42bccfe688b578be
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/soc-for-3.17
+    old: 863bacadd4a3463db0a3243a12cc050d50c1ed38
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/soc2-for-3.16
+    old: a2956d8995492769f4bcb1b749bbc1ff9e94d15c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/tags/cleanup2-3.15
+    old: e031d3759975dde084732c133b3bbdee80da0beb
+    new: 0000000000000000000000000000000000000000
