@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 19 Aug 2014 12:07:52 -0000
-Message-Id: <160432860642.22617.1349021387809350766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Tue, 19 Aug 2014 12:16:38 -0000
+Message-Id: <160432860654.22617.6701621982486870724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/imx/fixes
-    old: fa97d2f7448a2f998bca0f4d4e40d6ad49026554
-    new: 3bc4d037c6791c5089a04845995410aac4fdb514
+  - ref: refs/heads/next
+    old: 9b29d3c6510407d91786c1cf9183ff4debb3473a
+    new: 0fdb6739098d049397b6bacadd6b8d28063308a1
