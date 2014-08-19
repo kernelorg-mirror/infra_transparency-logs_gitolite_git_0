@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 19 Aug 2014 19:43:19 -0000
-Message-Id: <160432861323.22617.12240463075136104982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
+Date: Tue, 19 Aug 2014 19:48:25 -0000
+Message-Id: <160432861331.22617.17738767825911093312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nftables
 changes:
-  - ref: refs/heads/restart-staging
-    old: a4237bfd507bbf16bbc284b6eb823610fc1a4daf
-    new: be4f0bc077a6d95e28e813ae118d1d6209a59196
+  - ref: refs/heads/master
+    old: 5cbfda2043814f4989efad12be02086a2e4c59fd
+    new: c9d26423e56ce1ab4d786f92aebecf859d419293
