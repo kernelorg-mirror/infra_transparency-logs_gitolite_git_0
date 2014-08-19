@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 19 Aug 2014 12:23:48 -0000
-Message-Id: <160432860675.22617.17731740892276833112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Tue, 19 Aug 2014 12:30:44 -0000
+Message-Id: <160432860686.22617.13131966577596895523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/tags/imx-fixes-3.17
-    old: 0000000000000000000000000000000000000000
-    new: 4b5cf9cfd92b4802b9a15faa464ec02bac02e392
+  - ref: refs/heads/master
+    old: e539c57dea9b7ff47bc17fe131a03a7d5a7f46bc
+    new: d695a553168a9f012c00fe552fcfebfa77ad4c1b
