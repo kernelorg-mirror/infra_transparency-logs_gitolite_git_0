@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Tue, 19 Aug 2014 12:36:12 -0000
-Message-Id: <160432860745.22617.14078448979379038378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 19 Aug 2014 13:15:13 -0000
+Message-Id: <160432860755.22617.2911185036646991363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/v3.16
-    old: 0000000000000000000000000000000000000000
-    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
+  - ref: refs/heads/master
+    old: 63afbe7a0ac184ef8485dac4914e87b211b5bfaa
+    new: c04fa5831d4d89dfbc88406f4a46f9846841a560
+  - ref: refs/heads/queue
+    old: 945d53dcfd20769033b74469935fcd2343dc8ccd
+    new: 1e1b6c26443547b05925ae4a4494884c92eb7d95
