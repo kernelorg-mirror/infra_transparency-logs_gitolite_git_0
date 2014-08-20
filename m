@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Wed, 20 Aug 2014 17:59:06 -0000
-Message-Id: <160432862212.22617.7932633910539194472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 20 Aug 2014 18:44:38 -0000
+Message-Id: <160432862220.22617.7106521016761407326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/devel
-    old: 45384ea0add38709272716a155dd5145ebbbeb3a
-    new: 843ed8a58033bc8c7d4b79664421bfb5eab17ff1
-  - ref: refs/heads/for-next
-    old: 45384ea0add38709272716a155dd5145ebbbeb3a
-    new: 3f6815f711efffb357fc97fa2a7c96489b38e641
-  - ref: refs/heads/master
-    old: a497c3ba1d97fc69c1e78e7b96435ba8c2cb42ee
-    new: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
+  - ref: refs/heads/sched/core
+    old: f36c019c79edb3a89920afae1b2b45987af1a112
+    new: 163122b7fcfa28c0e4a838fcc8043c616746802e
+  - ref: refs/heads/x86/uv
+    old: a26fd71953711acb4884df84e393d52de57e4f17
+    new: 8091c1f8ea2374695c105591179b1269fb5f2fbb
