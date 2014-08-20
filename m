@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 20 Aug 2014 14:51:43 -0000
-Message-Id: <160432862034.22617.11932687034014232841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Wed, 20 Aug 2014 14:53:36 -0000
+Message-Id: <160432862042.22617.17248485460547659051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/fixes
-    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
-    new: bd52b813a999e44d2e35c2390d02fa4d0f61d08a
+  - ref: refs/heads/ima-init
+    old: 2219b6a0a02379fdb7f1bfb260077a52efd80497
+    new: df948fe1b92f210ca55f66c26d5979241c23f6dd
