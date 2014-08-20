@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
-Date: Wed, 20 Aug 2014 13:21:07 -0000
-Message-Id: <160432861962.22617.5323866641530339008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 20 Aug 2014 13:37:58 -0000
+Message-Id: <160432861969.22617.12966810918264111972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/qemu-kvm
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/uq/master
-    old: eddedd546a68f6ac864b71d50dd8d39b939b724b
-    new: c8e2085d8e7a64d753eb2a43e4aeae674a99d2ff
+  - ref: refs/heads/for_next
+    old: 01777836c87081e4f68c4a43c9abe6114805f91e
+    new: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
