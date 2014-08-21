@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Thu, 21 Aug 2014 16:37:55 -0000
-Message-Id: <160432862712.22617.9033090590603476031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 21 Aug 2014 16:58:43 -0000
+Message-Id: <160432862723.22617.15623238606606713806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: c07d9e5da83f1470ccc58d37fe222dab36dbca67
-    new: 6d9ba3b356fd32269f4aab05274fded3da3511a3
+  - ref: refs/heads/master
+    old: 85752f0f5f14db7266ae969ca2b7ed3fb0c56ed7
+    new: 4f03054e540427682221e4c62b4d44f79424e38a
