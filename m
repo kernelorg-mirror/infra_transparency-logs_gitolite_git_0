@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 22 Aug 2014 15:50:03 -0000
-Message-Id: <160432863537.22617.1682995251324741326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 22 Aug 2014 16:09:31 -0000
+Message-Id: <160432863545.22617.13603729018014690966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 35af10e11a470a33fe8e9d839bd15b86d97ec1f6
-    new: d2ba0d7c5b9b3ddd78e917a2c9e2ca98608f9480
+  - ref: refs/heads/rawhide
+    old: e077e29e6cbadf8f68fbafa9d336cc1af0f4cb05
+    new: bd89b39455dffa054478b160c558692bada64498
