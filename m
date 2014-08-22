@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Fri, 22 Aug 2014 18:59:45 -0000
-Message-Id: <160432863781.22617.14278133773059979501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Fri, 22 Aug 2014 19:15:51 -0000
+Message-Id: <160432863792.22617.18058346296797440605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/intel/adsp-v3.16-pm-rebase
-    old: bb2f30186397287d7870996fe1f1354ef3a50718
-    new: 04ee98444288858d838f2de7da6f9add25602597
+  - ref: refs/heads/for-testing
+    old: 0000000000000000000000000000000000000000
+    new: 80739922410a71b164e84cb4444a2fcf36b1b5a9
