@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 22 Aug 2014 19:15:51 -0000
-Message-Id: <160432863792.22617.18058346296797440605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 22 Aug 2014 19:26:04 -0000
+Message-Id: <160432863804.22617.14918492585558970521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-testing
-    old: 0000000000000000000000000000000000000000
-    new: 80739922410a71b164e84cb4444a2fcf36b1b5a9
+  - ref: refs/heads/ftrace/urgent
+    old: 8605960c3e18a5a59ba2230fb85d73c55dd50f1d
+    new: ea87ee66113846e8ff83d2f5fdeda7309956a969
