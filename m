@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Fri, 22 Aug 2014 14:20:49 -0000
-Message-Id: <160432863463.22617.5335208894381450077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Fri, 22 Aug 2014 14:28:26 -0000
+Message-Id: <160432863472.22617.16284639919668358307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/for-3.18
-    old: 0e460793cb4f8766d56d0fa0a7ddc42d1788cd90
-    new: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
-  - ref: refs/heads/for-next
-    old: dbe47a6bc3690c0966e6236320056afd73dcb2b8
-    new: 3189eddbcafcc4d827f7f19facbeddec4424eba8
+  - ref: refs/heads/ima-init
+    old: df948fe1b92f210ca55f66c26d5979241c23f6dd
+    new: 97f89a93f84f5b02e10b60061120fcc507d866c3
