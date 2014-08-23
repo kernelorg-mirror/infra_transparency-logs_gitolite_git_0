@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sat, 23 Aug 2014 04:38:57 -0000
-Message-Id: <160432864087.22617.10842379973594123558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sat, 23 Aug 2014 06:17:29 -0000
+Message-Id: <160432864098.22617.4935367268349814741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/sync_rand_seed
-    old: 9e594cd0d8315264ff1b2eb696ca25ea067d0ce4
-    new: dc44a72635b3aa4dee8ffaf2ff3df65878a7425c
+  - ref: refs/heads/fixes
+    old: 7c3a9cd803c8d41aa56cedc1f04d123cf5e26dd7
+    new: 2136edf3bf5ee6dfda9ac7abe272a080c35dc811
+  - ref: refs/heads/for-next
+    old: dfc0d8cd0ff60e44ffff573233fe0ceb15b6423a
+    new: 83b017db30249aefb92f27b835af36c4059a810c
+  - ref: refs/heads/next/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: b80c0662371122d01888c9785becf1b962f6db90
