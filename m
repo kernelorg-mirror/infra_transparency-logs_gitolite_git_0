@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Sun, 24 Aug 2014 18:11:24 -0000
-Message-Id: <160432864470.22617.14769116490610874030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sun, 24 Aug 2014 18:29:53 -0000
+Message-Id: <160432864481.22617.1743687706816794236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/msm-cleanup-for-arm-soc
-    old: 0000000000000000000000000000000000000000
-    new: b994612aa3892e664f862349845221eee95f1c5f
-  - ref: refs/tags/v3.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cda2a78ee899e0a509d2a6a71bd229748d754c88
+  - ref: refs/heads/fixes
+    old: 2136edf3bf5ee6dfda9ac7abe272a080c35dc811
+    new: bf87bb12bd7062bf577163f3f6d765debbae6200
+  - ref: refs/heads/for-next
+    old: 83b017db30249aefb92f27b835af36c4059a810c
+    new: 97afb533763b9daba46b276105ecd79783e9dbb8
