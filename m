@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Sun, 24 Aug 2014 07:14:17 -0000
-Message-Id: <160432864307.22617.1896412977318304031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Sun, 24 Aug 2014 11:15:10 -0000
+Message-Id: <160432864315.22617.415003160591013498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/gpio-v3.17-2
-    old: 0000000000000000000000000000000000000000
-    new: 6163e77254d9bf6363cac201fbad83d7f3ce0e51
+  - ref: refs/heads/perf/core
+    old: 141da74d2eff8de134c5a5ffaf2800a8a1b27517
+    new: 39ee533fcc7feb5b7938a3973a2bf5ad79bb595b
