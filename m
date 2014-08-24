@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
-Date: Sun, 24 Aug 2014 02:37:12 -0000
-Message-Id: <160432864296.22617.16305622821712919493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Sun, 24 Aug 2014 07:14:17 -0000
+Message-Id: <160432864307.22617.1896412977318304031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/fs/squashfs/squashfs-tools
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 5db907390716d1dc7d57cac5734a9b1ed315ea06
-    new: 4995ac5e470068c276c3604c04982185d111ee08
+  - ref: refs/tags/gpio-v3.17-2
+    old: 0000000000000000000000000000000000000000
+    new: 6163e77254d9bf6363cac201fbad83d7f3ce0e51
