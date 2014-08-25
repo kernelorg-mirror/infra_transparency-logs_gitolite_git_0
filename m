@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 25 Aug 2014 14:41:56 -0000
-Message-Id: <160432865188.22617.15234901373916560317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 25 Aug 2014 14:47:07 -0000
+Message-Id: <160432865194.22617.8730305776441988461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/rawhide
-    old: 06dc001f26c17bcf07128803ea97c56a4a856aac
-    new: f3ced19582e2433ada1593b551320e8197d71157
+  - ref: refs/heads/perf/core_format_group
+    old: c0e1a8d881371b4d318c5d7393cb2c87d0760f05
+    new: 0000000000000000000000000000000000000000
