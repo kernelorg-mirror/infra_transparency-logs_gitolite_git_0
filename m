@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 25 Aug 2014 13:33:09 -0000
-Message-Id: <160432865104.22617.993240056349995249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Mon, 25 Aug 2014 13:36:00 -0000
+Message-Id: <160432865112.22617.580464220902166896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: cb4d6804677518bd701a8055d76e32eb4bc48b54
-    new: 1d691b258e34c6d8956209e408211350edefcb93
+  - ref: refs/tags/kvm-s390-next-20140825
+    old: 0000000000000000000000000000000000000000
+    new: f3609b5468c151c88b0557bbc96c865b00ea77c2
