@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Mon, 25 Aug 2014 19:51:20 -0000
-Message-Id: <160432865407.22617.3327313702735365741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Mon, 25 Aug 2014 19:51:24 -0000
+Message-Id: <160432865418.22617.3727126180308276962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/review-consistent-ops
-    old: 0000000000000000000000000000000000000000
-    new: 6746e86495b47b211f4e7675305e798edb68589b
+  - ref: refs/heads/master
+    old: c9d26423e56ce1ab4d786f92aebecf859d419293
+    new: c66517165610b911e4c6d268f28d8c640832dbd1
