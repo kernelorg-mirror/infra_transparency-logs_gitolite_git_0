@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 24 Aug 2014 23:25:29 -0000
-Message-Id: <160432864622.22617.16885672396206449638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Mon, 25 Aug 2014 00:05:42 -0000
+Message-Id: <160432864632.22617.13552541400001115335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/master
-    old: 451fd72219dd6f3355e2d036c598544c760ee532
-    new: 7be141d0554921751db103b54e9f794956aa4f65
+  - ref: refs/heads/zram/mem_limit_v5
+    old: 0000000000000000000000000000000000000000
+    new: 8dfa5832a41700e2a9bee21ee57c3f3644259abe
