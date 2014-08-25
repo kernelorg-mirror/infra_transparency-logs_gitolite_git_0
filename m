@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Mon, 25 Aug 2014 00:05:42 -0000
-Message-Id: <160432864632.22617.13552541400001115335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 25 Aug 2014 00:20:47 -0000
+Message-Id: <160432864643.22617.17301941231926361208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/zram/mem_limit_v5
+  - ref: refs/tags/renesas-clock-fixes-for-v3.17
     old: 0000000000000000000000000000000000000000
-    new: 8dfa5832a41700e2a9bee21ee57c3f3644259abe
+    new: 3780b4653b40ec666de42e5e1db9aa3fcbf4350b
