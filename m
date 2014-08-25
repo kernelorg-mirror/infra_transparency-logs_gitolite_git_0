@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 25 Aug 2014 01:00:23 -0000
-Message-Id: <160432864707.22617.9663052983830809328@gitolite.kernel.org>
+Date: Mon, 25 Aug 2014 01:02:45 -0000
+Message-Id: <160432864714.22617.10520001470757590628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
   - ref: refs/tags/renesas-sh-drivers-for-v3.17
-    old: d9f1ebf7804aa9b1d89893d2d408213312987155
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: d13450ab61f20ce607b42e20848bf90fdabfa3e7
