@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 26 Aug 2014 03:38:31 -0000
-Message-Id: <160432865895.22617.10453150383503182867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 26 Aug 2014 04:49:10 -0000
+Message-Id: <160432865903.22617.2016594218817204879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/experimental
-    old: 7927eb09ef4602a747b6f1d653f40f6667dd722d
-    new: 95bd6ecc54f880d8ef9f2cf18ca2568ed2646150
+  - ref: refs/heads/dt-fixes-for-v3.17
+    old: 6a045ef1f050a892b15c8cc0fdef5c9f08e93b3f
+    new: 0000000000000000000000000000000000000000
