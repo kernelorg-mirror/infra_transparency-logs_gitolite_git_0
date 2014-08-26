@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 26 Aug 2014 17:33:55 -0000
-Message-Id: <160432866467.22617.15200267057240588918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Tue, 26 Aug 2014 17:34:47 -0000
+Message-Id: <160432866478.22617.7471798741576197887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/tags/v3.17-rc2-dts
+  - ref: refs/heads/fix/volatile
     old: 0000000000000000000000000000000000000000
-    new: 826ef5cced4d7239d9424f336f707647ee18a582
+    new: 5844a8b9d98ec11ce1d77610daacf3f0a0e14715
