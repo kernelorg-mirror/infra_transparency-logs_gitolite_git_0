@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 26 Aug 2014 04:49:10 -0000
-Message-Id: <160432865903.22617.2016594218817204879@gitolite.kernel.org>
+Date: Tue, 26 Aug 2014 04:55:27 -0000
+Message-Id: <160432865910.22617.1490835067039927206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/dt-fixes-for-v3.17
-    old: 6a045ef1f050a892b15c8cc0fdef5c9f08e93b3f
+  - ref: refs/heads/r8a7740-ccf-and-timers
+    old: 433306747791845677ba662435a9bbbafaa21df3
     new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/r8a7740-ccf-and-timers-for-v3.18
+    old: 0000000000000000000000000000000000000000
+    new: 433306747791845677ba662435a9bbbafaa21df3
