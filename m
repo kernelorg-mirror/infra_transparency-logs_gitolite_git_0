@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 26 Aug 2014 13:58:37 -0000
-Message-Id: <160432866333.22617.5377029037599598648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 26 Aug 2014 14:15:01 -0000
+Message-Id: <160432866343.22617.14977791850247487313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/queue
-    old: 7b46268d29543e313e731606d845e65c17f232e4
-    new: 27f6e0e16e9dfa3f3f91b4e1e686cf462ed1ddcb
+  - ref: refs/heads/rawhide
+    old: f3ced19582e2433ada1593b551320e8197d71157
+    new: f98ca6ad0e3bf41db779423e5ba203749e9b202d
