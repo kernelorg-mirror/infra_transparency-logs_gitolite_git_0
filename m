@@ -1,64 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/btrfs-progs
-Date: Tue, 26 Aug 2014 13:53:20 -0000
-Message-Id: <160432866325.22617.9102135173334729637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 26 Aug 2014 13:58:37 -0000
+Message-Id: <160432866333.22617.5377029037599598648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/btrfs-progs
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/v0.10
-    old: 0000000000000000000000000000000000000000
-    new: 281baf6a85edbb92449174def092c2adbeca8c20
-  - ref: refs/tags/v0.11
-    old: 0000000000000000000000000000000000000000
-    new: 281c1712932de330657e022fc129e6b66295db9a
-  - ref: refs/tags/v0.12
-    old: 0000000000000000000000000000000000000000
-    new: f64e047c7c4df51305647a69dbe5a7da3c9358c9
-  - ref: refs/tags/v0.13
-    old: 0000000000000000000000000000000000000000
-    new: 355351fc1dde9bd2c525e40c6228b9db07d95cae
-  - ref: refs/tags/v0.14
-    old: 0000000000000000000000000000000000000000
-    new: fb0a5d3766ac007dc316dd3a9cf737192f80d91f
-  - ref: refs/tags/v0.15
-    old: 0000000000000000000000000000000000000000
-    new: 351d17fca2cf8063f323a060cd3c4af62ef58d15
-  - ref: refs/tags/v0.16
-    old: 0000000000000000000000000000000000000000
-    new: 324f6ca04f0e61b5bcdca0cdda478c6c0638694d
-  - ref: refs/tags/v0.17
-    old: 0000000000000000000000000000000000000000
-    new: e739b044010fb70f81ba8fcb08ef5fe6465d7094
-  - ref: refs/tags/v0.18
-    old: 0000000000000000000000000000000000000000
-    new: 0bab3a04d98df4bc00be9e440b7031f3795a2a88
-  - ref: refs/tags/v0.2
-    old: 0000000000000000000000000000000000000000
-    new: 03de49da81a1f224a0e56ce3017c5f71d69ce27d
-  - ref: refs/tags/v0.3
-    old: 0000000000000000000000000000000000000000
-    new: f9d07885211e6f2a1fa058cbe65da7cbc07b95c0
-  - ref: refs/tags/v0.4
-    old: 0000000000000000000000000000000000000000
-    new: b8d744fbe85a3d9048c8df3763ef117b4e0e79cd
-  - ref: refs/tags/v0.5
-    old: 0000000000000000000000000000000000000000
-    new: 4623a01bdc07756ab9b3102786f56c104bff744b
-  - ref: refs/tags/v0.6
-    old: 0000000000000000000000000000000000000000
-    new: 0528b69c1507dbbde9038e7705fc15cc06e9f33b
-  - ref: refs/tags/v0.8
-    old: 0000000000000000000000000000000000000000
-    new: ffaff17911e4eb0c6177aa4661f90734f7af7b54
-  - ref: refs/tags/v0.9
-    old: 0000000000000000000000000000000000000000
-    new: 1883251686b1de012e909c4459deceff1f95a96c
-  - ref: refs/tags/v3.16
-    old: 0000000000000000000000000000000000000000
-    new: ea7c181c68e4e5c077f6fa0ce17ab8df6f1c7c73
+  - ref: refs/heads/queue
+    old: 7b46268d29543e313e731606d845e65c17f232e4
+    new: 27f6e0e16e9dfa3f3f91b4e1e686cf462ed1ddcb
