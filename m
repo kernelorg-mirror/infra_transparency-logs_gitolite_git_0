@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 26 Aug 2014 08:15:26 -0000
-Message-Id: <160432866116.22617.12746387426128885627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 26 Aug 2014 08:58:30 -0000
+Message-Id: <160432866124.22617.16187206494607731693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/topic/component
-    old: c5599b87a8317738a541d8893cb327df5d04b007
-    new: 5819c2fa55d4a6eaf7fe025a393dce98fc4b2116
+  - ref: refs/heads/master
+    old: 7c8ae03f41e635813b777a0989d8ac1ff5a8494e
+    new: b9347aff91ce4789619168539f08202d8d6a1177
