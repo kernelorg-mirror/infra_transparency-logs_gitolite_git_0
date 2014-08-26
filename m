@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Tue, 26 Aug 2014 19:36:29 -0000
-Message-Id: <160432866668.22617.11773337781302094367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 26 Aug 2014 19:50:21 -0000
+Message-Id: <160432866675.22617.5085366151754398356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: 1b05756c48ea07ced9604ef01d11194d936da163
-    new: f111f780ae1abf4cdc464f24293be90c010a04f6
+  - ref: refs/heads/testing
+    old: 29a9e89548408028498bb63bcaabe2806232e26a
+    new: b5faca4b59ab604cd3ff367683a96c330b78d25f
