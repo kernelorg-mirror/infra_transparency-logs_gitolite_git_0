@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Tue, 26 Aug 2014 18:27:51 -0000
-Message-Id: <160432866600.22617.15484704336224973004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 26 Aug 2014 18:30:40 -0000
+Message-Id: <160432866608.22617.1138758920273739423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/maint
-    old: 6b319481d9b8b1f5d415aee60d1a95321ddf023d
-    new: a4af7efe54e0c9faa0df9acacf145b3f306a6fcb
+  - ref: refs/heads/intel/adsp-v3.16-pm-rebase
+    old: 04ee98444288858d838f2de7da6f9add25602597
+    new: 461b25a3b427f8b8e8018402a4b41d86e4e10fc8
