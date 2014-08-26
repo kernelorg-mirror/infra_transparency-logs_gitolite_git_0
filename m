@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Tue, 26 Aug 2014 18:22:08 -0000
-Message-Id: <160432866586.22617.4608523651028439254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Tue, 26 Aug 2014 18:25:13 -0000
+Message-Id: <160432866593.22617.15711135503228216501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/for-next
-    old: 4dd14a0da62fb6ba5c9110df62aab2fc1b987be6
-    new: 2afb1fed5d50133f3a3aa2a208745e5a3604eef6
+  - ref: refs/heads/maint
+    old: c47cd4f28768bd3768c1074ac6b9274fcfddd3cd
+    new: 6b319481d9b8b1f5d415aee60d1a95321ddf023d
+  - ref: refs/heads/next
+    old: aef977196a9ab297ce274951f3d8edd8434a96d4
+    new: c1c8800b71521959b0ea3e8e385ed9e01f902612
