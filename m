@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Tue, 26 Aug 2014 17:34:47 -0000
-Message-Id: <160432866478.22617.7471798741576197887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 26 Aug 2014 17:35:39 -0000
+Message-Id: <160432866487.22617.858409331283421576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/fix/volatile
-    old: 0000000000000000000000000000000000000000
-    new: 5844a8b9d98ec11ce1d77610daacf3f0a0e14715
+  - ref: refs/heads/togreg
+    old: ff9e7621586ff8b86a18cfbb7c437c277ebc1970
+    new: 29a9e89548408028498bb63bcaabe2806232e26a
