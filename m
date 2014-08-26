@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 26 Aug 2014 19:53:11 -0000
-Message-Id: <160432866683.22617.7951597708116548329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 26 Aug 2014 19:55:38 -0000
+Message-Id: <160432866690.22617.8427135329684183411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/virtio_ring_xen
-    old: e8fa1826caa0ec34f3442667eacc52201319af65
-    new: 5354b9f7837d63a36ee50c0f89309d377bafc6a2
+  - ref: refs/heads/perf/core
+    old: 39ee533fcc7feb5b7938a3973a2bf5ad79bb595b
+    new: c3fdeb8e9313123ca98d8a2a74591fe66aaf5ebf
