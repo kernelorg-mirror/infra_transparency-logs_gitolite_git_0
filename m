@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Wed, 27 Aug 2014 11:41:45 -0000
-Message-Id: <160432867719.22617.8085245437911237078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 27 Aug 2014 12:00:46 -0000
+Message-Id: <160432867726.22617.8884392873907961180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/since-3.16
-    old: c37fd4386335dd20d4bed83265677a701f180d0e
-    new: 6750fbb1dc5d0582caf1ccf970755d4a4bc0534b
+  - ref: refs/heads/fix/rt5640
+    old: 0000000000000000000000000000000000000000
+    new: f4821e8e8e957fe4c601a49b9a97b7399d5f7ab1
