@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Wed, 27 Aug 2014 17:44:53 -0000
-Message-Id: <160432868155.22617.4358644167419002481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 27 Aug 2014 18:02:42 -0000
+Message-Id: <160432868166.22617.11337987462645515072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
-    new: 52addcf9d6669fa439387610bc65c92fa0980cef
-  - ref: refs/tags/v3.17-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 4dfe46edb15c8b9b9accb3653a139e259be1b36b
+  - ref: refs/tags/dt-endian
+    old: cf5c24984a2ea79a5f7f4201bea32ccf0ee0b84b
+    new: a88ad0fcc9a94c3bbd15169ad8c93b754973a9d7
