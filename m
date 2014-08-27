@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 27 Aug 2014 09:52:54 -0000
-Message-Id: <160432867594.22617.199495899190517068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 27 Aug 2014 10:06:03 -0000
+Message-Id: <160432867606.22617.3105690142103885273@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: dvrabel
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/topic/rn5t618
-    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/devel/for-linus-3.18
+    old: 0000000000000000000000000000000000000000
+    new: 7ff149e45177e0f76f9218fbcab4cc226e67f6c2
