@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 27 Aug 2014 01:44:31 -0000
-Message-Id: <160432867103.22617.13990671253273325050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/syslinux/syslinux
+Date: Wed, 27 Aug 2014 02:01:30 -0000
+Message-Id: <160432867110.22617.6628361435511193670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: hpa
+repo: pub/scm/boot/syslinux/syslinux
 changes:
-  - ref: refs/heads/v3.10-rt
-    old: e3da1bcd99e16a543662eec9292f66bd89d94fc1
-    new: 928de442f8486931ab4162044e59b5393a6012b5
+  - ref: refs/tags/syslinux-6.03-pre20
+    old: 0000000000000000000000000000000000000000
+    new: 1c848640c5158f4e79f0b054b9c6dd851a04a1d7
