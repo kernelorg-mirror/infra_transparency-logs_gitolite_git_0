@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Wed, 27 Aug 2014 15:24:50 -0000
-Message-Id: <160432867929.22617.4076921734072867002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Wed, 27 Aug 2014 15:36:01 -0000
+Message-Id: <160432867937.22617.5554018146444517115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/for-3.18-consistent-ops
-    old: 47405a253da4d8ca4b18ad537423083fdd790440
-    new: 23f66e2d661b4d3226d16e25910a9e9472ce2410
-  - ref: refs/heads/for-next
-    old: 99ec1ca6ca0abb2fd6bccb556d14c768f38cb7d8
-    new: 9734c78e3b96dca878b01add91a62b63a56d3f37
+  - ref: refs/heads/intel/adsp-v3.16-pm-rebase
+    old: 461b25a3b427f8b8e8018402a4b41d86e4e10fc8
+    new: 94eeb78ac6a571ff55afe55ec0a5871aff4c100e
