@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Wed, 27 Aug 2014 02:37:51 -0000
-Message-Id: <160432867194.22617.4190206587875034763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Wed, 27 Aug 2014 02:52:40 -0000
+Message-Id: <160432867203.22617.2503420381260230662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/to-build
+  - ref: refs/heads/sec-v3.17-rc2
     old: 0000000000000000000000000000000000000000
-    new: 68e370289c29e3beac99d59c6d840d470af9dfcf
+    new: 8fe7a268b18ebc89203c766b020b9e32f1cfeebf
