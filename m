@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 27 Aug 2014 05:34:16 -0000
-Message-Id: <160432867260.22617.11746398268736318022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Wed, 27 Aug 2014 05:36:10 -0000
+Message-Id: <160432867268.22617.10461698874771877462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/imx/fixes
-    old: 962af8612148dad1927ab74707a27cc400103c86
-    new: bf8147208eab4a026558dcd686f76410de6c1643
+  - ref: refs/tags/ipvs-fixes-for-v3.17
+    old: 0000000000000000000000000000000000000000
+    new: ea1d5d7755a3e556de78cc757d1895d5c7180548
