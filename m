@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 28 Aug 2014 02:15:17 -0000
-Message-Id: <160432868754.22617.16285399257829200577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Thu, 28 Aug 2014 02:30:09 -0000
+Message-Id: <160432868764.22617.2802493042675395990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/master
-    old: d8d1851caf6ff213e6598decfece5d08dd5df930
-    new: 59ed6d814ca758000206d6506e91b160716f26c4
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot16.wip3
+    old: 0000000000000000000000000000000000000000
+    new: d212fd9cb92343bc2924139199d56f4cb4713d1e
