@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 28 Aug 2014 13:05:14 -0000
-Message-Id: <160432869330.22617.11971755809885875719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 28 Aug 2014 13:10:42 -0000
+Message-Id: <160432869340.22617.12377516221323635102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/rcu/next
-    old: b52938be99a099b452979ed805b480337ee2df0f
-    new: 11ed7f934cb807f26da09547b5946c2e534d1dac
+  - ref: refs/heads/perf/toggle_manual_1
+    old: 0000000000000000000000000000000000000000
+    new: dd932915d16b7567d35c2039f8362d63eba2b026
