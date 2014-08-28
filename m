@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
-Date: Thu, 28 Aug 2014 06:06:29 -0000
-Message-Id: <160432868966.22617.3358973407615376004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 28 Aug 2014 06:17:53 -0000
+Message-Id: <160432868976.22617.15994771597410873843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/omap-pending
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/for-v3.17-rc/omap-dra72x-d74x-support-a
-    old: 0000000000000000000000000000000000000000
-    new: 1ecbbf123d9189e3a053d467b7dcf96dfdcc6fcb
+  - ref: refs/heads/master
+    old: c2c0e8b2b88cac379b2a2167b448000dedd2596a
+    new: 2367a17390138f68b3aa28f2f220b8d7ff8d91f4
