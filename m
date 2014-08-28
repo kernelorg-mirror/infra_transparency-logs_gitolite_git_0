@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Thu, 28 Aug 2014 11:44:57 -0000
-Message-Id: <160432869204.22617.6698399901398945076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 28 Aug 2014 12:23:10 -0000
+Message-Id: <160432869214.22617.8999298038416055508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/testing/mustang
-    old: 2fcbdab1a3e97024ca1189ee01a4be9050f432a8
-    new: f459fbc33b820bd68027e27ef9701391e51fb79a
+  - ref: refs/heads/master
+    old: 0c837fb2f852b983bf4b293523c3a8cd0fccee35
+    new: fe604b154a5f0e7ca6717a5e9faee8d17a729928
