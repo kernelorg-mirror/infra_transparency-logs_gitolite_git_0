@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Thu, 28 Aug 2014 05:49:05 -0000
-Message-Id: <160432868956.22617.15377055905764312206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Thu, 28 Aug 2014 06:06:29 -0000
+Message-Id: <160432868966.22617.3358973407615376004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/fixes
-    old: 85601b8d81e24ce9ae2d31e93f35468ab7616b18
-    new: fbb1a770039d3900f5130bab949b757f6f7fb373
+  - ref: refs/tags/for-v3.17-rc/omap-dra72x-d74x-support-a
+    old: 0000000000000000000000000000000000000000
+    new: 1ecbbf123d9189e3a053d467b7dcf96dfdcc6fcb
