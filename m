@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 28 Aug 2014 00:29:23 -0000
-Message-Id: <160432868669.22617.568769590492572049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Thu, 28 Aug 2014 00:58:10 -0000
+Message-Id: <160432868680.22617.6965990492518384372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 1615fbf65c2c0a8e32502bc1ba2ced7daa300050
-    new: b52938be99a099b452979ed805b480337ee2df0f
-  - ref: refs/heads/rcu/next
-    old: 1615fbf65c2c0a8e32502bc1ba2ced7daa300050
-    new: b52938be99a099b452979ed805b480337ee2df0f
+  - ref: refs/heads/master
+    old: 17cfd8de13624a8a786ccb8d5de88c5773a93117
+    new: d8d1851caf6ff213e6598decfece5d08dd5df930
