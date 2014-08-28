@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 28 Aug 2014 00:58:10 -0000
-Message-Id: <160432868680.22617.6965990492518384372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 28 Aug 2014 01:19:13 -0000
+Message-Id: <160432868690.22617.12339786124053309531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 17cfd8de13624a8a786ccb8d5de88c5773a93117
-    new: d8d1851caf6ff213e6598decfece5d08dd5df930
+    old: ff0c57ac70434bc936cb0110eaf033a0a1a62e52
+    new: f1bd473f95e02bc382d4dae94d7f82e2a455e05d
