@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 29 Aug 2014 20:06:38 -0000
-Message-Id: <160432871014.22617.15463674373125864415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Fri, 29 Aug 2014 20:12:59 -0000
+Message-Id: <160432871025.22617.11466387447313016968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: 848298c6fb36fbe459854e376ce90af32ba6e1ce
-    new: 878e580e211c519c1b32a2c65786d308a759ec24
+  - ref: refs/heads/integration
+    old: 028765e853af0f7f7066dfffaeac55022b6ef750
+    new: 9e0af23764344f7f1b68e4eefbe7dc865018b63d
