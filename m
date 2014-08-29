@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Fri, 29 Aug 2014 15:51:28 -0000
-Message-Id: <160432870840.22617.17348939350938366699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Fri, 29 Aug 2014 16:00:08 -0000
+Message-Id: <160432870850.22617.8756070675692843569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/tags/v1.42.12
-    old: 0000000000000000000000000000000000000000
-    new: e2cac2acb46d28183510872f5af188135e095d60
+  - ref: refs/heads/iommu/pci
+    old: fb2d57836e022adead2a6f63f0a4940f67b2fe71
+    new: 76e4ff91353fcbe5300125596d95203e0a63bce0
