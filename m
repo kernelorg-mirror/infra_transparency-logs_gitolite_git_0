@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 29 Aug 2014 00:03:47 -0000
-Message-Id: <160432870052.22617.8193642319622290388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Fri, 29 Aug 2014 00:04:26 -0000
+Message-Id: <160432870062.22617.13768616152258751653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/dt-cleanup-for-v3.18
-    old: 13fb5167d07a9156e85a2c6d10c76cb77997ff7c
+  - ref: refs/heads/xfs-for-3.16-rc5
+    old: 03e01349c654fbdea80d3d9b4ab599244eb55bb7
     new: 0000000000000000000000000000000000000000
