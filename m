@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Fri, 29 Aug 2014 00:08:31 -0000
-Message-Id: <160432870116.22617.4696791264995016626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 29 Aug 2014 00:55:58 -0000
+Message-Id: <160432870125.22617.2676223743038872223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/xfs-misc-fixes-3.17-2
-    old: 4ef897a27543b513351262881660147366c042a1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot
+    old: 742e45acc13671e3224b3ffcc839765edc93a5d1
+    new: f9baff9783d1c95ebc5fb75abcd94e59c5115662
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot16
+    old: 0000000000000000000000000000000000000000
+    new: 6a9d3ca0d6fc2551f8581048adcf08e5c86c15b8
