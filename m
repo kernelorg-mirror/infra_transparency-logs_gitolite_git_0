@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 29 Aug 2014 11:04:31 -0000
-Message-Id: <160432870512.22617.3081375015585416677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 29 Aug 2014 11:06:31 -0000
+Message-Id: <160432870520.22617.6489108150367563630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/voltage-ev
-    old: 0000000000000000000000000000000000000000
-    new: 1f6989ae5f93ef2375a20e1e26a3f6da39ea4b44
+  - ref: refs/heads/master
+    old: 2688eba9d5ba2a35ac8e5efa2e228f105f0a379f
+    new: a00f4f6e048dff90e64c6d1bde2bb4587c6d2234
