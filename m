@@ -1,40 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Mon, 01 Sep 2014 03:15:47 -0000
-Message-Id: <160432872697.22617.17214079760854582254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 01 Sep 2014 03:29:08 -0000
+Message-Id: <160432872704.22617.15949300511710431459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/cf
-    old: 41d1a6c511525fdfef6c486f145a55fb46c01939
-    new: 9f8892c683a173e27b2e7036f6b832e0bb912db4
-  - ref: refs/heads/cfmmu
-    old: 0dc148d89cf7d12d99b957a72611d118b895287b
-    new: 00e399266e3ceb7357148f57a6db5a2c31fcc730
-  - ref: refs/heads/for-linus
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: 69e273c0b0a3c337a521d083374c918dc52c666f
-  - ref: refs/heads/for-next
-    old: 8ab25ce231d59560e3ba01d6b7fa956ccdd1ba33
-    new: 740c615d71f4afc78de9f9c450adb6a3a838cd9f
-  - ref: refs/heads/i2c
-    old: 7514df28584c413e3f59a4bbf14c11e727aa7dc6
-    new: d9225eb2272a9805fc99ac50fe0629ddf251a2e0
-  - ref: refs/heads/master
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: 69e273c0b0a3c337a521d083374c918dc52c666f
-  - ref: refs/remotes/origin/HEAD
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: 69e273c0b0a3c337a521d083374c918dc52c666f
-  - ref: refs/remotes/origin/master
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: 69e273c0b0a3c337a521d083374c918dc52c666f
-  - ref: refs/tags/v3.17-rc3
+  - ref: refs/heads/defconfig-for-v3.18
+    old: 99923753e7c17a9c9d46bfe4d7fa543e426ec647
+    new: de46e95cdb8671e2b0728923b8113654779c3ba8
+  - ref: refs/heads/devel
+    old: 63c3782c9bad14eb07faf1ccb95e2e7e9873584f
+    new: 93bd2aa08eb20f60e574fdddf91e9182e0681cfc
+  - ref: refs/heads/dt-for-v3.18
+    old: f170b97c9ad0b8ba3e99f02cbadc7676383fee09
+    new: d2c2a0776899ba2d9d560815d0bcab486b8e64ab
+  - ref: refs/heads/next
+    old: f881d0fff9886d6e5d69939808460c17eb81ddbf
+    new: 38d3fcf7962f0be4127efef18be1138bc82da789
+  - ref: refs/tags/renesas-devel-20140901-v3.17-rc3
     old: 0000000000000000000000000000000000000000
-    new: 3c41a10e18914987b1b722c02f72f0f956be3904
+    new: f33e2a72c6b15f610645ecc31de90e11d270a6de
+  - ref: refs/tags/renesas-next-20140901-v3.17-rc2
+    old: 0000000000000000000000000000000000000000
+    new: e932c60b5b48e264d65f297977d2e68a4a520959
