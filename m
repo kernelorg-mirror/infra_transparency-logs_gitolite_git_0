@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 01 Sep 2014 12:16:39 -0000
-Message-Id: <160432873308.22617.12463597581978134006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 01 Sep 2014 12:18:43 -0000
+Message-Id: <160432873318.22617.7953783018260395666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/pm-genirq
-    old: 0000000000000000000000000000000000000000
-    new: 27f3d18630cd7fbb03b62bd78a74303cb8c88069
+  - ref: refs/heads/master
+    old: 1abfd19300e2626a0c0cf188d7aa645497fc27e2
+    new: f3686a7fb09b58683a38ba7bcd1847a111175a6e
