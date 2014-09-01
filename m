@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Mon, 01 Sep 2014 12:12:14 -0000
-Message-Id: <160432873288.22617.17284566983501357304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 01 Sep 2014 12:15:37 -0000
+Message-Id: <160432873297.22617.10575352735472911784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/sound-3.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 17e58c4e063e5ae78368e0245fd08f8c94a44a12
-  - ref: refs/tags/v3.17-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 4dfe46edb15c8b9b9accb3653a139e259be1b36b
-  - ref: refs/tags/v3.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3c41a10e18914987b1b722c02f72f0f956be3904
+  - ref: refs/heads/bleeding-edge
+    old: 10b9edd19432e750a211b6d651304adc2bc2f68f
+    new: 27f3d18630cd7fbb03b62bd78a74303cb8c88069
+  - ref: refs/heads/linux-next
+    old: 0b4f58b7cebd74ede19d13b81fb43a7eaeba10a3
+    new: 69e273c0b0a3c337a521d083374c918dc52c666f
+  - ref: refs/heads/master
+    old: 0b4f58b7cebd74ede19d13b81fb43a7eaeba10a3
+    new: 69e273c0b0a3c337a521d083374c918dc52c666f
+  - ref: refs/heads/pm-s2i
+    old: e5c60b45a9ad1f132da7067850abf63b87d2ba88
+    new: 27f3d18630cd7fbb03b62bd78a74303cb8c88069
