@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 02 Sep 2014 00:57:11 -0000
-Message-Id: <160432873808.22617.8102065678501158908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 02 Sep 2014 01:02:28 -0000
+Message-Id: <160432873815.22617.3480898511573551955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 1764bcd9fe0fa075b3c847836b646c386f7a672b
-    new: 05f8461bf746660ea725f922cfae9af66be1f79f
+  - ref: refs/tags/renesas-boards-cleanups-for-v3.18
+    old: 994ffdb2ae4e500db1010ffc3b1e9df54022eb62
+    new: 0000000000000000000000000000000000000000
