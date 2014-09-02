@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 02 Sep 2014 12:35:02 -0000
-Message-Id: <160432874339.22617.12683949011807535881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 02 Sep 2014 12:42:29 -0000
+Message-Id: <160432874349.22617.10316501529601419699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: 75b81f339c6af43f6f4a1b3eabe0603321dade65
-  - ref: refs/heads/i2c/for-next
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: 75b81f339c6af43f6f4a1b3eabe0603321dade65
-  - ref: refs/heads/master
-    old: 68e370289c29e3beac99d59c6d840d470af9dfcf
-    new: 69e273c0b0a3c337a521d083374c918dc52c666f
+  - ref: refs/heads/keys-fixes
+    old: 0d1f64f60b4c50a8c604010ad3eef5cdfe9926bc
+    new: 0489d7427f7f82f28e202688161f08db3e059916
+  - ref: refs/tags/keys-fixes-20140902
+    old: 0000000000000000000000000000000000000000
+    new: bafd67375d855e1aa35a0795af854a879ee92bd5
