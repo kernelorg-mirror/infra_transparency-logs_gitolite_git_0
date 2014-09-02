@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 02 Sep 2014 16:50:04 -0000
-Message-Id: <160432874719.22617.14348185192747902229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Tue, 02 Sep 2014 16:52:42 -0000
+Message-Id: <160432874730.22617.37048791555044803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/for-linus
-    old: 7b5af5cffce569298b1d03af1ddf1dc43570ab42
-    new: 0738854939e6ec9b9111a8cfc0ca1dfa3cff6b2e
+  - ref: refs/heads/ima-next
+    old: 8e60b714121a9721fdf755570ace60d6dcf9bf56
+    new: 506106b8baaaffcd54ab36242e0c5e343e5103d9
