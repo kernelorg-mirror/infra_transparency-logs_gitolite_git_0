@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 02 Sep 2014 15:53:02 -0000
-Message-Id: <160432874606.22617.11957959254710410033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Tue, 02 Sep 2014 15:53:40 -0000
+Message-Id: <160432874615.22617.8051826956142603897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/gadget-add-reset-method
-    old: fa7c3435430a4136edf61b910053f9b101ff91be
-    new: 53c9308e91b7a295dcec7caa1d029b1af474b1cb
+  - ref: refs/heads/for-3.18-consistent-ops
+    old: 4ba2968420fa9d0604b6a6a5c61bfa8d0fa84ae0
+    new: f318f7db00f4968d934b4ccb8e3fc0b21f419046
+  - ref: refs/heads/for-next
+    old: 9734c78e3b96dca878b01add91a62b63a56d3f37
+    new: 828131a169091a7c11dcae24ec0cba0ef1e589df
