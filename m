@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 02 Sep 2014 21:15:45 -0000
-Message-Id: <160432875168.22617.13654999256788904324@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 02 Sep 2014 21:16:15 -0000
+Message-Id: <160432875179.22617.16330735259957271197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/for-f2fs-3.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 3f8f951d8de0f9b45803017aa2edabd53d420d84
+  - ref: refs/heads/experimental
+    old: 2c69ed18a05d96e5ab5a06fdb7402d1fa59611c2
+    new: cee3beb9012aca0da340b2d73d428a5cdd6f6139
