@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 02 Sep 2014 05:27:37 -0000
-Message-Id: <160432873981.22617.8891022366610577077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egrumbach/linux-firmware
+Date: Tue, 02 Sep 2014 06:31:45 -0000
+Message-Id: <160432873989.22617.1535215053690309880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: egrumbach
+repo: pub/scm/linux/kernel/git/egrumbach/linux-firmware
 changes:
-  - ref: refs/heads/for-linus
-    old: 65845f29bec6bc17f80eff25c3bc39bcf3be9bf9
-    new: acf08081adb5e8fe0519eb97bb49797ef52614d6
-  - ref: refs/heads/master
-    old: 56fa29dce1f0a5813935131354eddd3eb0e13967
-    new: c6d6ceb30f28a6a416a263b703c2571bd326aa31
+  - ref: refs/heads/Core7
+    old: 0000000000000000000000000000000000000000
+    new: 71ef09bf5c48889c7fd1dc45827c2bc2b58f6e30
