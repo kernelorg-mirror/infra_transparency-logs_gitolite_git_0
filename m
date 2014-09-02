@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Tue, 02 Sep 2014 18:48:46 -0000
-Message-Id: <160432874962.22617.6128856641005707682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 02 Sep 2014 19:09:21 -0000
+Message-Id: <160432874969.22617.15491819103532134343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-3.18
-    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
-    new: 1a4d76076cda69b0abf15463a8cebc172406da25
+  - ref: refs/heads/rcu/dev
+    old: b52938be99a099b452979ed805b480337ee2df0f
+    new: c0ef963f21d43440c4726e6b2bdaa1f93bddc9b1
+  - ref: refs/heads/dev.2014.09.02a
+    old: 0000000000000000000000000000000000000000
+    new: c0ef963f21d43440c4726e6b2bdaa1f93bddc9b1
