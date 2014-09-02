@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
-Date: Tue, 02 Sep 2014 11:05:31 -0000
-Message-Id: <160432874088.22617.7029776478483726370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 02 Sep 2014 11:34:32 -0000
+Message-Id: <160432874096.22617.16873906891892163378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/random
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/dev
-    old: e02b876597777ab26288dd2611a97b597d14d661
-    new: 13aa93c70e716b597d2451abee5e9f0b140b831c
-  - ref: refs/heads/origin
-    old: 1795cd9b3a91d4b5473c97f491d63892442212ab
-    new: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
+  - ref: refs/heads/topic/rk808
+    old: c61519fd9abb1b520bcbe2eb21cf161d4d1b9eec
+    new: 5a82067f013fb4f5083fabf4d28f4d1bbada8734
