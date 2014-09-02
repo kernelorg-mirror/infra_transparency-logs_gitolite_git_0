@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Tue, 02 Sep 2014 20:31:25 -0000
-Message-Id: <160432875065.22617.8069490899198373959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 02 Sep 2014 20:36:52 -0000
+Message-Id: <160432875073.22617.401252868938017907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: 3c068d7ccaf5372127dc304fae98fa3ba0e388f4
-    new: 9c29b2aea7fae92b44819eab55c87066c1e8a527
+  - ref: refs/tags/v3.18-rockchip-dma
+    old: 0000000000000000000000000000000000000000
+    new: 012d4a0f4ab9af0e6b41b7904a01f879f5dd8585
