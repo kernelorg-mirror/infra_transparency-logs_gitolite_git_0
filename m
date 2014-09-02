@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Tue, 02 Sep 2014 02:18:35 -0000
-Message-Id: <160432873922.22617.2700594369687500831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 02 Sep 2014 03:36:24 -0000
+Message-Id: <160432873930.22617.14292106866464964761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: 41b9d7263ea1e270019c5d04fa0ab15db50b9725
+  - ref: refs/heads/master
+    old: 377655fe6b90f0c4b3247b5067bf7dfcc128ab81
+    new: e148e1bf6fcdecb19015c63ba8c6c25ed5dc3a2a
