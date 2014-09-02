@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Tue, 02 Sep 2014 17:53:58 -0000
-Message-Id: <160432874855.22617.3561527041872226858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 02 Sep 2014 17:54:26 -0000
+Message-Id: <160432874863.22617.4693486150374920467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 2d9fead73862fe272b62dccf40260eb7f248c18f
-    new: 669cbbeab447f1e6896a57be30c2388688743185
+  - ref: refs/tags/pci-v3.17-fixes-1
+    old: 0000000000000000000000000000000000000000
+    new: e0705ce47a7c579dfa9049a9442058b7050cb5f6
