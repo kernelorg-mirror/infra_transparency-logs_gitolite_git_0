@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 02 Sep 2014 13:28:48 -0000
-Message-Id: <160432874383.22617.18396579543057060143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Tue, 02 Sep 2014 13:43:31 -0000
+Message-Id: <160432874392.22617.11072089937968587302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/master
-    old: 221fcf32c38d8b6b7f44f8a00e22167e4d1e0e98
-    new: 3ead023090cb6a5995714a2533bc72cce4b055b5
+  - ref: refs/heads/ima-next
+    old: 65fc3f7c7a983c345cd5977c6b518723aaeaec18
+    new: 3dd7931f42b232a95ca89fd11f3cb3f2a00b62fc
