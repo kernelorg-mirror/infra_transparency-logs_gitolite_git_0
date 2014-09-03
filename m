@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
-Date: Wed, 03 Sep 2014 21:12:32 -0000
-Message-Id: <160432876719.22617.10991054231021210408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 03 Sep 2014 21:13:34 -0000
+Message-Id: <160432876729.22617.17842623227780218743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pshelar
-repo: pub/scm/linux/kernel/git/pshelar/openvswitch
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/net_next_ovs_r1
-    old: 0000000000000000000000000000000000000000
-    new: 10770bc2d1702e05575db0072e1ebbc06d0b270e
+  - ref: refs/heads/bleeding-edge
+    old: 5bdfb61a23e19e0122e3c5a3fc9005f86068d646
+    new: 5c21ef22bba733c0b0c603863a249bb762d557f8
+  - ref: refs/heads/linux-next
+    old: a251c37e85be81bea922feda900df5fbe7e09b56
+    new: f5578084cbb04ee914f5a4c0990e667e8bbb992d
