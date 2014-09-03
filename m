@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Wed, 03 Sep 2014 13:34:14 -0000
-Message-Id: <160432876070.22617.7835433912042638392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 03 Sep 2014 13:36:17 -0000
+Message-Id: <160432876077.22617.2211110640856833080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 18d7e09cf980a8e3e8c117ec048088c20c5d2ec2
-    new: f190c3302156e092b41aa268c3fccca7517a73e9
+  - ref: refs/heads/pci
+    old: 1258c73592b951d959a4d9135d79c193df46c45c
+    new: 112cc4c9f66614ea0dd668024d0cd25f2b369032
+  - ref: refs/tags/for_autotest
+    old: 304c8603d22bb7baef7775ad8aca01fb329b1a21
+    new: 19ebec75239d8944edd7c504cba86d9c5effbdab
+  - ref: refs/tags/for_autotest_next
+    old: 304c8603d22bb7baef7775ad8aca01fb329b1a21
+    new: 19ebec75239d8944edd7c504cba86d9c5effbdab
+  - ref: refs/tags/for_upstream
+    old: 304c8603d22bb7baef7775ad8aca01fb329b1a21
+    new: 19ebec75239d8944edd7c504cba86d9c5effbdab
