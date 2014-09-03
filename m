@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
-Date: Wed, 03 Sep 2014 12:18:57 -0000
-Message-Id: <160432876021.22617.4258897888561870389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Wed, 03 Sep 2014 13:02:41 -0000
+Message-Id: <160432876028.22617.2730811674107024051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nftables
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/master
-    old: 8a6fd84939b2516f0e38c40cfdb59952439610c4
-    new: cd07f7cc59a0e7f8bba30166acf2c13c6b0ae2e3
+  - ref: refs/heads/3.17-rc3-cpudile-deadlock-fix
+    old: 0000000000000000000000000000000000000000
+    new: 640fd7481eb0e40ba3dc6c2d961f78ef0ba00d78
