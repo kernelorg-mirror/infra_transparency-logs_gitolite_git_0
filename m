@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 03 Sep 2014 20:16:13 -0000
-Message-Id: <160432876694.22617.10879692000535352511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 03 Sep 2014 20:42:57 -0000
+Message-Id: <160432876701.22617.14267615809402633118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 9ce9ec95fb9b82e09b55a52f1bb8a362bf8f74d8
-    new: fdee4ebac96bb44c9c488fdd830b7cc831cd295d
+  - ref: refs/heads/master
+    old: f1bd473f95e02bc382d4dae94d7f82e2a455e05d
+    new: 69e273c0b0a3c337a521d083374c918dc52c666f
