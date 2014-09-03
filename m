@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nftables
-Date: Wed, 03 Sep 2014 12:03:04 -0000
-Message-Id: <160432875983.22617.14028107372066575475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Wed, 03 Sep 2014 12:05:18 -0000
+Message-Id: <160432875994.22617.17483299447149071759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nftables
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
   - ref: refs/heads/master
-    old: c9d26423e56ce1ab4d786f92aebecf859d419293
-    new: 8a6fd84939b2516f0e38c40cfdb59952439610c4
+    old: 33a8b5de23c78c47e2e0791118e836e75f3e175a
+    new: b60d3ad6c5109c37b7d5b412f3a32bf464f9c55c
