@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 03 Sep 2014 22:11:03 -0000
-Message-Id: <160432877188.22617.13405259524389197618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Wed, 03 Sep 2014 22:11:19 -0000
+Message-Id: <160432877200.22617.9483969340757802833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/omap-for-v3.17/fixes-v2
-    old: 8fd46439e1f5a7f86d76a08733459b74debd9468
-    new: 4b143f0f60143a8238262874c1ee22b43fbdc61e
+  - ref: refs/heads/for-security-next-seccomp
+    old: c2e1f2e30daa551db3c670c0ccfeab20a540b9e1
+    new: a0cfd75fdc46b56978ece383a7d6f6b04e9087ad
