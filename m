@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Wed, 03 Sep 2014 15:13:41 -0000
-Message-Id: <160432876307.22617.13490694795311153414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 03 Sep 2014 15:22:48 -0000
+Message-Id: <160432876318.22617.13552867318961567908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: swarren
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/for-next
-    old: ed2451e40bd170669cb2e7409e66b9a6a3f7b766
-    new: 85387e39f1e0382b82a1ffeda6eaf7a2fb3cca16
+  - ref: refs/heads/master
+    old: 69dd444a032b878df5b36c36e0b7878bd40d8084
+    new: 4f0202c011f4bee95a55c839cf71bebdcf4877a5
