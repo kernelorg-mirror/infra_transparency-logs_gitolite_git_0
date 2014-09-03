@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 03 Sep 2014 04:07:44 -0000
-Message-Id: <160432875688.22617.923659372295834621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 03 Sep 2014 04:41:17 -0000
+Message-Id: <160432875696.22617.2937346603368223063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/virtio_ring_xen
-    old: a2192db667db0a636746d42789c4c2f9b1386421
-    new: d7c147bdc1dc6b603cd4079dda1f401df4699af0
+  - ref: refs/tags/extcon-fixes-for-v3.17-rc2
+    old: 35f58fa54062ae62e3bdcd6608df9d27f373d226
+    new: 0000000000000000000000000000000000000000
