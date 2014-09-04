@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Thu, 04 Sep 2014 00:38:07 -0000
-Message-Id: <160432877411.22617.12600761417747220977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 04 Sep 2014 00:40:03 -0000
+Message-Id: <160432877418.22617.14712449234472665030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/master
-    old: 45b33eb2e70cd44f41abf1058a92659cb4315011
-    new: 551c9affee189a9a240d5ba673e6fe5fe3a9a7b9
+  - ref: refs/heads/dev
+    old: b73e52824c8920a5ff754e3c8ff68466a7dd61f9
+    new: 5b1cbad35380d53f3ee34534f5ee357f6e4413ca
+  - ref: refs/tags/for-f2fs-3.17-rc4
+    old: 3f8f951d8de0f9b45803017aa2edabd53d420d84
+    new: 0000000000000000000000000000000000000000
