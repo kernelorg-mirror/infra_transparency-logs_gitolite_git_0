@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Thu, 04 Sep 2014 13:43:46 -0000
-Message-Id: <160432877972.22617.2635434044134118354@gitolite.kernel.org>
+Date: Thu, 04 Sep 2014 13:44:35 -0000
+Message-Id: <160432877983.22617.6029111074889293660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/master
-    old: f1bd473f95e02bc382d4dae94d7f82e2a455e05d
-    new: 7505ceaf863590b24a4c0c83b64817d26e0d51e3
+  - ref: refs/heads/wip/exynos/v3.17-rc3-integ
+    old: 0000000000000000000000000000000000000000
+    new: 382b7b41208fae80d46a63fb862f49944755a89e
