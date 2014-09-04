@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 04 Sep 2014 07:00:41 -0000
-Message-Id: <160432877670.22617.8338057011085106576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 04 Sep 2014 07:09:48 -0000
+Message-Id: <160432877678.22617.2036755508864491580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/for-3.18/upstream
-    old: 8f507ef522d55a6e2f9e11a1c1163a92756da044
-    new: 67a97845830f79584c9db8849ac723e5d2d57f65
-  - ref: refs/heads/for-next
-    old: 8b5602b7f82946e1cc0737115f1e0d9e2d1c1b4c
-    new: 88f6b6ef6b1f6ed1e6cfcc153c88175f6ba28dbf
+  - ref: refs/heads/master
+    old: ab81873974afa3ce7bd8669580b06d33353f1e7c
+    new: e2cffb5f493a8b431dc87124388ea59b79f0bccb
