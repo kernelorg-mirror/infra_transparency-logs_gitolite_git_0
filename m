@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 05 Sep 2014 11:51:22 -0000
-Message-Id: <160432879049.22617.12632257046851517444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Fri, 05 Sep 2014 11:54:58 -0000
+Message-Id: <160432879059.22617.5691968788746847897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
   - ref: refs/heads/for-next
-    old: 50193f15159202e7a0628465219979bc3b747d19
-    new: ef200e12f77251f1dc96cc3e7e7ef1c084135d94
+    old: 83ee73c1795d867f20525a53ea60e55c7b59a373
+    new: 7d75a871888e3f5e1a7c99bf240d1cd67d8bdfa0
