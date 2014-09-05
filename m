@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 05 Sep 2014 14:50:24 -0000
-Message-Id: <160432879223.22617.9388028335359625647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Fri, 05 Sep 2014 14:50:48 -0000
+Message-Id: <160432879234.22617.641750329711167016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/next/dt
-    old: 4b8cd2c51a2cdf20ac8c2537c4f9409c4c9ea445
-    new: d5f97a2ce9a9fc8ef3fdb366b01c8b4d2d38332a
+  - ref: refs/heads/next
+    old: 5385aaa7ceea60cbf1c0d925578988dfe5cddc16
+    new: f55c86642759c17787f918ef47906594c77864fb
