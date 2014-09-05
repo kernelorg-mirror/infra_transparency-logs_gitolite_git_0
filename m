@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 05 Sep 2014 00:52:21 -0000
-Message-Id: <160432878498.22617.1398305392240059396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Fri, 05 Sep 2014 00:53:36 -0000
+Message-Id: <160432878505.22617.18011110925381293042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
   - ref: refs/heads/master
-    old: 57b252f8fdcb40044b721f0627efd3ae292b6970
-    new: b7fece1be8b1556dd06b5871b055282a54193e17
+    old: 4b660a7f5c8099d88d1a43d8ae138965112592c7
+    new: 69e273c0b0a3c337a521d083374c918dc52c666f
