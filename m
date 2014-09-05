@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Fri, 05 Sep 2014 15:19:19 -0000
-Message-Id: <160432879324.22617.1383976839394195668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 05 Sep 2014 15:21:45 -0000
+Message-Id: <160432879331.22617.2742789684488419907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/ima-next
-    old: ce51a4cbf98da5c6c8d5cba6e9ed84f1cd92af10
-    new: a5cc0b0c45aa4d54fb743311311ea6699ee118d1
+  - ref: refs/heads/pci/host-xilinx
+    old: 50ec636b31d0c7e70153a7f4d1472ca17d7269f5
+    new: 8961def56845593f22ce85474e428f6e4892fdd3
