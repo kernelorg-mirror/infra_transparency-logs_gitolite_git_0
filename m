@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Fri, 05 Sep 2014 03:35:36 -0000
-Message-Id: <160432878539.22617.773150956732808842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 05 Sep 2014 03:39:04 -0000
+Message-Id: <160432878550.22617.13732190938141707584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/next
-    old: c3ce6dfa48e3879206382cdfdc015bffc50dce30
-    new: a0cfd75fdc46b56978ece383a7d6f6b04e9087ad
+  - ref: refs/heads/master
+    old: f1f2ee103203fe549b84677445569db0db798170
+    new: ff90e4fdb898f45adc35baba034d6b52d7ea8030
