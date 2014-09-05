@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 05 Sep 2014 16:49:06 -0000
-Message-Id: <160432879545.22617.4194011532050158559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 05 Sep 2014 16:55:10 -0000
+Message-Id: <160432879557.22617.8039530072480909526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 20cfbb642a8d4e7fcf341d30b659831be614c562
-    new: 92d88cb068a5dc66d53ef017999b2419b125f764
-  - ref: refs/tags/next-20140905
-    old: 0000000000000000000000000000000000000000
-    new: f98b9f413e27bd91449f20e214ee5c3295bd595e
+  - ref: refs/heads/pci/host-keystone
+    old: 7da42f218c2fbd22c76f3f5bb36bf1597b8c3edf
+    new: 0c4ffcfe1fbc1ef564ec137eab21137cb013b00e
