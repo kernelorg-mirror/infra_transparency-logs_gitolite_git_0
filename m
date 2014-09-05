@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 05 Sep 2014 03:39:04 -0000
-Message-Id: <160432878550.22617.13732190938141707584@gitolite.kernel.org>
+Date: Fri, 05 Sep 2014 03:39:59 -0000
+Message-Id: <160432878561.22617.10211872382192226118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: holtmann
 repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: f1f2ee103203fe549b84677445569db0db798170
-    new: ff90e4fdb898f45adc35baba034d6b52d7ea8030
+    old: ff90e4fdb898f45adc35baba034d6b52d7ea8030
+    new: 223177edbb7636b40e55c8dfe20a9ba08209cce2
