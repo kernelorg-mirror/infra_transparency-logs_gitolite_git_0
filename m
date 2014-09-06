@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
-Date: Sat, 06 Sep 2014 04:48:56 -0000
-Message-Id: <160432880301.22617.4713521632789045287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 06 Sep 2014 04:57:24 -0000
+Message-Id: <160432880312.22617.12895397961938271404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pkl
-repo: pub/scm/fs/squashfs/squashfs-tools
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 9d914641db3c8c37aec8c690d4aa22339fd13749
-    new: 80b55212de79589f9cd8fd0d3411361c7762e346
+    old: e793c0f70e9bdf4a2e71c151a1a3cf85c4db92ad
+    new: e1743a16a043f3d6b707730e46ba33ca931fb553
