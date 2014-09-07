@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 07 Sep 2014 11:02:50 -0000
-Message-Id: <160432881090.22617.378063850673440340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Sun, 07 Sep 2014 12:34:34 -0000
+Message-Id: <160432881103.22617.14689394933871652854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/master
-    old: fc74d6a4bbee23408dca95122310526ca4e5538f
-    new: 06c4dc3efe83d8bbfed48741af42516baf79a630
+  - ref: refs/heads/linux-3.16.y
+    old: 87df966fc0ad299a9102077c1cebe29d68e663a8
+    new: 9d017ddecbd394036f738c1571598c9df9b95dcf
