@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Mon, 08 Sep 2014 00:38:53 -0000
-Message-Id: <160432881539.22617.4680479819558183326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 08 Sep 2014 00:48:43 -0000
+Message-Id: <160432881551.22617.3561854672331352474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: 32e49267aca5aa5c8e74fadb7553cbc76f785c31
-    new: a8a26555d779b823b5b5953008235f13a8d5f882
+  - ref: refs/heads/master
+    old: 2b12164b55e76e421c069de2cdf6b04c077983f1
+    new: 2ce7598c9a453e0acd0e07be7be3f5eb39608ebd
+  - ref: refs/tags/v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
