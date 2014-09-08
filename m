@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Mon, 08 Sep 2014 07:34:55 -0000
-Message-Id: <160432881941.22617.16897506792125669901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 08 Sep 2014 07:37:28 -0000
+Message-Id: <160432881953.22617.8294255609174678808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/v3.17-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 3c41a10e18914987b1b722c02f72f0f956be3904
-  - ref: refs/tags/v3.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+  - ref: refs/heads/for-3.18/upstream
+    old: ffe51d0d8abce3139a970c640ed48e73e9c360bb
+    new: 643727a92e92efd657fbbbe70b3c35a49e537010
+  - ref: refs/heads/for-next
+    old: eba3caa5e1f5be816e0198eecb07fecb33dd6c70
+    new: bef58fba876a507f93e39b237ae57aca453d4e10
