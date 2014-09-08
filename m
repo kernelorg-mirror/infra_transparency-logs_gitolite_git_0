@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 08 Sep 2014 09:26:48 -0000
-Message-Id: <160432882090.22617.12589205792356962956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 08 Sep 2014 09:28:00 -0000
+Message-Id: <160432882102.22617.9616499123313264418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/for-3.18/always-poll-quirk
-    old: bfe3c873e978d78b542a5852575dd74f4d1a5838
-    new: 4980f95755e2966b30ac70d1841f4db66d1a8a22
-  - ref: refs/heads/for-next
-    old: 181e046810a9cae6f84c2730a6000c7dab548029
-    new: 1446b04c56cfc27fbdf1f4add7086c5189a912fc
+  - ref: refs/tags/renesas-drivers-2014-09-08-v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: cdd0cdcb9d3bdbae5c670174953b287f19cf49a3
+  - ref: refs/tags/renesas-devel-20140908-v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: b621cada72410160a82c868f36d9732cef4b4f3e
+  - ref: refs/tags/v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
