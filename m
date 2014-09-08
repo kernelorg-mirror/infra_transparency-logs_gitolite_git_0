@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 08 Sep 2014 15:23:43 -0000
-Message-Id: <160432882536.22617.7568352687866358459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 08 Sep 2014 15:26:15 -0000
+Message-Id: <160432882547.22617.14956660876993763279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 390bbb768e0ee2a5bd14521f974e78c50cde31ad
-    new: 5e9b9ab54f53cf44ce7d4068f9d4c60829a0ab55
+  - ref: refs/heads/perf/format_group_7
+    old: 0000000000000000000000000000000000000000
+    new: 8ce26139f2998af4e9b27ea742b68bd7efa2578d
