@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Mon, 08 Sep 2014 02:08:55 -0000
-Message-Id: <160432881685.22617.6000762941609934579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Mon, 08 Sep 2014 02:10:41 -0000
+Message-Id: <160432881695.22617.6920743508338745316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/review-percpu_ref-improvements
-    old: 0000000000000000000000000000000000000000
-    new: 3e39187ed60f8b81fd67095aa44a82336921d7b4
+  - ref: refs/heads/master
+    old: 80b55212de79589f9cd8fd0d3411361c7762e346
+    new: f3946943a020d0a7d93bf876b5ee3d48794e2097
