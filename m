@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 07 Sep 2014 23:43:39 -0000
-Message-Id: <160432881458.22617.12330705789014884620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Mon, 08 Sep 2014 00:05:15 -0000
+Message-Id: <160432881469.22617.6839060592950950306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 19fa555a0288877017f0c018bc76736c9d764cb3
-    new: 1de76486353158501fe65b9529e6a704ddbd49fc
-  - ref: refs/heads/rcu/next
-    old: 11ed7f934cb807f26da09547b5946c2e534d1dac
-    new: 1de76486353158501fe65b9529e6a704ddbd49fc
-  - ref: refs/heads/dev.2014.09.07a
-    old: 0000000000000000000000000000000000000000
-    new: 1de76486353158501fe65b9529e6a704ddbd49fc
+  - ref: refs/heads/master
+    old: eb90b0c734ad793d5f5bf230a9e9a4dcc48df8aa
+    new: cbb8125eb40b05f96d557b2705ee641873eb30b0
