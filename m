@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 08 Sep 2014 14:39:32 -0000
-Message-Id: <160432882396.22617.15360178087564001180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 08 Sep 2014 14:49:25 -0000
+Message-Id: <160432882405.22617.9362996600116720777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/fixes
+  - ref: refs/tags/mac80211-for-john-2014-09-08
     old: 0000000000000000000000000000000000000000
-    new: 2ed36928373cc3dfb20a4d17042e9a6e05538e41
+    new: eb2bc6c35b90f2842ad43553ae391aef25d09171
