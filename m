@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 09 Sep 2014 13:50:15 -0000
-Message-Id: <160432885473.22617.5190917035831483039@gitolite.kernel.org>
+Date: Tue, 09 Sep 2014 13:50:17 -0000
+Message-Id: <160432885482.22617.1064194311840436092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jwboyer
 repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/tip-timers-hrtimers-2008-05-30_12.09_Fri
-    old: f26a3988917913b3d11b2bd741601a2c64ab9204
+  - ref: refs/tags/tip-timers-nohz-2008-05-30_12.28_Fri
+    old: 916941b2bfd9c4a8b66855f198ae16c3f51ef570
     new: 0000000000000000000000000000000000000000
