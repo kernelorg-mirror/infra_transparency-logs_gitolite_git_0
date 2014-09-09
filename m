@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 09 Sep 2014 11:19:33 -0000
-Message-Id: <160432884560.22617.12977351182726021632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Tue, 09 Sep 2014 11:21:14 -0000
+Message-Id: <160432884571.22617.11683720635986605524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/fix/core
-    old: 9a302c32f363e420b6aa6e42c0cd686a495771f6
-    new: b794dbcd31c8b19118b7d02a39453576aa8e78fb
+  - ref: refs/heads/master
+    old: 65368c0eb563e4346473dbb4aedd7b485d18c1ed
+    new: 46a9d4d2c79c1f7fd0238a52b9da3288b6789f09
