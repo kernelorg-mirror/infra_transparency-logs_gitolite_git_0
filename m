@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 09 Sep 2014 04:12:42 -0000
-Message-Id: <160432884235.22617.16426726380307164774@gitolite.kernel.org>
+Date: Tue, 09 Sep 2014 04:12:52 -0000
+Message-Id: <160432884245.22617.6206266125008237914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/nak/dcache-oob-read
-    old: 0ae4b76d25423d4539e9a12bb8d882812d71d251
-    new: 38406e050e322c7192b6d06bdfafc7e4ee797f94
+  - ref: refs/heads/nak/devtmpfs-safe
+    old: de6844f3665213196d835bdb93624e055a3d22d2
+    new: 50500ac079297e919dd6e4ca16d35d648c8a6f05
