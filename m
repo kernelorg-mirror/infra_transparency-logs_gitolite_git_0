@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 09 Sep 2014 13:50:21 -0000
-Message-Id: <160432885501.22617.10828000902530919127@gitolite.kernel.org>
+Date: Tue, 09 Sep 2014 13:50:23 -0000
+Message-Id: <160432885510.22617.4217693744731214947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jwboyer
 repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/tip-tip-2008-05-26_08_52_Mon
-    old: f26a3988917913b3d11b2bd741601a2c64ab9204
+  - ref: refs/tags/tip-tracing-ftrace-2008-06-16_09.16_Mon
+    old: e765ee90da62535ac7d7a97f2464f9646539d683
     new: 0000000000000000000000000000000000000000
