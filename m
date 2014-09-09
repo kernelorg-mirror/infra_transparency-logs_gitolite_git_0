@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 09 Sep 2014 14:18:33 -0000
-Message-Id: <160432886360.22617.5312561578065603590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 09 Sep 2014 14:25:00 -0000
+Message-Id: <160432886366.22617.15283994896132383160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/v3.17-rc4
+  - ref: refs/heads/i2c/slave-support
     old: 0000000000000000000000000000000000000000
-    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+    new: c07e679255afd469a5b0427bb4019567513e83cb
