@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 09 Sep 2014 13:50:02 -0000
-Message-Id: <160432885424.22617.15745643441722426248@gitolite.kernel.org>
+Date: Tue, 09 Sep 2014 13:50:04 -0000
+Message-Id: <160432885433.22617.2835338210259448588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jwboyer
 repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/tip-sched-urgent-2008-06-23_09.00_Mon
-    old: 198bb971e256e4167e45e7df643c13ea66f67e3a
+  - ref: refs/tags/tip-scratch-2008-05-26_08_52_Mon
+    old: 75d3bce2fc0a80f435fe12f2c9ed2632c8ac29e4
     new: 0000000000000000000000000000000000000000
