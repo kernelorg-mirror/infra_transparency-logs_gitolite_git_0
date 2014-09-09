@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 09 Sep 2014 13:49:14 -0000
-Message-Id: <160432885196.22617.8814499309962653941@gitolite.kernel.org>
+Date: Tue, 09 Sep 2014 13:49:16 -0000
+Message-Id: <160432885206.22617.4568783521110133622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jwboyer
 repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/tip-core-softlockup-2008-05-26_08_52_Mon
-    old: 75d3bce2fc0a80f435fe12f2c9ed2632c8ac29e4
+  - ref: refs/tags/tip-core-softlockup-2008-06-16_09.24_Mon
+    old: 8bbd54d69e9c66adbf544e21d8dcfb15fb9198f7
     new: 0000000000000000000000000000000000000000
