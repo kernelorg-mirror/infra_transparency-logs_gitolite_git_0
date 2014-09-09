@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 09 Sep 2014 11:05:47 -0000
-Message-Id: <160432884540.22617.17791487821710531228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 09 Sep 2014 11:19:01 -0000
+Message-Id: <160432884551.22617.13763896133770315960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: 28559cf267bd178d3f79de66a213042afa86b70b
-    new: fdd99da31ea0e23d340f4bbd040bd63b35bc4c3a
+  - ref: refs/heads/v3.18-next/dts
+    old: d7f9a3887b91df6404bb4aae101efecc4a4909f7
+    new: 60c20784f243199599a425f73b8060da3a0f5ead
