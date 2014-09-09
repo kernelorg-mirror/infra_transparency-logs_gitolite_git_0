@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Tue, 09 Sep 2014 23:06:23 -0000
-Message-Id: <160432887047.22617.3856604984602663872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 09 Sep 2014 23:27:48 -0000
+Message-Id: <160432887058.22617.4861086965094229756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: ea19cd46cc003849af35b128d7c0ae00e2259a35
-    new: d8f25458246c89885781ef049fdc43946c8ee536
+  - ref: refs/heads/ftrace/core
+    old: 63a6a2099fcdf523eab72078dc4d34d266d3a44a
+    new: 2a5bbf2c455e7f16f03b91f17539a42c326a5dd6
