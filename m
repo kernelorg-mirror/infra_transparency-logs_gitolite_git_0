@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 09 Sep 2014 04:08:15 -0000
-Message-Id: <160432884086.22617.14294985450967981949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 09 Sep 2014 04:10:37 -0000
+Message-Id: <160432884098.22617.16050835179999417161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/renesas-r8a7740-multiplatform-for-v3.18
-    old: 0000000000000000000000000000000000000000
-    new: 6733d038db307ed681f6f5b75e8b45a5f989b7f9
+  - ref: refs/heads/master
+    old: 35af25616c6c0c42416545f732d36b2ba7199519
+    new: 8c68face5548cdecb770d75ad44a74aec9352d10
