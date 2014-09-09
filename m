@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 09 Sep 2014 18:27:32 -0000
-Message-Id: <160432886773.22617.13594333687021978411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Tue, 09 Sep 2014 18:44:00 -0000
+Message-Id: <160432886785.22617.2793908666867726108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 081cd1e1995c74104fe2bf7064e10a1a0c77d07b
-    new: 63a6a2099fcdf523eab72078dc4d34d266d3a44a
+  - ref: refs/heads/manifest
+    old: 0df3269c68f656c280b9e0271098bf48c5bbba2e
+    new: a783f630278e51daed475acb583c25c1d5a5d9f0
