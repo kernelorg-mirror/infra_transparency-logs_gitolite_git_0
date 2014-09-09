@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Tue, 09 Sep 2014 12:19:45 -0000
-Message-Id: <160432884694.22617.5779263991199731554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Tue, 09 Sep 2014 12:37:55 -0000
+Message-Id: <160432884702.22617.3613517146313200829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 406eb8e630446eff74211cba53a536f232bbefd1
-    new: d8804ba0670cf260cce15f9d98bb2f0b668c0a81
+  - ref: refs/heads/kfree-accept-err-ptr
+    old: 0000000000000000000000000000000000000000
+    new: 9101004f56cb38a64c938bb42263dc20cf06d8d7
