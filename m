@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Wed, 10 Sep 2014 04:35:46 -0000
-Message-Id: <160432887450.22617.6786271402669515023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Wed, 10 Sep 2014 05:11:10 -0000
+Message-Id: <160432887460.22617.4368244747671694421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/v0.0.1
-    old: 0000000000000000000000000000000000000000
-    new: c93058d6c1640911c1393f55adca880d38c33e70
+  - ref: refs/heads/master
+    old: 46a9d4d2c79c1f7fd0238a52b9da3288b6789f09
+    new: 084ec429a31bd0286341179aeb75464d2d53a315
