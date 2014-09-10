@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 10 Sep 2014 11:22:03 -0000
-Message-Id: <160432887755.22617.7711666346437142830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 10 Sep 2014 11:22:25 -0000
+Message-Id: <160432887766.22617.1990900565490336368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/for-linus
-    old: 00fa541e7614bd6076fa5dc433e4487f399f6661
-    new: 5e3905f62b2eb25d4421117e62f9d0434c0b6563
-  - ref: refs/heads/for-next
-    old: 2cc1253d290f41367f604282385190f56d7cecc6
-    new: 1d6bf13fe423d8a3e0de045116cd96440fadc27b
+  - ref: refs/heads/realview-dt
+    old: 6ce1fedf0fa2e34418b0c95986cfc3e48de7c062
+    new: d4bae478e4b45679fb20b4469f98104dd103456d
+  - ref: refs/heads/various
+    old: 0000000000000000000000000000000000000000
+    new: eb49981a14f4a9783d36156f733a3460d4997b4f
