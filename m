@@ -1,34 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 10 Sep 2014 18:34:55 -0000
-Message-Id: <160432888466.22617.7868386501896724987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 10 Sep 2014 19:10:24 -0000
+Message-Id: <160432888482.22617.4789101733394854005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/v3.16
+  - ref: refs/heads/for-next
+    old: 8224b1fb3027805852ea7714c9b818da173d77b6
+    new: c39975e2877438628601b345c7b47b595f0ddc6b
+  - ref: refs/heads/next/defconfig
+    old: 85ff58a3be610ca567a78c5d4e45ddd2e89088db
+    new: e415765f90105a7d2d1b410559520d925444136f
+  - ref: refs/heads/next/fixes-non-critical
+    old: 8013e8c7117d9d54e84d80480b105f80603d9945
+    new: 01100c022df5d9b8ac56d3705e33e69dc012a6e2
+  - ref: refs/heads/lpc32xx/defconfig
     old: 0000000000000000000000000000000000000000
-    new: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
-  - ref: refs/tags/v3.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: dee9ef9e4858ca40b659cbec3204f3dd2ab4acca
-  - ref: refs/tags/v3.16-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5f55a97431e1c38ecfcaf7a7657443b2ae0c1fe5
-  - ref: refs/tags/v3.16-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6fd7a6ce3b2b440f56db45f028feac9142ce5063
-  - ref: refs/tags/v3.16-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 3274219cbad6f00ba16bde698ca6bea1270d044a
-  - ref: refs/tags/v3.16-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 895deb688afba7cec559697f632e97337c152f06
-  - ref: refs/tags/v3.17-rc1
-    old: 0000000000000000000000000000000000000000
-    new: cda2a78ee899e0a509d2a6a71bd229748d754c88
+    new: 4884f769e65b2b02bfdafb9f64217844dfa3d84f
