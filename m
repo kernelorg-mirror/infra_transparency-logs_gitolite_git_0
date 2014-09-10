@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 10 Sep 2014 13:22:19 -0000
-Message-Id: <160432887899.22617.17702838167775394486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 10 Sep 2014 13:34:11 -0000
+Message-Id: <160432887910.22617.8392713740960312099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/kvm-s390-next-20140910
-    old: 0000000000000000000000000000000000000000
-    new: de1f87b13b6cface3612d64603a8c20e31130c10
+  - ref: refs/heads/next
+    old: f7cc38b16e2741186253be3dff61a9d124112126
+    new: c559a353410939c0884e83bdb0e2420a986ac53b
