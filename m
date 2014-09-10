@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 10 Sep 2014 08:38:29 -0000
-Message-Id: <160432887590.22617.12491335064623386830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Wed, 10 Sep 2014 08:50:40 -0000
+Message-Id: <160432887598.22617.14150293350630103016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/intel/adsp-v3.17
-    old: 2371b6f3207e5fc1736df16a09f65cdc7b32033a
-    new: 5ed0115129539fe7df8b5b984a650c8beb9d4d2f
+  - ref: refs/tags/mmotm-2014-09-09-14-42
+    old: 0000000000000000000000000000000000000000
+    new: 9078dbbccaa3f4366a3d57fcb18493dca38a9538
