@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Wed, 10 Sep 2014 14:13:00 -0000
-Message-Id: <160432887968.22617.5071409528828041766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 10 Sep 2014 14:17:52 -0000
+Message-Id: <160432887981.22617.6632271349443897593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/kbuild-test
-    old: 9ba1f726bec090399eb9bb9157eb32dedc8e8c45
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/of
+    old: a0c7b164ad115ec0556dc0904ee2218cbc5cedfa
+    new: 8ec192e5c2d18b7bbdcd5d624abc5b53e29e56a9
