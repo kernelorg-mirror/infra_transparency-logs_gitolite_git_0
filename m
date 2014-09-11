@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pshelar/openvswitch
-Date: Thu, 11 Sep 2014 17:26:38 -0000
-Message-Id: <160432889388.22617.15376478119387306911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 11 Sep 2014 17:42:38 -0000
+Message-Id: <160432889398.22617.9484688508321679571@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pshelar
-repo: pub/scm/linux/kernel/git/pshelar/openvswitch
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/net_next_ovs
-    old: 0000000000000000000000000000000000000000
-    new: b954d83421d51d822c42e5ab7b65069b25ad3005
+  - ref: refs/heads/omap-for-v3.17/fixes-v2
+    old: 24f0cba52e4bc0df5842048d737cbc2da48600b1
+    new: 0000000000000000000000000000000000000000
