@@ -1,34 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 11 Sep 2014 08:22:22 -0000
-Message-Id: <160432889006.22617.11423426002164501829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Thu, 11 Sep 2014 08:25:47 -0000
+Message-Id: <160432889012.22617.15393873706028243672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
+  - ref: refs/heads/for-3.18/wacom
+    old: 89f2ab55ea0292bbdf07e5e0b3266ebf0018a224
+    new: 912ca216b548e0fe399f300b4511b0277fb874e4
   - ref: refs/heads/for-next
-    old: c39975e2877438628601b345c7b47b595f0ddc6b
-    new: 5597c41f3689480c0c9184f0d3e319bbe2cbcd11
-  - ref: refs/heads/next/cleanup
-    old: c40c4028f048a077a8950fd95e5d8901f773a63f
-    new: 9136ce889254ed51a00a41194befee8ecb2eda36
-  - ref: refs/heads/next/dt
-    old: 87e9d8fd26c782623b79f2968431179f29b339f2
-    new: 96bdd9aeb2cbc5eaae586f4d43badd072611fcb1
-  - ref: refs/heads/next/soc
-    old: 138310e18b70caed1b7acf02a2c97170dcb3c55d
-    new: 60f91268ee29bd2303d94e8e86be40edc0ecb92d
-  - ref: refs/heads/renesas/pm-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 834720dbf03819a8b2d0ba5fbe01d008267f9da6
-  - ref: refs/heads/renesas/dt-timers2
-    old: 0000000000000000000000000000000000000000
-    new: 48a0d1e07d99ecfd1e5922dd22986d5813f17207
-  - ref: refs/heads/renesas/dt4
-    old: 0000000000000000000000000000000000000000
-    new: a742795be9ceae2853ca71f216193f29da151da8
+    old: 1446b04c56cfc27fbdf1f4add7086c5189a912fc
+    new: 74eee687b25fc311bd8a13f08efc3fc11c1d2fcb
