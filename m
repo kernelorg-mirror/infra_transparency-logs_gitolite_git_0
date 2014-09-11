@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 11 Sep 2014 21:28:56 -0000
-Message-Id: <160432889940.22617.9934932348560990207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 11 Sep 2014 21:31:39 -0000
+Message-Id: <160432889947.22617.7345821117346028475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/mailbox-for-v3.18
+  - ref: refs/heads/perf/fdarray.v3
     old: 0000000000000000000000000000000000000000
-    new: b6b89f14d7caad90cef18ba1089bbb5d39ae003b
+    new: 4bff67ab9e40f54e8a94d4988165e178bbce3efc
