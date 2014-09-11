@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Thu, 11 Sep 2014 21:45:55 -0000
-Message-Id: <160432890037.22617.11162535368126815821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 11 Sep 2014 21:47:03 -0000
+Message-Id: <160432890044.22617.571238196869110542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/fixes-v3.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 6958a0b2233233af768a9b362b6eb0a1ce1a5cfc
+  - ref: refs/heads/staging-next
+    old: b037976f7a083b2cb80fbff5f6629620f1b53fc0
+    new: 91b3aaf99177d63382e3bc4b9f66632fda2eca82
