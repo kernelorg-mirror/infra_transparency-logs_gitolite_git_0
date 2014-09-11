@@ -1,25 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Thu, 11 Sep 2014 00:49:26 -0000
-Message-Id: <160432888795.22617.3225165242693726466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 11 Sep 2014 00:56:35 -0000
+Message-Id: <160432888807.22617.17376447197502023027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 480cadc2b7e0fa2bbab20141efb547dfe0c3707c
-    new: 7ec62d421bdf29cb31101ae2689f7f3a9906289a
-  - ref: refs/heads/modules-next
-    old: 480cadc2b7e0fa2bbab20141efb547dfe0c3707c
-    new: 184c3fc3f52fb75800deb76deffb70907d1f76ea
-  - ref: refs/heads/pending-rebases
-    old: f2f45d87799ffa79102f603d9583c7e378b27bea
-    new: 1308204e815a297609b990277f719a12d2daa0ee
-  - ref: refs/heads/virtio-next
-    old: 480cadc2b7e0fa2bbab20141efb547dfe0c3707c
-    new: 7ec62d421bdf29cb31101ae2689f7f3a9906289a
+  - ref: refs/heads/defconfig-for-v3.18
+    old: de46e95cdb8671e2b0728923b8113654779c3ba8
+    new: 7d984c95723725d26f3961c1655c20256f0affdf
+  - ref: refs/heads/devel
+    old: cf1c54eac84f8e1e45df3bde8166c80d3225ef34
+    new: 498d362dfe54744dad774a5851adbc110bc65d50
+  - ref: refs/heads/next
+    old: 4f431976c960b76b8955fb5439bb7d54e847ea07
+    new: bdd3f83ac9be5ffed26d1f7ad221b7c1e54ddcce
+  - ref: refs/heads/soc-for-v3.18
+    old: 5923abb205e05773e0bb16c7ca4c0b41dbeec40e
+    new: 1370078db37de2aa5e906ae2b5dbbb6ba289adb4
+  - ref: refs/tags/renesas-devel-20140911-v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 7638b25b429a24850a7a01b8590b8dfa7452c6a4
+  - ref: refs/tags/renesas-next-20140911-v3.17-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 27b1b6779dab617c5c524c659876a734fabf7f90
