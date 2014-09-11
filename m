@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Thu, 11 Sep 2014 14:21:51 -0000
-Message-Id: <160432889245.22617.8915179390919975565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 11 Sep 2014 14:44:48 -0000
+Message-Id: <160432889252.22617.2104498999655857117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/topic/hda-jack-rework
-    old: 0000000000000000000000000000000000000000
-    new: 10a097e92924a4a99ac9580a7129f196922473e4
+  - ref: refs/heads/master
+    old: 7e692cfd43ac7f70dd58a0b083f33d6e80d3908c
+    new: 37383f71235e33520a8fe717573c0666cd8c41fc
