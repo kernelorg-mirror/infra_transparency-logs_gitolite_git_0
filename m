@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 11 Sep 2014 00:42:46 -0000
-Message-Id: <160432888756.22617.6815731696277460025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 11 Sep 2014 00:43:56 -0000
+Message-Id: <160432888769.22617.964906195114073447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/renesas-dt-timers2-for-v3.18
-    old: 0000000000000000000000000000000000000000
-    new: 392e83342b8717fced437f486e149784a5b77a82
+  - ref: refs/heads/usb-linus
+    old: c605f3cdff53a743f6d875b76956b239deca1272
+    new: 233c7daf4eecd1e992dc42591182cd4a892e687c
