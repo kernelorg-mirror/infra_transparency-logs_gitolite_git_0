@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 11 Sep 2014 22:08:43 -0000
-Message-Id: <160432890133.22617.7600639405552507033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 11 Sep 2014 22:15:07 -0000
+Message-Id: <160432890140.22617.3102132716289425662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/usb-linus
-    old: 96044694b8511bc2b04df0776b4ba295cfe005c0
-    new: e2c60989dc7e9c6fd28d234f70501a8c93c726aa
+  - ref: refs/heads/master
+    old: 1792702ac3568379e30e5d97ee4a3742628daffc
+    new: 594106eeae6c2f1087db20305e5f4aa356bd8906
