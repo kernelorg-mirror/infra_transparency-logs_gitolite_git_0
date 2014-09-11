@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 11 Sep 2014 09:21:19 -0000
-Message-Id: <160432889025.22617.7298331913093902491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Thu, 11 Sep 2014 09:24:23 -0000
+Message-Id: <160432889032.22617.14906462971659638639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
-  - ref: refs/heads/v3.18-next/dts
-    old: 60c20784f243199599a425f73b8060da3a0f5ead
-    new: 0f4fc382428f71453d195925a3c63efc48452417
+  - ref: refs/heads/master
+    old: 9ba1f726bec090399eb9bb9157eb32dedc8e8c45
+    new: b954d83421d51d822c42e5ab7b65069b25ad3005
