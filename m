@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Thu, 11 Sep 2014 13:26:37 -0000
-Message-Id: <160432889178.22617.14871964356832079946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 11 Sep 2014 13:27:44 -0000
+Message-Id: <160432889188.22617.5140939893368883305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/realview-dt
-    old: d4bae478e4b45679fb20b4469f98104dd103456d
-    new: b9fed92eb48d18ecb0622e5b881eabe9b6bc4108
+  - ref: refs/heads/master
+    old: 5d4a8b9c4c5145bd509bff20780270e00547c80a
+    new: 1e5ddb1f39753a37fd60a7b49f858e4fee8cd998
