@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 11 Sep 2014 09:41:38 -0000
-Message-Id: <160432889045.22617.3680740878606600385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Thu, 11 Sep 2014 10:08:55 -0000
+Message-Id: <160432889052.22617.2314284169331624299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/for-linus
-    old: 29897087d90109a7ed67e68dbbc6fb077301c7d1
-    new: bfe607a528ba411489bed6cd8fb14941d268c483
-  - ref: refs/heads/next
-    old: dab603b91ce527ccc24ff70f4d492b21279a9080
-    new: 87c82fe92c69a98c85fe17266433acee89fcf41e
+  - ref: refs/heads/master
+    old: 2ddfbdd6848d496d8088b28992d257fd02e58c9d
+    new: a937cca270c544c4319572b57b196b2251b07dd2
