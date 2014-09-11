@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 11 Sep 2014 17:42:38 -0000
-Message-Id: <160432889398.22617.9484688508321679571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Thu, 11 Sep 2014 18:20:26 -0000
+Message-Id: <160432889409.22617.11345306784339081701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/omap-for-v3.17/fixes-v2
-    old: 24f0cba52e4bc0df5842048d737cbc2da48600b1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/master-2014-09-11
+    old: 0000000000000000000000000000000000000000
+    new: b4a559c3e28098ab4f2044e63749daa229aa0c09
