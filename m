@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Thu, 11 Sep 2014 13:50:33 -0000
-Message-Id: <160432889218.22617.18404069032265406596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 11 Sep 2014 13:56:26 -0000
+Message-Id: <160432889225.22617.10911857893311686942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/integration
-    old: 6f7f9ec83f7ec85a97cfac124bf6db790a144d6c
-    new: f7da0e742f91816b97b7ad9916486adc1dc1b53a
+  - ref: refs/heads/master
+    old: cb7c2ea70091d9bd34449a6c8555321f5ca76914
+    new: 9cd6730cb94dde0312babccad1c6e8a93d1d17b9
+  - ref: refs/tags/man-pages-3.72
+    old: 0000000000000000000000000000000000000000
+    new: 7d74aaf8e3327e727b9fe93f79103fc048d5412a
