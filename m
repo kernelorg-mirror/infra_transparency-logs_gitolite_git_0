@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 12 Sep 2014 14:40:27 -0000
-Message-Id: <160432890752.22617.17777969816096007560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
+Date: Fri, 12 Sep 2014 15:18:10 -0000
+Message-Id: <160432890763.22617.10569494792957603998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux
 changes:
-  - ref: refs/heads/irq-forward
+  - ref: refs/tags/v3.8.13.28
     old: 0000000000000000000000000000000000000000
-    new: 53029d47f5a7b1b021cb3d242ba538537c30db82
+    new: 9642427498896dca80a696d28e01550af81ba1b1
