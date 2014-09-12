@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Fri, 12 Sep 2014 13:49:11 -0000
-Message-Id: <160432890698.22617.16203035383729120050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 12 Sep 2014 13:49:38 -0000
+Message-Id: <160432890709.22617.9025885662943459734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/v2.6.11-tree
-    old: 5dc01c595e6c6ec9ccda4f6f69c131c0dd945f8c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 02a68d0503fa470abff8852e10b1890df5730a08
+    new: e20e1bde3bb158cd3d08b9d94a90d3cabf1ba7cb
+  - ref: refs/heads/queue
+    old: 209cf19fcd927e6db9f2ef38e3ca6afdcc0d4d5a
+    new: 0f7955e43bacb8a32543a15da53252d8b106da16
