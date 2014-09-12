@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 12 Sep 2014 09:07:29 -0000
-Message-Id: <160432890489.22617.3284138854118639357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 12 Sep 2014 09:30:57 -0000
+Message-Id: <160432890497.22617.17534477907256192963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/tags/fbdev-fixes-3.17
-    old: 9f8fc86e71752eb3f76964cda012afc5c244f05f
-    new: efc6c331877f544e6b1cdd669aba0d21ca7e391e
+  - ref: refs/tags/arm64-fixes
+    old: 1522838e689399041d12a2061bcb51b3aec8087e
+    new: 26f06873ca93e03188d0134e5075deadab68948b
