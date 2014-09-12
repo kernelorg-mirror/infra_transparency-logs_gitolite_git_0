@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Fri, 12 Sep 2014 23:23:49 -0000
-Message-Id: <160432891252.22617.15265936809347386157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 12 Sep 2014 23:27:33 -0000
+Message-Id: <160432891261.22617.1727939534771169370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/ps3-queue
-    old: e6628539c23fffbb5c0817aa2c31ca1bc5dd5ac4
-    new: 35a6ccc1ab10231d90d618296544e1fc6bb64330
+  - ref: refs/heads/master
+    old: fc58cd7119541e46dc897681f606069dba898d8c
+    new: 74963ab28422d9d5be3fd6906b4c55d28b530cf5
