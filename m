@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 12 Sep 2014 18:50:03 -0000
-Message-Id: <160432890979.22617.15247521279295338842@gitolite.kernel.org>
+Date: Fri, 12 Sep 2014 18:50:05 -0000
+Message-Id: <160432890986.22617.5856873954233852013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: axboe
 repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/master
-    old: 44c8268d6e6d3b3f1efb1eb8a1c2d7bba1e8477b
-    new: 8a91fd4b0d42c730d48b5cd672df869609975a0a
+  - ref: refs/tags/fio-2.1.12
+    old: 0000000000000000000000000000000000000000
+    new: 23effb4801432848455bbc94f27a45f811f94ab2
