@@ -1,28 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 12 Sep 2014 10:17:57 -0000
-Message-Id: <160432890539.22617.5298359805159626325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Fri, 12 Sep 2014 10:34:05 -0000
+Message-Id: <160432890550.22617.15701309637359248327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/for-next/core
-    old: e3672649faae400e8a598938766a63f395a27ae6
-    new: c2eb6b6139183af632a5be8f7c33006d7b03702d
-  - ref: refs/heads/master
-    old: 82e13c71bc655b6dc7110da4e164079dadb44892
-    new: d030671f3f261e528dc6e396a13f10859a74ae7c
-  - ref: refs/tags/arm64-fixes
-    old: 26f06873ca93e03188d0134e5075deadab68948b
-    new: b5ddd01f15d304a5b0611622cecc079538d4d2ca
-  - ref: refs/tags/arm64-upstream
-    old: 78ff2f335b6cb9e011ef9a7c248a4e4464395ecb
-    new: d14e3dd63136d2ebf8d471dc2438d90ac8088fd5
-  - ref: refs/heads/for-next/cpuidle
+  - ref: refs/tags/linux-3.10.54
     old: 0000000000000000000000000000000000000000
-    new: 18910ab0d916b1a87016d69efd027714a80521dd
+    new: c580ff4d27ee2427d334d2ff1e81bd208fb16e28
+  - ref: refs/tags/linux-3.12.28
+    old: 0000000000000000000000000000000000000000
+    new: 181c1b21c1639c0301f982e5e295dab555218292
+  - ref: refs/tags/linux-3.14.18
+    old: 0000000000000000000000000000000000000000
+    new: 10fd75a1e3faa3f0ced4612cddc7a1ac780096b7
+  - ref: refs/tags/linux-3.16.2
+    old: 0000000000000000000000000000000000000000
+    new: f74ebd1d1fa54168e171366f8e4a55340605a104
+  - ref: refs/tags/linux-3.17-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 7f0ef80d227cc7f93298d941d8e58dd36788df0a
+  - ref: refs/tags/linux-3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 34ccf90852c18a974fd9489175ac20a34979cf1e
