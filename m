@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Sat, 13 Sep 2014 17:23:29 -0000
-Message-Id: <160432891892.22617.4983810159372263561@gitolite.kernel.org>
+Date: Sat, 13 Sep 2014 17:31:56 -0000
+Message-Id: <160432891902.22617.10277600582330627822@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,11 +12,8 @@ user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
   - ref: refs/heads/for-next
-    old: 1155a9e0dae9ffc6655a12c7ca3e0924e4b25441
-    new: b968a381406af541bf9a585c43c294206a90ed7e
-  - ref: refs/heads/v3.17-samsung-fixes-1
-    old: 4df8269ccedd62a2aa7c71059223df5dcac6bfa7
-    new: e38ca4bd6102cb7d63da028d2228b04ce9a3e87f
-  - ref: refs/heads/v3.18-next/dt-samsung
-    old: 132fd5be706f3d91a3589f493e1ec3ec85adba6c
-    new: 3b8fe9859112dd46c5aff521ec51e9e301278873
+    old: b968a381406af541bf9a585c43c294206a90ed7e
+    new: 61ef0fec38d1a72197e04157a309ba8c130179aa
+  - ref: refs/heads/v3.18-next/cleanup-samsung
+    old: 9740bdd985277a7f71423738c34a2c88cd533f1c
+    new: 68ba947c1208504080397b9fc55a0ae9ba92936d
