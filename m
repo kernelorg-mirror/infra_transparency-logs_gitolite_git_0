@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 13 Sep 2014 02:15:56 -0000
-Message-Id: <160432891498.22617.9821884503851288536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 13 Sep 2014 02:38:48 -0000
+Message-Id: <160432891509.22617.15291083685989561337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 471cff7c42b56dbbd69003c25bbd97cf6776d464
-    new: fc486b03cae382601b366ab460b05e1a01bf69cd
+  - ref: refs/heads/pci/hotplug
+    old: d8befe8af059df731211bee0396187ffbc2b5929
+    new: d537a3abb4b7085ebc3ce35e64acbad8ece1eece
