@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Sun, 14 Sep 2014 04:10:21 -0000
-Message-Id: <160432892191.22617.13318659271986196417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sun, 14 Sep 2014 04:20:49 -0000
+Message-Id: <160432892198.22617.7772527637825332922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/for-upstream
-    old: 39e90c77637b3892a39f2908aea57539e961c50e
-    new: 9a783a139c32a905825ee0aa9597f485ea461f76
+  - ref: refs/heads/master
+    old: 0afa6847b92be6341033d63b6bfab1ddc8f55fe8
+    new: 6d8139fe948cd8bb4bf9d5026401c4d624e8cda0
