@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Sun, 14 Sep 2014 15:57:02 -0000
-Message-Id: <160432892517.22617.9428196951806334464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 14 Sep 2014 16:35:15 -0000
+Message-Id: <160432892527.22617.16558038685247394025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/v3.16.x
-    old: 0000000000000000000000000000000000000000
-    new: 24f5a651d94678746dc8a72f28d49c36e33051e7
+  - ref: refs/heads/master
+    old: 23fec3c599b49ee1d4cceee2bee0b522522d73ff
+    new: 047b2ec8d3778a046d6985d4ad410c85211a86a4
