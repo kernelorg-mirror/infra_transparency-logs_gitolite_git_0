@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 15 Sep 2014 16:13:22 -0000
-Message-Id: <160432893487.22617.15724928975379882795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 15 Sep 2014 16:19:52 -0000
+Message-Id: <160432893495.22617.9541510005518673245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/intel/adsp-v3.17-dma
-    old: b3b47bd05ada0b170147d2e66ed37ca6c4eb23da
-    new: 2e0e3fb874238b81ba8356fe584faf8cee3d29ec
+  - ref: refs/heads/stable-3.12-queue
+    old: 640e969a57a8118f23315a4f9f0a79d71fea8383
+    new: 70279f38568703022d4790d382d1f6462f8b6383
