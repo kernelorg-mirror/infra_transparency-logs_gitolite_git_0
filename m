@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 15 Sep 2014 07:49:44 -0000
-Message-Id: <160432892979.22617.5831580020807862846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 15 Sep 2014 08:39:23 -0000
+Message-Id: <160432892987.22617.5860181347992890524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 05244d166739ae273fdc7a2151bdef61df49ca7d
+    new: 7a9744cb455e6faa287e148394b4b422a6f3c5c4
   - ref: refs/heads/master
-    old: fcc8fd7117b3960d50439f2c4247f80d74974c95
-    new: 3e9937919c40b22b711e0d7c5a95eab79bc3bd4a
-  - ref: refs/tags/next-20140915
-    old: 0000000000000000000000000000000000000000
-    new: 5d8665da64538f2f336d8567bdb890cb9f94f479
+    old: cff1646a8c87f79c4d6b9f72c2065f16807c58ef
+    new: 0663086ad3673702d379f9061b80a18c4529221b
