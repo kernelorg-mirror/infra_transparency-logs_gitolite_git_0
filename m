@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Mon, 15 Sep 2014 16:51:33 -0000
-Message-Id: <160432893563.22617.7157513639633095791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 15 Sep 2014 17:09:49 -0000
+Message-Id: <160432893572.22617.15174016116910475888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 70279f38568703022d4790d382d1f6462f8b6383
-    new: be2378cbffe50ce0161f0fdee914adee98af53dc
+  - ref: refs/heads/crypt-parallelization-devel
+    old: 9ae2b8472b40c120fdd9c1bbe21bb6dec607545a
+    new: 4729e4da4240bce9f7c1c83462d28e7f55917e7d
