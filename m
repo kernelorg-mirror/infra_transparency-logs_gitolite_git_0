@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 15 Sep 2014 19:20:53 -0000
-Message-Id: <160432893697.22617.4600928801953488327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Mon, 15 Sep 2014 19:22:27 -0000
+Message-Id: <160432893704.22617.14159614219362701829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/for-linus
-    old: fd7155fc9fca6464a5aa668965a3741b963f805f
-    new: 6de8eee17a324a4fd8d1a4588a18e976b68f330c
+  - ref: refs/tags/master-2014-09-15
+    old: 0000000000000000000000000000000000000000
+    new: 905b36dd362087ddf201f06e00e1cfd6f77e0ce1
+  - ref: refs/tags/v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+  - ref: refs/tags/v3.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
