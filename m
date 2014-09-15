@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/network/connman/pacrunner
-Date: Mon, 15 Sep 2014 15:59:14 -0000
-Message-Id: <160432893409.22617.14160624554870047162@gitolite.kernel.org>
+Date: Mon, 15 Sep 2014 15:59:17 -0000
+Message-Id: <160432893417.22617.16523333378489123440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: holtmann
 repo: pub/scm/network/connman/pacrunner
 changes:
-  - ref: refs/heads/master
-    old: e43d56291c5b16bb63a10da798033eeb5e7a2c35
-    new: 9b34009de79ed99335c8b6dc5197407e3cf0c2b3
+  - ref: refs/tags/0.9
+    old: 0000000000000000000000000000000000000000
+    new: c3d91f96c79f769009289be5d569327a4fff9bd4
