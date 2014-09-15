@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 15 Sep 2014 21:37:45 -0000
-Message-Id: <160432893908.22617.17131108300306278122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 15 Sep 2014 21:38:41 -0000
+Message-Id: <160432893916.22617.8256163964909914151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/crypt-parallelization-devel
-    old: 14baf8256f29fe8bbaa86c2fb936e689492c94d5
-    new: 4729e4da4240bce9f7c1c83462d28e7f55917e7d
+  - ref: refs/heads/master
+    old: 7ce64c79c4decdeb1afe0bf2f6ef834b382871d1
+    new: c095f248e63ada504dd90c90baae673ae10ee3fe
