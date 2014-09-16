@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 16 Sep 2014 17:44:59 -0000
-Message-Id: <160432894971.22617.17183745498474311641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 16 Sep 2014 17:51:33 -0000
+Message-Id: <160432894983.22617.16837970902106049534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/for-linus
-    old: 03c164d51e5749cd59a4878b4593c8715c6746cb
-    new: a2f6fca53b532e8010b82ec34e3a0320d59b58ee
-  - ref: refs/heads/for-next
-    old: cfcf2b55263d95ac1ccbb44f2fe12f85a18764e7
-    new: 8fb794ce36bcf0f7c9c872bcebffe30cfbad5550
+  - ref: refs/heads/rmobile-genpd
+    old: 0000000000000000000000000000000000000000
+    new: 3d92a51a8997ac3edbe554b6f6868b59e36ba3d2
