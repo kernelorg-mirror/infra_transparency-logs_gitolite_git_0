@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
-Date: Tue, 16 Sep 2014 09:50:18 -0000
-Message-Id: <160432894522.22617.14400842909657698444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 16 Sep 2014 09:53:55 -0000
+Message-Id: <160432894530.22617.6499146996650888215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lizf
-repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 57d9989fb4d8a45c13c94f7482df2c198e00ff80
-    new: 92208a696862ec314eec09c4c072d0fdecd19bed
+    old: 2446ebdf6983993b10b0255e9fa85b2979bb3067
+    new: cb406a47020b6e9b7da47027849462b83ad069d0
