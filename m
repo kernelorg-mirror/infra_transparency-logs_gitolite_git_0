@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Tue, 16 Sep 2014 13:25:29 -0000
-Message-Id: <160432894627.22617.6529500019467947286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 16 Sep 2014 13:35:42 -0000
+Message-Id: <160432894634.22617.5897195393908216640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/ima-next
-    old: 52a8b219c65f6fada6c19b05e85d1953dcbd9d58
-    new: 9f2927f76f34cd2deea0a68a2eec528855467cb5
+  - ref: refs/heads/master
+    old: 73f2bec5f804d772592b5a443dd3e72820389cfc
+    new: a3b92242ad76a7468cf508e1d878d0815c7e031f
