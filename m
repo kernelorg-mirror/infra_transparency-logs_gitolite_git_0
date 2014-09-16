@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 16 Sep 2014 18:17:28 -0000
-Message-Id: <160432895005.22617.9317053774504722618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 16 Sep 2014 18:28:30 -0000
+Message-Id: <160432895015.22617.9155566746518146210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/updates
-    old: 2907320df3189420cb66178a86b2917f4b64018f
-    new: d3aba0460a2e13b49892f7a12237f82658c44257
+  - ref: refs/heads/topic/rk808
+    old: 1ed3f8ce8399255c7cca43dde5d3a19b2b7dc287
+    new: 8af252272a0d634b59c4c7fa88200b06695decde
