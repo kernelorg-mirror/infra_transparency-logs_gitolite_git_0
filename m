@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 16 Sep 2014 17:34:41 -0000
-Message-Id: <160432894921.22617.13932406921635079376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 16 Sep 2014 17:41:21 -0000
+Message-Id: <160432894931.22617.5631763304527052205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/realview-dt-for-arm-soc
-    old: d6d29788f9c020ffd4b9445e462c4e0fef1ed5f8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/imx
+    old: 0000000000000000000000000000000000000000
+    new: f8c82a645948a6cc31ac2503e156b69e9942e00f
