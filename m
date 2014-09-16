@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 16 Sep 2014 22:17:23 -0000
-Message-Id: <160432895462.22617.15180427089606244616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 16 Sep 2014 22:20:48 -0000
+Message-Id: <160432895473.22617.1938030131635632148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/fix-v3.17-io-chain
-    old: 0000000000000000000000000000000000000000
-    new: fc40ecde7ba88af323386573fab89b6509719cda
+  - ref: refs/heads/pci/virtualization
+    old: 11e42532ada3174840196e8f23df29cb91c44b50
+    new: be63497c413e22d5abdf32313f4b469af6aa7f4c
