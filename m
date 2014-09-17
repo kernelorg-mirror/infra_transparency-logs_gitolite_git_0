@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 17 Sep 2014 05:54:12 -0000
-Message-Id: <160432895803.22617.476253404622364152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 17 Sep 2014 07:18:32 -0000
+Message-Id: <160432895810.22617.1455830310328240916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/for-next
-    old: 941a74ca9e666595910751f4187797d5e1424565
-    new: 8bb1ffdf76276c040a065c4df173dfce98b5ffa3
-  - ref: refs/heads/master
-    old: ed31a80437aeb283b33b36ad9bdc4e98d7d04fe5
-    new: d54e5b72cc928bddb3b179698b3324dc952935d4
+  - ref: refs/heads/rmobile-genpd
+    old: 3d92a51a8997ac3edbe554b6f6868b59e36ba3d2
+    new: 7c72eef52c4a51041a05150175ec856155639f43
