@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 17 Sep 2014 16:14:53 -0000
-Message-Id: <160432896193.22617.4935533030990712153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 17 Sep 2014 16:36:03 -0000
+Message-Id: <160432896201.22617.7456005565720649580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/virtio_ring_xen
-    old: 7c8855d4d09135119738d042ef396b4903998292
-    new: cc419ef77387157b05d55ff7efbada0d973ef8b6
+  - ref: refs/heads/dave-drm-next
+    old: fdcaa1dbb7c6ed419b10fb8cdb5001ab0a00538f
+    new: d898ce03675fc061f89a347a22d41271ed75c436
