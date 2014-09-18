@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Thu, 18 Sep 2014 23:05:15 -0000
-Message-Id: <160432897776.22617.17549897507328472138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Thu, 18 Sep 2014 23:21:28 -0000
+Message-Id: <160432897783.22617.9699084680777619862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/pu
-    old: 832277dd61f2862c8b2cbea6e7d2ad628e9deaae
-    new: a9ba5d2d3a28e11d3fa03541609cf8ed56154f30
+  - ref: refs/heads/qcom/soc
+    old: d96a140ca028c8566c0cbcae12ff87f435739243
+    new: 525fbb55947177cdae507b0d292f43c2c9a75a47
