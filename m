@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hzhuang1/linux
-Date: Thu, 18 Sep 2014 18:01:33 -0000
-Message-Id: <160432897457.22617.16641757544946145706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 18 Sep 2014 18:04:04 -0000
+Message-Id: <160432897468.22617.11682537634515795479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hzhuang1
-repo: pub/scm/linux/kernel/git/hzhuang1/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/pxa3xx-ssp-name
-    old: 0000000000000000000000000000000000000000
-    new: 951197e6a68da1306976a840e2bbfb692a7a44d7
+  - ref: refs/heads/remove-gpiochip-remove-retval
+    old: 6106cd0e75bdf89bffac617c890bd46a321cfcc3
+    new: c584504ff0da1d538bad2a4dc6a79086578485f5
