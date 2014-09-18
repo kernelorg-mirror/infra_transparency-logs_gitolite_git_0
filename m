@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 18 Sep 2014 22:38:42 -0000
-Message-Id: <160432897746.22617.13217995156126041625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/grover/linux
+Date: Thu, 18 Sep 2014 22:40:07 -0000
+Message-Id: <160432897757.22617.1889077010246715092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: grover
+repo: pub/scm/linux/kernel/git/grover/linux
 changes:
-  - ref: refs/heads/rcu/next
-    old: 96b4672703ed4538c7fc25de36df4415a0ee237c
-    new: 85b36f1f7ae69d3d4f12fb219f73b0a40ca8124c
-  - ref: refs/heads/next.2014.09.18b
+  - ref: refs/heads/against-linus
     old: 0000000000000000000000000000000000000000
-    new: 85b36f1f7ae69d3d4f12fb219f73b0a40ca8124c
+    new: 5a22de089e8ae8ddfa0b766ec83ed734b2c5015d
