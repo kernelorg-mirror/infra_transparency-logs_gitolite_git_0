@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hzhuang1/linux
-Date: Thu, 18 Sep 2014 17:47:38 -0000
-Message-Id: <160432897408.22617.4709230002827356618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Thu, 18 Sep 2014 17:47:21 -0000
+Message-Id: <160432897420.22617.16798133216023104269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hzhuang1
-repo: pub/scm/linux/kernel/git/hzhuang1/linux
+user: swarren
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/tags/pxa-fix-abi
+  - ref: refs/tags/tegra-for-3.18-soc
     old: 0000000000000000000000000000000000000000
-    new: c257cab617a2ec817703b8f8b77783bde6bca63b
+    new: 3319cf4c23276847270014c145378534910e45c7
