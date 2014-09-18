@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 18 Sep 2014 16:40:51 -0000
-Message-Id: <160432897355.22617.9258610030187587198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Thu, 18 Sep 2014 16:55:08 -0000
+Message-Id: <160432897364.22617.13031155126042417111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/heads/for-next
-    old: 7e064e08d7ff5e777d1ee4ad74b97aa2d55bba8e
-    new: 785a3ff53beff74db84e395991b6278504db2356
+  - ref: refs/heads/master
+    old: cfeb015e887db6edbd13ad41597d82f1e565fc33
+    new: c7ac585c9fc1aad89dbc19fa4eb78c083ef9c290
