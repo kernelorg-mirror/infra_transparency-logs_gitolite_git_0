@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Fri, 19 Sep 2014 03:51:41 -0000
-Message-Id: <160432897897.22617.2060737459289592854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 19 Sep 2014 04:10:12 -0000
+Message-Id: <160432897910.22617.843633511860922181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-3.18-consistent-ops
-    old: 59f6e2073c72d36c814a4417320bfa4874faa228
-    new: 513d1a2884a49654f368b5fa25ef186e976bdada
-  - ref: refs/heads/for-next
-    old: 31ccce691f9fe4affff2d6d25be1570825cfbcce
-    new: caf8f06a04af9aa788c9514e87be9024cb5ac662
+  - ref: refs/tags/renesas-dt5-for-v3.18
+    old: 0000000000000000000000000000000000000000
+    new: 98fd5a0321b2d16940217d7c801ad43996dde6a8
