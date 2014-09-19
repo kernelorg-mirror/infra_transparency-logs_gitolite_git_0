@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
-Date: Fri, 19 Sep 2014 08:58:35 -0000
-Message-Id: <160432898195.22617.6977420166764398814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Fri, 19 Sep 2014 09:39:24 -0000
+Message-Id: <160432898208.22617.861206434084074511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/qemu-kvm
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/uq/master
-    old: 7dbb4c49bfa60b92251a97ddda2c3cdace6b73e4
-    new: a30cf8760f4a59797fc060c3c5a13b7749551d0c
+  - ref: refs/tags/efi-urgent
+    old: 3dc256bdd7726885d41ea7615ccf29ac3a6abf2f
+    new: f0190111347d496b57ba8577cb771de980889966
