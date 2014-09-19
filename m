@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Fri, 19 Sep 2014 17:51:20 -0000
-Message-Id: <160432898603.22617.1009354172473046073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Fri, 19 Sep 2014 18:03:35 -0000
+Message-Id: <160432898615.22617.14094869992427303396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/for-next
-    old: d087f6ad724dfbcdc3df8e0191b80d9d8d839e71
-    new: 80452e4823d71067a3332c40f1f4a46dbd5ccba3
-  - ref: refs/heads/master
-    old: 64aa90f26c06e1cb2aacfb98a7d0eccfbd6c1a91
-    new: 52addcf9d6669fa439387610bc65c92fa0980cef
-  - ref: refs/heads/ummunot
-    old: 8254a6f9b14b59ad8d4a47e68ceef565cdd1eeba
-    new: 72a6825b9042b47ac90a7b47d5661c1861700e03
+  - ref: refs/heads/realview-dt
+    old: b9fed92eb48d18ecb0622e5b881eabe9b6bc4108
+    new: 442b96049af3bb4e0a4bf1c2dbd9344fa884cd16
+  - ref: refs/heads/realview-dt-for-arm-soc
+    old: 0000000000000000000000000000000000000000
+    new: 56660647c5400f6ea2b3497f112f036e744cf75b
