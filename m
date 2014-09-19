@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 18 Sep 2014 23:33:08 -0000
-Message-Id: <160432897791.22617.1769667198361277845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Fri, 19 Sep 2014 00:04:25 -0000
+Message-Id: <160432897799.22617.10827470030061648408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/rcu/dev
-    old: dc4d7f371b1282f60ff655072192b539d927ccbe
-    new: a0fa037aa9e86edda87fa544edccd5fa605797f6
-  - ref: refs/heads/rcu/next
-    old: 85b36f1f7ae69d3d4f12fb219f73b0a40ca8124c
-    new: dd56af42bd829c6e770ed69812bd65a04eaeb1e4
-  - ref: refs/heads/dev.2014.09.18c
+  - ref: refs/tags/linux-3.14.19
     old: 0000000000000000000000000000000000000000
-    new: a0fa037aa9e86edda87fa544edccd5fa605797f6
-  - ref: refs/heads/next.2014.09.18c
+    new: 320aa3bf6f794995cd8b6599d950eea6d9406146
+  - ref: refs/tags/linux-3.16.3
     old: 0000000000000000000000000000000000000000
-    new: dd56af42bd829c6e770ed69812bd65a04eaeb1e4
+    new: f50fa79a47717c7623a6311f4fe99362a69f08d7
+  - ref: refs/tags/linux-3.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: b80dffaee451b704ff4b127cc8b02cd0dfcc3788
