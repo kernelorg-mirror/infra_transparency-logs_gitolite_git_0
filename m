@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Sat, 20 Sep 2014 16:04:26 -0000
-Message-Id: <160432899561.22617.11879932477189898533@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Sat, 20 Sep 2014 17:09:49 -0000
+Message-Id: <160432899572.22617.15041283937182309531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/perf/callchain-config-v1
-    old: bd81f8cc8467d3c420c5497e6961377ecfae55fd
-    new: 33234de0c6eeedabf80a5b76ea5989dc545692ef
+  - ref: refs/heads/for-3.18
+    old: a25eb52e81a40e986179a790fbb5a1f02f482b7a
+    new: 0c7bf3e8cab7900e17ce7f97104c39927d835469
+  - ref: refs/heads/for-next
+    old: c6eadd1785382886e7a0381c94b356c8994904d8
+    new: 4e1024b53102faeb6dfc7ebff2a926e84100d56b
