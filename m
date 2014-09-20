@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Sat, 20 Sep 2014 15:58:14 -0000
-Message-Id: <160432899540.22617.15422204688916175983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Sat, 20 Sep 2014 16:01:18 -0000
+Message-Id: <160432899551.22617.4939747303525893439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/master
-    old: 717f65c50661fa6a23db07581a61cc16b55df8c6
-    new: 8c3309f0da7ab0302b43659b6ca01c5a0d2bcf97
+  - ref: refs/heads/perf/callchain-config-v1
+    old: 0000000000000000000000000000000000000000
+    new: bd81f8cc8467d3c420c5497e6961377ecfae55fd
