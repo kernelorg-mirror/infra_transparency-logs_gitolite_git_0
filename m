@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Sun, 21 Sep 2014 14:44:39 -0000
-Message-Id: <160432900063.22617.13103194707558418697@gitolite.kernel.org>
+Date: Sun, 21 Sep 2014 14:45:28 -0000
+Message-Id: <160432900072.22617.267419259367735630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,66 +11,15 @@ service: git-receive-pack
 user: mchehab
 repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/tags/staging/devel/bkl
-    old: e4e653c45297be21329cf8fac388b00b79cc1580
+  - ref: refs/tags/fix_for_rc4
+    old: 53f517a1f61ce69bf67898891d5b14ffaada0003
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_2.6.38-rc1
-    old: cf720fed25b8078ce0d6a10036dbf7a0baded679
+  - ref: refs/tags/for_v2.6.35_base
+    old: 8310922e9b094c90665df0db6823172fbf053889
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v2.6.37-rc1
-    old: 7655e594945289b418af39f6669fea4666a7b520
+  - ref: refs/tags/latest
+    old: a2b9c1f6208126e6df6c02428c501f8853685812
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v2.6.38
-    old: aeb13b434d0953050306435cd3134d65547dbcf4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v2.6.39
-    old: 28df73703e738d8ae7a958350f74b08b2e9fe9ed
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v2.6.40
-    old: f9b51477fe540fb4c65a05027fdd6f2ecce4db3b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v2.6.40-rc
-    old: 5e094096b93c9c48b4b90457e83cbca6fc2ff5d4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.0
-    old: 215c52702775556f4caf5872cc84fa8810e6fc7d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.1
-    old: 46540f7ac646ada7f22912ea7ea9b761ff5c4718
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.2
-    old: 31cea59efb3a4210c063f31c061ebcaff833f583
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.3
-    old: 9e5e3097a3febbf317abc6d1b07bc6c33b20c279
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.4
-    old: 976a87b9ce3172065e21f0d136353a01df06d0d6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.5
-    old: 5472d3f17845c4398c6a510b46855820920c2181
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.6
-    old: f9cd49033b349b8be3bb1f01b39eed837853d880
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.7
-    old: 1fdead8ad31d3aa833bc37739273fcde89ace93c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.8
-    old: 49cc629df16f2a15917800a8579bd9c25c41b634
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/for_v3.9
-    old: ed72d37a33fdf43dc47787fe220532cdec9da528
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/leadership
-    old: b8373ed23679cdc36d0e07eaf80c44a7b7af07e6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/v2.6.35
-    old: 9fe6206f400646a2322096b56c59891d530e8d51
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/v2.6.36
-    old: d65728875a85ac7c8b7d6eb8d51425bacc188980
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/staging/v2.6.37
-    old: a348e9110ddb5d494e060d989b35dd1f35359d58
+  - ref: refs/tags/next-2010-05-20
+    old: f2b3c6d2943166b25a574cc44ae69e06ead058dc
     new: 0000000000000000000000000000000000000000
