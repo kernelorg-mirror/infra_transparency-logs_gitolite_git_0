@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
-Date: Mon, 22 Sep 2014 21:08:33 -0000
-Message-Id: <160432901668.22617.3990261643342211727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Mon, 22 Sep 2014 21:09:41 -0000
+Message-Id: <160432901676.22617.11869218336343749866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/master
-    old: dda3b191eb6c5a56d443723dcb71ade60d97c04f
-    new: 2ba7d144d39a596cf5d09390ee7de21cfb69cf2b
+  - ref: refs/tags/master-2014-09-22
+    old: 0000000000000000000000000000000000000000
+    new: e485fbbe7599886cd2fb6c714727b7c18d78f5ce
+  - ref: refs/tags/v3.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
