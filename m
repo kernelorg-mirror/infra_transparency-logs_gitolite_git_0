@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 22 Sep 2014 09:44:00 -0000
-Message-Id: <160432900568.22617.10000442456661292542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 22 Sep 2014 09:58:41 -0000
+Message-Id: <160432900578.22617.4743611483360283563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/fscache-fixes
-    old: 1a8ed18fb7db48c916c2ccd484e04bd4dd737834
-    new: e2cf1f1cc7636bd860e47cd0ad6194da8975f8b5
-  - ref: refs/tags/fscache-fixes-20140917
-    old: 0000000000000000000000000000000000000000
-    new: 546d24226295147863726d2787a593b53b2cb7ad
+  - ref: refs/heads/v3.18-next/dma
+    old: ac42f481b75b98076b47fac60796657508f80abe
+    new: a73a62aa4c99e9df1574ac6e54fbddffa88a460f
+  - ref: refs/heads/v3.18-next/dts
+    old: 71557d70b3c1c391ade6622a1369a3f2b695a1d8
+    new: 6051ddd4f94894cce8fde3aa29f90ae6c567fc46
