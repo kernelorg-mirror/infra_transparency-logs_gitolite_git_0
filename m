@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 22 Sep 2014 02:45:04 -0000
-Message-Id: <160432900197.22617.7591573112302705372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 22 Sep 2014 02:46:11 -0000
+Message-Id: <160432900206.22617.3627660055114501566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/watchdog-next
-    old: d9a9e557072d3f2db02d45fddd50379430d6b94d
-    new: 8ee13130d81bebbfab14c6aa48d54a4d633341f3
+  - ref: refs/heads/extcon-fixes-v3.17-rc4
+    old: 36832221b55dc2ae46a746682b8e326dbb93ced6
+    new: 0000000000000000000000000000000000000000
