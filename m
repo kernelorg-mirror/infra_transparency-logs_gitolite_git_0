@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josh/linux
-Date: Mon, 22 Sep 2014 17:37:11 -0000
-Message-Id: <160432901180.22617.17716508665137264847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Mon, 22 Sep 2014 17:38:08 -0000
+Message-Id: <160432901191.22617.8729804296996637636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josh
-repo: pub/scm/linux/kernel/git/josh/linux
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/tiny/next
-    old: 0000000000000000000000000000000000000000
-    new: 598641e5aebb2affb75abafcbd1b729aee8bf5a1
+  - ref: refs/heads/next
+    old: 6b15075c2c3662dbe1ac41404c6a2013b24efa1d
+    new: 5f1c71cd17c8dfdb80d51dafa5d95a26dd07a7c1
