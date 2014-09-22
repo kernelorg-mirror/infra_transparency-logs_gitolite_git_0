@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 22 Sep 2014 18:21:12 -0000
-Message-Id: <160432901267.22617.139051865051247195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 22 Sep 2014 18:23:02 -0000
+Message-Id: <160432901278.22617.564314910834262220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/watchdog-for-wim-3.18
-    old: 0000000000000000000000000000000000000000
-    new: b8eb41de0f7dcc88500e5c5072fdff9cc62fbc37
+  - ref: refs/heads/master
+    old: 07d92d5cc977a7fe1e683e1d4a6f723f7f2778cb
+    new: 257117862634d89de33fec74858b1a0ba5ab444b
