@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
-Date: Mon, 22 Sep 2014 08:33:33 -0000
-Message-Id: <160432900482.22617.1227765528493250158@gitolite.kernel.org>
+Date: Mon, 22 Sep 2014 08:37:25 -0000
+Message-Id: <160432900489.22617.719244181141514797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tfiga
 repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
 changes:
-  - ref: refs/heads/samsung-clk-next
-    old: f65d518942325d4bfa74b5c9d42ea5a89e4f6943
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 954223924b3d258c9d98ef182991f1dc5d1a8011
+    new: 6a5cbf9ac382bafd65a3c2f541cdabbcdd7c7d45
