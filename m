@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 22 Sep 2014 19:20:54 -0000
-Message-Id: <160432901460.22617.7202011802804402228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Mon, 22 Sep 2014 19:30:28 -0000
+Message-Id: <160432901470.22617.5973926183793021256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/master
-    old: d70b1137233836be1d71bd53ae60bec6c9e7203c
-    new: 85911d71109d3dda8bb35515b78bcc1de6837785
+  - ref: refs/tags/qcom-defconfig-for-3.18
+    old: 0000000000000000000000000000000000000000
+    new: 698dcec67468129a8ed3e528b7cde7366ec71640
