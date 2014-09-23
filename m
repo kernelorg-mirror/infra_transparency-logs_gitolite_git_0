@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Tue, 23 Sep 2014 05:58:44 -0000
-Message-Id: <160432902187.22617.3191947068188515808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 23 Sep 2014 06:02:22 -0000
+Message-Id: <160432902195.22617.5702363926110045345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/block/for-3.18/core
-    old: 0000000000000000000000000000000000000000
-    new: fe052529e465daff25225aac769828baa88b7252
-  - ref: refs/heads/review-blk_mq-latency-fix
-    old: 0000000000000000000000000000000000000000
-    new: 83b06f4fc6ca2f7f3d706a168b71c248bdada668
+  - ref: refs/heads/i2c/for-next
+    old: 2ce7598c9a453e0acd0e07be7be3f5eb39608ebd
+    new: 1b1352824e03f3ab61ded52d386a39bf3129cf94
