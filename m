@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 23 Sep 2014 17:06:39 -0000
-Message-Id: <160432902963.22617.471174155480363162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Tue, 23 Sep 2014 17:22:15 -0000
+Message-Id: <160432902973.22617.691529492030887630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/heads/queue
-    old: dea06226c85135348c607a95dc6c5eadf61f415b
-    new: 310935110f09a3817167a7452621a2ddee0221c1
+  - ref: refs/heads/master
+    old: baac4b4e6f41ceb02511da49dd3707674f3fea21
+    new: f3a1ea9c7af493b873641fa4263e1b2101fc277b
