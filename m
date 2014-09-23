@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 23 Sep 2014 07:56:03 -0000
-Message-Id: <160432902335.22617.14259233495672727741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 23 Sep 2014 08:06:43 -0000
+Message-Id: <160432902342.22617.9196686934561074980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/topic/pm_runtime_last_busy_and_autosuspend
-    old: 0000000000000000000000000000000000000000
-    new: e912d48a4172b2248131c9a184f8cff6d6d6b702
+  - ref: refs/heads/queue
+    old: 9f9062803b26f4fd02e0d02630829e710d1d02c1
+    new: e6e7cef87c274d3a163305e1d3c8116f4ae1d8c4
