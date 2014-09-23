@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Tue, 23 Sep 2014 13:17:19 -0000
-Message-Id: <160432902497.22617.2658159419491010083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 23 Sep 2014 13:22:02 -0000
+Message-Id: <160432902505.22617.7202914785799327328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-3.18
-    old: 1bd06867f7f168273c80ba10ce4025a97be98305
-    new: 8494294b66dbb4d7996dd944575eebd4ac2a126b
-  - ref: refs/heads/for-next
-    old: 9b8a2d2b9a97129d7355b262448f040fbd2edc15
-    new: 8059e37d0838de1e0f8f93bbc40f0fb9f19153b1
+  - ref: refs/heads/master
+    old: 27fbe64bfa63cfb9da025975b59d96568caa2d53
+    new: 954263938706bf62d36e81b6b49f313390f2ed35
+  - ref: refs/heads/queue
+    old: e6e7cef87c274d3a163305e1d3c8116f4ae1d8c4
+    new: dea06226c85135348c607a95dc6c5eadf61f415b
+  - ref: refs/tags/for-linus
+    old: 4f71b4f48b1eeed48007cfe8256bb7337d7e0ed3
+    new: 352266418313e778e9537fbab798ce57bbe2afaa
