@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Tue, 23 Sep 2014 00:47:24 -0000
-Message-Id: <160432901938.22617.16247787255186338753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
+Date: Tue, 23 Sep 2014 00:47:42 -0000
+Message-Id: <160432901945.22617.13943681376129292193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: lizf
+repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
 changes:
-  - ref: refs/heads/perf/callchain-config-v2
-    old: 0000000000000000000000000000000000000000
-    new: ae8d1a31b793abf60facebfed61d4abee5d22639
+  - ref: refs/heads/master
+    old: b9c333c73abc33328508480b3f50ad3b55bb9ab6
+    new: ed9d672c36b8c8994b2c3d50661abcdc1f4c711a
