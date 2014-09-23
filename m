@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 23 Sep 2014 16:04:13 -0000
-Message-Id: <160432902853.22617.5001259269041767596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Tue, 23 Sep 2014 16:09:13 -0000
+Message-Id: <160432902864.22617.8192889751356668055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/pci/hotplug
-    old: d1e371454dbe516e2748172fe2bac236d9fe8d8d
-    new: 31ff2a5e42f459f36a88afa82244dd3d3285572e
+  - ref: refs/heads/for-next
+    old: 1b9f565c69d3cfc5da04ddf6728bfa71392d0ea3
+    new: 7e8312325343b1a6f39ab16f84ff80b27287b0ef
