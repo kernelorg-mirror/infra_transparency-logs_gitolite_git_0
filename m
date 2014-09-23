@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 23 Sep 2014 14:02:29 -0000
-Message-Id: <160432902578.22617.1051384908769128544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Tue, 23 Sep 2014 14:03:22 -0000
+Message-Id: <160432902586.22617.18205967193549134174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: f945014aba6f10a95a68424e6007f62d0e9b2a7d
-    new: 8d7efcbacea81020e6cebb851c964b74e2e43671
-  - ref: refs/tags/v3.17-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
-  - ref: refs/tags/v3.17-rc6
-    old: 0000000000000000000000000000000000000000
-    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
+  - ref: refs/heads/for-3.18
+    old: 8494294b66dbb4d7996dd944575eebd4ac2a126b
+    new: d7bead1b8890c3e47a24db270fdb840ea728d8f0
+  - ref: refs/heads/for-next
+    old: 8059e37d0838de1e0f8f93bbc40f0fb9f19153b1
+    new: 676bd1983d6e308c6e95e3b0671011f3399a7407
