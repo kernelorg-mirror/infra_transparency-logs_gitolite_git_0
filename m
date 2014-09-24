@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Wed, 24 Sep 2014 18:04:06 -0000
-Message-Id: <160432904739.22617.3600315714899454759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 24 Sep 2014 18:14:06 -0000
+Message-Id: <160432904747.22617.9954587338744056856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/devel
-    old: 3ef7de5304edf60d0b8674dd7cdacc104e15a93c
-    new: 0a2b4a843d327c2ed4d26a3e88bece9d3e77081b
-  - ref: refs/heads/for-next
-    old: 3ef7de5304edf60d0b8674dd7cdacc104e15a93c
-    new: 0a2b4a843d327c2ed4d26a3e88bece9d3e77081b
+  - ref: refs/heads/master
+    old: 6cd2f85413eef8fe7bcd7c25bf55e7b055fa257c
+    new: 02f130a7872d26bd6ceb4e86b531761d79ac76b7
