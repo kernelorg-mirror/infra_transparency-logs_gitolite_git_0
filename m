@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 24 Sep 2014 09:29:51 -0000
-Message-Id: <160432903819.22617.2293151158577653317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 24 Sep 2014 09:49:34 -0000
+Message-Id: <160432903826.22617.3824443669095924654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next
-    old: c37abf9502b7f2f0cc5a649a362e1910e947ad4d
-    new: 3447e7e5b21d2d703d67843d29c1babc53c152eb
+  - ref: refs/heads/queue
+    old: 310935110f09a3817167a7452621a2ddee0221c1
+    new: 2b136d02ef90d0e4c1462fbfed8a674c72df84b5
