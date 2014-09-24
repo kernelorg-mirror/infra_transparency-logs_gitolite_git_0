@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
-Date: Wed, 24 Sep 2014 13:44:47 -0000
-Message-Id: <160432904343.22617.4484610824473365822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Wed, 24 Sep 2014 13:51:30 -0000
+Message-Id: <160432904349.22617.10979725004136138266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/linux
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/perf/intel-cqm
-    old: d1f6e45941f7cedb69c5f2f78da141db9a81dfa5
-    new: 33f59bc08f165b3a9e24ae25bec53075df0d030a
+  - ref: refs/tags/drivers-soc-ti-v2
+    old: 0000000000000000000000000000000000000000
+    new: 682fe482e8e89fcc80c55eedb5dcdfbec1a56103
