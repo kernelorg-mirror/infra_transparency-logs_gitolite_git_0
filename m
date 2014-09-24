@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 24 Sep 2014 12:45:08 -0000
-Message-Id: <160432904148.22617.11971304458523789514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Wed, 24 Sep 2014 12:46:37 -0000
+Message-Id: <160432904156.22617.274847350441913752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/ib-mfd-power-charger-regulator
-    old: 0000000000000000000000000000000000000000
-    new: 063ec90e731abf2575cd0636514acaf735b054f6
+  - ref: refs/heads/master
+    old: a4deb71ddc05e951c8be8d46615beed9d408a5c8
+    new: 8823736faf5055aa471956c0d97c0f06968a2137
