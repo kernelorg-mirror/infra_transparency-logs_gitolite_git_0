@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y
-Date: Thu, 25 Sep 2014 03:50:06 -0000
-Message-Id: <160432905246.22617.3196297269440685900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 25 Sep 2014 04:52:52 -0000
+Message-Id: <160432905256.22617.14088539780610093557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lizf
-repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-3.4.y
-    old: 9f089cfb4be27efe7c1cd1d6261da02496820441
-    new: bb4a05a0400ed6d2f1e13d1f82f289ff74300a70
-  - ref: refs/tags/v3.4.104
-    old: 0000000000000000000000000000000000000000
-    new: 0e881633580436943c751581dbcf700f5efe7aa2
+  - ref: refs/heads/x86/platform
+    old: ee1b5b165c0a2f04d2107e634e51f05d0eb107de
+    new: 02276a3a677d681f0cd227d7111c71fdbce23832
