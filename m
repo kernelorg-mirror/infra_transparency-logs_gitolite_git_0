@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mpe/linux
-Date: Thu, 25 Sep 2014 13:54:29 -0000
-Message-Id: <160432905683.22617.6713582842605105423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 25 Sep 2014 14:09:36 -0000
+Message-Id: <160432905694.22617.9240727932090061381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/mpe/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/next
-    old: fd0af3889b2638f5a9c3ee890917702f3453ea19
-    new: be70ac29dadc3d4ac622e13348c9e955d5fe10b5
+  - ref: refs/heads/i2c/for-current
+    old: a928f97152ea39c31f8ea89b60dd30a169d4ed6e
+    new: 0aef44e84ad16cd87a88df78773fd81ecca34f11
