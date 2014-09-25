@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 25 Sep 2014 15:47:02 -0000
-Message-Id: <160432905779.22617.5672128239243372948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Thu, 25 Sep 2014 15:47:27 -0000
+Message-Id: <160432905786.22617.2920260514134331345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/zynq/cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 8097171e19bb69f3e2226827440b71ececa5d74f
+  - ref: refs/tags/avs-for-3.18
+    old: e9bdfff3aef3834d24c1fbac4fd9f717fe6879ee
+    new: 0000000000000000000000000000000000000000
