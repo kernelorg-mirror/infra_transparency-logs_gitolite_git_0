@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Thu, 25 Sep 2014 16:02:07 -0000
-Message-Id: <160432905857.22617.5813980612891040101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 25 Sep 2014 16:04:02 -0000
+Message-Id: <160432905867.22617.10412197117367664456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/avs-for-3.18
-    old: 3f5c93c2f3e5feb2a0efe6074e2a91fcfd3352a9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pxa/fix-abi
+    old: 0000000000000000000000000000000000000000
+    new: 7a08cf77dbb976cec39c300201cebfee94552f54
