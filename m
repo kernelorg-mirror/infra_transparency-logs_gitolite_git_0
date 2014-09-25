@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Thu, 25 Sep 2014 16:24:51 -0000
-Message-Id: <160432905969.22617.6696663367589079635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 25 Sep 2014 16:26:46 -0000
+Message-Id: <160432905980.22617.14152153122516027879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: 4f13a07737bc8678d5a839a19257728f461edbf3
-    new: 99ec9c837f356bf39b8a0aafac7ced44784ab03e
-  - ref: refs/heads/for-test
-    old: 9c14c2801fa7cb7e74d89e5d3bda0e0826a6c4cb
-    new: eea34b27e095f801c1f6052a8a14c1a41cb10aa1
+  - ref: refs/heads/next/defconfig
+    old: ecc5d5d286188c71b12091a656b842e6bea3564c
+    new: cb88e7cdd1547d280e1fe94502133daca2bfccc7
+  - ref: refs/heads/next/drivers
+    old: b2fc3f3c6d397d434174147eca3db1ec778195ce
+    new: 8a87f1a6c8f6b78758f4e5e8e616b0df821ba2b2
+  - ref: refs/heads/next/dt
+    old: 9cd701648d1ec6b2ad4d0a8cbbd7241b5ad9e830
+    new: cd7555aeae372c6faf09cbbc1dfbdd0c91fe76f7
+  - ref: refs/heads/next/fixes-non-critical
+    old: 422d9abf99f12de5eb5fbc0f5bce87ff1066f941
+    new: 7c1e38769fa448de02ad6b6aa4b499fff4d89842
+  - ref: refs/heads/next/soc
+    old: 14bbd322f4264afc26c93907add4870f686d28b9
+    new: 57e33ff1dba139a70723e922c5838499610b60c1
