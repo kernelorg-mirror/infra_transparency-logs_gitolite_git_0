@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 25 Sep 2014 15:08:46 -0000
-Message-Id: <160432905750.22617.2192358294867340039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 25 Sep 2014 15:17:58 -0000
+Message-Id: <160432905757.22617.7839382110157957481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/usb-next
-    old: 1b59fc7e3cda3f626204cadda8bb9b7d15f4f55b
-    new: 0cfbd328d60f85b0dcf66df61a3615e9a8e5d4e4
+  - ref: refs/heads/topic/intel
+    old: 6df5d768050f31d810dd3ba0ad8210922c3e9b6d
+    new: 0121327c1a68bc8c80f240c2794e682722b69051
+  - ref: refs/heads/topic/suspend
+    old: f0b99ca041258ed0eb27dc724de22d84dab78a7c
+    new: 83a7fc98dc9c29c5d2d66c80fb50725303a78192
