@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 25 Sep 2014 13:00:58 -0000
-Message-Id: <160432905568.22617.11944519674759487984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 25 Sep 2014 13:06:15 -0000
+Message-Id: <160432905575.22617.13165343971646982195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/topic/fsl-dspi
-    old: 6ba42ba608df1e243d594a682073e783a57c95f5
-    new: 90f90bbb6049db243289f31800e750b2ce160322
+  - ref: refs/heads/master
+    old: 508e129d75782f2dfe0edf05973c24af6b91f633
+    new: 43e4419a743263b89416c4448b8d22e72b91c6ac
