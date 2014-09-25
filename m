@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Thu, 25 Sep 2014 02:16:51 -0000
-Message-Id: <160432905235.22617.631619881705212655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y
+Date: Thu, 25 Sep 2014 03:50:06 -0000
+Message-Id: <160432905246.22617.3196297269440685900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: lizf
+repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y
 changes:
-  - ref: refs/heads/for-3.17-fixes
-    old: eb4aec84d6bdf98d00cedb41c18000f7a31e648a
-    new: 2ad654bc5e2b211e92f66da1d819e47d79a866f0
-  - ref: refs/heads/for-next
-    old: 4e1024b53102faeb6dfc7ebff2a926e84100d56b
-    new: 8898e152c02a81d010a551a944a8a0d9f6ffc8ec
+  - ref: refs/heads/linux-3.4.y
+    old: 9f089cfb4be27efe7c1cd1d6261da02496820441
+    new: bb4a05a0400ed6d2f1e13d1f82f289ff74300a70
+  - ref: refs/tags/v3.4.104
+    old: 0000000000000000000000000000000000000000
+    new: 0e881633580436943c751581dbcf700f5efe7aa2
