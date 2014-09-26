@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 25 Sep 2014 23:57:20 -0000
-Message-Id: <160432906491.22617.12112893896877505593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Fri, 26 Sep 2014 00:24:55 -0000
+Message-Id: <160432906500.22617.9904088062627731209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: sfr
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
-  - ref: refs/heads/for-next
-    old: a7e572883adb99ebce3e0739f858c6fdd02c7d2d
-    new: dae70fdf798a1554d5d61ba5efec229a78246672
+  - ref: refs/heads/master
+    old: 33cdadc24f8a5514d9598e842429d51210885e0f
+    new: b94d525e58dc9638dd3f98094cb468bcfb262039
+  - ref: refs/remotes/origin/master
+    old: 452b6361c4d9baf6940adb7b1316e0f386c39799
+    new: b94d525e58dc9638dd3f98094cb468bcfb262039
