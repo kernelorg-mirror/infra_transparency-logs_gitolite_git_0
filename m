@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
-Date: Fri, 26 Sep 2014 14:09:34 -0000
-Message-Id: <160432907118.22617.4883834257281223610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dash/dash
+Date: Fri, 26 Sep 2014 14:28:20 -0000
+Message-Id: <160432907127.22617.404454764930746018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/greybus
+user: herbert
+repo: pub/scm/utils/dash/dash
 changes:
-  - ref: refs/heads/wip-alex
-    old: 0000000000000000000000000000000000000000
-    new: 5242bdb6a522a087820c6d45503b6b5fd9a7129f
+  - ref: refs/heads/master
+    old: b34499f5c851d1a70db95b56bd02eff0329d4a1a
+    new: f21016a1262450edb489cc533467e4575e0a6851
