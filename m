@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 26 Sep 2014 14:31:06 -0000
-Message-Id: <160432907136.22617.8132526622232319965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 26 Sep 2014 15:19:18 -0000
+Message-Id: <160432907144.22617.10202322781794787407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/testing/next
-    old: f8d940371fa36756774828d77ae7cd9b3df6680c
-    new: 2a254dcca040988b0a177d7a543a01582a5c96a1
+  - ref: refs/heads/watchdog-next
+    old: 50861760efa296cc652725313a65e3c9b03156f1
+    new: c883b8c296ced1492802dd197a31b90a7beee3b8
+  - ref: refs/tags/watchdog-for-wim-3.18-v2
+    old: 0000000000000000000000000000000000000000
+    new: 6c88d0136e0388bcdbab8138f9efa9b016d26cb4
