@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sun, 28 Sep 2014 13:04:35 -0000
-Message-Id: <160432908410.22617.6095617958999128084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egrumbach/linux-firmware
+Date: Sun, 28 Sep 2014 13:28:36 -0000
+Message-Id: <160432908418.22617.10247945681426620329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: egrumbach
+repo: pub/scm/linux/kernel/git/egrumbach/linux-firmware
 changes:
-  - ref: refs/heads/master
-    old: d2da874aac78709168a1262e9e347a30020061bc
-    new: eb895ac39602086ba5748b77cb375952ff59c8e5
+  - ref: refs/heads/Core7
+    old: 71ef09bf5c48889c7fd1dc45827c2bc2b58f6e30
+    new: f04dfd20ad6d9bad1f6533086aaaa83d177b82c7
