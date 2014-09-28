@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sun, 28 Sep 2014 11:34:03 -0000
-Message-Id: <160432908378.22617.1522112236971135174@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sun, 28 Sep 2014 11:57:48 -0000
+Message-Id: <160432908386.22617.8226437035765803906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 9c8a16478d97cc5fd03c2912f533d269d7d75bee
-    new: ba4454da303bb704872c23f0afb2883ff2381ada
-  - ref: refs/heads/for-next
-    old: ddcd683dbd3502762b5184f71d144c820df44164
-    new: 7c49fd9db59ce8fd73c9b6424b0d955e6163c93a
+  - ref: refs/heads/imx/dt
+    old: 2b2244a3e7c3d537f436a3580999b3032628d17d
+    new: d84539a931dd03411079a047d2ad8855458af8ee
+  - ref: refs/heads/imx/soc
+    old: 4c352ab140c5b6006e5087c3ab7012710d5cc906
+    new: 196733102a6f5791d1fbd81ca4c4d125c8a159bb
+  - ref: refs/heads/imx/fixes
+    old: 0000000000000000000000000000000000000000
+    new: c718b5db2fe9531b4cf42482170e9b1fa587b759
