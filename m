@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Sun, 28 Sep 2014 16:19:34 -0000
-Message-Id: <160432908494.22617.2283670050313757474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sun, 28 Sep 2014 16:31:13 -0000
+Message-Id: <160432908501.22617.8969051357044697758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/dave-drm-fixes
-    old: 68c78bd67bd6f868474ac75d98ea7d6ebf28d2e7
-    new: 67f33f30fc3cb7896cbdbd25c70395d38bfa9520
+  - ref: refs/heads/for-linus
+    old: 14e0e2833d44f61cb8168d04e979a2bfbc0f4bfb
+    new: fe6cf28936cc948cd1045568975c5b0d196e76d4
+  - ref: refs/heads/next
+    old: 21fc087343b0e9da6f00a667d4be3c9afb6c1004
+    new: 32edf84ec94ad8b419969c0a57232644853ff58c
