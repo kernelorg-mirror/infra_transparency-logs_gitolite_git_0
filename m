@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 29 Sep 2014 20:11:03 -0000
-Message-Id: <160432909397.22617.15880783291766900988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Mon, 29 Sep 2014 20:21:12 -0000
+Message-Id: <160432909405.22617.11419934599504955169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/attributes_reformat_2
-    old: 2fd24a56c1b34a069ba46871d77ea31291bbbb25
-    new: 5d3c479876eb49f8c5a6c33af5ad35578d4206eb
+  - ref: refs/heads/master
+    old: 419b7003af06329cf7336b298fba08f962631184
+    new: 9b34db1ae63427269f918b2868b4cfcb50e6259b
