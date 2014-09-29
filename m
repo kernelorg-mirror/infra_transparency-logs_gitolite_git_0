@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 29 Sep 2014 12:47:43 -0000
-Message-Id: <160432908970.22617.8067335994555432815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 29 Sep 2014 13:41:13 -0000
+Message-Id: <160432908977.22617.180658786395488985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/imx/soc
-    old: 196733102a6f5791d1fbd81ca4c4d125c8a159bb
-    new: f8b3f755684c7285cdf0a5cef76e043a02da3ba2
+  - ref: refs/heads/next
+    old: bb0ca6acd466af55c95b7ce508f29e23a24cabd9
+    new: cec26bc3c125b5dd12a02f04133cd91eae3f1622
+  - ref: refs/heads/queue
+    old: e77d99d4a4ec761ad061f1ec890c71040a92efe3
+    new: cec26bc3c125b5dd12a02f04133cd91eae3f1622
