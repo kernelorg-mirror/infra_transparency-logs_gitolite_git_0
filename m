@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Mon, 29 Sep 2014 13:57:20 -0000
-Message-Id: <160432909009.22617.5335960387613501371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 29 Sep 2014 14:02:14 -0000
+Message-Id: <160432909020.22617.8919956787675649478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/overlayfs.current
-    old: 3e24c881d004f46a1fac2b255f8abe846c42ddcc
-    new: b5b4a660e7a6d0295bc85bd46dc0f86298c6c8e9
+  - ref: refs/heads/queue
+    old: 0496daa5cf99741ce8db82686b4c7446a37feabb
+    new: 37a34ac1d4775aafbc73b9db53c7daebbbc67e6a
