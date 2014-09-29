@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 29 Sep 2014 20:22:11 -0000
-Message-Id: <160432909413.22617.6901450540129445682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-clk
+Date: Mon, 29 Sep 2014 20:29:26 -0000
+Message-Id: <160432909421.22617.6579928992996062911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tfiga
+repo: pub/scm/linux/kernel/git/tfiga/samsung-clk
 changes:
-  - ref: refs/heads/testing/next
-    old: 4180ce5e4021a1f8a1cb91316eb0daabd3b5caeb
-    new: e8be4962bb077c0749badc9139552f36b83d02b3
+  - ref: refs/tags/for_3.18/samsung-clk
+    old: 0000000000000000000000000000000000000000
+    new: 62e84da3ce397cc90f8991a33aa7b3fe9efb0f76
