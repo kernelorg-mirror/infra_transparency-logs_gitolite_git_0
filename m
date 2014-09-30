@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 30 Sep 2014 11:37:26 -0000
-Message-Id: <160432910060.22617.17727846211893482162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Tue, 30 Sep 2014 11:38:58 -0000
+Message-Id: <160432910070.22617.1610734843259120410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
   - ref: refs/heads/master
-    old: 4b3c38ec737f3fc0642cd825471763be570fe02e
-    new: 69530828895c532c992e867255605d72c22e9522
+    old: 57dd9d893a209ef23184a70198d2cf0871db707f
+    new: 7b6c6b8f8170f2606fc1d8b9df9abea5ee43ce94
