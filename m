@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 30 Sep 2014 13:17:35 -0000
-Message-Id: <160432910165.22617.906034958056715358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Tue, 30 Sep 2014 13:17:42 -0000
+Message-Id: <160432910173.22617.10975379858327619714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: 89a61afd0bcff209e3928d0b5e00e9fb5946c4c5
-    new: cd6f5ead3f19fa516bc35a677f2f47add017e284
+  - ref: refs/tags/v3.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
