@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 30 Sep 2014 01:22:05 -0000
-Message-Id: <160432909593.22617.10075529619165619787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Tue, 30 Sep 2014 01:30:52 -0000
+Message-Id: <160432909603.22617.7591010464101489498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/char-misc-next
-    old: ce23139c6c2ee92d5eace20f6f10d716cf295a5b
-    new: 480bd3c4ad30558dd26c16e3f8358e36522d9af0
+  - ref: refs/heads/master
+    old: bc18d37f676f76edbb5e0c37def78c704b5fbed0
+    new: db29a9508a9246e77087c5531e45b2c88ec6988b
