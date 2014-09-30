@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Tue, 30 Sep 2014 16:12:26 -0000
-Message-Id: <160432910294.22617.2185238162745848643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 30 Sep 2014 16:12:30 -0000
+Message-Id: <160432910305.22617.17700024011723626534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for_testing
-    old: 0b93a92be4cb48f22b78c95dea84089a1e72f860
-    new: 7510ac7819a817fbafbaea8eaa94e58456a04fcd
+  - ref: refs/heads/pci/host-generic
+    old: 5303fafc09df5e11a7b8a3d3993e8ec44331cdb1
+    new: a51539373c5aceb819ae852bfab03b41f7d989d4
