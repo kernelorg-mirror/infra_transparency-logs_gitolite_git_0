@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 30 Sep 2014 11:36:31 -0000
-Message-Id: <160432910050.22617.6022292361745972596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Tue, 30 Sep 2014 11:37:26 -0000
+Message-Id: <160432910060.22617.17727846211893482162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/v3.17-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
+  - ref: refs/heads/master
+    old: 4b3c38ec737f3fc0642cd825471763be570fe02e
+    new: 69530828895c532c992e867255605d72c22e9522
