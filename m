@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 30 Sep 2014 03:50:03 -0000
-Message-Id: <160432909649.22617.642463939498144945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Tue, 30 Sep 2014 04:35:42 -0000
+Message-Id: <160432909657.22617.4104292833488051344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/expression-parser
-    old: dc68fd2cde455260f28256ce8a29345c4061308b
-    new: 79816cf7aca1e96b2f1dbb846f1d8aa0c1bbcd9f
-  - ref: refs/heads/master
-    old: df73aab128ff3f1ff5091fb0b5a0e7728f86499f
-    new: 0bc27b0b7019e4c386f83258430fb6b3ac34cc06
+  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot.wip
+    old: 6571e07a79b90022103666f6e17de94ccff1c935
+    new: 271fe76c0bbc3194c411b9eb06f85c431eb0aab1
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot17.wip2
+    old: 0000000000000000000000000000000000000000
+    new: 0a4cad8c7af9c68d0bb6160530d85565dfdcc785
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot17-merge.wip2
+    old: 0000000000000000000000000000000000000000
+    new: 4cdf74d681168694187933a4f0d32766493f0900
