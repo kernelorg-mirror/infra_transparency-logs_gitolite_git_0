@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 30 Sep 2014 16:50:03 -0000
-Message-Id: <160432910397.22617.1504368413396789743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Tue, 30 Sep 2014 17:32:07 -0000
+Message-Id: <160432910408.22617.687793105148722541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/expression-parser
-    old: 79816cf7aca1e96b2f1dbb846f1d8aa0c1bbcd9f
-    new: 3b0d05e8e48d43ee3cf3fe86fcdffb35a8813e63
+  - ref: refs/tags/master-2014-09-30
+    old: 0000000000000000000000000000000000000000
+    new: 574a7930d7c4d0fe4295868e52a5277bd9595b5e
