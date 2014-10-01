@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 01 Oct 2014 16:03:20 -0000
-Message-Id: <160432911873.22617.18277642401413119580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 01 Oct 2014 16:04:10 -0000
+Message-Id: <160432911883.22617.2620249139523281196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/samsung/cleanup2
+  - ref: refs/heads/topic/davinci
+    old: 371e07ec837464375fe4d7ef3bd13e13cdfbb458
+    new: f114ce605daa1fb9d4efa253ea6d5bd4802902af
+  - ref: refs/heads/topic/rt5640
     old: 0000000000000000000000000000000000000000
-    new: 5a1f0c6d3161a37da3a651f80b18febc2e5d7b75
-  - ref: refs/heads/samsung/dt3
-    old: 0000000000000000000000000000000000000000
-    new: 0d2ff37147727b62d99d250076e6f849a38a72ef
+    new: cd69dc8868d64cfa2993944607d9e97927d95987
