@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 01 Oct 2014 18:11:02 -0000
-Message-Id: <160432912039.22617.2368432481541212589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 01 Oct 2014 18:28:54 -0000
+Message-Id: <160432912049.22617.2946439184532391551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: ce30d5f1fdeae6434440a1cdfb6247cf6695d6e4
-    new: 3cffadb5085ba4af3a78b7cf4136eb01b47af4da
+  - ref: refs/heads/pci/msi
+    old: 2e2621b2e6821239df5578576140491833e8789e
+    new: 5ec094057c7df5ff80f5e7fe282f47ad205fb976
