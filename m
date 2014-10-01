@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Wed, 01 Oct 2014 14:00:28 -0000
-Message-Id: <160432911701.22617.16852889640053028225@gitolite.kernel.org>
+Date: Wed, 01 Oct 2014 14:19:07 -0000
+Message-Id: <160432911709.22617.9675622981113721284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ssantosh
 repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for_3.18/dts_part2
+  - ref: refs/tags/keystone-dts-fixes
     old: 0000000000000000000000000000000000000000
-    new: 45aa70d1f77e3b88f776a34cf2b38858d922ca9b
+    new: 953489afe8d2cc98ef05d11edbd6bc39592d6b08
