@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Wed, 01 Oct 2014 15:16:31 -0000
-Message-Id: <160432911830.22617.14508797482607048920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Wed, 01 Oct 2014 15:18:02 -0000
+Message-Id: <160432911841.22617.12699728670836341101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/v3.16.x
-    old: adc76e41642439723b4a3404961feaceb8ecaa1e
-    new: e22ffdf94bea073e2f12cf198dc17116ac4b3a46
+  - ref: refs/heads/ima-next
+    old: a38b0fc12130935b6fe545d1115946e9b064c28c
+    new: dad79773316f9082e6147f89dc61a36e61711f42
