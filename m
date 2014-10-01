@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 01 Oct 2014 07:30:29 -0000
-Message-Id: <160432911376.22617.11696833998421147117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 01 Oct 2014 07:35:07 -0000
+Message-Id: <160432911386.22617.3470733270200215654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/for-linus
-    old: 5498380e4f403c0938801e2cd6683353d0029cac
-    new: b7c2dc8e684a37d8f9544b9e528c050f2bb7ef47
-  - ref: refs/heads/master
-    old: 354ff5ffb5e34571c5fe08d87b0837ba0e02044c
-    new: a440dfcd6f9abee4a144589883dda708f1d3f614
+  - ref: refs/heads/realview-dt
+    old: 442b96049af3bb4e0a4bf1c2dbd9344fa884cd16
+    new: e780bd89cc099387ea4060edfc7e6c85ec90cfa7
+  - ref: refs/heads/realview-dt-only
+    old: 0000000000000000000000000000000000000000
+    new: 63fc5a393cde11dfa3f5c04539f5d0c6a4fc4229
