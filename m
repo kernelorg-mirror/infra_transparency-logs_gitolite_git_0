@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Wed, 01 Oct 2014 05:34:35 -0000
-Message-Id: <160432911349.22617.13619551191678049090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 01 Oct 2014 06:03:43 -0000
+Message-Id: <160432911357.22617.11297666412865190449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 5d7f5592cfc1d1d178e5ff6352433ee363b03a34
-    new: b4733179898e73962c2011674c2f42ff943d4947
+    old: 09bba1ca558f6e3a5cf3ae095d59f29f8c464b34
+    new: f0a0c1cedfe421b32d2aa39971c43f83f8e5fa42
