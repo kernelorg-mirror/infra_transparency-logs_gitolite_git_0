@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Wed, 01 Oct 2014 04:54:03 -0000
-Message-Id: <160432911328.22617.104278141379618670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Wed, 01 Oct 2014 05:29:59 -0000
+Message-Id: <160432911339.22617.17114053926113691261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/v2.0.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 497bf4cb9e3cb544b278125f3ebec38225de9a6e
+  - ref: refs/heads/master
+    old: 56ccc40ae59fa2b8cb67cf95afd52e6caddd224a
+    new: 5d7f5592cfc1d1d178e5ff6352433ee363b03a34
