@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Thu, 02 Oct 2014 07:14:33 -0000
-Message-Id: <160432912581.22617.10420781883054016711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 02 Oct 2014 07:34:26 -0000
+Message-Id: <160432912588.22617.11496106161258823151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 26c3af6c1580a0a6d63cf507ad249953cfaff703
-    new: be34c4ef693ff5c10f55606dbd656ddf0b4a8340
+  - ref: refs/heads/devel
+    old: afdadc06df68861ee7b9ed1699a44516532f545e
+    new: 8ecff91f08c0a7586e1b40523d87d559d74cda90
+  - ref: refs/heads/for-next
+    old: afdadc06df68861ee7b9ed1699a44516532f545e
+    new: 8ecff91f08c0a7586e1b40523d87d559d74cda90
