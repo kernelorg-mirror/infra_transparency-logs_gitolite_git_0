@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Thu, 02 Oct 2014 06:05:44 -0000
-Message-Id: <160432912573.22617.17030506139188601530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 02 Oct 2014 07:14:33 -0000
+Message-Id: <160432912581.22617.10420781883054016711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
   - ref: refs/heads/master
-    old: e500f488c27659bb6f5d313b336621f3daa67701
-    new: d068b02cfdfc27f5962ec82ec5568b706f599edc
+    old: 26c3af6c1580a0a6d63cf507ad249953cfaff703
+    new: be34c4ef693ff5c10f55606dbd656ddf0b4a8340
