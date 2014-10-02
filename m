@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 02 Oct 2014 07:34:26 -0000
-Message-Id: <160432912588.22617.11496106161258823151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 02 Oct 2014 07:40:53 -0000
+Message-Id: <160432912595.22617.16127712328527701151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/devel
-    old: afdadc06df68861ee7b9ed1699a44516532f545e
-    new: 8ecff91f08c0a7586e1b40523d87d559d74cda90
   - ref: refs/heads/for-next
-    old: afdadc06df68861ee7b9ed1699a44516532f545e
-    new: 8ecff91f08c0a7586e1b40523d87d559d74cda90
+    old: 082f58ac4a48d3f5cb4597232cb2ac6823a96f43
+    new: 7f2ea21b2c8d3e7fc192e92c9efce48942701d66
