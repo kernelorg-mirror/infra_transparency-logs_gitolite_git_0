@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 02 Oct 2014 15:34:21 -0000
-Message-Id: <160432913056.22617.10630021421480577870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Thu, 02 Oct 2014 15:37:54 -0000
+Message-Id: <160432913064.22617.18342502253259803635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/mvebu/dt2
-    old: 0000000000000000000000000000000000000000
-    new: 32c741d07f7fdb1974eb07420fc143d479bfe19f
+  - ref: refs/heads/userfault
+    old: b33e6ac0b29e8c83e11ef93ebac7a9eb6b479c41
+    new: 34edb846147124a906df463187c124844c7823db
