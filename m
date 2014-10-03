@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/doc
-Date: Fri, 03 Oct 2014 13:50:04 -0000
-Message-Id: <160432914897.22617.5430624407381528562@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 03 Oct 2014 13:52:38 -0000
+Message-Id: <160432914905.22617.9186425525775880732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/doc
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: 7b345771ba921361b318e95bf21b257c65ac141c
-    new: 0415447aa3b4decc2c05dfc45a0aa34a5eb4fc54
+  - ref: refs/heads/bleeding-edge
+    old: 2009f69c29a60df9933e481499a2499fa768e9b4
+    new: 4eee102b1e620c556eb1fb3a9cb8e60c41f61fe6
+  - ref: refs/heads/linux-next
+    old: 2009f69c29a60df9933e481499a2499fa768e9b4
+    new: 4eee102b1e620c556eb1fb3a9cb8e60c41f61fe6
