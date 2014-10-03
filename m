@@ -1,34 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 03 Oct 2014 14:02:48 -0000
-Message-Id: <160432914916.22617.17599191283247604671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Fri, 03 Oct 2014 14:25:20 -0000
+Message-Id: <160432914924.22617.16722824515844617701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/keys-fixes
-    old: cecf5d2e1208da512a4c951c24acd66c54a4d06c
-    new: 40b50e80c5ca78b3164d79d39b4889c4e58f462e
-  - ref: refs/heads/keys-next
-    old: 35e1efd25a9e7d5cf2884fa23441ab87353849bb
-    new: c867d07e3c861e75509650b8a359351d634db93a
-  - ref: refs/heads/keys-next-fixes
-    old: 15155b9a4530f8da42d6594927928e25b2b29875
-    new: 40b50e80c5ca78b3164d79d39b4889c4e58f462e
-  - ref: refs/heads/modsign-pkcs7
-    old: a3382e6586b0ba049795592feeb6f92732ea32a3
-    new: a7e818ee1b6cf3759b5eaae8264799d87137424f
-  - ref: refs/heads/security-next
-    old: ac60ab4b4968b54fb5af20eac9dd78e36ad910c1
-    new: c867d07e3c861e75509650b8a359351d634db93a
-  - ref: refs/tags/keys-next-fixes-20141003
-    old: 0000000000000000000000000000000000000000
-    new: 34ed86a09b9553754f8d1ffa558a95cbaf67bd28
-  - ref: refs/tags/modsign-pkcs7-20141003
-    old: 0000000000000000000000000000000000000000
-    new: 3ce82f83e153ae89fffab71c40fb58e8151c27f4
+  - ref: refs/heads/aarch64/devel
+    old: 7c7458b664d9eea881e3b0d2e85e982e243d1e29
+    new: 851d8b32092e210e57477cf8d5426618d45e9b32
+  - ref: refs/heads/iommu/dma
+    old: 5151312b21bbbc7869531f9bfac0ad111a2eff36
+    new: e39fa3132badd9d4b3a7e18d5d893ee66370a068
+  - ref: refs/heads/master
+    old: 0f33be009b89d2268e94194dc4fd01a7851b6d51
+    new: fe82dcec644244676d55a1384c958d5f67979adb
+  - ref: refs/heads/perf/fixes
+    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
+    new: b33efa275775fffdbc5ba96b0c06bfc713fe129c
+  - ref: refs/heads/perf/updates
+    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
+    new: fe82dcec644244676d55a1384c958d5f67979adb
