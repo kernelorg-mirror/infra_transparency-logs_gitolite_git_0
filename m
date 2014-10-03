@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 03 Oct 2014 21:08:56 -0000
-Message-Id: <160432915636.22617.15328168298617987925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Fri, 03 Oct 2014 21:10:23 -0000
+Message-Id: <160432915643.22617.17255887279655561106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/for-linus
-    old: 3049683eafdbbbd7350b0e5ca02a2d8c026a3362
-    new: 447a8b858e4bda41c394b1bc7fdbc9dc0bdf44f6
+  - ref: refs/heads/next
+    old: 8974d5332c329ffceb02384e3043cb3cd1346471
+    new: 7efe665903d0d963b0ebf4cab25cc3ae32c62600
