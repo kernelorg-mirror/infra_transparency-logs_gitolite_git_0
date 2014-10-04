@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sat, 04 Oct 2014 13:40:53 -0000
-Message-Id: <160432916018.22617.7974379015389878450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sat, 04 Oct 2014 15:25:09 -0000
+Message-Id: <160432916026.22617.5177040193244408323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 3cffadb5085ba4af3a78b7cf4136eb01b47af4da
-    new: f16f37233f87fb2758c9a2181fde4d97b93a418a
+  - ref: refs/heads/topic/fsl-esai
+    old: 5b87d31309938a49f57493ba86c765afdd4f2ffe
+    new: 968d172fcdf877e147b643ba817812b4c1bb04cd
