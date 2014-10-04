@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 04 Oct 2014 10:50:10 -0000
-Message-Id: <160432915945.22617.13212790196434581072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 04 Oct 2014 11:11:28 -0000
+Message-Id: <160432915956.22617.3380518608574019043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/experimental
-    old: 204ac51c087f9ddc00ec9be6eab8c9a294a0095a
-    new: cb71fbe6d23df5e3743f7126036facc9128fc825
+  - ref: refs/heads/fixes-togreg
+    old: 6822ee34ad57b29a3b44df2c2829910f03c34fa4
+    new: 4250c90b30b8bf2a1a21122ba0484f8f351f152d
