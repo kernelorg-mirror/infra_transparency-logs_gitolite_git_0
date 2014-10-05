@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Sun, 05 Oct 2014 04:05:25 -0000
-Message-Id: <160432916169.22617.8840695124292411972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sun, 05 Oct 2014 04:40:32 -0000
+Message-Id: <160432916176.22617.2545578100555550796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: ca605b7dd740c8909408d67911d8ddd272c2b320
-    new: 473ad7f4fb005d1bb727e4ef27d370d28703a062
+  - ref: refs/tags/scsi-fixes
+    old: 96a84c31eb83532650ddef9320fa7fb7c9875b6f
+    new: 19d66cf4d59110207128d3c9dc6453e4ad148c0f
