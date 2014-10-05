@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Sun, 05 Oct 2014 17:00:02 -0000
-Message-Id: <160432916219.22617.8695989844430716738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 05 Oct 2014 17:43:48 -0000
+Message-Id: <160432916229.22617.17521509400447211744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: f66291398181d24856fd2d19454d246199abd5ea
-    new: 935b5557b1485d839748b40f5721539b54d429e1
+    old: 7b6ea43d3f90ba1db87883126c2c09777f51d3d6
+    new: ef0a59924a795ccb4ced0ae1722a337745a1b045
