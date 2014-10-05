@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Sun, 05 Oct 2014 02:10:38 -0000
-Message-Id: <160432916152.22617.2342723668736153102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 05 Oct 2014 03:16:56 -0000
+Message-Id: <160432916161.22617.5087795650703160893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-3.18
-    old: c3ebd6a9b614ef1fbb5a44a3a33cd639ff4694bf
-    new: 36888e955c7c7ba8c66756fed60ac6e453fcbb5f
-  - ref: refs/heads/for-next
-    old: 3a9262e50dba4d5e4bc299223224e1ef74c05c88
-    new: 0eda840ffff6c2f71a0c8b48c99f3c5c8778f07e
+  - ref: refs/heads/poweroff-handler
+    old: fc25cbd131b62d8eb233f154efdbaabdd36f35ef
+    new: 04a338c5bc53289ef4bf775323380cc34b7de4cb
