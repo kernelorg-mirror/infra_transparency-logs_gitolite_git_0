@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 05 Oct 2014 03:16:56 -0000
-Message-Id: <160432916161.22617.5087795650703160893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Sun, 05 Oct 2014 04:05:25 -0000
+Message-Id: <160432916169.22617.8840695124292411972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/poweroff-handler
-    old: fc25cbd131b62d8eb233f154efdbaabdd36f35ef
-    new: 04a338c5bc53289ef4bf775323380cc34b7de4cb
+  - ref: refs/heads/master
+    old: ca605b7dd740c8909408d67911d8ddd272c2b320
+    new: 473ad7f4fb005d1bb727e4ef27d370d28703a062
