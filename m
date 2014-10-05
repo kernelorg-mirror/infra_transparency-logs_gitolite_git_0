@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Sun, 05 Oct 2014 20:42:40 -0000
-Message-Id: <160432916344.22617.4317029344459138008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 05 Oct 2014 20:44:04 -0000
+Message-Id: <160432916354.22617.8931537384854357152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/v3.16.4
-    old: 0000000000000000000000000000000000000000
-    new: f81d2b1899beda3d44275c9445f99fb4ffd24d17
-  - ref: refs/tags/v3.17
-    old: 0000000000000000000000000000000000000000
-    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/heads/bleeding-edge
+    old: 448af80dfc94d739a9055805b4aa05dcb1fdfe47
+    new: b2683877cef71e64b59c9f604c9f71cbe91f7c40
+  - ref: refs/heads/device-properties
+    old: b57514ca34bd8d6bd9f2bffa51bd822b774c33f3
+    new: 69066368c20b60ebe60166ac3fb0edfd666b0b71
