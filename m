@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 06 Oct 2014 17:34:31 -0000
-Message-Id: <160432917810.22617.3020649437435187863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 06 Oct 2014 18:00:21 -0000
+Message-Id: <160432917822.22617.3526704921591993488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/topic/cs4265
-    old: 98c5d36240e10c2e0e06e2bb10496291626d1d43
-    new: 16786b62724581e38f3c0434195c29e97fcf5961
-  - ref: refs/heads/topic/cs4271
+  - ref: refs/tags/v3.17
     old: 0000000000000000000000000000000000000000
-    new: b3a483674f4e9db7ff4dd254d62b8e2171b745a2
+    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/tags/v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+  - ref: refs/tags/v3.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
+  - ref: refs/tags/v3.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
+  - ref: refs/tags/v3.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
