@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 06 Oct 2014 13:38:12 -0000
-Message-Id: <160432917394.22617.13369053466572071103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 06 Oct 2014 13:44:43 -0000
+Message-Id: <160432917402.22617.8658733605312844664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/defconfig-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 0b2662b6ce27bb9f8eff3e1a0e9761a7bf9ecbf5
+  - ref: refs/heads/master
+    old: 6f4ddca55f298094623c83a7136ce6e17ea321bb
+    new: 3176946ca8757817753a6553711c64e4b4fc78cb
