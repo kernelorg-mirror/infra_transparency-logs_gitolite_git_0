@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 06 Oct 2014 11:05:47 -0000
-Message-Id: <160432916976.22617.15849647818178718579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Mon, 06 Oct 2014 11:06:30 -0000
+Message-Id: <160432916983.22617.2890590357712492977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: f5dd8b1c2902de2566b7307f23a639b2e01a521d
-    new: d07497bfdad462799f11fecdc5a365f0ab9d1fda
+  - ref: refs/tags/regmap-v3.18
+    old: 0000000000000000000000000000000000000000
+    new: 64041f68c8030f162e003e02dee1747c7e492b44
