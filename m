@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/syslinux/syslinux
-Date: Mon, 06 Oct 2014 16:33:07 -0000
-Message-Id: <160432917757.22617.3938144565292349865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Mon, 06 Oct 2014 16:34:13 -0000
+Message-Id: <160432917767.22617.2306739245396052491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/boot/syslinux/syslinux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/tags/syslinux-6.03
-    old: 0000000000000000000000000000000000000000
-    new: c7900e946e20e5711eca0fa0027a09c3399345b9
+  - ref: refs/heads/keys-next-fixes
+    old: a17711f00ee66ab383300165e5ada222b7422185
+    new: 594081ee7145cc30a3977cb4e218f81213b63dc5
