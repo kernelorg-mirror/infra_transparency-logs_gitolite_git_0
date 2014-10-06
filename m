@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 06 Oct 2014 13:53:51 -0000
-Message-Id: <160432917442.22617.14308406324755448805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/ahci
+Date: Mon, 06 Oct 2014 14:10:02 -0000
+Message-Id: <160432917450.22617.15922190086331543356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/ahci
 changes:
-  - ref: refs/tags/arm64-for-linus
+  - ref: refs/heads/multithread
     old: 0000000000000000000000000000000000000000
-    new: 12ae0fdab4a05dbac3184f832a6afe2be89982bc
+    new: 9a3de956852b23e66e6f5212edcf7b19705b5012
