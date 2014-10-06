@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 06 Oct 2014 04:06:37 -0000
-Message-Id: <160432916738.22617.5243021418463394689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 06 Oct 2014 04:19:23 -0000
+Message-Id: <160432916749.22617.13522213956935875327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/linux-3.10
-    old: e4ddd0e9eb335e30d5cd1652d282be6e26d6cf84
-    new: 31b9e321590df8265c2654222a8d84b10dd3b334
+  - ref: refs/heads/master
+    old: f13909cdab3ad0fda7be8c42f0930fbf7200ffa4
+    new: c259c132ad284576ab44308d5d17ea6a16c971b5
