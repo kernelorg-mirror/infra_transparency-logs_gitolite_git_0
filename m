@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
-Date: Mon, 06 Oct 2014 16:19:00 -0000
-Message-Id: <160432917705.22617.2385362006641281088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Mon, 06 Oct 2014 16:26:29 -0000
+Message-Id: <160432917715.22617.13225649260637963173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tyhicks
-repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/tags/ecryptfs-3.18-fixes
-    old: 0000000000000000000000000000000000000000
-    new: d3f88871f434c8fb6fa242c44162fa3acba74bb8
+  - ref: refs/heads/keys-next-fixes
+    old: 873d2cc869420e9ee1c55e1a2647f179b05f713b
+    new: a17711f00ee66ab383300165e5ada222b7422185
