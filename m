@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/ahci
-Date: Mon, 06 Oct 2014 14:10:02 -0000
-Message-Id: <160432917450.22617.15922190086331543356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 06 Oct 2014 14:18:42 -0000
+Message-Id: <160432917457.22617.18385619765951781863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/ahci
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/multithread
-    old: 0000000000000000000000000000000000000000
-    new: 9a3de956852b23e66e6f5212edcf7b19705b5012
+  - ref: refs/heads/master
+    old: 60e419330ab4fbacd5fc6575960fa51bad349dc6
+    new: cd21d88d9a8f79a9ef98c4bc61e5c0d797ae9896
