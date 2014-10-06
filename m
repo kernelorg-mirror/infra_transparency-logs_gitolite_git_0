@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Mon, 06 Oct 2014 20:54:48 -0000
-Message-Id: <160432918052.22617.14952164306323167810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-regdb
+Date: Mon, 06 Oct 2014 21:04:16 -0000
+Message-Id: <160432918060.22617.16442244312374380910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-regdb
 changes:
-  - ref: refs/heads/for-next-3.19
-    old: 801e16d5e13f76d2e52626c2a159c4d0e3829c9a
-    new: dc7ef3339e0c2b879a42dcc73f62a5a51f1e7b92
+  - ref: refs/heads/master
+    old: f923cb39e691077c0378cf292e815731f16680f4
+    new: 546584ec3f908449f159f759dcda9b328422e689
