@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/doc
-Date: Mon, 06 Oct 2014 21:56:36 -0000
-Message-Id: <160432918133.22617.3008496489435059821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 06 Oct 2014 22:02:08 -0000
+Message-Id: <160432918140.22617.11240597460575647844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/doc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 0415447aa3b4decc2c05dfc45a0aa34a5eb4fc54
+  - ref: refs/heads/master
+    old: 4e62ccd901062c532673f4fda16c484de2c3c8fc
+    new: fcbeb976d7ce783fd58e63e61c196d9a8912b3be
