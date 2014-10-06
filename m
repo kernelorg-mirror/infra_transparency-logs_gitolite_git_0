@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Mon, 06 Oct 2014 19:15:37 -0000
-Message-Id: <160432917975.22617.4416815164378955169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 06 Oct 2014 19:15:39 -0000
+Message-Id: <160432917981.22617.6168553274665145999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: 1a6580bd21741143647877b90139cfb40beb28b1
-    new: f1b4498514d21b5f83774a41a2a5ca810a2f0d39
+  - ref: refs/heads/ps3-queue-v3.17
+    old: 0000000000000000000000000000000000000000
+    new: 35a6ccc1ab10231d90d618296544e1fc6bb64330
