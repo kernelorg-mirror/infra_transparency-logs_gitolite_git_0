@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 06 Oct 2014 16:17:01 -0000
-Message-Id: <160432917695.22617.4541782682136040289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Mon, 06 Oct 2014 16:19:00 -0000
+Message-Id: <160432917705.22617.2385362006641281088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/tags/kselftest-3.18-updates-1
+  - ref: refs/tags/ecryptfs-3.18-fixes
     old: 0000000000000000000000000000000000000000
-    new: f011fa00c989c63b5bf3e4b0f037a15a58de45ee
+    new: d3f88871f434c8fb6fa242c44162fa3acba74bb8
