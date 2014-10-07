@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 07 Oct 2014 22:49:31 -0000
-Message-Id: <160432919557.22617.7656987378234387605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 07 Oct 2014 22:52:28 -0000
+Message-Id: <160432919565.22617.8661740155920639296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/v3.17
-    old: 0000000000000000000000000000000000000000
-    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/heads/fix/fsl
+    old: a5448c88b812390a3622e76d774e10c0da1fb970
+    new: 960baba41f3cfb0a97bb1f0e720334156b2eff75
