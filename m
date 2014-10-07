@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Tue, 07 Oct 2014 17:11:01 -0000
-Message-Id: <160432919018.22617.10794206643885574386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 07 Oct 2014 17:11:00 -0000
+Message-Id: <160432919025.22617.7317452673006432244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/arm64-upstream
-    old: 78ff2f335b6cb9e011ef9a7c248a4e4464395ecb
-    new: 4471a6a4ee572b4d70224541dfa221609c30ff82
+  - ref: refs/heads/master
+    old: 4df65531da5ffa7d610a2672ed8e8975fe6120b6
+    new: ac9240e1239d5ea2dbf9dbf63760fe018761b0f3
