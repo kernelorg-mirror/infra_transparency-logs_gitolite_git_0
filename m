@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 08 Oct 2014 14:57:43 -0000
-Message-Id: <160432920697.22617.5108672701853416161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Wed, 08 Oct 2014 15:24:47 -0000
+Message-Id: <160432920707.22617.9938568402227697793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/for-linus
-    old: d9be48143c341a73a96da3d9e1a9a67f4696e4a7
-    new: 6f39b0dbe64660a78aca5890a97f322d1a85de32
-  - ref: refs/heads/for-next
-    old: d9be48143c341a73a96da3d9e1a9a67f4696e4a7
-    new: 6f39b0dbe64660a78aca5890a97f322d1a85de32
+  - ref: refs/heads/master
+    old: c6ff6486e5b306f76bf60b0dbfc63a6ed70d0a78
+    new: ef0625b70dac9405ac9d9928cf767108041a9e51
+  - ref: refs/heads/tmp
+    old: 0c3b80aff16abc70f2f2c23fc171b31a45d716d5
+    new: 62269c1f15edc1c184f729b9fade2e3ad95157ff
