@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 08 Oct 2014 09:51:12 -0000
-Message-Id: <160432920328.22617.6680403495084185498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 08 Oct 2014 09:51:18 -0000
+Message-Id: <160432920337.22617.8977408818651409966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,20 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/fix/atmel
-    old: dfae90ed7fb5f928a219049829a00356632da19b
+  - ref: refs/heads/fix/core
+    old: d6b41cb06044a7d895db82bdd54f6e4219970510
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/compress
-    old: 2e4ec1c0b8791f3556576a19cf56941c3d2a90fc
+  - ref: refs/heads/fix/debugfs
+    old: 18c0301f9898feaac38135b2cea476bb606830e3
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-ssi
-    old: 85151461f114f2fca386bb8ae6de185461d35d87
+  - ref: refs/heads/topic/cache
+    old: f29a43206ae1adfadbb344f5ef9bc200784f9d61
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt286
-    old: 66d627d554a4284dad00b2039efd18e1c129cc2f
+  - ref: refs/heads/topic/core
+    old: 336fb81b319ec4d5c09aa6417de7c042cfcd7461
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/ssm2602
-    old: fe2a08b3bf1a6e35c00e18843bc19aa1778432c3
+  - ref: refs/heads/topic/dt-endian
+    old: 6e64b6ccc1e46932768e3bb8974fc2e5589bca7a
     new: 0000000000000000000000000000000000000000
