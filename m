@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 08 Oct 2014 16:27:00 -0000
-Message-Id: <160432920797.22617.9953522368587768868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 08 Oct 2014 16:30:32 -0000
+Message-Id: <160432920804.22617.200910992944266439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/topic/dma_control_cleanup
-    old: 3996571c21d99bdf89134cbafe863be92a769d5f
-    new: 2a8f5196d877b82ae63891460670e486d688233b
+  - ref: refs/heads/staging-testing
+    old: facf59ea04d5a3f6e9ea3cc6a212bdd91916c43e
+    new: c5f57bb330e3aa0242b9412c711a78eab6d96fad
