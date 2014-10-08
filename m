@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 08 Oct 2014 11:53:55 -0000
-Message-Id: <160432920442.22617.10503278557604439956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 08 Oct 2014 12:19:00 -0000
+Message-Id: <160432920453.22617.2540425886367651411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: dc14e6b3259331d4edd3490c8f00e3d13952c11c
-    new: accd43d05b786c9a9723ec29b6bb5271d10d9328
+  - ref: refs/heads/topic/dma_control_cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 3996571c21d99bdf89134cbafe863be92a769d5f
