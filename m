@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 08 Oct 2014 09:51:24 -0000
-Message-Id: <160432920353.22617.16643830005462586559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 08 Oct 2014 09:51:32 -0000
+Message-Id: <160432920364.22617.500379600430475729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,83 +9,71 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/da9211
-    old: 4e7089f3f7ab3edf177bbdb84107aff3193e855e
+  - ref: refs/heads/fix/rockchip
+    old: a24e70c0ac146f8bcae3cdb7f514950d5b32219e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/ltc3589
-    old: c5bb725ac2d1a13e9e766bf9a16bac986ade17cd
+  - ref: refs/heads/topic/bcm53xx
+    old: 61d38b9a823c96c7a27fca3924959b1feba04b45
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/tps65023
-    old: 3220574143147db7c9f9b00c8dc6efcbacad44cc
+  - ref: refs/heads/topic/cadence
+    old: e67f04c9187b76c9824c31b4aeb7b79dd36cb735
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/as3711
-    old: 192264e0a5473015df28f47241bcdbf6b8c24873
+  - ref: refs/heads/topic/checkpatch
+    old: a2cea9831e7df2bd21ade3c02be4a94146e1645b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/axp20x
-    old: 0d90ecf31e11f8204649943ed3478d7a015c2cb9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm590xx
-    old: e0f6429ecb0cc1d1cb39017135b658960e5b8417
+  - ref: refs/heads/topic/clps711x
+    old: a5b4b234e15b68539dd4677bb8b0aeeef100fbba
     new: 0000000000000000000000000000000000000000
   - ref: refs/heads/topic/core
-    old: 5cdeb2c837ddcf5b67692816952d0f38e29c2d7b
+    old: c7908a37aeee2a038d7b1492eae29750d8738d2e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/da9211
-    old: 6a52f5633944f075bcc403d66164b5b90b42a751
+  - ref: refs/heads/topic/davinci
+    old: 365a7bb32e097a8501a6a70b9225abcb09924f8c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/drivers
-    old: fdaff15ae6cc8745b9b56adab0252729b476ed7e
+  - ref: refs/heads/topic/dma-dep
+    old: f59838a07ae5b26d2e050bc0227599932d22b549
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/enable
-    old: df11e506d330d9a0e5a701cd2c5fcb7d461b6060
+  - ref: refs/heads/topic/doc
+    old: 2be01d29f8555d5afe0c7c4bea6b306b0c31f17f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fan53555
-    old: e13426bf249b4928ad914c9ddf7f8b7e5a93e1c6
+  - ref: refs/heads/topic/dw
+    old: f7477c2be8689ee8355db345f107744c9bd7f112
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/hi6421
-    old: 5c5e417bc06ff8d8b3214675f38f362567f0cd22
+  - ref: refs/heads/topic/fsl
+    old: a31083600476ac11b656bbc70784767f231469ff
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/isl9305
-    old: ba441ec225337a82d06a56a5a874a565564a88e0
+  - ref: refs/heads/topic/fsl-dspi
+    old: 90f90bbb6049db243289f31800e750b2ce160322
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max1586
-    old: 5ccedf03427ec71ab29a8bd77110242a605085a5
+  - ref: refs/heads/topic/imx
+    old: f62caccd12c17e4cb516d43a6e4dd8a3abc1f7e0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max77802
-    old: da0bb557ba0b5985631a98b7450d256251e7fb5d
+  - ref: refs/heads/topic/mxs
+    old: a44619c31c203257fe9704e41c714f35d9990018
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/of
-    old: ef126a4a8112998a9d4dcea166781331f1020f76
+  - ref: refs/heads/topic/omap-100k
+    old: 9f5b8b4f56dd194fd33021810636879036d2acdd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pwm
-    old: fbf7974427910a3f13fcb76a3493f9da0b141120
+  - ref: refs/heads/topic/orion
+    old: df59fa7f4bca9658b75f0f5fee225b3a057475c5
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qcom-rpm
-    old: 6a642509801116037720892efe72f0e84f02f317
+  - ref: refs/heads/topic/pl022
+    old: db4fa45ed3182d8206af241811dfc99369ffa849
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rk808
-    old: 8af252272a0d634b59c4c7fa88200b06695decde
+  - ref: refs/heads/topic/pxa2xx
+    old: 468e0f47ed87350408ddac0e942fbf9a723408f9
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rn5t618
-    old: 811b700630ff328c52ddf17d653ffdcb0ba87d30
+  - ref: refs/heads/topic/rspi
+    old: 6089af775a4b4ea5237648de650dda548cb841c2
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/samsung
-    old: 5a867cf288934c26f3034ace189bda25700c68fa
+  - ref: refs/heads/topic/sh-msiof
+    old: e221cc99bee4494a99aa8d8525cd7776092ced05
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sky81452
-    old: 9839d627c2a2c74facde9a9ee949f2ba0a1363b1
+  - ref: refs/heads/topic/sirf
+    old: 9593e61582248fe30b099d59d15edd5a30f87add
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tps65023
-    old: 3220574143147db7c9f9b00c8dc6efcbacad44cc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tps65217
-    old: 7d42a7f293da03387cd8737a360c89c81640b67d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tps65910
-    old: 23b1134838efdb5872be7b75e86fae41e60ba629
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/voltage-ev
-    old: 7179569aeb52197fd2a9909ba226c4c9cc0e2e2a
+  - ref: refs/heads/topic/xilinx
+    old: 9c0b8fd1a5493d0c5ab2fb147e758ca556e80863
     new: 0000000000000000000000000000000000000000
