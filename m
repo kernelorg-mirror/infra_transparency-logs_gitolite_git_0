@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 08 Oct 2014 17:59:53 -0000
-Message-Id: <160432921077.22617.12320285382136906383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 08 Oct 2014 18:01:51 -0000
+Message-Id: <160432921085.22617.9889200370619054553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/irq-core-for-linus
-    old: c6f1224573c3b609bd8073b39f496637a16cc06f
-    new: 2828c9cdb8bd30f49c48210c014ccdd4cb994931
+  - ref: refs/tags/ftracetest-3.18
+    old: b53c95e1e80d0f8e2ddf88d1998ee687645c88b2
+    new: 0000000000000000000000000000000000000000
