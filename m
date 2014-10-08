@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 08 Oct 2014 19:01:40 -0000
-Message-Id: <160432921238.22617.17679818094199895094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-inet_diag/python-inet_diag
+Date: Wed, 08 Oct 2014 19:20:12 -0000
+Message-Id: <160432921248.22617.6193947394351233017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: mricon
+repo: pub/scm/libs/python/python-inet_diag/python-inet_diag
 changes:
-  - ref: refs/tags/f2fs-for-3.18
-    old: dedb5c3821edb78af064df6a797acbcfd442d188
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: 9c9bad2235ac7994e82a595708eca784276cee94
