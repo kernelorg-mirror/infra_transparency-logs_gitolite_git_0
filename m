@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 09 Oct 2014 11:54:36 -0000
-Message-Id: <160432922025.22617.12450631838876666870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 09 Oct 2014 12:00:08 -0000
+Message-Id: <160432922032.22617.3616302735693503970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 954263938706bf62d36e81b6b49f313390f2ed35
-    new: da01e61428aa2b5c424fddc11178498462d8c77f
-  - ref: refs/heads/next
-    old: f439ed27f8b8b90d243ae15acb193d37f96eebe0
-    new: da01e61428aa2b5c424fddc11178498462d8c77f
-  - ref: refs/heads/queue
-    old: f439ed27f8b8b90d243ae15acb193d37f96eebe0
-    new: da01e61428aa2b5c424fddc11178498462d8c77f
+  - ref: refs/heads/for-next
+    old: bb4623448d402c8707dbec9dc2ac0977ef4193bd
+    new: 24dff96a37a2ca319e75a74d3929b2de22447ca6
