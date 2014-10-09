@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 09 Oct 2014 19:50:03 -0000
-Message-Id: <160432922430.22617.12219480329159611525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 09 Oct 2014 19:51:05 -0000
+Message-Id: <160432922437.22617.5585557628080136166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-3.18/core
-    old: b8839b8c55f3fdd60dc36abcda7e0266aff7985c
-    new: 764f612c6c3c231b9c12cfae7c328ccc9c453258
-  - ref: refs/heads/for-next
-    old: d35b25610b5e0018afcc05d28891cbecef75336a
-    new: 2d5d786aa56062be152379d5068efed41b0ad814
+  - ref: refs/heads/rawhide
+    old: 83619421aae1650fe5e89a1b161e4871e27093e7
+    new: 869b268e20e37b6b2ba4611396e27b8410ea52de
+  - ref: refs/tags/kernel-3.18.0-0.rc0.git2.1.fc22
+    old: 0000000000000000000000000000000000000000
+    new: 0156882e904a87427b9419099f64040bb8da8d98
