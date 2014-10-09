@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-edac
-Date: Thu, 09 Oct 2014 17:29:12 -0000
-Message-Id: <160432922276.22617.7753398520848819400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Thu, 09 Oct 2014 17:34:35 -0000
+Message-Id: <160432922283.22617.5336229188242898637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-edac
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/tags/edac/v3.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: f9b885104abc455b03d725142a4954b859a364c7
+  - ref: refs/heads/move-stuff
+    old: eb6f9112cfb0923d2c0a37517f9507b944626c72
+    new: 4328982058bd6840518ff552a0405bf8f9d73909
