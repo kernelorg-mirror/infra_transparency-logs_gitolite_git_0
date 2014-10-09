@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Thu, 09 Oct 2014 17:34:35 -0000
-Message-Id: <160432922283.22617.5336229188242898637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Thu, 09 Oct 2014 18:01:51 -0000
+Message-Id: <160432922290.22617.17612911423239034071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/move-stuff
-    old: eb6f9112cfb0923d2c0a37517f9507b944626c72
-    new: 4328982058bd6840518ff552a0405bf8f9d73909
+  - ref: refs/heads/master
+    old: b3303011d2de91e862042d3630fa9de152752107
+    new: b24ff78734d4114638c307bab1fd9525ad313357
