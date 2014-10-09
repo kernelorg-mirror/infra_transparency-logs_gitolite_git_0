@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 09 Oct 2014 20:56:18 -0000
-Message-Id: <160432922453.22617.1650131280976376107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 09 Oct 2014 21:04:05 -0000
+Message-Id: <160432922462.22617.8343434304868169689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/drop_platform_driver_owner
-    old: 0000000000000000000000000000000000000000
-    new: f88364dd40b37b9b802c2b03593db05ce5579340
+  - ref: refs/heads/master
+    old: 0f33be009b89d2268e94194dc4fd01a7851b6d51
+    new: 80213c03c4151d900cf293ef0fc51f8d88495e14
