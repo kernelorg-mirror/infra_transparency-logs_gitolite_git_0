@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
-Date: Thu, 09 Oct 2014 17:09:36 -0000
-Message-Id: <160432922268.22617.17556377620322240265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-edac
+Date: Thu, 09 Oct 2014 17:29:12 -0000
+Message-Id: <160432922276.22617.7753398520848819400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tyhicks
-repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-edac
 changes:
-  - ref: refs/tags/ecryptfs-3.18-fixes
-    old: d3f88871f434c8fb6fa242c44162fa3acba74bb8
-    new: 73a1f6a8f8c2c2e54c58ebdda21eaa206725a3cd
+  - ref: refs/tags/edac/v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: f9b885104abc455b03d725142a4954b859a364c7
