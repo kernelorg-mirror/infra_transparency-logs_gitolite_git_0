@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Fri, 10 Oct 2014 15:42:48 -0000
-Message-Id: <160432923025.22617.4315966789894901409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 10 Oct 2014 15:44:13 -0000
+Message-Id: <160432923032.22617.6887929719444368329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: fd1a2a90d08b0052fa52bd36cebd0592c9e537c2
+    new: 3f4032861cfbff0b9134bf94c5c92e2146d1f068
   - ref: refs/heads/master
-    old: 4d8811879a1cc48c1cdd0b0466dc6865c715d149
-    new: 71e642abf7129b553521df8dddf4511383016a78
+    old: c4c053fa329007d3d4c2de3d1f284d1538112dfe
+    new: 201cfab7da209ee1723cb7e2451f171208a17d25
