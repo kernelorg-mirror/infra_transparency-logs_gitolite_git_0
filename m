@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 10 Oct 2014 15:44:48 -0000
-Message-Id: <160432923038.22617.13847771656427699877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josh/linux
+Date: Fri, 10 Oct 2014 15:49:58 -0000
+Message-Id: <160432923045.22617.4751300356443075588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: josh
+repo: pub/scm/linux/kernel/git/josh/linux
 changes:
-  - ref: refs/heads/fscache-fixes
-    old: 3250f751719702098eb573ec96d5a70e2c913f4a
-    new: 2c702aa7747698104e9c8e9a88d43fc1593491cb
+  - ref: refs/heads/tiny/no-tlb-descriptions
+    old: 0000000000000000000000000000000000000000
+    new: eb702c7e1e0506bbd39fbe4aefd580791b2722f1
