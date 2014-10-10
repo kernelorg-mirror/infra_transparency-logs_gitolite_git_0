@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 10 Oct 2014 06:52:30 -0000
-Message-Id: <160432922717.22617.15594412830358849317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 10 Oct 2014 07:24:24 -0000
+Message-Id: <160432922724.22617.597666779624819344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/drop_platform_driver_owner
-    old: f88364dd40b37b9b802c2b03593db05ce5579340
-    new: ff244ec7f865c7cf8515b929abff68f6a7306acf
+  - ref: refs/heads/master
+    old: f2c3147f742b07f526bb2cd798c00e473cc37065
+    new: f468a9f53ac6f8de0a32ae2f8583c208eee0e994
