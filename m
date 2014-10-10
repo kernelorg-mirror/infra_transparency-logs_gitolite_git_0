@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mpe/linux
-Date: Fri, 10 Oct 2014 22:17:10 -0000
-Message-Id: <160432923362.22617.7418326794085592531@gitolite.kernel.org>
+Date: Fri, 10 Oct 2014 22:18:31 -0000
+Message-Id: <160432923372.22617.3996172090733492107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mpe
 repo: pub/scm/linux/kernel/git/mpe/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 7d59deb50aafbdc01b52aed209d202d827261cb0
-    new: d53ba6b3bba33432cc37b7101a86f8f3392c46e7
+  - ref: refs/heads/master
+    old: 7d1311b93e58ed55f3a31cc8f94c4b8fe988a2b9
+    new: 80213c03c4151d900cf293ef0fc51f8d88495e14
