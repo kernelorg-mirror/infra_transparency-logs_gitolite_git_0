@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 11 Oct 2014 01:58:17 -0000
-Message-Id: <160432923434.22617.3064896081909942110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Sat, 11 Oct 2014 02:06:48 -0000
+Message-Id: <160432923444.22617.10638898773857520228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: ddcaf3496aa6a07ae8cdd8c677127d1a74c9e029
-    new: 9cfb3b70075357e2e204730b4f6de60e3000de18
-  - ref: refs/heads/linux-next
-    old: 9f1a053296953c69d7f23511db9441290cb89e2c
-    new: 9cfb3b70075357e2e204730b4f6de60e3000de18
-  - ref: refs/heads/master
-    old: 9f1a053296953c69d7f23511db9441290cb89e2c
-    new: b528392669415dc1e53a047215e5ad6c2de879fc
-  - ref: refs/tags/device-properties-3.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 12bf5aec5c074523d53d145fdf161047ad7eb4b1
+  - ref: refs/heads/for-next
+    old: 010b788c73c90a0effdfb57d1534e84a4e51649e
+    new: e99f3fcff5f1818f1ba44b6e8144d48a4011f941
+  - ref: refs/tags/for-3.18
+    old: 56ec16cb1e1ce46354de8511eef962a417c32c92
+    new: a3f2af2547884e02f7e43f995a6c442a4e54f1ea
