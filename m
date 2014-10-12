@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sun, 12 Oct 2014 13:12:25 -0000
-Message-Id: <160432923933.22617.12003582075188530625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 12 Oct 2014 13:14:07 -0000
+Message-Id: <160432923944.22617.10523550278379715932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 863ccc008eee0dc38e63a90eeac6a5a8fa93656e
-    new: 53440e40c644e74fa88f00cd556684415b28cd93
+    old: ca321885b0511a85e2d1cd40caafedbeb18f4af6
+    new: 90eac7eee2f4257644dcfb9d22348fded7c24afd
