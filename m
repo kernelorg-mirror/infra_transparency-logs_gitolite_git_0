@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Mon, 13 Oct 2014 08:25:22 -0000
-Message-Id: <160432924396.22617.15023656822975933280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 13 Oct 2014 09:17:40 -0000
+Message-Id: <160432924404.22617.3477114898751528419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/zsmalloc/fragment-v1r1
-    old: 0000000000000000000000000000000000000000
-    new: 94294526b2e57aec974272dc8f22a5ae2c4bd991
+  - ref: refs/heads/for-next
+    old: a3556087153d2e0686ae362e5f37d2c2be20dda7
+    new: 56372082533afb859e6d64707859349a2ee171bf
