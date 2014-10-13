@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 13 Oct 2014 16:56:12 -0000
-Message-Id: <160432924784.22617.17071897417297695913@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 13 Oct 2014 17:44:15 -0000
+Message-Id: <160432924791.22617.16179582713472890357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/fscache-fixes
-    old: 2c702aa7747698104e9c8e9a88d43fc1593491cb
-    new: d5d962265d99088ce96480db3e61358d7170e24c
-  - ref: refs/tags/fscache-fixes-20141013
+  - ref: refs/heads/linus
     old: 0000000000000000000000000000000000000000
-    new: e77b193929bb42dad37a6e0a797dcd62b0509e71
+    new: f1d0d14120a8a6224a8aead925cf4310f48947d5
