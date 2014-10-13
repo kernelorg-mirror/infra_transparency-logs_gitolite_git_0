@@ -1,16 +1,121 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Mon, 13 Oct 2014 12:27:23 -0000
-Message-Id: <160432924587.22617.12544871308456895441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 13 Oct 2014 13:20:26 -0000
+Message-Id: <160432924594.22617.13273146608939342145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/inode_time
+  - ref: refs/heads/topic/rt5677
+    old: e494809b0f5fcf9bbfac19b57b4decfbf05dc320
+    new: fbf4215951499faac56ae5a53e019f6c2c3e8af0
+  - ref: refs/heads/fix/atmel
     old: 0000000000000000000000000000000000000000
-    new: b0dcfffb1323840edd6bdde775cdd73cab7ea8e6
+    new: dfae90ed7fb5f928a219049829a00356632da19b
+  - ref: refs/heads/fix/compress
+    old: 0000000000000000000000000000000000000000
+    new: 2e4ec1c0b8791f3556576a19cf56941c3d2a90fc
+  - ref: refs/heads/fix/core
+    old: 0000000000000000000000000000000000000000
+    new: 6596aa047b624aeec2ea321962cfdecf9953a383
+  - ref: refs/heads/fix/fsl-ssi
+    old: 0000000000000000000000000000000000000000
+    new: 85151461f114f2fca386bb8ae6de185461d35d87
+  - ref: refs/heads/fix/max98090
+    old: 0000000000000000000000000000000000000000
+    new: f69e3caa9e1855737bf1e99e1fe4488e33d74bfe
+  - ref: refs/heads/fix/rt286
+    old: 0000000000000000000000000000000000000000
+    new: 66d627d554a4284dad00b2039efd18e1c129cc2f
+  - ref: refs/heads/topic/ab8500
+    old: 0000000000000000000000000000000000000000
+    new: ae70b190fce4a09a969dd69d0bd1c33441e24e60
+  - ref: refs/heads/topic/ac97
+    old: 0000000000000000000000000000000000000000
+    new: a18a32ce22d8b0e3174c0633fa61e46aac39e81e
+  - ref: refs/heads/topic/component
+    old: 0000000000000000000000000000000000000000
+    new: 0634814fe0f29a46c44386a03f259f99c983bf7e
+  - ref: refs/heads/topic/core
+    old: 0000000000000000000000000000000000000000
+    new: e03f73a01f010b29504ceebda3c4fca25468516d
+  - ref: refs/heads/topic/cs35l32
+    old: 0000000000000000000000000000000000000000
+    new: e306b6ee4d7ed7632765165749a36b8c8b4aeff2
+  - ref: refs/heads/topic/cs42l52
+    old: 0000000000000000000000000000000000000000
+    new: 5c216cc3f37a6eecb4e12ab0248b66e6386da0fe
+  - ref: refs/heads/topic/cs42l56
+    old: 0000000000000000000000000000000000000000
+    new: a4f87cea72d78f80c0bda1b4d8a821278eb1e4e2
+  - ref: refs/heads/topic/davinci
+    old: 0000000000000000000000000000000000000000
+    new: 371e07ec837464375fe4d7ef3bd13e13cdfbb458
+  - ref: refs/heads/topic/dmic
+    old: 0000000000000000000000000000000000000000
+    new: 8a36eaa2ff4a9452a78d799503b920b4e1a0ec31
+  - ref: refs/heads/topic/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 5d5e63af998026f0340d1081fb15ad3c26d80c81
+  - ref: refs/heads/topic/es8328
+    old: 0000000000000000000000000000000000000000
+    new: 8d01370f59856a0ac5b222878667d52477b589f0
+  - ref: refs/heads/topic/fsl-easi
+    old: 0000000000000000000000000000000000000000
+    new: d177143c3670aa57ee08c73880beb55ee9d8ab7c
+  - ref: refs/heads/topic/fsl-esai
+    old: 0000000000000000000000000000000000000000
+    new: 5b87d31309938a49f57493ba86c765afdd4f2ffe
+  - ref: refs/heads/topic/fsl-sai
+    old: 0000000000000000000000000000000000000000
+    new: eadb0019d206591e34e864b62059b292e157d8fc
+  - ref: refs/heads/topic/fsl-ssi
+    old: 0000000000000000000000000000000000000000
+    new: f4a43caba7d495699f98532b4faee90fd9980732
+  - ref: refs/heads/topic/intel
+    old: 0000000000000000000000000000000000000000
+    new: 969168e2e9f4a5bfd6a49344f46b820437cd9163
+  - ref: refs/heads/topic/max98090
+    old: 0000000000000000000000000000000000000000
+    new: 99632d1077853c2030bec3530011b9d9f423cc89
+  - ref: refs/heads/topic/rockchip
+    old: 0000000000000000000000000000000000000000
+    new: 3b40a80216e941c518426f7b86705e52acbd413f
+  - ref: refs/heads/topic/rsnd
+    old: 0000000000000000000000000000000000000000
+    new: a493b6a637e9d8e828d7ed4be4bdf24dfd1f9250
+  - ref: refs/heads/topic/samsung
+    old: 0000000000000000000000000000000000000000
+    new: e8a70c25b809367fc314743e1ba1dbf0159398a7
+  - ref: refs/heads/topic/sh
+    old: 0000000000000000000000000000000000000000
+    new: 5d0ecb0e7dd53e61e034bac8508d7601b04e679d
+  - ref: refs/heads/topic/sirf
+    old: 0000000000000000000000000000000000000000
+    new: 0d985b1c76623747107dbab1052044d6bac3866d
+  - ref: refs/heads/topic/ssm4567
+    old: 0000000000000000000000000000000000000000
+    new: 1ee44ce03011bab025949e7636416912185f4122
+  - ref: refs/heads/topic/suspend
+    old: 0000000000000000000000000000000000000000
+    new: 83a7fc98dc9c29c5d2d66c80fb50725303a78192
+  - ref: refs/heads/topic/tas2552
+    old: 0000000000000000000000000000000000000000
+    new: a7a8e994ddd004fbabfcf04c26c204297b5f826d
+  - ref: refs/heads/topic/tlv320aic31xx
+    old: 0000000000000000000000000000000000000000
+    new: 9cfb76905da525579d0d43c1205c86033d0ae3e5
+  - ref: refs/heads/topic/txx9
+    old: 0000000000000000000000000000000000000000
+    new: a5448c88b812390a3622e76d774e10c0da1fb970
+  - ref: refs/heads/topic/wm8978
+    old: 0000000000000000000000000000000000000000
+    new: 77c545398e33a0263a68142fcfbd4b11b0f06294
+  - ref: refs/heads/topic/wm8994
+    old: 0000000000000000000000000000000000000000
+    new: dfe8f1f3f22f9922e773ae64f5621f290cb26023
