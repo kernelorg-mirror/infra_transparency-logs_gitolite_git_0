@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 13 Oct 2014 17:57:21 -0000
-Message-Id: <160432924826.22617.11061383317511252420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 13 Oct 2014 18:23:36 -0000
+Message-Id: <160432924835.22617.15071064852593996636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 2cc1631926bbc3f3a3835f3fb452750a8f01b703
-    new: 5830f27b80ac6fc982ff49c6252269e05cccdcb8
+  - ref: refs/heads/dsa
+    old: 0000000000000000000000000000000000000000
+    new: 9df16e506613fed8b337e2ecd084eac4b63ead2e
