@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 13 Oct 2014 11:07:53 -0000
-Message-Id: <160432924510.22617.13814817434970099042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 13 Oct 2014 11:08:08 -0000
+Message-Id: <160432924520.22617.10575798079513220613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,77 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/core
+  - ref: refs/heads/fix/spidev
     old: 0000000000000000000000000000000000000000
-    new: 174e964ec224c3c591b83a6b5f0984d905d3678f
-  - ref: refs/heads/fix/ltc3589
-    old: 0000000000000000000000000000000000000000
-    new: c5bb725ac2d1a13e9e766bf9a16bac986ade17cd
-  - ref: refs/heads/topic/as3711
-    old: 0000000000000000000000000000000000000000
-    new: 192264e0a5473015df28f47241bcdbf6b8c24873
-  - ref: refs/heads/topic/axp20x
-    old: 0000000000000000000000000000000000000000
-    new: 0d90ecf31e11f8204649943ed3478d7a015c2cb9
-  - ref: refs/heads/topic/bcm590xx
-    old: 0000000000000000000000000000000000000000
-    new: e0f6429ecb0cc1d1cb39017135b658960e5b8417
-  - ref: refs/heads/topic/core
-    old: 0000000000000000000000000000000000000000
-    new: 5cdeb2c837ddcf5b67692816952d0f38e29c2d7b
-  - ref: refs/heads/topic/da9211
-    old: 0000000000000000000000000000000000000000
-    new: 6a52f5633944f075bcc403d66164b5b90b42a751
-  - ref: refs/heads/topic/drivers
-    old: 0000000000000000000000000000000000000000
-    new: fdaff15ae6cc8745b9b56adab0252729b476ed7e
-  - ref: refs/heads/topic/enable
-    old: 0000000000000000000000000000000000000000
-    new: df11e506d330d9a0e5a701cd2c5fcb7d461b6060
-  - ref: refs/heads/topic/fan53555
-    old: 0000000000000000000000000000000000000000
-    new: e13426bf249b4928ad914c9ddf7f8b7e5a93e1c6
-  - ref: refs/heads/topic/hi6421
-    old: 0000000000000000000000000000000000000000
-    new: 5c5e417bc06ff8d8b3214675f38f362567f0cd22
-  - ref: refs/heads/topic/isl9305
-    old: 0000000000000000000000000000000000000000
-    new: ba441ec225337a82d06a56a5a874a565564a88e0
-  - ref: refs/heads/topic/max1586
-    old: 0000000000000000000000000000000000000000
-    new: 5ccedf03427ec71ab29a8bd77110242a605085a5
-  - ref: refs/heads/topic/max77802
-    old: 0000000000000000000000000000000000000000
-    new: da0bb557ba0b5985631a98b7450d256251e7fb5d
-  - ref: refs/heads/topic/of
-    old: 0000000000000000000000000000000000000000
-    new: ef126a4a8112998a9d4dcea166781331f1020f76
-  - ref: refs/heads/topic/pwm
-    old: 0000000000000000000000000000000000000000
-    new: fbf7974427910a3f13fcb76a3493f9da0b141120
-  - ref: refs/heads/topic/qcom-rpm
-    old: 0000000000000000000000000000000000000000
-    new: 6a642509801116037720892efe72f0e84f02f317
-  - ref: refs/heads/topic/rk808
-    old: 0000000000000000000000000000000000000000
-    new: 8af252272a0d634b59c4c7fa88200b06695decde
-  - ref: refs/heads/topic/rn5t618
-    old: 0000000000000000000000000000000000000000
-    new: 811b700630ff328c52ddf17d653ffdcb0ba87d30
-  - ref: refs/heads/topic/samsung
-    old: 0000000000000000000000000000000000000000
-    new: 5a867cf288934c26f3034ace189bda25700c68fa
-  - ref: refs/heads/topic/tps65023
-    old: 0000000000000000000000000000000000000000
-    new: 3220574143147db7c9f9b00c8dc6efcbacad44cc
-  - ref: refs/heads/topic/tps65217
-    old: 0000000000000000000000000000000000000000
-    new: 7d42a7f293da03387cd8737a360c89c81640b67d
-  - ref: refs/heads/topic/tps65910
-    old: 0000000000000000000000000000000000000000
-    new: 23b1134838efdb5872be7b75e86fae41e60ba629
-  - ref: refs/heads/topic/voltage-ev
-    old: 0000000000000000000000000000000000000000
-    new: 7179569aeb52197fd2a9909ba226c4c9cc0e2e2a
+    new: 865f6d1974ddd9eff7e10820c4f9f7c7179d6659
