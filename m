@@ -1,49 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Tue, 14 Oct 2014 08:22:14 -0000
-Message-Id: <160432925184.22617.7892667575752908234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Tue, 14 Oct 2014 09:17:40 -0000
+Message-Id: <160432925194.22617.11676063236979551312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/tags/iommu-updates-v3.18
-    old: 0000000000000000000000000000000000000000
-    new: e350b923557640d79a486deadad86d72bb786302
-  - ref: refs/tags/staging-3.17-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 8f2d9762f0ec110a67e720a17b532faf77a1a843
-  - ref: refs/tags/v0.6.1
-    old: 0000000000000000000000000000000000000000
-    new: ad4f2eabf768ede18f013e2efb8bfb1416245efa
-  - ref: refs/tags/v3.14.1
-    old: 0000000000000000000000000000000000000000
-    new: 618223df162e85f29adc954523cfaa91abec128f
-  - ref: refs/tags/v3.14.2
-    old: 0000000000000000000000000000000000000000
-    new: b8610fc84ee3a936092961e70d209eefc69baea6
-  - ref: refs/tags/v3.14.3
-    old: 0000000000000000000000000000000000000000
-    new: a2df521e42b1d9a23f620ac79dbfe8655a8391dd
-  - ref: refs/tags/v3.14.4
-    old: 0000000000000000000000000000000000000000
-    new: 95661f96542a1e40c6d8527766d6524e756b54db
-  - ref: refs/tags/v3.17
-    old: 0000000000000000000000000000000000000000
-    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
-  - ref: refs/tags/v3.17-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 13360dd4297b38addd25d433d174d5b0a93a202f
-  - ref: refs/tags/v3.17-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
-  - ref: refs/tags/v3.17-rc6
-    old: 0000000000000000000000000000000000000000
-    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
-  - ref: refs/tags/v3.17-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
+  - ref: refs/heads/master
+    old: 252e07ca5f64dd31fdfca8027287e7d75fefdab1
+    new: c7abf25af0f41be4b50d44c5b185d52eea360cb8
