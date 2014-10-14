@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
-Date: Tue, 14 Oct 2014 19:57:41 -0000
-Message-Id: <160432925558.22617.15909862266344087279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 14 Oct 2014 20:04:44 -0000
+Message-Id: <160432925568.22617.16051911217609887017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sage
-repo: pub/scm/linux/kernel/git/sage/ceph-client
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-linus
-    old: d5691221151bebe729c9429a607384730477d2a0
-    new: 0bc62284ee3f2a228c64902ed818b6ba8e04159b
+  - ref: refs/heads/master
+    old: 5e40d331bd72447197f26525f21711c4a265b6a6
+    new: 2d65a9f48fcdf7866aab6457bc707ca233e0c791
