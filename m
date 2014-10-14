@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Tue, 14 Oct 2014 21:09:32 -0000
-Message-Id: <160432925658.22617.883826769184245342@gitolite.kernel.org>
+Date: Tue, 14 Oct 2014 21:09:47 -0000
+Message-Id: <160432925669.22617.10166562314563654640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: roland
 repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/for-next
-    old: 3bdad2d13fa62bcb59ca2506e74ce467ea436586
-    new: 7b909bb49ac204bfd2e628707db37beb490dbc5c
-  - ref: refs/heads/master
-    old: 52addcf9d6669fa439387610bc65c92fa0980cef
-    new: fe82dcec644244676d55a1384c958d5f67979adb
+  - ref: refs/heads/ummunot
+    old: 72a6825b9042b47ac90a7b47d5661c1861700e03
+    new: 5539e8dde87632f6badadc4bcca74afcc5a3018d
