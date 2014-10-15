@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 15 Oct 2014 06:53:50 -0000
-Message-Id: <160432926034.22617.4137544794924213507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 15 Oct 2014 06:56:17 -0000
+Message-Id: <160432926042.22617.13064015894566203930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/for-next
-    old: e7c773b4dde35804387a9177b38518b20835d2fc
-    new: 632beecbb196ab3a867d724d76de15db456810d4
+  - ref: refs/heads/exynos-drm-next-todo
+    old: a51e8d76b6182c3e74fcb63130485a9831261d8e
+    new: faa71877a37a462c3edc9030f5f98bc24180995e
