@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 15 Oct 2014 13:42:06 -0000
-Message-Id: <160432926402.22617.5110921155800748126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 15 Oct 2014 13:42:29 -0000
+Message-Id: <160432926413.22617.761155589925405949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/ep_reset_halt_test
-    old: fb58633ed195254fba6794db78946ac54232eefd
-    new: 81d0c70bc8e421c2ab61dd3379c84ea71b684f35
+  - ref: refs/heads/master
+    old: 9c53fe3df3ef9eaf6465a673ed27691bea45d911
+    new: 8327001e6f0fa8f0acdc895c5ea7fe85a2af806b
