@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Wed, 15 Oct 2014 20:52:56 -0000
-Message-Id: <160432926718.22617.520416641598665727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 15 Oct 2014 20:54:11 -0000
+Message-Id: <160432926725.22617.13932262787022414573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/pstore
-    old: 0000000000000000000000000000000000000000
-    new: d4bf205da618bbd0b038e404d646f14e76915718
+  - ref: refs/heads/master
+    old: 4b7fd2e688d51f8ed7380758047fcaa4d4693d47
+    new: f5b720b85944413491df106f05a784cd1714436e
