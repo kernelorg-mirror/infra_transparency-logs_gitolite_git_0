@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 15 Oct 2014 16:23:47 -0000
-Message-Id: <160432926537.22617.18387446874483548446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 15 Oct 2014 16:32:55 -0000
+Message-Id: <160432926545.22617.14902966402679105356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/fixes-3.18
-    old: b29d93d61aca513ee469314f0f916332557870b4
-    new: de0af47adeb8833743a476add038a64b60177752
+  - ref: refs/heads/next
+    old: c3058d5da2222629bc2223c488a4512b59bb4baf
+    new: 3d08c629244257473450a8ba17cb8184b91e68f8
