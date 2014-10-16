@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aia21/ntfs
-Date: Thu, 16 Oct 2014 11:54:51 -0000
-Message-Id: <160432927214.22617.17554986969208229246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Thu, 16 Oct 2014 12:18:05 -0000
+Message-Id: <160432927222.22617.6526979368741542496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aia21
-repo: pub/scm/linux/kernel/git/aia21/ntfs
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
   - ref: refs/heads/master
-    old: 0429fbc0bdc297d64188483ba029a23773ae07b0
-    new: 3569b70c4077db2b70a401c23ac597faf0d1b424
+    old: 6bd9adbdf9ca6a052b0b7455ac67b925eb38cfad
+    new: 0bc62284ee3f2a228c64902ed818b6ba8e04159b
