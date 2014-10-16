@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 16 Oct 2014 13:45:34 -0000
-Message-Id: <160432927238.22617.2403667502445320685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 16 Oct 2014 13:55:58 -0000
+Message-Id: <160432927246.22617.13819612848077610124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-linus
-    old: 52265ae92ab96a9964a588f5c338e81370ae4343
-    new: 8c33e57e6fb38f9da205fb184c64ebc076af1a89
+  - ref: refs/heads/f21
+    old: 7122332782c8aeb39c5b52b1df8c3e345e75dbd5
+    new: 78708a46a1136a0fee5a04212a484363ef238c72
+  - ref: refs/tags/kernel-3.17.1-300.fc21
+    old: 0000000000000000000000000000000000000000
+    new: 10aafb8ee0ff24f242882c14994d8b382dbb00a8
