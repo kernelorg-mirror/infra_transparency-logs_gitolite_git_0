@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Fri, 17 Oct 2014 14:19:20 -0000
-Message-Id: <160432928253.22617.7633310252064026370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
+Date: Fri, 17 Oct 2014 15:48:03 -0000
+Message-Id: <160432928260.22617.5384742577231295020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/random
 changes:
-  - ref: refs/heads/to-build
-    old: 0000000000000000000000000000000000000000
-    new: c593ec98e2d8bde222a5f72f0af0e8276f804d61
+  - ref: refs/tags/random_for_linus
+    old: e1918f39601761f8c55b12f05966f176eae66e77
+    new: 0000000000000000000000000000000000000000
