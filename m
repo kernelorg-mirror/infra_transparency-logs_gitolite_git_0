@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 17 Oct 2014 12:15:32 -0000
-Message-Id: <160432928107.22617.11222556958118640721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 17 Oct 2014 12:18:27 -0000
+Message-Id: <160432928119.22617.7070655461738589517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/topic/intel
-    old: d8f5b3aa3054a896c14dbee2ebb2620986085200
-    new: ca906f4b0883941404d48e079cf99a2fb1e4103a
+  - ref: refs/tags/rcar-gen2/v1.7.0
+    old: 0000000000000000000000000000000000000000
+    new: 1537dd07844974a819c67cc72414b9379ee201ab
+  - ref: refs/heads/bsp/v3.10.31-ltsi/rcar-gen2-1.7.0
+    old: 0000000000000000000000000000000000000000
+    new: 6d2ba581f0aa5cd07882791c42347ca989fbb819
