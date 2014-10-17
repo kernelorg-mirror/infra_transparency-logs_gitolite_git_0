@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 17 Oct 2014 10:02:53 -0000
-Message-Id: <160432928054.22617.4400505912135394214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Fri, 17 Oct 2014 10:06:38 -0000
+Message-Id: <160432928061.22617.18098718592816741695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/for-linus-update
+  - ref: refs/heads/wip-i2c-retries
     old: 0000000000000000000000000000000000000000
-    new: d37973082b453ba6b89ec07eb7b84305895d35e1
+    new: 08c9f01e49c3e4a68f1f788e84754880b3e88ad1
