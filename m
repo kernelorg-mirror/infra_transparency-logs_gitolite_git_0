@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 17 Oct 2014 05:41:29 -0000
-Message-Id: <160432927950.22617.12840889674205466776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Fri, 17 Oct 2014 06:14:08 -0000
+Message-Id: <160432927958.22617.12658041887933762556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/for-next
-    old: 0d4ba4b3b72606a2fe4d497ea23c531fbf903822
-    new: 274ae3f685dc29dd4bab731486de43526ee8fefa
-  - ref: refs/tags/for-3.19
-    old: 0000000000000000000000000000000000000000
-    new: c097b557af89ed14ad6934e77bd071bf1849ebc5
+  - ref: refs/heads/master
+    old: db29a9508a9246e77087c5531e45b2c88ec6988b
+    new: 64b1f00a0830e1c53874067273a096b228d83d36
