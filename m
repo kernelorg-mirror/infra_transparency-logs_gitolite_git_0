@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-linux
-Date: Sat, 18 Oct 2014 23:41:33 -0000
-Message-Id: <160432928867.22617.9493089339269874934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 19 Oct 2014 01:19:50 -0000
+Message-Id: <160432928877.22617.6796461222618518343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/linux/kernel/git/clrkwllms/rt-linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/v3.14.21-rt9
-    old: 0000000000000000000000000000000000000000
-    new: 278bea60bc17e3a17fae4b29d0746271ebefb3e5
+  - ref: refs/heads/master
+    old: 8a5de18239e418fe7b1f36504834689f754d8ccc
+    new: 52d589a01d4545ce1dc5c3892bb8c7b55edfe714
