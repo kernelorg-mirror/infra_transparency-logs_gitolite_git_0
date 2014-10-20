@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
-Date: Mon, 20 Oct 2014 00:18:45 -0000
-Message-Id: <160432929179.22617.6030574094798314246@gitolite.kernel.org>
+Date: Mon, 20 Oct 2014 00:18:56 -0000
+Message-Id: <160432929186.22617.11824290004662760828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,15 @@ service: git-receive-pack
 user: davem
 repo: pub/scm/linux/kernel/git/davem/sparc-next
 changes:
-  - ref: refs/heads/master
-    old: 619df5d2870b80696fd32521376560e0a4223e44
-    new: 61ed53deb1c6a4386d8710dbbfcee8779c381931
+  - ref: refs/tags/v3.17
+    old: 0000000000000000000000000000000000000000
+    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/tags/v3.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
+  - ref: refs/tags/v3.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
+  - ref: refs/tags/v3.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
