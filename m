@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Mon, 20 Oct 2014 15:17:08 -0000
-Message-Id: <160432930426.22617.2530998606043635459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 20 Oct 2014 15:23:11 -0000
+Message-Id: <160432930434.22617.3755438562307942657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-test
-    old: eea34b27e095f801c1f6052a8a14c1a41cb10aa1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.18-next/defconfig-samsung
-    old: 43eeaa42e03a0c22552cfe4aa55ef8c8d64e7409
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.18-next/fixes-samsung
-    old: f6f1ae82bd288bceed5a93594a8a081845f11b41
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v3.18-next/fixes-samsung-2
-    old: 4e03394e939135adcd453bd538ea02d98a30473b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/urgent
+    old: db6a00b4bed3abbb038077ba4fdc5be481fe5559
+    new: 961b6a7003acec4f9d70dabc1a253b783cb74272
