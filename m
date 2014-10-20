@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 20 Oct 2014 02:41:17 -0000
-Message-Id: <160432929472.22617.8944874980624956160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 20 Oct 2014 02:42:36 -0000
+Message-Id: <160432929482.22617.7636818451969732641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/poweroff-handler
-    old: b6de7a371862bde5581bb03ea4d6a10b40716fdd
-    new: cb89d4653d4ec4456aea044c626aa6c586152982
+  - ref: refs/heads/staging-testing
+    old: 92d2d9f05f2023b3f7d0fc1d168b4eec3f9b4f1b
+    new: 0000000000000000000000000000000000000000
