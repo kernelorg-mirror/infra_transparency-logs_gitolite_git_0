@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 20 Oct 2014 05:26:18 -0000
-Message-Id: <160432929578.22617.16165546636840078780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Mon, 20 Oct 2014 05:32:27 -0000
+Message-Id: <160432929585.22617.9305742446850898293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
   - ref: refs/heads/master
-    old: da01e61428aa2b5c424fddc11178498462d8c77f
-    new: f114040e3ea6e07372334ade75d1ee0775c355e1
+    old: a761e42da37433f6654f7feab20db79834b7c75e
+    new: f424f13cbfb2aca4c44a5aa5c3a862e053326f9c
