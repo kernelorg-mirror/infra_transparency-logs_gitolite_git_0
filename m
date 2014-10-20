@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 20 Oct 2014 10:03:51 -0000
-Message-Id: <160432929917.22617.9018262467121523735@gitolite.kernel.org>
+Date: Mon, 20 Oct 2014 10:05:58 -0000
+Message-Id: <160432929928.22617.12481441210643907409@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,75 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/v3.19-clk/next
+  - ref: refs/tags/clk-fixes-for-linus
     old: 0000000000000000000000000000000000000000
-    new: cd9b4609a5621021f6c10ac09e1ddaabc677a814
+    new: 362d54ae774276eb50897dee34ace59eb48ef2ed
+  - ref: refs/tags/clk-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: b08c7ab9ef6ce87f1337f8e885c21f48d23cff0e
+  - ref: refs/tags/clk-for-linus-3.10
+    old: 0000000000000000000000000000000000000000
+    new: 4d64481aa9eb91e93f06689ee719d1f79549b1ff
+  - ref: refs/tags/clk-for-linus-3.11
+    old: 0000000000000000000000000000000000000000
+    new: 825f6b5e52c57e6519fe9e1ba5fae452d96d8627
+  - ref: refs/tags/clk-for-linus-3.12
+    old: 0000000000000000000000000000000000000000
+    new: 11940dd3a3efd9dec20be07952b90f24451eabfd
+  - ref: refs/tags/clk-for-linus-3.13
+    old: 0000000000000000000000000000000000000000
+    new: 0f90956a0d67f5c981230b8b6fb0a408d75ef304
+  - ref: refs/tags/clk-for-linus-3.14-part1
+    old: 0000000000000000000000000000000000000000
+    new: a96ce5766a3668c25c3cd6721c720dbfa7d147ab
+  - ref: refs/tags/clk-for-linus-3.14-part2
+    old: 0000000000000000000000000000000000000000
+    new: 19d5d01f8052e70443de2ee0eafbee520fccca57
+  - ref: refs/tags/clk-for-linus-3.15
+    old: 0000000000000000000000000000000000000000
+    new: 7d7188c013dd2758216122d6b1aedfea2d2cc6b6
+  - ref: refs/tags/clk-for-linus-3.16
+    old: 0000000000000000000000000000000000000000
+    new: 0f734b2c694c6efc1e0d86e4d0f72de156cc096e
+  - ref: refs/tags/clk-for-linus-3.16-part2
+    old: 0000000000000000000000000000000000000000
+    new: acd45c2dd3fc72fb8cc80ae602d3b28c76a9565c
+  - ref: refs/tags/clk-for-linus-3.17
+    old: 0000000000000000000000000000000000000000
+    new: c37f41548097a1ef8dff6bd0204adc60fbdab879
+  - ref: refs/tags/clk-for-linus-3.18
+    old: 0000000000000000000000000000000000000000
+    new: 5462b5173e4fbc22d12da30470dffe8d77c6fbbe
+  - ref: refs/tags/clk-v3.5
+    old: 0000000000000000000000000000000000000000
+    new: b5be666007674f404e896ea2dff11474bfd37fa1
+  - ref: refs/tags/clk-v3.6
+    old: 0000000000000000000000000000000000000000
+    new: 801e569a00590cc88366cc79852796dc1649d715
+  - ref: refs/tags/restart-handler-for-v3.18
+    old: 0000000000000000000000000000000000000000
+    new: 882515dd4583e47bbdefde266570419576b3d3b5
+  - ref: refs/tags/v3.17
+    old: 0000000000000000000000000000000000000000
+    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/tags/v3.17-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 4dfe46edb15c8b9b9accb3653a139e259be1b36b
+  - ref: refs/tags/v3.17-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 3c41a10e18914987b1b722c02f72f0f956be3904
+  - ref: refs/tags/v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+  - ref: refs/tags/v3.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
+  - ref: refs/tags/v3.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
+  - ref: refs/tags/v3.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
+  - ref: refs/tags/v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
