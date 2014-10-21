@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usbutils
-Date: Tue, 21 Oct 2014 21:18:54 -0000
-Message-Id: <160432931976.22617.405816084159758814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 21 Oct 2014 21:29:16 -0000
+Message-Id: <160432931983.22617.11330931831059366783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usbutils
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/v008
+  - ref: refs/heads/topic/dapm
     old: 0000000000000000000000000000000000000000
-    new: 8351171041cc2ac829c5964264a71f34d8fcf1b1
+    new: 98ad73c995ed4886c36a1fcfcda53fbff484f666
+  - ref: refs/heads/topic/tegra
+    old: 0000000000000000000000000000000000000000
+    new: 469cda294dac1c4128e9adcb0a94636bc0cb280e
