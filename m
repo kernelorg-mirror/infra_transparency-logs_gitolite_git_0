@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Tue, 21 Oct 2014 06:43:24 -0000
-Message-Id: <160432931206.22617.3309911277370351316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Tue, 21 Oct 2014 07:19:13 -0000
+Message-Id: <160432931217.22617.3202803817125632261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/master
-    old: 5a7157e1a6da26c6058ddb889937fcb4f66edee9
-    new: 44cdb62d3478c834f41c87ea79d261b9c8982dce
+  - ref: refs/heads/testing
+    old: d10845fc85b2e690b5f6425c5ba4df33a073fbc9
+    new: 8e92fb3b3807e76af1286ffce7f7430faec59a67
