@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Tue, 21 Oct 2014 15:21:36 -0000
-Message-Id: <160432931614.22617.1937848534233110366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Tue, 21 Oct 2014 15:24:31 -0000
+Message-Id: <160432931622.22617.11532712025676375236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/thunder/master-v3.17
-    old: 0000000000000000000000000000000000000000
-    new: a8941dd6ae2340d31cdeaec1dd30b9bea3864d2e
+  - ref: refs/heads/master
+    old: 53440e40c644e74fa88f00cd556684415b28cd93
+    new: b1509ee67a3e2c419492a1ebd16a830ec7bc2b6b
