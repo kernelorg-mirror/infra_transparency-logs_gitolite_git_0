@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Wed, 22 Oct 2014 08:07:15 -0000
-Message-Id: <160432932356.22617.970002485419748157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Wed, 22 Oct 2014 08:09:41 -0000
+Message-Id: <160432932364.22617.15584061692896982651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/kbuild
+  - ref: refs/heads/stable-3.12
+    old: b0807bc10a6ac95ab8bf3bbf57703a0f2edd9aa9
+    new: ae74a22cb5024a22753c3bb5c7d4036db1929fc0
+  - ref: refs/tags/v3.12.31
     old: 0000000000000000000000000000000000000000
-    new: 1c19af9a33c7ac54047c2a6cfa81f00d8b8b2e20
+    new: e16de7979f68aff726f38abb5dceca114f5c21ae
