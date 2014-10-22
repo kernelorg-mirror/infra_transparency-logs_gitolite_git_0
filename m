@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 22 Oct 2014 22:35:24 -0000
-Message-Id: <160432933140.22617.7055160686353788400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 22 Oct 2014 22:44:56 -0000
+Message-Id: <160432933147.22617.5920093303283675779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/remove-weak-declarations
-    old: 0000000000000000000000000000000000000000
-    new: 7e87419fe67be15bc764ce7f71a0bf9dce5dd8cb
+  - ref: refs/heads/pu
+    old: a953665a55584f123c2f49f7c335ebcbc203aaeb
+    new: be1553dfc5c4bfce1224b0a40c144f64ff9c5ee5
