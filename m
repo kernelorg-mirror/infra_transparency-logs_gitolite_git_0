@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 22 Oct 2014 12:08:00 -0000
-Message-Id: <160432932673.22617.6249676312342432165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 22 Oct 2014 12:09:42 -0000
+Message-Id: <160432932681.22617.3103668538057968739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/exynos-drm-next-todo
-    old: faa71877a37a462c3edc9030f5f98bc24180995e
-    new: aaf4b72de8a59389833965713c9fb77ad4b58ad0
+  - ref: refs/tags/integrator-multiplatform-for-arm-soc
+    old: 0000000000000000000000000000000000000000
+    new: fc129461639751595b6d30c7c966a1186ec45452
