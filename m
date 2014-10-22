@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Wed, 22 Oct 2014 10:25:22 -0000
-Message-Id: <160432932503.22617.5812024376095525945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 22 Oct 2014 11:15:32 -0000
+Message-Id: <160432932514.22617.12444552677317400535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/build
-    old: 870ba597a3efac91d4dd8603d9c228f262603728
-    new: 4f96c6d10754130205aadec60442169147177b75
+  - ref: refs/heads/usb-next
+    old: f114040e3ea6e07372334ade75d1ee0775c355e1
+    new: 5f9f975b7984ffec0a25f55e58246aebf68794f4
