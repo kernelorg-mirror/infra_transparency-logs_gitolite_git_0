@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 22 Oct 2014 11:49:36 -0000
-Message-Id: <160432932582.22617.15346694156743838729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 22 Oct 2014 11:51:19 -0000
+Message-Id: <160432932592.22617.1100948996706393483@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: 08342516330266b61f8a3e28b80bdf19cfc7f93b
-    new: 06322e01b1722b7ebc558fc2b0eb2b42142a25e7
+  - ref: refs/heads/for-arm-soc
+    old: 684284b64aae96c8d5de0dc0d6e4b72f8b3502ce
+    new: 0000000000000000000000000000000000000000
