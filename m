@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 22 Oct 2014 09:23:16 -0000
-Message-Id: <160432932444.22617.8700548201370623404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 22 Oct 2014 09:31:04 -0000
+Message-Id: <160432932452.22617.3113550490214823387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-next
-    old: 33ac9dba859b07d40e9ec826057d20c857fdede5
-    new: f114040e3ea6e07372334ade75d1ee0775c355e1
+  - ref: refs/heads/master
+    old: 02219b3abca59fca81711bfe7ee78df7abad97ce
+    new: 4619194a49bfbbb03d20d4ca45c3eb1dc8297d9d
