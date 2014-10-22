@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 22 Oct 2014 22:17:39 -0000
-Message-Id: <160432933115.22617.16395381836991399605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Wed, 22 Oct 2014 22:18:46 -0000
+Message-Id: <160432933124.22617.14717132864491036862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/remove-weak-function-declarations
-    old: 3f8fa51c3e467d4d673c89c1082b423502244cf6
-    new: 271a9c35158910496f6fc3a635c2ed85df6be3d9
+  - ref: refs/heads/queue
+    old: a4dfda18e0936e53eac9d47f63ffa22f9ede05c2
+    new: 7826f14582e987b124275b8e0641a08c90f66914
