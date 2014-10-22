@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 22 Oct 2014 11:51:41 -0000
-Message-Id: <160432932637.22617.13130269360111695277@gitolite.kernel.org>
+Date: Wed, 22 Oct 2014 11:52:00 -0000
+Message-Id: <160432932644.22617.15237663129408444126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,24 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: 69e273c0b0a3c337a521d083374c918dc52c666f
-    new: c3351dfabf5c78fb5ddc79d0f7b65ebd9e441337
-  - ref: refs/heads/multiplatform
-    old: bd0f3fd76fdd4b819ea3aa56d5020d728334e7b7
-    new: 94e5d895e7265eaa911012889cef1285e6a585f8
-  - ref: refs/heads/realview-dt
-    old: e780bd89cc099387ea4060edfc7e6c85ec90cfa7
-    new: b3fd85881fc019163a84fc9b50a4a95e09e956f4
-  - ref: refs/heads/ep93xx
+  - ref: refs/tags/realview-dt-for-arm-soc
     old: 0000000000000000000000000000000000000000
-    new: aad7fb916a10f1065ad23de0c80a4a04bcba8437
+    new: c242c0f5ac21be9cf308cebe784695a23dd0300d
+  - ref: refs/tags/v3.17
+    old: 0000000000000000000000000000000000000000
+    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/tags/v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+  - ref: refs/tags/v3.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
+  - ref: refs/tags/v3.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
+  - ref: refs/tags/v3.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
+  - ref: refs/tags/v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
