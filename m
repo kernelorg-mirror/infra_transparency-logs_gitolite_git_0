@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Wed, 22 Oct 2014 12:44:24 -0000
-Message-Id: <160432932696.22617.8008687722440576004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 22 Oct 2014 12:57:14 -0000
+Message-Id: <160432932703.22617.1908299606414648317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/sunxi/dt-for-3.19
-    old: f49a430c14560a263965a95ac3b86578917c6e72
-    new: ac399a971d4094afaf07828c9bdf7c715ba8d167
-  - ref: refs/heads/sunxi/clocks-for-3.19
-    old: 0000000000000000000000000000000000000000
-    new: 0b0f08028e4e2d69edbe4bb073af26cd17505a04
+  - ref: refs/heads/master
+    old: 64622559e7da4fe18f45d83e4ee25ba2e810cfb4
+    new: 7e9e9522c0d8fe7a2c85c995a06986ce696689b6
