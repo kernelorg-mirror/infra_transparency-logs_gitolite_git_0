@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 23 Oct 2014 15:04:21 -0000
-Message-Id: <160432933684.22617.3376371214574707973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 23 Oct 2014 15:18:32 -0000
+Message-Id: <160432933692.22617.2656590232503629901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 7084aa5c935d6cb0dc42e7beaeec60a6a1d8d837
-    new: 49b0c544faf6133993b233186f369c9580735830
-  - ref: refs/heads/testing/next
-    old: c7492cced9c36e1bbe54c41fa3bc997fb0572030
-    new: 5b7227843c963c247d8a9ef8e2e044a5b69149d4
+  - ref: refs/heads/rcu/dev
+    old: 22b38d950e7091e12724f35676aad10b390293ae
+    new: 2c48269eae4d09f615ede5e4fde862a7f64cca39
+  - ref: refs/heads/rcu/next
+    old: 22b38d950e7091e12724f35676aad10b390293ae
+    new: 2c48269eae4d09f615ede5e4fde862a7f64cca39
+  - ref: refs/heads/rcu/urgent
+    old: 2be6ab426b83ef40dfd9971ca320b5b394a18b6a
+    new: b2c4623dcd07af4b8ae3b56ae5f879e281c7b4f8
+  - ref: refs/heads/dev.2014.10.23a
+    old: 0000000000000000000000000000000000000000
+    new: 2c48269eae4d09f615ede5e4fde862a7f64cca39
+  - ref: refs/heads/urgent.2014.10.23a
+    old: 0000000000000000000000000000000000000000
+    new: b2c4623dcd07af4b8ae3b56ae5f879e281c7b4f8
