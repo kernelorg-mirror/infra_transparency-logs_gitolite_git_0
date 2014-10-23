@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Thu, 23 Oct 2014 09:25:19 -0000
-Message-Id: <160432933477.22617.14729882084444623288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 23 Oct 2014 09:30:56 -0000
+Message-Id: <160432933490.22617.16716007197052957793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 368975aa61ee14682462edf30644ea4554c4dece
-    new: f9a6b6b011ba6c755b929ed113bab7f17ea077b4
+  - ref: refs/tags/renesas-drivers-2014-10-23-v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5f51489571f4c3fa721ac5e8e848a605ce6cee9e
+  - ref: refs/tags/renesas-devel-20141016-v3.17
+    old: 0000000000000000000000000000000000000000
+    new: 41de1db394ab913a9f2900b6f5541af829f07c48
+  - ref: refs/tags/v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
