@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 23 Oct 2014 09:31:45 -0000
-Message-Id: <160432933500.22617.14202678989130722031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 23 Oct 2014 10:02:06 -0000
+Message-Id: <160432933508.22617.15763619837511074629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 011882cb90d73cd2aed3806c0bf243289b4bcdd3
-    new: 5f51489571f4c3fa721ac5e8e848a605ce6cee9e
+  - ref: refs/heads/topic/jack
+    old: 0000000000000000000000000000000000000000
+    new: 00d647b081b5ef2193fd15910fbd103f483a5d15
+  - ref: refs/heads/topic/rcar
+    old: 0000000000000000000000000000000000000000
+    new: 92b9a6991b2e3a4ccf5ffc956730d36835d53a79
