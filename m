@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 23 Oct 2014 00:39:15 -0000
-Message-Id: <160432933188.22617.593348026776278165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Thu, 23 Oct 2014 00:48:40 -0000
+Message-Id: <160432933195.22617.8271391082655683085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/dsa
-    old: be42b463134c0f108d02f8a196664099efb086cc
-    new: 11bd4a6305da70703932c88281a877a83bde21ab
+  - ref: refs/heads/rfc-attribute-struct
+    old: 2fe91880451e17d3becefeb9eccc4e30a2f6e040
+    new: 820b840928149b9076c98f40a3263961026be7bb
