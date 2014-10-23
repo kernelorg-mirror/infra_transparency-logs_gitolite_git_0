@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kgdb/agent-proxy
-Date: Thu, 23 Oct 2014 11:36:54 -0000
-Message-Id: <160432933548.22617.7069021562764369719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Thu, 23 Oct 2014 12:10:49 -0000
+Message-Id: <160432933555.22617.14178442520280107930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwessel
-repo: pub/scm/utils/kernel/kgdb/agent-proxy
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 25439906566229ec70f03814aca1ca9e5fb5e5c3
-    new: bc9704e25e2cd976fcfba39d46742a8d8753c2b6
+  - ref: refs/heads/for_next
+    old: 6174c2eb8ecef271159bdcde460ce8af54d8f72f
+    new: 3c9cafe05ff002eb84d438a02f3c8d468720463b
