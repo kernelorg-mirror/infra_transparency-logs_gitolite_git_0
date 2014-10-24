@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 24 Oct 2014 21:45:35 -0000
-Message-Id: <160432935239.22617.13023737719799422093@gitolite.kernel.org>
+Date: Fri, 24 Oct 2014 21:45:45 -0000
+Message-Id: <160432935250.22617.11207813903946573440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/lockdown
-    old: 7a07dc662aabe9a0e4bbac3e1913b4249d4e5319
-    new: 5e5fc179f63821ce356a1c330a2f2bb2cc30c9fb
+  - ref: refs/heads/lsm/mnt-restrict
+    old: 3d916db0f37e377a84754131fea74ff022810e80
+    new: 97cb8e8979cce75737cb4b0f89df06671c679839
