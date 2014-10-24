@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 24 Oct 2014 00:12:00 -0000
-Message-Id: <160432934150.22617.1533906366566943025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 24 Oct 2014 01:06:13 -0000
+Message-Id: <160432934157.22617.3434132096511885039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/experimental
-    old: b60ccef6526d1c019bcc2ec2bad49c6298958284
-    new: 3720c5b506724df1af2001d47d3392f2ebcb5a89
+  - ref: refs/heads/backport/v3.14.17/snapshot-merge.wip
+    old: 0000000000000000000000000000000000000000
+    new: 6b525473c55354df4ca3227bd59e2d437e7b7677
