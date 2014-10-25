@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 25 Oct 2014 09:25:36 -0000
-Message-Id: <160432935832.22617.13655452674574563682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Sat, 25 Oct 2014 09:26:00 -0000
+Message-Id: <160432935841.22617.8385735767660286910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/irq/irqchip_state
-    old: be55f95ff25e79885d404b3ad83c7c16309f99cf
-    new: a6253f7c8a83048635305af727588af6341a3658
+  - ref: refs/heads/master
+    old: 9f4e6ec5c83750458eac89c70274a3f1596283fc
+    new: 4138eaef55d75369a3260c33b9a12f11acb3da57
