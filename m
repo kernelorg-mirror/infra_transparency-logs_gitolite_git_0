@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
-Date: Sat, 25 Oct 2014 11:29:27 -0000
-Message-Id: <160432935905.22617.8529838238523995590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Sat, 25 Oct 2014 11:44:16 -0000
+Message-Id: <160432935916.22617.9804213784154233241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/misc
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/ubi-current
-    old: b5289276adb20f320835b3d84f676c3fc79db3dd
-    new: d786699c3b72dba3ede04f47f47ddb504f9084d5
+  - ref: refs/heads/master
+    old: 4138eaef55d75369a3260c33b9a12f11acb3da57
+    new: 9fa35102ba209f32f682cf61eea9dff8de4a5ec3
