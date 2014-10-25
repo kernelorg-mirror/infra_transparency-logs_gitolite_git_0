@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sat, 25 Oct 2014 13:16:22 -0000
-Message-Id: <160432935969.22617.9471135329866322157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Sat, 25 Oct 2014 13:27:24 -0000
+Message-Id: <160432935979.22617.7227512183818489641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: 081e3fabd58529b0df3225bc1624317d4a5fa936
-    new: 23da6cfabae127978e63258a3a316836e80d7b82
+  - ref: refs/heads/ftrace/urgent
+    old: 0cd8f5614fbf8a598a0a47526ac7dc42ab2ba8cd
+    new: 4fc409048d5afb1ad853f294b4262ecf2c980a49
