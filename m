@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Sat, 25 Oct 2014 12:20:59 -0000
-Message-Id: <160432935939.22617.17404562068501861672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Sat, 25 Oct 2014 12:58:08 -0000
+Message-Id: <160432935949.22617.8882884317506895785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/f21
-    old: 5152b6c1736e55974294cbb9546cd08dca5c336c
-    new: 082329319f3f36a29bd20da44c02fca8dd2e1155
-  - ref: refs/tags/kernel-3.17.1-304.fc21
+  - ref: refs/heads/linux-3.18.y
     old: 0000000000000000000000000000000000000000
-    new: d5520032e80ae06df00616f209e8b27d644ba154
+    new: 1f4af51943861539df14c1d1cf6c36c8af65cc9c
