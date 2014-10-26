@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Sun, 26 Oct 2014 14:19:08 -0000
-Message-Id: <160432936182.22617.7737968857059100766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 26 Oct 2014 15:17:57 -0000
+Message-Id: <160432936192.22617.2891535488434806635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-3.8.y
-    old: ad9381ca78a2870f90ef811b003a68e59eb6a634
-    new: 5131271247868803741ad74fcb1a965d2afa8f95
-  - ref: refs/tags/v3.8.13.32
-    old: 0000000000000000000000000000000000000000
-    new: 5131271247868803741ad74fcb1a965d2afa8f95
+  - ref: refs/heads/locking/urgent
+    old: 13c42c2f43b19aab3195f2d357db00d1e885eaa8
+    new: 30a6b8031fe14031ab27c1fa3483cb9780e7f63c
