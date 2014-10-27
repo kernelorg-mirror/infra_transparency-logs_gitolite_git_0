@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 27 Oct 2014 15:58:18 -0000
-Message-Id: <160432937340.22617.16352432200344575619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 27 Oct 2014 16:02:59 -0000
+Message-Id: <160432937349.22617.10042165127363229992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/omap-for-v3.19/prcm
-    old: 0000000000000000000000000000000000000000
-    new: 61c8621e2bd14faad9b89ab2284955b28000bcd5
+  - ref: refs/heads/for-3.18-fixes
+    old: 0de13459ec8fd93e19bab17945c2398ccfacd072
+    new: 690000b930456a98663567d35dd5c54b688d1e3f
+  - ref: refs/heads/for-3.19
+    old: 0de13459ec8fd93e19bab17945c2398ccfacd072
+    new: 690000b930456a98663567d35dd5c54b688d1e3f
+  - ref: refs/heads/for-next
+    old: 0de13459ec8fd93e19bab17945c2398ccfacd072
+    new: 690000b930456a98663567d35dd5c54b688d1e3f
