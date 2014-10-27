@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Mon, 27 Oct 2014 20:02:23 -0000
-Message-Id: <160432937643.22617.16888623927160051361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/rel-html
+Date: Mon, 27 Oct 2014 20:16:52 -0000
+Message-Id: <160432937654.22617.12719655042319900386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/rel-html
 changes:
-  - ref: refs/heads/fixes
-    old: 0000000000000000000000000000000000000000
-    new: cac7f2429872d3733dc3f9915857b1691da2eb2f
+  - ref: refs/heads/master
+    old: acef986d7b9d96a05afd5dff3c62e89fc794602b
+    new: 45ce80a35a478a4760b565a6ca353e3cf8419f49
