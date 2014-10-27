@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 27 Oct 2014 11:30:57 -0000
-Message-Id: <160432936944.22617.6330757655794680187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 27 Oct 2014 11:42:33 -0000
+Message-Id: <160432936953.22617.1044777820101170663@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/rawhide
-    old: bb968170d377103cbf9f77b2ff233f67bf71912d
-    new: de5a0ede4b734fade1103aaedcb8b4b9c1f75469
+  - ref: refs/tags/spi-v3.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: fa23976ff456ed6efc7427c127a59e57fa9d688f
