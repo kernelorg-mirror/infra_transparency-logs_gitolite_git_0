@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 27 Oct 2014 11:42:33 -0000
-Message-Id: <160432936953.22617.1044777820101170663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Mon, 27 Oct 2014 11:46:26 -0000
+Message-Id: <160432936964.22617.17585523016867927001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/tags/spi-v3.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: fa23976ff456ed6efc7427c127a59e57fa9d688f
+  - ref: refs/heads/ima-next
+    old: 0a5e7bc3486f030558ded2b477c2e3dce4a72ca0
+    new: 088f7dea1cf667db4627f6411872aec29c680db6
