@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 27 Oct 2014 11:30:24 -0000
-Message-Id: <160432936934.22617.14764285816752535302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 27 Oct 2014 11:30:57 -0000
+Message-Id: <160432936944.22617.6330757655794680187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/regulator-v3.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: e076c55b3a60757feb784568297479a0aa785ffe
+  - ref: refs/heads/rawhide
+    old: bb968170d377103cbf9f77b2ff233f67bf71912d
+    new: de5a0ede4b734fade1103aaedcb8b4b9c1f75469
