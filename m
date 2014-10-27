@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 27 Oct 2014 07:46:08 -0000
-Message-Id: <160432936604.22617.12515095684991256354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 27 Oct 2014 07:48:50 -0000
+Message-Id: <160432936615.22617.14865677020054928619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: 71e7a7ee8fc7829409b5ae6350245a956b42b0fa
-    new: 522e980064c24d3dd9859e9375e17417496567cf
+    old: 61893bb947592744f34fe48965a5286cc94f6c61
+    new: 9ffe904405580fa54f935e2a30fb7b2c9328f9ff
