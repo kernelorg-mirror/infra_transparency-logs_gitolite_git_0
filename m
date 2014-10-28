@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 28 Oct 2014 18:50:59 -0000
-Message-Id: <160432939026.22617.17193070078621572239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Tue, 28 Oct 2014 18:51:23 -0000
+Message-Id: <160432939033.22617.17837363138478421439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/x86/urgent
-    old: c1dd2d38a55119e1611a9ea3ee30bcf8902e2b04
-    new: 91d0639923526b8f312a4d865451934ab67e7730
+  - ref: refs/heads/master
+    old: f7e87a44ef60ad379e39b45437604141453bf0ec
+    new: c20ce79303c73855d7a2dd0964f153e902ebdbda
