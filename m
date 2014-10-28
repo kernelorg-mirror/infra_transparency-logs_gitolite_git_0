@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 28 Oct 2014 22:55:56 -0000
-Message-Id: <160432939497.22617.12517702652470719132@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 28 Oct 2014 23:38:29 -0000
+Message-Id: <160432939505.22617.13452820833023883512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/topic/intel-fw
-    old: f114040e3ea6e07372334ade75d1ee0775c355e1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/bleeding-edge
+    old: f0281080f788a566c8c1c78f4b0595b73d0c99ab
+    new: bc948c5e5dbd128d895be128ea95d437b1bcaf21
+  - ref: refs/heads/device-properties
+    old: baafa15ebed3d73fa0e6aba9e24ab718c08118aa
+    new: 6523406ea7decba1f719477f4eb950544ee673be
