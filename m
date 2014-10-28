@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Tue, 28 Oct 2014 03:26:58 -0000
-Message-Id: <160432938016.22617.2126893549376148850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 28 Oct 2014 03:27:42 -0000
+Message-Id: <160432938027.22617.13083247245980850956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/tip
-    old: e4a7352ad3c16f0b4b658218d9997e3570a70772
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/remotes/github/python
-    old: 0000000000000000000000000000000000000000
-    new: 117fa2311acdaa80092c688f99ae00431c8b4c85
+  - ref: refs/heads/master
+    old: 66107b779b7ae82410542fe25e0ad30a69898ed5
+    new: a24680070280b25b7fd2ce9065049a426e9ca37b
