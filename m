@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 28 Oct 2014 21:15:17 -0000
-Message-Id: <160432939283.22617.9067347906505879417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Tue, 28 Oct 2014 21:16:14 -0000
+Message-Id: <160432939291.22617.12712352946880849354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/for-next
-    old: a43109cc1424acc5a3705beaa04781bac2f3d906
-    new: 4ec9a68dd832b882d1f298155b08debaa441f7a5
+  - ref: refs/heads/xfs-misc-fixes-for-3.18-1
+    old: ab6978c295b074eb2ba4b06fdf206c7ab4f293e5
+    new: 0000000000000000000000000000000000000000
