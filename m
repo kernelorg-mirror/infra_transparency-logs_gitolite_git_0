@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Tue, 28 Oct 2014 12:59:32 -0000
-Message-Id: <160432938651.22617.5403917138640144495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 28 Oct 2014 13:25:21 -0000
+Message-Id: <160432938660.22617.15227241281291402702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/ima-next
-    old: cafbf71e42afc72bd20ac8a996fc197cf6c93e35
-    new: ef61fbedc475dd53da5152c01cd6543a46e671c3
+  - ref: refs/heads/dsa
+    old: fba7eaeb5d83ef632019a2c945b34c79c833f2eb
+    new: c35bad3a512d5a4b14d63f6f1f2c994c9ffc7171
