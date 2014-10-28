@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Tue, 28 Oct 2014 21:17:54 -0000
-Message-Id: <160432939346.22617.11558030392768406444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 28 Oct 2014 21:18:19 -0000
+Message-Id: <160432939358.22617.13169870550883828975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/xfs-buf-iosubmit
-    old: 8c15612546bce1ecafb7dee3cce8a2a9b560e15e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/urgent-for-mingo
+    old: 0000000000000000000000000000000000000000
+    new: d7e29933969e5ca7c112ce1368a07911f4485dc2
