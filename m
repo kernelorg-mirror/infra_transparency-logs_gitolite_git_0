@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Wed, 29 Oct 2014 18:45:36 -0000
-Message-Id: <160432940907.22617.15997032848826696349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 29 Oct 2014 18:45:19 -0000
+Message-Id: <160432940914.22617.10803289730935237811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/v3.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
-  - ref: refs/tags/v3.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9ce4874112bdd096ff397711cf5f8951a4bac673
+  - ref: refs/heads/for-next
+    old: bcc58e9d307d2099f34a4792c754eaef0e429e78
+    new: 5d6e8adcc3c12fc9b1fa2dc43166cad4c0631ac6
