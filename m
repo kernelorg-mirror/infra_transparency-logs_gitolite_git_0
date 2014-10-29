@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Wed, 29 Oct 2014 10:31:58 -0000
-Message-Id: <160432939937.22617.3016498850132838260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
+Date: Wed, 29 Oct 2014 10:34:51 -0000
+Message-Id: <160432939944.22617.6614534027141315210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: rw
+repo: pub/scm/linux/kernel/git/rw/misc
 changes:
-  - ref: refs/heads/for-next
-    old: bae09893f6a5260c7030499ddfd0911899ae3d0c
-    new: 31692c5fe617d28d8099a9308d345e26f3e22dca
+  - ref: refs/heads/ubi-current
+    old: cd5bb12d187e091e5ce8ab1e994e7df3a59714ec
+    new: 9ddc9060fd30d0bdb938f9e491be1f98e04f388b
