@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josh/linux
-Date: Wed, 29 Oct 2014 21:12:00 -0000
-Message-Id: <160432941131.22617.14742074082797123467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 29 Oct 2014 21:22:43 -0000
+Message-Id: <160432941141.22617.15563163647410344330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josh
-repo: pub/scm/linux/kernel/git/josh/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/tiny/no-ntp
+  - ref: refs/heads/v3.19-pinctrl/next
     old: 0000000000000000000000000000000000000000
-    new: be1e48a8e48fa7102f67083a74e0fd5644f9e20f
+    new: fab262f5000407ce86a010ab5bc683c01c02d1a6
