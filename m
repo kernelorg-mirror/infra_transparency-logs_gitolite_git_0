@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 29 Oct 2014 18:35:48 -0000
-Message-Id: <160432940899.22617.13257021023341517644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 29 Oct 2014 18:45:36 -0000
+Message-Id: <160432940907.22617.15997032848826696349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: d56109020d93337545dd257a790cb429a70acfad
-    new: b2ed64a97430a26a63c6ea91c9b50e639a98dfbc
+  - ref: refs/tags/v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
+  - ref: refs/tags/v3.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9ce4874112bdd096ff397711cf5f8951a4bac673
