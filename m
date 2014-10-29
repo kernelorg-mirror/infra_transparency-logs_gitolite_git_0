@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 29 Oct 2014 12:53:05 -0000
-Message-Id: <160432940339.22617.6611371048351623681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 29 Oct 2014 12:57:11 -0000
+Message-Id: <160432940348.22617.15060640665561460581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo
-    old: 9d908274842c0ceca18b00850d5b71f2d08cb597
-    new: a942c5b5f3635785c4c343041d6ae2e9d3c9bdba
+  - ref: refs/heads/master
+    old: 2f0f1b0bbc0aae6b5f54c64d911eb6b09030798d
+    new: 5cac9e14ecadc21cc5a903101135d07eb3fa60e2
