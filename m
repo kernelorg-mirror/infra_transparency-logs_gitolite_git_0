@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Wed, 29 Oct 2014 15:18:54 -0000
-Message-Id: <160432940585.22617.11507263248367237110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Wed, 29 Oct 2014 15:19:08 -0000
+Message-Id: <160432940596.22617.1957545254168596631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/master
-    old: f75af9e15bafb62cb5b090b3a6f2791eae2996b9
-    new: b27be6ecab4aeb6dfd493f94dd9581888d63bd13
+  - ref: refs/heads/for-3.19
+    old: 9f295664e2f2cdf53c596f74bcf3f644cae9fecc
+    new: 56e4dea81a55c338eede625f715c7fa21f1a28c4
+  - ref: refs/heads/for-next
+    old: 9f295664e2f2cdf53c596f74bcf3f644cae9fecc
+    new: 56e4dea81a55c338eede625f715c7fa21f1a28c4
