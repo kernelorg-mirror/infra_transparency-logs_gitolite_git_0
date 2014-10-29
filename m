@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 29 Oct 2014 02:16:36 -0000
-Message-Id: <160432939608.22617.7733139267994394716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Wed, 29 Oct 2014 02:21:38 -0000
+Message-Id: <160432939615.22617.14944855162056899556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/for-linus
-    old: dbc335d2dc3c437649eb6b39f4e9aee2a13eb0af
-    new: 3b1deef6b1289a99505858a3b212c5b50adf0c2f
+  - ref: refs/heads/dev
+    old: cac7f2429872d3733dc3f9915857b1691da2eb2f
+    new: b790865590c85e0720841ef05df72999111de25a
