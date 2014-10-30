@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Thu, 30 Oct 2014 13:56:40 -0000
-Message-Id: <160432941828.22617.15663027181580144255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 30 Oct 2014 14:17:21 -0000
+Message-Id: <160432941838.22617.7117272880699319967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/intel/adsp-v3.18
-    old: be755badc04851408690e79438ceaacff3995cf1
-    new: c44163e20979ab161e1d00dd567034b61845f9eb
+  - ref: refs/heads/dm-for-3.19
+    old: 8765638a6ae4d20d19e917189396c23b9d858ff6
+    new: 749b9a8928f0057a83e2398c43c43f434ee917b5
