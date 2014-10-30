@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 30 Oct 2014 06:33:53 -0000
-Message-Id: <160432941533.22617.11625912769110897463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 30 Oct 2014 06:36:38 -0000
+Message-Id: <160432941541.22617.2852863217749914266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot
-    old: 271fe76c0bbc3194c411b9eb06f85c431eb0aab1
-    new: d37e3959c67c158ea4be73b6d191bdbcbf0595be
-  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot-merge.wip
-    old: 2df6db46324dce0c23c5979bffae5318a1b3fa2e
-    new: 4f08d6243cefcb686dcc0cb4ee6a002183b68152
-  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot18-merge
-    old: 0000000000000000000000000000000000000000
-    new: 0eebf5c6bcbea06eae20ea4393ea43269989aa97
-  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot18
-    old: 0000000000000000000000000000000000000000
-    new: f5f2b531d9e5c7f9e87aa3c22fd6bd0708cde4fa
+  - ref: refs/heads/perf/core
+    old: cc6cd47e7395bc05c5077009808b820633eb3f18
+    new: 05b2537e8dc778bb00284f8fc86b83797b8f1d37
+  - ref: refs/heads/perf/urgent
+    old: 1776b10627e486dd431fe72d8d47e5a865cf65d1
+    new: d785452c9972fac2808479eb561d5c426b6e7d3b
