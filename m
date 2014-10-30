@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Thu, 30 Oct 2014 18:55:19 -0000
-Message-Id: <160432942312.22617.10978896612032573528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Thu, 30 Oct 2014 18:58:55 -0000
+Message-Id: <160432942319.22617.4951128326843806806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
   - ref: refs/heads/master
-    old: 482878a1a7758221a34413944e9139104ed487ee
-    new: e348a2398970c8fa7443cabacfdc9c576b62639f
+    old: 61ed53deb1c6a4386d8710dbbfcee8779c381931
+    new: 01cfa0a4ed82132abb6dc7bcb126eaf499cb8af0
