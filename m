@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Thu, 30 Oct 2014 08:03:46 -0000
-Message-Id: <160432941618.22617.12401139112256539220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 30 Oct 2014 08:50:16 -0000
+Message-Id: <160432941629.22617.2712873443130087134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/sound-3.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ca3f44d8765dead9ca4393c686700abcf4c7990e
+  - ref: refs/heads/master
+    old: f6a27623d0cf132cb4acd9ad6d1f674d21d1b2ff
+    new: a4d854c4ba4993df28faf8b3526204c04ac4c1e3
