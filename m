@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josh/linux
-Date: Wed, 29 Oct 2014 23:52:07 -0000
-Message-Id: <160432941319.22617.831043751820215391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 30 Oct 2014 00:14:16 -0000
+Message-Id: <160432941327.22617.1624930087571863516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josh
-repo: pub/scm/linux/kernel/git/josh/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/tiny/no-legacy-cpu-model-names
-    old: 0000000000000000000000000000000000000000
-    new: 466f883656c8abbb72dcbaa96d2cb98535f40ddd
+  - ref: refs/heads/master
+    old: d506aa68c23db708ad45ca8c17f0d7f5d7029a37
+    new: a7ca10f263d7e673c74d8e0946d6b9993405cc9c
