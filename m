@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Fri, 31 Oct 2014 16:46:54 -0000
-Message-Id: <160432943642.22617.14120221102909332958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/prtconfs
+Date: Fri, 31 Oct 2014 16:57:25 -0000
+Message-Id: <160432943649.22617.16535155284530140237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: davem
+repo: pub/scm/linux/kernel/git/davem/prtconfs
 changes:
   - ref: refs/heads/master
-    old: debd9734bc23108f37c6f62914cb5f9e16da20cc
-    new: 2a20a9d31dfec4ac2f431ef8eed55b104a1d50b6
+    old: cff4bb1980c3a53aae50b87cccb5fa9d5c73cf55
+    new: f2c26e747eca5e60f8026c1c1dc6694a988c9297
