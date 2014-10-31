@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Fri, 31 Oct 2014 20:46:38 -0000
-Message-Id: <160432944055.22617.14677215523234297298@gitolite.kernel.org>
+Date: Fri, 31 Oct 2014 20:47:00 -0000
+Message-Id: <160432944063.22617.1221293017124200635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,30 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master
-    old: 7f0d32e0c1a7a23216a0f2694ec841f60e9dddfd
-    new: c3351dfabf5c78fb5ddc79d0f7b65ebd9e441337
-  - ref: refs/heads/nomadik-dma
-    old: 5f036b9fee7ee22f1cf7ed4d09354f9fadb885d8
-    new: 206d9db41453ad18a709d86ca5c1fba79191043b
-  - ref: refs/heads/lis3lv02dl
+  - ref: refs/tags/v3.17
     old: 0000000000000000000000000000000000000000
-    new: e49468f1959776a9ec0fc2ec242e1f7efc6db681
-  - ref: refs/heads/nhk-dt-base
+    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/tags/v3.17-rc1
     old: 0000000000000000000000000000000000000000
-    new: 451f2334f09c4387dcd51a628eda534ed7f66d2a
-  - ref: refs/heads/nhk15
+    new: cda2a78ee899e0a509d2a6a71bd229748d754c88
+  - ref: refs/tags/v3.17-rc2
     old: 0000000000000000000000000000000000000000
-    new: a7ef9ea1c1ba5274a0d12ea5cd6919c076c10ddb
-  - ref: refs/heads/nomadik-dma-callback-sync-hack
+    new: 4dfe46edb15c8b9b9accb3653a139e259be1b36b
+  - ref: refs/tags/v3.17-rc3
     old: 0000000000000000000000000000000000000000
-    new: 443a9882a6f231c9614fc927e22574219dbc859f
-  - ref: refs/heads/pl08x-dma
+    new: 3c41a10e18914987b1b722c02f72f0f956be3904
+  - ref: refs/tags/v3.17-rc4
     old: 0000000000000000000000000000000000000000
-    new: bb17d89555c6e6fa895dba8dea83d7517a902897
-  - ref: refs/heads/test
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+  - ref: refs/tags/v3.17-rc5
     old: 0000000000000000000000000000000000000000
-    new: f00bc91cfcc66619f173b41e3c96a2200abbe26b
+    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
+  - ref: refs/tags/v3.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
+  - ref: refs/tags/v3.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
+  - ref: refs/tags/v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
