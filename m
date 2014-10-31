@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 31 Oct 2014 20:04:08 -0000
-Message-Id: <160432943896.22617.11706928129498289261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-next
+Date: Fri, 31 Oct 2014 20:08:01 -0000
+Message-Id: <160432943903.22617.14111909487009928718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-next
 changes:
-  - ref: refs/heads/topic/pcm-locking
-    old: aa8edd8ca6a110349b00e360823c64e8cd106289
-    new: 96ba11f7a6d57e3cd23a072d49dbad98c6d67c1d
+  - ref: refs/tags/master-2014-10-31
+    old: 0000000000000000000000000000000000000000
+    new: 6bc6c49f1e2f3ab1bec05d1c08aad219ab4eb5d0
