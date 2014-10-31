@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 31 Oct 2014 08:31:25 -0000
-Message-Id: <160432943000.22617.17609620639820856432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+Date: Fri, 31 Oct 2014 08:35:28 -0000
+Message-Id: <160432943008.22617.7428534891819650264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
 changes:
-  - ref: refs/heads/for-next
-    old: ce40a6d3ad2a2b1da619db850b00940181e3f188
-    new: 4c41421657a3760056976fd517e7e6b3615febb3
+  - ref: refs/heads/build
+    old: 194422b835987baa30a56e8b8c4ba18e7efd9ab0
+    new: 08c57df70cfbf73a305c176f54a0be9debfd163f
