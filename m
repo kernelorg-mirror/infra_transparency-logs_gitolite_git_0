@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Fri, 31 Oct 2014 08:03:38 -0000
-Message-Id: <160432942962.22617.11377290287033590264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 31 Oct 2014 08:20:59 -0000
+Message-Id: <160432942973.22617.8706346251531290772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/master
-    old: 75fbfd33234a71556bec34b099d98f970190905d
-    new: f0c65567b3c1b23f79e8a49139580a3872a68d1f
+  - ref: refs/heads/fixes
+    old: a0bf56078ac9aac5a1878a2a3572c7a88d61d6ee
+    new: 5673eee62cd61ced8e0799ac2133a395d188bd07
