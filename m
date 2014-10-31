@@ -1,40 +1,64 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Fri, 31 Oct 2014 20:47:00 -0000
-Message-Id: <160432944063.22617.1221293017124200635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 31 Oct 2014 20:49:20 -0000
+Message-Id: <160432944070.22617.3868360761343243955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/tags/v3.17
+  - ref: refs/heads/v3.14-rt
     old: 0000000000000000000000000000000000000000
-    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
-  - ref: refs/tags/v3.17-rc1
+    new: 98a86c73c8828ba724eafaef832d71e3c909fb73
+  - ref: refs/tags/v3.10.59
     old: 0000000000000000000000000000000000000000
-    new: cda2a78ee899e0a509d2a6a71bd229748d754c88
-  - ref: refs/tags/v3.17-rc2
+    new: e15c1c07aa2353a88e53e9b5ce1e26e0470eacf6
+  - ref: refs/tags/v3.14.12-rt9
     old: 0000000000000000000000000000000000000000
-    new: 4dfe46edb15c8b9b9accb3653a139e259be1b36b
-  - ref: refs/tags/v3.17-rc3
+    new: aef205912efd80797f9675ab0828227ad574df7b
+  - ref: refs/tags/v3.14.13-rt10
     old: 0000000000000000000000000000000000000000
-    new: 3c41a10e18914987b1b722c02f72f0f956be3904
-  - ref: refs/tags/v3.17-rc4
+    new: b066ceb424887cdc9bee9ce5ab09e0cd3880a39d
+  - ref: refs/tags/v3.14.14-rt11
     old: 0000000000000000000000000000000000000000
-    new: 13360dd4297b38addd25d433d174d5b0a93a202f
-  - ref: refs/tags/v3.17-rc5
+    new: 37163b7c14cc37240a2114a721cfaaf87ba240dc
+  - ref: refs/tags/v3.14.15-rt12
     old: 0000000000000000000000000000000000000000
-    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
-  - ref: refs/tags/v3.17-rc6
+    new: c7f38396a1d9eb98a1d5c6b81e6a3ad1ba4d6113
+  - ref: refs/tags/v3.14.16-rt13
     old: 0000000000000000000000000000000000000000
-    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
-  - ref: refs/tags/v3.17-rc7
+    new: d072480f4acafa437be160c2d41d9a1b5f7176af
+  - ref: refs/tags/v3.14.17-rt14
     old: 0000000000000000000000000000000000000000
-    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
-  - ref: refs/tags/v3.18-rc1
+    new: 1f3210a8f6c21623853e47f8ece745e64a24781d
+  - ref: refs/tags/v3.14.18-rt15
     old: 0000000000000000000000000000000000000000
-    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
+    new: f5d512a53ab23389c181207d89c8ef698e930642
+  - ref: refs/tags/v3.14.19-rt16
+    old: 0000000000000000000000000000000000000000
+    new: b5bc1f5b395e513b95d54edce1bc1fe06cc30e2d
+  - ref: refs/tags/v3.14.20-rt17
+    old: 0000000000000000000000000000000000000000
+    new: 5a5d9c3a0d1c6b8919056f0bd98c027b6bd15b25
+  - ref: refs/tags/v3.14.21-rt18
+    old: 0000000000000000000000000000000000000000
+    new: 9cd3bdd082cc5b2e824d514951ac2467a3af5624
+  - ref: refs/tags/v3.14.22-rt19
+    old: 0000000000000000000000000000000000000000
+    new: c2b3a669f0bc7071551d897e500fa10c006bcf8b
+  - ref: refs/tags/v3.14.23
+    old: 0000000000000000000000000000000000000000
+    new: ab759068067684675bcbecd18df9a6c0f9fbc629
+  - ref: refs/tags/v3.14.23-rt20
+    old: 0000000000000000000000000000000000000000
+    new: a67278166b33873fe4606b896546b33b3320c33f
+  - ref: refs/tags/v3.16.7
+    old: 0000000000000000000000000000000000000000
+    new: 6c11524352981b8276e8ded1c7b962a019f7967d
+  - ref: refs/tags/v3.17.2
+    old: 0000000000000000000000000000000000000000
+    new: 46031e827838c57c606eb383928d872a931be75e
