@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 31 Oct 2014 16:28:00 -0000
-Message-Id: <160432943462.22617.16293824165628716663@gitolite.kernel.org>
+Date: Fri, 31 Oct 2014 16:28:10 -0000
+Message-Id: <160432943473.22617.8746765771300826285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/gcc-bug
-    old: 848ba434db1cbf0d867798734d9b5e20f147425f
-    new: 598fbab55c5ca7c32de5c661c159a0f4e5107ba6
+  - ref: refs/heads/kaslr/4G
+    old: 0000000000000000000000000000000000000000
+    new: 8d9b43d247196c096fa6e4bd114cb05a30454264
