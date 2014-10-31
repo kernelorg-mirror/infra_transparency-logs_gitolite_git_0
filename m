@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 31 Oct 2014 06:32:36 -0000
-Message-Id: <160432942907.22617.5973623729199363587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 31 Oct 2014 06:40:25 -0000
+Message-Id: <160432942918.22617.1303622451724195243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/for-linus
-    old: ae529b3043f79c6c49f7847a1452d711f6b61c6e
-    new: cb61682dd900f0305efe20435ee5461c1f7238e9
+  - ref: refs/heads/fixes
+    old: a7ca10f263d7e673c74d8e0946d6b9993405cc9c
+    new: a0bf56078ac9aac5a1878a2a3572c7a88d61d6ee
