@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
-Date: Sun, 02 Nov 2014 22:45:42 -0000
-Message-Id: <160432945376.22617.4818527359254549121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 02 Nov 2014 23:00:37 -0000
+Message-Id: <160432945383.22617.12249329264583356979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sage
-repo: pub/scm/linux/kernel/git/sage/ceph-client
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 0bc62284ee3f2a228c64902ed818b6ba8e04159b
-    new: e9226d7c9f1d83278d78675d51acc07e1a78cb27
+  - ref: refs/heads/master
+    old: 3c43de0ffd58f1d2ada3e6804fe66fdf85ccb2e5
+    new: 81d92dc117bf9954f24a8d88c2d1ef26bd13ecc7
