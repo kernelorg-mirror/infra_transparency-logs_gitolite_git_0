@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Sun, 02 Nov 2014 10:12:04 -0000
-Message-Id: <160432945132.22617.8723095748774841296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Sun, 02 Nov 2014 10:24:02 -0000
+Message-Id: <160432945142.22617.5454029990304437380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/master
-    old: 69a77b5c2d78f6c789955c32e2d090153f992b39
-    new: bca6bbaf496f45ce3a3eea8ae2153ef73009b6b8
+  - ref: refs/tags/ras_for_3.19
+    old: 0000000000000000000000000000000000000000
+    new: d84f595a9c41e7b3659810618d1844c1a6851be7
