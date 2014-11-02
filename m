@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sun, 02 Nov 2014 05:05:11 -0000
-Message-Id: <160432945016.22617.12425764486821423178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sun, 02 Nov 2014 07:03:56 -0000
+Message-Id: <160432945026.22617.15440532139157889800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/origin
-    old: 0000000000000000000000000000000000000000
-    new: e995f5c7b2c41d48571646c3df3ea9aa794c4131
-  - ref: refs/tags/v3.17
-    old: 0000000000000000000000000000000000000000
-    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
-  - ref: refs/tags/v3.17-rc6
-    old: 0000000000000000000000000000000000000000
-    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
-  - ref: refs/tags/v3.17-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
-  - ref: refs/tags/v3.18-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
-  - ref: refs/tags/v3.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9ce4874112bdd096ff397711cf5f8951a4bac673
+  - ref: refs/heads/master
+    old: 41e7ed64d86db351a94063596b478a0bfc040258
+    new: 64a249be40b6e56f5204717ace8560a7257e098f
