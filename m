@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sun, 02 Nov 2014 17:19:23 -0000
-Message-Id: <160432945274.22617.10153731282300461527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sun, 02 Nov 2014 19:07:03 -0000
+Message-Id: <160432945285.22617.5902566628917034991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: f16f37233f87fb2758c9a2181fde4d97b93a418a
-    new: 2c70c057d6ec376ceb4571aad322b29155154edb
+    old: 78d406b77ad1e2b7e810f655129143fc2b5406d7
+    new: 477147b9827960cb0d639bb5c9a352b970434f93
