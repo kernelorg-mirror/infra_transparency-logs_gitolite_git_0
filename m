@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sun, 02 Nov 2014 10:24:02 -0000
-Message-Id: <160432945142.22617.5454029990304437380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sun, 02 Nov 2014 11:09:16 -0000
+Message-Id: <160432945149.22617.11694998455961337769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/ras_for_3.19
-    old: 0000000000000000000000000000000000000000
-    new: d84f595a9c41e7b3659810618d1844c1a6851be7
+  - ref: refs/heads/topic/intel
+    old: c1e99c913be4294e63b5e74b197b8a8c86e6e67b
+    new: 22a236b4d07b5c5cfdc5db9e87d479d32281cfe6
