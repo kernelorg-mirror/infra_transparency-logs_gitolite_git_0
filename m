@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Mon, 03 Nov 2014 14:20:09 -0000
-Message-Id: <160432946203.22617.6041857420196505204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 03 Nov 2014 14:36:06 -0000
+Message-Id: <160432946211.22617.12769185213318969288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/build
-    old: 06f8dd05ff893d4b18d5690df0009a58a0df60c2
-    new: 42fc3162bdd5177dd7d5c665c60a5be6add5c165
+  - ref: refs/tags/renesas-drivers-2014-11-03-v3.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 542132205d5af4ba409ec5bb2e625ac2b36fa7c9
+  - ref: refs/tags/renesas-devel-20141030-v3.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f62822ff12adf905e6651b21510790ab535d1fa0
+  - ref: refs/tags/v3.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 9661ddfd3ad0bb4cee8ec6659331271eec7bd738
