@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 03 Nov 2014 17:50:49 -0000
-Message-Id: <160432946532.22617.6415334234532376945@gitolite.kernel.org>
+Date: Mon, 03 Nov 2014 17:51:47 -0000
+Message-Id: <160432946547.22617.3307671740496137826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,189 +11,90 @@ service: git-receive-pack
 user: olof
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/at91/cleanup
-    old: 2626063f86cdce500153e8550334b9331421dc6f
+  - ref: refs/heads/at91/dt3
+    old: 4dd7933ad606af457bc85b1afdaaac68aa993abf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/cleanup2
-    old: d07a1ecdfb96b26dd665b54fee22fc7417b1cb08
+  - ref: refs/heads/at91/fixes-non-critical
+    old: cfa1950e6c6b72251e80adc736af3c3d2907ab0e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/defconfig
-    old: 7cc5f270ee6e271df466f9d3c1c4522593002ac4
+  - ref: refs/heads/at91/soc
+    old: 5db722eeba0051c68e638114f6720e715b03cd2c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/drivers
-    old: 405a72c5e78b5c560c8b2711d4000fa5eb063e1b
+  - ref: refs/heads/at91/soc2
+    old: 02037a9719fa89b7e5dc25cb22afc06c4eae406e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/drivers2
-    old: b052ff30cd450c91a32e8e928979bca021462996
+  - ref: refs/heads/broadcom/bcm63138
+    old: e076e96227ef6b5b66cfdd79e75401bd2f6d532f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/dt
-    old: 464d6e18639c4347dafd8dbcee270674dd3d8fba
+  - ref: refs/heads/hisi/hix5hd2-dt
+    old: 610bd8722ef40b649b51f01045c5d1903f41b583
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/dt2
-    old: 5f8157309624929e05ece846d3ca8a3a64988378
+  - ref: refs/heads/keystone/dt
+    old: b2ed7d98e1c7098f452cf95ab69211a2f8e02ac8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/davinci/board
-    old: 9e9bc235580829e3a06ccd13aa10110478c2e093
+  - ref: refs/heads/keystone/dt2
+    old: 45aa70d1f77e3b88f776a34cf2b38858d922ca9b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/davinci/dt
-    old: 3f526696e7840239844fc7ff9b5cf014d7192c42
+  - ref: refs/heads/mvebu/dt2
+    old: 32c741d07f7fdb1974eb07420fc143d479bfe19f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/depends/mfd-ib
-    old: bd597f47ca4bf7a522a0298a95c7f9b2f0a75b9e
+  - ref: refs/heads/next/arm64
+    old: 18ef9fefd3ef73279cd144bdb24cfd2683ff0492
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/hisi/d01
-    old: c9a1df48a97ac9141540f177e4293a9966348f8c
+  - ref: refs/heads/omap/cleanup
+    old: 3d0cb73e9c85e60206ea9d5191bc0b9a0c4c8a99
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/imx/cleanup
-    old: 64d14a31d5410ea34641c41795e0ba222bda740c
+  - ref: refs/heads/omap/dt2
+    old: f53e3c538da314913e5d3d82c9610f8da42bd894
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/imx/dt
-    old: 2b2244a3e7c3d537f436a3580999b3032628d17d
+  - ref: refs/heads/omap/intc2
+    old: 64d5947b9ee1284b38b8e212e7c94024452b2bb4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/imx/soc
-    old: 64546e9fe3a5b8cf62c946521c71d0532d399850
+  - ref: refs/heads/omap/soc2
+    old: 1306c08a7cd7e6136490ab2bc728d2c39741003e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/integrator/soc
-    old: 684284b64aae96c8d5de0dc0d6e4b72f8b3502ce
+  - ref: refs/heads/pxa/fix-abi
+    old: 7a08cf77dbb976cec39c300201cebfee94552f54
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/keystone/soc-ti
-    old: e0c524049f8279d00d2fbd4748b03234a2726fdd
+  - ref: refs/heads/pxa/pxa3xx-ssp-name
+    old: 0da0e227477fdf7c7712ab973621630ba88aebcb
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/lpc32xx/defconfig
-    old: 4884f769e65b2b02bfdafb9f64217844dfa3d84f
+  - ref: refs/heads/qcom/defconfig
+    old: 3b6357a79b7b0a2c3b31c5c92d5dd0c51cda0391
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/msm/cleanup
-    old: 77cfe68e2808be01497124c1fa889322b483650c
+  - ref: refs/heads/renesas/dt5
+    old: 08adafd4a1f8c9b6e2c49d955a0e45743c9ffd9a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/mvebu/defconfig
-    old: e4d223bb9bd3ac5fa87ead246f5a7e1019b1faea
+  - ref: refs/heads/renesas/soc5
+    old: 8237f9e5c38098aeb8570a77bacd0fe0ebc61dfa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/mvebu/dt
-    old: 5b1e9e80c044442cc80eb6bb03b11165515eedb8
+  - ref: refs/heads/samsung/cleanup
+    old: f6361c6b3880063c2248d4e453331e3dc1efbf83
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/mvebu/fixes-3.17
-    old: ace8578182dc347b043c0825b9873f62fdaa5b77
+  - ref: refs/heads/samsung/dt
+    old: 9b02732643d9f4b92b14f5ec041c166bd36033fc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/mvebu/soc
-    old: 9d06d34bcc62f4cc3679704ac42cff5b44a97c6e
+  - ref: refs/heads/sunxi/defconfig
+    old: 9524fa523e10c75750962c4079e6d002d7487280
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/next/cleanup
-    old: 05301fe7de11dac87638f1728f8ee8b31bc1cf31
+  - ref: refs/heads/sunxi/dt
+    old: d07fe967189ff7c32f5a78b4f28c2ccbab850091
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/next/defconfig
-    old: a41988a050c0d77f8100ccc576d413a28797fa79
+  - ref: refs/heads/sunxi/rtc
+    old: 64a1925c00706253aa887431fc45f96db48aa727
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/next/drivers
-    old: fa637bf0595ee1796d728a0d33b6b7fff12e1f3d
+  - ref: refs/heads/tegra/defconfig
+    old: b82daf87a82fc2261f86f48d1bd0706da9e4a675
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/next/dt
-    old: ee48874d4aa50d9c4921b44a38dc33110b90638b
+  - ref: refs/heads/tegra/dt
+    old: 8e2b9e4df655f3708fb8b712f0e66e6ea700995e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/next/fixes-non-critical
-    old: 5df27823b5552e885e02c1ea0d2f52326d7d710c
+  - ref: refs/heads/tegra/soc
+    old: d37aba521379203b740a2929e6e6f6bd2485f5d7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/next/soc
-    old: d8f0faa339b0beff6e055218e10b2982422db540
+  - ref: refs/heads/zynq/cleanup
+    old: 8097171e19bb69f3e2226827440b71ececa5d74f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/dt
-    old: d27704d1ec2f9ba06247b402c58a6f2febecef78
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/fixes-non-urgent
-    old: 31957609db529d401658adc2e91ef7df7ea42699
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/intc
-    old: 55601c9f24670ba926ebdd4d712ac3b177232330
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/mailbox
-    old: 75288cc66dc478b32e43970dd6913396526504ae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/soc
-    old: 377fb3f5d9a34b2913939e0620c1c585b5913bab
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/qcom/dt
-    old: edb81ca3bf586ad526ee67b245cb87f7c7142a87
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/qcom/dt2
-    old: aabff7bfe55afd01d71a5f11d4a84bd873c20f5e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/boards
-    old: 3969d6490ba35b01f84bb12472c29c6029f7298b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/cleanup
-    old: ad8c3af8b75ff26c5c887f2101da653bdcd53a38
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/clk
-    old: 8de078f189da45453d2ed2a04288e329cc169731
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/clk2
-    old: b32c44b93af31e9163514df0f3ac2791972eb124
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/defconfig3
-    old: de46e95cdb8671e2b0728923b8113654779c3ba8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/defconfig4
-    old: 7d984c95723725d26f3961c1655c20256f0affdf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/dt
-    old: d594c9775409a4276133db5e34dbd791329c5eae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/dt-timers
-    old: 9dddfcfacaadb5491b62233b893b510fa00da4e0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/dt-timers2
-    old: 48a0d1e07d99ecfd1e5922dd22986d5813f17207
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/dt2
-    old: f170b97c9ad0b8ba3e99f02cbadc7676383fee09
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/dt3
-    old: 40c488df84f9fbf4b84b4baed6e2cec4a2d946ed
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/dt4
-    old: a742795be9ceae2853ca71f216193f29da151da8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/init-delay
-    old: fc35ca258c079411b64ed94e517eb04e7d89bc44
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/kconfig-cleanups
-    old: 13298fbbdb3f6a0ef55419dc048e064c7a7b0ef8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/maintainers
-    old: f7b98477f613a69b74ba4a715856630cc6508c0d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/pm-cleanup
-    old: 834720dbf03819a8b2d0ba5fbe01d008267f9da6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/r8a7740-ccf-and-timers
-    old: 433306747791845677ba662435a9bbbafaa21df3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/r8a7740-multiplatform
-    old: 968d1af17b01b5eb343e17f64281561e1e169bb6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/soc
-    old: 5ac9e7f35db00e630c9f95a1f73ac329371cdbbf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/soc2
-    old: 86155b35d173317518458c6f9c0a3ea8c5324bed
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/soc3
-    old: 5923abb205e05773e0bb16c7ca4c0b41dbeec40e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/soc4
-    old: 1370078db37de2aa5e906ae2b5dbbb6ba289adb4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/rockchip/dma
-    old: ac42f481b75b98076b47fac60796657508f80abe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/rockchip/dt2
-    old: 6051ddd4f94894cce8fde3aa29f90ae6c567fc46
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/rockchip/dts1
-    old: f23a6179d45e9d144bf2eb2bd82b2f1270f85fcf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga/dt
-    old: 75a41826e2c5dc1dc0fd5195fc29b031c97337af
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/socfpga/edac
-    old: 71bcada88b0f3c7f11fa5b8a4b30ae66dbfabbf3
+  - ref: refs/heads/zynq/dt
+    old: 6f752f70a3a344af53d0e8100c2f7c15074b0651
     new: 0000000000000000000000000000000000000000
