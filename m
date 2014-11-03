@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 03 Nov 2014 13:28:38 -0000
-Message-Id: <160432946108.22617.16210177664637497994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Mon, 03 Nov 2014 13:30:11 -0000
+Message-Id: <160432946116.22617.1324480383798713085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/for-3.18/upstream-fixes
-    old: 5989a55a4c9aafba8b152c6bf52244510c2b88b9
-    new: fa51ee1085d6f2fa344d4ba64faadc9c6db0a3f1
+  - ref: refs/heads/master
+    old: 7f2ac8fb31896c9fb70dbd2a2e6642b79996fc13
+    new: 31b8b343e019e0a0c57ca9c13520a87f9cab884b
