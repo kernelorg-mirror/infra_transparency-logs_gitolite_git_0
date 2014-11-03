@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 03 Nov 2014 23:57:37 -0000
-Message-Id: <160432947196.22617.15815523198567076378@gitolite.kernel.org>
+Date: Mon, 03 Nov 2014 23:59:09 -0000
+Message-Id: <160432947203.22617.17908187793143250740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/renesas-boards-cleanups2-for-v3.19
+  - ref: refs/tags/renesas-koelsch-board-removal-for-v3.19
     old: 0000000000000000000000000000000000000000
-    new: 54fea7e347bca1679f83fd58d274e1e3adbf4326
+    new: cbd34e3e36471a6c2365e75f6d1ba0b54e222d5d
