@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 03 Nov 2014 10:08:20 -0000
-Message-Id: <160432945840.22617.2670865974112840177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 03 Nov 2014 10:09:41 -0000
+Message-Id: <160432945851.22617.2867395797147931637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/kvm-s390-20141103
+  - ref: refs/heads/perf/mfleming_cqm_1
     old: 0000000000000000000000000000000000000000
-    new: 2bb540d3a5f039c1c2f38b3710f88091f85032ae
+    new: 80dd2dcd7c9195788c9bcccde8f9e8c3d489a917
