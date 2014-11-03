@@ -1,100 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 03 Nov 2014 17:51:47 -0000
-Message-Id: <160432946547.22617.3307671740496137826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Mon, 03 Nov 2014 18:02:29 -0000
+Message-Id: <160432946555.22617.2285299975109694280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/at91/dt3
-    old: 4dd7933ad606af457bc85b1afdaaac68aa993abf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/fixes-non-critical
-    old: cfa1950e6c6b72251e80adc736af3c3d2907ab0e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/soc
-    old: 5db722eeba0051c68e638114f6720e715b03cd2c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/at91/soc2
-    old: 02037a9719fa89b7e5dc25cb22afc06c4eae406e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/broadcom/bcm63138
-    old: e076e96227ef6b5b66cfdd79e75401bd2f6d532f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/hisi/hix5hd2-dt
-    old: 610bd8722ef40b649b51f01045c5d1903f41b583
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/keystone/dt
-    old: b2ed7d98e1c7098f452cf95ab69211a2f8e02ac8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/keystone/dt2
-    old: 45aa70d1f77e3b88f776a34cf2b38858d922ca9b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/mvebu/dt2
-    old: 32c741d07f7fdb1974eb07420fc143d479bfe19f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/next/arm64
-    old: 18ef9fefd3ef73279cd144bdb24cfd2683ff0492
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/cleanup
-    old: 3d0cb73e9c85e60206ea9d5191bc0b9a0c4c8a99
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/dt2
-    old: f53e3c538da314913e5d3d82c9610f8da42bd894
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/intc2
-    old: 64d5947b9ee1284b38b8e212e7c94024452b2bb4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/omap/soc2
-    old: 1306c08a7cd7e6136490ab2bc728d2c39741003e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pxa/fix-abi
-    old: 7a08cf77dbb976cec39c300201cebfee94552f54
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pxa/pxa3xx-ssp-name
-    old: 0da0e227477fdf7c7712ab973621630ba88aebcb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/qcom/defconfig
-    old: 3b6357a79b7b0a2c3b31c5c92d5dd0c51cda0391
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/dt5
-    old: 08adafd4a1f8c9b6e2c49d955a0e45743c9ffd9a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/renesas/soc5
-    old: 8237f9e5c38098aeb8570a77bacd0fe0ebc61dfa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/samsung/cleanup
-    old: f6361c6b3880063c2248d4e453331e3dc1efbf83
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/samsung/dt
-    old: 9b02732643d9f4b92b14f5ec041c166bd36033fc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sunxi/defconfig
-    old: 9524fa523e10c75750962c4079e6d002d7487280
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sunxi/dt
-    old: d07fe967189ff7c32f5a78b4f28c2ccbab850091
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/sunxi/rtc
-    old: 64a1925c00706253aa887431fc45f96db48aa727
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/tegra/defconfig
-    old: b82daf87a82fc2261f86f48d1bd0706da9e4a675
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/tegra/dt
-    old: 8e2b9e4df655f3708fb8b712f0e66e6ea700995e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/tegra/soc
-    old: d37aba521379203b740a2929e6e6f6bd2485f5d7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/zynq/cleanup
-    old: 8097171e19bb69f3e2226827440b71ececa5d74f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/zynq/dt
-    old: 6f752f70a3a344af53d0e8100c2f7c15074b0651
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-backlight-next
+    old: b6af73b42219aa6b253ef5c0020eff1019485ffc
+    new: de3d75dc2311a5fe38d189b0c3b95254dd193286
