@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-htmldocs
-Date: Mon, 03 Nov 2014 21:53:10 -0000
-Message-Id: <160432946960.22617.16246936528754002761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Mon, 03 Nov 2014 22:36:58 -0000
+Message-Id: <160432946970.22617.6902990256373458355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-htmldocs
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
   - ref: refs/heads/master
-    old: c14e6ad9a230ad90c84b7f620d87fbe49a2d0342
-    new: 6bc98f21acd99c9e21d29b44300620a04ae9442d
+    old: 3a2f22b7d0cc64482a91529e23c2570aa0602fa6
+    new: 0df1f2487d2f0d04703f142813d53615d62a1da4
