@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Tue, 04 Nov 2014 18:30:44 -0000
-Message-Id: <160432948769.22617.10475387349311877853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 04 Nov 2014 18:54:35 -0000
+Message-Id: <160432948780.22617.5528261983226825309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/next
-    old: 39179cb5b789e0c0275ccb8fa83cfaf9257d1474
-    new: b17275a4a6cc61e0b7da40558ff5c7250fb80917
+  - ref: refs/heads/devel
+    old: ae82d9c09dd721b6976d57b8ce5d5a57df9e91ce
+    new: 7e276fffd14f2c5299d10bd476faf81116ee22a3
