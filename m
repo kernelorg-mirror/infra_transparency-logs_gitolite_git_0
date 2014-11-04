@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 04 Nov 2014 07:54:27 -0000
-Message-Id: <160432947729.22617.1385247638330212628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 04 Nov 2014 08:19:07 -0000
+Message-Id: <160432947739.22617.15160416462032157253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 40abfafdbf53c5c6dae43b4bd47d6769eb3b2ae3
-    new: 2668be1d3b5adc8ae6884db9bb04663556dbada3
+  - ref: refs/heads/imx/dt
+    old: 8e3717f89cac520f8fa3b1b1c0f1f60254927f2e
+    new: 720bcb8b85984635f230e5f6d94a38ddf04a0b01
+  - ref: refs/heads/imx/soc
+    old: 2c6584e43c688944683270441a5b3db85e1ec625
+    new: e88859987e1f52fe887607f4b955a08b28121091
