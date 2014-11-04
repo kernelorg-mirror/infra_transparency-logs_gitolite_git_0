@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 04 Nov 2014 10:39:56 -0000
-Message-Id: <160432947902.22617.699744862949485218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 04 Nov 2014 10:56:06 -0000
+Message-Id: <160432947910.22617.10759878465117755617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/tags/v3.18-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9ce4874112bdd096ff397711cf5f8951a4bac673
-  - ref: refs/tags/v3.18-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 9661ddfd3ad0bb4cee8ec6659331271eec7bd738
+  - ref: refs/heads/for-mfd-next
+    old: 99a9d94ef521fa0ec33abc6b1cb2b680980c022b
+    new: 4a288f1edf333a260622cea8346e38b48525bf92
