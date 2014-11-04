@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Tue, 04 Nov 2014 17:32:17 -0000
-Message-Id: <160432948622.22617.988933899745649413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 04 Nov 2014 17:39:52 -0000
+Message-Id: <160432948629.22617.6675269090575092143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/v3.17.1
-    old: 0000000000000000000000000000000000000000
-    new: 5ef693f605ead1b0782074ca1224d19891ad9114
+  - ref: refs/heads/dev
+    old: 62e1fa7978c2e0b26ba682bc7a9b49a113d7e5c5
+    new: 20a60357c6a3f1d6cd39b647d55b184db95926ce
