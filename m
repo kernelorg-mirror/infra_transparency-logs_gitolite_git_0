@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 04 Nov 2014 12:24:27 -0000
-Message-Id: <160432948047.22617.2004026351548068086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 04 Nov 2014 12:49:12 -0000
+Message-Id: <160432948058.22617.16499503315296953536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 93344f1c6c5d3acae46e615ee81240360feb465f
-    new: 111d176422af5d7a8a80f5a9abef129e63b54108
-  - ref: refs/heads/for-next
-    old: de0f1a3233187076c21c180eed3be73aa341405f
-    new: ea698b9cba941907342dacd715df359c37ef9924
+  - ref: refs/tags/mac80211-next-for-john-2014-11-04
+    old: d4f87add3fef8816af6f3c1d1effa71a7259db86
+    new: 6f78130ffe9b7b49d57b5425cd1ebb46cc9f2171
