@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 04 Nov 2014 13:06:07 -0000
-Message-Id: <160432948085.22617.7478395384340168981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Tue, 04 Nov 2014 13:07:27 -0000
+Message-Id: <160432948096.22617.5932126226581103999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 2d9ea127ef7ec5c9a3d242b29cbeb5719ebee281
-    new: 7bdccacfdcee0cdd1b3d6a859665a21880588ec0
+  - ref: refs/heads/master
+    old: 061d3125ec3b29f2328813190de7308085efddf5
+    new: 1c01090a66f797e8061e1c154ed2d6dc11289edc
