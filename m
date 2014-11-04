@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 04 Nov 2014 00:30:58 -0000
-Message-Id: <160432947381.22617.3209968002855898748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 04 Nov 2014 00:31:43 -0000
+Message-Id: <160432947388.22617.7466311432495404513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: e1e1c271a15f0f58fdb7d525f78f23782bd988f3
-    new: 70b227c7794173ed506b70f5f24e79da393454a0
+  - ref: refs/heads/staging-testing
+    old: c234566f776464594f6b73022497d4f5efd83e46
+    new: 272fe8f51fd8b8cd1637c8d2ca868cbff725405e
