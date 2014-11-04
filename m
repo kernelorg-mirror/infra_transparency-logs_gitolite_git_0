@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 04 Nov 2014 21:58:24 -0000
-Message-Id: <160432949247.22617.17649712738082719043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Tue, 04 Nov 2014 22:08:35 -0000
+Message-Id: <160432949257.22617.8122480890192444492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/master
-    old: 90284c2bc98502362c217c01a2d71dcbb1968abe
-    new: 05006e8c59050b2bab1bfe9cac631505d21122a3
+  - ref: refs/heads/edac-fixes-for-3.18
+    old: 8030122a9ccf939186f8db96c318dbb99b5463f6
+    new: 0000000000000000000000000000000000000000
