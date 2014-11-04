@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 04 Nov 2014 09:08:56 -0000
-Message-Id: <160432947794.22617.9799640995943052223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 04 Nov 2014 09:11:33 -0000
+Message-Id: <160432947803.22617.350668253874390764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/imx-fixes-3.18-2
-    old: 0000000000000000000000000000000000000000
-    new: 939ec4389f0ed7ee8a7fe9d9b46cd8cc8b5a7b79
+  - ref: refs/heads/master
+    old: de4fcbadde68e3429cc533c29abf6fbceda4628f
+    new: 99445245f0b87762e3731045152b26727b1e7342
