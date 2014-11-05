@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 05 Nov 2014 16:36:29 -0000
-Message-Id: <160432950025.22617.622297777562687323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Wed, 05 Nov 2014 17:03:22 -0000
+Message-Id: <160432950033.22617.5693937635365404318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/tags/v3.17-rc7
+  - ref: refs/heads/final-microcode-fixes
     old: 0000000000000000000000000000000000000000
-    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
+    new: 00e24e1a392fb6547159ddc19c027a76c3d71a08
