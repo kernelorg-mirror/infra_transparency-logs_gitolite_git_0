@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Wed, 05 Nov 2014 14:51:07 -0000
-Message-Id: <160432949908.22617.16013265527157121487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Wed, 05 Nov 2014 14:53:12 -0000
+Message-Id: <160432949915.22617.9032507566366852746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/build
-    old: 42fc3162bdd5177dd7d5c665c60a5be6add5c165
-    new: 5de168ec80dbd9167fe81ac686169942ac3f726e
+  - ref: refs/heads/thp/refcounting/v2
+    old: c2c720623407b589371ffaf8a7bd35d97a8ba459
+    new: 1efb36d1758510cae4ad0f2995fb960e03d672f2
