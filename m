@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 05 Nov 2014 01:49:39 -0000
-Message-Id: <160432949518.22617.14542390699534338864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 05 Nov 2014 02:46:52 -0000
+Message-Id: <160432949526.22617.7036657799213241998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/perf/vmlinux-v7
-    old: 0000000000000000000000000000000000000000
-    new: 0a15aa2c494bfc7bfcfb1c644985197719e93957
+  - ref: refs/heads/x86/entry
+    old: b174cde7ff66cae1e12fe43b2b99284b19f4eabf
+    new: 0febb612af4aa6f6f68a000c5002ce25cb1dcc95
