@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 05 Nov 2014 15:13:27 -0000
-Message-Id: <160432949935.22617.11696034477619449613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Wed, 05 Nov 2014 15:30:56 -0000
+Message-Id: <160432949943.22617.10897921048501870121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/fixes
-    old: 0df1f2487d2f0d04703f142813d53615d62a1da4
-    new: 7069a97a14155349545c73084f9f9f6b6380e0f7
+  - ref: refs/heads/testing
+    old: b6d5be57024a8edcc91d0c2549d63c68d67a2257
+    new: db9bf4d6577f23b9a9ee4f70c07a51946ed111a7
