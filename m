@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 05 Nov 2014 22:02:16 -0000
-Message-Id: <160432950643.22617.4462097087873800461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Wed, 05 Nov 2014 22:04:42 -0000
+Message-Id: <160432950654.22617.10986676192707071617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/for-linus
-    old: d8e7d53a2fc14e0830ab728cb84ee19933d3ac8d
-    new: 32f638fc11db0526c706454d9ab4339d55ac89f3
+  - ref: refs/heads/wip-dynamic_protocols
+    old: ea3be321715d8f7cd8193cc51507106b34670fb7
+    new: b270c2730f4db1f7270eab7562a930097fe6de2f
