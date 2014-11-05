@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
-Date: Wed, 05 Nov 2014 21:57:35 -0000
-Message-Id: <160432950626.22617.15760239045457787890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 05 Nov 2014 22:00:23 -0000
+Message-Id: <160432950633.22617.8082595758323228676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/greybus
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/wip-some_fixes
-    old: 0000000000000000000000000000000000000000
-    new: 3334e2d24b2e9bbbaa199616e90de501f3f372a9
+  - ref: refs/heads/master
+    old: 46d3802627f60be1c17659a44c8d2d7a5e247023
+    new: 1f37bf87aa7523d28e7e4c4f7bb5dba98faa3e00
