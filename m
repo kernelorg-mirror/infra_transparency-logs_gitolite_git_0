@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Wed, 05 Nov 2014 18:36:55 -0000
-Message-Id: <160432950164.22617.2764495453288385288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josh/linux
+Date: Wed, 05 Nov 2014 18:55:57 -0000
+Message-Id: <160432950177.22617.3341992263521631552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: josh
+repo: pub/scm/linux/kernel/git/josh/linux
 changes:
-  - ref: refs/tags/iio-fixes-for-3.18b
+  - ref: refs/heads/tiny/no-rhashtable
     old: 0000000000000000000000000000000000000000
-    new: 4f9490b40d52976b6e4293143741c23e13623a92
+    new: 4ecea0db79ef65a425e4251a6b6a50f68fec08e6
