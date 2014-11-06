@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Thu, 06 Nov 2014 20:52:32 -0000
-Message-Id: <160432952431.22617.8725062135831241825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 06 Nov 2014 20:56:56 -0000
+Message-Id: <160432952439.22617.6906124881501043999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/intel/acpi-aggregator
-    old: 1f1d9bad1796c98987c9690bdab5b35bbe171202
-    new: 56b1a107f397aa34660206a0047e153ad71d0a1c
+  - ref: refs/heads/perf/core
+    old: 96d78059d6d9da45d77078a219924304860497f2
+    new: daa01794a4a36a1da1b09a529adec0c8c0b94ab2
