@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/ras/rasd
-Date: Thu, 06 Nov 2014 12:09:13 -0000
-Message-Id: <160432951577.22617.15767335292855093709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
+Date: Thu, 06 Nov 2014 12:27:28 -0000
+Message-Id: <160432951587.22617.10633480663380284967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/utils/ras/rasd
+user: lizf
+repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
 changes:
   - ref: refs/heads/master
-    old: 7c02248c7750de7a16e074baf6f96863f60718df
-    new: 9760c2328f2f77ea16b4d97d768ef4377db6b6a2
+    old: 0dbdb3c6b022cba4c53e20010036364cd109f2bc
+    new: 1e8b4b6248df2d95544921845b2bd4d533d3f7c4
