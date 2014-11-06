@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 06 Nov 2014 11:57:48 -0000
-Message-Id: <160432951566.22617.11678937219323100380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/ras/rasd
+Date: Thu, 06 Nov 2014 12:09:13 -0000
+Message-Id: <160432951577.22617.15767335292855093709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: bp
+repo: pub/scm/utils/ras/rasd
 changes:
   - ref: refs/heads/master
-    old: 9cf4f909110d9d230486ee335918615bab6065da
-    new: 8f806bb1ea30f15db7ca36d1cfa79349f8115302
+    old: 7c02248c7750de7a16e074baf6f96863f60718df
+    new: 9760c2328f2f77ea16b4d97d768ef4377db6b6a2
