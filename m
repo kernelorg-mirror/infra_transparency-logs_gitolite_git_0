@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 06 Nov 2014 00:36:16 -0000
-Message-Id: <160432950929.22617.15234230459407025186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 06 Nov 2014 00:57:59 -0000
+Message-Id: <160432950938.22617.4639542595325534302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/tty-testing
-    old: fa59e25664fc2a9e0fec494e921480e37b9e3c1c
-    new: 1bc8cde46a159c928f62ac48981cf230582e4b78
+  - ref: refs/heads/bleeding-edge
+    old: fbc96199aad350d03f96e750f0b9840af8a54c77
+    new: bd9449fc3331cbf8777e806f4b29d0ea788d0dbf
