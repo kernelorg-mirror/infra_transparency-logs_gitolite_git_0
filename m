@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 07 Nov 2014 03:34:06 -0000
-Message-Id: <160432952727.22617.14930576469279261013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/virtio-serial
+Date: Fri, 07 Nov 2014 04:58:42 -0000
+Message-Id: <160432952738.22617.651214356508559587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: amit
+repo: pub/scm/virt/qemu/amit/virtio-serial
 changes:
   - ref: refs/heads/master
-    old: 9d01412ae76fec5274a3d94a28a3552a742a60dc
-    new: 1f5623106fe8151c98e78a4e241cccd0453abda7
+    old: 745d32d12f10badaafd26088c616025ebfe223fe
+    new: 7eb7311427a6e2a9e080c1224f86a897f077282f
