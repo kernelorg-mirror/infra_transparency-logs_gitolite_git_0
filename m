@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Sat, 08 Nov 2014 02:50:03 -0000
-Message-Id: <160432954169.22617.9560185115826735215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 08 Nov 2014 04:33:12 -0000
+Message-Id: <160432954176.22617.2545064577020604770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/verify-trigger
-    old: 0000000000000000000000000000000000000000
-    new: fb1fd4504622fe356c8bfd23d159b4a0329209de
+  - ref: refs/heads/poweroff-handler
+    old: 86f6dddf5eec3709487bb6978a5f2dfb42b9029c
+    new: 87a1bcfcb414a813e9054364198a5b63fd4a0348
