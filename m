@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Sat, 08 Nov 2014 16:33:37 -0000
-Message-Id: <160432954338.22617.9091383432299337146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 08 Nov 2014 16:53:48 -0000
+Message-Id: <160432954346.22617.6296198694668901734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: d05a2b4cd97071462e77e6a7a8f109c36307182a
-    new: 6e5aafb27419f32575b27ef9d6a31e5d54661aca
+  - ref: refs/heads/master
+    old: 3c280e1649d2dfd6001c5e30c82a5907e45fec60
+    new: 149e0e51da7b072a69945f819c2696d604876bce
