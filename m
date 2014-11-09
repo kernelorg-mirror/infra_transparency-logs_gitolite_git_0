@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Sun, 09 Nov 2014 18:01:05 -0000
-Message-Id: <160432954776.22617.15621449448361572941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 09 Nov 2014 18:50:38 -0000
+Message-Id: <160432954783.22617.10404521050975057138@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/ps3-queue-v3.17
-    old: 35a6ccc1ab10231d90d618296544e1fc6bb64330
-    new: 8f95c1f2b730da81d2d60dd7ae13c7494e7be37d
+  - ref: refs/heads/master
+    old: b0c42cd7b210efc74aa4bfc3e39a2814dfaa9b89
+    new: f7cb96f105fb406e8db5e68e0cdd5067e2556d34
