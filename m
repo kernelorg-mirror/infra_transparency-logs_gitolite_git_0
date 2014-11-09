@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tfiga/samsung-pinctrl
-Date: Sun, 09 Nov 2014 13:37:55 -0000
-Message-Id: <160432954710.22617.1118004955668476028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sun, 09 Nov 2014 13:40:09 -0000
+Message-Id: <160432954718.22617.5620217543114527503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tfiga
-repo: pub/scm/linux/kernel/git/tfiga/samsung-pinctrl
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/v3.19-samsung-pinctrl-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 8100cf47698fedbde6dc3fa540b1fefcee69fd40
-  - ref: refs/heads/v3.19-samsung-pinctrl-exynos7
-    old: 0000000000000000000000000000000000000000
-    new: 50cea0cff7131b364c0ff80dedf8e91212b18a26
-  - ref: refs/heads/v3.19-samsung-pinctrl-exynos4415
-    old: 0000000000000000000000000000000000000000
-    new: 2891ba2906b6d2fd453042f410a11e6fc3edc37d
+  - ref: refs/heads/dave-drm-fixes
+    old: 10a8fce846c1b12ebb29b036d1a15efc65eddbb5
+    new: 66338feee458cb2b04e8f2b515b8d660e49ba29a
