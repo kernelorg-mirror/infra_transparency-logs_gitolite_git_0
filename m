@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mpe/linux
-Date: Sun, 09 Nov 2014 23:22:21 -0000
-Message-Id: <160432954925.22617.15211515144120817068@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Mon, 10 Nov 2014 00:35:43 -0000
+Message-Id: <160432954933.22617.15418233147553855358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/mpe/linux
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/test
-    old: 51d94e97fa0bc0f7c43d947c90a77af3b4f775c3
-    new: 6609ed14de75bde7a99b33e9be9f1873da91f07d
+  - ref: refs/heads/fixes
+    old: 1d6a27775762110d675f71d7192972c7357b99a7
+    new: 90a21ff5824c3ae8b49c1c0498b137792b935aab
