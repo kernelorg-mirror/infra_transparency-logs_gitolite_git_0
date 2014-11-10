@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Mon, 10 Nov 2014 05:27:30 -0000
-Message-Id: <160432955244.22617.10672044360970026384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 10 Nov 2014 05:43:23 -0000
+Message-Id: <160432955252.22617.7435377374642253924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/tags/cavium-ahci-for-libata-v3.19
-    old: 0000000000000000000000000000000000000000
-    new: 65a51526620d764770a89dfdc8bfecd8c97b6fe1
+  - ref: refs/heads/exynos-drm-fixes
+    old: 74cfe07a838d137ee6f425e00a03642f588fb76b
+    new: 7afbfcc9ae6af259351e6fa6b931b1a38b62d9ab
