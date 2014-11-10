@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 10 Nov 2014 17:00:43 -0000
-Message-Id: <160432956029.22617.12684365286630760978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Mon, 10 Nov 2014 17:01:02 -0000
+Message-Id: <160432956039.22617.13565309925292789079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: c5a589cc3034d035e8490216a45abd3a3b3cd85e
-    new: ce674173e9f4ef7fd0dc04ea0773cdedfbf8e366
+  - ref: refs/heads/asm-generic
+    old: 0000000000000000000000000000000000000000
+    new: 1d0eeac7772d78b269a1c39fc9d685adf029acdf
