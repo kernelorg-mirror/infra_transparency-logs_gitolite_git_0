@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 10 Nov 2014 15:13:35 -0000
-Message-Id: <160432955867.22617.2703641249653158298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 10 Nov 2014 15:15:59 -0000
+Message-Id: <160432955879.22617.4672823870047968192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/microcode_fixes_for_3.18
-    old: 0000000000000000000000000000000000000000
-    new: d6fce0e75bb900fe10053137078df0f07f3fe9dd
+  - ref: refs/heads/fix/davinci
+    old: 7771ef3286711a121b763c3620c4619f51b2acfd
+    new: d742b925244ce91f16d380befdca473e4536359b
+  - ref: refs/heads/topic/davinci
+    old: bb372af0f7040fb637bfe0859aaa0ba49018506b
+    new: 18a4f55756ac945bd89d1fe63dafe36462ecba86
+  - ref: refs/heads/topic/rcar
+    old: d3a768233243b5892a9c74b85896b9e8c017b259
+    new: 3539cacff2031f6d47881c5f3a4932b0ad5ec224
