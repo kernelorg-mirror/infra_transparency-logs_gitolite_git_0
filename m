@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 10 Nov 2014 15:10:41 -0000
-Message-Id: <160432955857.22617.1903736197885033709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Mon, 10 Nov 2014 15:13:35 -0000
+Message-Id: <160432955867.22617.2703641249653158298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/linux-3.10
-    old: 86122b3013ff29762ac8aa3c6e2830aee506853b
-    new: b517a787d2b0db4880fc592b8109f06cd4453f9c
+  - ref: refs/tags/microcode_fixes_for_3.18
+    old: 0000000000000000000000000000000000000000
+    new: d6fce0e75bb900fe10053137078df0f07f3fe9dd
