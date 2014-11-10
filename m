@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 10 Nov 2014 05:21:14 -0000
-Message-Id: <160432955237.22617.12096463075993300984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
+Date: Mon, 10 Nov 2014 05:27:30 -0000
+Message-Id: <160432955244.22617.10672044360970026384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: rric
+repo: pub/scm/linux/kernel/git/rric/linux
 changes:
-  - ref: refs/heads/master
-    old: 56578cb97f4b86bf4c7b8141edd7dfef21f3f88a
-    new: 92ed8b237467dcd8417ca03998a7cb56ffc97487
+  - ref: refs/tags/cavium-ahci-for-libata-v3.19
+    old: 0000000000000000000000000000000000000000
+    new: 65a51526620d764770a89dfdc8bfecd8c97b6fe1
