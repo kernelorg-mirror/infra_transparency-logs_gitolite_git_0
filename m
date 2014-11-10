@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 10 Nov 2014 08:57:13 -0000
-Message-Id: <160432955354.22617.10695591032210253287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 10 Nov 2014 09:04:07 -0000
+Message-Id: <160432955362.22617.14558785313869539906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-3.19
-    old: bcf8eb09b564096d47f9740ac16057e5f7c8d0f1
-    new: f0b99a643e9613beb28af43333bbfa90d4bf85cc
-  - ref: refs/heads/for-next
-    old: bcf8eb09b564096d47f9740ac16057e5f7c8d0f1
-    new: f0b99a643e9613beb28af43333bbfa90d4bf85cc
-  - ref: refs/heads/master
-    old: 782b61e9a66abfee44a64b3a0a5fb0eb8c2e7a40
-    new: 77bc63cac5e0b48c400bea416d5169e9d3fe9f2f
+  - ref: refs/heads/iov_iter-net
+    old: 0e0b353c3a4b76a09568f58decf7af19f7c68f4e
+    new: 555126b7c324180eb37ff9c4e361e9cef461e5db
