@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 10 Nov 2014 22:50:03 -0000
-Message-Id: <160432956586.22617.15550111989885705857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 10 Nov 2014 23:07:56 -0000
+Message-Id: <160432956593.22617.14645231584707411058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-3.19/drivers
-    old: e805b983d3fc852b80e30327e42c8c5f0c55c62c
-    new: f4a2070bb6f41fc5bcf8ec9e1f491875248c0cdc
-  - ref: refs/heads/for-linus
-    old: f3af020b9a8d298022b811a19719df0cf461efa5
-    new: 92697dc9471b8655a2f1203fa351bc37b2d46a26
-  - ref: refs/heads/for-next
-    old: daa4bde947214d1111df844393d14b5cf167124b
-    new: e40eb4d170662f4825e387c16c5bd93f7c3af0d7
+  - ref: refs/heads/master
+    old: f7cb96f105fb406e8db5e68e0cdd5067e2556d34
+    new: 252670c421c785127cb55db03c48df5feb57ce12
