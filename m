@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 11 Nov 2014 19:52:34 -0000
-Message-Id: <160432958080.22617.15056127892240979894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 11 Nov 2014 19:56:52 -0000
+Message-Id: <160432958088.22617.15054859041904918799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: 5a2eb0093a04969d03ad7bf1397b432f4b7d5ffc
-    new: 96d13eb6d3d3e6b3e5fb16e11beda91cd1f5ab64
+  - ref: refs/heads/for-next
+    old: 70c738a644787bd01b8a7957759044a10d2f05a4
+    new: 26488b3723270880a28b542ff2276689506d6a9f
