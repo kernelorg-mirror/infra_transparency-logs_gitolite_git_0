@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
-Date: Tue, 11 Nov 2014 21:18:42 -0000
-Message-Id: <160432958178.22617.15590965120574646686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 11 Nov 2014 21:21:38 -0000
+Message-Id: <160432958186.22617.5926310955223066439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 9c3a6670863033df421c8e46f79f383cf3a922ee
-    new: 0cd75b19899fd86b51a6480fb8c00dcd85a54591
+    old: 5337b5b75cd9bd3624a6820e3c2a084d2480061c
+    new: 79ce0477ffe82e7e49e55179cd176a1c33382744
