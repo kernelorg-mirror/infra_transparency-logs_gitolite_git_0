@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 11 Nov 2014 16:47:10 -0000
-Message-Id: <160432957455.22617.15209331152182008291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 11 Nov 2014 16:47:17 -0000
+Message-Id: <160432957466.22617.2253021577233038336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/omap-fixes-against-v3.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 9bef0d09ac663bb2220c78549da1c09b1b1bb40e
+  - ref: refs/heads/for-next
+    old: 0c4b3b8b26455764a61b71e45c14ac51f59657a8
+    new: 43091070c6a42b676e01f3f7923f4f361a6550ec
