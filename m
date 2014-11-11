@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 11 Nov 2014 10:47:36 -0000
-Message-Id: <160432957097.22617.11274253979230335136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 11 Nov 2014 11:05:15 -0000
+Message-Id: <160432957106.22617.13391165722475934839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: cf17c73b0eac708b0ef95fca218cea5332be71ed
-    new: f6f02b61f7ae306ccd7d5fe5024880508975940d
-  - ref: refs/heads/for-3.19/lenovo
-    old: 0000000000000000000000000000000000000000
-    new: c87d92b30208826a656d3cd63e6c96c56cf516a4
+  - ref: refs/heads/master
+    old: e0f1f1765bdde2d683103ae6a2502e3cadeebca6
+    new: a7bd3dab9721210f0cb21c1645217718516da4ef
