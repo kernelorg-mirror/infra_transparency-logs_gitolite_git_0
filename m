@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Tue, 11 Nov 2014 17:03:33 -0000
-Message-Id: <160432957551.22617.15400291720859931492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 11 Nov 2014 17:06:20 -0000
+Message-Id: <160432957560.22617.18341784530138129438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/x86-queue
+  - ref: refs/tags/omap-for-v3.19/prcm-cleanup
     old: 0000000000000000000000000000000000000000
-    new: 6f9b63a0ae0d694e3d8e6f673e1e8e2638526b97
+    new: a88add7d84470dab1d215f436722d45a8749b983
