@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 11 Nov 2014 16:21:59 -0000
-Message-Id: <160432957428.22617.12466319618713460567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 11 Nov 2014 16:24:49 -0000
+Message-Id: <160432957435.22617.18358683734421008223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/poweroff-handler
-    old: b64e05d154877f5392c7e24751c2daf2479a14af
-    new: efaa0e30af0c2866e309655631cb47e7639d1bbd
+  - ref: refs/heads/intel/acpi-aggregator
+    old: 56b1a107f397aa34660206a0047e153ad71d0a1c
+    new: 3b7a564ef70e63bb039223c0365f4af1adcfb43b
