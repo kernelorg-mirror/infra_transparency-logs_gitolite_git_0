@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 11 Nov 2014 15:27:05 -0000
-Message-Id: <160432957356.22617.915136500410910436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwessel/kgdb
+Date: Tue, 11 Nov 2014 15:32:02 -0000
+Message-Id: <160432957367.22617.5013211181352341103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jwessel
+repo: pub/scm/linux/kernel/git/jwessel/kgdb
 changes:
-  - ref: refs/heads/irq/stacked-its
-    old: 0000000000000000000000000000000000000000
-    new: 424e1feebd6887d33f79d63ec7828ae06ea43be9
+  - ref: refs/heads/kgdb-next
+    old: 090400c3a547a2c68f08157bee3081be91286f4b
+    new: 0f16996cf2ed7c368dd95b4c517ce572b96a10f5
