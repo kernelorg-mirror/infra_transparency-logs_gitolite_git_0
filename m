@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 11 Nov 2014 05:31:12 -0000
-Message-Id: <160432956873.22617.5671675975261735653@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Tue, 11 Nov 2014 05:34:32 -0000
+Message-Id: <160432956883.22617.6456232530818336333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 246246cbde5e840012f853e27630ebb59f409486
-    new: 6386a15c445c1cd0108671a0078a4b65af89799c
+  - ref: refs/tags/iwlwifi-for-john-2014-11-10
+    old: 0000000000000000000000000000000000000000
+    new: fb8248fff743b9259e935d1cb54cec7df8d893e9
