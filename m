@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 11 Nov 2014 17:08:35 -0000
-Message-Id: <160432957568.22617.7493634186391879056@gitolite.kernel.org>
+Date: Tue, 11 Nov 2014 17:08:47 -0000
+Message-Id: <160432957574.22617.6724275508573773674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tmlind
 repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/omap-for-v3.19/drivers-v2
-    old: 0000000000000000000000000000000000000000
-    new: 126e31faa12c0d40c3b603adb9ac6d72dd424860
+  - ref: refs/heads/omap-for-v3.19/drivers
+    old: 9c4ca34308d19a6f1e0fab6c3f5ebf58197a7d96
+    new: 0000000000000000000000000000000000000000
