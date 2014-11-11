@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Tue, 11 Nov 2014 01:54:52 -0000
-Message-Id: <160432956724.22617.7161290387911039687@gitolite.kernel.org>
+Date: Tue, 11 Nov 2014 01:55:28 -0000
+Message-Id: <160432956735.22617.13275068911270519163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,36 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/tags/backport/v3.14.23/snapshot1
+  - ref: refs/tags/v3.14.10
     old: 0000000000000000000000000000000000000000
-    new: 3d21a619788efddb314a67682039ca239595de93
-  - ref: refs/tags/backport/v3.14.23/snapshot-merge-to-v3.18-rc4
+    new: b31240b6f1e66f312c1d92ffd189eddf9017116b
+  - ref: refs/tags/v3.14.11
     old: 0000000000000000000000000000000000000000
-    new: c5d9e1fbc8bf14a2f6333582dfdeb947e076b101
-  - ref: refs/heads/backport/v3.14.23/snapshot-merge.wip
+    new: bce285d3b82abdb4779ddc4ad17887136e18c11b
+  - ref: refs/tags/v3.14.16
     old: 0000000000000000000000000000000000000000
-    new: dca912aa8dd0ccfb7d62af79a2fbece9940e442a
-  - ref: refs/heads/backport/v3.14.23/snapshot-merge
+    new: 2611d87aedfeb09649726c8803a807763022ef00
+  - ref: refs/tags/v3.14.17
     old: 0000000000000000000000000000000000000000
-    new: dca912aa8dd0ccfb7d62af79a2fbece9940e442a
+    new: 825d51902e64d803f2a21e8285326cc42a70baab
+  - ref: refs/tags/v3.14.18
+    old: 0000000000000000000000000000000000000000
+    new: 1cfc50c3af0616ec00b1fb0876886bdf1f0f0ab6
+  - ref: refs/tags/v3.14.19
+    old: 0000000000000000000000000000000000000000
+    new: 3b166d6c9bda3e4dc601699b16cd892ce5dc49a9
+  - ref: refs/tags/v3.14.20
+    old: 0000000000000000000000000000000000000000
+    new: f67ca43404e0a06a35b5d4191d3376b251237f37
+  - ref: refs/tags/v3.14.21
+    old: 0000000000000000000000000000000000000000
+    new: 1ebfd7fa49ff48070bc4e1735bf8c8ce2787c51a
+  - ref: refs/tags/v3.14.22
+    old: 0000000000000000000000000000000000000000
+    new: 46fe66ecd6316c17084e17e0cd2f6a4ae7f1ebc4
+  - ref: refs/tags/v3.14.23
+    old: 0000000000000000000000000000000000000000
+    new: ab759068067684675bcbecd18df9a6c0f9fbc629
+  - ref: refs/tags/v3.14.9
+    old: 0000000000000000000000000000000000000000
+    new: d2713b717ad0e94139a67c8af7cd13f9dd552280
