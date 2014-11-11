@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwessel/kgdb
-Date: Tue, 11 Nov 2014 15:32:02 -0000
-Message-Id: <160432957367.22617.5013211181352341103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Tue, 11 Nov 2014 15:33:22 -0000
+Message-Id: <160432957378.22617.472788351811186124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwessel
-repo: pub/scm/linux/kernel/git/jwessel/kgdb
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/kgdb-next
-    old: 090400c3a547a2c68f08157bee3081be91286f4b
-    new: 0f16996cf2ed7c368dd95b4c517ce572b96a10f5
+  - ref: refs/heads/master
+    old: 28573490ffb10feeffcd4973973f26f817b4510a
+    new: 7cad35e5b21d0c411083a8db473ce13b696569a2
