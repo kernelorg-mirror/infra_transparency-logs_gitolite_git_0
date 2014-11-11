@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Tue, 11 Nov 2014 07:06:07 -0000
-Message-Id: <160432956914.22617.17807046830328228691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 11 Nov 2014 07:30:17 -0000
+Message-Id: <160432956925.22617.9175086437732421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: 485714d4d9072b3ad7dc82f4f7e004d8e28d6509
-    new: b6932ee35f1c1364dcea0e691b2feb912a6777e5
+  - ref: refs/tags/next-20140805
+    old: b9b7fad96e773550ad3d97f5851c5681496a1e8b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20140806
+    old: 950d32b0e26fde431d0293612e94512e4ed6e9cb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20140807
+    old: c68cd027948256ac65d3bb86b9a3eaced14b1165
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20140808
+    old: 96d5c0b94391b7f006967f67b8f35e6a8596ed91
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20140811
+    old: c22a9fcdccfef20c4f749721fc0b43710f9f7758
+    new: 0000000000000000000000000000000000000000
