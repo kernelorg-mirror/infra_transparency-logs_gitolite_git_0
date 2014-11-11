@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/website
-Date: Tue, 11 Nov 2014 11:55:09 -0000
-Message-Id: <160432957159.22617.102314006408861931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 11 Nov 2014 12:15:55 -0000
+Message-Id: <160432957168.22617.2064294080967206220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/website
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 90905a71e3ad8ea15a64b2748bee75adf7149e73
-    new: ceaa67000d98ae89d3b3ba019856b8f6ae16e4d3
-  - ref: refs/tags/v2014-11-11-v3
+  - ref: refs/heads/topic/rt5645
+    old: 9e2683530d6f78b30bcf4cabb97d1b7d6b925b85
+    new: 5563502cb68d9520e13fe2350922ca88c4531c63
+  - ref: refs/heads/topic/simple
+    old: 4476159f0b73e58e8c4d750ce03843d70c13994c
+    new: 0099c762855eeee8d3eacc11fcc1e0819e77b2ed
+  - ref: refs/heads/topic/codec-mutex
     old: 0000000000000000000000000000000000000000
-    new: b6cd06cbb44e0d374f3b0502e2c1a2e96345f3a7
+    new: bd6b87c104bae49816808fde5f55a262093e85ed
+  - ref: refs/heads/topic/mxs-saif
+    old: 0000000000000000000000000000000000000000
+    new: 8c2727f97b4825adaad43bf98632abc9940345a4
+  - ref: refs/heads/topic/rt5670
+    old: 0000000000000000000000000000000000000000
+    new: 0cf1863219b474e82af9cb1f6715a0bbfa3fdf1a
