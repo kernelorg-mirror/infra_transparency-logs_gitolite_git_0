@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Tue, 11 Nov 2014 10:29:53 -0000
-Message-Id: <160432957042.22617.3501435608276369091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 11 Nov 2014 10:37:51 -0000
+Message-Id: <160432957049.22617.4304874003379619115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: 4e84b496fd2a226883920e0e0de4ed3f94898adf
-    new: 2e1af7d74f4f7b4d4c1b0fbf5da3b5f92d9c332f
+  - ref: refs/heads/for-mfd-fixes
+    old: cffc8f203fe3e3bb16cc443fd28633f354f50a42
+    new: 481c7f868c6d855f31a29c69b445ac4aee9625a6
