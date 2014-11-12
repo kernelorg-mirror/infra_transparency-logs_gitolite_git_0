@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 12 Nov 2014 13:05:42 -0000
-Message-Id: <160432959154.22617.9881206967905866604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 12 Nov 2014 13:07:27 -0000
+Message-Id: <160432959161.22617.7874364068372691019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/irq/irqdomain
-    old: 0000000000000000000000000000000000000000
-    new: 206c5f60a3d902bc4b56dab2de3e88de5eb06108
+  - ref: refs/heads/perf/urgent
+    old: ce5686d4ed12158599d2042a6c8659254ed263ce
+    new: 9bc23615e5ac561ea043790833b8545ca8a45ea3
