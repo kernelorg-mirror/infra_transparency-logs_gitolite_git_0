@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 12 Nov 2014 17:41:08 -0000
-Message-Id: <160432959583.22617.894263373460256126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 12 Nov 2014 17:44:13 -0000
+Message-Id: <160432959594.22617.4755237116525885449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/omap-for-v3.19/gpmc-timings
-    old: 0000000000000000000000000000000000000000
-    new: 0b0c584288070fcf1f312aab15d6c33a47cba4ef
+  - ref: refs/heads/perf/urgent
+    old: ce5686d4ed12158599d2042a6c8659254ed263ce
+    new: 52320341404697b64b6ab745d71d2c4a44b4c6f1
