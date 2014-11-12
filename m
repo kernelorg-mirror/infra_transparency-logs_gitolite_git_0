@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
-Date: Wed, 12 Nov 2014 21:17:03 -0000
-Message-Id: <160432959891.22617.1817078481843029309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 12 Nov 2014 21:25:50 -0000
+Message-Id: <160432959902.22617.16517755668396595165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/greybus
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/wip-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: e6e79a2c050c3d40eeb4e328839d34aaac9d35cb
+  - ref: refs/heads/master
+    old: 5226cfc500022104d92813ee218608e80f56ead6
+    new: 4d3c9d37f77566b04216dfc9a6513082002d7a1f
