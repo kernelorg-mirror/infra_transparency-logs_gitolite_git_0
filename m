@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 12 Nov 2014 09:33:18 -0000
-Message-Id: <160432959003.22617.18312483267711566052@gitolite.kernel.org>
+Date: Wed, 12 Nov 2014 09:43:55 -0000
+Message-Id: <160432959013.22617.10972824614501963600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,11 @@ user: vkoul
 repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
   - ref: refs/heads/fixes
-    old: 0df1f2487d2f0d04703f142813d53615d62a1da4
-    new: d069b77ac414026da299f224f5314ea57b768474
-  - ref: refs/heads/next
+    old: d069b77ac414026da299f224f5314ea57b768474
+    new: 9dd803af287400222ad3ba4f8a24290e03c75f7f
+  - ref: refs/heads/for-linus
     old: 9dd9c4927ee1fc424edda0d50969f72a14216c9d
-    new: 0ad49609d03ad6bba90dd2c04c3bb217da859a7c
+    new: 71072bd3fec4dc011efb8b1de83df0c6d1500f29
+  - ref: refs/heads/next
+    old: 0ad49609d03ad6bba90dd2c04c3bb217da859a7c
+    new: c5bc1851c3ada123f553cc17928d0c64d4ebc6dc
