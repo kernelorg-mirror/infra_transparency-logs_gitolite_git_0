@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 12 Nov 2014 09:18:39 -0000
-Message-Id: <160432958981.22617.9675316996672822837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 12 Nov 2014 09:19:38 -0000
+Message-Id: <160432958988.22617.4838362962327656875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/irq/stacked-its-v2
-    old: e7e41e6e39a86028ecda638c74110d94dc9ef777
-    new: ab64323b4ea2bb96bb860301d0220bc8d7effcfe
+  - ref: refs/heads/soc-for-v3.19
+    old: cad900819fba01760833c6c6ed89f464f9c93690
+    new: 0000000000000000000000000000000000000000
