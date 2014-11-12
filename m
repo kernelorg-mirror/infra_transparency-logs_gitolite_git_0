@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Wed, 12 Nov 2014 05:37:29 -0000
-Message-Id: <160432958882.22617.14822503224559850890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mpe/linux
+Date: Wed, 12 Nov 2014 06:07:11 -0000
+Message-Id: <160432958889.22617.3843490324872593655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/mpe/linux
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: d66db8f33e8871a7d00e6af42bcea40030e372b0
-    new: 447a55fea65010824295d605109f4bbbf1cd7ac2
+  - ref: refs/heads/topic/opal-ipmi
+    old: 0000000000000000000000000000000000000000
+    new: 608b286d1ddf38a7ceb624d2b689af095816d91c
