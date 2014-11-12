@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 12 Nov 2014 13:11:03 -0000
-Message-Id: <160432959222.22617.18369388163732641963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Wed, 12 Nov 2014 13:37:42 -0000
+Message-Id: <160432959229.22617.5496009382173554301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/next
-    old: 790cb34d7b72ebf72272636e0e97b66a925bfd38
-    new: 05967b625678a10a106515a41d6b5324a47a3bb1
+  - ref: refs/heads/for-3.19/dt
+    old: c262ed3a01ccf0ba6f78718fe3894941c5adb6e9
+    new: b6d42c1dcabfbda80e69d513c062f41004d9babe
+  - ref: refs/heads/for-next
+    old: dc0609225b1d82ea78c9e353df6041e2b1a4cfb1
+    new: c5ec0f502c1ee1fbf8f4d9a3c3fb3ff61acf4e98
