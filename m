@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 12 Nov 2014 18:50:03 -0000
-Message-Id: <160432959679.22617.16706804232075319149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 12 Nov 2014 18:51:29 -0000
+Message-Id: <160432959687.22617.18125330015926739033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: e499aedc141da35cf778116d0abcb9cfcd53470c
-    new: 42da5c8b2cdd53427145b623293bc5b915fb5f05
+    old: ee47ad42c5868ffad569a94dd680f7ae79de2fb9
+    new: c647cc3fd5ee3c3aba34a00326e684684d491de0
