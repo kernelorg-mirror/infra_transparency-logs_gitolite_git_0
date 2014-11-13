@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 13 Nov 2014 00:26:21 -0000
-Message-Id: <160432960075.22617.10748113415312287510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 13 Nov 2014 00:26:30 -0000
+Message-Id: <160432960081.22617.17163168433475427579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: dfdce5e9edc8cf829f5be4f0d8bf90844fc3d2cc
-    new: a0b526d6a692207dd0cfd61e4abc2c51116c3296
+  - ref: refs/tags/dm-3.18-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 8602496aa698e78bf96af05ba976fb078f19dc5a
+  - ref: refs/tags/v3.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9ce4874112bdd096ff397711cf5f8951a4bac673
+  - ref: refs/tags/v3.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 9661ddfd3ad0bb4cee8ec6659331271eec7bd738
+  - ref: refs/tags/v3.18-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5fe21907a952c3fa0afca6cd8237dd3386cff37f
