@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 13 Nov 2014 01:17:29 -0000
-Message-Id: <160432960169.22617.1295120445060805557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 13 Nov 2014 01:20:37 -0000
+Message-Id: <160432960180.22617.7967777705564174234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/renesas-soc3-for-v3.19
-    old: 0000000000000000000000000000000000000000
-    new: ca6bde49f64667671ffa8f5b650e4cd246252061
+  - ref: refs/heads/extcon-next
+    old: 42bece73033bdf1e2119ba2f5be80bf9c40b2bef
+    new: 6627e45c3148ca4e5546d81c49f28c62e1e47a6b
