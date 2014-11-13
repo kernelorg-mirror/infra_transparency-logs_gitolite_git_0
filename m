@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Thu, 13 Nov 2014 08:06:11 -0000
-Message-Id: <160432960438.22617.5609505662354133643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 13 Nov 2014 08:11:50 -0000
+Message-Id: <160432960449.22617.5255072525309193584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-next
-    old: be278e980d95f52b280cefac1a98b87fa518dd29
-    new: 68386da82af3235b32c97c34104e5fef8112f126
+  - ref: refs/heads/master
+    old: 3b2ab39e26c90aac947f120b0e27c5277c660d79
+    new: 2773b024229bab23ef36e198e0555630f74f23ef
