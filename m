@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Thu, 13 Nov 2014 01:00:10 -0000
-Message-Id: <160432960095.22617.12371711694587691186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 13 Nov 2014 01:09:53 -0000
+Message-Id: <160432960102.22617.9965774211419004331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: fc231094d9c0b84802f195fc436bcb24b7b251d7
-    new: bd2cfb7791d47ba697ec51edfc18bedc85252fe2
+  - ref: refs/tags/renesas-soc3-for-v3.19
+    old: 0000000000000000000000000000000000000000
+    new: 4acee0951fdc63871e774943406668fb7f407349
