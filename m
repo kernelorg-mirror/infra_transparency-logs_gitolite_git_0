@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mpx
-Date: Fri, 14 Nov 2014 21:27:09 -0000
-Message-Id: <160432962520.22617.3412427556344887254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Fri, 14 Nov 2014 21:27:29 -0000
+Message-Id: <160432962531.22617.5313875952798242949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-mpx
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/mpx-v12
-    old: 146ba8557daf3beb17bbf314a28285e5aed8cc43
+  - ref: refs/heads/wip-cleanup
+    old: e6e79a2c050c3d40eeb4e328839d34aaac9d35cb
     new: 0000000000000000000000000000000000000000
