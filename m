@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 14 Nov 2014 19:10:24 -0000
-Message-Id: <160432962382.22617.8048970077971642664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 14 Nov 2014 19:50:03 -0000
+Message-Id: <160432962389.22617.4435798216610516436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/irq/stacked-its-v2
-    old: a38b940885cf5ac0b916558c855043aeaf89825e
-    new: a8b57c4dbce5903a5265c64a345d385e54d25874
+  - ref: refs/heads/master
+    old: 206c5f60a3d902bc4b56dab2de3e88de5eb06108
+    new: b23dc5a7cc6ebc9a0d57351da7a0e8454c9ffea3
