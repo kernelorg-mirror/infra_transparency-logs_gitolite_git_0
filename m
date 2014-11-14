@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 14 Nov 2014 07:24:54 -0000
-Message-Id: <160432961591.22617.17306770768082190351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 14 Nov 2014 08:23:28 -0000
+Message-Id: <160432961602.22617.9305535353544869649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 7e8631e8b9d4e9f698c09c7e7309c96249180ff9
-    new: ad0eab9293485d1c06237e9249f6d4dfa3d93d4d
+  - ref: refs/tags/next-20140813
+    old: 4f67cccdf1a43d811a5ee35a7902ba67bca18cb9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20140814
+    old: 3bdde63486183306ded601b116979bd716354bf0
+    new: 0000000000000000000000000000000000000000
