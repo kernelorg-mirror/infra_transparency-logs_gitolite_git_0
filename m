@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 14 Nov 2014 21:40:42 -0000
-Message-Id: <160432962826.22617.11368371151238881126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Fri, 14 Nov 2014 21:56:33 -0000
+Message-Id: <160432962834.22617.14202500562463676949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/yama/extras
-    old: e762a95564ec9fe787247c58b5eed611acf7c5d8
-    new: 6c80c07c19a66f49f12b817e6e8c87ac468f817a
+  - ref: refs/heads/microcode-fixes-for-3.18-p2
+    old: 0000000000000000000000000000000000000000
+    new: 2f1119e9e77a9c3f2fe540e46b37dd8a387c38d4
