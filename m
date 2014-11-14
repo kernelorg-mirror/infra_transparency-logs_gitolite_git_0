@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Fri, 14 Nov 2014 11:06:15 -0000
-Message-Id: <160432961730.22617.3253826374021008630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 14 Nov 2014 11:08:17 -0000
+Message-Id: <160432961742.22617.10679370316209059619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/rcar-gen2/v1.8.0
-    old: 0000000000000000000000000000000000000000
-    new: 3a77280b0de6d2cb03eafdae7b23adf4b8143c7e
-  - ref: refs/heads/bsp/v3.10.31-ltsi/rcar-gen2-1.8.0
-    old: 0000000000000000000000000000000000000000
-    new: 6276055278a6f73bbdb0cca7278a705f63867ce1
+  - ref: refs/heads/queue
+    old: 7c9c045178568f1ba2f91cabc324bdb9442b0e9e
+    new: 063584d44377ebde5ebc6e99cedc1bc6561939d7
