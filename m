@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 14 Nov 2014 09:18:03 -0000
-Message-Id: <160432961646.22617.11436477258550724557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 14 Nov 2014 10:18:14 -0000
+Message-Id: <160432961655.22617.14852968313970429903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 7f474df0a7b7dadfc01ba778460a91f554ca1481
-    new: 6b07974af9698225766d42175470b1a5d7bf9f48
+  - ref: refs/heads/devel
+    old: 2071d0968e564b4b4a11d36dc58de6e57188edd4
+    new: 5cd3b5774ca1561ebee7ca23ea2c3ac30fa1853e
+  - ref: refs/heads/for-next
+    old: 2071d0968e564b4b4a11d36dc58de6e57188edd4
+    new: 5cd3b5774ca1561ebee7ca23ea2c3ac30fa1853e
