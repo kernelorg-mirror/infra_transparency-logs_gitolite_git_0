@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 14 Nov 2014 21:56:33 -0000
-Message-Id: <160432962834.22617.14202500562463676949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 14 Nov 2014 21:57:19 -0000
+Message-Id: <160432962842.22617.13283354605318404572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/microcode-fixes-for-3.18-p2
-    old: 0000000000000000000000000000000000000000
-    new: 2f1119e9e77a9c3f2fe540e46b37dd8a387c38d4
+  - ref: refs/heads/rfc/seq-buf
+    old: 0336cf3a8f1c43c80de28afae8d1856016832cb0
+    new: 4e36179a793ff9743e8ad2227617087e2477c3d4
