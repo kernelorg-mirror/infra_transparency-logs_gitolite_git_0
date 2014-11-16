@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sun, 16 Nov 2014 08:09:55 -0000
-Message-Id: <160432963398.22617.4416711146786027237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 16 Nov 2014 08:49:30 -0000
+Message-Id: <160432963405.22617.9904319373179403274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 3542aed7480925eb859f7ce101982209cc19a126
+    new: 6e84a8d7ac3ba246ef44e313e92bc16a1da1b04a
   - ref: refs/heads/master
-    old: e91cf5e5046943a4a136f5b5d8d5cdecd5d659bf
-    new: 6819e0ec49887e1e9bc88ab533651fdc59b9dccd
+    old: 9b7b66c818a24fb3172c33f5e356ffd414ccd40f
+    new: 3ca1ad5024297ac132d60e1847db7c9121f5fbdf
