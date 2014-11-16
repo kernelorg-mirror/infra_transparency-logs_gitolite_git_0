@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 16 Nov 2014 09:47:30 -0000
-Message-Id: <160432963432.22617.8215027596628716099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Sun, 16 Nov 2014 10:02:27 -0000
+Message-Id: <160432963440.22617.7151567026238451561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/master
-    old: fabb81de76da4ff90675ee8268234edcb5f64a2a
-    new: 94db5f0b05cb25cb20e5c684cca2b721bc1efaee
+  - ref: refs/heads/review-pure-attr
+    old: 0000000000000000000000000000000000000000
+    new: da672ff4e24211938a1c009c40b79e085dd7e3dd
