@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 17 Nov 2014 17:06:45 -0000
-Message-Id: <160432964612.22617.15450639718482806546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Mon, 17 Nov 2014 17:17:40 -0000
+Message-Id: <160432964620.22617.7394421841317716561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/fixes
-    old: 7069a97a14155349545c73084f9f9f6b6380e0f7
-    new: 3c25fa14f0bfa21a0b8d5efc3174d0506682658d
+  - ref: refs/heads/master
+    old: 47ca5be9eb066befe284f4e03fc11f21b8321ddc
+    new: aa408d6019775c1b4362895df7929a043fa79804
