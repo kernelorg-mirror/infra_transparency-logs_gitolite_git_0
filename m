@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Mon, 17 Nov 2014 15:31:43 -0000
-Message-Id: <160432964513.22617.13131159259902145990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Mon, 17 Nov 2014 16:01:43 -0000
+Message-Id: <160432964520.22617.11615111019883149115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/review-pure-attr2
+  - ref: refs/heads/dm-powerfail
     old: 0000000000000000000000000000000000000000
-    new: 08c83a71717862f11021b97c38ac6bb7b590def7
+    new: 399a3e0a1022a78a3e137df973c2d8b525aca37b
