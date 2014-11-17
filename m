@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 17 Nov 2014 10:18:08 -0000
-Message-Id: <160432964018.22617.12734485652158540712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 17 Nov 2014 10:18:52 -0000
+Message-Id: <160432964025.22617.8462553958324386777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,26 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/core
-    old: 7de79a1d4992921c85b10077520385acc5b9a6e0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/max1586
-    old: d83aef13adfd893694be3f9b7decf167f963aa08
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/max77686
-    old: 050cf85c3f3913fa6cf678bd059a9e0e4c7621e5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/max77693
-    old: ca0c37a0b489bb14bf3e1549e7a8d0c9a17f4919
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/max77802
-    old: ecea7484d2f76da1ce1eacdc7c25df08dab6fe78
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/max8860
-    old: c9889803e3ba635d4517cb9e366218c9895f8d24
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/s2mpa01
-    old: 282179105d5403d991d2510ec74d1031695b3ef0
+  - ref: refs/heads/fix/fsl-dspi
+    old: 5cc7b04740effa5cc0af53f434134b5859d58b73
     new: 0000000000000000000000000000000000000000
