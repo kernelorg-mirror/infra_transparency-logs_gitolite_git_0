@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
-Date: Mon, 17 Nov 2014 14:04:07 -0000
-Message-Id: <160432964351.22617.6475836506841515202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Mon, 17 Nov 2014 14:12:26 -0000
+Message-Id: <160432964362.22617.1851086199579262851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/greybus
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/wip-cleanup-2
-    old: 0000000000000000000000000000000000000000
-    new: 86983a4f7ae95beb43e35852e7d1a73ccca455e0
+  - ref: refs/heads/sirf-devel
+    old: 35754175c1703a196af0ef110c39a1bcdd35fb66
+    new: fb4253381dc016e97170653668510ab4bf9e51f8
