@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 17 Nov 2014 13:09:00 -0000
-Message-Id: <160432964274.22617.6512786840408704802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 17 Nov 2014 13:19:23 -0000
+Message-Id: <160432964282.22617.568777387085733987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: 5e717f6ac02bedf8312262c88a181e29c6dd7987
-    new: 28e3c636d4363398df7774f1c22d669f345cfffa
+  - ref: refs/heads/for-next
+    old: e2e08970100db03bb84fd4a72f9c35bfc18d595a
+    new: 06e4cb6b1d5c9dba007b1f7a039384b2fc1a8827
