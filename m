@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 17 Nov 2014 16:16:01 -0000
-Message-Id: <160432964534.22617.6297202870795197454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 17 Nov 2014 16:36:38 -0000
+Message-Id: <160432964541.22617.14335358835520995501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 452b6361c4d9baf6940adb7b1316e0f386c39799
-    new: ed78bb846e8bc1a8589fa6e0d9bf2b0f518893d5
-  - ref: refs/heads/modsign-pkcs7
-    old: a7e818ee1b6cf3759b5eaae8264799d87137424f
-    new: d4f32f70ac88409db3b38d670031bb142cf310a0
-  - ref: refs/tags/modsign-pkcs7-20141117
+  - ref: refs/heads/topic/rt5631
+    old: 189c88ced169d5197c806828e275c6f063b1d499
+    new: 187024b36c635bd454c1b1587b58c9439d3a46ad
+  - ref: refs/heads/fix/adsp
     old: 0000000000000000000000000000000000000000
-    new: 6171f744b33ce4ad2578e8b628e7da677d70a2a4
+    new: 9da7a5a9fdeeb76b2243f6b473363a7e6147ab6f
