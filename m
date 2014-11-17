@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 17 Nov 2014 18:30:23 -0000
-Message-Id: <160432964675.22617.10857404123017244721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Mon, 17 Nov 2014 18:34:28 -0000
+Message-Id: <160432964686.22617.12408013217403782691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/next
+  - ref: refs/heads/write-bg-cache
     old: 0000000000000000000000000000000000000000
-    new: 069fb0b63722f8c9f8b4bbce236793626c89af33
+    new: 4fca79b3a33b1fbdc56bb0788e0feacdb4776af5
