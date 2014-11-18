@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 18 Nov 2014 00:52:20 -0000
-Message-Id: <160432965343.22617.17516558073459412863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 18 Nov 2014 00:59:44 -0000
+Message-Id: <160432965350.22617.2926132132639296690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/x86/paranoid
-    old: a9891451d4997e8c392f39098f1b1503f76459c6
-    new: e5cbd9d141bde651ecb20f0b65ad13bcef2468d0
+  - ref: refs/heads/crypto/aliases
+    old: ad9c0f1938777e66f850b9a09df1fb8fedcdc1b9
+    new: ac56fd8c74042a066af7bb7eb7a814a1c8716c64
