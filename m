@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 18 Nov 2014 17:38:33 -0000
-Message-Id: <160432966082.22617.8407060167738698794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 18 Nov 2014 17:39:50 -0000
+Message-Id: <160432966089.22617.6644133066732819974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 2cd3949f702692cf4c5d05b463f19cd706a92dd3
-    new: 70b61e362187b5fccac206506d402f3424e3e749
+  - ref: refs/heads/fix/adsp
+    old: 9da7a5a9fdeeb76b2243f6b473363a7e6147ab6f
+    new: 00e4c3b6e285da90e736fbefff3d9e74a200ee54
