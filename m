@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 18 Nov 2014 07:38:13 -0000
-Message-Id: <160432965471.22617.9496778525120568086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Tue, 18 Nov 2014 07:52:31 -0000
+Message-Id: <160432965481.22617.8089008713691690677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/tags/integrator-v3.19-arm-soc-2
-    old: 0000000000000000000000000000000000000000
-    new: 11a3498fa5788c2709a425150114b15669641afc
+  - ref: refs/heads/for-3.19
+    old: cea74465e27b1306a237087fca2f5f0befcf1daf
+    new: eeecbd1971517103e06f11750dd1a9a1dc37e4e6
+  - ref: refs/heads/for-next
+    old: cea74465e27b1306a237087fca2f5f0befcf1daf
+    new: eeecbd1971517103e06f11750dd1a9a1dc37e4e6
