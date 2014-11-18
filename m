@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
-Date: Tue, 18 Nov 2014 00:00:29 -0000
-Message-Id: <160432965313.22617.6984607904163390497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 18 Nov 2014 00:00:51 -0000
+Message-Id: <160432965322.22617.12476100741200216357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: glikely
-repo: pub/scm/linux/kernel/git/glikely/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/devicetree/next-overlay
-    old: 2ed162fc5969b1b0e075a81c5b3f354cf8206992
-    new: 68c4ea609fb082f1951481516e5e8926a8cd835d
+  - ref: refs/heads/x86/mpx
+    old: 206c5f60a3d902bc4b56dab2de3e88de5eb06108
+    new: 5776563648f6437ede91c91cbad85862ca682b0b
