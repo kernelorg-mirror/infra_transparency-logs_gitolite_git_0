@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 18 Nov 2014 21:11:56 -0000
-Message-Id: <160432966488.22617.15255585873106929596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-regdb
+Date: Tue, 18 Nov 2014 21:14:38 -0000
+Message-Id: <160432966498.22617.16260779010706580475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-regdb
 changes:
-  - ref: refs/heads/for-next
-    old: 90cb9d0aef5823d8b51bee36ab4c2393643004de
-    new: 08bb7beae7fe102939fe5931222fc09e10d27cda
+  - ref: refs/heads/master
+    old: 99b16a58abb07b12a35a5dfa59165930f777f5af
+    new: c4241aeba773e2368790854f5daa871910dd4b9a
