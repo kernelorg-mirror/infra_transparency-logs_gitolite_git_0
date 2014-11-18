@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 18 Nov 2014 14:07:34 -0000
-Message-Id: <160432965755.22617.1389974731474584195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Tue, 18 Nov 2014 14:07:52 -0000
+Message-Id: <160432965766.22617.10044467633761745894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/tags/v3.19-rockchip-soc2
-    old: 0000000000000000000000000000000000000000
-    new: ef7d1b6e76ae55947b870a76125029244e768401
+  - ref: refs/heads/stable-3.12-queue
+    old: 2854d767135c3ca131d8658f5b47974d7b067d3b
+    new: 0bbf78fb0ac62ef6f0970a49d7e0a1fb79d10dce
