@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Wed, 19 Nov 2014 20:55:05 -0000
-Message-Id: <160432968333.22617.7630127663537741292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Wed, 19 Nov 2014 20:58:47 -0000
+Message-Id: <160432968340.22617.17674078816127129261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: 4f35e75a0efe9084bf776ae123e7b37b923bf0f4
-    new: f6385776aacaae5fbd084aa489d66b044b81f874
+  - ref: refs/heads/overlayfs-next
+    old: 63ef5c3b34ce9f34ebf387a9b449384f43bca971
+    new: 206adffe0c076b6dd6a04eb6d6c4c397c32ad516
