@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
-Date: Wed, 19 Nov 2014 14:18:27 -0000
-Message-Id: <160432967369.22617.14062952825306250041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 19 Nov 2014 14:26:58 -0000
+Message-Id: <160432967378.22617.391242879768177792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/drm-exynos
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/dp-integ
-    old: 94fa993c0b0dd8b5108116931f8249b688431954
-    new: c733fd5271503aae11eb465928cc054c3d6965b8
+  - ref: refs/heads/master
+    old: 3ee207f53a2ec3828413c6c9e11bee65ff6c8136
+    new: af03bff1639dfaedb91dad3373c92a500ed8b07d
