@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Wed, 19 Nov 2014 10:59:10 -0000
-Message-Id: <160432967193.22617.16241026030015105439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 19 Nov 2014 11:02:21 -0000
+Message-Id: <160432967203.22617.10168915805880889243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/tags/v3.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d9d0c8bfbf103d15a640cf04349bf762644614f2
+  - ref: refs/heads/for-next/core
+    old: 7d57511d2dba03a8046c8b428dd9192a4bfc1e73
+    new: d6c763afab142a85e4770b4bc2a5f40f256d5c5d
