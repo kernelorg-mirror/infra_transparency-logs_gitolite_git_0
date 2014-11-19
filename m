@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Wed, 19 Nov 2014 18:17:11 -0000
-Message-Id: <160432967907.22617.10016312887352202960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Wed, 19 Nov 2014 18:18:40 -0000
+Message-Id: <160432967919.22617.12266002218334809696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/wip/exynos/v3.18-rc-integ
-    old: df71237dc9d1cf589aded2b1b5bb27536df31a0e
-    new: c5811f0fda86a1c2396b82e296d3b445c39d16c8
+  - ref: refs/heads/master
+    old: 0df1f2487d2f0d04703f142813d53615d62a1da4
+    new: fc14f9c1272f62c3e8d01300f52467c0d9af50f9
