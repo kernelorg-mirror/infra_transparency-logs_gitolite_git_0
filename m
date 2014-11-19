@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Wed, 19 Nov 2014 15:46:16 -0000
-Message-Id: <160432967516.22617.437325387065463557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Wed, 19 Nov 2014 15:50:03 -0000
+Message-Id: <160432967527.22617.13018938224840217024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/mm-numa-protnone-v2r5
-    old: 0000000000000000000000000000000000000000
-    new: 2719409a3050f1768040651a7babee45217226ca
+  - ref: refs/heads/master
+    old: 21750a254b5481f78ac3c6697754abf3cfa63e89
+    new: b63efd302dc3b762a21264ca66e07c74b697b608
