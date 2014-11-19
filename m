@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 19 Nov 2014 16:54:56 -0000
-Message-Id: <160432967723.22617.4623167762361533217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 19 Nov 2014 16:58:36 -0000
+Message-Id: <160432967731.22617.14244665094281027769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/musb-io-testing-for-felipe-v1
-    old: 0000000000000000000000000000000000000000
-    new: b376bca978d58787601561a0d04635bae016fde3
+  - ref: refs/heads/master
+    old: d8cf0df1bfca46eb3c40b8a076b8a06aa69df2f6
+    new: 3d9d5f42add1cf292348d0adb4418f02bc3ab7a9
