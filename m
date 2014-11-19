@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Wed, 19 Nov 2014 22:45:15 -0000
-Message-Id: <160432968628.22617.7746757921221920548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 19 Nov 2014 22:50:18 -0000
+Message-Id: <160432968635.22617.7410238274434865751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 0bbf78fb0ac62ef6f0970a49d7e0a1fb79d10dce
-    new: f96abf0060149fbc2093c2de7f4dae9fbff20694
+  - ref: refs/heads/renesas/boards-cleanups2
+    old: 1cee6a96cd3e525c98e3316b14b148cf1f3c25fd
+    new: 803fc9b590f74ef1066be328f2f33c2b285ca3af
