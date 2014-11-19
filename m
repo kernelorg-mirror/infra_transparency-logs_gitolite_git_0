@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Wed, 19 Nov 2014 11:27:37 -0000
-Message-Id: <160432967234.22617.4170876814174845336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Wed, 19 Nov 2014 11:34:06 -0000
+Message-Id: <160432967245.22617.9593782559831025032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/tags/v3.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d9d0c8bfbf103d15a640cf04349bf762644614f2
+  - ref: refs/heads/at91-next
+    old: 474a6e3de1cb0598e2fcc4717c93d197e276aa29
+    new: b2b4d6c69501372171b25e90aed2ff066fb45dd1
