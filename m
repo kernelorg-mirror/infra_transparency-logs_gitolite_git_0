@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Wed, 19 Nov 2014 18:20:53 -0000
-Message-Id: <160432967972.22617.5127372733053062579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 19 Nov 2014 18:24:56 -0000
+Message-Id: <160432967982.22617.16585676177076597606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/keystone-driver-soc
-    old: cff7ce235b1b2b1ecadc3e9c0efb5985f60f4490
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone-dts
-    old: 80a61883f7047b416511e35f6bbf37ff193919d5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/keystone-soc
-    old: d873382342138cf3fd254d48fbe2f334ff77534e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: c736baf071c197f66a62aa6bcb29c3ca38e84866
+    new: 6845c42f07f006ef38adeee8cdf52051451807a3
