@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Thu, 20 Nov 2014 06:32:01 -0000
-Message-Id: <160432968765.22617.10532432362841309445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 20 Nov 2014 06:33:24 -0000
+Message-Id: <160432968772.22617.4847016563869771561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/for-next
-    old: ff0391a59e6ed9a50dd224ff7e873bf5e49c1020
-    new: 7552917ad948acad6c689d49604f93f725145173
+  - ref: refs/heads/master
+    old: b6932ee35f1c1364dcea0e691b2feb912a6777e5
+    new: b1a5ad006b34ded9dc7ec64988deba1b3ecad367
