@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Thu, 20 Nov 2014 15:28:20 -0000
-Message-Id: <160432969457.22617.10497214967579351190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 20 Nov 2014 15:28:23 -0000
+Message-Id: <160432969468.22617.5455058795643916392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: aa408d6019775c1b4362895df7929a043fa79804
-    new: 3e16d322f21c6bba7ac7dc08ff2664e68b021915
+  - ref: refs/heads/for-next
+    old: 9bf167bcebd2436cdf1268eceb843eb5a3d5b621
+    new: 92550e00fc1a390c83f30a2ccbd958bee8ddd20c
