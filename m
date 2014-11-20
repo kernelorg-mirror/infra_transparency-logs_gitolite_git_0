@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 20 Nov 2014 19:28:06 -0000
-Message-Id: <160432969804.22617.14538140580630791827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 20 Nov 2014 19:37:23 -0000
+Message-Id: <160432969814.22617.3178101225643514353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/pci-v3.18-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: 9c3778f56dc1be5e78435a091e6c23ab314563bf
+  - ref: refs/heads/hwmon
+    old: fc14f9c1272f62c3e8d01300f52467c0d9af50f9
+    new: 6b19b66013cfe608d63f0dab38834bbaceb0217a
