@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
-Date: Thu, 20 Nov 2014 03:50:35 -0000
-Message-Id: <160432968740.22617.7751825006375861304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/gbsim
+Date: Thu, 20 Nov 2014 04:14:38 -0000
+Message-Id: <160432968749.22617.10706829088908063552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: elder
-repo: pub/scm/linux/kernel/git/elder/greybus
+repo: pub/scm/linux/kernel/git/elder/gbsim
 changes:
-  - ref: refs/heads/wip-alex
-    old: ab13be069702bf0033110ecfcefc2fc4dc9783da
-    new: fc3a436bbdb188aad1b25e37b9117750ee83e3c6
+  - ref: refs/heads/wip-status_in_header-v2
+    old: 0000000000000000000000000000000000000000
+    new: 924e5abf57bc4d9e6ac07c2b5338f914835be5b7
