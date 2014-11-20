@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 20 Nov 2014 16:44:25 -0000
-Message-Id: <160432969616.22617.3648809388178358931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Thu, 20 Nov 2014 16:46:50 -0000
+Message-Id: <160432969626.22617.9833793666787029734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/rockchip/soc
-    old: 3ee851e212d0bb6be8c462059fba74ce2e3f6064
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/rk/dt2
-    old: 0000000000000000000000000000000000000000
-    new: efb66e93d13da5a7b11b3a8dbb24a6fb29141752
-  - ref: refs/heads/rk/soc
-    old: 0000000000000000000000000000000000000000
-    new: 3ee851e212d0bb6be8c462059fba74ce2e3f6064
+  - ref: refs/heads/modsign-pkcs7
+    old: d4f32f70ac88409db3b38d670031bb142cf310a0
+    new: e74cbea099d4753be170c746e93f7a3587c4f02d
