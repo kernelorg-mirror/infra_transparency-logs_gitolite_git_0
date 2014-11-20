@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Thu, 20 Nov 2014 22:40:42 -0000
-Message-Id: <160432969998.22617.14714275285188661444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Thu, 20 Nov 2014 23:04:15 -0000
+Message-Id: <160432970009.22617.15649077129896514447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/pu
-    old: f1ec77e4734280b3cf228f0436c6d8ae4417d892
-    new: bae591665e3348f7e74467cf551bb7db16d7b266
+  - ref: refs/tags/please-pull-ucna
+    old: 0000000000000000000000000000000000000000
+    new: 8673b558c9a25f1194d0e2011a61f263f832f3cd
