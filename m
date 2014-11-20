@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 20 Nov 2014 19:18:45 -0000
-Message-Id: <160432969786.22617.1981588996716675445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 20 Nov 2014 19:19:01 -0000
+Message-Id: <160432969796.22617.2006665762550828572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/next-3.19
-    old: 0000000000000000000000000000000000000000
-    new: 6fb5032ebb1c5b852461d64ee33829081de8ca61
+  - ref: refs/heads/for-linus
+    old: 6aa87f0986ed4f3b331bc7ae7fddfa36a7ab64dc
+    new: 7fc986d8a9727e5d40da3c2c1c343da6142e82a9
