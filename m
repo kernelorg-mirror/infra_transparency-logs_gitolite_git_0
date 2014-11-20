@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 20 Nov 2014 21:34:27 -0000
-Message-Id: <160432969908.22617.262665342283255115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Thu, 20 Nov 2014 21:57:09 -0000
+Message-Id: <160432969915.22617.983593815827408729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: mcgrof
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/perf/stat_factor_7
-    old: 0000000000000000000000000000000000000000
-    new: 22dc5ac7ddb19df4300e4c54c7eba3265c3a3dea
+  - ref: refs/heads/master
+    old: 6be85de08b7fa532d8077914281a339ec717d741
+    new: f1309fb8c18f8471415b4b2defbd72ff5fb5a859
