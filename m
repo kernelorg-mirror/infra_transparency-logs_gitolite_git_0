@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 20 Nov 2014 12:21:29 -0000
-Message-Id: <160432969086.22617.8287690887114567292@gitolite.kernel.org>
+Date: Thu, 20 Nov 2014 12:36:38 -0000
+Message-Id: <160432969097.22617.1242429122172254932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/keystone/dts
+  - ref: refs/heads/at91/cleanup2
     old: 0000000000000000000000000000000000000000
-    new: fc89a576006794f06f7b2919131f6e3e07af5b92
+    new: f0a0a58e6f46c2dded813ee860b9cbd795b4e571
