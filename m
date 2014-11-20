@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 20 Nov 2014 15:28:23 -0000
-Message-Id: <160432969468.22617.5455058795643916392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 20 Nov 2014 15:28:36 -0000
+Message-Id: <160432969476.22617.7804832414543500341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/for-next
-    old: 9bf167bcebd2436cdf1268eceb843eb5a3d5b621
-    new: 92550e00fc1a390c83f30a2ccbd958bee8ddd20c
+  - ref: refs/tags/davinci-for-v3.19/cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 0b1c6e46c95300edc29992e2630ba8b1467a8134
+  - ref: refs/tags/davinci-for-v3.19/edma
+    old: 0000000000000000000000000000000000000000
+    new: 31677ea13c65acfd36adc2d621c13325d07bf6dd
