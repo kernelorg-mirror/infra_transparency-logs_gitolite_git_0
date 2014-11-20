@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 20 Nov 2014 09:16:25 -0000
-Message-Id: <160432968953.22617.2119004096084712812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 20 Nov 2014 09:39:21 -0000
+Message-Id: <160432968961.22617.14933577427430228036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/pxa/soc
+  - ref: refs/tags/renesas-dt2-for-v3.19
     old: 0000000000000000000000000000000000000000
-    new: 03ec7fe70c5ce850a20aabe66c88e1a39111f9dd
+    new: 084ad18a5f8aad19ddb2ed860ae54e35c27b0b8a
