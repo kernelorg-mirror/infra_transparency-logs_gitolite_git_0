@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 21 Nov 2014 18:23:00 -0000
-Message-Id: <160432971098.22617.5368599693071302637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 21 Nov 2014 18:23:13 -0000
+Message-Id: <160432971109.22617.11044083105797612641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,32 +9,29 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/cs42l51
-    old: e894beb8183dd9e3834983440900ceb632823676
-    new: ceb3c0683cfc5dcc2b627985143105f6dfb0b324
-  - ref: refs/heads/topic/max98090
-    old: defcd98b16461e123cb4a6cb6ef24a1d0085c1b2
-    new: 24445f8c5eae926e402335bbe0292f09b1deb7a7
-  - ref: refs/heads/topic/max98095
-    old: a8669f60321c8cb08af76438727b6460d1b591b6
-    new: 0db5dc943e7649bbfbc2d2de8f5cb778b05ea5bd
-  - ref: refs/heads/topic/samsung
-    old: a5a56871f804edac93a53b5e871c0e9818fb9033
-    new: b2de1d20a05d8691cb1889c859de2ab56938b82a
-  - ref: refs/heads/topic/sigmadsp
-    old: a3a1ec66d6c9320e676fc99dbaf18db4f8dcda93
-    new: 1fc10044d76e86b71f724988c7cbd8205bb903a8
-  - ref: refs/heads/topic/cs42l73
+  - ref: refs/heads/fix/core
     old: 0000000000000000000000000000000000000000
-    new: 6e2793b98e23372cc80d9b5d981ab2467e90acea
-  - ref: refs/heads/topic/max98088
+    new: 7de79a1d4992921c85b10077520385acc5b9a6e0
+  - ref: refs/heads/fix/da9063
     old: 0000000000000000000000000000000000000000
-    new: 0b5155bbca8b5a8a1456ae462a47eeaedf8ce091
-  - ref: refs/heads/topic/sirf
+    new: 8ad365c94f45c63f2a65dd3814d1db27c388e20e
+  - ref: refs/heads/fix/max1586
     old: 0000000000000000000000000000000000000000
-    new: 335ca471eebf130d88cb94c1192568b6c75aa9b0
-  - ref: refs/heads/topic/wm8960
+    new: d83aef13adfd893694be3f9b7decf167f963aa08
+  - ref: refs/heads/fix/max77686
     old: 0000000000000000000000000000000000000000
-    new: e2280c9040d8bc5039617af35ccf7b8ac4abb428
+    new: 050cf85c3f3913fa6cf678bd059a9e0e4c7621e5
+  - ref: refs/heads/fix/max77693
+    old: 0000000000000000000000000000000000000000
+    new: ca0c37a0b489bb14bf3e1549e7a8d0c9a17f4919
+  - ref: refs/heads/fix/max77802
+    old: 0000000000000000000000000000000000000000
+    new: ecea7484d2f76da1ce1eacdc7c25df08dab6fe78
+  - ref: refs/heads/fix/max8860
+    old: 0000000000000000000000000000000000000000
+    new: c9889803e3ba635d4517cb9e366218c9895f8d24
+  - ref: refs/heads/fix/s2mpa01
+    old: 0000000000000000000000000000000000000000
+    new: 282179105d5403d991d2510ec74d1031695b3ef0
