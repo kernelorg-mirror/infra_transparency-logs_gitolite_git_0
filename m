@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 21 Nov 2014 09:51:04 -0000
-Message-Id: <160432970392.22617.17162597419781775080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 21 Nov 2014 09:58:52 -0000
+Message-Id: <160432970398.22617.324567539189909446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-3.19/defconfig
-    old: 6ff98ea9e6e1448aa11587f69b047bb3449b914f
-    new: fd1b0f5b624d39e6456013fc46aed892f984a1b8
+  - ref: refs/heads/for-linus
+    old: 6676f3081f7e3dae64e05b87d47a041b782f898a
+    new: 911f632c701d9f15a54076cbaca82e7defb339e0
   - ref: refs/heads/for-next
-    old: 8e986cdf8d434c0116a3eceee27c6b319e89d387
-    new: 4df7ff6e6dde37a48c3c2614b9d729ced39267eb
+    old: 0f32fd1900e6b972f289416dbd75e92772b630cb
+    new: eaa8e5ef18fa9e09286482a4ded3a3cad36e44b2
+  - ref: refs/heads/master
+    old: 00f7ae80a330efccff6b399f1c699e5fc2715d2d
+    new: 9b27d70fbe108ccf4e1215a27ecd3ef45e60de26
