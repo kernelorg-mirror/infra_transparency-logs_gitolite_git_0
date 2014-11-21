@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 21 Nov 2014 16:52:48 -0000
-Message-Id: <160432970900.22617.2752033610650328529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 21 Nov 2014 17:01:40 -0000
+Message-Id: <160432970907.22617.1080343825344901006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/for-linus
-    old: 7ca2f234404e738cc807ed87c43f9932513bc8c6
-    new: 3035b675ad0377b2468b442068062e7f28771dda
+  - ref: refs/heads/master
+    old: 41e7ed64d86db351a94063596b478a0bfc040258
+    new: 837711af0e99718af5a8cc84fe42ea335c9c71ce
