@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 21 Nov 2014 17:10:58 -0000
-Message-Id: <160432970915.22617.16727836269917455104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 21 Nov 2014 17:11:57 -0000
+Message-Id: <160432970928.22617.6982894820748892321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/kvm-arm-for-3.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e03d4598025437d2d359383f573ca9e282b9f67c
+  - ref: refs/heads/next
+    old: df08077b41acf0b165aaab111daaeeeb626b39ce
+    new: 149792795d2bab33954bc025fcf145a8009683f6
