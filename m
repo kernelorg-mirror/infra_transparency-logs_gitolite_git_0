@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Fri, 21 Nov 2014 09:19:48 -0000
-Message-Id: <160432970347.22617.785045411290087840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egrumbach/linux-firmware
+Date: Fri, 21 Nov 2014 09:21:20 -0000
+Message-Id: <160432970358.22617.12947729417819037090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: egrumbach
+repo: pub/scm/linux/kernel/git/egrumbach/linux-firmware
 changes:
-  - ref: refs/heads/ima-next
-    old: 12df6df10ace7e98b258773dc7641dedf19f19e5
-    new: fc42dbefad383fb554670ea934fdcf6f9902732a
+  - ref: refs/heads/master
+    old: e29d7072b85b5ffaa80779780ac92fa7a72aa1a2
+    new: 064309720ed861dde985c39cdc1a34e7bcf93cc9
