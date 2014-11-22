@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sat, 22 Nov 2014 15:35:59 -0000
-Message-Id: <160432971923.22617.11382561796460269392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 22 Nov 2014 15:38:17 -0000
+Message-Id: <160432971934.22617.10007890475666129912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/usb-linus
-    old: 9b41ebd3cf0f68d8cad779d3eeba336f78262e43
-    new: a1377e5397ab321e21b793ec8cd2b6f12bd3c718
+  - ref: refs/heads/v3.19-armsoc/dts
+    old: efb66e93d13da5a7b11b3a8dbb24a6fb29141752
+    new: b77d43943ea83997c6c37b8831d1561981d499c5
