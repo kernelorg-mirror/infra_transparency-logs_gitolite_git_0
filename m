@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 22 Nov 2014 00:13:16 -0000
-Message-Id: <160432971582.22617.15398240604021747699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Sat, 22 Nov 2014 00:15:56 -0000
+Message-Id: <160432971593.22617.17089497920320883131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: fc14f9c1272f62c3e8d01300f52467c0d9af50f9
-    new: c6c9161d064d30e78904f3affe5184487493e0fc
+  - ref: refs/heads/omap-for-v3.19/dt-v2
+    old: 065bd7fe50de5e6d0fd5034cbc87120a558a1219
+    new: 828b949f4bf42d261448660caf012a589d061e13
