@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 22 Nov 2014 21:14:07 -0000
-Message-Id: <160432972086.22617.13829813523072247079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sat, 22 Nov 2014 21:34:36 -0000
+Message-Id: <160432972097.22617.11892603507780473744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: d39f77b06a712fcba6185a20bb209e357923d980
-    new: ccfc866356674cb3a61829d239c685af6e85f197
-  - ref: refs/heads/i2c/for-next
-    old: b8421f49dcf2802dd0678d145c4583de6a17b827
-    new: 7d168dc7ed384e50bb7bff4920b73550fd2e9fcb
+  - ref: refs/heads/for-next
+    old: 4fc390a198c41a007c02f82f41ad100c7c67b55e
+    new: 51e6f47dd2e3463dac6f37128fd7b7cb40c500de
+  - ref: refs/heads/master
+    old: 38a56dd2f7b26bfe21609028ebef349d9a4656e7
+    new: e7a165e29559c36f738a6911233a360d5375aa61
