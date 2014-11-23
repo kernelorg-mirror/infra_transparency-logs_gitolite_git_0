@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/for-greg
-Date: Sun, 23 Nov 2014 10:59:17 -0000
-Message-Id: <160432972247.22617.8979985767777277399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Sun, 23 Nov 2014 11:00:56 -0000
+Message-Id: <160432972258.22617.2301483424704950378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/for-greg
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/linux-2.6.32.y
-    old: 02560982919d795e0f27167e254c767d3e66e442
-    new: 0a10a456df5b5a8d3d62c89eeeb7b59ed7fea5fa
-  - ref: refs/tags/v2.6.32.64
-    old: 0000000000000000000000000000000000000000
-    new: 29100e47157c8e1188a28f66bfdae66f243704ca
+  - ref: refs/heads/pci
+    old: 42023e8932ead2ecf1d91db8bc4b48c4743c2564
+    new: 156cada7d175f582babb634fc3a18a3bcd6caa52
+  - ref: refs/tags/for_autotest
+    old: 8392e3978bcd80a902c27f2499fdf6b1cdb47f9f
+    new: 88b9ae859f446404f9198ba586a3d09512db011b
+  - ref: refs/tags/for_autotest_next
+    old: 8392e3978bcd80a902c27f2499fdf6b1cdb47f9f
+    new: 88b9ae859f446404f9198ba586a3d09512db011b
+  - ref: refs/tags/for_upstream
+    old: 8392e3978bcd80a902c27f2499fdf6b1cdb47f9f
+    new: 88b9ae859f446404f9198ba586a3d09512db011b
