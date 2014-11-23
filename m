@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dvhart/futextest
-Date: Sun, 23 Nov 2014 05:19:26 -0000
-Message-Id: <160432972171.22617.6123004737079672645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sun, 23 Nov 2014 06:51:14 -0000
+Message-Id: <160432972182.22617.5320999773094436334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvhart
-repo: pub/scm/linux/kernel/git/dvhart/futextest
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/thp
-    old: 0000000000000000000000000000000000000000
-    new: a87096a8ba5649282401dda8b55ff454ecdc32fc
+  - ref: refs/tags/imx-cleanup-3.19
+    old: dded4b71a097a37e7ffeb46269f832a5ff9530f3
+    new: ae276e76ce431667f994fd0d42dcbdbb72ffe47f
