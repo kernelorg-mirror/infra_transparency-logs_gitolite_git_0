@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Sun, 23 Nov 2014 17:34:46 -0000
-Message-Id: <160432972340.22617.2205127386228423587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Sun, 23 Nov 2014 17:37:30 -0000
+Message-Id: <160432972346.22617.6084873608594238875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/next
-    old: ce1a5e60a62f21a6b5ad3e1dee60c10f0cb2aa37
-    new: 1d7fe1d1fb18172c0c24368ab698b64b58db4641
-  - ref: refs/heads/queue
-    old: 997b04128d4e07fd59d00fc18e21fd591138627f
-    new: 1d7fe1d1fb18172c0c24368ab698b64b58db4641
+  - ref: refs/heads/for-3.18-fixes
+    old: cac7f2429872d3733dc3f9915857b1691da2eb2f
+    new: 4aab3b5b3ccf94fc907e66233e6ca4d8675759a6
