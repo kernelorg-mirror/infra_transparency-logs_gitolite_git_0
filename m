@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 24 Nov 2014 23:33:17 -0000
-Message-Id: <160432974133.22617.1510225628520212113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 24 Nov 2014 23:50:02 -0000
+Message-Id: <160432974144.22617.10290202592039415083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/v3.19-armsoc/dts
-    old: b77d43943ea83997c6c37b8831d1561981d499c5
-    new: ff9d0ecbbe9181b6fb575223e79c6b98c687af8d
+  - ref: refs/heads/for-3.19/core
+    old: a33c1ba2913802b6fb23e974bb2f6a4e73c8b7ce
+    new: 70114c393ccaa43ca38e6b36b9469ed2c35acc49
+  - ref: refs/heads/for-next
+    old: 3bef059eb361ba9a0b97afed5d65983c7cafe53d
+    new: 370002c8cbe2dcbb33091d67c9f7c98857b5bf93
