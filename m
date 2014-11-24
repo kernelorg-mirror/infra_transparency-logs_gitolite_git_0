@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 24 Nov 2014 17:33:49 -0000
-Message-Id: <160432973512.22617.13558318527514617122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
+Date: Mon, 24 Nov 2014 17:52:01 -0000
+Message-Id: <160432973520.22617.11941710552738023149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: rw
+repo: pub/scm/linux/kernel/git/rw/misc
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 6386a15c445c1cd0108671a0078a4b65af89799c
-    new: 6df43c9b4d87b6767debdfa8318c5374415e8fc0
+  - ref: refs/heads/fastmap_upgrade2
+    old: d8656d1aaae2357645d42cb8fcb2763aecbd0ced
+    new: e69befe367868ce41050f7ab1c2d7ccb314265ee
