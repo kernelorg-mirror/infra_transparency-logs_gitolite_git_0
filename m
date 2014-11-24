@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 24 Nov 2014 18:48:41 -0000
-Message-Id: <160432973569.22617.9439128400411387783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 24 Nov 2014 18:48:54 -0000
+Message-Id: <160432973580.22617.8984882214076401596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,128 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/fix/max98090
-    old: ece509c10985ba93ccc8c68f808a9e767250041c
-    new: 418382f29d99f1faffdd6636f378da41b44815db
-  - ref: refs/heads/topic/intel
-    old: bd01fdc3aa63b7ba0b035f9196d80551ad03f5d4
-    new: 14cd7923122c7c4473848f7c737604bfe945b81b
-  - ref: refs/heads/topic/rt5631
-    old: 187024b36c635bd454c1b1587b58c9439d3a46ad
-    new: e2dce944cc2bf22d0295330cbdcbd2ad7bd47cb4
-  - ref: refs/heads/topic/wm8731
-    old: cea82d8af3986508a05949cfbb6ad8e99ffc15eb
-    new: 2081b2cf05d022ac6245334e8baa25f589e5635a
-  - ref: refs/heads/topic/wm8737
-    old: a6bf30698825718f22a689a54ea023cdf51a4c76
-    new: 67cac3a351b9d411f8736a180767f0e898b50423
-  - ref: refs/heads/topic/wm8960
-    old: e2280c9040d8bc5039617af35ccf7b8ac4abb428
-    new: 0a87a6e1c09c3b93d91bf65809e79cf6cf358785
-  - ref: refs/heads/topic/wm8961
-    old: c4f50dbc56580bc5fc84667860e973ca24291697
-    new: 7bea32c5b2493044d31a2116328c71c7048de0e3
-  - ref: refs/heads/topic/wm8995
-    old: b131c02e99b9da672a2b0cf96bad48d74c39572e
-    new: aee9ffabec81d96d68d8537ccc6fedfbb0e6c468
-  - ref: refs/heads/topic/wm9712
-    old: 9a812c6b7a2092e20b4b78ed0ec6614a89e96dfd
-    new: ab492b86b89be6c98bdca71cfc97b411ca42e140
-  - ref: refs/heads/topic/wm9713
-    old: 5bc39b50fd3f9e3585e0cb1cf7d7da979a063848
-    new: 0cb6b1419ec864996835991a62788c588693f27d
-  - ref: refs/heads/fix/tlv320aic31xx
+  - ref: refs/heads/topic/disable
     old: 0000000000000000000000000000000000000000
-    new: bbc686b34650b0f54affe9d9a637ccbe02b03760
-  - ref: refs/heads/topic/alc5623
-    old: 0000000000000000000000000000000000000000
-    new: 2849bde56aac38645c5ed2af3971358b89a929f6
-  - ref: refs/heads/topic/alc5632
-    old: 0000000000000000000000000000000000000000
-    new: 5c9dc0898f343473efa3056fff9d5a9fbd577272
-  - ref: refs/heads/topic/tlv320aic31xx
-    old: 0000000000000000000000000000000000000000
-    new: 5d01410fe4d92081f349b013a2e7a95429e4f2c9
-  - ref: refs/heads/topic/uda134x
-    old: 0000000000000000000000000000000000000000
-    new: e03b975506545d21b1daa5c8310b59d66e74919c
-  - ref: refs/heads/topic/uda1380
-    old: 0000000000000000000000000000000000000000
-    new: e8125f04421f7757df0017a59cd9b756148ee769
-  - ref: refs/heads/topic/wm8350
-    old: 0000000000000000000000000000000000000000
-    new: 21a942fdd85efde65512f1458bcb952fda88886e
-  - ref: refs/heads/topic/wm8400
-    old: 0000000000000000000000000000000000000000
-    new: 098f6f17c3f1beeccdce78f9722ccaa7925b8041
-  - ref: refs/heads/topic/wm8510
-    old: 0000000000000000000000000000000000000000
-    new: 99b108c73f3876d71ac6631e85e0f093e53b7e66
-  - ref: refs/heads/topic/wm8523
-    old: 0000000000000000000000000000000000000000
-    new: ca5e7c6afff94b4e103d79db835bc2990d3d340e
-  - ref: refs/heads/topic/wm8580
-    old: 0000000000000000000000000000000000000000
-    new: 4d0a4c3c6dd2359c3d5facac7a306d513d79bff2
-  - ref: refs/heads/topic/wm8711
-    old: 0000000000000000000000000000000000000000
-    new: 0bd324b1ad5c0922ac3f157763123d1550bdffd7
-  - ref: refs/heads/topic/wm8728
-    old: 0000000000000000000000000000000000000000
-    new: d4d41436ff3b1fddf2f8feafa6772647eac6b61d
-  - ref: refs/heads/topic/wm8750
-    old: 0000000000000000000000000000000000000000
-    new: d12cbf956f428229bb29fb58dee8729e16873ca7
-  - ref: refs/heads/topic/wm8776
-    old: 0000000000000000000000000000000000000000
-    new: 6c286afb01cc641e2a78e485467e4a90aedfbd75
-  - ref: refs/heads/topic/wm8804
-    old: 0000000000000000000000000000000000000000
-    new: a4235a14bef979752fb2ddb4dafdb696f622beb0
-  - ref: refs/heads/topic/wm8900
-    old: 0000000000000000000000000000000000000000
-    new: d2a9bc68512696a896abf7a94852c5fb5e6733a1
-  - ref: refs/heads/topic/wm8903
-    old: 0000000000000000000000000000000000000000
-    new: b0d55b1a63ea3c3d694c58694d93f74bea61215f
-  - ref: refs/heads/topic/wm8940
-    old: 0000000000000000000000000000000000000000
-    new: 5fdf082b43995ae31d746d3d9e3b616afa24c542
-  - ref: refs/heads/topic/wm8955
-    old: 0000000000000000000000000000000000000000
-    new: bf68a0470876b5bf43758c50a7585eb5f6e177ea
-  - ref: refs/heads/topic/wm8974
-    old: 0000000000000000000000000000000000000000
-    new: ed1358f508e1ebcb01e1e545c5330599098b7687
-  - ref: refs/heads/topic/wm8978
-    old: 0000000000000000000000000000000000000000
-    new: d02486fd42a3295edbec4db8f7f81c1432fa60a4
-  - ref: refs/heads/topic/wm8983
-    old: 0000000000000000000000000000000000000000
-    new: 387fe80fb13ed9f5f3741a661f96e409a2c959b5
-  - ref: refs/heads/topic/wm8985
-    old: 0000000000000000000000000000000000000000
-    new: a5dde8c42ef6b3cb47c69905ee51520e18ac6515
-  - ref: refs/heads/topic/wm8988
-    old: 0000000000000000000000000000000000000000
-    new: 1f07b8de451f5f4f6a268a95a34183e528cda711
-  - ref: refs/heads/topic/wm8990
-    old: 0000000000000000000000000000000000000000
-    new: 955efc8f50eb11d1c85daca6db7943c63dc5c2e7
-  - ref: refs/heads/topic/wm8991
-    old: 0000000000000000000000000000000000000000
-    new: 497b900f83c56d513794ccf56b7a87c50a34a454
-  - ref: refs/heads/topic/wm8993
-    old: 0000000000000000000000000000000000000000
-    new: 77d05e7f81da95eb2b6c7ae24ae0fb3272c49282
-  - ref: refs/heads/topic/wm8994
-    old: 0000000000000000000000000000000000000000
-    new: 49d9ac383cddc3e8d4cae8bc7a8f4da9dc071121
-  - ref: refs/heads/topic/wm9081
-    old: 0000000000000000000000000000000000000000
-    new: 68201d6998a0d7701f7c3009130c5d8cd6ad7562
-  - ref: refs/heads/topic/wm9090
-    old: 0000000000000000000000000000000000000000
-    new: a70cf928ca396447416422c2ec1697a530534ac9
+    new: a1c8a5512b7cddc81767172f0de37b155cea039f
