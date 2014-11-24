@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 24 Nov 2014 17:02:14 -0000
-Message-Id: <160432973442.22617.11815835806838253749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Mon, 24 Nov 2014 17:02:45 -0000
+Message-Id: <160432973449.22617.5755374771021515657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/tags/omap-for-v3.19/dt-v3
-    old: 2118cb951ce4dfa3d5222db95186f9a61e133302
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dp-integ
+    old: ed6ef53d37eba6af1ae57787fea74d6f6e2f06aa
+    new: e34c53ab968ecaff6b64a473a580f44ed075a9c9
