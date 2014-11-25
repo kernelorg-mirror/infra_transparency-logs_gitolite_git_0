@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 25 Nov 2014 09:22:40 -0000
-Message-Id: <160432974499.22617.18281141713308566644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
+Date: Tue, 25 Nov 2014 10:08:54 -0000
+Message-Id: <160432974507.22617.14932007367459527745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: glikely
+repo: pub/scm/linux/kernel/git/glikely/linux
 changes:
-  - ref: refs/heads/v3.19-clk/next
-    old: 12c0a0e81e2f9c03404a3e095517c022991aad43
-    new: dd79c0bea70516f52edc01c32e3f1ac7f20751a5
+  - ref: refs/heads/devicetree/next-overlay
+    old: 7ddde6bcf8a4f0d1ed5e4aa1738ac0a190c46342
+    new: cdba0a5642b66eb7e926192ffe03688e9cd2c748
