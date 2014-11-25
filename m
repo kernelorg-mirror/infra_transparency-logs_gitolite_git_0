@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Tue, 25 Nov 2014 22:59:40 -0000
-Message-Id: <160432975938.22617.11010767103731201776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 25 Nov 2014 23:08:08 -0000
+Message-Id: <160432975947.22617.10010110853911148605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/wip/exynos/v3.18-integ
-    old: 328238f2ab50f88dce7530ece93c68e109c8594e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v3.18-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d1bc5bd19d31306a08b3f29e20caba92feae30f1
