@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Tue, 25 Nov 2014 21:02:43 -0000
-Message-Id: <160432975699.22617.8248209420763518464@gitolite.kernel.org>
+Date: Tue, 25 Nov 2014 21:03:05 -0000
+Message-Id: <160432975707.22617.256562595576117985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,57 @@ service: git-receive-pack
 user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/master
-    old: 7505ceaf863590b24a4c0c83b64817d26e0d51e3
-    new: fd2dc735c9b359790ac8ba4535e2f884935ea982
+  - ref: refs/tags/for_3.14/samsung-clk
+    old: 0000000000000000000000000000000000000000
+    new: bed0ca31d4d9bcd11da1533d62785600e6c34e46
+  - ref: refs/tags/for_3.16/samsung-clk-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 940a0e08f502a544fbbb626b76bed368d07dd9d0
+  - ref: refs/tags/for_3.17/samsung-clk
+    old: 0000000000000000000000000000000000000000
+    new: 35932af945d59fdf887d48bc54ec623931c4360b
+  - ref: refs/tags/for_3.18/samsung-clk
+    old: 0000000000000000000000000000000000000000
+    new: 62e84da3ce397cc90f8991a33aa7b3fe9efb0f76
+  - ref: refs/tags/samsung-clk-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 1c538a5a7e93eb6963c99bc3ac979f936955e05c
+  - ref: refs/tags/v2.6.36_rc3
+    old: 0000000000000000000000000000000000000000
+    new: ffa29b999bd6be9219b54abec5ca814e7f9c3432
+  - ref: refs/tags/v3.17
+    old: 0000000000000000000000000000000000000000
+    new: b6b09084ce3842fce3d4ba4d663d6019116bbb09
+  - ref: refs/tags/v3.17-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 3c41a10e18914987b1b722c02f72f0f956be3904
+  - ref: refs/tags/v3.17-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 13360dd4297b38addd25d433d174d5b0a93a202f
+  - ref: refs/tags/v3.17-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 0c399959441c6f829f62730a0c71e68aa9491bfc
+  - ref: refs/tags/v3.17-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d9613c658b9f84a86999ab4bfbd7af005a7d9227
+  - ref: refs/tags/v3.17-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 823d115bbd2ec5655a43e9eb3e63eb0ba65956ad
+  - ref: refs/tags/v3.18-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 78e7b65fc586396ec62cd1e694a46f7065bee097
+  - ref: refs/tags/v3.18-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9ce4874112bdd096ff397711cf5f8951a4bac673
+  - ref: refs/tags/v3.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 9661ddfd3ad0bb4cee8ec6659331271eec7bd738
+  - ref: refs/tags/v3.18-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5fe21907a952c3fa0afca6cd8237dd3386cff37f
+  - ref: refs/tags/v3.18-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d9d0c8bfbf103d15a640cf04349bf762644614f2
+  - ref: refs/tags/v3.18-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d1bc5bd19d31306a08b3f29e20caba92feae30f1
