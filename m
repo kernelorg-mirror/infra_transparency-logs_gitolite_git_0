@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Tue, 25 Nov 2014 02:55:40 -0000
-Message-Id: <160432974339.22617.2891787819440233610@gitolite.kernel.org>
+Date: Tue, 25 Nov 2014 02:56:05 -0000
+Message-Id: <160432974346.22617.1856657073554360139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: baohua
 repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/sirf-devel
-    old: fb4253381dc016e97170653668510ab4bf9e51f8
-    new: c74c2b8dd2a01c1cbb0c8602d24cdc347499f263
+  - ref: refs/heads/sirf-3.10
+    old: 89679a05710532aade0dae5265da0ef54d4be16e
+    new: ae5573d3e101270f6188da36ef801a72281048e1
