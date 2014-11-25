@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 25 Nov 2014 17:48:54 -0000
-Message-Id: <160432975103.22617.5879416768166982163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 25 Nov 2014 18:18:33 -0000
+Message-Id: <160432975111.22617.4937567197468714191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: 5055a627a05df34f88265095cdf5da01b2b22a7a
-    new: d599a1a3d6727e87364fc9b1aea300b651523d06
+  - ref: refs/heads/musb-dma-2014-11-25
+    old: 0000000000000000000000000000000000000000
+    new: f2b145e52ecb4b02434bbfd80cbc8d5100f78c64
