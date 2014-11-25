@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Tue, 25 Nov 2014 02:56:43 -0000
-Message-Id: <160432974366.22617.10032765023806590131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Tue, 25 Nov 2014 03:03:26 -0000
+Message-Id: <160432974377.22617.17111508785340327480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/tags/v3.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: d1bc5bd19d31306a08b3f29e20caba92feae30f1
+  - ref: refs/heads/exynos-drm-next
+    old: be19d9336995241f5c98d0abebff440fef03455e
+    new: 5baf5d44fbcde002d7f3f8148e69305f520770dd
