@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 25 Nov 2014 18:51:07 -0000
-Message-Id: <160432975147.22617.1307979899670021608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 25 Nov 2014 19:08:17 -0000
+Message-Id: <160432975154.22617.14180734734262012744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/dev
-    old: ae9e9c6aeea6f91ccb4fb369d7dd8f1a8b5f6a58
-    new: 7ad8f83a1ffc5c34d555bb20fdaf655974b8da65
+  - ref: refs/heads/master
+    old: 3a611e26e958b0372d2e7600b87bbb4a84c7704b
+    new: 3fedeab10b3bb09744a6467fe7cd157f055137c3
