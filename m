@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 25 Nov 2014 13:00:48 -0000
-Message-Id: <160432974695.22617.18284450544597993089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 25 Nov 2014 13:00:57 -0000
+Message-Id: <160432974702.22617.15923381410921359421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,41 +9,26 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
   - ref: refs/heads/fix/core
-    old: 1ffae3612fe53dd18b92e696ab4f29df319a508d
+    old: 7de79a1d4992921c85b10077520385acc5b9a6e0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/cs41l51
-    old: 2cb1e0259f50c7be88eb277c7442fa74a3ce7c57
+  - ref: refs/heads/fix/max1586
+    old: d83aef13adfd893694be3f9b7decf167f963aa08
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/dpcm
-    old: ea9d0d771fcd32cd56070819749477d511ec9117
+  - ref: refs/heads/fix/max77686
+    old: 050cf85c3f3913fa6cf678bd059a9e0e4c7621e5
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/es8328
-    old: b2a9a3b818db727479cc2b9c2924e4ab9a4bbb07
+  - ref: refs/heads/fix/max77693
+    old: ca0c37a0b489bb14bf3e1549e7a8d0c9a17f4919
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-asrc
-    old: 86a570c577b7975f31c0539f6a724194892ebc43
+  - ref: refs/heads/fix/max77802
+    old: ecea7484d2f76da1ce1eacdc7c25df08dab6fe78
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rcar
-    old: 706c66213e5e623e23f521b1acbd8171af7a3549
+  - ref: refs/heads/fix/max8860
+    old: c9889803e3ba635d4517cb9e366218c9895f8d24
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rockchip
-    old: 29f95bd76f6ec1eff88eec6a04191104a11a7f97
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt5645
-    old: df078d291d9b50e3ccfb8f030f85de701696a5ad
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt5670
-    old: 96927ac96d7658b35a4f0f3dcdb8c6b74472a3ea
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/samsung
-    old: 62e6a3b6f4e1f9b96fa66ab1cdf2ffd8594df9e9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/sgtl5000
-    old: c251ea7bd7a04f1f2575467e0de76e803cf59149
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tlv320aic31xx
-    old: 5d01410fe4d92081f349b013a2e7a95429e4f2c9
+  - ref: refs/heads/fix/s2mpa01
+    old: 282179105d5403d991d2510ec74d1031695b3ef0
     new: 0000000000000000000000000000000000000000
