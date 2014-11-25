@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 25 Nov 2014 18:18:33 -0000
-Message-Id: <160432975111.22617.4937567197468714191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Tue, 25 Nov 2014 18:18:24 -0000
+Message-Id: <160432975118.22617.17013493423241549004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
-  - ref: refs/heads/musb-dma-2014-11-25
-    old: 0000000000000000000000000000000000000000
-    new: f2b145e52ecb4b02434bbfd80cbc8d5100f78c64
+  - ref: refs/heads/master
+    old: beacd3e8ef237e077c8707395440813feef16d3f
+    new: 3a611e26e958b0372d2e7600b87bbb4a84c7704b
