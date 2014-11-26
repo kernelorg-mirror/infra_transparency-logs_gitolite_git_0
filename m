@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/borntraeger/linux
-Date: Wed, 26 Nov 2014 11:30:46 -0000
-Message-Id: <160432976420.22617.9058696862392019774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Wed, 26 Nov 2014 11:34:48 -0000
+Message-Id: <160432976427.22617.9019599257979515627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/borntraeger/linux
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/ACCESS_ONCE
-    old: 3e8122f31f7823c74996639bb76a4a03a4016a02
-    new: fbb7eba5b777691dd1f0e106433b78de588ed16e
+  - ref: refs/heads/reset-rework-v2
+    old: 263ae54010ffadec17741f7215de64ad40a4bf5e
+    new: 0000000000000000000000000000000000000000
