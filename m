@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Wed, 26 Nov 2014 15:11:16 -0000
-Message-Id: <160432976649.22617.3835874671183912961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 26 Nov 2014 15:26:00 -0000
+Message-Id: <160432976656.22617.16361257864029010965@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/tags/at91-cleanup3
-    old: 4829ef0632dd354c8919e6187b3f63ace2705ab2
-    new: 48342024606c5960258620cf55a0dab2c87ae697
+  - ref: refs/heads/for-next
+    old: d599a1a3d6727e87364fc9b1aea300b651523d06
+    new: 47a4ad6981d8bc354bfabca5f5518766b7848023
