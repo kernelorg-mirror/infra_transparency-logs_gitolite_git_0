@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Wed, 26 Nov 2014 16:58:33 -0000
-Message-Id: <160432976752.22617.12294377307571059922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 26 Nov 2014 17:04:55 -0000
+Message-Id: <160432976763.22617.15605233236632195359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/ima-next
-    old: fc42dbefad383fb554670ea934fdcf6f9902732a
-    new: bad3666fbffc7aa0bf163301f019265d76d42246
+  - ref: refs/heads/master
+    old: a620a6bc1c94c22d6c312892be1e0ae171523125
+    new: 2d5c57d7fbfaa642fb7f0673df24f32b83d9066c
