@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Wed, 26 Nov 2014 21:36:47 -0000
-Message-Id: <160432977331.22617.8396471539087038542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 26 Nov 2014 21:38:44 -0000
+Message-Id: <160432977339.22617.16908712750246223629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: fc14f9c1272f62c3e8d01300f52467c0d9af50f9
-    new: 0d1d9092b536859a333ee96cff4df0ee24b55190
+  - ref: refs/heads/integration
+    old: 8f608de699ec3dd0618795c42734e5db3b20353d
+    new: c7a37618b60026121255c69e042d74ae5631470c
