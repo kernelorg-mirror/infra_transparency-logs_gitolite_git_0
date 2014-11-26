@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 26 Nov 2014 03:17:14 -0000
-Message-Id: <160432976130.22617.8433239001918414158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Wed, 26 Nov 2014 03:30:48 -0000
+Message-Id: <160432976139.22617.7833832628012265516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/master
-    old: 5d01410fe4d92081f349b013a2e7a95429e4f2c9
-    new: b914c5b2130239fd378d1a719ab3c53f0c782be9
+  - ref: refs/heads/wip-precision_tuning
+    old: 195b1e7b50a99e7774d27a48c5d933e73d2a6c5e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/wip-pt
+    old: bb74cd584e07e5aaaf0c3af27a2523824b23866d
+    new: 0000000000000000000000000000000000000000
