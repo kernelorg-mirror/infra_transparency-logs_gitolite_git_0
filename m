@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 26 Nov 2014 19:15:27 -0000
-Message-Id: <160432977037.22617.2154400045665987992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 26 Nov 2014 19:42:17 -0000
+Message-Id: <160432977045.22617.9408904282559403246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/spi-v3.18-rc6
+  - ref: refs/tags/omap-for-v3.19/gpmc-move
     old: 0000000000000000000000000000000000000000
-    new: 9e8461e6198027736147ed984c12d67bf2b5fbde
+    new: e45784d703dbb7ccf45fed02ba166974ec870ecf
