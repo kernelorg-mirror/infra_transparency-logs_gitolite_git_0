@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Wed, 26 Nov 2014 02:22:13 -0000
-Message-Id: <160432976109.22617.10579599190419924192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 26 Nov 2014 02:54:09 -0000
+Message-Id: <160432976120.22617.12296390652110302576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
   - ref: refs/heads/master
-    old: aa99c47933d2c9a7622440d1b08ebb46ad8bd741
-    new: d3fc6b3fddd54c2220a075aefc4e5e5ca25cff34
+    old: 5d26a105b5a73e5635eae0629b42fa0a90e07b7b
+    new: 5d1b3c98ec2015036349c57289711f26c2d5fe01
