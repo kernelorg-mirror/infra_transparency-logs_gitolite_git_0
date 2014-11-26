@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Wed, 26 Nov 2014 00:38:25 -0000
-Message-Id: <160432976028.22617.3106324152324529090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Wed, 26 Nov 2014 00:40:38 -0000
+Message-Id: <160432976035.22617.6756997493172831730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/for-next
-    old: 005614a90dce85d77714f75bb026f95471b6363a
-    new: badcc17f4bf35e83ffd24822e60dbec7499d88a1
+  - ref: refs/tags/backport/v3.14.25/snapshot2.wip3
+    old: 0000000000000000000000000000000000000000
+    new: 4ae7884e7c249cf9def458af09fc2ef80c1177db
