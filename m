@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Fri, 28 Nov 2014 12:22:06 -0000
-Message-Id: <160432978801.22617.2742412248298190476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 28 Nov 2014 12:22:10 -0000
+Message-Id: <160432978811.22617.2366120636788528770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/kvm-s390-next-20141128
+  - ref: refs/heads/samsung/pm-3
     old: 0000000000000000000000000000000000000000
-    new: 75a0f10506a873dcf5d4bbba0cd5f0f577bea5fa
+    new: b04fa9f704aa818b87509ff4149bba810ef8bbd8
