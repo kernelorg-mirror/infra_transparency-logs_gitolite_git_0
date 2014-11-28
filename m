@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 28 Nov 2014 21:39:51 -0000
-Message-Id: <160432979347.22617.8008779744770488349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 28 Nov 2014 21:40:09 -0000
+Message-Id: <160432979354.22617.8139785953850678443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/omap-for-v3.19/gpmc
-    old: d2c70f553d7203b9bb37730e577be29794ae3169
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/bcm5301x/dt
+    old: 0000000000000000000000000000000000000000
+    new: dd6d2e5f4bbb828268506e9d6b772fffe101e76c
