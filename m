@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 28 Nov 2014 21:51:01 -0000
-Message-Id: <160432979371.22617.14106622801076936582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 28 Nov 2014 21:54:39 -0000
+Message-Id: <160432979382.22617.13244762649888561303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/tegra/core
-    old: 0000000000000000000000000000000000000000
-    new: e4a680099a6e97ecdbb81081cff9e4a489a4dc44
-  - ref: refs/heads/tegra/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: fd1b0f5b624d39e6456013fc46aed892f984a1b8
+  - ref: refs/heads/master
+    old: 98e8d2e094de67315f786cd81b1dccb4ac040cc2
+    new: 615b994e64ac42c9ce0c76f88fc3b716e1a1ba23
