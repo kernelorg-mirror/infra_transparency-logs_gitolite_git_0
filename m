@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Fri, 28 Nov 2014 12:09:58 -0000
-Message-Id: <160432978768.22617.13716145264878751009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 28 Nov 2014 12:17:46 -0000
+Message-Id: <160432978776.22617.3156929942429934832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next
-    old: 365dc1633521a32d55d839f56b41bb9a531d957a
-    new: 0c87a20b651b18f05af7e41002f96f43f36d1644
+  - ref: refs/heads/samsung/dt2
+    old: 0000000000000000000000000000000000000000
+    new: a427d15062ac46a00a22d2f0b9d05093c18ff2f1
+  - ref: refs/heads/samsung/cleanup2
+    old: 0000000000000000000000000000000000000000
+    new: 9c50b2a98cf0ca70480b70a4490a87177519094c
