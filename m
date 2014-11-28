@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 28 Nov 2014 13:55:36 -0000
-Message-Id: <160432978933.22617.6093011971852974028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 28 Nov 2014 13:55:42 -0000
+Message-Id: <160432978941.22617.6211330450488941998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 24a0aa212ee2dbe44360288684478d76a8e20a0a
-    new: ea372c5452651f1b65ee817cd3409d63f0699b35
+  - ref: refs/heads/omap/soc2-part1
+    old: 0000000000000000000000000000000000000000
+    new: 29c4ce17bcad34a086348dfd5c42b8cf5fda110b
+  - ref: refs/heads/omap/soc2
+    old: 0000000000000000000000000000000000000000
+    new: 374a735894fe2fb82ba07c6e6b7d326640c1c17f
