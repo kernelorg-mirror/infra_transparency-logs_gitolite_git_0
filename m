@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Fri, 28 Nov 2014 11:49:57 -0000
-Message-Id: <160432978728.22617.13866555862510882216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Fri, 28 Nov 2014 11:57:01 -0000
+Message-Id: <160432978735.22617.9742411514421900054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/master
-    old: 6bc6c49f1e2f3ab1bec05d1c08aad219ab4eb5d0
-    new: 9b5ec0fd584df424c0541f631b7c1154697bf227
+  - ref: refs/heads/at91-3.19-cleanup
+    old: e3abb8ec58303988f78739f2d837b7d62ce556b5
+    new: 4a109c50d1958a2783df01980b55508fe47bb79c
