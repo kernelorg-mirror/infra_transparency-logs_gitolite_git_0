@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 28 Nov 2014 13:32:17 -0000
-Message-Id: <160432978897.22617.15827095832411814666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Fri, 28 Nov 2014 13:35:26 -0000
+Message-Id: <160432978905.22617.9429548050842408205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/tags/armsoc-for-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e5537b35335eced6e0737a3eae51231d333eac3b
+  - ref: refs/heads/iommu/dma
+    old: 829979a939920918fcfa04ef154d77297b69fd56
+    new: 74b56c2060678f9ebbee33ec151be8f6073c8e18
