@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
-Date: Fri, 28 Nov 2014 16:23:31 -0000
-Message-Id: <160432979108.22617.14224678219919797990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
+Date: Fri, 28 Nov 2014 16:24:17 -0000
+Message-Id: <160432979119.22617.10464976492326992315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
+user: glikely
+repo: pub/scm/linux/kernel/git/glikely/linux
 changes:
-  - ref: refs/heads/tmp/xen
-    old: 0000000000000000000000000000000000000000
-    new: afa63c7bb6357e4f39e177b456962092dcd21a1f
+  - ref: refs/heads/buildtest
+    old: 8e68b7d5514c22843962d2b37c6360f4e04540cd
+    new: d1cb704bae62c1c952156b8645355763cdbcf144
