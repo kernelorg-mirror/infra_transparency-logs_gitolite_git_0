@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 28 Nov 2014 14:30:10 -0000
-Message-Id: <160432978990.22617.16210416772242551543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 28 Nov 2014 14:39:48 -0000
+Message-Id: <160432978997.22617.13947131395679639809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/f21
-    old: 5cadb366a45e9561da848c008b8a9e815627225d
-    new: d83fb5b9f5496ed060b604d9899b72b7bee79c98
-  - ref: refs/tags/kernel-3.17.4-301.fc21
-    old: 0000000000000000000000000000000000000000
-    new: 08d9a84f91dcc3fcaf216f27644467448736672a
+  - ref: refs/heads/master
+    old: 370035d561baa6852bcb02161ef736a78b62b336
+    new: 3659d64df3fe87e2ec2ca6a55c8f456dabb953db
