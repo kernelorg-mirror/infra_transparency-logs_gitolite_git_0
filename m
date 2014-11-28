@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
-Date: Fri, 28 Nov 2014 15:47:24 -0000
-Message-Id: <160432979065.22617.18178100814374666510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 28 Nov 2014 16:05:36 -0000
+Message-Id: <160432979075.22617.11429516789113334090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: glikely
-repo: pub/scm/linux/kernel/git/glikely/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/buildtest
-    old: a81a6c654bbe129af529d11b4763367af90d1152
-    new: 8e68b7d5514c22843962d2b37c6360f4e04540cd
+  - ref: refs/heads/dm-for-next
+    old: 47c8447b5b00cc4fa14716023905b6a5d90fdcfd
+    new: b586694b0dc456ed3118c9b4247e2f72fa5a26c7
