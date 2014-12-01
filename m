@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Mon, 01 Dec 2014 23:31:46 -0000
-Message-Id: <160432981489.22617.12820901069426173634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Mon, 01 Dec 2014 23:32:28 -0000
+Message-Id: <160432981499.22617.6331811408926514311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/pu
-    old: 7f23363cedb87d80d34d7fee5d8818c25edb4de0
-    new: c66b918850645dd949c8de4a62710b395d380272
+  - ref: refs/heads/master
+    old: 263b53767a3df33f392262f539bfb35ec578f5e5
+    new: 5292eb5188a27fdb9cbfd9a82a8f997e44cde8b0
