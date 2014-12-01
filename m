@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Mon, 01 Dec 2014 10:04:56 -0000
-Message-Id: <160432980561.22617.1616411100481236698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 01 Dec 2014 10:08:34 -0000
+Message-Id: <160432980568.22617.13451795822958046339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/akpm
-    old: ad72b8afd6ede5cdda1370f18b76ee2a2d1f5bde
-    new: 984907efd4a7aa955ed1b4d664e82ef230649b51
-  - ref: refs/heads/akpm-base
-    old: 60bbd61ae182832227f57dfc7374e65d97d824f6
-    new: 1e82bdb839a4b14466ebcfe726f5fae5685feb8a
+  - ref: refs/heads/features
+    old: 57f2ffe14fd125c240babd88b99d8a57d3ed060e
+    new: ed7d56e174b11b76e2954f28605c5c16f8814fab
+  - ref: refs/heads/fixes
+    old: 6ed15ea67b5ebb13ececcfc6056d90a70ed96f7b
+    new: 2cb4a18262fd0108cb8abd875710c59d0aa66f1d
+  - ref: refs/heads/for-linus
+    old: 6ed15ea67b5ebb13ececcfc6056d90a70ed96f7b
+    new: 2cb4a18262fd0108cb8abd875710c59d0aa66f1d
   - ref: refs/heads/master
-    old: 29340b8ee0b4def844aa8d6b09babcede80993d2
-    new: e85db7e77c6801b854864ee65c264be164dd02c1
-  - ref: refs/heads/stable
-    old: 3314bf6ba2ac8f1a2dd0d55a980835a258f1a45d
-    new: 2f19cad94cee3c9bd52d0c9ca584ef506302fb7c
-  - ref: refs/tags/next-20141201
-    old: 0000000000000000000000000000000000000000
-    new: cd109c0ba29d2c6ab739741c88ea8b0ad21e20eb
+    old: 98e8d2e094de67315f786cd81b1dccb4ac040cc2
+    new: 009d0431c3914de64666bec0d350e54fdd59df6a
