@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 01 Dec 2014 22:10:53 -0000
-Message-Id: <160432981357.22617.9589408049837575467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/nfc/neard
+Date: Mon, 01 Dec 2014 22:43:23 -0000
+Message-Id: <160432981368.22617.14685183664926813413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: sameo
+repo: pub/scm/network/nfc/neard
 changes:
   - ref: refs/heads/master
-    old: 8ac569dd3ca3ca685bd47ee86c1eeb6050864db3
-    new: 38e5405c96d10bb42b629b45210c46166461fc21
+    old: 3c6a998bfce2a545811cd3d5ad6afa4895d5e7a2
+    new: cd24ef54b959f067294d4d167e6e329f7e7636b6
