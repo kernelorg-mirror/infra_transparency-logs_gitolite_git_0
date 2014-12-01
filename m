@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 01 Dec 2014 19:37:16 -0000
-Message-Id: <160432980929.22617.8422782058976138230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless
+Date: Mon, 01 Dec 2014 20:34:59 -0000
+Message-Id: <160432980937.22617.11348949187283674275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless
 changes:
-  - ref: refs/heads/for-linus
-    old: 0e56fff5a67d0d0492fcaea48c6119fe14815faa
-    new: 3dc760545900df48406ef20719e366940ac34583
-  - ref: refs/heads/for-next
-    old: 6c32695a7cfec775cc6d8c00e6ce16e362043705
-    new: 35ea9e3542f59a84aa8c212fd55742881d949786
+  - ref: refs/tags/master-2014-12-1
+    old: 0000000000000000000000000000000000000000
+    new: 87141db0848aa20c43d453f5545efc8f390d4372
+  - ref: refs/tags/v3.18-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d1bc5bd19d31306a08b3f29e20caba92feae30f1
