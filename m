@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Tue, 02 Dec 2014 01:50:52 -0000
-Message-Id: <160432981622.22617.12866596093315505654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
+Date: Tue, 02 Dec 2014 02:01:00 -0000
+Message-Id: <160432981633.22617.9856625621319582824@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: benh
+repo: pub/scm/linux/kernel/git/benh/powerpc
 changes:
-  - ref: refs/heads/master
-    old: bd2cfb7791d47ba697ec51edfc18bedc85252fe2
-    new: d1932cd592e2a6aaf50ed22cfa2d7562b583854a
+  - ref: refs/heads/next
+    old: 5d01410fe4d92081f349b013a2e7a95429e4f2c9
+    new: 19c1c2344535ead6bb44fa9b48bfabda9f35e9a6
