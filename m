@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Tue, 02 Dec 2014 19:24:51 -0000
-Message-Id: <160432982321.22617.11831690993282788716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 02 Dec 2014 19:37:03 -0000
+Message-Id: <160432982330.22617.17597786307742605212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/next
-    old: 069fb0b63722f8c9f8b4bbce236793626c89af33
-    new: 0fd2468fd035039c7493d28b60664ab7276f5005
+  - ref: refs/heads/Fraga1.2014.12.02a
+    old: 0000000000000000000000000000000000000000
+    new: aee27dfbc1ecaf37e14ce4a7db3845d2cb2a799d
