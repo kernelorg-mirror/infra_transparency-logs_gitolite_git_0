@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 02 Dec 2014 12:28:12 -0000
-Message-Id: <160432981881.22617.4894510507481423552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Tue, 02 Dec 2014 13:29:58 -0000
+Message-Id: <160432981891.22617.5662251589461254672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/for-linus
-    old: 04c00321ba444eb57f094a1e13c4d9557571454c
-    new: 44e61bcb45bfaef8ed077530f095bfcd56f2df80
-  - ref: refs/heads/for-next
-    old: 9f5d8c94f1bf1c20483ad177fc9a7694d3e4622b
-    new: 5f973b1e3353edf0f85beacf871a55d42d569e38
+  - ref: refs/heads/wip-misc-fixes
+    old: 71208abadb3e3ea4614fe9725b926ccc6a22ba81
+    new: 0000000000000000000000000000000000000000
