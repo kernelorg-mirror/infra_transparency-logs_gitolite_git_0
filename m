@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Tue, 02 Dec 2014 17:17:48 -0000
-Message-Id: <160432982195.22617.1935299505338754454@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Tue, 02 Dec 2014 17:23:00 -0000
+Message-Id: <160432982206.22617.4214371440583722756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/for-3.18-fixes
-    old: 4aab3b5b3ccf94fc907e66233e6ca4d8675759a6
-    new: 1bb43105791dae7e9d4d1b1047729b12c5d5c3be
-  - ref: refs/heads/for-next
-    old: bfaa047a9415d37efaf44fefefa377735d97598c
-    new: 295bdf5cfd03c2e41c53423e2a3fe20c4c019544
+  - ref: refs/heads/at91-3.19-cleanup
+    old: 45ffd3564c10367c6bd7b9d23bf68186b038fa8d
+    new: 94de0310016dd120f6b75c09e571cf881ff72a6f
