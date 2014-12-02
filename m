@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Tue, 02 Dec 2014 10:04:46 -0000
-Message-Id: <160432981795.22617.9995312268285018674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 02 Dec 2014 10:30:54 -0000
+Message-Id: <160432981805.22617.5381023151265503321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/dmaengine-generic-caps
-    old: 0000000000000000000000000000000000000000
-    new: 13349d68386d76fb217008ae5e0d4c2044133862
+  - ref: refs/heads/for-next
+    old: 10254e83abe17742b8ee509cd50f6d7a823ffd38
+    new: c046db37cd6dc58a7f5fd90d826e48e4a26a3c34
