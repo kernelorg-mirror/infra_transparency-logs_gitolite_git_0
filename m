@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Tue, 02 Dec 2014 17:59:33 -0000
-Message-Id: <160432982279.22617.783027824713535753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 02 Dec 2014 18:09:25 -0000
+Message-Id: <160432982290.22617.7058259097276420295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-3.18-fixes
-    old: 249cd0a187ed4ef1d0af7f74362cc2791ec5581b
-    new: aad0b624129709c94c2e19e583b6053520353fa8
-  - ref: refs/heads/for-next
-    old: 0a2eadfbdd0b543ec0428190f6b35dfc7cad1d04
-    new: da94116bd1b2c36c8e030cf0243fc799a70d9962
+  - ref: refs/heads/driver-core-next
+    old: daa3d67fa3b5a997761ba594c6bca41b3e78963f
+    new: f30d0a815bb9b8ac1a3ab4d0c333d2379220d91d
