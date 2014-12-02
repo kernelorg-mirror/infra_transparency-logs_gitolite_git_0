@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Tue, 02 Dec 2014 16:31:14 -0000
-Message-Id: <160432982142.22617.1262551992546452609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 02 Dec 2014 16:31:28 -0000
+Message-Id: <160432982149.22617.8343326516667274654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/at91-next
-    old: 049a27be1ac4aa21c26774d5df08507cdd59195a
-    new: b2b9f9790ce797a3a7c9eed6b694598bc0e3c38f
+  - ref: refs/heads/testing/at91/cleanup5
+    old: 75b735e9b517f5010b975da9cde9c5ff146c3615
+    new: aef37cb73b0469acde76305eae18e349a53ac6fa
