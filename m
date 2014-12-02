@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 02 Dec 2014 17:40:52 -0000
-Message-Id: <160432982258.22617.17658778577579080876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Tue, 02 Dec 2014 17:45:04 -0000
+Message-Id: <160432982269.22617.2757804590718235333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
+  - ref: refs/heads/for-3.18-fixes
+    old: 1bb43105791dae7e9d4d1b1047729b12c5d5c3be
+    new: 4aab3b5b3ccf94fc907e66233e6ca4d8675759a6
   - ref: refs/heads/for-next
-    old: ea09dd3b006b26002802b7b534bdb6531429c8ff
-    new: 057a4a55e703038d22bc9f2bcf8b02dc35850e16
-  - ref: refs/heads/master
-    old: eb4340da04862af3dd19c2189d8abf9ab4efe3d5
-    new: 0cc074a848397a6f7f05e6dd24812879eeda2ec7
+    old: 295bdf5cfd03c2e41c53423e2a3fe20c4c019544
+    new: bfaa047a9415d37efaf44fefefa377735d97598c
