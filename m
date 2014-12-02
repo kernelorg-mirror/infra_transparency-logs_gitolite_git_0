@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 02 Dec 2014 12:24:16 -0000
-Message-Id: <160432981851.22617.10213513980195261237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 02 Dec 2014 12:24:37 -0000
+Message-Id: <160432981858.22617.8144100170350389376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: c046db37cd6dc58a7f5fd90d826e48e4a26a3c34
-    new: e6a7c1e35327a4c75e2c8b74cb99ede390c800f2
+  - ref: refs/heads/topic/atmel
+    old: 1689092da0815997eeded3f4c7b35be3df444df5
+    new: de82bf6c055e1f426845e7e140c7d48dd70b6d16
