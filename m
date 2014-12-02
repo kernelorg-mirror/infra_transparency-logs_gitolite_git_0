@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Tue, 02 Dec 2014 09:43:55 -0000
-Message-Id: <160432981786.22617.8924647422295208245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Tue, 02 Dec 2014 10:04:46 -0000
+Message-Id: <160432981795.22617.9995312268285018674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/bsw_sst_3.18-rc1
-    old: b32d10ac3125b793fa31d671957e1388e6f2df8f
-    new: cd4bc9d8e7d4453b837814df48c075913c68a2ce
+  - ref: refs/tags/dmaengine-generic-caps
+    old: 0000000000000000000000000000000000000000
+    new: 13349d68386d76fb217008ae5e0d4c2044133862
