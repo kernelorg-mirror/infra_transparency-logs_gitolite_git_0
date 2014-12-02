@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 02 Dec 2014 09:38:59 -0000
-Message-Id: <160432981776.22617.8682352631906737867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Tue, 02 Dec 2014 09:43:55 -0000
+Message-Id: <160432981786.22617.8924647422295208245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/master
-    old: 332ad05a96c588e06223bcc7a99c8df348106c18
-    new: 5d9b188f45d04775a6fa2a924837d85b37802a7f
+  - ref: refs/heads/bsw_sst_3.18-rc1
+    old: b32d10ac3125b793fa31d671957e1388e6f2df8f
+    new: cd4bc9d8e7d4453b837814df48c075913c68a2ce
