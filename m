@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 03 Dec 2014 23:37:46 -0000
-Message-Id: <160432983863.22617.6280503888658835920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 03 Dec 2014 23:41:15 -0000
+Message-Id: <160432983872.22617.9701076167123317690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/linux-next
-    old: 307dd297bbaa4bfa965e30dd59bed8d0997a10e5
-    new: d93f8c7351480a1717b6a3b25e032b14ad2ba5c2
+  - ref: refs/heads/master
+    old: 9c7d66fa9bb21ef89c6acdd0cf536eb84e760d8b
+    new: f68a95cda6a483110e391ac2b8dd2092502c09fe
+  - ref: refs/heads/next
+    old: 9c7d66fa9bb21ef89c6acdd0cf536eb84e760d8b
+    new: f68a95cda6a483110e391ac2b8dd2092502c09fe
