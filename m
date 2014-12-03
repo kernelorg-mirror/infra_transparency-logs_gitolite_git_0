@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 03 Dec 2014 12:00:07 -0000
-Message-Id: <160432983203.22617.7963778679079664904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+Date: Wed, 03 Dec 2014 12:00:50 -0000
+Message-Id: <160432983214.22617.2392760042778597360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
 changes:
-  - ref: refs/heads/master
-    old: e31999cd81bc7bfc042413f151895820d711f6eb
-    new: 6dfd0d376ff222eb7da283ece7f88a1cc6f4a0c0
+  - ref: refs/heads/build
+    old: 2e3c97633c7c0cd6de2879d4c9cf7a1120d94784
+    new: d5aabd2c70145345c4e7c4cc5d73e2691f53e8e5
