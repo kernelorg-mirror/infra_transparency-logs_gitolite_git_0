@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 03 Dec 2014 13:57:08 -0000
-Message-Id: <160432983266.22617.3793335126478742845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Wed, 03 Dec 2014 13:58:55 -0000
+Message-Id: <160432983274.22617.3212352357779195648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/perf/ctf_convert_10
+  - ref: refs/heads/wip-odds_n_ends
     old: 0000000000000000000000000000000000000000
-    new: a7215a46fd3674654b61092a85cdf893b3a10bc6
+    new: 63ade7f1e590fd7aff69f692506a36a9feb72bdf
