@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 03 Dec 2014 10:06:06 -0000
-Message-Id: <160432983032.22617.11322583917639458756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Wed, 03 Dec 2014 10:20:48 -0000
+Message-Id: <160432983043.22617.8411457402532732536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/master
-    old: 99d8fd0d0b144ced84a91f806100f17b05ebeb40
-    new: e69ace75ab894eed750b1deae1dc858548691ff5
+  - ref: refs/heads/next
+    old: 0747669a8f9f53b32b0802eaad2f9daec03d010e
+    new: 76771c938e95ce4106c6e8092f4f614d4d1e0ecc
