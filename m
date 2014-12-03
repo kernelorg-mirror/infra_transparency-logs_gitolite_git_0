@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Wed, 03 Dec 2014 10:02:15 -0000
-Message-Id: <160432983011.22617.16468261999815779891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Wed, 03 Dec 2014 10:05:51 -0000
+Message-Id: <160432983021.22617.10550001402444490635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/master
-    old: d3fc6b3fddd54c2220a075aefc4e5e5ca25cff34
-    new: d8febb77b52ebddb9bd03ccaa5b61005e3a45a85
+  - ref: refs/heads/at91-3.19-cleanup
+    old: 94de0310016dd120f6b75c09e571cf881ff72a6f
+    new: 95a5efd96f290b519857f378ab8f14cea1a25fd1
