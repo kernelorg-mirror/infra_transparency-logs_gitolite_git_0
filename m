@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 03 Dec 2014 08:21:42 -0000
-Message-Id: <160432982904.22617.7486466988780903432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Wed, 03 Dec 2014 08:27:23 -0000
+Message-Id: <160432982914.22617.4957048977093503317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/master
-    old: e3d377c0031923d0c72ecb883171441f8f3fd6b6
-    new: 99d8fd0d0b144ced84a91f806100f17b05ebeb40
+  - ref: refs/heads/perf/threaded-v1
+    old: b151cb937ca4a32be861e809012f149667fcc1b0
+    new: 401341de6796e5e6cb9b5e29eeeaa017de5ea3f5
