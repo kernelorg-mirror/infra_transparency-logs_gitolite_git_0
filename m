@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 03 Dec 2014 08:27:23 -0000
-Message-Id: <160432982914.22617.4957048977093503317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Wed, 03 Dec 2014 09:04:49 -0000
+Message-Id: <160432982924.22617.858952062394615097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/perf/threaded-v1
-    old: b151cb937ca4a32be861e809012f149667fcc1b0
-    new: 401341de6796e5e6cb9b5e29eeeaa017de5ea3f5
+  - ref: refs/heads/for-backlight-next
+    old: 3e0e9ce4ae9b9d16a070fd7ead92a367da1abb3a
+    new: a98549c2b76ac35de913e9602d02546da6bac761
