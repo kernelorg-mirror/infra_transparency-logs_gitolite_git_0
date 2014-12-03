@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 03 Dec 2014 23:13:00 -0000
-Message-Id: <160432983826.22617.5044422578302978333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
+Date: Wed, 03 Dec 2014 23:15:00 -0000
+Message-Id: <160432983833.22617.17141871919432640355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: glikely
+repo: pub/scm/linux/kernel/git/glikely/linux
 changes:
-  - ref: refs/heads/context_tracking
-    old: c1f8e18ce71c9a6d5a4a68946f7a0db10c7f1ac9
-    new: c6a6c2246188d25b9997848bbf39d5363c7a3da9
+  - ref: refs/heads/devicetree/next
+    old: a07fde2b8f21c8bf72c1d0c17eb37334c75e2986
+    new: c46ca3c8310b61d253a39ff1375ea97912794cd1
