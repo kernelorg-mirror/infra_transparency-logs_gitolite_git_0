@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Wed, 03 Dec 2014 11:42:56 -0000
-Message-Id: <160432983182.22617.16737881330559375378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 03 Dec 2014 11:47:38 -0000
+Message-Id: <160432983193.22617.3509784208660692953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 4338c5725920be301a02cad7907e98a076bf24b3
-    new: cac3763967362ace7996532ad3933f493a928a1b
+    old: 2841df9209b6164f2c7bee3fa3003fe3a2ef4c3d
+    new: e31999cd81bc7bfc042413f151895820d711f6eb
