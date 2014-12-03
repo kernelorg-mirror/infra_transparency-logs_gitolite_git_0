@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Wed, 03 Dec 2014 11:23:13 -0000
-Message-Id: <160432983164.22617.15841529250583082733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Wed, 03 Dec 2014 11:33:53 -0000
+Message-Id: <160432983171.22617.11871420558955329242@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/build
-    old: 63e4d27e404fd6fcc6aa593b0a1d7e8fb1e15337
-    new: 40d9dc0987c897a2cb87a4b0650175524fb371b3
+  - ref: refs/heads/thermal/cpu-cooling-fixes-v2
+    old: 21e01abf4ec62501f6ffc4dd6096563de6351101
+    new: f7e30b840d422da8091c0b36471b0c60947f47b9
