@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 04 Dec 2014 19:13:27 -0000
-Message-Id: <160432984850.22617.10777405304810763721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Thu, 04 Dec 2014 19:15:17 -0000
+Message-Id: <160432984858.22617.10033669311714894693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: ccfc866356674cb3a61829d239c685af6e85f197
-    new: 681d15a0f527af7ab3a783e1037de86fbcb136ac
+  - ref: refs/heads/wip-async_operations
+    old: 4552d4d778409e8c2572744f465b42b92278a33b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/wip-odds_n_ends-v2
+    old: 757954714ecae3921f2db73f2db0dcd86803d155
+    new: 0000000000000000000000000000000000000000
