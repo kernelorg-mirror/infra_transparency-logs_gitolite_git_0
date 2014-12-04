@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmarinas/boot-wrapper-aarch64
-Date: Thu, 04 Dec 2014 16:05:23 -0000
-Message-Id: <160432984663.22617.17107803798946733420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 04 Dec 2014 16:06:35 -0000
+Message-Id: <160432984671.22617.1920714222452543180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/cmarinas/boot-wrapper-aarch64
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 09d7031d5642ff1d81c0dede9b86822d67b6b52a
-    new: 26a17ad59544f026878efdb0524ce66b7a314784
+  - ref: refs/heads/fixes
+    old: 96ba18ffd09cc063b8d1ddc8c6cafea6177c8259
+    new: 42b809493aec471071358fb67157da0a83d4ddcf
