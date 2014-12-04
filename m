@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 04 Dec 2014 20:09:54 -0000
-Message-Id: <160432984977.22617.7230006229821352431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Thu, 04 Dec 2014 21:04:52 -0000
+Message-Id: <160432984985.22617.12778765022033032060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/heads/opt3001-v3.14
-    old: 2d4f47b1ce2d74c253fbcb2d4f8a480832772191
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/opt3001-v3.15
-    old: a51323bd47282eb910344c1fa48b987082415de5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/opt3001-v3.16
-    old: 489427e18cf227d58e11555abdc284ce3f2a67cb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/opt3001-v3.17
-    old: 1d5172efdc8068cc76bdf28e4e7290bd6ef2fdbb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rtl8723au-next
+    old: fce0a99583b17ac7bf87a59a5ea3bcd8f8c9366c
+    new: dff3fe51dafaabd08e01c6634513e3b9071636b5
