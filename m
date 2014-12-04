@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 04 Dec 2014 15:39:10 -0000
-Message-Id: <160432984577.22617.4809562655006970389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 04 Dec 2014 15:45:39 -0000
+Message-Id: <160432984588.22617.4490453781777674592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next
-    old: 9c64e1c54ae4c73b2e5ec75b92d9a79f48c227c3
-    new: 99e20009aeee47049900ac152d7a88d4f68697d3
+  - ref: refs/heads/bcm/brcmstb-drivers
+    old: 0000000000000000000000000000000000000000
+    new: d1d6786846e1c40f780edb83569597a8a7769e95
