@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 04 Dec 2014 10:34:20 -0000
-Message-Id: <160432984237.22617.3106153664097912587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 04 Dec 2014 11:25:02 -0000
+Message-Id: <160432984248.22617.16447593051001272938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-next
-    old: 97d0b42e39a73c7e0683927ee4b3775c7411b7bf
-    new: 39e046f2c1dd0742976d7ee6e464744cf2122f41
+  - ref: refs/heads/master
+    old: ca4108b78e04d6ee202efbeea13840fac46f76f6
+    new: 414dc51ca2b60a15405bb2b0b1ac23d4d1ef905c
