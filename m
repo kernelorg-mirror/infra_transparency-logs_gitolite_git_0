@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 04 Dec 2014 15:04:01 -0000
-Message-Id: <160432984489.22617.7795065760776514133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 04 Dec 2014 15:06:08 -0000
+Message-Id: <160432984500.22617.2728897496541117364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 19519b2132004fc875aedcd1033b16c15732cbc3
-    new: 7dca0a7315eed7de3cac818a3763612e74682daa
+    old: cc7d488271237a17f2292056b0f90cda257e842b
+    new: bd4e57bce594623c312880d61b856989cca8ab39
