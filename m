@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 05 Dec 2014 18:57:27 -0000
-Message-Id: <160432986134.22617.10975090675152386062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Fri, 05 Dec 2014 19:01:42 -0000
+Message-Id: <160432986145.22617.17859188732684374674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 287fa9939bf90352a2775761df7353dd15e90236
-    new: d80bd9c0e85fb2a1775f93ae9ee6424cd4ef51aa
-  - ref: refs/heads/rcu/next
-    old: 287fa9939bf90352a2775761df7353dd15e90236
-    new: d80bd9c0e85fb2a1775f93ae9ee6424cd4ef51aa
-  - ref: refs/heads/dev.2014.12.05a
-    old: 0000000000000000000000000000000000000000
-    new: d80bd9c0e85fb2a1775f93ae9ee6424cd4ef51aa
+  - ref: refs/heads/master
+    old: c4241aeba773e2368790854f5daa871910dd4b9a
+    new: 052d3cb24461a68ad0a44172a4e26795253b97da
