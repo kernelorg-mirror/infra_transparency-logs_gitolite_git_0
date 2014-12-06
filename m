@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Sat, 06 Dec 2014 15:03:59 -0000
-Message-Id: <160432986590.22617.5834494054165267872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Sat, 06 Dec 2014 15:16:50 -0000
+Message-Id: <160432986601.22617.10630162028981780726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: cbe6c8d6575ab39b78589f6083a842b6a9185295
-    new: 0ac8b68cefb09d4fe332b76f3171dfece2582104
+  - ref: refs/tags/microcode_fixes_for_3.19
+    old: 0000000000000000000000000000000000000000
+    new: 191308f7bc5345a5e049da525bac80d25f4b1e03
