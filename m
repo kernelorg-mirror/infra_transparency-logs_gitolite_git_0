@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 06 Dec 2014 12:26:32 -0000
-Message-Id: <160432986543.22617.16165338870449018354@gitolite.kernel.org>
+Date: Sat, 06 Dec 2014 12:28:38 -0000
+Message-Id: <160432986553.22617.283395256844495372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/codec-mutex
-    old: bd6b87c104bae49816808fde5f55a262093e85ed
-    new: 54e4c70a8a98af3a2b2810936e7627c2f698c242
-  - ref: refs/heads/topic/samsung
-    old: d683d0b690c13437d752ccce47963ac64119b07a
-    new: 2349533fd30a7d201d773ebfc9a2b33634f6ebac
+  - ref: refs/heads/for-linus
+    old: 7a51fc6a323a5648d542d419472096998f49f88b
+    new: 926daaf5fddaa94fa41116d778fc75a4eaee24f4
+  - ref: refs/heads/for-next
+    old: 9fdc3e3823c47690f89882fbef3252bbb55e13fa
+    new: ac905058b889cef6a83f0743075dd0c47e216860
