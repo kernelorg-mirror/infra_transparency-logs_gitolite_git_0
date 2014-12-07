@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Sun, 07 Dec 2014 17:43:41 -0000
-Message-Id: <160432986932.22617.3895481052500830390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 07 Dec 2014 18:04:53 -0000
+Message-Id: <160432986941.22617.1895791699634294104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/topic/slave_caps_device_control_fix
-    old: 0000000000000000000000000000000000000000
-    new: 12e8765722f7d6d290309e56ec4e5fd3bbf43fc2
+  - ref: refs/heads/master
+    old: f9be9e8661323fd259a5cc1bec67e3d6bb43ec41
+    new: 08f63cc5026f20b9124828619c9025738ecb5a5e
