@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sun, 07 Dec 2014 23:40:54 -0000
-Message-Id: <160432987166.22617.15982551559032635759@gitolite.kernel.org>
+Date: Sun, 07 Dec 2014 23:48:26 -0000
+Message-Id: <160432987176.22617.9669962938896772149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: luto
 repo: pub/scm/linux/kernel/git/luto/linux
 changes:
   - ref: refs/heads/x86/switch_to
-    old: 0000000000000000000000000000000000000000
-    new: 0bdfdafc74d9318d6ae5790011b5d5739b0f5484
+    old: 0bdfdafc74d9318d6ae5790011b5d5739b0f5484
+    new: 7eb19a4c36ad37329a07abf18a0c0827fb83620f
