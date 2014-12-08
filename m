@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Mon, 08 Dec 2014 10:34:19 -0000
-Message-Id: <160432987583.22617.10778204451754304760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/nfc/neard
+Date: Mon, 08 Dec 2014 10:42:42 -0000
+Message-Id: <160432987595.22617.5535570961324130759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: holtmann
+repo: pub/scm/network/nfc/neard
 changes:
   - ref: refs/heads/master
-    old: 414dc51ca2b60a15405bb2b0b1ac23d4d1ef905c
-    new: 25b987fed6bd5926a5c1d4027ec91a3c56d3aa85
+    old: 5274c23567cd6b4d60974ad253a0a1da606ebfbc
+    new: 80113dd4d96bcb66aeb3f35c075f65d85ab742be
