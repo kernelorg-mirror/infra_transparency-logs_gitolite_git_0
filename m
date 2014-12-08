@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Mon, 08 Dec 2014 13:01:50 -0000
-Message-Id: <160432987770.22617.15566517738068814075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 08 Dec 2014 13:04:43 -0000
+Message-Id: <160432987779.22617.13831778645307749936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/linux-3.18
-    old: 0000000000000000000000000000000000000000
-    new: 3bfc7f632789d750854f52ff5660a2a240b94ab2
+  - ref: refs/heads/features
+    old: 8622384f138b786b9ae639e79ccfb84c7db82cbc
+    new: 351997810131565fe62aec2c366deccbf6bda3f4
+  - ref: refs/heads/for-linus
+    old: 8622384f138b786b9ae639e79ccfb84c7db82cbc
+    new: 351997810131565fe62aec2c366deccbf6bda3f4
