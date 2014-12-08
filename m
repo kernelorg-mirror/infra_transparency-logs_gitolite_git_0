@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 08 Dec 2014 22:43:04 -0000
-Message-Id: <160432988620.22617.142353623528731427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/editors/uemacs/uemacs
+Date: Mon, 08 Dec 2014 22:56:29 -0000
+Message-Id: <160432988628.22617.14752363831618259986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: torvalds
+repo: pub/scm/editors/uemacs/uemacs
 changes:
-  - ref: refs/tags/pci-v3.19-changes
-    old: 0000000000000000000000000000000000000000
-    new: 8b7b64aec6ab667b8843a9a472013b55c130cd03
+  - ref: refs/heads/master
+    old: fa00fe882f719351fdf7a4c4100baf4f3eab4d61
+    new: 8841922689769960fa074fbb053cb8507f2f3ed9
