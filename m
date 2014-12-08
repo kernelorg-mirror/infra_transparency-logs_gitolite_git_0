@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Mon, 08 Dec 2014 14:51:30 -0000
-Message-Id: <160432987914.22617.10277357900087125738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
+Date: Mon, 08 Dec 2014 14:53:25 -0000
+Message-Id: <160432987927.22617.14122750955759755483@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux
 changes:
-  - ref: refs/tags/trace-seq-buf-3.19
+  - ref: refs/heads/linux-3.8.y
+    old: 2772c92eb0fe524f23d66bb88593f98acdf846b0
+    new: d7f0bc3bffe49bf19c6d56a1df25a8d6a766d920
+  - ref: refs/tags/v3.8.13.35
     old: 0000000000000000000000000000000000000000
-    new: f3505b20958eafce21b07101df09efb04f22d4c7
+    new: d7f0bc3bffe49bf19c6d56a1df25a8d6a766d920
