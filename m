@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 08 Dec 2014 20:50:13 -0000
-Message-Id: <160432988530.22617.7118969723009675962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 08 Dec 2014 20:54:07 -0000
+Message-Id: <160432988538.22617.14933946917428079206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 63496454c0f8d86127642f40e6b7cb94b6220ac3
-    new: e32a464875330c1efea7ff2bab8765bfb84279c5
-  - ref: refs/heads/for-next
-    old: 1810afd3e1ded09c53d4e966dddce3c7d484521f
-    new: e32a464875330c1efea7ff2bab8765bfb84279c5
+  - ref: refs/heads/x86/switch_to
+    old: 7eb19a4c36ad37329a07abf18a0c0827fb83620f
+    new: d0d36ea051f4003151ba69fc76f89a80b9b30948
