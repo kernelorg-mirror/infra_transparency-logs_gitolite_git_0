@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 08 Dec 2014 11:57:27 -0000
-Message-Id: <160432987656.22617.8851787461816412704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 08 Dec 2014 12:08:27 -0000
+Message-Id: <160432987663.22617.1799406023782931713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/mfd-for-linus-3.19
-    old: 0000000000000000000000000000000000000000
-    new: 5e4c17dd96b085ec33c2cd970c1d669c7b4a8392
+  - ref: refs/heads/topic/samsung
+    old: 2349533fd30a7d201d773ebfc9a2b33634f6ebac
+    new: 3f024980fbf39ef6448e53345d51fc59f1da08ae
