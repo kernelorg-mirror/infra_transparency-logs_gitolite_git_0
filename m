@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 08 Dec 2014 16:44:34 -0000
-Message-Id: <160432988048.22617.12323672829208996959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 08 Dec 2014 16:50:03 -0000
+Message-Id: <160432988059.22617.16354135544133389244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/topic/slave_caps_device_control_fix
-    old: e192ea1678e7976ec0c8b8aee73b26837777abcc
-    new: 17a86f5cf285888d5bbbfe07ba9e46f5141973a5
+  - ref: refs/heads/for-3.19/core
+    old: 6637fadf25657e619a50fde5ff3ae09a98d20eb5
+    new: 080ff3511450fd73948697fef34a3cc382675b59
+  - ref: refs/heads/for-next
+    old: bc86ca82308441ffe1bebda951f12463ca9e1213
+    new: 731608cbd316605c18cd14b20635470807786f69
