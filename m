@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 08 Dec 2014 10:28:44 -0000
-Message-Id: <160432987561.22617.15891069089305976005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 08 Dec 2014 10:33:45 -0000
+Message-Id: <160432987571.22617.13039642484493747115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
   - ref: refs/heads/for-linus
-    old: f7bbd12a4b7e088f53f20dd31019984459699fb9
-    new: f0b99a643e9613beb28af43333bbfa90d4bf85cc
+    old: 66139a48cee1530c91f37c145384b4ee7043f0b7
+    new: 77de61c3975da6f2200935c341e84018ece6ce36
+  - ref: refs/heads/for-next
+    old: 048184540171672a724ab8f8bada7fcc0762f5c6
+    new: 77de61c3975da6f2200935c341e84018ece6ce36
