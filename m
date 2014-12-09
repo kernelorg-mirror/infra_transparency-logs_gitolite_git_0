@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Tue, 09 Dec 2014 23:08:06 -0000
-Message-Id: <160432990245.22617.8169863989018157922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Tue, 09 Dec 2014 23:14:09 -0000
+Message-Id: <160432990252.22617.14270630807505119603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: 4bd145bed5b74b934d4e426c6e8c426a95e37ca9
-    new: 450fa21942fe2c37f0c9f52d1a33bbc081eee288
+  - ref: refs/heads/libxfs-3.19-update
+    old: 0000000000000000000000000000000000000000
+    new: a3156669de334c0c3d0c93eaededeed024838887
