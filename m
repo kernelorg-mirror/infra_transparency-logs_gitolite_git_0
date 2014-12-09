@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Tue, 09 Dec 2014 00:51:42 -0000
-Message-Id: <160432988668.22617.11609659347052148054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Tue, 09 Dec 2014 01:01:24 -0000
+Message-Id: <160432988677.22617.5187048873962944288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/master
-    old: 3b1183976206f7cb7c83e888a6c2e9e50fe61e61
-    new: 5f0f76ad4155f897d88c9db6211f76e261cf41d0
+  - ref: refs/heads/linus
+    old: e920f9b632a687834de5a78c60ac5c4c62327b1d
+    new: ce8be7785922de0ef497b20384425ed04f674f9d
