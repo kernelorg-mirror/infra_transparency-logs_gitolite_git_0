@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 09 Dec 2014 15:34:04 -0000
-Message-Id: <160432989506.22617.15997180347252326492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 09 Dec 2014 15:34:20 -0000
+Message-Id: <160432989514.22617.14635747139287347610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/tags/arm64-for-linus
-    old: f84edefab4a86cf72bffdcb64dec3eb7d65cc002
-    new: 652741b78dff66c9f115df0798c68afac69496b2
+  - ref: refs/heads/thermal/cpu-cooling-fixes
+    old: f91d122fc519b91471ea06bf0e9c1bad28f8229c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/thermal/cpu-cooling-fixes-v2
+    old: f7e30b840d422da8091c0b36471b0c60947f47b9
+    new: 0000000000000000000000000000000000000000
