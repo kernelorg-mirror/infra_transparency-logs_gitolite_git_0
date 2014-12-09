@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Tue, 09 Dec 2014 07:09:59 -0000
-Message-Id: <160432988899.22617.14933103357640450835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 09 Dec 2014 07:07:43 -0000
+Message-Id: <160432988908.22617.4611717623212957134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-pci-allocate-fit-3.18
-    old: 7a72dd1ae3e8b7c26092511b13e9623bcff8633a
-    new: 8f74af9cb8232012c1d7c565676cb4675c533297
+  - ref: refs/heads/master
+    old: 9437d2edc39ed8f7e40536281ee53ec3fd5a14ca
+    new: fe7007719742e4c0c1255e2f45bdd4ed97afc369
