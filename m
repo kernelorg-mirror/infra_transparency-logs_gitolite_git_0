@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 09 Dec 2014 17:31:01 -0000
-Message-Id: <160432989660.22617.7456839225705740755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 09 Dec 2014 17:50:03 -0000
+Message-Id: <160432989670.22617.12976299196181502922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/linux-3.14.24
-    old: 0000000000000000000000000000000000000000
-    new: 4f9ce95a617bb41e2994ed01e1e2616f8a2c9dd2
-  - ref: refs/tags/linux-3.14.25
-    old: 0000000000000000000000000000000000000000
-    new: 52ee4a428eaa61ccc621d19cd9d5477339754e30
-  - ref: refs/tags/linux-3.14.26
-    old: 0000000000000000000000000000000000000000
-    new: a7678ca533f92ce5b7de1b102f654ab89e7423ed
+  - ref: refs/heads/for-3.19/core
+    old: 19c66e59ce57e7b181625cbb408d48eb10837763
+    new: 959f5f5b2fa7ac3bdd37c91076e560c06513f1e6
+  - ref: refs/heads/for-next
+    old: 38a7f791f15d6ca483d79fcc092f6a477cf9ca8c
+    new: 959bba0ef055aaee48a8b70daf6111fe906e9c1e
