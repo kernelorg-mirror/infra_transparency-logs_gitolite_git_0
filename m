@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Tue, 09 Dec 2014 16:21:04 -0000
-Message-Id: <160432989606.22617.7132591458198463408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-edac
+Date: Tue, 09 Dec 2014 16:22:33 -0000
+Message-Id: <160432989613.22617.13634531681483428269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-edac
 changes:
-  - ref: refs/heads/for-davem
-    old: 111a2a58e5cf999668acab25a0e96b275d419542
-    new: d67b0bdde96f66cc2c85e324cdb5778b9a8da2bf
+  - ref: refs/tags/edac/v3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: dc05924cb503880953391399c04be43940a24714
