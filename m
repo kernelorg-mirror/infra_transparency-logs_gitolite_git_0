@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 09 Dec 2014 11:18:12 -0000
-Message-Id: <160432989165.22617.7483285642676908181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 09 Dec 2014 11:21:42 -0000
+Message-Id: <160432989174.22617.13614768250514544305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 57420e537a2631ee2668d6c63b69b9f5703a4ddb
-    new: c29b090fc5bd427b899681013a0d98c3c417ea23
+  - ref: refs/tags/kvm-arm-for-3.19
+    old: 0000000000000000000000000000000000000000
+    new: 5f04d9d74e9428a8103640a7780fda1f935bb446
