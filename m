@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Tue, 09 Dec 2014 19:17:22 -0000
-Message-Id: <160432989840.22617.17401562085171176101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 09 Dec 2014 19:20:03 -0000
+Message-Id: <160432989851.22617.17903142867123616578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/review-bitmap-pr_cont
-    old: fcb7293634a3a823ea6deb11e318dd2ffc6fa7f1
-    new: 4e8503a87381a4918abc9accfe409e9ec9434c4e
+  - ref: refs/tags/kselftest-3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: feaa0f2822cc72da321a96d9e11c97240f608b32
