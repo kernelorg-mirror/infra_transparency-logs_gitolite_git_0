@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 09 Dec 2014 22:03:43 -0000
-Message-Id: <160432990192.22617.2096405548032101007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-dev
+Date: Tue, 09 Dec 2014 22:08:18 -0000
+Message-Id: <160432990200.22617.16935667095358960765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/tegra-dev
 changes:
-  - ref: refs/heads/master
-    old: 5d6201e11b2c3870ae1124b97cc208bcaf9f0948
-    new: e008f3f07ffba2be471ffd79bd1922af0042f936
+  - ref: refs/tags/tegra-clocksource-for-v3.20-on-next-20141209
+    old: 3c1f97345d80c7550b246ebdebb56d4cdc46fe7f
+    new: 0000000000000000000000000000000000000000
