@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Tue, 09 Dec 2014 20:11:10 -0000
-Message-Id: <160432989946.22617.15718597354430145806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Tue, 09 Dec 2014 20:23:28 -0000
+Message-Id: <160432989955.22617.15131547792924314096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/review-bitmap-pr_cont
-    old: 4e8503a87381a4918abc9accfe409e9ec9434c4e
-    new: abf87c73d8840967cd3ab030a16b3b788edf0ad1
+  - ref: refs/heads/master
+    old: c2206514f7ecb2df97f5e8c665a58c11132a2620
+    new: 9cdfe2c709c4f6076249ced6844b2bea420739c4
