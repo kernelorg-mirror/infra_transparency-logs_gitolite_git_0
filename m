@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 10 Dec 2014 08:06:10 -0000
-Message-Id: <160432990571.22617.1897052565140774755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
+Date: Wed, 10 Dec 2014 08:07:41 -0000
+Message-Id: <160432990577.22617.6376111746626377435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-next
 changes:
-  - ref: refs/heads/perf/threaded-v1
-    old: 2b08eb69e3397c0f2a0222540a53dff39fdb45d9
-    new: fc369cb957de666163b3d79dadc64a5368ad50c7
+  - ref: refs/heads/master
+    old: 450fa21942fe2c37f0c9f52d1a33bbc081eee288
+    new: 6c702fab626328c33b539b0c618a5511aed23bed
