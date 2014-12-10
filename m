@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 10 Dec 2014 17:42:42 -0000
-Message-Id: <160432991314.22617.16729754204531873124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Wed, 10 Dec 2014 18:13:53 -0000
+Message-Id: <160432991323.22617.833518382266873919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/for-next
-    old: 583024d248f486e21479d1912aa2093565455770
-    new: d22ed3f2928b17c6600598f24eba17f623fc4fca
+  - ref: refs/heads/cleanup-try2
+    old: b59b400eec68e3794de671ca99926a0eac1a77ec
+    new: 260bc1cee0b5383151c05fc34c5d829f659097f6
