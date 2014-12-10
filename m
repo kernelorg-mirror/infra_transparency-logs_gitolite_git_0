@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 10 Dec 2014 10:34:48 -0000
-Message-Id: <160432990846.22617.10570791126162790543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+Date: Wed, 10 Dec 2014 10:49:06 -0000
+Message-Id: <160432990854.22617.17062056085953968858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
 changes:
-  - ref: refs/heads/for_linus
-    old: 3c9cafe05ff002eb84d438a02f3c8d468720463b
-    new: fdf2657bc81b10dee856ec9f8fe5b201c0561e9d
+  - ref: refs/heads/build
+    old: d5aabd2c70145345c4e7c4cc5d73e2691f53e8e5
+    new: 3336d8c2d1c6b94d37e2d62475d935de50af39e5
