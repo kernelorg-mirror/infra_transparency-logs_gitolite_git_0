@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/nuttx
-Date: Wed, 10 Dec 2014 18:48:21 -0000
-Message-Id: <160432991361.22617.15199444310018113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 10 Dec 2014 19:09:50 -0000
+Message-Id: <160432991369.22617.8261888680242268247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/nuttx
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 231a0ac2f9259586fb82aa64837927b09c3a8297
+  - ref: refs/heads/for-linus
+    old: 3035b675ad0377b2468b442068062e7f28771dda
+    new: ba00410b8131b23edfb0e09f8b6dd26c8eb621fb
