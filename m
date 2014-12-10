@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Wed, 10 Dec 2014 18:47:04 -0000
-Message-Id: <160432991342.22617.8652825139510173352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 10 Dec 2014 18:48:49 -0000
+Message-Id: <160432991352.22617.7299795154466696289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 6e5f59aacbf9527dfe425541c78cb8c56623e7eb
-    new: 7dbea3e8662eb491e9da109cf8ffc372e160fe9a
+  - ref: refs/tags/omap-for-v3.19/fixes-for-merge-window
+    old: 0000000000000000000000000000000000000000
+    new: 7251e3c7ae33f3043f1c67a3e0e271039455a417
