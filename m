@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 10 Dec 2014 00:40:15 -0000
-Message-Id: <160432990364.22617.5640481212088164829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Wed, 10 Dec 2014 00:42:31 -0000
+Message-Id: <160432990375.22617.2341596144280809727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/linux-3.10
-    old: e8fbcdc9b8fa5d25651a068254e7f5edc2837d33
-    new: eca8327cdf4120d7d58fe72d7d880f872f73de8d
+  - ref: refs/heads/backport/v3.14.24-ltsi-rc1+v3.14.26/snapshot-merge.wip
+    old: 0000000000000000000000000000000000000000
+    new: bed11ad3de0303c05b6225e4c54a907e55890d42
