@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 10 Dec 2014 16:10:32 -0000
-Message-Id: <160432991145.22617.13617182523969502227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Wed, 10 Dec 2014 16:16:10 -0000
+Message-Id: <160432991157.22617.5731919552706272139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/perf/core
-    old: 75226c577c8869ae1449cf92d781edda0177f1cf
-    new: 99d348a84c2118ed04c9b72168787f55e2fe33a5
+  - ref: refs/heads/tmp
+    old: 158b5fcdab2169ca13e7ffe31175c4d02402a0c3
+    new: 830f00dd561eac1626794442a79e371d37d10bc9
