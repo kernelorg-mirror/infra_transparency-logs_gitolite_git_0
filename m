@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
-Date: Thu, 11 Dec 2014 23:42:06 -0000
-Message-Id: <160432992765.22617.9766936450299249915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Thu, 11 Dec 2014 23:43:06 -0000
+Message-Id: <160432992772.22617.10990642620394541943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/greybus
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/local_cport_id
-    old: 0000000000000000000000000000000000000000
-    new: 040a926b79edb4b05ad7b6798cf21afd2eb39d35
+  - ref: refs/heads/master
+    old: 5556d1b618418c7c42d35458200c213756066b71
+    new: ad25841c1d31d44ea688c881154cc78adfcf2473
