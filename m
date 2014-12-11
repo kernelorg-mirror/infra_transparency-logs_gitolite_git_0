@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Thu, 11 Dec 2014 23:41:39 -0000
-Message-Id: <160432992758.22617.2835509041351044360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/elder/greybus
+Date: Thu, 11 Dec 2014 23:42:06 -0000
+Message-Id: <160432992765.22617.9766936450299249915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: elder
+repo: pub/scm/linux/kernel/git/elder/greybus
 changes:
-  - ref: refs/tags/linux-next
+  - ref: refs/heads/local_cport_id
     old: 0000000000000000000000000000000000000000
-    new: f52cf2b7af4046ca16b5d15fbaf79bf3214a743f
+    new: 040a926b79edb4b05ad7b6798cf21afd2eb39d35
