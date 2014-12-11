@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Thu, 11 Dec 2014 22:34:14 -0000
-Message-Id: <160432992694.22617.16556389343761154301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 11 Dec 2014 22:46:07 -0000
+Message-Id: <160432992705.22617.6327703807906060228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/xfs-for-linus-3.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 15772fc300f6aee70f1461f8491f0a3abd86bdde
+  - ref: refs/heads/master
+    old: bae41e45b7400496b9bf0c70c6004419d9987819
+    new: 70e71ca0af244f48a5dcf56dc435243792e3a495
