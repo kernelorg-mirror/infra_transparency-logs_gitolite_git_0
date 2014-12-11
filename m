@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 11 Dec 2014 08:38:52 -0000
-Message-Id: <160432991994.22617.2133191318204540485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 11 Dec 2014 10:34:28 -0000
+Message-Id: <160432992003.22617.15467488423978513326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/tags/backport/v3.14.24-ltsi-rc1/mach-shmobile-to-next-20141210
-    old: 0000000000000000000000000000000000000000
-    new: 4dc8b9484d322607e901e0da5add9cc54036e668
+  - ref: refs/tags/next-20140911
+    old: 9f777b466d41eb6d23093e8723fa09d4f1d92a43
+    new: 0000000000000000000000000000000000000000
