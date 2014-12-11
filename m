@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
-Date: Thu, 11 Dec 2014 20:50:29 -0000
-Message-Id: <160432992586.22617.4515835246523087795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 11 Dec 2014 20:52:36 -0000
+Message-Id: <160432992597.22617.14867347511348642313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/drm-exynos
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/cleanup-try2
-    old: 3f7c761a6564b3b4a394dc348e3988b7bc0e8239
-    new: 13bf55bc11891b06218c12d3e773f677de85840c
+  - ref: refs/heads/master
+    old: 92a578b064d0227a3a7fbbdb9e29dbab7f8d400e
+    new: 413fd0e3fbf52873f2310eb75bfa6c7b72847277
