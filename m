@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/nuttx
-Date: Thu, 11 Dec 2014 20:57:55 -0000
-Message-Id: <160432992607.22617.12243709051833774056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Thu, 11 Dec 2014 21:03:03 -0000
+Message-Id: <160432992615.22617.6639368525331859369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/nuttx
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/wip-demo
-    old: 0000000000000000000000000000000000000000
-    new: 6064ddefa453d78238e0d9cbacbfcc870e793bef
+  - ref: refs/heads/cleanup-try2
+    old: 13bf55bc11891b06218c12d3e773f677de85840c
+    new: d5698861c3f0e0cef3fd33e80d025e1110fa8d26
