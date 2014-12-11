@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Thu, 11 Dec 2014 12:44:24 -0000
-Message-Id: <160432992131.22617.123384196029882164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 11 Dec 2014 13:12:10 -0000
+Message-Id: <160432992141.22617.14919281943642693013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 24c65bc7037e7d0f362c0df70d17dd72ee64b8b9
-    new: 48e6dc1b2a1ad8186d48968d5018912bdacac744
+    old: 134d3b3550f050b9bec37111824452064d1ed928
+    new: 3ad675827f4a3623b7fc51ffe8fdb0347b3cbc53
