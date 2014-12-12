@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Fri, 12 Dec 2014 09:32:50 -0000
-Message-Id: <160432993154.22617.12287821520778621075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Fri, 12 Dec 2014 10:05:22 -0000
+Message-Id: <160432993164.22617.7504592547893998791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/at91-fixes
-    old: c7e7f821ff997492a2032767776912e4d2036e80
-    new: 606e674be2864fb6860fe8e5b2e148f180166222
+  - ref: refs/heads/for-linus
+    old: 9c5c6ed7b5078ba42b1c769a1c29b3ae4a6bee36
+    new: d18852117e70d575c9dc7ff8313722ce7cc3c71e
