@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Fri, 12 Dec 2014 06:13:51 -0000
-Message-Id: <160432993018.22617.8068119123860384053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 12 Dec 2014 07:30:48 -0000
+Message-Id: <160432993026.22617.6492863571619680327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: edb7fc06ddf80316b32d214006515361274d9f6d
-    new: 29d1146b0d859fd29bff014f7c6b714f9bc6942a
+  - ref: refs/tags/next-20140912
+    old: eb5a6eb7da720bb76cfb602f545bc01ab934ec9b
+    new: 0000000000000000000000000000000000000000
