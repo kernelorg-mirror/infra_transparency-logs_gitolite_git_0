@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 12 Dec 2014 03:44:20 -0000
-Message-Id: <160432992952.22617.15765925223517813763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Fri, 12 Dec 2014 04:06:40 -0000
+Message-Id: <160432992962.22617.11615689499759786989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: dgc
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/for-next
-    old: bd9b51e79cb0b8bc00a7e0076a4a8963ca4a797c
-    new: 6a661bd6ffba868ef22a77f6a94003a605236037
+  - ref: refs/heads/master
+    old: 66769056ba50ecf40f026ccde341ee2452593f1f
+    new: c947ef41b0ea054d8173fce8e590780f140f36bb
