@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Fri, 12 Dec 2014 17:19:11 -0000
-Message-Id: <160432993670.22617.17706901544269988606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Fri, 12 Dec 2014 17:29:14 -0000
+Message-Id: <160432993677.22617.8923579912550997721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/master
-    old: 0e5564d9cc1f830aa03bf0496e6f7d7ad4d354bd
-    new: cd10d1d13afadef83290529958f56265bca83abf
+  - ref: refs/heads/cleanup/blocksize-diet-part2
+    old: 9ce5161875127823b4628280f737dfc2cc1e7e00
+    new: ce3e69847e3ec79a38421bfd3d6f554d5e481231
