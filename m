@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 12 Dec 2014 00:28:26 -0000
-Message-Id: <160432992815.22617.1225558259153925107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 12 Dec 2014 00:57:23 -0000
+Message-Id: <160432992825.22617.16214345765646081267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-testing
-    old: fe99bb478fe3fb5f3e2fa30ad552789cf1e7b915
-    new: db86da7cb76f797a1a8b445166a15cb922c6ff85
+  - ref: refs/heads/next
+    old: 5595364a6bd9caa9ca9b55adb3040faaa46ff345
+    new: daa46e2ab8deb9566a1c471a056f0fe78a8c9c65
