@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 12 Dec 2014 18:42:11 -0000
-Message-Id: <160432993737.22617.8116189243303838592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 12 Dec 2014 18:43:22 -0000
+Message-Id: <160432993747.22617.9201808662903668465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/iov_iter-net
-    old: 5f80ea0feeb5c6932ad87562b1b889eadf0a2775
-    new: 9e84fee0e55321217f96b239b64cae5029561abc
+  - ref: refs/heads/master
+    old: 2756d373a3f45a3a9ebf4ac389f9e0e02bd35a93
+    new: 0349678ccd74d16c1f2bb58ecafec13ef7110e36
