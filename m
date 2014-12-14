@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sun, 14 Dec 2014 16:25:03 -0000
-Message-Id: <160432994719.22617.6097245215969160968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y
+Date: Sun, 14 Dec 2014 16:25:08 -0000
+Message-Id: <160432994728.22617.1090431162747741341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 7c579a716c1c5266a92a651868ec2d5659356c4e
-    new: c5cfa80d2348e873ad1adab6a38136baaf9c5f6b
+  - ref: refs/heads/linux-3.2.y
+    old: 7d039b9717d756668b603fee0c204c97fcb0e8a9
+    new: 6a367cd6eec2b9a6fba70a662d907480073bee21
+  - ref: refs/heads/master
+    old: 7d039b9717d756668b603fee0c204c97fcb0e8a9
+    new: 6a367cd6eec2b9a6fba70a662d907480073bee21
+  - ref: refs/tags/v3.2.65
+    old: 0000000000000000000000000000000000000000
+    new: 5cc049b446c8f30677e467cdeb3f7619d6efd975
