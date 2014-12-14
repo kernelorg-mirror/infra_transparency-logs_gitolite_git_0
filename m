@@ -1,85 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Sun, 14 Dec 2014 14:39:00 -0000
-Message-Id: <160432994667.22617.3100895515509369404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sun, 14 Dec 2014 14:40:16 -0000
+Message-Id: <160432994678.22617.7683472925414068557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/ak4642
-    old: c7131db3b3e8770bacb07225a21306359c16a10f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/cpg
-    old: ec9de0d84da8fd6dded162a0199ace2d72e6c693
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/gpio-rcar
-    old: 22ba5ad4efd7f9c49a058ac7ceea0c7fd4e6dcad
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/i2c-rcar
-    old: 9714052c61f712fc71276a0f2c343cce47b2ad72
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/i2c-sh-mobile
-    old: e9338b2c2f697da0f4eb707004c2424831b66ea8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/irq-renesas-irqc
-    old: c5920f5baae53ad8567e0aa861f3d434170876f7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/pci-rcar-gen2
-    old: b19668676e013a05fbfc077bc45d5afd3dda76c9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/pcie-rcar
-    old: c4762cb9e4ab58432a86d95b1d8a87c22b7c7fb4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/pinctrl
-    old: 61683d8b8f867f251248051f4478382b154f6913
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/rcar-du
-    old: 4d84ddafc246befa6fb12147cefb44c864aadf82
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/rcar-snd
-    old: 2dee3317cb27c6bbb240c6a2d1be98d371a541ed
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/rcar-thermal
-    old: 308695eb754e228177a03f49680e42a40c39da5a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/rcar-vin
-    old: cccddfee242757949cfe80bbe86d3ac684b92f8c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/sata-rcar
-    old: 0386afbb4e2b250b4cacbb8ec437a37d14c0495d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/sh-eth
-    old: 67a107dd16d2f9ba63fc44401a26af9993efca02
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/sh-mmcif
-    old: 8d3f700515897397f9cfccebfd5e3d7d9d1626f3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/sh-mobile-sdhi
-    old: 4042ac8b4574e830bef0d79de4a3816afcb50f21
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/sh-msiof
-    old: 37dd1dc5dcbd6d8448116b9777b7a6ce2ba6a932
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/sh-pfc
-    old: fdacbb1ad909d3bb1cd7f6d35a73d4af9296b639
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/sh-sci
-    old: 5aefe11b10d4225206ff55fadc5d34ecbe496e62
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/shdma
-    old: b275daf4f0067dea59ae62421db66f3f89f6b4a1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/usbhs
-    old: e13552aeba758d88ac7ca470d1f3627c974be9e7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/vsp1
-    old: 329bef3b7d70106cef1b31a97ebcf7db12a6d31d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/backport/v3.10.28-ltsi-rc1/bsp/xhci-plat
-    old: 726a9a2876bf42e9579fd549617afac3f4a703b7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 2eaec923bf23aaeedf4391d1a48339906f52bd6b
+    new: 4b2318b60dd35198919dc601cb79253026b54586
