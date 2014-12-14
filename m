@@ -1,16 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Sun, 14 Dec 2014 14:20:11 -0000
-Message-Id: <160432994646.22617.13883981629916830368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Sun, 14 Dec 2014 14:36:56 -0000
+Message-Id: <160432994657.22617.12868884083313007461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/tmp
-    old: 1efd0fadfb95e94c74695e46f27ed96a4e7dda89
-    new: 2d177bf60298cf3d44d2cbcfcbecc1421849f61b
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/cpg-to-rcar-gen2-1.8.0
+    old: ec9de0d84da8fd6dded162a0199ace2d72e6c693
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/gpio-rcar-to-rcar-gen2-1.8.0
+    old: 22ba5ad4efd7f9c49a058ac7ceea0c7fd4e6dcad
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/i2c-rcar-to-rcar-gen2-1.8.0
+    old: 9714052c61f712fc71276a0f2c343cce47b2ad72
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/pcie-rcar-to-rcar-gen2-1.8.0
+    old: c4762cb9e4ab58432a86d95b1d8a87c22b7c7fb4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/rcar-du-to-rcar-gen2-1.8.0
+    old: 4d84ddafc246befa6fb12147cefb44c864aadf82
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/rcar-snd-to-rcar-gen2-1.8.0
+    old: 2dee3317cb27c6bbb240c6a2d1be98d371a541ed
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/rcar-vin-to-rcar-gen2-1.8.0
+    old: cccddfee242757949cfe80bbe86d3ac684b92f8c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/sata-rcar-to-rcar-gen2-1.8.0
+    old: 0386afbb4e2b250b4cacbb8ec437a37d14c0495d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/sh-eth-to-rcar-gen2-1.8.0
+    old: 67a107dd16d2f9ba63fc44401a26af9993efca02
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/sh-mmcif-to-rcar-gen2-1.8.0
+    old: 8d3f700515897397f9cfccebfd5e3d7d9d1626f3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/sh-mobile-sdhi-to-rcar-gen2-1.8.0
+    old: 4042ac8b4574e830bef0d79de4a3816afcb50f21
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/sh-msiof-to-rcar-gen2-1.8.0
+    old: 37dd1dc5dcbd6d8448116b9777b7a6ce2ba6a932
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/sh-pfc-to-rcar-gen2-1.8.0
+    old: fdacbb1ad909d3bb1cd7f6d35a73d4af9296b639
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/sh-sci-to-rcar-gen2-1.8.0
+    old: 5aefe11b10d4225206ff55fadc5d34ecbe496e62
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/shdma-to-rcar-gen2-1.8.0
+    old: b275daf4f0067dea59ae62421db66f3f89f6b4a1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/usbhs-to-rcar-gen2-1.8.0
+    old: e13552aeba758d88ac7ca470d1f3627c974be9e7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/vsp1-to-rcar-gen2-1.8.0
+    old: 329bef3b7d70106cef1b31a97ebcf7db12a6d31d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/backport/v3.10.28-ltsi-rc1/bsp/xhci-rcar-to-rcar-gen2-1.8.0
+    old: 726a9a2876bf42e9579fd549617afac3f4a703b7
+    new: 0000000000000000000000000000000000000000
