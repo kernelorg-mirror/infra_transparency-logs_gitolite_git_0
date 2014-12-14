@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/devel
-Date: Sun, 14 Dec 2014 17:58:28 -0000
-Message-Id: <160432994810.22617.16232363999327326726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sun, 14 Dec 2014 18:12:55 -0000
+Message-Id: <160432994816.22617.15727413443126321259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/devel
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/u2f
-    old: 0000000000000000000000000000000000000000
-    new: cd8d7c881272ad4e8312eb156baa18d9d651c6a7
+  - ref: refs/heads/master
+    old: 06159d7ab3202104b6345dac7f94ed714d74fcbc
+    new: 5049de306a222e4ceee6e2fd8113dd25a93e42fd
