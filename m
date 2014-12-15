@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 15 Dec 2014 16:50:03 -0000
-Message-Id: <160432995825.22617.2911903847841881175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 15 Dec 2014 17:16:47 -0000
+Message-Id: <160432995836.22617.14909882998274457411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: e19ccb55654643931a0800ce5863e280cbf38b0c
-    new: 967d1b631d2a69df41feca144632256e37cc5aec
+  - ref: refs/tags/linux-kselftest-3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 6bbfb2ac1cf2b253028f851b5c5163943fde485c
