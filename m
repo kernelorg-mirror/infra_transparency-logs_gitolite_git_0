@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 15 Dec 2014 06:51:17 -0000
-Message-Id: <160432995276.22617.7393818303919322325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Mon, 15 Dec 2014 07:08:47 -0000
+Message-Id: <160432995283.22617.15146599675275365240@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/for-3.20
+  - ref: refs/tags/backport/v3.14.24-ltsi-rc1/mmc-20141105
     old: 0000000000000000000000000000000000000000
-    new: 28e33d3af2bbfea37e2d3c6e518d7ec8f3f2105f
+    new: 5bc8e01f359d3ad7bc686b73d668d90499e53845
+  - ref: refs/heads/backport/v3.14.24-ltsi-rc1/mmc
+    old: 0000000000000000000000000000000000000000
+    new: 5bc8e01f359d3ad7bc686b73d668d90499e53845
