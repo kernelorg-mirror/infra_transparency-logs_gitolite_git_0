@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 15 Dec 2014 11:26:43 -0000
-Message-Id: <160432995533.22617.1345791860945177260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 15 Dec 2014 11:27:36 -0000
+Message-Id: <160432995543.22617.16531276785927703814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/tags/kvm-arm-for-3.19-take2
-    old: 0000000000000000000000000000000000000000
-    new: 08fdb62bce1dfb5857aeda2bcce6fa95f9ae81cd
+  - ref: refs/heads/for-3.20
+    old: 28e33d3af2bbfea37e2d3c6e518d7ec8f3f2105f
+    new: 4f23986cb61b97fd30ca88c83ef2163cedbdd6a7
