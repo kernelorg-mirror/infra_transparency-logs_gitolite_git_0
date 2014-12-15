@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/smb/linux-2.6.32.y-drm33.z
-Date: Mon, 15 Dec 2014 14:47:35 -0000
-Message-Id: <160432995658.22617.3836794797516893355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 15 Dec 2014 14:54:32 -0000
+Message-Id: <160432995666.22617.15979495417468061330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: smb
-repo: pub/scm/linux/kernel/git/smb/linux-2.6.32.y-drm33.z
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 6f745f36cd5e1d8ce2a8681935c9a4f7193b13f1
-    new: cee5ee44a7bd42e88090379408d292ed160bef32
-  - ref: refs/tags/v2.6.32.65.26
-    old: 0000000000000000000000000000000000000000
-    new: e6a8ce84d6c907ccfac65136b373d5610f94758d
+  - ref: refs/heads/for_next
+    old: fa0c5540739320258c3e3a45aaae9dae467b2504
+    new: f54e18f1b831c92f6512d2eedb224cd63d607d3d
