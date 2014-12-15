@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
-Date: Mon, 15 Dec 2014 22:40:43 -0000
-Message-Id: <160432996244.22617.8608086609445651347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 15 Dec 2014 22:42:40 -0000
+Message-Id: <160432996251.22617.298506115726772112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/drm-exynos
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/atomic
-    old: f00752d1043181df0e75e5fe5d5dd67ac5933869
-    new: 525eed695b817b10929fdffa42cff7ad8015c1b8
+  - ref: refs/heads/for-next
+    old: da80b40bed685f93cb7c3dbf35b6e1e3a1dfd7b3
+    new: ab26fad044adedf9ff5d63df5a774042488031a2
