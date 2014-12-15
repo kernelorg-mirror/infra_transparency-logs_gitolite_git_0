@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 15 Dec 2014 12:46:16 -0000
-Message-Id: <160432995596.22617.3988494981688388928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Mon, 15 Dec 2014 12:46:36 -0000
+Message-Id: <160432995605.22617.842801940436393574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/f21
-    old: 516327c20a358c9791a818621b53e9ec02710c56
-    new: 42d410a5fc1d5724f993f37a355bd7b8640ad006
-  - ref: refs/tags/kernel-3.17.6-300.fc21
+  - ref: refs/tags/linux-2.6.32.65
     old: 0000000000000000000000000000000000000000
-    new: d8129e05966ecc61b51fc2e7215ea6a2da865ceb
+    new: 77f6f9cfbb8fbfd4d1e1ca9af7ad69e70f80b602
+  - ref: refs/tags/linux-3.12.35
+    old: 0000000000000000000000000000000000000000
+    new: 1811c6ce160aa244cc1c8ee9ac6ca17f9d7445e0
+  - ref: refs/tags/linux-3.2.65
+    old: 0000000000000000000000000000000000000000
+    new: eb8ba5e271ec1dc8b624c991746c99c57ab18062
