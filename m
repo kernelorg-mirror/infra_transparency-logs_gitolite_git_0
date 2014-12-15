@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 15 Dec 2014 16:42:53 -0000
-Message-Id: <160432995803.22617.10653731257304324163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 15 Dec 2014 16:44:55 -0000
+Message-Id: <160432995810.22617.7981566328684055985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/kselftest-3.18-updates-1
-    old: f011fa00c989c63b5bf3e4b0f037a15a58de45ee
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: e08e833616f7eefebdacfd1d743d80ff3c3b2585
+    new: 333bce5aac9e8cb7f6b27e0122a224d17be4dd5d
