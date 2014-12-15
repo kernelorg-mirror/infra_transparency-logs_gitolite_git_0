@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 15 Dec 2014 22:26:20 -0000
-Message-Id: <160432996218.22617.8135952658904945967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 15 Dec 2014 22:35:44 -0000
+Message-Id: <160432996228.22617.2765904292954505278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 457cbc96338b1955cbdd4e7eae037526e32cef15
-    new: 9a63402b17006ebd8e91c42eda321998785e5c26
+  - ref: refs/heads/omap/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 661ea91b676bcca137c1c3fe838997925ce98060
