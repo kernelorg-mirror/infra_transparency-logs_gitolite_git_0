@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
-Date: Mon, 15 Dec 2014 09:38:09 -0000
-Message-Id: <160432995429.22617.8075592984540485269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Mon, 15 Dec 2014 10:03:10 -0000
+Message-Id: <160432995436.22617.15341743243415415315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/qemu-kvm
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/uq/master
-    old: 5cc053c84de52f4baa81cdd267a2c0caa3addc52
-    new: 2ff65c48dbc9fc84742609e655ee8b353ff3f8d3
+  - ref: refs/heads/master
+    old: b0d6625a19e5e2533915587faba86a2b17e43058
+    new: 2639e140430cbf859be08661916613e91a3e37de
