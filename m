@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 15 Dec 2014 20:56:24 -0000
-Message-Id: <160432996143.22617.5419158917731792180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 15 Dec 2014 21:01:51 -0000
+Message-Id: <160432996153.22617.5619280945119030398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/for-next
-    old: b2776bf7149bddd1f4161f14f79520f17fc1d71d
-    new: 2256ba0f45042ec9924b1de6a952610afdc76cf3
+  - ref: refs/tags/linux-kselftest-3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: d02ba800e3de6d246e5c04a3ad033bca38c995b5
