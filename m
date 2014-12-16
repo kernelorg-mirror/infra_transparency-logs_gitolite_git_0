@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 16 Dec 2014 06:51:17 -0000
-Message-Id: <160432996567.22617.11830089408586531478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Tue, 16 Dec 2014 07:14:54 -0000
+Message-Id: <160432996577.22617.3857840607939719541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: d0bffab0439fb7edaee09677b636eef5991e8b80
-    new: 5057975ae38452679b964f1382c5efcb9faee74e
+  - ref: refs/heads/next
+    old: a8b65b07d753c91946053a81131eef5fe3501127
+    new: 80f0c9538ce6472a74c4bab6a6b02bbb1e44b613
