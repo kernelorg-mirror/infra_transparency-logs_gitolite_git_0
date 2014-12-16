@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 16 Dec 2014 04:32:43 -0000
-Message-Id: <160432996466.22617.5958062477058088262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 16 Dec 2014 04:35:11 -0000
+Message-Id: <160432996477.22617.2049099094067369724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/dm-for-3.19-blk-mq
-    old: 30dbdb4ce2ae6c3d681fd887242be8cfd5c44294
-    new: 2e25bfe72af6bf264fdd2116bcc65d26ad59eb3c
+  - ref: refs/heads/for-linus
+    old: a1f9a4072655843fc03186acbad65990cc05dd2d
+    new: f20c86cd75f1c8c728dafd0218645ff3c5e8545d
