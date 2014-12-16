@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Tue, 16 Dec 2014 05:35:29 -0000
-Message-Id: <160432996517.22617.17846052739459210749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 16 Dec 2014 05:46:50 -0000
+Message-Id: <160432996524.22617.9547655019017620200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: ee8e3ad96e04749aa043c7fcb7fe6a562f8b9c48
-    new: 01e99eef43e27ec52f9cc670ed6beaf5127968ae
+  - ref: refs/heads/master
+    old: 1d6a01365fd63fbf7c2709a183e2936728c8efad
+    new: f043ce8c3303c3ba01261b0b3021fc8826d5c1f3
+  - ref: refs/heads/next
+    old: 1d6a01365fd63fbf7c2709a183e2936728c8efad
+    new: f043ce8c3303c3ba01261b0b3021fc8826d5c1f3
