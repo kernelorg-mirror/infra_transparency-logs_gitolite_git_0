@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
-Date: Tue, 16 Dec 2014 19:43:51 -0000
-Message-Id: <160432997179.22617.17551167779511521225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Tue, 16 Dec 2014 20:12:41 -0000
+Message-Id: <160432997189.22617.539783125510715896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rkuo
-repo: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 8914d7e857807e1e60975000cba3750c9b2643e8
+  - ref: refs/heads/write-bg-cache
+    old: cb95e6867311d1eb6aa1580fe52b4bc5d202222f
+    new: 70314796cf523fd96fbdb1d4c78fc51912a1621d
