@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Tue, 16 Dec 2014 12:22:45 -0000
-Message-Id: <160432996819.22617.14686211823316749758@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 16 Dec 2014 12:27:55 -0000
+Message-Id: <160432996827.22617.12408322890185540720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/for-2.3-2
-    old: 36a7048bba00a8244250b85e3875c56f376d1327
-    new: 9096d9ecac81ad1d7493f922cce9412093dbf959
+  - ref: refs/heads/master
+    old: 285606e12a5134f9c455ad882b0505aa48d9af4a
+    new: 7144164cdf6a1c8cda87c36a77efc1539e8349a7
