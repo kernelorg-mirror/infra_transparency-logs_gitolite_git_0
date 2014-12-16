@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 16 Dec 2014 09:12:24 -0000
-Message-Id: <160432996687.22617.4357636054110377384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Tue, 16 Dec 2014 09:25:00 -0000
+Message-Id: <160432996698.22617.9200704904454595603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/imx/dt
-    old: 07e838662351016ec90b4ea4a6979d50bd373a8d
-    new: efc91d22fedeecbb6e6b3f964ed2e810e60dc141
-  - ref: refs/heads/imx/fixes
-    old: b9a94756ea34ee5b85a0d111da25a5abfa1aa46f
-    new: cc6726be3c057ec9f6648d70f23b09e25edd6f6b
-  - ref: refs/heads/imx/soc
-    old: 46d810056a6c42599e525913d863b17136741773
-    new: e32f7be420ec8fca3153f363f2d83413175acec4
+  - ref: refs/heads/devel
+    old: 853b6bf044dcced57c523dbddabf8942e907be6e
+    new: 2dbfca5a181973558277b28b1f4c36362291f5e0
+  - ref: refs/heads/fixes
+    old: 5d01410fe4d92081f349b013a2e7a95429e4f2c9
+    new: 96dfdff694aeeb8f2ab4858bb81400c8b30daf53
+  - ref: refs/heads/for-next
+    old: ae76f13b9b4931cf143670524a6c68b891fd30bc
+    new: 96dfdff694aeeb8f2ab4858bb81400c8b30daf53
+  - ref: refs/heads/master
+    old: b914c5b2130239fd378d1a719ab3c53f0c782be9
+    new: 2dbfca5a181973558277b28b1f4c36362291f5e0
