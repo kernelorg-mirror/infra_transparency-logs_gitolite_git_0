@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Tue, 16 Dec 2014 23:15:32 -0000
-Message-Id: <160432997400.22617.6494686568228201615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 16 Dec 2014 23:21:22 -0000
+Message-Id: <160432997407.22617.2312076650459834584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/vhost-next
-    old: 35a36b9dbb9df133de08ec220f1e6a69ae104493
-    new: 4626cdff21c010f6994790524cd497406d163fdb
-  - ref: refs/tags/for_linus
-    old: 8de3ce1f4387609a0addd4776937bb5a34213994
-    new: 12b9c6d846ba904bc424ad4a583614381c4b3971
-  - ref: refs/tags/linux-next
-    old: 8de3ce1f4387609a0addd4776937bb5a34213994
-    new: 12b9c6d846ba904bc424ad4a583614381c4b3971
+  - ref: refs/heads/master
+    old: 2dbfca5a181973558277b28b1f4c36362291f5e0
+    new: 6f51ee709e4c6b56f2c2a071da2d056a109b9d26
