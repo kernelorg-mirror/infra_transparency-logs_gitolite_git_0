@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 16 Dec 2014 12:13:30 -0000
-Message-Id: <160432996784.22617.16312734492125269168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 16 Dec 2014 12:14:23 -0000
+Message-Id: <160432996791.22617.14538471265308793699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/renesas/i2c-shmobile-dma-experimental
-    old: 7d265e3d8ed29f1e228b23de915684d96e73516b
-    new: 5cf6713f78518c755b6439a93ff798d009e382d1
+  - ref: refs/heads/master
+    old: bfe01a5ba2490f299e1d2d5508cbbbadd897bbe9
+    new: b2776bf7149bddd1f4161f14f79520f17fc1d71d
