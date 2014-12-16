@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Tue, 16 Dec 2014 20:12:41 -0000
-Message-Id: <160432997189.22617.539783125510715896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 16 Dec 2014 20:14:28 -0000
+Message-Id: <160432997200.22617.12085136605762630313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/write-bg-cache
-    old: cb95e6867311d1eb6aa1580fe52b4bc5d202222f
-    new: 70314796cf523fd96fbdb1d4c78fc51912a1621d
+  - ref: refs/heads/pci
+    old: 5fd3f2872ede2f2bb47bf38d98f34dbdb454fa5e
+    new: de101bf0e5b1f2bb7759074021f1e082752428ef
