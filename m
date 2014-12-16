@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Tue, 16 Dec 2014 16:25:45 -0000
-Message-Id: <160432996937.22617.9467907560450162988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Tue, 16 Dec 2014 16:26:12 -0000
+Message-Id: <160432996945.22617.10726356396026830994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/for-next
-    old: 6a661bd6ffba868ef22a77f6a94003a605236037
-    new: 9774f8072f4019cb0a8a762422a9b780a02c4d24
+  - ref: refs/heads/atomic
+    old: 525eed695b817b10929fdffa42cff7ad8015c1b8
+    new: 0000000000000000000000000000000000000000
