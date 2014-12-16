@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 16 Dec 2014 10:29:36 -0000
-Message-Id: <160432996752.22617.842983696180701529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Tue, 16 Dec 2014 11:14:23 -0000
+Message-Id: <160432996762.22617.2189301436862375863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
   - ref: refs/heads/master
-    old: cd95761b4ff5130e47dfe6769687dae8c64e2f0b
-    new: c4c83add8757300165546f229907f3299aabec49
+    old: 61df750cb00b69882ba3acbb82e9368d01119c93
+    new: cbf524132e380661c97246d5e53f85025cf7954a
