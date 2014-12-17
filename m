@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 17 Dec 2014 18:33:10 -0000
-Message-Id: <160432998460.22617.11596626726533498299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 17 Dec 2014 18:33:56 -0000
+Message-Id: <160432998467.22617.4790450367729261425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 2c11207e02e4bf08183a780a1f3ce53541dabe3b
-    new: f16ea4f0e1800a4449ffb2ddc0c01f4c4a5b504e
+  - ref: refs/heads/master
+    old: 603ba7e41bf5d405aba22294af5d075d8898176d
+    new: 2efda9042d76fcab0fb87b7ee8d84da52bf122b0
