@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Wed, 17 Dec 2014 03:26:01 -0000
-Message-Id: <160432997622.22617.5982168234294492341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 17 Dec 2014 03:27:58 -0000
+Message-Id: <160432997634.22617.17817242315658586370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/virtio-next-for-linus
-    old: 90e8bcb232a470959cdf46c3e41b32d6db3e7243
-    new: cfb6cf17d7b8a50e0bfe97d9531f0fb0b7b8a307
+  - ref: refs/heads/master
+    old: 28cb2379224c0bd354f63d63d1278996f1b325de
+    new: 26ad13383074594c15b08436b7ac6beb13aac5f3
