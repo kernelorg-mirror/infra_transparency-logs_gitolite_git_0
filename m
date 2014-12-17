@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 17 Dec 2014 08:15:11 -0000
-Message-Id: <160432997807.22617.9644746588603734632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 17 Dec 2014 08:52:49 -0000
+Message-Id: <160432997819.22617.11473057880646525380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/for-3.19/upstream-fixes
-    old: da940db41dcf8c04166f711646df2f35376010aa
-    new: 5b44c53aeb791757072be4a267255cedfff594fd
+  - ref: refs/tags/pwm/for-3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b167042d269ebf1906e46d8c86843a7880fcfab5
