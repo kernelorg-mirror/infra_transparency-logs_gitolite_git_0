@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 17 Dec 2014 15:50:03 -0000
-Message-Id: <160432998341.22617.16807350444386833969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 17 Dec 2014 16:24:18 -0000
+Message-Id: <160432998352.22617.3601918937391049301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 2dbfca5a181973558277b28b1f4c36362291f5e0
-    new: 603ba7e41bf5d405aba22294af5d075d8898176d
+  - ref: refs/heads/for-3.19/upstream-fixes
+    old: 5b44c53aeb791757072be4a267255cedfff594fd
+    new: 060c998251728a7d183092da5e8a318398e56e76
