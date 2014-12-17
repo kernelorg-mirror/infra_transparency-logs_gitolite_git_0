@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Wed, 17 Dec 2014 09:13:15 -0000
-Message-Id: <160432997842.22617.7160645918245203471@gitolite.kernel.org>
+Date: Wed, 17 Dec 2014 09:17:57 -0000
+Message-Id: <160432997854.22617.6856430779236076428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -13,4 +13,4 @@ repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
   - ref: refs/heads/linux-next
     old: 2306377673c1891354d49e6aacbaa18674f52a56
-    new: b43114bca9b62f883690d36b7103c04c02345f90
+    new: 5ff16110c637726111662c1df41afd9df7ef36bd
