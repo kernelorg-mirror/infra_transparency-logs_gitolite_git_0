@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 17 Dec 2014 14:45:20 -0000
-Message-Id: <160432998227.22617.16913736891099809237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 17 Dec 2014 14:46:23 -0000
+Message-Id: <160432998236.22617.3351236603163402814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 3da2fc67d72002ee1eba85bbde3ca12e7bf7b827
-    new: a0b5c8f0e6b63c90daf8a849c86e127ab7850d66
+  - ref: refs/tags/perf-core-for-mingo-2
+    old: 127d2260a80340c3520a67cbbc788dd68c430e58
+    new: fd12c0dc9d01c5747743860c452dd4372e55db33
