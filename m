@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Wed, 17 Dec 2014 10:22:55 -0000
-Message-Id: <160432997909.22617.9427627273558340058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 17 Dec 2014 10:24:46 -0000
+Message-Id: <160432997918.22617.12211410121776247322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-linus
-    old: 6e44af897a4f79939b75eeb5b06abd735bf66620
-    new: 1c68271cf1bfe7f3664b6dbf4ffd5fe11130be5c
+  - ref: refs/heads/master
+    old: 25b987fed6bd5926a5c1d4027ec91a3c56d3aa85
+    new: bea41b898a93e4437640817964861bbb694b01e6
