@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 17 Dec 2014 02:39:44 -0000
-Message-Id: <160432997565.22617.11246585709541815614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Wed, 17 Dec 2014 02:47:22 -0000
+Message-Id: <160432997576.22617.18306439736905690035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/dm-for-3.20-blk-mq
-    old: fbd15af931d37b9bbde9dde8c5c843507b838e9e
-    new: c0f85058cd54524212a841e8f7654a513505f136
+  - ref: refs/heads/master
+    old: 1dd4ff56f62942243e0959c4f274bf0f1f601ae6
+    new: fd56638aed3fe147015bfa10ed4a5f7491303cb4
