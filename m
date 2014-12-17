@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 17 Dec 2014 13:11:08 -0000
-Message-Id: <160432998049.22617.2212217903005353152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 17 Dec 2014 13:21:11 -0000
+Message-Id: <160432998060.22617.13140183492785111057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 2dbfca5a181973558277b28b1f4c36362291f5e0
-    new: bcd9af733b7a90da31156751a835d9edadcac393
+    old: 348f12a2d3cdca7590a3ce26bc61032e86ee5d55
+    new: 297330b93e61c1263b087ad0f105a2cfae02ac61
