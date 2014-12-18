@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 18 Dec 2014 11:13:09 -0000
-Message-Id: <160432999088.22617.3907258569308344775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 18 Dec 2014 11:26:16 -0000
+Message-Id: <160432999095.22617.9251534707960830335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: a1ef2c8dc3e5199a9fe5bbecad0e85b41970300c
-    new: 4574f68d8389fb950f1bee9db0dbc78f498e7ba5
+  - ref: refs/tags/arc-3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 13256380c6476241c1e2f9306c164b9831c51931
