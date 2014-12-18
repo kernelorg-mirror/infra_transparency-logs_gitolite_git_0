@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/borntraeger/linux
-Date: Thu, 18 Dec 2014 11:06:49 -0000
-Message-Id: <160432999063.22617.17650450594770219537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 18 Dec 2014 11:13:03 -0000
+Message-Id: <160432999076.22617.862436770958563859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/borntraeger/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/for-linus
-    old: 0000000000000000000000000000000000000000
-    new: e76b1be4ae2873aa31a0bc1f652554f95d1b366c
+  - ref: refs/heads/x86/urgent
+    old: 0e58af4e1d2166e9e33375a0f121e4867010d4f8
+    new: 3fb2f4237bb452eb4e98f6a5dbd5a445b4fed9d0
