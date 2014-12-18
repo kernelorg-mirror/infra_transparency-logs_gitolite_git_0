@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 18 Dec 2014 16:11:45 -0000
-Message-Id: <160432999236.22617.9364751889066945310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 18 Dec 2014 16:57:21 -0000
+Message-Id: <160432999245.22617.2815489118290952007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/statistics
-    old: 7feeba7112d8f5f80c07538a6ac19b4d0cad4192
-    new: 1db3d80c0e84eff46e97e7c2af520f065c47fc31
+  - ref: refs/heads/for-linus
+    old: fd112f1cf6e10da96ccef9b22c1877114f4e4aad
+    new: d70a1b9893f820fdbcdffac408c909c50f2e6b43
+  - ref: refs/heads/for-next
+    old: fd112f1cf6e10da96ccef9b22c1877114f4e4aad
+    new: d70a1b9893f820fdbcdffac408c909c50f2e6b43
+  - ref: refs/heads/master
+    old: bbb02c176aa0f119637c6ff9728c92d762b1beaf
+    new: 38a528799b86f1a35ae8ef5ddecff1a4d30a0601
