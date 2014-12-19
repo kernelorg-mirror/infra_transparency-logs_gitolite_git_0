@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos-next
-Date: Fri, 19 Dec 2014 17:41:52 -0000
-Message-Id: <160433000373.22617.6844696199611256421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Fri, 19 Dec 2014 18:06:05 -0000
+Message-Id: <160433000383.22617.11165387678971540916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/drm-exynos-next
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: 31dd160f42138fff62a7c9ba71cd0f47b678fe4d
+  - ref: refs/tags/ecryptfs-3.18-rc1-fixes
+    old: b9d87b3e8c942139acc484b5f87240ad456f0ecd
+    new: 0000000000000000000000000000000000000000
