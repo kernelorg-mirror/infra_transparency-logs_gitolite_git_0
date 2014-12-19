@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 19 Dec 2014 20:56:58 -0000
-Message-Id: <160433000530.22617.2058565941111000172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
+Date: Fri, 19 Dec 2014 20:56:44 -0000
+Message-Id: <160433000537.22617.415073313024306027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux
 changes:
-  - ref: refs/heads/master
-    old: 17e96834fd35997ca7cdfbf15413bcd5a36ad448
-    new: 02d6a746c3f0cdd6f8aad0afd0b32d4646d6525e
+  - ref: refs/heads/liblockdep-fixes-3.19
+    old: 0000000000000000000000000000000000000000
+    new: 95bfdf23e4d59099340c01064f39e7f6875c02bc
