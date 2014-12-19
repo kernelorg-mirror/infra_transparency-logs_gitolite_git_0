@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Fri, 19 Dec 2014 01:14:45 -0000
-Message-Id: <160432999652.22617.18205076315928931679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 19 Dec 2014 01:24:23 -0000
+Message-Id: <160432999660.22617.14870774905555914061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: holtmann
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for-next
-    old: 6bf6ca7515c1df06f5c03737537f5e0eb191e29e
-    new: ae450e246e8540300699480a3780a420a028b73f
+  - ref: refs/heads/master
+    old: 9a63402b17006ebd8e91c42eda321998785e5c26
+    new: 503fb4c94120d4ba13ad5a1516bb9984c012a470
