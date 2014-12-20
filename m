@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sat, 20 Dec 2014 00:22:55 -0000
-Message-Id: <160433000667.22617.9334471385516440543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
+Date: Sat, 20 Dec 2014 01:18:07 -0000
+Message-Id: <160433000675.22617.16260843647151161751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/efitools
 changes:
-  - ref: refs/heads/x86/vdso
-    old: 6ce4436c9cbe903af935291aa219fd6f4c85722d
-    new: bc3b94c31d65e761ddfe150d02932c65971b74e2
+  - ref: refs/heads/master
+    old: 9f014f9c01b330bd1bb46aeac406530e2f94d5fb
+    new: a9faca77042f718c115b85dfecc7aa38ef01544f
