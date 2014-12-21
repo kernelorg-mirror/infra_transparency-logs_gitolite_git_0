@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Sun, 21 Dec 2014 21:49:04 -0000
-Message-Id: <160433001420.22617.248002139220486105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Sun, 21 Dec 2014 21:56:44 -0000
+Message-Id: <160433001431.22617.17855395865280607571@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/for_next
-    old: f54e18f1b831c92f6512d2eedb224cd63d607d3d
-    new: 3ee3039c5b4d121d56dc6b7deeeee3ba4150a260
+  - ref: refs/heads/orion5x-pci
+    old: 0000000000000000000000000000000000000000
+    new: 40523ea5d3722517285f1af0654ba0bea9793dcb
