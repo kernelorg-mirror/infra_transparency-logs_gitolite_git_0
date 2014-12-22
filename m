@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sun, 21 Dec 2014 23:54:02 -0000
-Message-Id: <160433001506.22617.9463574458980440985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Mon, 22 Dec 2014 00:48:06 -0000
+Message-Id: <160433001515.22617.12306062975625478527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/extcon-test
-    old: 33deaa8e0dd7af776f32b9c2d8036bc5bb91201f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 5f31a89ce3df787e1ca5be66a74c939167b69416
+    new: ba669f4548da0fc1f23380b5caa564ffccb035bd
