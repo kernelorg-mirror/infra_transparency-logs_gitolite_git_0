@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Mon, 22 Dec 2014 23:18:53 -0000
-Message-Id: <160433002657.22617.13220280820903852275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 22 Dec 2014 23:43:44 -0000
+Message-Id: <160433002664.22617.11719261233031615953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: f7ea7c6eeef9df2c3a961138ea926cf4303af349
-    new: f8953024cb3c684e3a0b65b4225f9942a0204cc3
+  - ref: refs/heads/x86/vdso_paranoia
+    old: 0000000000000000000000000000000000000000
+    new: 8e7d2d06317e6274db55e5f1ce836bcf590caa0a
