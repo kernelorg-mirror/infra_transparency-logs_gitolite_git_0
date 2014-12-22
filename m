@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 22 Dec 2014 20:17:45 -0000
-Message-Id: <160433002421.22617.8339776624374508071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 22 Dec 2014 20:17:53 -0000
+Message-Id: <160433002427.22617.13005088922427540073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,83 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/isl9305
+  - ref: refs/heads/fix/cadence
     old: 0000000000000000000000000000000000000000
-    new: 6fd753572c34a2469b41813aa6f376569cf2681f
-  - ref: refs/heads/topic/max14577
+    new: ee0ebe81004bd0bedf7abe8a2f3eb745da0264dc
+  - ref: refs/heads/fix/dma
     old: 0000000000000000000000000000000000000000
-    new: e951ceef65f76d6c611a4afa65dfc9420a3123f4
+    new: c1aefbdd050e1fb15e92bcaf34d95b17ea952097
+  - ref: refs/heads/fix/dw
+    old: 0000000000000000000000000000000000000000
+    new: 0a8727e69778683495058852f783eeda141a754e
+  - ref: refs/heads/fix/img-spfi
+    old: 0000000000000000000000000000000000000000
+    new: c0e7dc21d33caa31296d1e4af1e99008359f1b64
+  - ref: refs/heads/fix/sirf
+    old: 0000000000000000000000000000000000000000
+    new: 9c4b19a07dddda3ba35a2eb9b4134d485908e2f5
+  - ref: refs/heads/topic/atmel
+    old: 0000000000000000000000000000000000000000
+    new: 5e9af37e46bceea9f950d2f2ae769f1aa6b6d7a6
+  - ref: refs/heads/topic/cadence
+    old: 0000000000000000000000000000000000000000
+    new: 3cc291061ce542edff7a0f7127a654e9d05ee559
+  - ref: refs/heads/topic/core
+    old: 0000000000000000000000000000000000000000
+    new: 98a8f5a0538fe1a02a6a73a3451f1c093e30bdfc
+  - ref: refs/heads/topic/dln2
+    old: 0000000000000000000000000000000000000000
+    new: 3d8c0d749da326310a525d19e1a7aef83ae872b3
+  - ref: refs/heads/topic/dw
+    old: 0000000000000000000000000000000000000000
+    new: 30c8eb52cc4a7bed59d85243e769ce420f179140
+  - ref: refs/heads/topic/fsf
+    old: 0000000000000000000000000000000000000000
+    new: 2c658e212ce7e40ace56d9441c8c5634d4d420e3
+  - ref: refs/heads/topic/fsl-cpm
+    old: 0000000000000000000000000000000000000000
+    new: 194ed900cac2070175c6e6bf6d23e6bb7400a0f2
+  - ref: refs/heads/topic/fsl-dspi
+    old: 0000000000000000000000000000000000000000
+    new: 409851c38c742e56747b1911a5091e22b6c8514f
+  - ref: refs/heads/topic/fsl-espi
+    old: 0000000000000000000000000000000000000000
+    new: 1a7e06d2602f388485ba507bbee70766408db8ee
+  - ref: refs/heads/topic/gpio
+    old: 0000000000000000000000000000000000000000
+    new: cfb4bbd8fbed76a6b715916fabeca4597cb38721
+  - ref: refs/heads/topic/img-spfi
+    old: 0000000000000000000000000000000000000000
+    new: deba25800a12b99e1a68bc83d33709be4b9a40b7
+  - ref: refs/heads/topic/meson
+    old: 0000000000000000000000000000000000000000
+    new: 1327ecd47fe4e36bae6bcda55b3282c08193286a
+  - ref: refs/heads/topic/mxs
+    old: 0000000000000000000000000000000000000000
+    new: 9e8987acf051e48fc0e228b6f38c47a75352c58b
+  - ref: refs/heads/topic/pxa
+    old: 0000000000000000000000000000000000000000
+    new: e5262d0568dc9e10de79a726dfd7edb712a2c10b
+  - ref: refs/heads/topic/pxa2xx
+    old: 0000000000000000000000000000000000000000
+    new: c039dd275e88989478abe5f28e4e15648c28ce33
+  - ref: refs/heads/topic/rockchip
+    old: 0000000000000000000000000000000000000000
+    new: dfcc2e3549b5d57886d4ce6b4762bd4b64f6f945
+  - ref: refs/heads/topic/samsung
+    old: 0000000000000000000000000000000000000000
+    new: bc88f11baf5a7e6671eac6fe3131c087d71a646f
+  - ref: refs/heads/topic/sirf
+    old: 0000000000000000000000000000000000000000
+    new: 8509c55fcb5192b7f70ec596a8752c2ec39942e3
+  - ref: refs/heads/topic/spidev
+    old: 0000000000000000000000000000000000000000
+    new: 9169051617df7fca597274e9e43324332cb8f0ee
+  - ref: refs/heads/topic/st-ssc
+    old: 0000000000000000000000000000000000000000
+    new: f5bac70f4fec1fdc7798f025edd5666c17bcf51f
+  - ref: refs/heads/topic/txx9
+    old: 0000000000000000000000000000000000000000
+    new: 7d57cd8946f21db2194154af1b95238af8579f9e
