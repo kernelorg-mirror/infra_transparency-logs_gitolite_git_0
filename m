@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 22 Dec 2014 13:43:38 -0000
-Message-Id: <160433001954.22617.1613090308026048261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Mon, 22 Dec 2014 13:58:01 -0000
+Message-Id: <160433001961.22617.17692167982851251431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/for-next
-    old: f71afec8ec9515e30bc6d7bcd30d6b17c91c515a
-    new: 701a435c2ea20daf24ec3955c6e904f841834782
-  - ref: refs/heads/for-3.20/betop
+  - ref: refs/heads/cleanup-next
     old: 0000000000000000000000000000000000000000
-    new: fc38a8a66e1bda87da13e8eb549dd87ddd86f3b8
+    new: 6b577a3576dabe2c6fcbdd4a2f44b0d3c7d3f5a1
