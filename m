@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 22 Dec 2014 21:56:54 -0000
-Message-Id: <160433002558.22617.6591728212350836630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 22 Dec 2014 22:07:48 -0000
+Message-Id: <160433002565.22617.7754525169670988755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 890c15934a152dbf6bb145372e0eecbe08b1286f
-    new: 8502544af41ede2b85ba161befd3e3c081be2fae
-  - ref: refs/heads/linux-next
-    old: 890c15934a152dbf6bb145372e0eecbe08b1286f
-    new: 8502544af41ede2b85ba161befd3e3c081be2fae
+  - ref: refs/heads/master
+    old: 3079c652141f9d6377417a7e8fd650c9948df65e
+    new: 2dc49d1680b534877fd20cce52557ea542bb06b6
