@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 23 Dec 2014 10:14:43 -0000
-Message-Id: <160433002984.22617.9378579742608470718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Tue, 23 Dec 2014 10:33:14 -0000
+Message-Id: <160433002991.22617.15828210455853746379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: dvrabel
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/fixes
-    old: aa39477b5692611b91ac9455ae588738852b3f60
-    new: 0bc09f9cdc589e0b54724096138996a00b19babb
+  - ref: refs/heads/stable/for-linus-3.19
+    old: f1d04b23b2015b4c3c0a8419677179b133afea08
+    new: 8b8cd8a3673dd766428aee8222fa8fd3fdd26d58
