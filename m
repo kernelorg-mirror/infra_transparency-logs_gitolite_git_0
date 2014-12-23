@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Tue, 23 Dec 2014 23:10:09 -0000
-Message-Id: <160433003341.22617.5490678327833154116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Tue, 23 Dec 2014 23:10:27 -0000
+Message-Id: <160433003352.22617.2330262955156613911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 2a9a7687e3b307ecff153076b3dcdb0615c92fe5
-    new: 998d4b61f2f0203994b6e664efd1d7b6d6ff403b
+  - ref: refs/heads/for-3.20/livepatching-core
+    old: 74d50da3e47f9e0b9eba2be4372556aa82d0f05d
+    new: 700a3048aaa394b2a6d1468430f892151ce04a01
+  - ref: refs/heads/for-next
+    old: 74d50da3e47f9e0b9eba2be4372556aa82d0f05d
+    new: 700a3048aaa394b2a6d1468430f892151ce04a01
