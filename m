@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 23 Dec 2014 03:50:04 -0000
-Message-Id: <160433002877.22617.4730569178307890007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 23 Dec 2014 04:44:53 -0000
+Message-Id: <160433002884.22617.6903759595337435479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/tags/fio-2.2.3
-    old: 0000000000000000000000000000000000000000
-    new: c31ed908eee4fd4cc4e12258d606d5c1254f2b73
+  - ref: refs/heads/ftrace/core
+    old: 46697df97e0319b5c38ee39775b89b8087c2468c
+    new: d716ff71dd12bc6328f84a9ec1c3647daf01c827
