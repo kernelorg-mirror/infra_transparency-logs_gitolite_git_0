@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Tue, 23 Dec 2014 22:32:28 -0000
-Message-Id: <160433003298.22617.6041721686890536287@gitolite.kernel.org>
+Date: Tue, 23 Dec 2014 22:34:14 -0000
+Message-Id: <160433003308.22617.6470360826181914481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: geoff
 repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 6eb146875b37378d17b2118b7a43bf815ac67408
-    new: 2a9a7687e3b307ecff153076b3dcdb0615c92fe5
+  - ref: refs/heads/for-powerpc
+    old: 9889ae7f01342bbb0ac802fd057f1ccfdfe122b7
+    new: 3deced9919246f281e48f1258885937f11a4b4ee
