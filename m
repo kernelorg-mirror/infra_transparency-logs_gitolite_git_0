@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Wed, 24 Dec 2014 06:54:00 -0000
-Message-Id: <160433003535.22617.13335506679395805929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
+Date: Wed, 24 Dec 2014 07:16:48 -0000
+Message-Id: <160433003542.22617.10053682224705742545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
 changes:
   - ref: refs/heads/master
-    old: dd9ce1902bbb0b625314bab3d870eab4669fea9d
-    new: af6a5af8e8cc1566fc06636de02347825808650e
-  - ref: refs/heads/next
-    old: dd9ce1902bbb0b625314bab3d870eab4669fea9d
-    new: af6a5af8e8cc1566fc06636de02347825808650e
+    old: 71bb99a02b32b4cc4265118e85f6035ca72923f0
+    new: 5479729324cc3766ee5dbc67cd3ade79c4ff9642
