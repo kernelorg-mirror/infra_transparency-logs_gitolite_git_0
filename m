@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Wed, 24 Dec 2014 17:25:18 -0000
-Message-Id: <160433003810.22617.632342103162788655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 24 Dec 2014 17:56:05 -0000
+Message-Id: <160433003819.22617.16089503215460278386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: f39dc8d50f76218cfd2a63620dfd14831b9b144b
-    new: 8975842bed0840f314281c9fbf021a1d29537cf0
+  - ref: refs/heads/rcu/dev
+    old: dd299681d80cf4057939fbec01b75d6ea9e631bf
+    new: e9694e74a5bf896f3ce1829699365ef5691783e2
+  - ref: refs/heads/rcu/next
+    old: 3cd05fcfa269703a677b41dd2fc5f7b9c8bb1f22
+    new: e9694e74a5bf896f3ce1829699365ef5691783e2
+  - ref: refs/heads/dev.2014.12.24a
+    old: 0000000000000000000000000000000000000000
+    new: e9694e74a5bf896f3ce1829699365ef5691783e2
