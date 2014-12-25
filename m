@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kay/libabc
-Date: Thu, 25 Dec 2014 21:19:24 -0000
-Message-Id: <160433004068.22617.15420446329204995655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 25 Dec 2014 21:45:49 -0000
+Message-Id: <160433004075.22617.6712115095403869564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kay
-repo: pub/scm/linux/kernel/git/kay/libabc
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 657a1225a9627334f201dbe5f5b3a16ea8ccf6e9
-    new: e40a709de92ab17abed6697ebce7d6e5d19226b3
+    old: 67e2c3883828b39548cee2091b36656787775d95
+    new: 53262d12d1658669029ab39a63e3d314108abe66
