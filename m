@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 25 Dec 2014 21:51:38 -0000
-Message-Id: <160433004099.22617.9462918074279368467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 25 Dec 2014 22:42:32 -0000
+Message-Id: <160433004108.22617.14909982943158862806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: c792ede38c0eb52e72a020d959fab797fccb3df8
+  - ref: refs/heads/master
+    old: d69e75deff2377b46b2b357ac3781cc93cd7ffd6
+    new: ad202c8c1563da4dda9416ca0ea1e0b94430f759
