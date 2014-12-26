@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dash/dash
-Date: Thu, 25 Dec 2014 22:51:34 -0000
-Message-Id: <160433004115.22617.5783282150824128613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 26 Dec 2014 00:15:07 -0000
+Message-Id: <160433004123.22617.12823251301057219342@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/utils/dash/dash
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: f6d4def4e27b13fab174e948b94cd10550d3e10e
-    new: 35ff4d5b5a44aaf6fd98edef221dcc3ddcb8dda4
+    old: 98485ad79457dd988df7db83cd28cca94087e1cb
+    new: 88f2a2dec51b823e34fba32937a0b2c9e7cafe28
