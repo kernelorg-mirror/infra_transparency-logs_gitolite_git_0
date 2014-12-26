@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 26 Dec 2014 08:28:10 -0000
-Message-Id: <160433004189.22617.16306654216768417331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 26 Dec 2014 08:28:55 -0000
+Message-Id: <160433004197.22617.2300806491268947110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/master
-    old: f9f7b9d7aeedb0f6150bc9df08542c3a0b67a4ef
-    new: 2fb8bdb2ca2808ce901fdfc1eda31bcb488156d0
-  - ref: refs/tags/next-20141226
+  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot-merge
+    old: 6ba91d0275245c1e8a2227a0c664f2e75c10e696
+    new: 653816e20da5ebd3107e60b00e7f0fc806248817
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot20-merge
     old: 0000000000000000000000000000000000000000
-    new: 8df2b1cc8e856abd050eb462ff89f76a15bf5ff1
+    new: 4d73382284d5a1f6e7fff28911483b5b93909d4a
