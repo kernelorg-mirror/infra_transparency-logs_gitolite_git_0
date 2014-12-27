@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sat, 27 Dec 2014 22:48:29 -0000
-Message-Id: <160433004825.22617.9100160633272079743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Sat, 27 Dec 2014 23:04:14 -0000
+Message-Id: <160433004836.22617.1278811243953130508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/master
-    old: 2185cef4913a5a1ccbe5b7ba9c2f63016f3baf01
-    new: 130456ce3b00e5b77071ddcb0f54061378736259
+  - ref: refs/tags/linux-3.10.63
+    old: 0000000000000000000000000000000000000000
+    new: 0cdb83f77cfabf81f7c218bbfe735b13b0f37142
+  - ref: refs/tags/linux-3.14.27
+    old: 0000000000000000000000000000000000000000
+    new: 9f3ab8071d904893a6c45bd166748dc4ff92175a
+  - ref: refs/tags/linux-3.17.7
+    old: 0000000000000000000000000000000000000000
+    new: b3d9ec2d8f1e978756a556f9bebac4c697197449
+  - ref: refs/tags/linux-3.18.1
+    old: 0000000000000000000000000000000000000000
+    new: c49b98de96d687a96ca540ad1d4533bd49bb09a5
