@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Sun, 28 Dec 2014 12:45:48 -0000
-Message-Id: <160433004952.22617.9941649531018997304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Sun, 28 Dec 2014 17:14:53 -0000
+Message-Id: <160433004962.22617.12959320670868494072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/queue
-    old: 12f4b97eb0c6a1a7dfc32955e4a34ccfb162423f
-    new: 7f0d290ffd5610a0c57b0026d95f2e181d8ac77a
+  - ref: refs/heads/master
+    old: 886f64f0bf9f2302d77e7f56cd6218d0961c5adb
+    new: c1c8cd7042e8e115c7b9c3032345f4c802ec19ea
