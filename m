@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 29 Dec 2014 17:10:25 -0000
-Message-Id: <160433005533.22617.807178393799752090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Mon, 29 Dec 2014 17:18:02 -0000
+Message-Id: <160433005541.22617.5058666576829701858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/topic/core
-    old: 72dca06f62c50415de3202f204200f58769d0b8b
-    new: 39138818a4f5c62d70f35504477c2509f982f211
+  - ref: refs/tags/v3.18-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1bad43fbe002cd3c00dd82948f19cf73c74e2b75
