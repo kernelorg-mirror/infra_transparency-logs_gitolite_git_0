@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 29 Dec 2014 02:50:27 -0000
-Message-Id: <160433005257.22617.13303114737384812421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Mon, 29 Dec 2014 03:10:30 -0000
+Message-Id: <160433005268.22617.12163646784769509885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/devel
-    old: b85311046cea066db05212342ee343dd51b3137b
-    new: a4bd86f77f8fd83e95440780baa914ebc3b197bf
-  - ref: refs/tags/renesas-devel-20141229-v3.19-rc2
+  - ref: refs/heads/backport/v3.14.24-ltsi-rc1+v3.14.27/snapshot-merge.wip
+    old: d0b232e2d131ac901ecb06178dc5514a16a754d2
+    new: ba67b23a357a8304cf92c02ef720233bb0289ac8
+  - ref: refs/tags/backport/v3.14.24-ltsi-rc1+v3.14.27/snapshot4.wip1
     old: 0000000000000000000000000000000000000000
-    new: 46d211d34ab7a8f3240bb7ee43c782d8c282dbac
-  - ref: refs/tags/v3.19-rc2
+    new: daed38940bb0f3585aca31bd9e702cf20b3440cb
+  - ref: refs/tags/backport/v3.14.24-ltsi-rc1/rcar-dmac-20141229
     old: 0000000000000000000000000000000000000000
-    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
+    new: 869ce5923fb95ae36d3acf2d5cbeb2bf53f7dda8
+  - ref: refs/heads/backport/v3.14.24-ltsi-rc1/rcar-dmac
+    old: 0000000000000000000000000000000000000000
+    new: 869ce5923fb95ae36d3acf2d5cbeb2bf53f7dda8
