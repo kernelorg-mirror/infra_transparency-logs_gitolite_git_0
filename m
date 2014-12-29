@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 29 Dec 2014 10:13:32 -0000
-Message-Id: <160433005381.22617.3383097810844569449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Mon, 29 Dec 2014 14:25:43 -0000
+Message-Id: <160433005389.22617.8920221459888375837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/for-3.19/upstream-fixes
-    old: a0e625f8b7fd3fbffcb3af36fb1f88ea059ee6a6
-    new: 2bacedada682d5485424f5227f27a3d5d6eb551c
+  - ref: refs/heads/remap_file_pages
+    old: b8d5e2262989d5f3ee84d0cc26e18ca8492c7eb7
+    new: 0bb79cfd1d6ca906f15dcf2e649e8b0b691e1711
