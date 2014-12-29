@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Mon, 29 Dec 2014 14:25:43 -0000
-Message-Id: <160433005389.22617.8920221459888375837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 29 Dec 2014 14:28:19 -0000
+Message-Id: <160433005396.22617.2168212812651451061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/remap_file_pages
-    old: b8d5e2262989d5f3ee84d0cc26e18ca8492c7eb7
-    new: 0bb79cfd1d6ca906f15dcf2e649e8b0b691e1711
+  - ref: refs/heads/master
+    old: ab1dbca212d64943dfca2af7ad543ea116d30e4c
+    new: 0ea75ab4bb3ff96a50785cf2b9860011c49fd7b7
