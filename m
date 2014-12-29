@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 29 Dec 2014 19:29:21 -0000
-Message-Id: <160433005602.22617.8804598054402550527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Mon, 29 Dec 2014 19:34:02 -0000
+Message-Id: <160433005609.22617.8817771756320962739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for_linus
-    old: f54e18f1b831c92f6512d2eedb224cd63d607d3d
-    new: 3ee3039c5b4d121d56dc6b7deeeee3ba4150a260
+  - ref: refs/heads/master
+    old: 97bf6af1f928216fd6c5a66e8a57bfa95a659672
+    new: b7392d2247cfe6771f95d256374f1a8e6a6f48d6
