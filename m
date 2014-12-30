@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 30 Dec 2014 11:38:30 -0000
-Message-Id: <160433005890.22617.1279049048271595507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 30 Dec 2014 11:57:59 -0000
+Message-Id: <160433005898.22617.14941628803782347143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/fbdev-fixes-3.19
-    old: 0000000000000000000000000000000000000000
-    new: 336ed1039b21c48514470133029e76ef068057a2
+  - ref: refs/heads/draft_seccomp
+    old: f36e090d8c3fd69f32e9460ab1c530ba8ac69e6b
+    new: eaeb9a0d027a8486e3fdd87722ca3e31fcb8bd8e
