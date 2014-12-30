@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 30 Dec 2014 17:04:39 -0000
-Message-Id: <160433006283.22617.17660519726455689870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Tue, 30 Dec 2014 17:11:13 -0000
+Message-Id: <160433006292.22617.9322745737697314560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/tags/v3.19-rockchip-dtsfixes1
-    old: 0000000000000000000000000000000000000000
-    new: 83fde8d61ef700e84daa58b46a126cd75416d2c2
+  - ref: refs/heads/fixes
+    old: efc7a288382cffc76d6cdb9678f643db37991906
+    new: 511833acfc06c013d453e288f483c682c60ffbff
