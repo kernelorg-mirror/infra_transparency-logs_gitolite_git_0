@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 30 Dec 2014 16:43:53 -0000
-Message-Id: <160433006232.22617.4527349922448948715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 30 Dec 2014 16:54:37 -0000
+Message-Id: <160433006240.22617.10381217015762996380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 872feab512a09e7e7e2d10b6abb4848495e225a1
-    new: 86e1503ee958588ca80ce55f9f16c8b95ccb4e5f
+  - ref: refs/heads/topic/dwc
+    old: afa8603c6253204bf96c88739f711e89c2b00cd5
+    new: 0d274544bfee721b22b484a10b1480e237c0e258
+  - ref: refs/heads/topic/davinci
+    old: 0000000000000000000000000000000000000000
+    new: 5a1b8a80daa15e5b1920735133b80dd46975765f
+  - ref: refs/heads/topic/mxs-saif
+    old: 0000000000000000000000000000000000000000
+    new: 5396ecf7b1920595deec83b902502bd3d2da184e
