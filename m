@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Tue, 30 Dec 2014 16:41:08 -0000
-Message-Id: <160433006209.22617.11416290741092321831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 30 Dec 2014 16:42:09 -0000
+Message-Id: <160433006216.22617.106253823657181796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/vhost-next
-    old: 32dde4159aa710338ae54384d5b930810d8cd2b8
-    new: f4bffbbbd25f20b36f03b76c47c324beb94f8f6b
+  - ref: refs/heads/virtio-1.0
+    old: 0000000000000000000000000000000000000000
+    new: 24dc77b43fcbac8de7820440921b8cc5fdc8041c
