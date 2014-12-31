@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 31 Dec 2014 02:44:09 -0000
-Message-Id: <160433006622.22617.8500638510736206409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 31 Dec 2014 06:27:48 -0000
+Message-Id: <160433006633.22617.13917410727958368796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/cpsw-fix-eoi
-    old: 0000000000000000000000000000000000000000
-    new: d7b221c78e63a7ea6abf0717b8fb7e26fc0443ac
+  - ref: refs/tags/renesas-dt-pm-for-v3.20
+    old: b08abe9a5d92907a519419b18e1ec98eb2cc035b
+    new: 0000000000000000000000000000000000000000
