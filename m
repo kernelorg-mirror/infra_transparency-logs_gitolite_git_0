@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Fri, 02 Jan 2015 11:40:31 -0000
-Message-Id: <160433007529.22617.5964827520650533052@gitolite.kernel.org>
+Date: Fri, 02 Jan 2015 11:40:47 -0000
+Message-Id: <160433007539.22617.1917551333123383946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,6 @@ service: git-receive-pack
 user: andrea
 repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/tags/v3.18
-    old: 0000000000000000000000000000000000000000
-    new: 5a4a5d52f29d08d923ce8d232b0b497da674dd2c
-  - ref: refs/tags/v3.18-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 5fe21907a952c3fa0afca6cd8237dd3386cff37f
-  - ref: refs/tags/v3.18-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d9d0c8bfbf103d15a640cf04349bf762644614f2
-  - ref: refs/tags/v3.18-rc6
-    old: 0000000000000000000000000000000000000000
-    new: d1bc5bd19d31306a08b3f29e20caba92feae30f1
-  - ref: refs/tags/v3.18-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 35e8bc566ae51bfdeafbb9328377cb20b0afd2a7
-  - ref: refs/tags/v3.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 30c0735c980547061c94ed4ff4e3e6a0b9611ac4
-  - ref: refs/tags/v3.19-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
+  - ref: refs/heads/userfault
+    old: 53cf75908347e9999108e318f437449873f2e86f
+    new: 32c8326ac9fb2324fae0d0eae6d0eeff7826ef63
