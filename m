@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 02 Jan 2015 21:35:46 -0000
-Message-Id: <160433008006.22617.5218556607214934012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 02 Jan 2015 21:39:40 -0000
+Message-Id: <160433008017.22617.964097915719640082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-testing
-    old: db86da7cb76f797a1a8b445166a15cb922c6ff85
-    new: 199adb2c41f7bcd5f71a260f4db7ba214a9c4d57
+  - ref: refs/heads/master
+    old: e8768f971558019ed83eee8210375cd2143deef2
+    new: 3adc0becfec27cd582506b778df65d7c237e3215
