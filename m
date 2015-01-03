@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Sat, 03 Jan 2015 02:36:18 -0000
-Message-Id: <160433008154.22617.10625746439233724687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sat, 03 Jan 2015 02:39:23 -0000
+Message-Id: <160433008161.22617.10051944598114726054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo
-    old: 2edd7bf2684b99a23c1f3ff7f5a051e82ed74f73
-    new: 2be5bfb7ea581f1e9bca102c1d35a528beafba0f
+  - ref: refs/heads/master
+    old: f7e1d838cfef88721506faf721b2361a8e2865d0
+    new: 4cde54a1b6617443cfe769b20da98e7e9e5a6608
