@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sun, 04 Jan 2015 07:21:21 -0000
-Message-Id: <160433008513.22617.10423356017620268488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dash/dash
+Date: Sun, 04 Jan 2015 07:23:22 -0000
+Message-Id: <160433008520.22617.9889428754615495738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: herbert
+repo: pub/scm/utils/dash/dash
 changes:
   - ref: refs/heads/master
-    old: 0be0f1e77a0268458d9305786026bea412cd78aa
-    new: 299ead70f4fb0f278611e3975f5e480395ee48b1
+    old: 35ff4d5b5a44aaf6fd98edef221dcc3ddcb8dda4
+    new: 22240750e8b66c61e72453b22ec359430cbc0a3f
