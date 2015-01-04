@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sun, 04 Jan 2015 20:42:00 -0000
-Message-Id: <160433008637.22617.8469497002610991841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Sun, 04 Jan 2015 20:50:03 -0000
+Message-Id: <160433008644.22617.14826201930090251233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
   - ref: refs/heads/master
-    old: f04c508848879c264178304db025b2a059c57990
-    new: 3122cd6f4de065e06e7a455a096cfced0c171eb5
+    old: fde90aadbbf223d4d9b553c8cda3b65b0b1140e2
+    new: 17a2be5945b12959ad3066b7d75432577d29ae82
