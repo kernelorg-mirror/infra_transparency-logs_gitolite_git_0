@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Mon, 05 Jan 2015 07:43:57 -0000
-Message-Id: <160433008968.22617.4790703283502947386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Mon, 05 Jan 2015 07:53:49 -0000
+Message-Id: <160433008976.22617.12778767337068997130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
   - ref: refs/heads/master
-    old: ea6ea907a3f91157ad5789d40f413087626a745d
-    new: 432aea27d9c3e95663fd23743c02902f13a05651
+    old: 354f473ee2c5d01c1cf90f747f95218ee3e73e95
+    new: dd9553988879a3ff71a86323b88409e7631c4e5d
