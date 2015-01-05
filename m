@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Mon, 05 Jan 2015 16:14:51 -0000
-Message-Id: <160433009424.22617.18142429859028723081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 05 Jan 2015 16:24:04 -0000
+Message-Id: <160433009434.22617.572758071095698321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/wip/exynos/v3.19-integ
-    old: e0b34061f9afdbb7cd2d027df2d57922b57be768
-    new: 6081059f5b571b996574e8be43712fbc67121b55
+  - ref: refs/heads/for-3.19-fixes
+    old: 1102407bb714dcebb43f385335bcb72f6b8843bc
+    new: 36aae28e3df4127e296f2680d65cb6310ce61021
+  - ref: refs/heads/for-next
+    old: 890737e673391335e9677fdacdac74c7a121d965
+    new: 340e94c06f59146ac99ac95cef42da4973d0857f
