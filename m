@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dash/dash
-Date: Mon, 05 Jan 2015 12:02:59 -0000
-Message-Id: <160433009194.22617.6253908955813096900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
+Date: Mon, 05 Jan 2015 12:31:09 -0000
+Message-Id: <160433009201.22617.16565046907150411064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/utils/dash/dash
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/kgraft
 changes:
-  - ref: refs/heads/master
-    old: 22240750e8b66c61e72453b22ec359430cbc0a3f
-    new: bc4d989af4a4069f70f19fbe41a7d7ad61965ff8
+  - ref: refs/heads/kgraft
+    old: 44d516ff0014c251563277e9cf66735d22cca614
+    new: 4de2c925c84f2e62c3f380fd0dc5af30d660747a
