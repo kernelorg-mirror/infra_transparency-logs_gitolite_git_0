@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 05 Jan 2015 11:54:00 -0000
-Message-Id: <160433009188.22617.13442808934913710338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dash/dash
+Date: Mon, 05 Jan 2015 12:02:59 -0000
+Message-Id: <160433009194.22617.6253908955813096900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: herbert
+repo: pub/scm/utils/dash/dash
 changes:
   - ref: refs/heads/master
-    old: 7509020126b751fb54e1c212b71b2b3027179a25
-    new: 8c9615a99b730e49c5576dc23a1f5c0e7c0ef725
+    old: 22240750e8b66c61e72453b22ec359430cbc0a3f
+    new: bc4d989af4a4069f70f19fbe41a7d7ad61965ff8
