@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Mon, 05 Jan 2015 08:34:39 -0000
-Message-Id: <160433008990.22617.8451424048104100798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/virtio-rng
+Date: Mon, 05 Jan 2015 08:34:34 -0000
+Message-Id: <160433008997.22617.9639211311964815018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: amit
+repo: pub/scm/virt/qemu/amit/virtio-rng
 changes:
-  - ref: refs/heads/master
-    old: eb46e2215fc6bdaaf8eda3a6c7c0dd033d171cad
-    new: e9538cf4f90713eca71b1d6a74b4eae1d445c664
+  - ref: refs/tags/rng-for-2.3
+    old: 0000000000000000000000000000000000000000
+    new: 07241898ef8e1089ae48de51743858db7768c069
