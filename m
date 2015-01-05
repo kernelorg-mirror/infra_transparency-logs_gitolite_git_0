@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Mon, 05 Jan 2015 14:56:45 -0000
-Message-Id: <160433009392.22617.3257277257008182985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 05 Jan 2015 15:50:03 -0000
+Message-Id: <160433009402.22617.14085199725159665946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-linus
-    old: e30895d14c4a3b700864cda2d6e62ffc0ac9ca18
-    new: 974c0311100bf862f1f05e8fc234eab635d57305
+  - ref: refs/heads/master
+    old: d753856c9f9ae33a980192aa7b81d8b97d79dec2
+    new: 693a30b8f19a964087a3762d09fb2e1cbad6b0d4
