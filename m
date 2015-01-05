@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Mon, 05 Jan 2015 20:46:52 -0000
-Message-Id: <160433009737.22617.10896733382978898388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Mon, 05 Jan 2015 21:20:50 -0000
+Message-Id: <160433009748.22617.6596679705270413234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 45d5415f3b180fb9e5e3eaa6cc312054b0207f4d
-    new: 25417114d3fabfba7b4812758c3c73c5f1a1b570
-  - ref: refs/heads/kbuild
-    old: 34948e0bbf98640fc1821751b01d2f0cd17d84d5
-    new: 343d3e6cc861297fc837e5b5274084751307f790
+  - ref: refs/tags/please-pull-syscall
+    old: 0000000000000000000000000000000000000000
+    new: 8ebb6ed5536b2bcf30476282b184c3c87d767600
