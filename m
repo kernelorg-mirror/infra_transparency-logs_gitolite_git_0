@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Mon, 05 Jan 2015 10:18:35 -0000
-Message-Id: <160433009088.22617.14926257579324434980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Mon, 05 Jan 2015 10:35:38 -0000
+Message-Id: <160433009096.22617.1913140918905161694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
   - ref: refs/heads/master
-    old: e9538cf4f90713eca71b1d6a74b4eae1d445c664
-    new: c702674f99e612a22cf6e8f9b4bec341257970c0
+    old: 7e77bdebff5cb1e9876c561f69710b9ab8fa1f7e
+    new: 0b8c960cf6defc56b3aa1a71b5af95872b6dff2b
