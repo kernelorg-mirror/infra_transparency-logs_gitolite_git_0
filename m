@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 05 Jan 2015 13:58:18 -0000
-Message-Id: <160433009299.22617.1051828781174350100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 05 Jan 2015 14:02:12 -0000
+Message-Id: <160433009306.22617.3319056950343678577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d325a876e2b357c67f1d0bf7a47fccf382db9c8b
-    new: 34a9e44623a7ca86ccb4419fa4c5c8e43f2382a1
-  - ref: refs/heads/master
-    old: 86c6a2fddf0b89b494c7616f2c06cf915c4bff01
-    new: 693a30b8f19a964087a3762d09fb2e1cbad6b0d4
-  - ref: refs/heads/for-3.19-fixes
+  - ref: refs/heads/imx/dt
+    old: efc91d22fedeecbb6e6b3f964ed2e810e60dc141
+    new: 99fc5ba0bfb6df59ac22faa48406108e7203ceae
+  - ref: refs/heads/imx/fixes
+    old: cc6726be3c057ec9f6648d70f23b09e25edd6f6b
+    new: 7c168ed898931f6c3314d696e63cf993378ca192
+  - ref: refs/heads/imx/soc
+    old: e32f7be420ec8fca3153f363f2d83413175acec4
+    new: 05136f0897b526b9cd090c93b95bbd1b67c18cc5
+  - ref: refs/heads/imx/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 6377d93e89274ab9f107c8b8f11604e3f9637cd2
-  - ref: refs/heads/for-3.20
-    old: 0000000000000000000000000000000000000000
-    new: 0628ee7c81a8ced9b10f9ee300707f7f79fdecf1
+    new: 8decfb05400d937265e1632d22967bbabc73feeb
