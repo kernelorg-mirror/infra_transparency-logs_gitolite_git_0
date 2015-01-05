@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/virtio-serial
-Date: Mon, 05 Jan 2015 07:26:32 -0000
-Message-Id: <160433008961.22617.11683676428705151616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Mon, 05 Jan 2015 07:43:57 -0000
+Message-Id: <160433008968.22617.4790703283502947386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/virtio-serial
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/tags/for-2.3
-    old: 0000000000000000000000000000000000000000
-    new: 8969d610208db6c8802ea7f40d0f199ad79cb3ae
+  - ref: refs/heads/master
+    old: ea6ea907a3f91157ad5789d40f413087626a745d
+    new: 432aea27d9c3e95663fd23743c02902f13a05651
