@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 06 Jan 2015 19:11:58 -0000
-Message-Id: <160433011148.22617.3327031570436924875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 06 Jan 2015 19:17:20 -0000
+Message-Id: <160433011155.22617.5629460234779336793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/review-cgroup-writeback-prep-20150106
-    old: 0000000000000000000000000000000000000000
-    new: 9cfe8754c3688367fc2af8d7350ef2cf01f5f8a5
+  - ref: refs/heads/master
+    old: 7c8f1e78612f3155bfd10c020b38bcb4ca175223
+    new: 53831aa12538f8753fb77b7ab6408cce54973b30
