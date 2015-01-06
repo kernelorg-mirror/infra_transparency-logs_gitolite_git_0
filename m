@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 06 Jan 2015 01:48:08 -0000
-Message-Id: <160433009978.22617.1366508919070202171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
+Date: Tue, 06 Jan 2015 01:48:55 -0000
+Message-Id: <160433009984.22617.9105273302076076954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/tegra-pending
 changes:
-  - ref: refs/heads/master
-    old: 55e1678bd839b623996be4dfc2957f3b49244464
-    new: 9087baccab9fd25de7f383fb4a385fee95c6c3f1
+  - ref: refs/tags/arm64-header-fixes-20150105
+    old: 0000000000000000000000000000000000000000
+    new: abadb54d09d35da4c24f77190bbbd2ee2bf4e6dc
