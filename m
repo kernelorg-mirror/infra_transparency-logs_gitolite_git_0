@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 06 Jan 2015 18:27:03 -0000
-Message-Id: <160433011089.22617.9830041525063977661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Tue, 06 Jan 2015 18:34:45 -0000
+Message-Id: <160433011100.22617.4078485164838075184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: a918eb9fac6431901fe8ec8a2cb31dfe6fdd1af7
-    new: 7c8f1e78612f3155bfd10c020b38bcb4ca175223
+  - ref: refs/heads/for-next
+    old: ae450e246e8540300699480a3780a420a028b73f
+    new: 97bf6af1f928216fd6c5a66e8a57bfa95a659672
