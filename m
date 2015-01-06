@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 06 Jan 2015 00:34:43 -0000
-Message-Id: <160433009937.22617.547913918639585241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
+Date: Tue, 06 Jan 2015 00:35:12 -0000
+Message-Id: <160433009944.22617.3260057593605119706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/tegra-pending
 changes:
-  - ref: refs/heads/master
-    old: 1f366a6cf3ba29f454a2697daa37fc0c1699a6cd
-    new: 92629a97c52b412470107aba908f235fce5d2676
+  - ref: refs/tags/arm64-header-fixes-20150105
+    old: 0000000000000000000000000000000000000000
+    new: e6e51fd3bb950904605443f8f0df2c2564a09aba
