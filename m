@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/sbsigntools
-Date: Tue, 06 Jan 2015 16:04:13 -0000
-Message-Id: <160433011010.22617.4057562689340736228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Tue, 06 Jan 2015 16:35:54 -0000
+Message-Id: <160433011020.22617.16497896228738258642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/sbsigntools
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: ed53774c2f6b39ab63b312891ba7e98492f4d7e3
+  - ref: refs/heads/stable-3.12-queue
+    old: 1261daa35db8e3ee3ca96c55573d5d0e417e68eb
+    new: ff5b2725e1e10268c9fae13b5a2bedd5ed03c351
