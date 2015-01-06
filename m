@@ -1,34 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Tue, 06 Jan 2015 08:56:18 -0000
-Message-Id: <160433010268.22617.13430791868967950061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 06 Jan 2015 09:10:59 -0000
+Message-Id: <160433010284.22617.10126045822991265691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/backport/v3.14.24-ltsi-rc1+v3.14.27/snapshot-merge.wip
-    old: ba67b23a357a8304cf92c02ef720233bb0289ac8
-    new: 9903640a2114fab63052522a1907cc821110ff09
-  - ref: refs/heads/backport/v3.14.24-ltsi-rc1/rcar-dmac
-    old: 869ce5923fb95ae36d3acf2d5cbeb2bf53f7dda8
-    new: 42116bf02da6bc203203aaab4838fd2549bdffba
-  - ref: refs/tags/backport/v3.14.24-ltsi-rc1/rcar-dmac-20150106
+  - ref: refs/heads/for-next
+    old: 3bc80f8b09bd453f81f4305a0bd8aaa291fedc29
+    new: c281410cb8d1fa2bfed4425a2395697bb9d7dd92
+  - ref: refs/heads/for-3.20/wacom
     old: 0000000000000000000000000000000000000000
-    new: 42116bf02da6bc203203aaab4838fd2549bdffba
-  - ref: refs/heads/backport/v3.14.24-ltsi-rc1/shdma
-    old: 0000000000000000000000000000000000000000
-    new: 7214f70e8530f39412336c8929313540b4a79381
-  - ref: refs/tags/backport/v3.14.24-ltsi-rc1/shdma-20150106
-    old: 0000000000000000000000000000000000000000
-    new: 7214f70e8530f39412336c8929313540b4a79381
-  - ref: refs/tags/backport/v3.14.24-ltsi-rc1/dmaengine-20150106
-    old: 0000000000000000000000000000000000000000
-    new: 5b8d1d0cfc2bf871e23a4ca1cdd0ffe3d796156b
-  - ref: refs/heads/backport/v3.14.24-ltsi-rc1/dmaengine
-    old: 0000000000000000000000000000000000000000
-    new: 5b8d1d0cfc2bf871e23a4ca1cdd0ffe3d796156b
+    new: 61e9e7e40a93cfb4a70180beefbbb5bd0c860aeb
