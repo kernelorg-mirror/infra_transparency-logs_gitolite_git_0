@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 07 Jan 2015 15:48:11 -0000
-Message-Id: <160433012724.22617.5229665028515788163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Wed, 07 Jan 2015 15:52:17 -0000
+Message-Id: <160433012735.22617.76235352224967344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/x86/paranoid
-    old: bced35b65aefe53a6f77a9ed0ce1aea86e9d65a2
-    new: d4812e169de44f4ab53ff671c6193c67de24da62
+  - ref: refs/tags/iommu-fixes-v3.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 04dc4570182edd7499f7632a7714b3b437174c58
+  - ref: refs/tags/v3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 30c0735c980547061c94ed4ff4e3e6a0b9611ac4
+  - ref: refs/tags/v3.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
+  - ref: refs/tags/v3.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
