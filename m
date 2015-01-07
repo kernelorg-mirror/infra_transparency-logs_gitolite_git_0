@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 07 Jan 2015 04:12:05 -0000
-Message-Id: <160433012076.22617.775153007194492503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 07 Jan 2015 06:57:19 -0000
+Message-Id: <160433012087.22617.10889988082939411348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: c507de88f6a336bd7296c9ec0073b2d4af8b4f5e
+    new: 60834b73a9c2bbc2f514122ddc626f3350fb40cd
+  - ref: refs/heads/for-next
+    old: ff6defa6a8fae12205d64f55db395b1fcf35af8e
+    new: b2d8957f288e2e51085e7c468a05d5d98f0a785f
   - ref: refs/heads/master
-    old: dc0bee272d5803ff1a0f7cf71748cec66fd9cf58
-    new: 7e3619a6de57f0257a2f6480182d2287ee05e314
-  - ref: refs/tags/next-20150107
-    old: 0000000000000000000000000000000000000000
-    new: 45be605914ec295d3478165d2442df2a7ec88f7d
-  - ref: refs/tags/v3.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
+    old: 58111342f7b58451ed9909b64a0f0bc6faf2050e
+    new: 752c33557b86b3673ea35d6b8c40d81e72aa4cfa
