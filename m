@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 07 Jan 2015 17:40:48 -0000
-Message-Id: <160433012868.22617.7828161586190590201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 07 Jan 2015 17:44:48 -0000
+Message-Id: <160433012879.22617.4180063442903111941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/topic/sh-msiof
-    old: 6b038c8d2b99b552f0b025c8a134f8a3c417a3e7
-    new: c8935ef0f2a8e8c5c440c62fb194d40c4415f456
+  - ref: refs/heads/irq/die-gic-arch-extn-die-die-die
+    old: c0024cb4a9fb3fd3aa1fcd247936c75a45b43b7c
+    new: ebe90fba4c9ffbea6717a5f8a78eb93450171294
