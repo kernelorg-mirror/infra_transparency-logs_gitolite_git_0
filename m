@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Wed, 07 Jan 2015 15:36:35 -0000
-Message-Id: <160433012692.22617.15677767650899909937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 07 Jan 2015 15:40:14 -0000
+Message-Id: <160433012702.22617.4027099470673575289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-3.19-fixes
-    old: c7fa056c820fef26de34d346b148943e717958a0
-    new: c5d2237a6d77f9bb6864ab81b3d0c89305816131
-  - ref: refs/heads/for-3.20
-    old: a3a84bc7c885eee954f1971c43e36a3587fbf565
-    new: 9d9acda9ba956a5d37e61e0ce6c579a67610bd05
-  - ref: refs/heads/for-next
-    old: 2fae3c754c183358500ac6fc3e39bd00c8b689fc
-    new: 6ef91919910e17da64558020b70685b007da6927
+  - ref: refs/heads/for-linus
+    old: 60834b73a9c2bbc2f514122ddc626f3350fb40cd
+    new: 92cb46584e104e2f4b14a44959109ffe13524a26
+  - ref: refs/heads/master
+    old: 93021da521e5603fb65e03200d2106624b42e6cb
+    new: 02b1fec0e49e77a557856e86d7dec4baccc1ae6e
