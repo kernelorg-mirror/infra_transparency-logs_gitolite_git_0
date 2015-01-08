@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/rfkill
-Date: Thu, 08 Jan 2015 08:03:23 -0000
-Message-Id: <160433013385.22617.13919284402538799277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 08 Jan 2015 08:03:36 -0000
+Message-Id: <160433013395.22617.3258857635224217479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/rfkill
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 203718ec7b2b6c5d43701dd3ea4f9ea357f38f0d
-    new: fd06998396d631f028fd8f8d7bcb2b442c578292
+  - ref: refs/heads/pu
+    old: 4756c5b9ffa5f3238812146e608e96d2341703c5
+    new: d8c46374bad44a27acc7703de1a914092189bc3c
