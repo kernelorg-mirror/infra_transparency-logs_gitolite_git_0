@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 08 Jan 2015 14:10:22 -0000
-Message-Id: <160433013799.22617.6080112086781277988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 08 Jan 2015 14:15:33 -0000
+Message-Id: <160433013810.22617.16811034135140102111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 3cdf6fe91041b3afd6761f76254f7b6cbe8020fc
-    new: 6d900f5a33393067e370736d39798f814f5e25cc
+  - ref: refs/heads/topic/pci-cleanup
+    old: 4397d30542a6e1ce52ace68840ce786bd2748c7e
+    new: 04bcca0540b177aa24aa999f7d37edc9d56e18cd
