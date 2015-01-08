@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 08 Jan 2015 21:05:40 -0000
-Message-Id: <160433014447.22617.11931295472419298201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 08 Jan 2015 21:18:04 -0000
+Message-Id: <160433014457.22617.8544500019841210855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: bdec41963890f8ed9ad89f8b418959ab3cdc2aa3
-    new: 1c169383c8b6375f37c17ebd8f9e350d820f2ad3
+  - ref: refs/heads/testing/next
+    old: 9590846bfcd1b92a391460c1bbab4e43eacf2461
+    new: 76f77a2561bcbfa18b92fafac274ea128bdd401b
