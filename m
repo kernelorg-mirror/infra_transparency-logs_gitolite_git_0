@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 08 Jan 2015 15:36:22 -0000
-Message-Id: <160433013945.22617.17834559885492448932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Thu, 08 Jan 2015 15:36:33 -0000
+Message-Id: <160433013958.22617.4076410041478269812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/tags/renesas-drivers-2015-01-08-v3.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: dcc3dab8f2aae7a1441adceb71949a9e9eb27fa6
-  - ref: refs/tags/renesas-devel-20150108v2-v3.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ae30ce0b45263891e69c29d5bf1a19af2f663cc3
+  - ref: refs/heads/for-3.19-fixes
+    old: 4aaa71873ddb9faf4b0c4826579e2f6d18ff9ab4
+    new: e61f7d1c3c07a7e51036b0796749edb00deff845
+  - ref: refs/heads/for-next
+    old: d537fc0c0e23ce87201cb763bf040e730834f94d
+    new: 7847cdc3b977df7a7762ba364038305bb29f49ff
