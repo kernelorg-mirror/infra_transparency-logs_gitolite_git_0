@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Thu, 08 Jan 2015 15:02:21 -0000
-Message-Id: <160433013899.22617.6704039037685101861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kay/libabc
+Date: Thu, 08 Jan 2015 15:06:05 -0000
+Message-Id: <160433013911.22617.8350024714600189857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: kay
+repo: pub/scm/linux/kernel/git/kay/libabc
 changes:
   - ref: refs/heads/master
-    old: 0241e7d5356fc48528d26c46b9f1a19cb881e180
-    new: 5a259eeed482abc8897bece94edb2d0c21eed7e7
+    old: 0495afbc08772d848fe56518ebe5d7cd3fa20d96
+    new: 3ee73a878ae076016bc93216e9989cec735e96f3
