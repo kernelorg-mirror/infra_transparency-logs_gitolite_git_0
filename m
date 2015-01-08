@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 08 Jan 2015 16:58:09 -0000
-Message-Id: <160433014101.22617.3903630498121231038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 08 Jan 2015 17:06:25 -0000
+Message-Id: <160433014112.22617.18346427780776386714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/statistics
-    old: 1443f19f77c084478a9c0da83a98917c4ead2a31
-    new: d0796c18bb4f67259788b67a90cda620e6f4954e
+  - ref: refs/tags/v3.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
