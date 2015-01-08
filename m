@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 08 Jan 2015 18:13:01 -0000
-Message-Id: <160433014223.22617.2399999295916328047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Thu, 08 Jan 2015 18:20:38 -0000
+Message-Id: <160433014234.22617.15738538302163450078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/linux-3.4
-    old: 3cb8df4e601166ed70aaa78c056f0d28fd64f900
-    new: a725baf7b8472a0b97dc12ed4d1c147cad2f3e8c
+  - ref: refs/heads/net-next
+    old: 29d1f730b87572a4e8165859dc04b0c89533ea4e
+    new: 9db7bf15e22b6a1b8bc09c4a1e29571cbca55c94
