@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 08 Jan 2015 05:11:40 -0000
-Message-Id: <160433013355.22617.16221579036839649491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 08 Jan 2015 05:37:45 -0000
+Message-Id: <160433013365.22617.9767875440619355889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 7e3619a6de57f0257a2f6480182d2287ee05e314
-    new: 8a1b69c3eff7e23ec4956eb4334f10c9b3038e25
-  - ref: refs/tags/next-20150108
-    old: 0000000000000000000000000000000000000000
-    new: 49ddd79cdcf4b26fe10f21c5e8d8575b4d21c521
+    old: 1c6098eb2b95a2af8b8ebaaf61d808b0071b639f
+    new: a9cc32d96c62b230c664a362b5f3206d3bcf35b8
