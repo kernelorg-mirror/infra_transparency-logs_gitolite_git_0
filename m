@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 08 Jan 2015 12:42:04 -0000
-Message-Id: <160433013683.22617.383831339692133004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 08 Jan 2015 13:10:45 -0000
+Message-Id: <160433013690.22617.17042818171585361579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 722c3a3dc063a74a422ff8f4c9d0293dbb9cdd83
-    new: 1548ca353edc2f23ced622b9653116955b7247d9
+  - ref: refs/heads/queue
+    old: 7f0d290ffd5610a0c57b0026d95f2e181d8ac77a
+    new: 6c744ab952d81dd180cf0ccfc055b0e1f439cddf
