@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Thu, 08 Jan 2015 18:50:35 -0000
-Message-Id: <160433014328.22617.8937892812925819918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 08 Jan 2015 19:04:12 -0000
+Message-Id: <160433014340.22617.4743393560523351811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: will
-repo: pub/scm/linux/kernel/git/will/linux
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/irq
-    old: e2e9d48c217c19191683309222e6badd4ef1a21b
-    new: 90a82bf457ea82903c0a688c31962705c13966dd
+  - ref: refs/tags/arm64-fixes
+    old: 3991a0dc3cecac2954c8fc5cc77a32495b9c3da7
+    new: ac5549bb5277567f712865fa73c12e5690f0eccc
