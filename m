@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 09 Jan 2015 15:24:39 -0000
-Message-Id: <160433015012.22617.10468598557216435478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
+Date: Fri, 09 Jan 2015 15:38:03 -0000
+Message-Id: <160433015020.22617.8395161001769896399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/kgraft
 changes:
-  - ref: refs/heads/topic/pci-cleanup
-    old: 04bcca0540b177aa24aa999f7d37edc9d56e18cd
-    new: 0b3adc4430c4180b064dded345928201a2ef1c5f
+  - ref: refs/heads/kgraft
+    old: 0de143af7f555dda96d9370bf656aeeca596a39c
+    new: e3cd680f86197606bdf6ea5e126ad829002ac89d
