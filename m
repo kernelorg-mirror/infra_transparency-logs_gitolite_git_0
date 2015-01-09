@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 09 Jan 2015 20:31:16 -0000
-Message-Id: <160433015472.22617.1984740278446859165@gitolite.kernel.org>
+Date: Fri, 09 Jan 2015 20:31:47 -0000
+Message-Id: <160433015484.22617.2490781768940311630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/pxa
-    old: 7e0fc116c41f0ca93c4d3de6d26c223c92182857
-    new: 3c066c642aba407819cf83413025705c6e2a68f9
+  - ref: refs/heads/for-linus
+    old: 5e9b9fe439d7daf14da905bd3b2f8c0f640fc1e4
+    new: 4ea36810cb085987dec409c88224514cbd0b1329
+  - ref: refs/heads/for-next
+    old: d1d5c07908e118cbbdb8a835b8c12bdfa2b79357
+    new: 94f39bfcb3ee21edb6e21222d948a0db6627277f
