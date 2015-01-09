@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Fri, 09 Jan 2015 18:03:31 -0000
-Message-Id: <160433015274.22617.4866456412949989303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 09 Jan 2015 18:04:08 -0000
+Message-Id: <160433015287.22617.18070496900816886313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/for-next
-    old: bdb36b57523ede48133f3fcf88c937e28f5ad1ce
-    new: 5ea04a1a086061adf3c1d6096d27da9506cff21d
-  - ref: refs/heads/kbuild
-    old: c22bd32c6663778841082a73ffc7a4cc183ddc8f
-    new: a75f8b8dab0f73459fa47a1daa10c84c4e8400a8
+  - ref: refs/heads/topic/dt-cb
+    old: bfa21a0dfe6915dc85953b5d40ea9dae5fdf205f
+    new: 09d3f6f1613f287b1d3ea7d2c9caf5b7aff70c99
