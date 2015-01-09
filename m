@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 09 Jan 2015 22:40:40 -0000
-Message-Id: <160433015775.22617.4789695327696869612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/qemu-kvm
+Date: Fri, 09 Jan 2015 22:41:35 -0000
+Message-Id: <160433015783.22617.9257477476921978060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: bonzini
+repo: pub/scm/virt/kvm/qemu-kvm
 changes:
-  - ref: refs/heads/tty-testing
-    old: e5f50fbef0818f01d9ad387c54a110de0ab0e663
-    new: 4c215fe8e288c87b34c3d5bc910c77af586859d2
+  - ref: refs/heads/uq/master
+    old: 320f450c9e960e597d09ecaf85140950c8e81a28
+    new: d5581b657e298d27a5d880255df5518139a230d2
