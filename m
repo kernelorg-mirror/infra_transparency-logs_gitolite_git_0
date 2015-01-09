@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 09 Jan 2015 10:30:58 -0000
-Message-Id: <160433014829.22617.12180113305015563509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Fri, 09 Jan 2015 10:33:15 -0000
+Message-Id: <160433014836.22617.3559652815076506976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/for-3.20/logitech
-    old: f677bb150c2f7b96ebcd377cd722e9d2649e9400
-    new: 005b3f574a0a53f476a62da5c861c1c9bf8177b7
-  - ref: refs/heads/for-next
-    old: 20241892629eeb311bc9e7cbdf7d7a76e2c956f0
-    new: c27320a55b83c71f4833e70ac99427cd7cc56e8f
+  - ref: refs/heads/stable-3.12-queue
+    old: bc5e18c1dc407bd245a190076d362ecf7975e64a
+    new: 05939a095d6573ef35e942e7dad57eba47d301f3
