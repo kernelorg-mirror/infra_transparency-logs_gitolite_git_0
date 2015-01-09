@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Fri, 09 Jan 2015 18:35:34 -0000
-Message-Id: <160433015360.22617.11293303140526671228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Fri, 09 Jan 2015 18:46:26 -0000
+Message-Id: <160433015372.22617.12942538534232537136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/master
-    old: 186ec293942f905193623dc260ca4e76fe73fcfe
-    new: 0173148050a8be9d007e0d79b59236e8b8a2e198
+  - ref: refs/tags/master-2015-01-09
+    old: 0000000000000000000000000000000000000000
+    new: 7489c90c58e52fdfeb9a925a539dfe30b0603fb3
