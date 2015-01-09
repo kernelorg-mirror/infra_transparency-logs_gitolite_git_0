@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 09 Jan 2015 02:06:47 -0000
-Message-Id: <160433014606.22617.775401202202157449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Fri, 09 Jan 2015 02:47:01 -0000
+Message-Id: <160433014617.22617.16727086297716591060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/staging-linus
-    old: b7392d2247cfe6771f95d256374f1a8e6a6f48d6
-    new: 8ecb55b849b74dff026681b41266970072b207dd
+  - ref: refs/heads/xfs-misc-fixes-for-3.20-2
+    old: 0000000000000000000000000000000000000000
+    new: 43fd1fce9643586e0995ee5d11fb40641575348a
