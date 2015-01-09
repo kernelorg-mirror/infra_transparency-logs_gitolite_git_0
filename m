@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Fri, 09 Jan 2015 16:45:17 -0000
-Message-Id: <160433015051.22617.15570007267495708484@gitolite.kernel.org>
+Date: Fri, 09 Jan 2015 16:47:36 -0000
+Message-Id: <160433015059.22617.9475370254945354652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,27 @@ service: git-receive-pack
 user: steve
 repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
-  - ref: refs/heads/master
-    old: ec7d879c457611e540cb465c25f3040facbd1185
-    new: 8f6cb409f016e52b753a93e393622770556d1ab9
+  - ref: refs/tags/v3.18
+    old: 0000000000000000000000000000000000000000
+    new: 5a4a5d52f29d08d923ce8d232b0b497da674dd2c
+  - ref: refs/tags/v3.18-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 5fe21907a952c3fa0afca6cd8237dd3386cff37f
+  - ref: refs/tags/v3.18-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d9d0c8bfbf103d15a640cf04349bf762644614f2
+  - ref: refs/tags/v3.18-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d1bc5bd19d31306a08b3f29e20caba92feae30f1
+  - ref: refs/tags/v3.18-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 35e8bc566ae51bfdeafbb9328377cb20b0afd2a7
+  - ref: refs/tags/v3.19-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 30c0735c980547061c94ed4ff4e3e6a0b9611ac4
+  - ref: refs/tags/v3.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
+  - ref: refs/tags/v3.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
