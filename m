@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Fri, 09 Jan 2015 18:12:26 -0000
-Message-Id: <160433015311.22617.11618402228937223827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 09 Jan 2015 18:18:02 -0000
+Message-Id: <160433015323.22617.6957113420861098418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 2f907efd7a8e596cb0170a1f962fea80aad588b1
-    new: 4634934853d5ab04e054f1ee06c19d2ce3074162
+  - ref: refs/heads/usb-testing
+    old: b7392d2247cfe6771f95d256374f1a8e6a6f48d6
+    new: 86cd740a621d4571252f04b2d618fd054e4ddfc4
