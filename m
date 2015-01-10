@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sat, 10 Jan 2015 19:38:01 -0000
-Message-Id: <160433016267.22617.5177541398934580628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sat, 10 Jan 2015 19:38:44 -0000
+Message-Id: <160433016276.22617.7640091062560117113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
   - ref: refs/heads/master
-    old: 2c70c057d6ec376ceb4571aad322b29155154edb
-    new: eccf347568f55f17cd687353183f1273036e3316
+    old: 5e11a70f7faef8436fc33986473adeeba5969f07
+    new: 36ba2b8bc44f4b8f9d3f2e3cc89cbb8814a32621
