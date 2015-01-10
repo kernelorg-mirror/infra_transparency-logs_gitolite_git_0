@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Sat, 10 Jan 2015 18:26:59 -0000
-Message-Id: <160433016244.22617.11354213665451092431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 10 Jan 2015 18:35:52 -0000
+Message-Id: <160433016252.22617.8023572756557962299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: a2f18db0c68fec96631c10cad9384c196e9008ac
-    new: fdf524fc61cf69ed8e16110ff27602359a49c076
+  - ref: refs/heads/kvm-arm64/mm-fixes-3.19
+    old: 4820565f3fd6a33d62246990f2c6b3a215cb4bd4
+    new: 782caa8c6130ec72081d92dff36f246f762b8c11
