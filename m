@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 11 Jan 2015 11:11:08 -0000
-Message-Id: <160433016573.22617.2416552602232136662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Sun, 11 Jan 2015 11:41:12 -0000
+Message-Id: <160433016580.22617.15864010530354488970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/kvm-arm64/mm-fixes-3.19
-    old: 782caa8c6130ec72081d92dff36f246f762b8c11
-    new: 7f38b8eb2b042e443fab44a0d06e857967039e9c
+  - ref: refs/heads/linux-next
+    old: 99975cc6ada0d5f2675e83abecae05aba5f437d2
+    new: c6c856d33dda47ba2535cafd35f9e4764f005231
