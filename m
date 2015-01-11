@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 11 Jan 2015 08:48:20 -0000
-Message-Id: <160433016504.22617.994921738408894578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 11 Jan 2015 08:53:45 -0000
+Message-Id: <160433016511.22617.3911382535668747951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/x86-urgent-for-linus
-    old: 3fb2f4237bb452eb4e98f6a5dbd5a445b4fed9d0
-    new: 2aba73a6146bb85d4a42386ca41dec0f4aa4b3ad
+  - ref: refs/heads/hwmon-next
+    old: dae00e414efca484cd6b1612117a6f479166ab6c
+    new: c2681f7fc9eeb702b52ba9ed22f1926a046f899d
