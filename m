@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Sun, 11 Jan 2015 23:52:13 -0000
-Message-Id: <160433016908.22617.11999336449101177548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 11 Jan 2015 23:57:52 -0000
+Message-Id: <160433016918.22617.17198407378691986384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/devel
-    old: 929a71e2edd18d9d638fde622e11fc409a374dc5
-    new: 705703bd5687fc9ebb9cc113c65928783d1238bd
-  - ref: refs/heads/fixes
-    old: cb686b444de6551cbdf082bf7a6ef26b99c49ad9
-    new: 273e0c15f6219d96d27bde295dc63b58377c3a3a
-  - ref: refs/heads/for-next
-    old: b42180a041eb0edabc92565c3c1e2ab08ef2cc5f
-    new: 5106700b3bb7b4001a11d77fb0839095aad0f850
+  - ref: refs/heads/master
+    old: f17effbe891624fe1ec2dcfa68625ed1c98ebe3a
+    new: 34412ba28232e8b3b4955a4bbe53c9df4c7b2d1a
+  - ref: refs/heads/next
+    old: f17effbe891624fe1ec2dcfa68625ed1c98ebe3a
+    new: 34412ba28232e8b3b4955a4bbe53c9df4c7b2d1a
