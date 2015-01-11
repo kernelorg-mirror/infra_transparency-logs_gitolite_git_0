@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sun, 11 Jan 2015 19:46:53 -0000
-Message-Id: <160433016811.22617.1913519048910364610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Sun, 11 Jan 2015 20:42:30 -0000
+Message-Id: <160433016820.22617.3831282342048712870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: 70afe83b09e4eb822e63446d3507057cb1874c42
-    new: ae89cfa44ef0878645856d93319d9a04a86c2dd1
+  - ref: refs/heads/ps3-queue-v3.18
+    old: 8460828e6d509799289543f5881053ab5df8ba16
+    new: 998d4b61f2f0203994b6e664efd1d7b6d6ff403b
