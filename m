@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sun, 11 Jan 2015 04:36:14 -0000
-Message-Id: <160433016463.22617.12186591350401589253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Sun, 11 Jan 2015 06:33:00 -0000
+Message-Id: <160433016473.22617.10294880806869211522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/master
-    old: e4fd3e2664f738eda6d2445ed8e207b674024d79
-    new: 52a89f64f119596a534e765acaa4f4e708db193d
+  - ref: refs/heads/dev
+    old: 363307e6e561cde78572fd22e7fd00cd3e5adb02
+    new: 4033d19d28ab5c7ab0311349e840eca4b96f307b
+  - ref: refs/heads/origin
+    old: 0df1f2487d2f0d04703f142813d53615d62a1da4
+    new: 3b421b80be635d696848b72d3c7700a0e5ee3414
