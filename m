@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Mon, 12 Jan 2015 02:57:39 -0000
-Message-Id: <160433016985.22617.4812194380876361246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/u-boot
+Date: Mon, 12 Jan 2015 03:00:05 -0000
+Message-Id: <160433016994.22617.13349017613332481103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+repo: pub/scm/linux/kernel/git/baohua/u-boot
 changes:
-  - ref: refs/heads/sirf-3.10
-    old: ae5573d3e101270f6188da36ef801a72281048e1
-    new: 619116c21f71e7fb850dc40449e16ecb24e9b3cd
+  - ref: refs/heads/sirf
+    old: d794de24f6871126246fddfafa03d92c0e8ae7d6
+    new: 7869c03e06df34de3a87101bf40a3d2ac3230d54
