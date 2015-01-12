@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Mon, 12 Jan 2015 07:56:37 -0000
-Message-Id: <160433017180.22617.9606478959238071507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Mon, 12 Jan 2015 07:57:12 -0000
+Message-Id: <160433017188.22617.14888652112552291224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: eaf72c38b468b7b6ae0a0b8b1488f75dd4817493
-    new: 1f9c418fd94c97c82dc0454fdadece37238f23e7
+  - ref: refs/tags/samsung-defconfig-v3.19
+    old: 713fb905f684b4fb3153969c5e13f04c4eccf280
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung-dt-64
+    old: 60ca40183fc4c89daa6c116031ecf355c2fd2798
+    new: 0000000000000000000000000000000000000000
