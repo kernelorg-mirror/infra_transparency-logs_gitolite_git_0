@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 12 Jan 2015 02:54:16 -0000
-Message-Id: <160433016957.22617.1131430966998026544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Mon, 12 Jan 2015 02:55:39 -0000
+Message-Id: <160433016966.22617.16298714564726997855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/master
-    old: 12d80ac4e77265a89b87c3b80e2c9a7b29f7fdfb
-    new: 46d2cfb192b30d729aef064808ed5ece47cee369
+  - ref: refs/heads/sirf-devel
+    old: c74c2b8dd2a01c1cbb0c8602d24cdc347499f263
+    new: 4bee1e39fcfa50e09b1a5a100d12b8f0fb82fa80
