@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Mon, 12 Jan 2015 15:39:52 -0000
-Message-Id: <160433017747.22617.3460932124275285025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 12 Jan 2015 15:50:54 -0000
+Message-Id: <160433017754.22617.6575837571541814919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/at91-3.20-cleanup
-    old: 9b5a18e9f8a61aedd43b4c4c85977f1fe4d35334
-    new: e01ee64ac8a0c909eff2234fb60ce25428624233
+  - ref: refs/heads/for-next
+    old: ace79a3592bee97406c88c3d856e16b7f5720a39
+    new: d2866409baaf644c8f875498b05fd3adf26fcdcd
+  - ref: refs/heads/master
+    old: 36f8e899587856c72c8e275901231fff18eb594c
+    new: 0ae7db7af6f24d7bc0877652dc39623628e55c62
