@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 12 Jan 2015 21:56:11 -0000
-Message-Id: <160433018109.22617.2868341580022726923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 12 Jan 2015 22:02:38 -0000
+Message-Id: <160433018119.22617.10693747982641573574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/rawhide
-    old: 95f3b3baf64af090552cd5a3229375a87d80bf90
-    new: 7353893296627b89b02648c198154149aee35703
-  - ref: refs/tags/kernel-3.19.0-0.rc4.git0.1.fc22
-    old: 0000000000000000000000000000000000000000
-    new: 3e562f2904ea3a45079e6fda61f7fa81086dbc43
+  - ref: refs/heads/for-next
+    old: d2866409baaf644c8f875498b05fd3adf26fcdcd
+    new: 7bfb8575b82cd1facde3dc5be2b125f408171646
+  - ref: refs/heads/master
+    old: 0ae7db7af6f24d7bc0877652dc39623628e55c62
+    new: 7f7c9642716c3820cdac264b48e5590de5415f5f
