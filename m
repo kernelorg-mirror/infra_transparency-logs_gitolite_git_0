@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Mon, 12 Jan 2015 18:31:52 -0000
-Message-Id: <160433017803.22617.3729440874186980883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 12 Jan 2015 18:52:04 -0000
+Message-Id: <160433017811.22617.194150218717016427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-pci-3.20
-    old: 0000000000000000000000000000000000000000
-    new: 0baddf5d7f88f3440e28e9b28e83c888a0994aea
+  - ref: refs/heads/usb-linus
+    old: 9c9d82492b73991e8e13a6c0af06e44816c31438
+    new: 06087cb42dc1da096c37f51ea12ad676f00569a9
