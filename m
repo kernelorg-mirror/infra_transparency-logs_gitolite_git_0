@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Tue, 13 Jan 2015 19:09:41 -0000
-Message-Id: <160433019379.22617.9131204678286080977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Tue, 13 Jan 2015 19:10:09 -0000
+Message-Id: <160433019390.22617.14115285339940634362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: da2080e66981983d45bc6ee8f5772ee1d7957d94
-    new: d2c60b1350c9a3eb7ed407c18f50306762365646
+  - ref: refs/heads/devel
+    old: 7f95adda052d5b1726b4fda1cd952f3a6f24c8ec
+    new: c97a367b665587c998775c8688dd32bdffc2a341
+  - ref: refs/heads/for-next
+    old: 7f95adda052d5b1726b4fda1cd952f3a6f24c8ec
+    new: c97a367b665587c998775c8688dd32bdffc2a341
