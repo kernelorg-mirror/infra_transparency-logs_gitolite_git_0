@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 13 Jan 2015 16:38:22 -0000
-Message-Id: <160433019290.22617.8164065811380649752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 13 Jan 2015 16:55:41 -0000
+Message-Id: <160433019298.22617.8037791228078719427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/randconfig-3.19-next
-    old: d59f75273c6d21b19aea0c08164e9fed010cb873
-    new: c8a3fdf2dd77292bdd7cb67739eb258643110786
+  - ref: refs/heads/kvm-arm64/mm-fixes-3.19
+    old: 7f38b8eb2b042e443fab44a0d06e857967039e9c
+    new: a10210e0e24242de791ae91f3ca57d1eba9114a5
