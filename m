@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 13 Jan 2015 02:38:40 -0000
-Message-Id: <160433018564.22617.5497025678831256103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 13 Jan 2015 03:15:14 -0000
+Message-Id: <160433018571.22617.13258518188456013575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/sh-drivers-for-v3.20.base
-    old: 291cb8330cc8baf2217f144e7e858dcb25544b63
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: eaa27f34e91a14cdceed26ed6c6793ec1d186115
+    new: 971780b701946be0d6e34b4abf6eec1ab05ec0c8
