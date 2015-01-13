@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Tue, 13 Jan 2015 06:53:47 -0000
-Message-Id: <160433018677.22617.4848470062286040054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 13 Jan 2015 06:55:18 -0000
+Message-Id: <160433018684.22617.317382703184020173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 4e6c48e0984e28d064ee8fbc292aee7b7920c507
-    new: 9b3b43d8d1300c36ba5945c12fd505409eaf4807
+  - ref: refs/heads/next-test
+    old: 63963e42fd7aadec511904c42f86cd0704eb1d78
+    new: d10926d78b837990a00aa44c04af1da5ec97744a
