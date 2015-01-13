@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Tue, 13 Jan 2015 06:59:45 -0000
-Message-Id: <160433018691.22617.7921893441054134232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 13 Jan 2015 07:01:46 -0000
+Message-Id: <160433018697.22617.4340762112315493209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/iwlwifi-for-kalle-2015-01-13
+  - ref: refs/heads/topic/i915-hda-componentized
     old: 0000000000000000000000000000000000000000
-    new: 6f0d8d892dc07fbf90e9f55f4669a5f9cff35ff0
+    new: fcf3aac5fc307f0cae429f5844ddc25761662858
