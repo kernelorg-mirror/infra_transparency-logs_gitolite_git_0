@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 13 Jan 2015 01:16:32 -0000
-Message-Id: <160433018375.22617.11937408423697084027@gitolite.kernel.org>
+Date: Tue, 13 Jan 2015 01:16:42 -0000
+Message-Id: <160433018386.22617.17886831819271171537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/lsm/modpin.old
-    old: e166aceec9206516c8702981173571732a158d6e
-    new: ddfc202bbe79da4448fd6fbf814829040bc86388
+  - ref: refs/heads/lsm/stacking
+    old: 0da7aa2a88d4489b634f93c8efd49828ae6e1574
+    new: 03de447b68940efcc3916f7749df67dd58a5d3f5
