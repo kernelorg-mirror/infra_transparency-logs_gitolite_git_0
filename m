@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 13 Jan 2015 09:44:27 -0000
-Message-Id: <160433018786.22617.8015103270513209933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Tue, 13 Jan 2015 09:50:29 -0000
+Message-Id: <160433018797.22617.17927563202503919572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: dvrabel
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/tags/v3.19-rc4-dts
-    old: 0000000000000000000000000000000000000000
-    new: 64e86eb795b34e725107e3296f4ecb2a75f86884
+  - ref: refs/heads/stable/for-linus-3.19
+    old: 9a17ad7f3db17db0c6375de96672f16ab1aa51ae
+    new: f221b04fe07eb56c39935e31bb8e9ddacc00612f
