@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 14 Jan 2015 17:36:46 -0000
-Message-Id: <160433020939.22617.13441478505146459954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 14 Jan 2015 17:41:23 -0000
+Message-Id: <160433020947.22617.5557816370483634963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/keys-next
-    old: daff40a907cf21438d7881c58f39f31510c5af46
-    new: b2d1965dcea148100ffc4e7199470bf5fad13871
+  - ref: refs/tags/fixes-for-v3.19-rc6
+    old: 0000000000000000000000000000000000000000
+    new: c9ca01de7d6e7e251d09f10b7739df5560bc3725
