@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 14 Jan 2015 04:59:22 -0000
-Message-Id: <160433020240.22617.15146785574109775367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Wed, 14 Jan 2015 05:02:27 -0000
+Message-Id: <160433020248.22617.9295351509175000695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/master
-    old: b1940cd21c0f4abdce101253e860feff547291b0
-    new: 188c901941efd43cbf21e8f4f9e9a276536b989c
-  - ref: refs/tags/v3.19-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b615659d48a613fd2cc6fd8b5f35194ff00d0b61
+  - ref: refs/heads/sirf-devel
+    old: 4bee1e39fcfa50e09b1a5a100d12b8f0fb82fa80
+    new: 24c9ba4e3f7da0254972ab5a35481c1b5596087e
