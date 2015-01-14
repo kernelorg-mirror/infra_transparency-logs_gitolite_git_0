@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 14 Jan 2015 11:11:05 -0000
-Message-Id: <160433020570.22617.5212727975580600498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 14 Jan 2015 12:11:51 -0000
+Message-Id: <160433020581.22617.5869965648653051072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/perf/kretprobe-v2
-    old: 21dcc03666e02510f0c59b0a07b195914839267a
-    new: 1bce94a2c3a1bee4e7fa555297f5d653d19fff62
+  - ref: refs/heads/master
+    old: 7e9dddc67be88e0a6776f32620fa59b6454ee801
+    new: 32511bfbab3189d62a9275c31dadded425165897
