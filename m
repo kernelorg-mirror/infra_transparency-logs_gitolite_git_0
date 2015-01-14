@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 14 Jan 2015 01:03:50 -0000
-Message-Id: <160433020094.22617.10174072259032129606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Wed, 14 Jan 2015 01:23:46 -0000
+Message-Id: <160433020102.22617.223644135955852105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/dt-cleanup-for-v3.20
-    old: 0000000000000000000000000000000000000000
-    new: d2b541c98f5402ebb49ee1c636ef5bc31462b4ca
+  - ref: refs/heads/master
+    old: 9db7bf15e22b6a1b8bc09c4a1e29571cbca55c94
+    new: 8c29ae7cc2494e251520584e83698c1a9f1912e5
