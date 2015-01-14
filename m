@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 14 Jan 2015 12:29:37 -0000
-Message-Id: <160433020628.22617.15083403156725461305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
+Date: Wed, 14 Jan 2015 12:35:35 -0000
+Message-Id: <160433020635.22617.3513533803657666889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: baohua
+repo: pub/scm/linux/kernel/git/baohua/linux
 changes:
-  - ref: refs/heads/master
-    old: d96b8f6dcb4b9f163a4150c72cb64edf66462dc6
-    new: 698bc365a435ef1182bd408987a90757ac6e61c2
+  - ref: refs/tags/atlas7-init-dts-for-3.20
+    old: 8e74fc0af6b09dfd445ab39e07902d8a793a6a0a
+    new: f08a0040c8ee54b9d4c843a67849854c3c43cc9e
