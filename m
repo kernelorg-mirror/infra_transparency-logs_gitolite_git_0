@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Wed, 14 Jan 2015 22:24:06 -0000
-Message-Id: <160433021520.22617.12582362649824043706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 14 Jan 2015 22:45:51 -0000
+Message-Id: <160433021527.22617.4375186975376792509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/asm-generic
-    old: 3b03d6fc75c415a11b2216092fb30442d5be0f1f
-    new: 643165c8bbc8617d8222cb50c89e34fe64d226cf
+  - ref: refs/heads/testing/next
+    old: 097d6d3bd6682cba570d71ba94c559e301b00020
+    new: 97ce930d7c70ff0a11cb3a4cc5f34cba2cc92fdc
