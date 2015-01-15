@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 15 Jan 2015 17:44:12 -0000
-Message-Id: <160433022986.22617.14165270358258784230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Thu, 15 Jan 2015 17:45:51 -0000
+Message-Id: <160433022995.22617.6041137998337914481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/for-linus
-    old: 9333caeaeae4f831054e0e127a6ed3948b604d3e
-    new: 029b18361921a0a07b17bd89a2cf20df3d115de8
-  - ref: refs/heads/master
-    old: 34412ba28232e8b3b4955a4bbe53c9df4c7b2d1a
-    new: 0c3e99437a66e4c869c60c2398449e6d98f3a988
-  - ref: refs/heads/next
-    old: 34412ba28232e8b3b4955a4bbe53c9df4c7b2d1a
-    new: 0c3e99437a66e4c869c60c2398449e6d98f3a988
+  - ref: refs/heads/linux-next
+    old: 0795cb1b46e7938ed679ccd48f933e75272b30e3
+    new: 5ff8b12b733e92b50a21cb2b4148bc5630941bd3
+  - ref: refs/heads/vhost-next
+    old: 117f70b7aa590bf055475139fc4faa120553fe71
+    new: 5ff8b12b733e92b50a21cb2b4148bc5630941bd3
