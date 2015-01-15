@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Thu, 15 Jan 2015 04:10:10 -0000
-Message-Id: <160433021843.22617.601720403536659618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Thu, 15 Jan 2015 05:02:53 -0000
+Message-Id: <160433021852.22617.3888299128212915488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/for-pci-3.20
-    old: 0baddf5d7f88f3440e28e9b28e83c888a0994aea
-    new: c2c284cb9b200a4383098e6a86e6b0eee09d7ef1
+  - ref: refs/heads/zsmalloc/compaction-v1r9
+    old: 0000000000000000000000000000000000000000
+    new: 32c4887295469dab6a92705193ebc526020b80f8
