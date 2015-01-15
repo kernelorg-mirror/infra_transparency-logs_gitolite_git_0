@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Thu, 15 Jan 2015 15:28:28 -0000
-Message-Id: <160433022816.22617.12032427039650987662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 15 Jan 2015 15:42:37 -0000
+Message-Id: <160433022824.22617.1435901128621052437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/at91-3.20-defconfig
-    old: d4bc3bf24804d0b2329f8c44d7855f72bd7d0779
-    new: a1b282911b47a522f150eb715fb037628c5173fe
+  - ref: refs/heads/testing/next
+    old: 97ce930d7c70ff0a11cb3a4cc5f34cba2cc92fdc
+    new: 82fa1dc6907d0b97cb3e49ccb4bbf745356290f3
