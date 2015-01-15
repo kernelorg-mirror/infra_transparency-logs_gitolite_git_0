@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Thu, 15 Jan 2015 14:52:25 -0000
-Message-Id: <160433022625.22617.9295960982855341058@gitolite.kernel.org>
+Date: Thu, 15 Jan 2015 14:53:11 -0000
+Message-Id: <160433022636.22617.1592486636671739064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,33 +11,21 @@ service: git-receive-pack
 user: mkl
 repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/tags/v3.0
-    old: 4204bcde7c0b93c5e127eb868e17b337a513cf34
+  - ref: refs/tags/v3.13
+    old: 0e2c4c21a56b8f820bab218566b02ea728909f45
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.1
-    old: a732360658fc100add6ded23ac6c8013b50cef1f
+  - ref: refs/tags/v3.14
+    old: f2378b14895ac79c325abe3c933744a26465e570
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.2
-    old: d018bf5252f1041f8839022e3ab38a1bc40d3868
+  - ref: refs/tags/v3.15
+    old: 8a4cee2f8086eee3cb0971e6ff46579e87d843eb
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.3
-    old: 353f301f06485635f3a7789c2787da50a34c49b5
+  - ref: refs/tags/v3.16
+    old: f14680f1692a9ec2a5b1b716a7a0c03dd391106f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.4
-    old: 27406e978f596a646b87941cba5247eb0ccc8916
+  - ref: refs/tags/v3.17
+    old: b6b09084ce3842fce3d4ba4d663d6019116bbb09
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.5
-    old: f34fad35283333561c88f4507c4fa1849f3451a1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.6
-    old: 255595ebd4692ca21dcdbeef2b648204d0b8ee63
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.7
-    old: d4f28c153f820851f9c765ac9bc12dffe90accae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.8
-    old: a788f85fbb206352319787d9dc1a5e62d87f74d4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v3.9
-    old: f73366b472547dd3fe6f4fb71d003773bb19d1d6
+  - ref: refs/tags/v3.18
+    old: 5a4a5d52f29d08d923ce8d232b0b497da674dd2c
     new: 0000000000000000000000000000000000000000
