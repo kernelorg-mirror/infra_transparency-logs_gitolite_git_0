@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 15 Jan 2015 11:13:13 -0000
-Message-Id: <160433022219.22617.16784437223839688287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Thu, 15 Jan 2015 11:16:41 -0000
+Message-Id: <160433022230.22617.10981726048622181282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/perf/build
-    old: 0000000000000000000000000000000000000000
-    new: cdb39703cfbc72b8107a2f7191a28572d0f67976
+  - ref: refs/heads/features
+    old: 427a96c67bee6d67384b447a23139d3ad92456a8
+    new: b24ebb25dea5b7b841035ec40689055ce6752cfd
