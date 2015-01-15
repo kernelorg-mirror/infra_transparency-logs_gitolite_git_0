@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 15 Jan 2015 19:24:41 -0000
-Message-Id: <160433023180.22617.11825871322359816112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Thu, 15 Jan 2015 19:31:08 -0000
+Message-Id: <160433023188.22617.16017250629118819615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: kyle
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/testing/next
-    old: 82fa1dc6907d0b97cb3e49ccb4bbf745356290f3
-    new: 414d8e5ad2e1e57ad4a8629936820b1243f0a62a
+  - ref: refs/heads/master
+    old: 78535e88bfb95e2f50afb6f9e728df0fbec2cddc
+    new: 93c893e53ec8a41d825c5b4896caf75d8c31e761
