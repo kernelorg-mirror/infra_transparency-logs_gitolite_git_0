@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 15 Jan 2015 20:50:25 -0000
-Message-Id: <160433023233.22617.6100597685202790941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 15 Jan 2015 21:41:50 -0000
+Message-Id: <160433023240.22617.5224203559882881450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/omap-hwmod-rework
-    old: 0000000000000000000000000000000000000000
-    new: f4081fa2119afc65c8a6c18ae9c0927ff1b6fe41
+  - ref: refs/heads/statistics
+    old: a7fd735031653f7f58262a823c7875667ee122b7
+    new: aa08f8ecce87fa1c2e538a0e773a863299ca1860
