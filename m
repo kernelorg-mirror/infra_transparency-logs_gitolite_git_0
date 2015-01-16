@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Fri, 16 Jan 2015 15:57:11 -0000
-Message-Id: <160433024135.22617.14176618943577632218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 16 Jan 2015 16:09:46 -0000
+Message-Id: <160433024143.22617.3821932661213462395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: d8d7888fcf7da9e081722a66f745af5a4b5c38ac
-    new: 27235eb3a67206c1ddccf9e15175a83e388a9a07
+  - ref: refs/heads/pci/virtualization
+    old: 6472ce64b6522d5331dc0a02c1c943ca661155fc
+    new: a2b2d9c4dec22078188ffebc0ae80e35fea2c7c2
