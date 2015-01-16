@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 16 Jan 2015 06:31:02 -0000
-Message-Id: <160433023578.22617.12207990847963467957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 16 Jan 2015 06:57:33 -0000
+Message-Id: <160433023585.22617.9956044886803093637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/armsoc-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 2d753ad4392fafc17d59e60ed029b5ed5f12f679
+  - ref: refs/heads/master
+    old: 4bfbd909b96dfa3e73c051d4f238db5366d951e1
+    new: f3ece15a52e91a0932373febf3baa6c8edfef406
