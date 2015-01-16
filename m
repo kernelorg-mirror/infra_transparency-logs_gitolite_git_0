@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 16 Jan 2015 17:50:03 -0000
-Message-Id: <160433024277.22617.13259771141150845247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Fri, 16 Jan 2015 18:15:10 -0000
+Message-Id: <160433024288.22617.6780379685757117821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/master
-    old: 9cc80b6d92a15c6b9cbdbc021436f1628054cfda
-    new: def0009508f0f3c763c4de5e0b62388b42544faf
+  - ref: refs/heads/aarch64/devel
+    old: 6eb81e237bdb02e9d642a4dacac7ae7c03454f99
+    new: 7fffe881f0e9b6a6a6ac5bc3285fb72777c5814d
+  - ref: refs/heads/for-joerg/arm-smmu/updates
+    old: c752ce45b213de8532baaf987ba930638f77c439
+    new: 3397b49aeb3ff5ed3619a5319593d996b84f9080
+  - ref: refs/heads/iommu/dma
+    old: 2af8e5b85701adfad31074db92ce6d7456f273ee
+    new: f7f4c71bde0413cbf12eb6a1001ebc9dddd2fc80
