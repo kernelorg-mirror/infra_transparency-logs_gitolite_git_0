@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 16 Jan 2015 02:44:23 -0000
-Message-Id: <160433023481.22617.3898273641920490270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Fri, 16 Jan 2015 03:12:38 -0000
+Message-Id: <160433023489.22617.17415953012275388465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/renesas-sh73a0-ccf2-for-v3.20
-    old: 0000000000000000000000000000000000000000
-    new: da92f0c4ed099b1c3e5a3b71becce55b72cafdde
+  - ref: refs/heads/master
+    old: 9fa273c320a2cb9278adac0c54acde4a6d160665
+    new: cfd06db35cbd179f141e8d0eaf5ae23432ee7cb4
