@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 16 Jan 2015 20:27:44 -0000
-Message-Id: <160433024482.22617.12323975407662085347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 16 Jan 2015 20:41:16 -0000
+Message-Id: <160433024492.22617.17732085424445272499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/tmp.perf/urgent
-    old: 8d9a1950b13f9081de939bb92450a1d22bab1efe
-    new: 997553fafbd5c2f05cc31625e10c5cc7c19045bb
+  - ref: refs/heads/topic/ak411x-fix
+    old: 0000000000000000000000000000000000000000
+    new: 0641c7d8ea2ec9e0b5ebcca5cb32ea7245d35bfb
