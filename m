@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 16 Jan 2015 17:06:40 -0000
-Message-Id: <160433024210.22617.16539706664034633327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Fri, 16 Jan 2015 17:10:27 -0000
+Message-Id: <160433024218.22617.293768506000830507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/file-pin
-    old: 0000000000000000000000000000000000000000
-    new: 643ed86175e2706cd569a45e72944a45891ca8ec
+  - ref: refs/heads/at91-3.20-cleanup
+    old: bd87373229e3e8b1a2a42b9eeed4c60fd4418ec6
+    new: 29ee506d0d56f6d39cc237de2512f9cb5629cbf7
