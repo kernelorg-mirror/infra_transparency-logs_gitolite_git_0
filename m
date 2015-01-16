@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 16 Jan 2015 12:05:47 -0000
-Message-Id: <160433023957.22617.2001839684582394008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 16 Jan 2015 12:28:10 -0000
+Message-Id: <160433023964.22617.7303486770338480877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-next
-    old: d81c617d61c973c3dbc553c5abec747893b079b3
-    new: 4311c370311adbcdf98ec64042efcb6ea709fda9
-  - ref: refs/tags/for-linus
-    old: 2f1140ba1ab7d720902556c7aa5617359bdad099
-    new: 113620bb89a580d72a1dd78e677c0c8aac45cf0c
+  - ref: refs/heads/master
+    old: b51f3beecfbbfc946749a91fb444cb8917cf444f
+    new: 5e06a9e8b6db441371dadc02f3e2348196f408dd
