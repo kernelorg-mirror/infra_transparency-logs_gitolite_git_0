@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 16 Jan 2015 03:58:28 -0000
-Message-Id: <160433023512.22617.4685634314753504774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Fri, 16 Jan 2015 04:16:48 -0000
+Message-Id: <160433023519.22617.5597540066670738788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/tags/renesas-dt2-for-v3.20
-    old: 0000000000000000000000000000000000000000
-    new: 8c68ac89b700ca022a621c1f3d695814b7364d01
+  - ref: refs/heads/master
+    old: 4a3e057e2c971f00b54c1cb5522f3f35d11c3828
+    new: cc9c6e0d93c67b6cae466a3e74f3c8b709c8f49a
