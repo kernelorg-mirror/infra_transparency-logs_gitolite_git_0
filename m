@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 16 Jan 2015 18:29:56 -0000
-Message-Id: <160433024342.22617.8745920180613396796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Fri, 16 Jan 2015 18:30:49 -0000
+Message-Id: <160433024352.22617.17524786909024477033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/tags/tty-3.19-rc5
+  - ref: refs/heads/flexcan-next
     old: 0000000000000000000000000000000000000000
-    new: f9ee5f32b15e5ec378e3f1f0db808318fc50158a
+    new: 9afdb64e0b4d91b28cf81118360e2a325e4e4fd3
