@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 16 Jan 2015 19:28:27 -0000
-Message-Id: <160433024465.22617.6662052990399110477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 16 Jan 2015 20:06:38 -0000
+Message-Id: <160433024474.22617.4773179169546993912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: cb59670870d90ff8bc31f5f2efc407c6fe4938c0
-    new: 7ad4b4ae5757b89637f5767ae5d9e1436a6413e0
+    old: 5e06a9e8b6db441371dadc02f3e2348196f408dd
+    new: 57007121228347515187049a9c65f7cbeb923dd1
