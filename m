@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 16 Jan 2015 18:27:41 -0000
-Message-Id: <160433024318.22617.1067214588796999817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 16 Jan 2015 18:28:18 -0000
+Message-Id: <160433024330.22617.7439733895020412974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-testing
-    old: 75d6441b3f77d5baa215a73fa734f10dee78c5e6
-    new: 767b75b73e1c3a55c972a19956e50f166e5eef25
+  - ref: refs/tags/staging-3.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: a16200bcfedfbaea57b3f3a7aca6909420a87bc3
