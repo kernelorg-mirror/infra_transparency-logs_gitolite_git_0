@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Fri, 16 Jan 2015 19:10:26 -0000
-Message-Id: <160433024433.22617.4679319362725636572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Fri, 16 Jan 2015 19:11:12 -0000
+Message-Id: <160433024444.22617.11403496146579250908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/move-stuff
-    old: accbb7843fd4e3fc7859f3dddc177541e113576f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kdbus
+    old: eaa27f34e91a14cdceed26ed6c6793ec1d186115
+    new: 03ceb000a8567a410a547aaa985f0df167c920b5
