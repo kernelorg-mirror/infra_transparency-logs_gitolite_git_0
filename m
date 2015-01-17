@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
-Date: Sat, 17 Jan 2015 00:18:40 -0000
-Message-Id: <160433024761.22617.8125941065108588829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Sat, 17 Jan 2015 01:03:00 -0000
+Message-Id: <160433024772.22617.12433592693798140721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/kexec-tools
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/base
+  - ref: refs/tags/rcar-gen2/v1.9.0
     old: 0000000000000000000000000000000000000000
-    new: bd2cfb7791d47ba697ec51edfc18bedc85252fe2
+    new: ad5b73003fba39d924c92a48ffec635bc533e00f
+  - ref: refs/heads/bsp/v3.10.31-ltsi/rcar-gen2-1.9.0
+    old: 0000000000000000000000000000000000000000
+    new: 537c15db45d1cdf8cb34b05dd62b2cc5150a80f9
