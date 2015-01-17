@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sat, 17 Jan 2015 15:52:34 -0000
-Message-Id: <160433024941.22617.6107133005786916148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 17 Jan 2015 20:40:05 -0000
+Message-Id: <160433024948.22617.535080585972436054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 0d05ec9389b672a5cfa2a2a2812bdd00045edbe1
-    new: 070a05d19ec522d0f01e4d495e18a2bb37429fcc
+  - ref: refs/tags/scsi-fixes
+    old: c672f8ec80ab30b529b9def71e34ad6d7d745163
+    new: bbc25c5de69b87d4081b05d9277ff85b6c21ad2d
