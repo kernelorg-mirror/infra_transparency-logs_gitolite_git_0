@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Sun, 18 Jan 2015 12:00:19 -0000
-Message-Id: <160433025206.22617.5353208032476984964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 18 Jan 2015 13:49:42 -0000
+Message-Id: <160433025216.22617.15952699649238494487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/linux-3.10.65
+  - ref: refs/heads/master
+    old: 46a8584dfa08a68bd57acddc89f907452a1a2c12
+    new: a060475497e1f1910d01170d556c888a3e394c0d
+  - ref: refs/tags/v3.19-rc5
     old: 0000000000000000000000000000000000000000
-    new: 44e1109932a0fd8620578be8f04457b107d16367
-  - ref: refs/tags/linux-3.14.29
-    old: 0000000000000000000000000000000000000000
-    new: 985305c317d2d21c6c395baeff62708fbae3005b
-  - ref: refs/tags/linux-3.18.3
-    old: 0000000000000000000000000000000000000000
-    new: fbd302ccd9d94f539a87b1509e036f8f9699588e
+    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
