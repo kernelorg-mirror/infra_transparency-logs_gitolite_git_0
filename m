@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sun, 18 Jan 2015 23:03:53 -0000
-Message-Id: <160433025475.22617.1223015164108920325@gitolite.kernel.org>
+Date: Sun, 18 Jan 2015 23:04:04 -0000
+Message-Id: <160433025486.22617.15852252942246749863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,18 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/master
-    old: b7392d2247cfe6771f95d256374f1a8e6a6f48d6
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-  - ref: refs/heads/tty-linus
-    old: 31ec77aca72ee5920ed3ec3d047734dc0bc43342
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-  - ref: refs/heads/tty-next
-    old: 4c215fe8e288c87b34c3d5bc910c77af586859d2
-    new: 61b6b7fbda1bcef6d3df6b789e6bb178ee83d3d8
-  - ref: refs/heads/tty-testing
-    old: 4c215fe8e288c87b34c3d5bc910c77af586859d2
-    new: 61b6b7fbda1bcef6d3df6b789e6bb178ee83d3d8
+  - ref: refs/tags/tty-3.18-rc7
+    old: 0000000000000000000000000000000000000000
+    new: dc1e8d494163548ea6053fdf00fe746e1c18dde9
+  - ref: refs/tags/v3.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
+  - ref: refs/tags/v3.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
+  - ref: refs/tags/v3.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: b615659d48a613fd2cc6fd8b5f35194ff00d0b61
+  - ref: refs/tags/v3.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
