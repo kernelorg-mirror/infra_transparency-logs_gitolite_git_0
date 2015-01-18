@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Sun, 18 Jan 2015 23:01:09 -0000
-Message-Id: <160433025454.22617.435025227648457146@gitolite.kernel.org>
+Date: Sun, 18 Jan 2015 23:01:21 -0000
+Message-Id: <160433025465.22617.10807163133742096512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/driver-core-linus
-    old: 72392ed0eb6fde96826cb9d66bd4f50a7ba61450
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-  - ref: refs/heads/driver-core-next
-    old: b7392d2247cfe6771f95d256374f1a8e6a6f48d6
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-  - ref: refs/heads/driver-core-testing
-    old: b7392d2247cfe6771f95d256374f1a8e6a6f48d6
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-  - ref: refs/heads/master
-    old: b7392d2247cfe6771f95d256374f1a8e6a6f48d6
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
+  - ref: refs/tags/v3.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
+  - ref: refs/tags/v3.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
+  - ref: refs/tags/v3.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: b615659d48a613fd2cc6fd8b5f35194ff00d0b61
+  - ref: refs/tags/v3.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
