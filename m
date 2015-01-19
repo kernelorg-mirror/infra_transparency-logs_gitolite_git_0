@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 19 Jan 2015 00:08:48 -0000
-Message-Id: <160433025548.22617.3514729907395430333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 19 Jan 2015 00:46:49 -0000
+Message-Id: <160433025559.22617.16189634179390863871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/devel
-    old: 54bc3f54cf71d693033f6a6a1de64ad30340feed
-    new: 43ce1049c8e7c92b26295b6edaafe51e24591104
-  - ref: refs/tags/renesas-devel-20150119-v3.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: daedf6e9c15afc403a7a65727ff8907f0946be00
-  - ref: refs/tags/v3.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
+  - ref: refs/heads/fixes
+    old: 966903a98fd80ae5f5c4a7ca121d36ea0ba23143
+    new: f2c3c67f008f18f22a5fc68c0c279a6a59705042
+  - ref: refs/heads/for-next
+    old: bca0d2e77e37147885aae06f1161ff41bb882ce6
+    new: 47f97db84ea4206472905450e8a7e7f983fd99df
