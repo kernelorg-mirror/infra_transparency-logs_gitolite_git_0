@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 19 Jan 2015 10:39:00 -0000
-Message-Id: <160433025893.22617.12670245628006256941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Mon, 19 Jan 2015 10:39:21 -0000
+Message-Id: <160433025902.22617.9348074645888472646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
   - ref: refs/heads/devel
-    old: 866010fb7ea03b73a0528b99298254c43ac12888
-    new: 74981fb81d8348b9e405e9acc21c0d5e241d2d69
-  - ref: refs/heads/for-next
-    old: 00380f987010d7b755fc42618665a001a55e1c07
-    new: b991e9abb39fe0b73451e694971d8085ef1fc4f6
+    old: 65fe3204c29eec478c9781553095bbd759e05099
+    new: 9a0b319b8593602a2337b12e9f4866c22a27bc38
+  - ref: refs/heads/master
+    old: 693a30b8f19a964087a3762d09fb2e1cbad6b0d4
+    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
+  - ref: refs/heads/next_master
+    old: 35393dcb2ed331e8698a548fbba8042457f5fd32
+    new: a0d4287f787889e59db0fd295853a0f1f55d0699
