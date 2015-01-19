@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 19 Jan 2015 10:39:21 -0000
-Message-Id: <160433025902.22617.9348074645888472646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 19 Jan 2015 10:52:59 -0000
+Message-Id: <160433025910.22617.3654624366159303659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/devel
-    old: 65fe3204c29eec478c9781553095bbd759e05099
-    new: 9a0b319b8593602a2337b12e9f4866c22a27bc38
-  - ref: refs/heads/master
-    old: 693a30b8f19a964087a3762d09fb2e1cbad6b0d4
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-  - ref: refs/heads/next_master
-    old: 35393dcb2ed331e8698a548fbba8042457f5fd32
-    new: a0d4287f787889e59db0fd295853a0f1f55d0699
+  - ref: refs/tags/renesas-drivers-2015-01-19-v3.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: bb666dd860e9552705a5e3ca6f7f22ded040fbf8
+  - ref: refs/tags/renesas-devel-20150119-v3.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: daedf6e9c15afc403a7a65727ff8907f0946be00
+  - ref: refs/tags/v3.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
