@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 19 Jan 2015 17:20:45 -0000
-Message-Id: <160433026342.22617.10898698835013593228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 19 Jan 2015 17:41:36 -0000
+Message-Id: <160433026349.22617.12615488610416616463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 188c901941efd43cbf21e8f4f9e9a276536b989c
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-  - ref: refs/tags/v3.19-rc5
+  - ref: refs/tags/omap-for-v3.20/drop-legacy-3517
     old: 0000000000000000000000000000000000000000
-    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
+    new: 896304aeff973e046b79bc103124d469f5390250
