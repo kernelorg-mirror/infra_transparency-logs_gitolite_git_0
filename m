@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 19 Jan 2015 05:12:25 -0000
-Message-Id: <160433025669.22617.14023414605716631921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Mon, 19 Jan 2015 05:44:33 -0000
+Message-Id: <160433025679.22617.1103207661377827860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d3e5604ea3af4caa65d134abb35a085cf9c4403d
-    new: db5a817fb0197f320d292f4050bd158fa98f7664
+  - ref: refs/heads/tick/clkevt-set-dev-mode-v2
+    old: 2650c6ac8e278d1a2c015429a21a683e5840efe3
+    new: 85f9d683703cf8d24e73c59e3fb2bd8084c8859c
