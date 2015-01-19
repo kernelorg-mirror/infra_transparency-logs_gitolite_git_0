@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 19 Jan 2015 10:53:40 -0000
-Message-Id: <160433025929.22617.10362202216167357812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 19 Jan 2015 10:53:52 -0000
+Message-Id: <160433025938.22617.12520679783026674291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/perf/build_6
-    old: 0000000000000000000000000000000000000000
-    new: 39e3eaa7e5fe27b9746e3fa412dc76d0fd06f899
+  - ref: refs/heads/master
+    old: 36fe5a8f03d103c0606cea3d1e8fda330c74fb0a
+    new: bb666dd860e9552705a5e3ca6f7f22ded040fbf8
