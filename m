@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 20 Jan 2015 15:59:14 -0000
-Message-Id: <160433028077.22617.17615883429588325574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Tue, 20 Jan 2015 15:59:47 -0000
+Message-Id: <160433028085.22617.9709697037484277505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/for-next
-    old: cbd5bdf0a2fd95d64422620f4b72e8365281f159
-    new: cdf6f3a2ea29ee20739629b990fe30a89129d411
+  - ref: refs/tags/master-2015-01-20
+    old: 999e2f00fd3cd32ed3b1b0974c6d2a63e093898e
+    new: 0000000000000000000000000000000000000000
