@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 20 Jan 2015 19:19:08 -0000
-Message-Id: <160433028407.22617.1573849596918554771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 20 Jan 2015 19:23:29 -0000
+Message-Id: <160433028418.22617.17033427390143663262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/devel/for-linus-3.20
-    old: e64ca0e245889cc0faca08df0ffcbf888b0f9615
-    new: 94dd85f6a0688245dbb5a452a86a2a545dee96c1
+  - ref: refs/heads/master
+    old: 5cfae8cc10df4f66c88045cfefbce6c28fd38366
+    new: cd01790a2d14d3ee5cd375a3bf79f510fc90f27e
