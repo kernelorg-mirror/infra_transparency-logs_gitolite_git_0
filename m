@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 20 Jan 2015 09:13:35 -0000
-Message-Id: <160433027394.22617.17396979673853152686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Tue, 20 Jan 2015 09:14:24 -0000
+Message-Id: <160433027404.22617.16714847899468043018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/topic/pci-cleanup
-    old: 4ad726b1162dc1351fbb7dc620dc634b1e1b7101
-    new: f77b7a519201ad3158db4a264d19c0121e71d769
+  - ref: refs/heads/master
+    old: f50a4caf088ed75a49b399806e4dd1ac35df8a01
+    new: 4a6fc9d741fc2187176f53cc0009787f5173fde5
