@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Tue, 20 Jan 2015 17:45:34 -0000
-Message-Id: <160433028216.22617.5177823217922256359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 20 Jan 2015 17:59:49 -0000
+Message-Id: <160433028227.22617.17240649601396613769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/v3.19-rc5
+  - ref: refs/tags/omap-for-v3.20/defconfig-modular
     old: 0000000000000000000000000000000000000000
-    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
+    new: f5d9c068b1c728cd6f1f46be11de347210e81d28
