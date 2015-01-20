@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 20 Jan 2015 07:43:14 -0000
-Message-Id: <160433027181.22617.6431472413970286042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 20 Jan 2015 07:49:20 -0000
+Message-Id: <160433027189.22617.5644728932190377214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: 5ec066a71b540382b4716492ac0b932ae714445b
-    new: 446770db374eb19ff00d206740349dfb0882d5db
+  - ref: refs/tags/next-20141020
+    old: 150e59631499272adc809bc7311767a8867c65a4
+    new: 0000000000000000000000000000000000000000
