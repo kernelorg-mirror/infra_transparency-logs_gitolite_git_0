@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Tue, 20 Jan 2015 13:14:08 -0000
-Message-Id: <160433027717.22617.9500011690040752001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 20 Jan 2015 13:21:27 -0000
+Message-Id: <160433027727.22617.10150786274409133827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/might-rebase/ipmodify
-    old: 9a17bd528c76e94bbfb67fbe85d866fd93d979e1
-    new: b51fcc41bde67b15d5c60f5eb24deff397219d33
+  - ref: refs/heads/master
+    old: a473657eacea3a43c4e6de78ba1dd618aa080627
+    new: ce9f568c25cc444a8796c599f2539864ab666d5f
