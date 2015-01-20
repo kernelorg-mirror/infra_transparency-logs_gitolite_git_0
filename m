@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 20 Jan 2015 14:30:29 -0000
-Message-Id: <160433027880.22617.5341005866321596846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 20 Jan 2015 14:41:01 -0000
+Message-Id: <160433027893.22617.3181860758451092650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/dwc3-vbus-contention
-    old: 4f990760e6253b5e05b026c4928e9063f1b86b48
-    new: 3679c5dfd3ae34f1c91043a59cebe3ac0a735ff4
+  - ref: refs/tags/sound-3.19-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 3af9f6de05403e718ed0cb5d24d115e87be0d95a
