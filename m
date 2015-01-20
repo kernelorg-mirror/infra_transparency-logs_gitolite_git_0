@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 20 Jan 2015 17:21:05 -0000
-Message-Id: <160433028197.22617.14951981696631562810@gitolite.kernel.org>
+Date: Tue, 20 Jan 2015 17:21:55 -0000
+Message-Id: <160433028208.22617.6099539500977874178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: dhowells
 repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
   - ref: refs/heads/file-pin
-    old: 643ed86175e2706cd569a45e72944a45891ca8ec
-    new: ce447de2ad017953fbe764c9610bb04d0b126cd4
+    old: ce447de2ad017953fbe764c9610bb04d0b126cd4
+    new: 0fd4e58703337f13c5d4d90bddca327a7a9453fd
