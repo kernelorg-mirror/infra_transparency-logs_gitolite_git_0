@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Tue, 20 Jan 2015 10:37:20 -0000
-Message-Id: <160433027464.22617.2988473546322771406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 20 Jan 2015 10:41:14 -0000
+Message-Id: <160433027474.22617.15402873076713210056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-usb-next-test
-    old: dc0ff0e665ff1be5c06664e26ecba614f0263f06
-    new: 00034d1fd6c08e898b34966a81046e7ab082a9b8
+  - ref: refs/heads/master
+    old: 027a4610a720be05e0fe0b9fd74ecceabf46c9d4
+    new: 91ce0439f562f76b6f7895afd37116f6fed82ae9
