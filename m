@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 20 Jan 2015 13:36:50 -0000
-Message-Id: <160433027748.22617.14052751018849247060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Tue, 20 Jan 2015 14:02:44 -0000
+Message-Id: <160433027758.22617.1459875654932299856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 9d34cfdf47963905d792ae9c000efa522739abe4
-    new: 32c6590d126836a062b3140ed52d898507987017
+  - ref: refs/heads/for-3.20/livepatching-core
+    old: 99590ba565a22c9f58f7528a94881d0455eef018
+    new: 32b7eb877165fdb29f1722071c6c64ced1789014
+  - ref: refs/heads/for-next
+    old: 99590ba565a22c9f58f7528a94881d0455eef018
+    new: 32b7eb877165fdb29f1722071c6c64ced1789014
