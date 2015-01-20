@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mturquette/linux
-Date: Tue, 20 Jan 2015 18:13:57 -0000
-Message-Id: <160433028280.22617.1207284080117704679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 20 Jan 2015 18:16:51 -0000
+Message-Id: <160433028290.22617.13375457352961525648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mturquette
-repo: pub/scm/linux/kernel/git/mturquette/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/clk-next
+  - ref: refs/tags/omap-for-v3.20/dt-pt2
     old: 0000000000000000000000000000000000000000
-    new: ec6415dc4160c3b312c0ac6143e5f587837bbd1f
+    new: 2a339e5786bc219d453d235ee644adca8da88158
