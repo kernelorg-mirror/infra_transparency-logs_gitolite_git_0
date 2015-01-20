@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Tue, 20 Jan 2015 14:02:44 -0000
-Message-Id: <160433027758.22617.1459875654932299856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 20 Jan 2015 14:14:39 -0000
+Message-Id: <160433027768.22617.10399949858942434658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-3.20/livepatching-core
-    old: 99590ba565a22c9f58f7528a94881d0455eef018
-    new: 32b7eb877165fdb29f1722071c6c64ced1789014
   - ref: refs/heads/for-next
-    old: 99590ba565a22c9f58f7528a94881d0455eef018
-    new: 32b7eb877165fdb29f1722071c6c64ced1789014
+    old: 3b15d0d505de859908ba2a6959db59c0aed6910a
+    new: b4b33f9d64c3edcdcbea874acdc1e9626fd961f1
+  - ref: refs/heads/master
+    old: d66093d99323dae3f5096a8a3d2b27008f360266
+    new: acdfa5068bdc4a8a6d987710dcfe0b177fc09642
