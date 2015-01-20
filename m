@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 20 Jan 2015 20:47:17 -0000
-Message-Id: <160433028493.22617.12089138963770844449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 20 Jan 2015 20:54:21 -0000
+Message-Id: <160433028504.22617.1112286611977034057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/testing
-    old: dfa6b6caeb0efb5b20da49851024a61cc55e8c7c
-    new: 0dc4bdee3f4d20100fe5379cb5eae7b3c9d05e79
+  - ref: refs/heads/for-next
+    old: 18ee8caca0682899a5939059e40abadd783b6191
+    new: f5a4d5d3a4605decd2e7780bda8128d0e94716a3
