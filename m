@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Tue, 20 Jan 2015 16:02:12 -0000
-Message-Id: <160433028102.22617.16358460001042170841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Tue, 20 Jan 2015 16:05:36 -0000
+Message-Id: <160433028111.22617.18375566984241168611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/master
-    old: 188c901941efd43cbf21e8f4f9e9a276536b989c
-    new: 06efe0e54018cb19cf0807447dc3ac747ffcfd1c
-  - ref: refs/heads/tmp
-    old: 8f8afbe75deafbef5de0ce2695ad3c758c9753d5
-    new: 885f6cd459e5f4b55b4499f448dc654631aad4d9
+  - ref: refs/heads/next
+    old: ddeeefe2dfbe1fa6b116b9362b1bec465b64c873
+    new: 86d68a58d00db3770735b5919ef2c6b12d7f06f3
