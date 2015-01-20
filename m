@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 20 Jan 2015 21:24:16 -0000
-Message-Id: <160433028514.22617.11908649101334889956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 20 Jan 2015 21:50:03 -0000
+Message-Id: <160433028522.22617.3860344779600094653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/f21
-    old: cee4bbcca4614d283a29ed502829e8c0e96f4229
-    new: 486f7bf9ee412693675a09dcad6a2a255ff2776c
-  - ref: refs/tags/kernel-3.18.3-201.fc21
+  - ref: refs/heads/for-next
+    old: d7b582d9511802f6835933f153e33e49dddb1048
+    new: 7070fe4f971f9c8d640ea8696056478241316f64
+  - ref: refs/heads/master
+    old: fc7f0dd381720ea5ee5818645f7d0e9dece41cb0
+    new: 06efe0e54018cb19cf0807447dc3ac747ffcfd1c
+  - ref: refs/heads/for-3.20/bdi
     old: 0000000000000000000000000000000000000000
-    new: 499aca32ff5de327d1a6c9a96d69684266988186
+    new: df0ce26cb4ee8bc233d50213b97213532aff0a3c
