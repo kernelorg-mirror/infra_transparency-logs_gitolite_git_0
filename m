@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 20 Jan 2015 18:24:01 -0000
-Message-Id: <160433028312.22617.7260899103349980214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Tue, 20 Jan 2015 18:28:46 -0000
+Message-Id: <160433028323.22617.2061190655110784550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/queue
-    old: 7276030a082c9c33150e5900a80e26c6e3189b16
-    new: 4fa96afd94a9bb29135d6e2e8fdb527e58f4fd5c
+  - ref: refs/heads/ps3-queue
+    old: 998d4b61f2f0203994b6e664efd1d7b6d6ff403b
+    new: 5e4c9b30b0854ef7bd871bef505000646b4c8f4d
