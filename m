@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 20 Jan 2015 18:16:51 -0000
-Message-Id: <160433028290.22617.13375457352961525648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 20 Jan 2015 18:23:43 -0000
+Message-Id: <160433028301.22617.5550023267749622199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/omap-for-v3.20/dt-pt2
-    old: 0000000000000000000000000000000000000000
-    new: 2a339e5786bc219d453d235ee644adca8da88158
+  - ref: refs/heads/testing/queue
+    old: d505ac38a8148158312b9dc2d0dc83a75fe405b0
+    new: e765d1321d4e13e7bdd35676e0536ab5edf8a01b
