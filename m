@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Wed, 21 Jan 2015 14:23:08 -0000
-Message-Id: <160433029036.22617.8269598828450405298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Wed, 21 Jan 2015 14:26:27 -0000
+Message-Id: <160433029043.22617.415079629295007141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/for-3.20/livepatching-core
-    old: 3c33f5b99d688deafd21d4a770303691c7c3a320
-    new: dbed7ddab967550d1181633e8ac7905808f29a94
-  - ref: refs/heads/for-next
-    old: 3c33f5b99d688deafd21d4a770303691c7c3a320
-    new: dbed7ddab967550d1181633e8ac7905808f29a94
+  - ref: refs/heads/arm/perf/platform-updates
+    old: 0000000000000000000000000000000000000000
+    new: 89060ec8cb5de21692073c99c5c747910a586ffc
