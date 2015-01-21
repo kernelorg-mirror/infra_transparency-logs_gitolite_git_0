@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Wed, 21 Jan 2015 21:40:15 -0000
-Message-Id: <160433029357.22617.10579700116275845121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Wed, 21 Jan 2015 21:43:39 -0000
+Message-Id: <160433029368.22617.12808662192980943068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/testing
-    old: b0d12ae3735bd6338cc084e664ce29e854b47888
-    new: 53e4fe4ccd9cfc18cabe157fe1e141960a89742c
+  - ref: refs/tags/linux-can-fixes-for-3.19-20150121
+    old: 1f995ad0d52fdb32e5fd445603b88e8aad9f10d7
+    new: 3fa042cf209931a70271e3870036d1b32593e69a
