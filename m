@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 21 Jan 2015 23:18:31 -0000
-Message-Id: <160433029431.22617.17695287922604433290@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Wed, 21 Jan 2015 23:35:56 -0000
+Message-Id: <160433029442.22617.7961578201171503583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/perf/threaded-v2
-    old: 0d6f8e20ca130a3ad4eda0c2c36fd846a8e53dfc
-    new: 642717d69ad62d9225052f7a65e5f4b6d2d3f73e
+  - ref: refs/tags/for-v3.20/omap-hwmod-a
+    old: 0000000000000000000000000000000000000000
+    new: 5343fb77f8578c3ade60bfef6e1d85d92d5d8a1a
