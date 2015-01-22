@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Thu, 22 Jan 2015 17:08:24 -0000
-Message-Id: <160433030230.22617.13921869737778449059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
+Date: Thu, 22 Jan 2015 17:10:56 -0000
+Message-Id: <160433030237.22617.9896098795314106361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: glikely
+repo: pub/scm/linux/kernel/git/glikely/linux
 changes:
-  - ref: refs/heads/at91-3.20-cleanup
-    old: 29ee506d0d56f6d39cc237de2512f9cb5629cbf7
-    new: 25b3e3361733568cdb3187721d3f873e35c5d331
+  - ref: refs/heads/devicetree/next
+    old: c46ca3c8310b61d253a39ff1375ea97912794cd1
+    new: fca8ba4ee24d17f8845ed1c8edcc3fd81c4650c2
