@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 22 Jan 2015 18:57:11 -0000
-Message-Id: <160433030307.22617.81927199717328388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
+Date: Thu, 22 Jan 2015 19:15:33 -0000
+Message-Id: <160433030318.22617.10717600234982689530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/efitools
 changes:
   - ref: refs/heads/master
-    old: b942c653ae265abbd31032f3b4f5f857e5c7c723
-    new: f8de05ca38b7bce4079b52002a6817e9582e3e01
+    old: ede47075ba54791245e3bbf20a7e740eb1d91b33
+    new: 387eff5b0b27631a50b03c10df6d87c069cabc40
