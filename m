@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 22 Jan 2015 22:14:49 -0000
-Message-Id: <160433030623.22617.16465221202091134725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Thu, 22 Jan 2015 22:19:19 -0000
+Message-Id: <160433030631.22617.6214412436095860688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: c6d787ebf33f8da8cde83ad82ffb4991be46db5a
-    new: a0442ec0b0ab013ff3f6185ca02f05603a6529de
-  - ref: refs/heads/linux-next
-    old: 72563a34813bf894552cf96d96c9b9e5b735f695
-    new: a0442ec0b0ab013ff3f6185ca02f05603a6529de
+  - ref: refs/heads/master
+    old: 1b544cb8ef57456c90770b6c5b3647fb8d43b4e0
+    new: 1587addf40f61d8f5db26c4fee229372815fd9df
