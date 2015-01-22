@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 22 Jan 2015 12:35:45 -0000
-Message-Id: <160433029994.22617.18290845279671356400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Thu, 22 Jan 2015 13:19:28 -0000
+Message-Id: <160433030002.22617.13942170956092739183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/quota_interface
-    old: 9ba4f6c1cc8a43d25369db0f43af9220bfcd1b92
-    new: 72608874f6ff19e96712298ae83ed433d7d9ded1
+  - ref: refs/heads/master
+    old: bc48a51c2a29e231256c2f96daf80c2b7a45f390
+    new: 6b03e32d575917d048875a182bd2dd8924036000
