@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 22 Jan 2015 00:50:13 -0000
-Message-Id: <160433029519.22617.15050524527479646363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Thu, 22 Jan 2015 00:52:24 -0000
+Message-Id: <160433029530.22617.10933033497829685566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: b84ae7177ca5da893608c0e55909e17b34621dbf
-    new: c6d787ebf33f8da8cde83ad82ffb4991be46db5a
+  - ref: refs/tags/fixes-for-linus
+    old: 447a55fea65010824295d605109f4bbbf1cd7ac2
+    new: c6ce7f0e32f256b94d2034c388d75ffe8955031e
