@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 22 Jan 2015 17:21:46 -0000
-Message-Id: <160433030266.22617.7346612655608962816@gitolite.kernel.org>
+Date: Thu, 22 Jan 2015 17:22:00 -0000
+Message-Id: <160433030276.22617.4848997540482723755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kdave
 repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/dev/set-otime
-    old: 0000000000000000000000000000000000000000
-    new: 13eb6036e267cea27f98db62ce5eaf1a2c30c077
+  - ref: refs/heads/master
+    old: f800c25b7a762d445ba1439a2428c8362157eba6
+    new: b942c653ae265abbd31032f3b4f5f857e5c7c723
