@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Fri, 23 Jan 2015 23:44:46 -0000
-Message-Id: <160433031909.22617.2027857515604464570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 23 Jan 2015 23:50:19 -0000
+Message-Id: <160433031921.22617.2357723256312863447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/crypto
-    old: 1f9639c5fcb5ffbe24023053f23f99dda2172ade
-    new: dfc8aa97bd527d156f6e7ee3f0286af2229be45d
+  - ref: refs/heads/pci/resource
+    old: 06a7714dfc54173609447182c6b0c5c524b68034
+    new: 16b036af31e1456cb69243a5a0c9ef801ecd1f17
