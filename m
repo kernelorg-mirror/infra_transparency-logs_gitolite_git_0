@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 23 Jan 2015 14:20:46 -0000
-Message-Id: <160433031354.22617.13753657239969564059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Fri, 23 Jan 2015 14:35:30 -0000
+Message-Id: <160433031365.22617.14309583719055500604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/master
-    old: 575b1177447b596fd64e0d5efc3f989104476f73
-    new: 7f0bfdad528409b0112bff5580537645978de302
+  - ref: refs/heads/v3.20-next/dt-samsung
+    old: 079a9289e95e03e5a02b4779631a47a72358b995
+    new: 23c76dc666471dce5ce71b620839d2465723a7c9
