@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 23 Jan 2015 16:15:28 -0000
-Message-Id: <160433031488.22617.13698982085314695018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Fri, 23 Jan 2015 16:17:03 -0000
+Message-Id: <160433031495.22617.85252965184364963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/dm-for-3.19
-    old: 5164bece1673cdf04782f8ed3fba70743700f5da
-    new: a59db67656021fa212e9b95a583f13c34eb67cd9
+  - ref: refs/tags/master-2015-01-23
+    old: 0000000000000000000000000000000000000000
+    new: 529299dc817926c5526d43e11aba2c77ef8b06e0
