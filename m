@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Fri, 23 Jan 2015 16:02:02 -0000
-Message-Id: <160433031465.22617.5818456717897157100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
+Date: Fri, 23 Jan 2015 16:12:46 -0000
+Message-Id: <160433031473.22617.6759027145674064488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: glikely
+repo: pub/scm/linux/kernel/git/glikely/linux
 changes:
-  - ref: refs/heads/master
-    old: 42a6d4ff7d5ce47cfc719d4be14bc9821bc39506
-    new: ed941aff23f973f1a9026c90be186bb3b11fa4a1
+  - ref: refs/tags/devicetree-for-linus
+    old: 34632a3eecc45e54f305f3b4a4bce8c290d2efe1
+    new: 0ce26d0639baac4c73cfa444f627bbe4cff83a2b
