@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 23 Jan 2015 10:48:35 -0000
-Message-Id: <160433030998.22617.9747308328919266082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Fri, 23 Jan 2015 10:51:18 -0000
+Message-Id: <160433031009.22617.18121151611759590376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/heads/master
-    old: 985e88b13a25599eeb46b03c123531a5a11ac1cd
-    new: c5309ba78742483514b8f7e447ebe56685894298
+  - ref: refs/heads/for-next
+    old: 2d04ed422d38a8fac729eaf36fc0895fb15d573d
+    new: 8fc8f4d57c8d146971e4d1456f8e93a22e1487c3
