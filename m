@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 23 Jan 2015 13:40:07 -0000
-Message-Id: <160433031235.22617.6048800002147448220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Fri, 23 Jan 2015 13:42:03 -0000
+Message-Id: <160433031245.22617.17813572780024094659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/dev/set-otime
-    old: 13eb6036e267cea27f98db62ce5eaf1a2c30c077
-    new: 4f9597f9d0a3250b7a15646f4d433de12fc4c734
+  - ref: refs/heads/at91-3.20-dt
+    old: 1de77b7f904ad53bd16a1ca790caf149ef0d7454
+    new: e684f73488e9a055e38f1e083ac390f350e3531e
