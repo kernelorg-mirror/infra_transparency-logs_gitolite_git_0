@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 23 Jan 2015 12:00:21 -0000
-Message-Id: <160433031102.22617.9889663613359628011@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 23 Jan 2015 12:12:47 -0000
+Message-Id: <160433031109.22617.8870486559078346405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/devel/for-linus-3.20
-    old: 94dd85f6a0688245dbb5a452a86a2a545dee96c1
-    new: 144c61ad355a4f31a45a2cd91c808020c4322374
+  - ref: refs/heads/keys-next
+    old: b2d1965dcea148100ffc4e7199470bf5fad13871
+    new: e994393acd65e729a574aaca466eab22b5b39cc6
+  - ref: refs/tags/keys-next-20150123
+    old: 0000000000000000000000000000000000000000
+    new: 4eb169daf61e5ad457d0cebe20b5b5dbf6a4b6f6
