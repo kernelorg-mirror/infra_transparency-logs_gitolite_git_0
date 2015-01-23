@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luca/chromiumos-intel
-Date: Fri, 23 Jan 2015 16:28:49 -0000
-Message-Id: <160433031541.22617.6461041657449650285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Fri, 23 Jan 2015 16:34:34 -0000
+Message-Id: <160433031548.22617.31892679459341094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/luca/chromiumos-intel
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/chromiumos-3.10
-    old: 0000000000000000000000000000000000000000
-    new: 9ffe17687f281f9d3242c237682d2db2fb5103c4
+  - ref: refs/heads/qcom/soc
+    old: ae0a6075c046f9c8dbac18f53a779592f97b402e
+    new: 0000000000000000000000000000000000000000
