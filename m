@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Sat, 24 Jan 2015 05:08:49 -0000
-Message-Id: <160433032082.22617.17945445187277132398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sat, 24 Jan 2015 05:33:00 -0000
+Message-Id: <160433032090.22617.9803231534525264952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/v3.20-samsung-cpuidle
-    old: 0000000000000000000000000000000000000000
-    new: 18acbd8fd39b42488f8fa2e38b99e8c1a7dd970c
+  - ref: refs/heads/master
+    old: b1004a59e949201ff6acc5d43938b7f68e144df3
+    new: 35bc544622d75108487096af0b2ea423ab648a8a
