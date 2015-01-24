@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Sat, 24 Jan 2015 15:59:01 -0000
-Message-Id: <160433032191.22617.17180076106960502136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
+Date: Sat, 24 Jan 2015 16:32:27 -0000
+Message-Id: <160433032202.22617.12463014267035304988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: jdelvare
+repo: pub/scm/linux/kernel/git/jdelvare/staging
 changes:
-  - ref: refs/heads/linux-3.8.y
-    old: cb5193234857ee2b19ed864a1d9bbed4935da17d
-    new: 69368f503a0dd9b3f5e8a3ba2285084deebc2a77
-  - ref: refs/tags/v3.8.13.38
-    old: 0000000000000000000000000000000000000000
-    new: 69368f503a0dd9b3f5e8a3ba2285084deebc2a77
+  - ref: refs/heads/hwmon-for-linus
+    old: ead82d6792ef5c600d535bca6ec50a4da14ff7c7
+    new: 86c725e3c5a6baa5316787e0b017d8ac8b0facd8
+  - ref: refs/heads/master
+    old: 4b660a7f5c8099d88d1a43d8ae138965112592c7
+    new: f8de05ca38b7bce4079b52002a6817e9582e3e01
