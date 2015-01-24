@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 24 Jan 2015 04:48:33 -0000
-Message-Id: <160433032065.22617.5745539804241040304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Sat, 24 Jan 2015 05:00:56 -0000
+Message-Id: <160433032074.22617.4922497285139880199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 789d10deed251bd8ffd40fb663d2d10f79ea13a5
-    new: a9fa3dabeacc96a7dcb2fdc98a974ba5b23d6fba
-  - ref: refs/heads/master
-    old: eaa27f34e91a14cdceed26ed6c6793ec1d186115
-    new: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
+  - ref: refs/heads/for-next
+    old: 9663ad71912bc6216b757090028017fb868c7ff6
+    new: 9b20e28716aa6c3396781d56e3bcab763638adc7
+  - ref: refs/heads/v3.20-next/cleanup-samsung
+    old: 32b0aa9aaeb4a493135ea6368a614aa89c3c5488
+    new: d50b9e2e788dce9b120b5ac1140f0cdd1bf905eb
+  - ref: refs/heads/v3.20-next/dt-samsung-2
+    old: 0000000000000000000000000000000000000000
+    new: 6591a02e17e6d6587c3cf7588d523fa6f26b584a
+  - ref: refs/heads/v3.20-next/dt-samsung-clk
+    old: 0000000000000000000000000000000000000000
+    new: 06e20bd1cfdb571f485906beafa0b8e2f4f26056
+  - ref: refs/heads/v3.20-samsung-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 39ecb024e9727c9c29765ca233bdca91c8589d01
