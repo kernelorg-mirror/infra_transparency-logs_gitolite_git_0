@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 24 Jan 2015 18:23:26 -0000
-Message-Id: <160433032263.22617.15036201638068149540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 24 Jan 2015 19:32:57 -0000
+Message-Id: <160433032274.22617.5093897532190919163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: f819f81b442885ed046072956c6ff29e8c0d8047
-    new: f2172ab8dbb03ca2f3e680047ef65a355a8244b8
+  - ref: refs/heads/timers-urgent-for-linus
+    old: a5fd9733a30d18d7ac23f17080e7e07bb3205b69
+    new: 5fbaba8603d5bbc9e40bcb970bae64cb7e093755
