@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 26 Jan 2015 01:57:26 -0000
-Message-Id: <160433033027.22617.9071268782567189384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 26 Jan 2015 02:02:31 -0000
+Message-Id: <160433033034.22617.16000353010217283885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: a5f799af9819876c5d1dc9d77dc3ee9f12171b65
-    new: 01f9bc6deed3f9f14c8129efd0ffc100e7a0e6d0
+  - ref: refs/heads/ftrace/tracefs
+    old: daac11caf3824917dd8edda5f398e4c854d1b140
+    new: 3fe418dc815ac8db91301ad1dffb31c8b81cbe67
