@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 26 Jan 2015 17:44:27 -0000
-Message-Id: <160433034085.22617.13012867827579008589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Mon, 26 Jan 2015 17:59:52 -0000
+Message-Id: <160433034092.22617.16056958392801797754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 178c0f0f65a4dd30c94922460593741a14422134
-    new: 1228bddaf9c04a50ebd9375795bc5d660aac5143
+  - ref: refs/heads/sched/fixes
+    old: e21881b265e6bd1af9be743148312736253beae6
+    new: 89d3dbf6bd85737cbf462a4c7092c5ee0a7ee11f
