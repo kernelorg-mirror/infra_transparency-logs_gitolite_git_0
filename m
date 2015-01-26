@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Mon, 26 Jan 2015 13:19:57 -0000
-Message-Id: <160433033814.22617.4779503810029535819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 26 Jan 2015 13:27:38 -0000
+Message-Id: <160433033821.22617.12650528407546681974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/since-3.18
-    old: f523fb932a6be24a2ce166cbd8718a86cb96efa6
-    new: 0102a5ed9405aea8b86b14a39c190951059b7d0c
+  - ref: refs/heads/master
+    old: 04cbd7ec116a8e45eebfb1b8393c8838e5e150c2
+    new: 499a424d0e776a60268644dc5e5dee80ca769611
