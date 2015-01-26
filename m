@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 26 Jan 2015 12:49:26 -0000
-Message-Id: <160433033726.22617.2196439669608950208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 26 Jan 2015 12:50:19 -0000
+Message-Id: <160433033736.22617.13227162907135251816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/tags/v3.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
-  - ref: refs/tags/v3.19-rc6
-    old: 0000000000000000000000000000000000000000
-    new: d84422ebc1dc4397355e56ea36a8605089afd12a
+  - ref: refs/heads/next
+    old: 63a0eb7891bdf3ef32ecb6b01eb09106df646c10
+    new: bfd33c4b4b1ac718d481efee10f3a16d88757577
