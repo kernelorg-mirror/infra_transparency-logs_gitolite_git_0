@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/queue
-Date: Mon, 26 Jan 2015 21:36:43 -0000
-Message-Id: <160433034362.22617.4326999965560057858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 26 Jan 2015 22:06:41 -0000
+Message-Id: <160433034370.22617.291618647568993432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/queue
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: 0aee553fb4112ce91e0991cb66b6b6945df51358
-    new: 26e8fa59846e612f512544f01a568f1bcd9ee3b0
+  - ref: refs/heads/testing
+    old: 03975bb61d6f16cb633e15bda4048d94981e0b16
+    new: 453142df5c0e84434a3011978d857b5571b8cf66
