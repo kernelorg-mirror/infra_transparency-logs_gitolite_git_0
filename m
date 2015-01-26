@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Mon, 26 Jan 2015 15:18:05 -0000
-Message-Id: <160433033960.22617.1955950547638303235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 26 Jan 2015 15:20:06 -0000
+Message-Id: <160433033970.22617.12224039131877712710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/perf/threaded-v2
-    old: c9b54b3b2a16a427a5fe7324caa9a6018ff5ab43
-    new: f3daa0c3139557f8a73d1805f37e4a472ce6d4af
+  - ref: refs/heads/bleeding-edge
+    old: 81ed9f5411fc0d22263f40c70efd8f19369f57e2
+    new: 69b838b0f0c845fa529ea66e3fea5f0f1a5ea3be
+  - ref: refs/heads/linux-next
+    old: 81ed9f5411fc0d22263f40c70efd8f19369f57e2
+    new: 69b838b0f0c845fa529ea66e3fea5f0f1a5ea3be
