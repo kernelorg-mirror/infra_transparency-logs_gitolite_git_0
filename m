@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 26 Jan 2015 01:33:26 -0000
-Message-Id: <160433033007.22617.9809783961843325339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 26 Jan 2015 01:33:42 -0000
+Message-Id: <160433033017.22617.15869426783280902028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 88f6ffe449fc1c92725615348b63c4b59bb50921
-    new: a5f799af9819876c5d1dc9d77dc3ee9f12171b65
+    old: 440e996095586967c39adb623e8428c435d59fa0
+    new: 71a59b12727316f6d3c1cf4335bc2eaecb86da25
