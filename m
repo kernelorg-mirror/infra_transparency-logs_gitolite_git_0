@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 26 Jan 2015 07:55:49 -0000
-Message-Id: <160433033285.22617.13255726646650344840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 26 Jan 2015 08:01:25 -0000
+Message-Id: <160433033293.22617.2787589927165085294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
   - ref: refs/heads/master
-    old: b0a1ba59921eaaa9cb8f97bb35f2e6870fcdfedc
+    old: 06efe0e54018cb19cf0807447dc3ac747ffcfd1c
     new: 03a605804bc4521ff2dfee17090eb12582936402
