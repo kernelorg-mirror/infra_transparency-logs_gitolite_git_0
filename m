@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Mon, 26 Jan 2015 11:13:26 -0000
-Message-Id: <160433033580.22617.8369071308696680592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 26 Jan 2015 11:13:42 -0000
+Message-Id: <160433033591.22617.3249128864230942547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/efi-debug
-    old: 0000000000000000000000000000000000000000
-    new: 5ee23f012e8a04e4e31427dd6e0beef1a6105373
+  - ref: refs/heads/topic/samsung
+    old: e236d4d796f87d062f59af8004c8f485baf10b62
+    new: a59aa180ea56004a8dd6ece93699adf5eacdf4d9
