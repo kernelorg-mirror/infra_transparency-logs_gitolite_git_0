@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 26 Jan 2015 18:25:33 -0000
-Message-Id: <160433034131.22617.5334483958617336852@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Mon, 26 Jan 2015 19:01:35 -0000
+Message-Id: <160433034138.22617.15597779228707918652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/perf/tmp/core
-    old: 0000000000000000000000000000000000000000
-    new: 251bd2a26fffb15b233a23eacc858ce3e9e77062
+  - ref: refs/heads/master
+    old: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
+    new: 26bc420b59a38e4e6685a73345a0def461136dce
