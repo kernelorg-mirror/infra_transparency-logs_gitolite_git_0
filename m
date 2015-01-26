@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 26 Jan 2015 16:45:58 -0000
-Message-Id: <160433034025.22617.625975020637080903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
+Date: Mon, 26 Jan 2015 16:46:41 -0000
+Message-Id: <160433034032.22617.10144894141625525959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+repo: pub/scm/linux/kernel/git/tj/wq
 changes:
   - ref: refs/heads/master
     old: 06efe0e54018cb19cf0807447dc3ac747ffcfd1c
