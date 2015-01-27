@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 27 Jan 2015 18:46:03 -0000
-Message-Id: <160433035884.22617.13976259007584521965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 27 Jan 2015 18:51:18 -0000
+Message-Id: <160433035893.22617.5891568378271250377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: ff519ee4f1fc8d817ed75f1b64246828c55096a1
-    new: ab3091b607eed2dd8e2530cd8572eec29395011b
+  - ref: refs/heads/for-next
+    old: de4d822acd967c21a69e8f3343d5d85924c60d68
+    new: 4e1b5d9d2d84cd25496d28b8f48dfb7c76c3a1e5
