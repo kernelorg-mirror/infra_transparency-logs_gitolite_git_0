@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 27 Jan 2015 13:12:41 -0000
-Message-Id: <160433035119.22617.14654978476017256340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 27 Jan 2015 13:21:21 -0000
+Message-Id: <160433035128.22617.18316743923914696511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/for_autotest
-    old: 65e8afcbd0dbeb83af70f3ec245a43ef211fa0cd
-    new: 6d3d688cb72cb04b88016f81f1e2e03713efee01
-  - ref: refs/tags/for_autotest_next
-    old: 65e8afcbd0dbeb83af70f3ec245a43ef211fa0cd
-    new: 6d3d688cb72cb04b88016f81f1e2e03713efee01
-  - ref: refs/tags/for_upstream
-    old: 65e8afcbd0dbeb83af70f3ec245a43ef211fa0cd
-    new: 6d3d688cb72cb04b88016f81f1e2e03713efee01
+  - ref: refs/heads/master
+    old: 8157e47ad44c4b17e56cdc76165ec7752d4cf51c
+    new: 6d51e8ab69d85932056668a6fe704b29256dc471
