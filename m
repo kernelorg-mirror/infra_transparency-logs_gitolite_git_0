@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Tue, 27 Jan 2015 16:18:56 -0000
-Message-Id: <160433035359.22617.11435263679472762365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Tue, 27 Jan 2015 16:19:05 -0000
+Message-Id: <160433035370.22617.9034270690550993797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/tags/v3.10.66
+  - ref: refs/tags/v3.18.2
     old: 0000000000000000000000000000000000000000
-    new: 5e2152733f354c2ec2aa04e59deb920edae11db3
+    new: 61dd90857463040184a81b6fce305fccf4b9e5dd
