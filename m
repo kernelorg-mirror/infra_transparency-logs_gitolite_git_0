@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Tue, 27 Jan 2015 17:53:49 -0000
-Message-Id: <160433035644.22617.10576097012933435089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 27 Jan 2015 17:54:33 -0000
+Message-Id: <160433035652.22617.2565732489883775103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: b4fb539c9b087ac3f835f3ee5e047ca7f8b8d07c
-    new: 2a12e9747524dc719e0da9a9d8c382f957cc13de
+  - ref: refs/heads/topic/w-codec
+    old: a7834aa932e245a13fb2da59471672ca9bf3a7a5
+    new: 8d23dd9c66456686d85805100204c0a4db584425
