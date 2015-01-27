@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 27 Jan 2015 12:26:26 -0000
-Message-Id: <160433035079.22617.11765330853870456980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 27 Jan 2015 12:27:04 -0000
+Message-Id: <160433035087.22617.3694377769592987755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/pci
-    old: a95cf3a2bd498fcbf00e0ed4b0c81e4cec1c769f
-    new: b5193a20a047c22ffc45e548be8ef2b215bc78ab
+  - ref: refs/heads/master
+    old: d23823dd61516b279f75356a34b5b93397bc33b0
+    new: 8ea65f4a2dfaaf494ef42a16cbf2fea39b07450f
