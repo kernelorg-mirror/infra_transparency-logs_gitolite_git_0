@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 27 Jan 2015 16:54:23 -0000
-Message-Id: <160433035575.22617.6734190490043183622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/btrfs-progs
+Date: Tue, 27 Jan 2015 17:23:01 -0000
+Message-Id: <160433035581.22617.17529404401100962766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mason
+repo: pub/scm/linux/kernel/git/mason/btrfs-progs
 changes:
-  - ref: refs/heads/am43xx_pmu_support
-    old: a506eb3a0851b24394bfd09947901b436c896b2b
-    new: 278da265625e76652381b9bcf6c003a85943a1c8
+  - ref: refs/tags/v3.18.1
+    old: 0000000000000000000000000000000000000000
+    new: 3a37b53850104da62fd9bc7ca8a5bb0cca033992
+  - ref: refs/tags/v3.18.2
+    old: 0000000000000000000000000000000000000000
+    new: 563ff3b07d85517e3589a1f2e6f45a8265e3f071
