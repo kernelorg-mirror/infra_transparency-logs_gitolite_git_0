@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 27 Jan 2015 13:07:17 -0000
-Message-Id: <160433035111.22617.10472288441830485740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 27 Jan 2015 13:12:41 -0000
+Message-Id: <160433035119.22617.14654978476017256340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/draft_getrandom
-    old: a3d3f56c931c26c1eeb97abf47f97ee8745df418
-    new: cfe55b18c0a335b1f51fd0f3471565ede8d1f2e0
+  - ref: refs/tags/for_autotest
+    old: 65e8afcbd0dbeb83af70f3ec245a43ef211fa0cd
+    new: 6d3d688cb72cb04b88016f81f1e2e03713efee01
+  - ref: refs/tags/for_autotest_next
+    old: 65e8afcbd0dbeb83af70f3ec245a43ef211fa0cd
+    new: 6d3d688cb72cb04b88016f81f1e2e03713efee01
+  - ref: refs/tags/for_upstream
+    old: 65e8afcbd0dbeb83af70f3ec245a43ef211fa0cd
+    new: 6d3d688cb72cb04b88016f81f1e2e03713efee01
