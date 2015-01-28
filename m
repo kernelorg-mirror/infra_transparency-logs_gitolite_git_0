@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 28 Jan 2015 15:03:56 -0000
-Message-Id: <160433037321.22617.15235566542735797529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 28 Jan 2015 15:05:15 -0000
+Message-Id: <160433037330.22617.5978922252793497307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/irq/fixes-3.19
-    old: 0000000000000000000000000000000000000000
-    new: fbd6092e877e475f5498a6679be9fb9042768e18
+  - ref: refs/heads/for-next
+    old: 4e1b5d9d2d84cd25496d28b8f48dfb7c76c3a1e5
+    new: ce23f93cab9560ff6c09667ddafacdc323ce3273
