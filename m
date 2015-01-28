@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 28 Jan 2015 20:00:10 -0000
-Message-Id: <160433037911.22617.1355566786510046214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 28 Jan 2015 20:01:45 -0000
+Message-Id: <160433037923.22617.13391610328764192333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/pxa2xx
-    old: c039dd275e88989478abe5f28e4e15648c28ce33
-    new: 48421adfe7e9bb0f972ed22eaf0cba215dcc35bb
-  - ref: refs/heads/topic/fsl-dspi
-    old: 0000000000000000000000000000000000000000
-    new: 9298bc727385cd625cdda5e877bd3cba8acff668
-  - ref: refs/heads/topic/rockchip
-    old: 0000000000000000000000000000000000000000
-    new: 97cf56697a31e083c04aa3ec30710f24bbdac86f
-  - ref: refs/heads/topic/samsung
-    old: 0000000000000000000000000000000000000000
-    new: 75d30c51f8a841d4f40b76fb6ce23927f8f140cf
+  - ref: refs/heads/for-linus
+    old: 0374d9f65122f7061418e0c315a259e635fa94a6
+    new: 3da37939c2d8587f8e6a7e3cb134843b590b68de
+  - ref: refs/heads/for-next
+    old: 1e67f01044fa3b9d4d5bc02731678b77c975de9b
+    new: 6280b11acc8c15e311f1f522e656cccd26fe9ff3
