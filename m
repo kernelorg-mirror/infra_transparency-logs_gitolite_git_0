@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 28 Jan 2015 20:58:21 -0000
-Message-Id: <160433037985.22617.9742952045772837088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Wed, 28 Jan 2015 21:06:28 -0000
+Message-Id: <160433037996.22617.11507079487985931245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 7fac71bede6eb0854f761fadf8d8166f72626087
-    new: 91907c29c02f8ac81b1c4f7e62495b00cc005ed7
+  - ref: refs/heads/hdmi-dpms
+    old: 0000000000000000000000000000000000000000
+    new: 596db0f4cea7053803600048c5df484e5adccc45
