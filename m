@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Wed, 28 Jan 2015 13:34:09 -0000
-Message-Id: <160433037120.22617.16017105638202072849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 28 Jan 2015 13:48:08 -0000
+Message-Id: <160433037129.22617.3983382188165235299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: 2a12e9747524dc719e0da9a9d8c382f957cc13de
-    new: 70598ac292bce6e554cf0dc327426a7dbf92c65f
+  - ref: refs/heads/peak-next
+    old: 3bc771fbaed0cc62ac66a6d427dad915fd6d520e
+    new: 0000000000000000000000000000000000000000
