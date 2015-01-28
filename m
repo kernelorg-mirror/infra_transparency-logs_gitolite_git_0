@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 28 Jan 2015 19:59:55 -0000
-Message-Id: <160433037894.22617.13692218269016042974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 28 Jan 2015 20:00:03 -0000
+Message-Id: <160433037902.22617.10059630371886334776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/dwc
-    old: 0d274544bfee721b22b484a10b1480e237c0e258
-    new: acae254a8e08b9406e62d456000ebd1573af0cb6
-  - ref: refs/heads/topic/intel
-    old: a0a7c48fe1a6dc6cae7c589640443bbaaddc28b3
-    new: c33bd08d65d19288faaf779ff42453075da8f3ba
-  - ref: refs/heads/topic/pcm512x
-    old: ba5295e55dd941425b10924f4f5c7af6eac4a1cb
-    new: d11c2978bfbe97a4c29bd78b491c14f2debb36cd
-  - ref: refs/heads/topic/doc
+  - ref: refs/heads/topic/da9211
+    old: 076c3b8e03e2737659a89660bb8e54e13587d974
+    new: 8c7dd8bce05345ca5fe249b64782e8feeb3b9259
+  - ref: refs/heads/fix/qcom-rpm
     old: 0000000000000000000000000000000000000000
-    new: 2f1a11e624d0e8f02282204adfc2a1d374d49fb5
-  - ref: refs/heads/topic/wm8904
+    new: a412ec27957c9dc216b19d638c808d7ddfa2debd
+  - ref: refs/heads/topic/mode
     old: 0000000000000000000000000000000000000000
-    new: 4d4f175ac68207b0acd3c56c5e969d9d6d2887fb
+    new: 8460ef38872a89cf1f95b37ee2707ec32dc8ec0b
