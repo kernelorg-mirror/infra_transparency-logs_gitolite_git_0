@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 28 Jan 2015 20:00:03 -0000
-Message-Id: <160433037902.22617.10059630371886334776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 28 Jan 2015 20:00:10 -0000
+Message-Id: <160433037911.22617.1355566786510046214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/da9211
-    old: 076c3b8e03e2737659a89660bb8e54e13587d974
-    new: 8c7dd8bce05345ca5fe249b64782e8feeb3b9259
-  - ref: refs/heads/fix/qcom-rpm
+  - ref: refs/heads/topic/pxa2xx
+    old: c039dd275e88989478abe5f28e4e15648c28ce33
+    new: 48421adfe7e9bb0f972ed22eaf0cba215dcc35bb
+  - ref: refs/heads/topic/fsl-dspi
     old: 0000000000000000000000000000000000000000
-    new: a412ec27957c9dc216b19d638c808d7ddfa2debd
-  - ref: refs/heads/topic/mode
+    new: 9298bc727385cd625cdda5e877bd3cba8acff668
+  - ref: refs/heads/topic/rockchip
     old: 0000000000000000000000000000000000000000
-    new: 8460ef38872a89cf1f95b37ee2707ec32dc8ec0b
+    new: 97cf56697a31e083c04aa3ec30710f24bbdac86f
+  - ref: refs/heads/topic/samsung
+    old: 0000000000000000000000000000000000000000
+    new: 75d30c51f8a841d4f40b76fb6ce23927f8f140cf
