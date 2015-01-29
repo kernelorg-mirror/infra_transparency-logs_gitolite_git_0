@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 29 Jan 2015 08:03:59 -0000
-Message-Id: <160433038459.22617.13898123490931702315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Thu, 29 Jan 2015 08:07:14 -0000
+Message-Id: <160433038468.22617.14373510844569089459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/master
-    old: 91907c29c02f8ac81b1c4f7e62495b00cc005ed7
-    new: 2cc7c11a890099e539d1e195c293814bc2a103f7
+  - ref: refs/heads/tick/oneshot-stopped-v2
+    old: 0000000000000000000000000000000000000000
+    new: bf0665d7abee31f64f89148b6180853abddd6886
