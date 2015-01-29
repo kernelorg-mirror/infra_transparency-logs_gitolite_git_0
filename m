@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Thu, 29 Jan 2015 08:07:14 -0000
-Message-Id: <160433038468.22617.14373510844569089459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 29 Jan 2015 08:09:19 -0000
+Message-Id: <160433038475.22617.16188314536863452809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/tick/oneshot-stopped-v2
-    old: 0000000000000000000000000000000000000000
-    new: bf0665d7abee31f64f89148b6180853abddd6886
+  - ref: refs/tags/next-20141029
+    old: ec04999c9926981c0f847c63831ef9df8c0d489a
+    new: 0000000000000000000000000000000000000000
