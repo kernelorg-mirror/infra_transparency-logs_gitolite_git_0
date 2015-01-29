@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 29 Jan 2015 08:20:07 -0000
-Message-Id: <160433038515.22617.13027528220884802292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Thu, 29 Jan 2015 08:22:05 -0000
+Message-Id: <160433038528.22617.4757393446267989221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/features
-    old: a3f52ab45d5944d8ba2be02c042812fbcdf6dc96
-    new: 6765cc2ac60f124ffffd0232e095c5ec6eb70d57
+  - ref: refs/heads/tick/clkevt-set-dev-mode-v2
+    old: 85f9d683703cf8d24e73c59e3fb2bd8084c8859c
+    new: 0000000000000000000000000000000000000000
