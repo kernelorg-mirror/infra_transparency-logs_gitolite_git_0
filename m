@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Thu, 29 Jan 2015 23:18:47 -0000
-Message-Id: <160433039283.22617.9549165735077030996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 29 Jan 2015 23:21:45 -0000
+Message-Id: <160433039290.22617.6764007347897427860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 595fa19a2bad48205e91fa3e0bdeeee41ecfb8a2
-    new: 79d85f07fcf6cb6fb90c56c0397a671bf21aea82
+  - ref: refs/heads/rcu/dev
+    old: a8cd3b1af4c412bdde8ae86d2f3dae2788eba86c
+    new: c0d4bae9db364cdb6e1cabad45a045a04d99cf51
+  - ref: refs/heads/rcu/next
+    old: a8cd3b1af4c412bdde8ae86d2f3dae2788eba86c
+    new: c0d4bae9db364cdb6e1cabad45a045a04d99cf51
+  - ref: refs/heads/dev.2015.01.29a
+    old: 0000000000000000000000000000000000000000
+    new: c0d4bae9db364cdb6e1cabad45a045a04d99cf51
