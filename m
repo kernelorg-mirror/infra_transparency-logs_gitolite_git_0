@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 29 Jan 2015 22:23:34 -0000
-Message-Id: <160433039216.22617.6442589491218447707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 29 Jan 2015 22:33:45 -0000
+Message-Id: <160433039227.22617.2751236581165581091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 86b3bfe914f41c2d47d5882d06e1261cc58fb5e9
-    new: 7b4ce694b2030e7bb41f938cba6a0be4947a5aa5
+  - ref: refs/tags/kvm-arm-fixes-3.19-2
+    old: 0000000000000000000000000000000000000000
+    new: 6d07932e19f38eaa5bca96ab8044edcf9a743a5e
