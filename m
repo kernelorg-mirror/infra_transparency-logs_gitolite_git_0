@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Fri, 30 Jan 2015 09:37:56 -0000
-Message-Id: <160433039835.22617.15473384751909927269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 30 Jan 2015 09:45:42 -0000
+Message-Id: <160433039843.22617.4297653649651543994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/for-next
-    old: 30ed125e6fec01fde6fcd5f97ca0dc50285da250
-    new: 26a1ea3ec887a0b33cacb2a01f7579471dc3e3f8
+  - ref: refs/heads/perf/lzma_1
+    old: bc965f6079387f8b142d1303d64e97b327700b90
+    new: 0000000000000000000000000000000000000000
