@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 30 Jan 2015 00:19:40 -0000
-Message-Id: <160433039357.22617.1161264916396549463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 30 Jan 2015 00:22:41 -0000
+Message-Id: <160433039366.22617.15740229904526136891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 69b838b0f0c845fa529ea66e3fea5f0f1a5ea3be
-    new: 040736f4f9571d9800afec56cb5eaf08a51831ba
+  - ref: refs/heads/rcu/next
+    old: c0d4bae9db364cdb6e1cabad45a045a04d99cf51
+    new: 8161f989ebe957022f59bf899290a7818a818c9f
