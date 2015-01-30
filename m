@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 30 Jan 2015 23:35:25 -0000
-Message-Id: <160433040948.22617.15342753228421881494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Fri, 30 Jan 2015 23:35:39 -0000
+Message-Id: <160433040959.22617.16615933361237078042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/tty-testing
-    old: 5cd833875a0dd118a0cdd54e69ca4166dd88e028
-    new: cd767281604b87242d80b4921d2beb4025fa75ad
+  - ref: refs/heads/hvc-work
+    old: 8eb7a1d86e74156d4701980bd25b9565f6de533f
+    new: 0000000000000000000000000000000000000000
