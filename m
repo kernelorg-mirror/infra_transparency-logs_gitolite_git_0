@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 30 Jan 2015 12:45:25 -0000
-Message-Id: <160433040132.22617.14867597391306328832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 30 Jan 2015 12:45:46 -0000
+Message-Id: <160433040141.22617.14559235333408595939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/qcom
-    old: 0000000000000000000000000000000000000000
-    new: 97bf6af1f928216fd6c5a66e8a57bfa95a659672
-  - ref: refs/heads/topic/qcom-rpm
-    old: 0000000000000000000000000000000000000000
-    new: 00cea31f0f0f74ea9d30190e9a7cedb6a29727a9
+  - ref: refs/heads/topic/xilinx
+    old: eb25f16c6f446936932f41f3ff811fbdc285bbc4
+    new: 0635287a308d38bad334fe91ea5a69b597e0a583
