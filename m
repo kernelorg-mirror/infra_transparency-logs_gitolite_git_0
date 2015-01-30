@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 30 Jan 2015 08:59:54 -0000
-Message-Id: <160433039806.22617.10923467880570361884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Fri, 30 Jan 2015 08:58:36 -0000
+Message-Id: <160433039813.22617.8682143717057207205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/master
-    old: 79f0c87d9f852940f285dff636a154971027b46e
-    new: 74d9daafa5e0b4f9183540b41b337d42662f537b
+  - ref: refs/heads/for-rafael
+    old: 846d4ee701e883f3e4647662e1f4069d0cd2694b
+    new: 6d96302ffc0ff9754cc1bc349206c8b5808f2e8a
