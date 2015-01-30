@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/rel-html
-Date: Fri, 30 Jan 2015 18:54:46 -0000
-Message-Id: <160433040595.22617.715312166921330586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 30 Jan 2015 18:55:35 -0000
+Message-Id: <160433040606.22617.3212158409043928973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/rel-html
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 45ce80a35a478a4760b565a6ca353e3cf8419f49
-    new: ab52c7e61676b5f783ac082eee6d6ebd4ce3f823
+  - ref: refs/heads/experimental
+    old: c208708a958d3262cdcf462726ae755ac09ba63a
+    new: 875c6fb66f4df095e6da203db1775ab9957518e7
