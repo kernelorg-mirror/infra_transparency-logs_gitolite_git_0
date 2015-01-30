@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Fri, 30 Jan 2015 20:18:02 -0000
-Message-Id: <160433040717.22617.10995134987529682023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Fri, 30 Jan 2015 20:37:03 -0000
+Message-Id: <160433040726.22617.12042700546098791343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/v3.20-armsoc/dts
-    old: 39d05162a530b8e58119952dd60c7204e8512f0d
-    new: c25d8cbcd840b2c9774a285ea728e72dd56aea2e
+  - ref: refs/heads/testing
+    old: 890487898a6ea8d1e4f3ffb5a022ed9554155281
+    new: 60e5a2a88e486f42a79f666fec48e19fcb506742
