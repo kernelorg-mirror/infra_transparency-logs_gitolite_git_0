@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Fri, 30 Jan 2015 19:27:56 -0000
-Message-Id: <160433040673.22617.9360765868204536284@gitolite.kernel.org>
+Date: Fri, 30 Jan 2015 19:28:11 -0000
+Message-Id: <160433040681.22617.9773720265883390181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: aegl
 repo: pub/scm/linux/kernel/git/ras/ras
 changes:
   - ref: refs/heads/fixmcelog
-    old: 4a19874eae39d56fc27cbe199d432907b96afd6a
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 728b6f14abaa7f36a8c6d41c6d6fe0320d32d5e9
