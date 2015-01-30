@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 30 Jan 2015 12:30:43 -0000
-Message-Id: <160433040052.22617.6388889407350848723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Fri, 30 Jan 2015 12:33:20 -0000
+Message-Id: <160433040063.22617.5731470775447019221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/since-3.18
-    old: 9d9de95007653c611dbcf7b9205f4e3b6ecba74c
-    new: 7d390cca9ff61df11b9b9443c93d5fec271fa657
+  - ref: refs/heads/stable-3.12
+    old: f6101957e6e019e69b62e20d1f59c082068c9ca7
+    new: 7cdb8bda7211ef6c153cbeb0a9f003094a442df8
+  - ref: refs/tags/v3.12.37
+    old: 0000000000000000000000000000000000000000
+    new: 28d904052acb64db6e1df3a566035a3bb5d8bcae
