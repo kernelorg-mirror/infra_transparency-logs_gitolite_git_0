@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 30 Jan 2015 14:50:02 -0000
-Message-Id: <160433040379.22617.75966188815131452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 30 Jan 2015 14:54:06 -0000
+Message-Id: <160433040387.22617.17653751902172134736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/devel
-    old: 1e7d5d849cf4f0c51abb85d6b9a3181cebaf82c5
-    new: fc0d8fda5080825760b8f2deeec655b3a588327e
-  - ref: refs/heads/for-next
-    old: 4d1216ba80e8e6269e56dc043364b661ee0a7c23
-    new: 8f61904b0b2028af1f96690ce4e85be2412f2d7d
+  - ref: refs/heads/bleeding-edge
+    old: 9e17a095c0f9f902ca840cfcf6d4e326fcdd22b6
+    new: b4302834d287c9b0c44325bb4cba90d67aaf9779
+  - ref: refs/heads/linux-next
+    old: 69b838b0f0c845fa529ea66e3fea5f0f1a5ea3be
+    new: b4302834d287c9b0c44325bb4cba90d67aaf9779
