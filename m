@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Fri, 30 Jan 2015 18:50:03 -0000
-Message-Id: <160433040585.22617.1669325297821254549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/rel-html
+Date: Fri, 30 Jan 2015 18:54:46 -0000
+Message-Id: <160433040595.22617.715312166921330586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/rel-html
 changes:
-  - ref: refs/heads/config_pgtable_levels
-    old: 0000000000000000000000000000000000000000
-    new: 8e5d6e770c3d82adac299c7c1dd4e58c0084265b
+  - ref: refs/heads/master
+    old: 45ce80a35a478a4760b565a6ca353e3cf8419f49
+    new: ab52c7e61676b5f783ac082eee6d6ebd4ce3f823
