@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 30 Jan 2015 12:45:46 -0000
-Message-Id: <160433040141.22617.14559235333408595939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Fri, 30 Jan 2015 12:54:05 -0000
+Message-Id: <160433040150.22617.13305374378788505625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/topic/xilinx
-    old: eb25f16c6f446936932f41f3ff811fbdc285bbc4
-    new: 0635287a308d38bad334fe91ea5a69b597e0a583
+  - ref: refs/tags/usb-serial-3.19-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 096e32a9d6c0dd37b3b0c8042acd98025b13b5ad
