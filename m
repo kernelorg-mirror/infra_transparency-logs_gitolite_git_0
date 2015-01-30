@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
-Date: Fri, 30 Jan 2015 01:06:58 -0000
-Message-Id: <160433039462.22617.16908228743143110021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Fri, 30 Jan 2015 00:32:54 -0000
+Message-Id: <160433039472.22617.11859975196392508959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/master
-    old: e8781f70a5b210a1b08cff8ce05895ebcec18d83
-    new: 579eb62ac35845686a7c4286c0a820b4eb1f96aa
+  - ref: refs/heads/for-next
+    old: e1326faa1cda83b29307ea8dc59050fe5cfda4c7
+    new: 30ed125e6fec01fde6fcd5f97ca0dc50285da250
