@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Fri, 30 Jan 2015 02:57:36 -0000
-Message-Id: <160433039613.22617.661936145595582332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Fri, 30 Jan 2015 03:02:08 -0000
+Message-Id: <160433039625.22617.14998914436770929433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/liblockdep-fixes-3.19
-    old: 80e224d497409ec4db45511ed62c939c36e55038
-    new: 8baeccdcb8e51bfb0f3349fc8f90abe8d5654f9e
+  - ref: refs/heads/master
+    old: bf072d2025965420c4fe5c58af47476ccec9790b
+    new: 355078613cc964f1759bb5381cb023a4cf1f2bc2
