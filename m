@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 30 Jan 2015 09:45:48 -0000
-Message-Id: <160433039851.22617.11467095955197312192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/extcon
+Date: Fri, 30 Jan 2015 09:51:04 -0000
+Message-Id: <160433039859.22617.14407476388045812414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/extcon
 changes:
-  - ref: refs/heads/perf/lzma_1
-    old: 0000000000000000000000000000000000000000
-    new: 6dfe95df69556b01ec4e85003ffa23e1ca8aab83
+  - ref: refs/heads/master
+    old: 29594404d7fe73cd80eaa4ee8c43dcc53970c60e
+    new: 26bc420b59a38e4e6685a73345a0def461136dce
