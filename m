@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 30 Jan 2015 16:46:06 -0000
-Message-Id: <160433040456.22617.12859129678076417498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Fri, 30 Jan 2015 16:50:23 -0000
+Message-Id: <160433040465.22617.9096654940460963028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/testing/next
-    old: b4c2378df6419b81eefcb9cd56726321c29a70ca
-    new: 74379991f6eb760c8767a39c60b4a918af30f80b
+  - ref: refs/heads/master
+    old: a9cf973ff7693a838aca696f0f90404ab79ca18b
+    new: 85a1ad2e7ccf21fb5b76081fd5c1d765ee48e9b3
