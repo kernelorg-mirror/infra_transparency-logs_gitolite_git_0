@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 30 Jan 2015 12:23:30 -0000
-Message-Id: <160433040020.22617.14438225210335804450@gitolite.kernel.org>
+Date: Fri, 30 Jan 2015 12:23:50 -0000
+Message-Id: <160433040031.22617.6190124613864192377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: hauke
 repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/master
-    old: 69e344227777cad5d66f3ebd8ba87a7859b0ad30
-    new: 6c73549254cc078b4b227e953e7611f0ca6fe6af
+  - ref: refs/tags/backports-20150108
+    old: 0000000000000000000000000000000000000000
+    new: d3f9de17aff7ffd14d07d64d834ee3c2f6ad5c80
