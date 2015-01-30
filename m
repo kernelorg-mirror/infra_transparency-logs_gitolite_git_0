@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 30 Jan 2015 16:04:10 -0000
-Message-Id: <160433040430.22617.12950694910397155681@gitolite.kernel.org>
+Date: Fri, 30 Jan 2015 16:04:40 -0000
+Message-Id: <160433040439.22617.12155049928136620422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: bp
 repo: pub/scm/linux/kernel/git/bp/bp
 changes:
   - ref: refs/heads/for-next
-    old: f11135d87daebacd12e7bfb3ea66037ac9a167aa
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 30263b4052c6bf337641e24b64eaa87fe57adf8d
