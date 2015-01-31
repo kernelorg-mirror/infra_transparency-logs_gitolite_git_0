@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
-Date: Sat, 31 Jan 2015 08:33:46 -0000
-Message-Id: <160433041384.22617.10345196543996236845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sat, 31 Jan 2015 08:44:55 -0000
+Message-Id: <160433041395.22617.14901600853244060063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vapier
-repo: pub/scm/linux/kernel/git/vapier/blackfin
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 2c90331cf5ed1d648a711b9483e173aaaf2c4a9b
-    new: 2141fd018156db0f29efb384f4d99ead23b48f18
+    old: 3b14e70f5655ac57df49b2e1aa3b05f048fb1fee
+    new: 379596d356f1646639267270baa16b46a6c1169e
