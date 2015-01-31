@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vapier/lemote
-Date: Sat, 31 Jan 2015 19:53:38 -0000
-Message-Id: <160433041644.22617.13333645431058842872@gitolite.kernel.org>
+Date: Sat, 31 Jan 2015 19:57:47 -0000
+Message-Id: <160433041651.22617.16250678306381532055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,60 @@ service: git-receive-pack
 user: vapier
 repo: pub/scm/linux/kernel/git/vapier/lemote
 changes:
-  - ref: refs/tags/v3.5.1
+  - ref: refs/heads/linux-3.0-stable
     old: 0000000000000000000000000000000000000000
-    new: 7d228b58dbf69aa0d590a7e578814c1ca5cab0dc
-  - ref: refs/tags/v3.5.2
+    new: 2b187dcf6074440f78193e5ee857c7183f60f56f
+  - ref: refs/heads/linux-3.1-stable
     old: 0000000000000000000000000000000000000000
-    new: 1414a3b9a246f2483eaaba962418b3060fb6e94b
-  - ref: refs/tags/v3.5.3
+    new: b6bc04864b914e0c008439026db3dc4661aad96d
+  - ref: refs/heads/linux-3.2-stable
     old: 0000000000000000000000000000000000000000
-    new: 17d7db2fba3b80acd61dc6c64d4f9632b579a4d9
-  - ref: refs/tags/v3.5.4
+    new: 781c48b1ff29b4bffe2e7bb6399d1e3f61dcbcf2
+  - ref: refs/heads/linux-3.3-stable
     old: 0000000000000000000000000000000000000000
-    new: 6b90ce607b6fff9c39105c86b02430765d011b1e
-  - ref: refs/tags/v3.5.5
+    new: 128d8c32fc56b22877a444b63c770a0f5eb8b505
+  - ref: refs/heads/linux-3.4-stable
     old: 0000000000000000000000000000000000000000
-    new: 2556d7c64f7dc8b6a2ab3de5f98f064f9066b716
-  - ref: refs/tags/v3.5.6
+    new: 8176f3b74967352a1eca6ded7ecd7f3a7877e2e1
+  - ref: refs/heads/linux-3.5-stable
     old: 0000000000000000000000000000000000000000
-    new: 256c771c47cb6cc7ebc2c7428d262505d07f7bdc
-  - ref: refs/tags/v3.5.7
+    new: f936639f57192b5c4cb1e1bd76336c845103a8ab
+  - ref: refs/heads/linux-3.6-stable
     old: 0000000000000000000000000000000000000000
-    new: 12ba6bed416416150ea30462b5978610a5331cb4
+    new: a2260e91c65d952fa780db68f224912633c04e69
+  - ref: refs/heads/linux-3.7-stable
+    old: 0000000000000000000000000000000000000000
+    new: 26f231893f43d220e08f2528c9264ccd0238b186
+  - ref: refs/heads/linux-3.8-stable
+    old: 0000000000000000000000000000000000000000
+    new: e3c3a8f568932722ea120a8ba5d03d460cbea4c8
+  - ref: refs/heads/linux-3.9-stable
+    old: 0000000000000000000000000000000000000000
+    new: 4bf50e122b81668710aa787cf16c3d4a32dccd6c
+  - ref: refs/heads/linux-3.10-stable
+    old: 0000000000000000000000000000000000000000
+    new: 54ed7b45b8117bdcf90a611d26aa0561d05fa834
+  - ref: refs/heads/linux-3.11-stable
+    old: 0000000000000000000000000000000000000000
+    new: 2950c7d1b1ffa90b0a8ada862904a1c78a871a02
+  - ref: refs/heads/linux-3.12-stable
+    old: 0000000000000000000000000000000000000000
+    new: 20782d67baa9f90336db3bc56919303fcebe0556
+  - ref: refs/heads/linux-3.13-stable
+    old: 0000000000000000000000000000000000000000
+    new: 509ced39d177806811f9e00207e344e52400325d
+  - ref: refs/heads/linux-3.14-stable
+    old: 0000000000000000000000000000000000000000
+    new: 6aab565eeed292816383781c13756e0a2e3ff6de
+  - ref: refs/heads/linux-3.15-stable
+    old: 0000000000000000000000000000000000000000
+    new: 4f3a9afbcef32a3c5f754b4356e7f25254ba12af
+  - ref: refs/heads/linux-3.16-stable
+    old: 0000000000000000000000000000000000000000
+    new: 1d9bb67e25612434f2f49dbdddff40867fea14a1
+  - ref: refs/heads/linux-3.17-stable
+    old: 0000000000000000000000000000000000000000
+    new: 0b292122182297f5c3c724d21dfd9a53533b8b56
+  - ref: refs/heads/linux-3.18-stable
+    old: 0000000000000000000000000000000000000000
+    new: 4ddcf4c7de68b57da9ebb3fc485edd6dd3793170
