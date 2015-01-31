@@ -1,16 +1,55 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 31 Jan 2015 18:44:28 -0000
-Message-Id: <160433041623.22617.3222211217157233295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vapier/lemote
+Date: Sat, 31 Jan 2015 19:47:59 -0000
+Message-Id: <160433041630.22617.1330781128460924686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: vapier
+repo: pub/scm/linux/kernel/git/vapier/lemote
 changes:
-  - ref: refs/heads/master
-    old: 2141fd018156db0f29efb384f4d99ead23b48f18
-    new: 788807d7ca3821b5ea835a588a52d55631c17e18
+  - ref: refs/tags/2.6.36-12.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 066f0965af2c8b568963e0d6ea0beeba737400fe
+  - ref: refs/tags/2.6.36-14.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 771638b06cafeddafc7eb9e42392e15eb780a42e
+  - ref: refs/tags/2.6.36-15.lemote
+    old: 0000000000000000000000000000000000000000
+    new: aac09435141ade9c3b18e63ff26384bb73280510
+  - ref: refs/tags/2.6.36-16.lemote
+    old: 0000000000000000000000000000000000000000
+    new: a8861d5419b9b79a1addcacc9fa25627364f4367
+  - ref: refs/tags/2.6.36-17.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 8934461d4941c8dd47f8fa5ca37ed35b900d6e84
+  - ref: refs/tags/2.6.36-18.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 8cfd09da410751abc82a7d73423830767fe356bc
+  - ref: refs/tags/2.6.36-19.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 2b59aa5e262e1f4176a7be1968a7c136bbba6e0d
+  - ref: refs/tags/2.6.36-20.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 3ada1551dde64f890928706d383a6691c94c3e2f
+  - ref: refs/tags/2.6.36-21.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 713466077dca4fb9336081b75ae17c5d50636002
+  - ref: refs/tags/2.6.36-22.lemote
+    old: 0000000000000000000000000000000000000000
+    new: e761cd3071048699d65ae66d35d1f8e5f2ea4463
+  - ref: refs/tags/2.6.36-23.lemote
+    old: 0000000000000000000000000000000000000000
+    new: e44faa62a70968a50e477e4d52eef5d23c643456
+  - ref: refs/tags/2.6.36-6.lemote
+    old: 0000000000000000000000000000000000000000
+    new: 53f05d7fa4d66688a771231e39472bb3197d8cdb
+  - ref: refs/tags/2.6.36-8.lemote
+    old: 0000000000000000000000000000000000000000
+    new: b153b769d63d8b2f6804ee6adeb6b0f1e3e3b263
+  - ref: refs/tags/2.6.36-9.lemote
+    old: 0000000000000000000000000000000000000000
+    new: e63cd9a6f2b1a244d04a2ddd923a717e15d810b1
