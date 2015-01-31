@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Sat, 31 Jan 2015 11:24:58 -0000
-Message-Id: <160433041445.22617.7569129330540464695@gitolite.kernel.org>
+Date: Sat, 31 Jan 2015 12:06:44 -0000
+Message-Id: <160433041452.22617.2613977541660701855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,8 @@ user: hhoyer
 repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 70598ac292bce6e554cf0dc327426a7dbf92c65f
-    new: 04942c4569f0c2c580408d539b9532d12a20c35e
+    old: 04942c4569f0c2c580408d539b9532d12a20c35e
+    new: e97ed337756020c4f99489314fa13ef371ed11a4
+  - ref: refs/tags/041
+    old: 0000000000000000000000000000000000000000
+    new: b2cf10255791d99e3df113966ef06d1e3bdade93
