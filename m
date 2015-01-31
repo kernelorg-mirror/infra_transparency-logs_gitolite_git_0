@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Sat, 31 Jan 2015 16:40:26 -0000
-Message-Id: <160433041575.22617.17029984567394231495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 31 Jan 2015 16:46:04 -0000
+Message-Id: <160433041585.22617.3282094963661467468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: c9e426ecd77fab3f523a8a9cb975ee9cad5858d2
-    new: 151b837428b9ca1e6f7128cc53c4fa05dd219ceb
+  - ref: refs/heads/staging-testing
+    old: 71e365ed0ca893cae8d72cbd4b476a9589003098
+    new: 89c468263befb4617aaab36ae8c54ba04164c7b0
