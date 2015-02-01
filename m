@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Sun, 01 Feb 2015 12:35:32 -0000
-Message-Id: <160433042378.22617.3386040395413902753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sun, 01 Feb 2015 13:59:06 -0000
+Message-Id: <160433042386.22617.1338686972312617956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-linus
-    old: b85097cef4ca75989981669f31e76d2ee7e409cf
-    new: 0fd4845728b8df4be2cb2f37c30e2545de9fad53
+  - ref: refs/heads/master
+    old: c774905d98badddbeb4ad1bc653aedbd7ab024e4
+    new: a25d40e27e542b8cd936ef1803e18304a6b2afb8
