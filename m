@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 02 Feb 2015 12:41:20 -0000
-Message-Id: <160433043242.22617.2154996660369434207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 02 Feb 2015 12:41:32 -0000
+Message-Id: <160433043249.22617.11887571598973914515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,47 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/adi
-    old: ae6f636b8b2ea9d297a07fc7ef8ae54707d67b36
+  - ref: refs/heads/fix/dw
+    old: 3dbb3b98e854bceed38fbde930fb8cf8701def73
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/compress
-    old: d3268a40d4b19ff7bee23f52eabbc4e96bb685e8
+  - ref: refs/heads/fix/msiof
+    old: 6d40530e4789b3e2f14d61ca57ab02bd5395d5c9
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-esai
-    old: adc60298c80efef4c2d7a7860b91b450931a7cf8
+  - ref: refs/heads/fix/pxa2xx
+    old: c957e8f084e0d21febcd6b8a0ea9631eccc92f36
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-ssi
-    old: 64aa5f5843ab12455f6984928058a267f385a82c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/imx
-    old: 0984f3410089a773e408a0a76f719df109436cf1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/omap
-    old: 20602e34cd33dd452bc1836fa7c9b59978f75db0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pcm512x
-    old: 3a8e5019846736046c0af9dbee3f921c0456141a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rockchip
-    old: a12d159d06317420c1a6941f5657b2918a02bf74
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt5677
-    old: bdfbf2550d85b0e645a0bb9b3abd3b0a5448eacf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/simple
-    old: 7ddfdb5c5a5b51bdd2cb749d8341d763b079d520
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/ts3a227e
-    old: 8e3e36e87c9e624a30d31c576b839eed3ac8abf4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/wm8904
-    old: a30c188b0d2e32b18509a386ab9f2142de841dca
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/wm8960
-    old: 22ee76daddb87f88d2336d1b4737ef27c4f307ac
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ac97
+  - ref: refs/heads/fix/xilinx
     old: 97bf6af1f928216fd6c5a66e8a57bfa95a659672
     new: 0000000000000000000000000000000000000000
