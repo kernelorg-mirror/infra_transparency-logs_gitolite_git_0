@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 02 Feb 2015 10:54:56 -0000
-Message-Id: <160433043081.22617.5196741765554093257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 02 Feb 2015 10:57:14 -0000
+Message-Id: <160433043091.22617.5278145672336938931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 66f9717065e893043d0c05906fd29eab5c8b0bd9
-    new: 873714c70138f00f63adcf07edebc781858c0c33
+  - ref: refs/heads/perf/core_ctf_convert
+    old: 1a9d03f23f4e144d9585172f29d337084587554c
+    new: 0000000000000000000000000000000000000000
