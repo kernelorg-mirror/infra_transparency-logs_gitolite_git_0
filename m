@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 02 Feb 2015 21:55:57 -0000
-Message-Id: <160433044020.22617.533856335266431402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Mon, 02 Feb 2015 22:36:59 -0000
+Message-Id: <160433044027.22617.16320048288697698010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/for-linus
-    old: 667b226a70102549b2e5a52d8d17e634fdcfdf87
-    new: d3ad31c935e487aa1d33bcd32279db24383a05e3
+  - ref: refs/heads/devel
+    old: 4552d2ee3ccb50e2926c53f58c3d7c4c3df9568c
+    new: c6e71f813f7208d80bfe0f435d627fad1b204558
   - ref: refs/heads/for-next
-    old: 4de75f93539c93b45664e6842cb3fa6d19356436
-    new: f683674dd13792e4e7883d0322599de42a5bda70
+    old: 4552d2ee3ccb50e2926c53f58c3d7c4c3df9568c
+    new: c6e71f813f7208d80bfe0f435d627fad1b204558
