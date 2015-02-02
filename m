@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 02 Feb 2015 06:38:11 -0000
-Message-Id: <160433042706.22617.12806946934998850005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 02 Feb 2015 06:41:37 -0000
+Message-Id: <160433042716.22617.3532290893300944237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
   - ref: refs/heads/master
-    old: 6d16d1b830a5552051a6aa5b2cbf980e3e7f804d
-    new: a288791dc72186f4132f07f80b827c25e369320f
+    old: 1f59fe76678b49fc406c6d7b63dec4abe60a0547
+    new: e36f014edff70fc02b3d3d79cead1d58f289332e
+  - ref: refs/tags/v3.19-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 9d9ad3a9bd1afe27724b287052dccc0cf87eb6d3
