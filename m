@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Mon, 02 Feb 2015 18:15:52 -0000
-Message-Id: <160433043757.22617.8719459046875162072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 02 Feb 2015 18:31:21 -0000
+Message-Id: <160433043767.22617.10276518897814153254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 7cdb8bda7211ef6c153cbeb0a9f003094a442df8
-    new: d99060df01b027501e55b8ce92c072aa60f87ee3
+  - ref: refs/heads/ras-for-3.21
+    old: 78ee7b1be3b5db600fd3982a03de66b633d6d018
+    new: 3137017a12ab8e8c0c6e5cb7950b1841e1810059
