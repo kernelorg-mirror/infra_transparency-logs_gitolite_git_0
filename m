@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Mon, 02 Feb 2015 10:44:49 -0000
-Message-Id: <160433043072.22617.7430254626665835573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 02 Feb 2015 10:54:56 -0000
+Message-Id: <160433043081.22617.5196741765554093257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/at91-3.20-soc
-    old: 0000000000000000000000000000000000000000
-    new: ad3fc3e316891cbc4f33116a61c57c4a9b2a2518
+  - ref: refs/heads/m68k-queue
+    old: 66f9717065e893043d0c05906fd29eab5c8b0bd9
+    new: 873714c70138f00f63adcf07edebc781858c0c33
