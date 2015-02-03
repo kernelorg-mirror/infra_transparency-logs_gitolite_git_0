@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 03 Feb 2015 15:50:05 -0000
-Message-Id: <160433045003.22617.17401177788608921870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Tue, 03 Feb 2015 16:17:22 -0000
+Message-Id: <160433045010.22617.15539142723697969904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/tags/usb-for-v3.20
-    old: 0000000000000000000000000000000000000000
-    new: 3c557d5b9d090577933a7229b2492c6f24ef1e5d
+  - ref: refs/heads/for-3.19-fixes
+    old: ce7514526742c0898b837d4395f515b79dfb5a12
+    new: 09c32aaa3683cbcb6c2787a42f87630dff37d2a5
+  - ref: refs/heads/for-next
+    old: a528c2b109a9e6ae6a091191f2164df321d6708b
+    new: d85aa1624b055cf65d3accfc607eaaa94f87709f
