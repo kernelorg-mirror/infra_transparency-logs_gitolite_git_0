@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Tue, 03 Feb 2015 22:17:39 -0000
-Message-Id: <160433045288.22617.8492528506200163528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 03 Feb 2015 22:28:12 -0000
+Message-Id: <160433045295.22617.12477184328370479814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: 450c1f037b3fe3dad49c94918228d6436940e75f
-    new: 1669be85dec2288f8c756d78c8033ab01d395143
+  - ref: refs/heads/u2f
+    old: 0000000000000000000000000000000000000000
+    new: d3ab93173d51cebf00dd2263fd0ce9f8cd6258f7
