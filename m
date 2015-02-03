@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Tue, 03 Feb 2015 05:19:48 -0000
-Message-Id: <160433044433.22617.13966803861782049563@gitolite.kernel.org>
+Date: Tue, 03 Feb 2015 05:31:15 -0000
+Message-Id: <160433044441.22617.12509203832153390850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: vkoul
 repo: pub/scm/linux/kernel/git/vkoul/firmware
 changes:
-  - ref: refs/heads/BSW
-    old: 0000000000000000000000000000000000000000
-    new: f692aba54c8c80cb27a3eb5388594a55a30504ea
+  - ref: refs/heads/master
+    old: 0e5f63771d0df6d7859f7c4100a74d737c62ac88
+    new: b794c5039dcf0b7ebfeb58929d035f7a1d4c80dd
