@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 03 Feb 2015 20:55:34 -0000
-Message-Id: <160433045227.22617.14065527643889255989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 03 Feb 2015 21:01:47 -0000
+Message-Id: <160433045235.22617.1439973336480945310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: c2d225b4e788aef999d667f23d033262b45ec351
-    new: 19edc5ab436cef5728a7a7690aa8965c62a47840
+  - ref: refs/heads/parisc-3.19-2
+    old: 0000000000000000000000000000000000000000
+    new: 820d9e7fa22c76149218f5b4b7912329b815f42e
