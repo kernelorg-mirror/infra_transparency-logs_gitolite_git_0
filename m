@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Tue, 03 Feb 2015 05:31:15 -0000
-Message-Id: <160433044441.22617.12509203832153390850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Tue, 03 Feb 2015 06:35:54 -0000
+Message-Id: <160433044448.22617.11108773947912557054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 0e5f63771d0df6d7859f7c4100a74d737c62ac88
-    new: b794c5039dcf0b7ebfeb58929d035f7a1d4c80dd
+  - ref: refs/heads/for-next
+    old: 2936f1d4f3e8247bd519feba7892371d5e4c6603
+    new: 2440cd3b0d21c3163d8e473b35d207e16be04595
