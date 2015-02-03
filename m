@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 03 Feb 2015 13:12:56 -0000
-Message-Id: <160433044843.22617.8817138791407495662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 03 Feb 2015 13:31:03 -0000
+Message-Id: <160433044851.22617.5223152456810887316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-linus
-    old: d3ad31c935e487aa1d33bcd32279db24383a05e3
-    new: a504667a8693172aa491054679f1fe0a3042b468
-  - ref: refs/heads/for-next
-    old: f683674dd13792e4e7883d0322599de42a5bda70
-    new: a66975cfbd06138546cfe0b6c6339984182064aa
+  - ref: refs/heads/f21
+    old: fc97ea91084fc9d18b8c0166b315beff1bb92ec6
+    new: 139f550e2630f2e5debfaa836e627b748b99f959
+  - ref: refs/tags/kernel-3.18.5-201.fc21
+    old: 0000000000000000000000000000000000000000
+    new: 491d74a6887770372c15390a4695324b42e84ff4
