@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 04 Feb 2015 12:52:55 -0000
-Message-Id: <160433046065.22617.4785070496956267276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Wed, 04 Feb 2015 13:00:31 -0000
+Message-Id: <160433046076.22617.4234464607575197274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: e865900a9e744d59027faf17600e329635d5d239
-    new: 859cf16d3a8518d1ca5be3b6fa9b7a5f66dba47b
-  - ref: refs/heads/linux-next
-    old: 12f24f2d78ce801c9330c5f682b7beb215bdbab1
-    new: c7b411c7dabd1c93c45fd1390ccd64aa52a537c0
+  - ref: refs/heads/master
+    old: bdbbb8527b6f6a358dbcb70dac247034d665b8e4
+    new: 42b5212fee4f57907e9415b18fe19c13e65574bc
