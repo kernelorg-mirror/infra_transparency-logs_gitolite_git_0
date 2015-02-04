@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
-Date: Wed, 04 Feb 2015 10:04:05 -0000
-Message-Id: <160433045867.22617.2086025951462381169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Wed, 04 Feb 2015 10:14:26 -0000
+Message-Id: <160433045877.22617.17289383703166450577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: steve
-repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 45094a58b1f56fd5942545659f7c1829ae4520eb
-    new: 7456a37d55ced3928fd96615fde0dd739985f0dc
+  - ref: refs/heads/for-next
+    old: 2440cd3b0d21c3163d8e473b35d207e16be04595
+    new: d09e06b9e73a223b146cb61e247c0942ca9edab9
