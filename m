@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Wed, 04 Feb 2015 10:23:34 -0000
-Message-Id: <160433045892.22617.2838169027664122789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Wed, 04 Feb 2015 10:28:26 -0000
+Message-Id: <160433045900.22617.8509780484338169318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/master
-    old: 472f31f5726ab2f41f09cb8175610f196fac2d7a
-    new: 8441bea312b5f890f9925403ceace5c4f9f72111
+  - ref: refs/heads/for-3.20/livepatching-core
+    old: dbed7ddab967550d1181633e8ac7905808f29a94
+    new: 12cf89b550d13eb7cb86ef182bd6c04345a33a1f
+  - ref: refs/heads/for-next
+    old: dbed7ddab967550d1181633e8ac7905808f29a94
+    new: 12cf89b550d13eb7cb86ef182bd6c04345a33a1f
