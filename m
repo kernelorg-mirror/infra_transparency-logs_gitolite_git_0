@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 04 Feb 2015 13:59:35 -0000
-Message-Id: <160433046129.22617.12930562521930341728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Wed, 04 Feb 2015 14:14:29 -0000
+Message-Id: <160433046139.22617.1497314479893242660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/pci
-    old: 37153450436f58449ce7e41d13a23821611e889e
-    new: 23a8f1a253dfc78d894411b0c9d1cd61dbfae9b2
-  - ref: refs/heads/virtio-1.0
-    old: d98a51d42c04682f40b4cedc06bd7cd8b755f744
-    new: ef9e0e301c164de6848040d5d59dfadaebb8b236
+  - ref: refs/tags/samsung-cpuidle
+    old: 0000000000000000000000000000000000000000
+    new: ad2def11665636054863dbad1fae4480e4d2a407
+  - ref: refs/tags/samsung-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: cce23503ce40fd1f77c163d730b5063b220b2a80
+  - ref: refs/tags/samsung-dt-4
+    old: 0000000000000000000000000000000000000000
+    new: 9d0202ae29923301d15ea53dfc2f37d9a714a8b4
