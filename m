@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Wed, 04 Feb 2015 00:33:24 -0000
-Message-Id: <160433045534.22617.14127150101763015980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 04 Feb 2015 00:44:14 -0000
+Message-Id: <160433045542.22617.1646079164262429572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/rfc-mirror
-    old: 0000000000000000000000000000000000000000
-    new: db3eb444d5eb1bbfe26891229eff520f523f2c47
+  - ref: refs/heads/pu
+    old: 52900dde72a44fa73c3e5986ffe11dbc528b980c
+    new: 5c1c88d4b59cfb0b2fbc7d6b4b4f8ed61e69d3ff
