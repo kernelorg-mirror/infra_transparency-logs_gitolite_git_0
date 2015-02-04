@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Wed, 04 Feb 2015 08:30:46 -0000
-Message-Id: <160433045761.22617.17343217158949787165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 04 Feb 2015 08:33:21 -0000
+Message-Id: <160433045772.22617.14567923315084671679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: c16b5da2d95d37441b6ae28252c89fbeb503c5a8
-    new: 01af61dba4d45bbc82293caffff65466d5c3b0f1
+  - ref: refs/tags/next-20141104
+    old: a49b31a7228c0115a94a72f4a0f1c2f999615284
+    new: 0000000000000000000000000000000000000000
