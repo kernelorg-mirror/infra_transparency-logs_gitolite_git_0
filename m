@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 05 Feb 2015 20:22:53 -0000
-Message-Id: <160433048149.22617.12915194170160907835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 05 Feb 2015 20:33:32 -0000
+Message-Id: <160433048156.22617.2391923469423927643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/asoc-fix-intel-v3.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: f7c83b18f341da7b21881bd07cf6ee99f0877cb1
+  - ref: refs/heads/for-linus
+    old: 4161b4505f1690358ac0a9ee59845a7887336b21
+    new: d2255c01636569ee13ed7e2e5d64221a62dfe53b
+  - ref: refs/heads/master
+    old: ff73aaca720a1ee6a8bb477e4d68495b4da0192a
+    new: 43980156dbf3637afcee6eff36e40beb02eca1f0
