@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 05 Feb 2015 19:06:36 -0000
-Message-Id: <160433048034.22617.13928342322972043015@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 05 Feb 2015 19:30:35 -0000
+Message-Id: <160433048045.22617.100171948803463581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 33a741a1ea39f1daa821259c3654f5abf91d1690
-    new: 2b27cf7317d8a99a50bead9faccd54b46b6f0c41
-  - ref: refs/heads/rcu/next
-    old: 33a741a1ea39f1daa821259c3654f5abf91d1690
-    new: 2b27cf7317d8a99a50bead9faccd54b46b6f0c41
-  - ref: refs/heads/dev.2015.02.05a
-    old: 0000000000000000000000000000000000000000
-    new: 2b27cf7317d8a99a50bead9faccd54b46b6f0c41
+  - ref: refs/heads/fix/rt286
+    old: 54d96a40e0dfb5aa2eea0b010ddc1c7e8742e364
+    new: 28d1ad09c50c758d3e295fa7ff90a4712e1254ea
+  - ref: refs/heads/topic/intel
+    old: c41cda1dbe50816d839c32271007c7b832d4d14a
+    new: e948262ad01fc683d893abe10d1161231b2a6457
+  - ref: refs/heads/topic/rt286
+    old: 54d96a40e0dfb5aa2eea0b010ddc1c7e8742e364
+    new: 2cc3f2347022969f00a429951ce489d35a9b4ea8
