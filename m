@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 05 Feb 2015 05:05:41 -0000
-Message-Id: <160433047290.22617.13667834372219768800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 05 Feb 2015 05:44:52 -0000
+Message-Id: <160433047301.22617.9929834388466174918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/iov_iter-net
-    old: 993b7b376ca7141f33adc6f07627b42518343e5e
-    new: fba146979ea7624f59fdfc7745cbcc5d309acabf
+  - ref: refs/heads/for-linus
+    old: 46c2eb645991c00bcbdf991c2f74389f7efce918
+    new: ede23a586886bbd0d5246b2fa89cf78b81265aa3
+  - ref: refs/heads/next
+    old: 6d78a5eb4df83a3c03dafcb2d6095d9defde7f55
+    new: c2868648ecdd7dbf83a447e9db0fe0677636d31f
