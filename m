@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/Quark_EDKII
-Date: Thu, 05 Feb 2015 00:31:33 -0000
-Message-Id: <160433047178.22617.8768260105883227308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 05 Feb 2015 00:34:45 -0000
+Message-Id: <160433047188.22617.3680555154183634917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/Quark_EDKII
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 02e96b4a3807fbad6f91345212aa81cbc2e0563d
-    new: ca58cbff043c7bf0b1b2468628024f20220e6e93
+  - ref: refs/heads/format-security
+    old: 7dead75bfccd68c87d0f3590f22fa5f58ec01460
+    new: 4c11c705368f22017e60ee11aaf75b6037bdc0f3
