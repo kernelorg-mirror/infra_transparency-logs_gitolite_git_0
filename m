@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/baohua/linux
-Date: Thu, 05 Feb 2015 00:28:17 -0000
-Message-Id: <160433047168.22617.10271258604455640744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/Quark_EDKII
+Date: Thu, 05 Feb 2015 00:31:33 -0000
+Message-Id: <160433047178.22617.8768260105883227308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: baohua
-repo: pub/scm/linux/kernel/git/baohua/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/Quark_EDKII
 changes:
   - ref: refs/heads/master
-    old: e7a823be2adc2c8617bead1376194a399143e4ed
-    new: 0f98c38d725f88d6452af46eed96a3a6791b230a
+    old: 02e96b4a3807fbad6f91345212aa81cbc2e0563d
+    new: ca58cbff043c7bf0b1b2468628024f20220e6e93
