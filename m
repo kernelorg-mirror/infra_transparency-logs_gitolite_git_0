@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 06 Feb 2015 14:48:52 -0000
-Message-Id: <160433048922.22617.13528692544696406465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 06 Feb 2015 14:50:31 -0000
+Message-Id: <160433048930.22617.6823274921003429562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: f859892736a0b976a5ba8a52a43cc00fd15d0b61
-    new: e5fcaa15051b3112a496310ff402168256038c58
-  - ref: refs/heads/linux-next
-    old: 770623a5c21332fd251a18d1315fd875126b55f3
-    new: 3fd49aba03d2f7868503c7146a42e9f5b80647c1
+  - ref: refs/heads/modsign-pkcs7
+    old: 590a9a59dac5ebfa181ee05f467c5420248eeec3
+    new: 71ac2e77ae9fea81e9d1e339933f2fcfb6bebde0
+  - ref: refs/tags/modsign-pkcs7-20150206
+    old: 0000000000000000000000000000000000000000
+    new: 29cac73c8ce83757a201920449c5eadbcaa79e19
