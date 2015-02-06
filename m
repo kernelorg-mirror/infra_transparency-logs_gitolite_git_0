@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Fri, 06 Feb 2015 18:40:48 -0000
-Message-Id: <160433049181.22617.878928250236648807@gitolite.kernel.org>
+Date: Fri, 06 Feb 2015 18:41:06 -0000
+Message-Id: <160433049191.22617.7976097805571416900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: will
 repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/iommu/pgsize
-    old: a0f6aef7449e0ee47dc0a14cb01118f6b40e944e
-    new: cf8524e144f1c53dc037689a8beda767bc056b54
-  - ref: refs/heads/misc-patches
-    old: c179fcf1f44844bf265c9b12fa6c547ecd4af107
-    new: 81860d078d890d97fac91549436b6b54c6dd7363
+  - ref: refs/tags/v3.19-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d84422ebc1dc4397355e56ea36a8605089afd12a
+  - ref: refs/tags/v3.19-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 9d9ad3a9bd1afe27724b287052dccc0cf87eb6d3
