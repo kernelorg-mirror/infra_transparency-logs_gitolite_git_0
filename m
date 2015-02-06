@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 06 Feb 2015 02:47:25 -0000
-Message-Id: <160433048502.22617.1728975180946764844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Fri, 06 Feb 2015 02:49:19 -0000
+Message-Id: <160433048513.22617.2571696681025193241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/heads/master
-    old: 247d903c1444e502f17747e6a7d323f1671690b5
-    new: bf988de3b606c646003224e77a091735c24e61b1
+  - ref: refs/tags/v2.0.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: f489d288cb2522516155a4e9e42b9be813168bc0
