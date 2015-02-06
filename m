@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 06 Feb 2015 14:50:31 -0000
-Message-Id: <160433048930.22617.6823274921003429562@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Fri, 06 Feb 2015 14:56:19 -0000
+Message-Id: <160433048937.22617.5462593637681242575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/modsign-pkcs7
-    old: 590a9a59dac5ebfa181ee05f467c5420248eeec3
-    new: 71ac2e77ae9fea81e9d1e339933f2fcfb6bebde0
-  - ref: refs/tags/modsign-pkcs7-20150206
+  - ref: refs/tags/v3.10.68
     old: 0000000000000000000000000000000000000000
-    new: 29cac73c8ce83757a201920449c5eadbcaa79e19
+    new: c7f7df65b3a57ba46cf1d46e9da14bf2a5db92a3
+  - ref: refs/tags/v3.14.32
+    old: 0000000000000000000000000000000000000000
+    new: 26e69695b8b0235fce1bfe4255a41a0cfb0ea85a
+  - ref: refs/tags/v3.18.6
+    old: 0000000000000000000000000000000000000000
+    new: 7815811686225031c8d77871d4cdf646468a428f
