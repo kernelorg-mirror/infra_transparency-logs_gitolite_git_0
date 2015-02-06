@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Fri, 06 Feb 2015 02:50:34 -0000
-Message-Id: <160433048524.22617.17087585853240048074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mpe/linux
+Date: Fri, 06 Feb 2015 02:54:28 -0000
+Message-Id: <160433048535.22617.14975195601948091027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: mpe
+repo: pub/scm/linux/kernel/git/mpe/linux
 changes:
-  - ref: refs/heads/master
-    old: ea7a159b06e1724e4d674991bb18d39a50e0cf13
-    new: 82a02cbf9d42528e14fcee1ca38fe29a2e002ec9
+  - ref: refs/heads/test
+    old: 5c65670c9bfa3be1234d29f36b742897c0360ef3
+    new: a6130ed253a931d2169c26ab0958d81b0dce4d6e
