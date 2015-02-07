@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sat, 07 Feb 2015 15:17:29 -0000
-Message-Id: <160433049549.22617.4186598829202302180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sat, 07 Feb 2015 16:17:38 -0000
+Message-Id: <160433049560.22617.8164332520823443941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 30e87f9efe8ca1cdfbed276da8f21f1d074d5e96
-    new: decb2553bb670123ea80811abe6d1b96ce038bd2
+  - ref: refs/heads/perf/build
+    old: 19342806f3a5ea6ae0c2e449e68779bb26fc8b6a
+    new: 0000000000000000000000000000000000000000
