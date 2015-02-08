@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 08 Feb 2015 02:35:25 -0000
-Message-Id: <160433049752.22617.3331971465383919697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sun, 08 Feb 2015 03:09:51 -0000
+Message-Id: <160433049759.22617.14813880009732339254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: cd19e96bfe05b360a85ba6d2b917db4332e7fe4b
-    new: 7266ac59ac51d135f55660a16e43885cc29c05b3
+  - ref: refs/heads/fix/intel
+    old: 5c2b06369dafd796ebb4f17dab543d3da500245e
+    new: 279e17ae81c17b40ae7a6c9e10f386a7aac7aa55
+  - ref: refs/heads/topic/samsung
+    old: a59aa180ea56004a8dd6ece93699adf5eacdf4d9
+    new: 6cf2cf31507522c199cf7974245bec9ac94cd9ea
+  - ref: refs/heads/topic/max98357a
+    old: 0000000000000000000000000000000000000000
+    new: af5adf129369125bba8fa7ca594a7abaf226b27c
