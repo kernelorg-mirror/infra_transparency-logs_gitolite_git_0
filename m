@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sun, 08 Feb 2015 00:56:25 -0000
-Message-Id: <160433049678.22617.602796745534821296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sun, 08 Feb 2015 01:33:04 -0000
+Message-Id: <160433049689.22617.12005814954013898460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/trace-fixes-v3.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 8c1c683d0b8af59da6b65976bb7f2a2f1cac7345
+  - ref: refs/heads/master
+    old: f9308d9cbaa1d03ddbc14e07dc58d61930864834
+    new: 8b5ab6aa7c0f01d2807b0ec9e2ba5a5fca2f8698
