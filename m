@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 09 Feb 2015 10:18:10 -0000
-Message-Id: <160433050828.22617.15179661776175308929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Mon, 09 Feb 2015 10:19:26 -0000
+Message-Id: <160433050840.22617.14488318614346394575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/for-linus
-    old: 606185b20caf4c57d7e41e5a5ea4aff460aef2ab
-    new: 988b7fb0bfc215476c3a0a623b442cd0e29ce4c0
+  - ref: refs/heads/testing
+    old: cd3bafc73d11eb51cb2d3691629718431e1768ce
+    new: 044a832a7779c0638bea2d0fea901c055b995f4a
