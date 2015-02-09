@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 09 Feb 2015 03:39:34 -0000
-Message-Id: <160433050173.22617.8109933828488656136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 09 Feb 2015 04:01:39 -0000
+Message-Id: <160433050184.22617.7132912522481255013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/linux-3.19.y
-    old: 0000000000000000000000000000000000000000
-    new: bfa76d49576599a4b9f9b7a71f23d73d6dcff735
+  - ref: refs/heads/to-build
+    old: 7584b8aecfdb9496a60759b123a309a54d42fdef
+    new: 5061a21a3cb4f7fa7815a25cc9bdfc4d8770aad3
