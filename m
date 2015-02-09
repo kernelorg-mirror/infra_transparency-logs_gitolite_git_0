@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 09 Feb 2015 12:56:00 -0000
-Message-Id: <160433051158.22617.15737296216559188596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Mon, 09 Feb 2015 13:11:33 -0000
+Message-Id: <160433051173.22617.12139314480396467318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/for-3.20
-    old: f627cfdeb7d07df7d7ad2e6ebe59f25d8af4212e
-    new: b12aa1f25e1da7e23fa44f646ac46e41366cfc6c
-  - ref: refs/heads/master
-    old: 26bc420b59a38e4e6685a73345a0def461136dce
-    new: bfa76d49576599a4b9f9b7a71f23d73d6dcff735
-  - ref: refs/heads/test-merge-for-3.20
+  - ref: refs/tags/linux-3.10.68
     old: 0000000000000000000000000000000000000000
-    new: 3ea81a4ffc72c4974df2afdc32486f9235c34b94
+    new: f01113c47ff8cf9d047abc84a37004c278ce393a
+  - ref: refs/tags/linux-3.14.32
+    old: 0000000000000000000000000000000000000000
+    new: ee632208a5ba8ff50ac006f685864d2549484d41
+  - ref: refs/tags/linux-3.18.6
+    old: 0000000000000000000000000000000000000000
+    new: b4f0caeb38b82a06f573aeec3d61e9f077514051
+  - ref: refs/tags/linux-3.19
+    old: 0000000000000000000000000000000000000000
+    new: f868a779a303c891f2db1e2a66285e36a493e6ca
