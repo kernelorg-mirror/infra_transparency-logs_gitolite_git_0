@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 09 Feb 2015 10:16:48 -0000
-Message-Id: <160433050816.22617.12373866036238721318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 09 Feb 2015 10:18:10 -0000
+Message-Id: <160433050828.22617.15179661776175308929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/x86-ras-for-linus
-    old: edabfbd5e0d0afd685e99c3ab1c47a489ef7c1f2
-    new: 93d76c802644e0cab62545603381988cef84d1d7
+  - ref: refs/heads/for-linus
+    old: 606185b20caf4c57d7e41e5a5ea4aff460aef2ab
+    new: 988b7fb0bfc215476c3a0a623b442cd0e29ce4c0
