@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/queue
-Date: Mon, 09 Feb 2015 08:28:47 -0000
-Message-Id: <160433050502.22617.7261593637680125278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 09 Feb 2015 08:33:42 -0000
+Message-Id: <160433050515.22617.11918177201449690123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/queue
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 44b88dde2c259f5848771a41d4c37fbbb4372443
-    new: a072afb0b45904022b76deef3b770ee9a93cb13a
+  - ref: refs/heads/locking-core-for-linus
+    old: 8acd91e8620836a56ff62028ed28ba629f2881a0
+    new: afffc6c1805d98e08e778cddb644a666e78cfcfd
