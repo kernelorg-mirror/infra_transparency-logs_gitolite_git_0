@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
-Date: Mon, 09 Feb 2015 10:15:21 -0000
-Message-Id: <160433050766.22617.16404627325922820099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 09 Feb 2015 10:15:17 -0000
+Message-Id: <160433050779.22617.7751461601791587272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/next-20141105
-    old: a0ea317d2921fe70d8acd463cf733be6d03767a5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/next-20141106
-    old: 9a448a54fa85444ee81822c25aa16b560e617c78
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 7714eb3b0adf816d5af8f592b85307380b09ebc6
+    new: f63d5f767026c253c886054a9c90a8971191dbea
