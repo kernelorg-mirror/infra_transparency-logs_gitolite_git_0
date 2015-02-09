@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Mon, 09 Feb 2015 02:03:32 -0000
-Message-Id: <160433050056.22617.14145194239727783824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 09 Feb 2015 02:14:41 -0000
+Message-Id: <160433050066.22617.9036759765535717749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/perf/threaded-v3
-    old: 0000000000000000000000000000000000000000
-    new: e1d621f6300d913f76a35d92255b6b43fb9dc6d7
+  - ref: refs/heads/hwmon-staging
+    old: 407a3dd995daa9774252c3bece9956da763f5b8b
+    new: c8706fbe8086930fef916b7ce93c2e01234c5133
