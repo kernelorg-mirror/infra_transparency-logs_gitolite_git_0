@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Mon, 09 Feb 2015 05:49:50 -0000
-Message-Id: <160433050284.22617.12483079414487557674@gitolite.kernel.org>
+Date: Mon, 09 Feb 2015 05:50:27 -0000
+Message-Id: <160433050290.22617.17711014266271550100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: horms
 repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
   - ref: refs/tags/v2.0.9
-    old: 3acbed7408edc9d403fbb0fe8cf125f0b937f72e
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 8205cd3f6a87ff9bf953c4613709316788779aee
