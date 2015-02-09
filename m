@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 09 Feb 2015 14:31:36 -0000
-Message-Id: <160433051253.22617.17848891986666480608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Mon, 09 Feb 2015 14:35:48 -0000
+Message-Id: <160433051265.22617.1444906060203258048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/tags/pci-v3.20-changes
-    old: 0000000000000000000000000000000000000000
-    new: 63c2552317096d3d23a285f4fde7813e21ca38ba
+  - ref: refs/heads/for-linus
+    old: 0fd4845728b8df4be2cb2f37c30e2545de9fad53
+    new: 89422ad6f894c03dee85a3cdb6b33cec3e0b805b
