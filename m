@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Mon, 09 Feb 2015 14:35:48 -0000
-Message-Id: <160433051265.22617.1444906060203258048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Mon, 09 Feb 2015 14:37:21 -0000
+Message-Id: <160433051277.22617.1174712282383340889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/for-linus
-    old: 0fd4845728b8df4be2cb2f37c30e2545de9fad53
-    new: 89422ad6f894c03dee85a3cdb6b33cec3e0b805b
+  - ref: refs/heads/userfault14
+    old: 518c2529ab5d7aa8bf109b1b3ce48e6c8c91c314
+    new: c3bd972b3388667032824a4caa2c1b512d33389e
