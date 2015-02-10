@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Tue, 10 Feb 2015 07:48:56 -0000
-Message-Id: <160433052317.22617.14257754172672986205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 10 Feb 2015 07:49:11 -0000
+Message-Id: <160433052328.22617.10134564936469063877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,68 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/ac97
-    old: 927db287ba022b46c78f119539460624fa3af2cf
+  - ref: refs/heads/fix/core
+    old: 509102760da3a21831e763560ba4715760e3fbda
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/qcom-rpm
+    old: a412ec27957c9dc216b19d638c808d7ddfa2debd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/axp20x
+    old: 765e8023251d3366b959f2e77e5ed48c597d57a0
     new: 0000000000000000000000000000000000000000
   - ref: refs/heads/topic/core
-    old: f93d1be217d89f258f0108a8cd64b98cb8fa9e73
+    old: 39f802d6b6d9a922f2c7a9165f0a7a5b819a1e3f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/doc
-    old: f27b37f5993a080700ccecdce9960d1563eccd36
+  - ref: refs/heads/topic/da9211
+    old: 8c7dd8bce05345ca5fe249b64782e8feeb3b9259
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/smbus
-    old: 5892ded23c8e9e015b01347222ba4de8a80e7ce2
+  - ref: refs/heads/topic/dt-cb
+    old: f47531b1aa86e0bef898c1ff810f8486f469b111
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fan53555
+    old: 121b567d8f4dce55c8095a842766fc1e5523be94
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/isl9305
+    old: 6fd753572c34a2469b41813aa6f376569cf2681f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/lp872x
+    old: 8538c4075e8fab89e23d35cf27cd5e7e33f7e71e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max14577
+    old: e951ceef65f76d6c611a4afa65dfc9420a3123f4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max7686
+    old: 64d3d25c9b1bc06f3bd323d3b769dbdbcb616462
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max77843
+    old: 9dfffb7a3d190797b88e419c3456af1855aff81e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max8649
+    old: 035f3324b35296171a9e6bc5744f66daa0ebcfef
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/mode
+    old: 8460ef38872a89cf1f95b37ee2707ec32dc8ec0b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/mt6397
+    old: 2696757579010d5480018e8466973531aa22e56e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pfuze100
+    old: e5a7a72cd51a585b8f1a1e299bf88fff44b94440
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qcom-rpm
+    old: 00cea31f0f0f74ea9d30190e9a7cedb6a29727a9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rk808
+    old: 5cb2f03c67265922c66e20270d4fd669a661da82
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rpm
+    old: c6515d2f00dc45d6bf5b6e56c9a7d4dc2e271563
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rt5033
+    old: 53aebb7f19b71df6cf5aace87609b88cfc1c87ec
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/tps65023
+    old: 4604a061e6c2462330d56bb7edcd1ca3397a4b73
     new: 0000000000000000000000000000000000000000
