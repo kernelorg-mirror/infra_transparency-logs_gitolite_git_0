@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Tue, 10 Feb 2015 10:07:58 -0000
-Message-Id: <160433052478.22617.10382446452525040711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Tue, 10 Feb 2015 10:23:49 -0000
+Message-Id: <160433052489.22617.10544648177930788153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: dvrabel
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/testing
-    old: b0f9ca53cbb103e9240a29a974e0b6085e58f9f7
-    new: 294d571ed684060769b2401145bfe151d6b0cbe0
+  - ref: refs/heads/for-jens-3.20
+    old: 3ff0fb250c2f0a573cdba502de32e9fac1934c59
+    new: d69dbb6ca88c41698dd1cba84926926bdf789f7e
