@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 10 Feb 2015 10:25:58 -0000
-Message-Id: <160433052499.22617.9475052316870126377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
+Date: Tue, 10 Feb 2015 10:26:04 -0000
+Message-Id: <160433052509.22617.13932385518346571964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: steve
+repo: pub/scm/linux/kernel/git/steve/gfs2-3.0-nmw
 changes:
   - ref: refs/heads/master
-    old: d45984bef60e54f3aabda003926ba150012de92d
-    new: d9ca5dd4426c8bcc779750362bf905395b1b08ef
+    old: 7456a37d55ced3928fd96615fde0dd739985f0dc
+    new: 278702074ff77b1a3fa2061267997095959f5e2c
+  - ref: refs/tags/gfs2-merge-window
+    old: 3d8a672b5c01c3abca8f8eb34b867d7144261d8c
+    new: baad1d44f651429faffde0202f03a5a449af2d66
