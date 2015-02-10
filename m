@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 10 Feb 2015 00:43:29 -0000
-Message-Id: <160433052118.22617.6103520529778554242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-ktest
+Date: Tue, 10 Feb 2015 00:46:59 -0000
+Message-Id: <160433052127.22617.9071019390622864358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-ktest
 changes:
-  - ref: refs/heads/pu
-    old: 7b338f4d9e865ae246f90cd73237c14c9c478057
-    new: 077a1e49fce03300b343728358074ec47677074b
+  - ref: refs/tags/ktest-v3.20
+    old: 0000000000000000000000000000000000000000
+    new: 1990c387e98e87888c27e379e15b0cf94d2f5683
