@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 11 Feb 2015 15:50:03 -0000
-Message-Id: <160433053795.22617.14065701935344557325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Wed, 11 Feb 2015 15:48:44 -0000
+Message-Id: <160433053802.22617.15814524197978865358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/for-3.20/core
-    old: 201f201c33220f53856fd300e1990b779538d67f
-    new: 41d5d67f4cbdf2c6839323068aaeb1eb81208a8a
-  - ref: refs/heads/for-next
-    old: c5c4ede0af05495ec3d9871e5a6f8895c093ffc6
-    new: 130233c3f9d3659920cc15748efe4ec07d170628
+  - ref: refs/heads/devel
+    old: 38f85039d7a5a7d94ee1be12ea00c6994c28d20f
+    new: 0008bb58ef40ff26155d58d9b50d543fc8a64572
+  - ref: refs/heads/master
+    old: 26bc420b59a38e4e6685a73345a0def461136dce
+    new: c5ce28df0e7c01a1de23c36ebdefcd803f2b6cbb
+  - ref: refs/heads/next_master
+    old: de3d2c5b941c632685ab58613f981bf14a42676f
+    new: 5721f7f0f14b682d2e86e9a4aa9025acaf69399d
