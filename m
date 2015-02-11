@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Wed, 11 Feb 2015 03:43:06 -0000
-Message-Id: <160433053102.22617.1196527520649158728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Wed, 11 Feb 2015 04:05:43 -0000
+Message-Id: <160433053110.22617.10783276605920323976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 7215853e985a4bef1a6c14e00e89dfec84f1e457
-    new: 03d9dc5ba55939720ead973e54d65e298b7ac960
+  - ref: refs/heads/master
+    old: e9e816c169fc4c4e116cbf67f7e34f235904909f
+    new: dc7341481af72347e3fa3aa6c3fe841909261ea5
