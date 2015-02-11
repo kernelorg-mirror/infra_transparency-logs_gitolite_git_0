@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Wed, 11 Feb 2015 05:58:21 -0000
-Message-Id: <160433053189.22617.15879201817494824407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 11 Feb 2015 06:10:18 -0000
+Message-Id: <160433053200.22617.7986468343184238827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
   - ref: refs/heads/master
-    old: dc7341481af72347e3fa3aa6c3fe841909261ea5
-    new: 730b238600d3663d3b3af32493e2af806744d26f
+    old: 3e8c04eb117445d67ae2b83e08bec4005129356a
+    new: c5ce28df0e7c01a1de23c36ebdefcd803f2b6cbb
