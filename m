@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Wed, 11 Feb 2015 22:41:28 -0000
-Message-Id: <160433054170.22617.3067236723769577564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 11 Feb 2015 22:45:43 -0000
+Message-Id: <160433054178.22617.8932011135967775834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: e6763c7b1be1e66adf54057de60b0af69f221b65
-    new: 10d01e0a0f539f0ea5c48bedbabc75537ca6ea77
+  - ref: refs/heads/for-linus
+    old: 06cf35f903aa6da0cc8d9f81e9bcd1f7e1b534bb
+    new: feb28979c137ba3f649ad36fc27c85c64c111f78
