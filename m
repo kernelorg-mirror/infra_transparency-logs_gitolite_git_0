@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Wed, 11 Feb 2015 05:00:00 -0000
-Message-Id: <160433053127.22617.13363765559446612818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 11 Feb 2015 05:18:44 -0000
+Message-Id: <160433053138.22617.4344324804897750358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: bf0b87f4e63eb7822a52f53fc85f043bc88f9779
-    new: 246d67d493510df1547260d968937f4984f148e0
+    old: b0f9ca53cbb103e9240a29a974e0b6085e58f9f7
+    new: 750d8065d88bc72bd6e1fd9f896a964c35dda818
