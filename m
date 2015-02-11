@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Wed, 11 Feb 2015 08:06:30 -0000
-Message-Id: <160433053379.22617.16406017120414857739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 11 Feb 2015 08:07:23 -0000
+Message-Id: <160433053387.22617.3180318430048239392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/tags/v3.19-dts
+  - ref: refs/tags/pinctrl-v3.20-1
     old: 0000000000000000000000000000000000000000
-    new: f7d46799394fe26d3738ec93cc39148280abdd3e
+    new: 1f573563d4bafbfec6e5fe8b0132875977c2c2c1
