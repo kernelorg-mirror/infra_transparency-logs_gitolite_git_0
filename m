@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 11 Feb 2015 11:28:46 -0000
-Message-Id: <160433053603.22617.6159482832524638515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 11 Feb 2015 11:31:23 -0000
+Message-Id: <160433053613.22617.6613636302320725245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: 1db1c871cb784d1036eb62158a7336d3183526e5
-    new: 96976c3d9aff4e1387c30f6356ac01fa6f72ef46
+  - ref: refs/heads/master
+    old: dc6bc7eab39a8e46ae0698f044833cf76ad594ef
+    new: 9c48f4e33425077afb0141acf21664153ffd1fd5
