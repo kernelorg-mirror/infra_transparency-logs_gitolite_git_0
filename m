@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 12 Feb 2015 20:57:32 -0000
-Message-Id: <160433055836.22617.13846164534571896699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 12 Feb 2015 21:03:18 -0000
+Message-Id: <160433055847.22617.1580224486863232923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-    new: 8cc748aa76c921d8834ef00f762f31acd2c93aa8
+    old: 52fa1719d0b2ce6bce77a379d149ed01335ba62e
+    new: 0bafabbc782f99882c6173bc29706086a869313c
