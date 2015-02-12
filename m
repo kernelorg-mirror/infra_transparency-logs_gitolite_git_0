@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 12 Feb 2015 20:50:03 -0000
-Message-Id: <160433055815.22617.4276293040069500316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 12 Feb 2015 20:52:08 -0000
+Message-Id: <160433055825.22617.14833673864830854605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 718749d56214aa97015fe01b76b6d6dd0c171796
-    new: 5d8e7fb6916556e9b476de33404e8c9e2c9aee61
+    old: ab103f9f29de2658f7917770a5c2afd876e2a8db
+    new: d9e800cbc9fd8589be3dd8c84a150b6299fbf8e5
