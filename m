@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Thu, 12 Feb 2015 14:04:29 -0000
-Message-Id: <160433055180.22617.1225098292782969537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 12 Feb 2015 14:04:13 -0000
+Message-Id: <160433055190.22617.7964583783428871869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/history/snd_card_activate_id
-    old: 7c92730f0c311ce290ddef2e6ecfcefe66a47fcb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/f21
+    old: dd9fc0db23ef661150a0e6e9565378429a3bb5fc
+    new: aa752fc194be53aa23e7908a304a2ffe754e2405
+  - ref: refs/tags/kernel-3.18.7-200.fc21
+    old: 0000000000000000000000000000000000000000
+    new: 151528262473188f580d8390d0bcb71c8f6d39b6
