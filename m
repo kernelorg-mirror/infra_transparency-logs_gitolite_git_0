@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Fri, 13 Feb 2015 16:24:32 -0000
-Message-Id: <160433056445.22617.13559401266656913718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 13 Feb 2015 16:45:42 -0000
+Message-Id: <160433056452.22617.12935645246574729208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: ed2240376e9076407538a2ee0e784a601fe7c0ee
-    new: ae4e8566cf90a2f8ae32ac7f212b4fd8861e0d7a
+  - ref: refs/heads/devel
+    old: 4fa28f6130792224033a02c926bd5fb2c456e81b
+    new: 72ec258e2979b7926a211f9a7c479a3ffe4a82ba
+  - ref: refs/heads/soc-for-v3.21
+    old: 1179fd73ed615b2ea70fa5991c796df448bda413
+    new: ef587b7970543666c38db477f3a438fdba1b5acc
+  - ref: refs/tags/renesas-devel-20150213-v3.19
+    old: 0000000000000000000000000000000000000000
+    new: 4a2eacff88f91f01c611c5e4e79fdf39239bfec6
