@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 13 Feb 2015 12:57:50 -0000
-Message-Id: <160433056313.22617.8280733268759466301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 13 Feb 2015 13:23:10 -0000
+Message-Id: <160433056324.22617.8715240700401390131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/perf/lzma
-    old: 0000000000000000000000000000000000000000
-    new: 8bfaaf7c90ab4e0b8012f6ab00c7677842133b4a
+  - ref: refs/heads/for-next
+    old: 091f56be10efe8ac7c09d6368d885f41fa7eb809
+    new: 06f34e1c28f3608b0ce5b310e41102d3fe7b65a1
