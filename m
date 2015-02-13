@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 13 Feb 2015 22:55:00 -0000
-Message-Id: <160433056873.22617.14243884812758209694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 13 Feb 2015 23:14:41 -0000
+Message-Id: <160433056882.22617.15012903058846651052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 23ebc13dbaa622e1ac743bce2ef748b9a57817af
-    new: 00898013cdb6c665c6953620d3d0aaf9689e0e33
-  - ref: refs/heads/linux-next
-    old: 389a8d43d64711b0e7282d227e05a6a71b43753d
-    new: 18320f2a6871aaf2522f793fee4a67eccf5e131a
-  - ref: refs/heads/master
-    old: c7fb90dfbef49b03e6f3fd6a32338e59cbcf34ee
-    new: 18320f2a6871aaf2522f793fee4a67eccf5e131a
+  - ref: refs/heads/crypt-parallelization-devel2
+    old: f075ad28d3a44e0b05cf43ce7d819e61ef3886a4
+    new: c9a1668d19a9f508ea2af0890b7d24c691575a0a
