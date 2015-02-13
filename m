@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 13 Feb 2015 16:03:40 -0000
-Message-Id: <160433056423.22617.17520506645198153170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 13 Feb 2015 16:23:35 -0000
+Message-Id: <160433056433.22617.14903139488953545955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/urgent
-    old: 81f3db14009d0d7d352740547ed876ed61b1c1da
-    new: 3f281b98ffc99e604a3988aa93304a3a591eeeb5
+  - ref: refs/heads/for-linus
+    old: 0b444af8daf9cd28264aa3c85587c0c8601208ba
+    new: f0153c3d948c1764f6c920a0675d86fc1d75813e
+  - ref: refs/heads/for-next
+    old: 0b444af8daf9cd28264aa3c85587c0c8601208ba
+    new: f0153c3d948c1764f6c920a0675d86fc1d75813e
+  - ref: refs/heads/master
+    old: 478961de895c855ff2fd12e458433d0117caacf6
+    new: 413d46d325edc325224d0eeba1563bc3e09e75b1
