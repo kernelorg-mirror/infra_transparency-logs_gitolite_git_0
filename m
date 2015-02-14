@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Sat, 14 Feb 2015 09:00:53 -0000
-Message-Id: <160433057054.22617.9960896131486200752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sat, 14 Feb 2015 10:29:59 -0000
+Message-Id: <160433057065.22617.11480711374292635944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 3e14dcf7cb80b34a1f38b55bc96f02d23fdaaaaf
-    new: 96692a7305c49845e3cbf5a60cfcb207c5dc4030
+  - ref: refs/heads/for-linus
+    old: 4b46937fede7faf748467a67824a62a5bdaacac8
+    new: fc528c08e3e86ce657280df3dece9481a346af64
+  - ref: refs/heads/next
+    old: 8addce13590442c2acdbe65e7db884e0eaa5d9f7
+    new: 18a60704b0c2852bf3f68341c3ee13d5ce60ebad
