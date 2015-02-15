@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sun, 15 Feb 2015 15:09:46 -0000
-Message-Id: <160433057673.22617.14726805326874347980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Sun, 15 Feb 2015 15:43:09 -0000
+Message-Id: <160433057680.22617.9380563627773589077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/usb-3.20-rc1
+  - ref: refs/heads/devel
+    old: 8a742c6ea7c0bf969fb2df14cdf67d8cf45d6961
+    new: 170c78f17921410ac8f61c7f7aca8cca508d504c
+  - ref: refs/tags/renesas-devel-20150215-v3.19
     old: 0000000000000000000000000000000000000000
-    new: 6682064af04c2dc58a6a59abd3500f39b7b5955b
+    new: 3a870d1b5cb135d96dd5e722e64ec1adc80ee716
+  - ref: refs/heads/simple-pm-bus-for-v3.21
+    old: 0000000000000000000000000000000000000000
+    new: e58f41354067366243d4f2c5f7045186abff1a9e
