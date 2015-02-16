@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 16 Feb 2015 12:22:00 -0000
-Message-Id: <160433058039.22617.11934569999689904598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 16 Feb 2015 12:39:52 -0000
+Message-Id: <160433058049.22617.12782123471520389881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
   - ref: refs/heads/master
-    old: c2610013f97ed19a569b13cd7ab5c4f313ab05f7
-    new: eecd34b2b664a37ff9a3abd1ba2e6a0f0793b0eb
+    old: 440b529693abe3efef9bf67888d63b39aa4c5713
+    new: ff5ace78d6a6f8274e12080cc282c41ad58a0c7f
