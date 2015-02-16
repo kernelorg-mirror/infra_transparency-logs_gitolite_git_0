@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-linux
-Date: Mon, 16 Feb 2015 19:15:49 -0000
-Message-Id: <160433058456.22617.8060099975656865663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Mon, 16 Feb 2015 19:47:03 -0000
+Message-Id: <160433058464.22617.12932973449430798984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/linux/kernel/git/clrkwllms/rt-linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/v3.18.7-rt1
-    old: 0000000000000000000000000000000000000000
-    new: f26380907d339ea0bb834cf8696c4059d782e5e8
+  - ref: refs/heads/master
+    old: 8928b1cad08df738e24dbec0644da80e8c90b8a2
+    new: cf1f0e32773da11b8acd91a142cb59379e2b7b46
