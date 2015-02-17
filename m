@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
-Date: Tue, 17 Feb 2015 19:09:28 -0000
-Message-Id: <160433059393.22617.10390538284462376258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 17 Feb 2015 19:09:30 -0000
+Message-Id: <160433059400.22617.12829863572282897221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: c3d350ee05a8cf15c119af0fd1a60cd8595379c2
-    new: 039e932b8d95a351a686a7096384d2cc2a24c75d
+  - ref: refs/heads/i2c/for-next
+    old: 19aadd29d23c1be370586a953b0e69af01c298b7
+    new: f9f9bdcd35b461f2bf6eeeaea93d75f401eda8a0
