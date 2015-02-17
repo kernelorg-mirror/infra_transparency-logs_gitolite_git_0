@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Tue, 17 Feb 2015 15:54:32 -0000
-Message-Id: <160433059109.22617.16378596838660331088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 17 Feb 2015 16:07:11 -0000
+Message-Id: <160433059120.22617.10569325857421935348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/tags/please-pull-fixmcelog
-    old: 4284ddf7854863cec254723ee0fcf1548ad448a3
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/da9210
+    old: 0000000000000000000000000000000000000000
+    new: 4d9cbff5aae65880e3d1e44357924fafc8d8bea0
