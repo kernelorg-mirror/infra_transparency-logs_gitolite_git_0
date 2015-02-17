@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-tests
-Date: Tue, 17 Feb 2015 20:43:00 -0000
-Message-Id: <160433059551.22617.8168323417848308475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 17 Feb 2015 20:49:20 -0000
+Message-Id: <160433059564.22617.12948140587267219278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/linux/kernel/git/clrkwllms/rt-tests
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 48d20ffd06cc0bbc78ce7a39b4725efb6de6cb58
-    new: 3fed00ff8d2c0cdbc5ba078cbd60ce3cfcee615f
-  - ref: refs/tags/v0.91
-    old: 0000000000000000000000000000000000000000
-    new: d969f920772864ddbb9aa5eec5f0a16ab0a52b28
+    old: 0f98c38d725f88d6452af46eed96a3a6791b230a
+    new: cc4f9c2a91b7be7b3590bb1cbe8148873556aa3f
