@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 17 Feb 2015 10:17:36 -0000
-Message-Id: <160433058711.22617.4832261482441332250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 17 Feb 2015 11:03:49 -0000
+Message-Id: <160433058719.22617.10059109227668487594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/pci
-    old: eda609edf30f9a9a01eb96af6a64dcbc64115505
-    new: 450821f35831099ed52a306ff4f8de0095038404
+  - ref: refs/heads/tick/oneshot-stopped-v2
+    old: bf0665d7abee31f64f89148b6180853abddd6886
+    new: 56890ccc51d94bcc3339e0acba8aff6bb175b4d0
