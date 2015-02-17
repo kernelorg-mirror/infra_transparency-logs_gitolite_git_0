@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 17 Feb 2015 05:00:52 -0000
-Message-Id: <160433058606.22617.8750556136385718526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 17 Feb 2015 05:38:41 -0000
+Message-Id: <160433058616.22617.17537581999508911188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/master
-    old: 272788cded4e29bc1f1cc97784b90364e6038639
-    new: 2bf1dcda66956b7bdf8bed2842ba3345b2bf4dcc
-  - ref: refs/tags/next-20150217
-    old: 0000000000000000000000000000000000000000
-    new: 5aa1e9890bf58c4c943a83f2d9f9f404852c31d2
+  - ref: refs/heads/draft_futex
+    old: 0ece937c5ff9a37bfffceaff9ba015244c4fcf64
+    new: 237e2e153047f25c189b25a5421ffe0b09035dec
