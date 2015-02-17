@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Tue, 17 Feb 2015 19:28:12 -0000
-Message-Id: <160433059429.22617.4060136585551302927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 17 Feb 2015 19:36:09 -0000
+Message-Id: <160433059437.22617.13200210355931448532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/userfault
-    old: 787783184260b36e22f8948fd44a9a7d851631db
-    new: fc88626fb76f446282ba2d6d8328d9d528e0be2f
+  - ref: refs/heads/pci
+    old: 450821f35831099ed52a306ff4f8de0095038404
+    new: 07801d6f74be4d88c688d151565ff9f06a9e9d02
