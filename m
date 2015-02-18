@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Wed, 18 Feb 2015 20:02:42 -0000
-Message-Id: <160433060591.22617.3011600273779501621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Wed, 18 Feb 2015 20:07:59 -0000
+Message-Id: <160433060598.22617.18323107945778326949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/master
-    old: 9b4629dbaa485e05d3b8ea1f17c0ee1a516e4655
-    new: 93c9da2e7e499eed47e6ac1596cc3a9415ddc02e
+  - ref: refs/heads/for-3.21/core
+    old: 4421f8f0fa02bc982b410cd773223cc280791c54
+    new: 0937e3b025f70e33f018aa55ee8d32b8731730a7
+  - ref: refs/heads/for-next
+    old: 4421f8f0fa02bc982b410cd773223cc280791c54
+    new: 0937e3b025f70e33f018aa55ee8d32b8731730a7
