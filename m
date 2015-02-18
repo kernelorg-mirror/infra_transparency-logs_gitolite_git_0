@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 18 Feb 2015 11:39:21 -0000
-Message-Id: <160433060094.22617.17747235683281205120@gitolite.kernel.org>
+Date: Wed, 18 Feb 2015 11:40:00 -0000
+Message-Id: <160433060103.22617.9315011136896884617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mfleming
 repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/urgent
-    old: 96d5e2cadb55078a99033e19d287cecb00e4bdd6
-    new: 43a9f69692b232d1c64c913a27507eb14a1c47fd
+  - ref: refs/tags/efi-urgent
+    old: 687b7cb206ca1d3756313e21ba3af32916242281
+    new: 9f592ed77940f42822b1672d7fa1f71dc1339d5b
