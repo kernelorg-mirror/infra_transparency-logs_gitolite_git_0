@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 18 Feb 2015 14:58:15 -0000
-Message-Id: <160433060301.22617.4082509695120702381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
+Date: Wed, 18 Feb 2015 15:05:24 -0000
+Message-Id: <160433060309.22617.15082279823172162309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: sumits
+repo: pub/scm/linux/kernel/git/sumits/dma-buf
 changes:
   - ref: refs/heads/for-next
-    old: 0bf33f97accc83d0b407a5f2b57b5511f7715436
-    new: 41ecae1a5e471b0833c1f8bc5aea02c31e1d0d59
+    old: 4eb2440ed60fb5793f7aa6da89b3d517cc59de43
+    new: 817bd7253291fc69d83d4340a7e186f3e6933169
