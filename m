@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Wed, 18 Feb 2015 21:10:21 -0000
-Message-Id: <160433060727.22617.14726152509369292088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 18 Feb 2015 21:32:18 -0000
+Message-Id: <160433060738.22617.16258892287794976288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/userfault
-    old: 020780c18f4dc5f79f57ca1bc1fd8be482af19f7
-    new: 9339e21be3f6875319723935eb64ed16e5434f40
+  - ref: refs/heads/pci
+    old: 54af6eeab082a3771b763723743dea98e9fe39b7
+    new: 6b5e5a8361bdff0e75629b1001236d78f27676b6
+  - ref: refs/tags/for_autotest
+    old: 6d3d688cb72cb04b88016f81f1e2e03713efee01
+    new: 349ca5d7bb6520709d740f7292762bace34d22d4
+  - ref: refs/tags/for_autotest_next
+    old: 6d3d688cb72cb04b88016f81f1e2e03713efee01
+    new: 349ca5d7bb6520709d740f7292762bace34d22d4
+  - ref: refs/tags/for_upstream
+    old: 6d3d688cb72cb04b88016f81f1e2e03713efee01
+    new: 349ca5d7bb6520709d740f7292762bace34d22d4
