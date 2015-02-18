@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 18 Feb 2015 18:21:12 -0000
-Message-Id: <160433060517.22617.3696728347596081289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Wed, 18 Feb 2015 18:38:54 -0000
+Message-Id: <160433060525.22617.11018360138748858083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
   - ref: refs/heads/master
-    old: b9c98a0706d7f3d3cffbb5f5a19d1e2d3f2d7ed7
-    new: 69f6f354d9cacc5d2c7a2f1ba9f04bb9d6de8a21
+    old: 40ef6e69bb13522b961767d81f44aec0e83a7462
+    new: dcbe1846e824da3cc9facbb27691adb79cdee24a
