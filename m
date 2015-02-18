@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 18 Feb 2015 00:50:03 -0000
-Message-Id: <160433059783.22617.13111062099275871869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Wed, 18 Feb 2015 00:54:28 -0000
+Message-Id: <160433059793.22617.911297539130352797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/heads/master
-    old: c7d7b98671552abade78834c522b7308bda73c0d
-    new: cc4f9c2a91b7be7b3590bb1cbe8148873556aa3f
+  - ref: refs/heads/for-merge
+    old: 0000000000000000000000000000000000000000
+    new: 9343d4063f95f2129bd2ecb5a2d96c169b799904
