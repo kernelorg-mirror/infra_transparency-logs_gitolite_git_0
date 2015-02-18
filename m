@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Wed, 18 Feb 2015 07:41:39 -0000
-Message-Id: <160433060043.22617.10687414900329530700@gitolite.kernel.org>
+Date: Wed, 18 Feb 2015 07:49:37 -0000
+Message-Id: <160433060050.22617.1654409316315161514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: thierry.reding
 repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/for-next
-    old: 8d6cc0738540f97edb021d3b76a4367519f1e5f1
-    new: b65af27ad89de60ca55721f9368b18d49ba1f269
+  - ref: refs/tags/pwm/for-3.20-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 426fb6b6a9e5f29afe5404116b898d24f0517109
