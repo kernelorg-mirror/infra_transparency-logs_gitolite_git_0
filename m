@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 18 Feb 2015 14:04:26 -0000
-Message-Id: <160433060175.22617.10977335625001124014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Wed, 18 Feb 2015 14:05:03 -0000
+Message-Id: <160433060183.22617.4834611896458123675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: bfa76d49576599a4b9f9b7a71f23d73d6dcff735
+  - ref: refs/heads/master
+    old: 48235be2b5a8ef7055b9cfeb0cc70f15e587522b
+    new: dceae92df7e3a7f2379e1cf4735334c86d7cbf50
