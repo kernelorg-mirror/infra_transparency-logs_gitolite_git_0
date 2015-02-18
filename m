@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 18 Feb 2015 07:39:32 -0000
-Message-Id: <160433060036.22617.3776642212034180508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 18 Feb 2015 07:41:39 -0000
+Message-Id: <160433060043.22617.10687414900329530700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/perf/core
-    old: 2fde4f94e0a9531251e706fa57131b51b0df042e
-    new: a66734297f78707ce39d756b656bfae861d53f62
+  - ref: refs/heads/for-next
+    old: 8d6cc0738540f97edb021d3b76a4367519f1e5f1
+    new: b65af27ad89de60ca55721f9368b18d49ba1f269
