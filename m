@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Thu, 19 Feb 2015 11:36:46 -0000
-Message-Id: <160433061661.22617.5187179602212292950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Thu, 19 Feb 2015 11:45:42 -0000
+Message-Id: <160433061671.22617.1563118658026272986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/tags/edac_for_3.21
+  - ref: refs/tags/microcode_fixes_for-3.21
     old: 0000000000000000000000000000000000000000
-    new: 9aa5ba7195eb76ae0541699e56054753960f9978
+    new: 961cdc57c54db6676920d42ede6a9d2f4930274c
