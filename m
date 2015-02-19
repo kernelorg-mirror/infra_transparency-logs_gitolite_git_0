@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 19 Feb 2015 19:56:56 -0000
-Message-Id: <160433062091.22617.17315868205994955110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Thu, 19 Feb 2015 20:04:23 -0000
+Message-Id: <160433062101.22617.6148311315002683667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/experimental
-    old: 83218c0de9c30f20e5a045dd957d9d596bbac24a
-    new: a207010a164d80bbe21344e85ce8f73ab40ecbfa
+  - ref: refs/heads/for-linus
+    old: 3da5ab56482f322a9736c484db8773899c5c731b
+    new: 0000000000000000000000000000000000000000
