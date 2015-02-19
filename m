@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwessel/kgdb
-Date: Thu, 19 Feb 2015 18:39:20 -0000
-Message-Id: <160433061973.22617.2656008918356647023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 19 Feb 2015 18:48:59 -0000
+Message-Id: <160433061984.22617.4393623637736172860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwessel
-repo: pub/scm/linux/kernel/git/jwessel/kgdb
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/kgdb-next
-    old: c7d9ebf81c456dc185c8eae9e293bfdccf2a65f5
-    new: dd8f30cc0550f36861ddfa42c27cc5c580b0bf8c
+  - ref: refs/heads/master
+    old: b2b89ebfc0f0287e20516a5443d93af309b800cf
+    new: b11a2783974791d37e44abbb48d41e8c120b5126
