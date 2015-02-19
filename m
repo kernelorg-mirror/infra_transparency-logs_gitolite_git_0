@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 19 Feb 2015 18:59:53 -0000
-Message-Id: <160433061996.22617.16591267956701943005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Thu, 19 Feb 2015 19:02:08 -0000
+Message-Id: <160433062007.22617.8008672185220177837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/devel
-    old: fc41739c30435c50d433b3a05e2ceb5913b7f0eb
-    new: 8dbbf4a97c790e1f77bed5e3eabc6188e797487d
-  - ref: refs/heads/sh-drivers-for-v3.21
-    old: d200c030a6556a4d05d781eb8fb54d391497350a
-    new: a22ae2be1a087740e529c450127562643295efbe
-  - ref: refs/tags/renesas-devel-20150219-v3.19
-    old: 0000000000000000000000000000000000000000
-    new: 8b9049a4c75b4205fa5724dec8d6a001210c809c
+  - ref: refs/heads/for-next
+    old: 3d9ab7cc0100d822b045c7b834350c31a7c1d9c6
+    new: e51d3a534bff1ccf055dd27f745c6cb8c0b3b80c
+  - ref: refs/heads/master
+    old: 05c823d61ecdd9fe55cdb466f6bac9906333882c
+    new: bfa76d49576599a4b9f9b7a71f23d73d6dcff735
