@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 19 Feb 2015 10:56:18 -0000
-Message-Id: <160433061563.22617.6510294262897662318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Thu, 19 Feb 2015 11:09:39 -0000
+Message-Id: <160433061574.22617.5462675968770527569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/master
-    old: 703bf3535d2167363e69ddbcd94d14ab21f2175b
-    new: 4e3b32eb8f84e60a90fb1e337e69966b75268d0a
+  - ref: refs/tags/ras_for_3.21
+    old: 0000000000000000000000000000000000000000
+    new: 82d8094e1a91055b69915fda45dc20030a1db596
