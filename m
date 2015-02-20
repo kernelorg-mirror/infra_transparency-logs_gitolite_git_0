@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 20 Feb 2015 17:45:53 -0000
-Message-Id: <160433063031.22617.14680497255247938317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 20 Feb 2015 17:47:47 -0000
+Message-Id: <160433063039.22617.1363672922769060167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/experimental
-    old: b3545d54d3e5f6a6707b44991e3bffc6960fc232
-    new: ba31cc6b29b7b758036e9f2dfa08614a80a0731b
+  - ref: refs/heads/master
+    old: e2398b4dfaeaa62bb7b7ab81a74d860953da76c1
+    new: d6bc91ebfc1022bb382b1dc94240b103cfdd6dfd
