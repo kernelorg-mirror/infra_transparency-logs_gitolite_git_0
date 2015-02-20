@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Fri, 20 Feb 2015 06:32:48 -0000
-Message-Id: <160433062453.22617.11097418836667214530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
+Date: Fri, 20 Feb 2015 06:53:33 -0000
+Message-Id: <160433062461.22617.789378536851037348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net
 changes:
-  - ref: refs/heads/tick/clkevt-default
-    old: 6291e308ab77a480c6b1732e16108c5fe6f66afa
-    new: 394d47b9f22ec8e6605cae952cefb49e8e36b62e
+  - ref: refs/heads/master
+    old: 0416605548766782acee60701b5c712e9b9e1bc2
+    new: aa183323312dbd1457096b4b94ca274b35fc462b
