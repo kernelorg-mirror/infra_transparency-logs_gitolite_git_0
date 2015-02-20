@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Fri, 20 Feb 2015 17:23:13 -0000
-Message-Id: <160433063007.22617.6236347408985541983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 20 Feb 2015 17:39:29 -0000
+Message-Id: <160433063015.22617.7767394846125825441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/userfault16
-    old: 0000000000000000000000000000000000000000
-    new: edeb09fc97735711ab71db78d5431c10d26bf597
+  - ref: refs/heads/master
+    old: a9aeeebf9ce50128f8bb199b2dc24884d79fe673
+    new: 11585473818c674c002044a9e99ae1046d9160b5
