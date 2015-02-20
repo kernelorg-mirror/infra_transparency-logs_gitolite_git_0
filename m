@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
-Date: Fri, 20 Feb 2015 16:17:49 -0000
-Message-Id: <160433062854.22617.13556867795287365133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 20 Feb 2015 16:25:51 -0000
+Message-Id: <160433062864.22617.10756096567877413131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sumits
-repo: pub/scm/linux/kernel/git/sumits/dma-buf
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/dma-buf-for-3.20
-    old: 0000000000000000000000000000000000000000
-    new: aa6eb3832b440d4db1deae29faca189cf854b612
+  - ref: refs/heads/master
+    old: 61c139343486c0ab219612649761d5640ceaae93
+    new: a05028d940747266bc5e3d9acc76fba7d17f4e07
