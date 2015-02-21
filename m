@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sat, 21 Feb 2015 12:46:42 -0000
-Message-Id: <160433063839.22617.12477853854476309198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sat, 21 Feb 2015 14:37:54 -0000
+Message-Id: <160433063848.22617.1496079651793094560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 35800487b675a01f3137c0fdd545b684ad088a3a
-    new: 865e851cd374cd370f2647817935a09941009273
-  - ref: refs/tags/man-pages-3.80
+  - ref: refs/heads/topic/rt5677
     old: 0000000000000000000000000000000000000000
-    new: 52da91fa756fc226a2e83ea21a960474339407e2
+    new: 2bdc3e45d3d1f78964a553b01db812d0668c9966
+  - ref: refs/heads/topic/tegra
+    old: 0000000000000000000000000000000000000000
+    new: 195f450dc18cb9148135e4fc9de69ce3dd83675e
