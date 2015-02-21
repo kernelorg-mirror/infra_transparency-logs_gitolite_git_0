@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sat, 21 Feb 2015 01:02:43 -0000
-Message-Id: <160433063632.22617.3437438452597099894@gitolite.kernel.org>
+Date: Sat, 21 Feb 2015 01:48:15 -0000
+Message-Id: <160433063639.22617.10407383429252607637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: luto
 repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/userns/ptmx
-    old: 0000000000000000000000000000000000000000
-    new: b321c0c2729d1c2a72aea319b077dce7afd79698
+  - ref: refs/heads/i2c_imc/current
+    old: fd39dcacee99e9d2fdec46e7980a5fd0716f72bf
+    new: 684f2aa0c9751aec058b702fb6131ed95372155d
