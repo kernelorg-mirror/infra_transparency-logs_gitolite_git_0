@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 21 Feb 2015 08:42:27 -0000
-Message-Id: <160433063768.22617.16401912009596880301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Sat, 21 Feb 2015 08:54:46 -0000
+Message-Id: <160433063778.22617.15641482122225481013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 90a12cf43abdd879743c88d3390b8c34f7b03d03
-    new: 01ca2c72e2c81f1fea81cf0378e76e167be3085b
+  - ref: refs/heads/queue
+    old: 4ed3ff0d9e56455f64c6650c9951d094599ac929
+    new: a39bc816298f1d70b36108929222b7e505beed2e
