@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Sun, 22 Feb 2015 22:00:32 -0000
-Message-Id: <160433064576.22617.10156329683736785265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Sun, 22 Feb 2015 22:03:28 -0000
+Message-Id: <160433064583.22617.1253618555914754851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/master
-    old: 059a2440fd3cf4ec57735db2c0a90401cde84fca
-    new: 92b839175064632813a7c4b7e180efde4c08c850
+  - ref: refs/heads/for-3.20/upstream-fixes
+    old: e0b561ee78d82a4cc7792aa28fa4b1ea15325dcc
+    new: c4ce0da8ec62d83c96e29db7dadd6d3985344bb3
