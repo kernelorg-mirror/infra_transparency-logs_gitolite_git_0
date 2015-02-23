@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 23 Feb 2015 15:39:28 -0000
-Message-Id: <160433065396.22617.5999878263749977306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 23 Feb 2015 15:41:37 -0000
+Message-Id: <160433065408.22617.2759440115919100443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 3e43a0725637299a14369e3ef109c25a8ec5c008
-    new: a0456399fb07155637a2b597b91cc1c63bc25141
+  - ref: refs/heads/fix/intel
+    old: 7bd345c9e87d879d696c6843fe200b60c2051c84
+    new: de251d773bb214fa5e7666a0da1225528e07da5e
