@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Mon, 23 Feb 2015 22:21:25 -0000
-Message-Id: <160433066079.22617.4278424882337562783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 23 Feb 2015 22:24:02 -0000
+Message-Id: <160433066087.22617.188159556960551608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/bpf_perf_event_ioctl
-    old: 0000000000000000000000000000000000000000
-    new: e26c2498f8f4e8d0d3f649f38654d5dcae2fddb1
+  - ref: refs/heads/for-linus
+    old: 988b7fb0bfc215476c3a0a623b442cd0e29ce4c0
+    new: ef567cf9ddb682dbfa840bf4a2600931299f9555
