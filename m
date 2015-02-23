@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 23 Feb 2015 11:01:30 -0000
-Message-Id: <160433065164.22617.9649301256852149159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 23 Feb 2015 11:04:13 -0000
+Message-Id: <160433065175.22617.8183783978499547722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 2a7e605b9699609d85eb6cab3e050fdc5a0ae23e
-    new: f4d6692c380c6533f2fcfdaf462506eeb32f2776
+  - ref: refs/heads/next
+    old: dbde04738ae46d52dda55eefe9025259cf3a8079
+    new: 7c6cc8f2012f4146b05b8ec7238f98884100db8c
+  - ref: refs/heads/topic/sh
+    old: dbde04738ae46d52dda55eefe9025259cf3a8079
+    new: 7c6cc8f2012f4146b05b8ec7238f98884100db8c
