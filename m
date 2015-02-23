@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 23 Feb 2015 21:55:32 -0000
-Message-Id: <160433066059.22617.6138295423231436726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 23 Feb 2015 21:55:44 -0000
+Message-Id: <160433066070.22617.13608207367964975385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next
-    old: c5ce28df0e7c01a1de23c36ebdefcd803f2b6cbb
-    new: 76514aeef65e32cb43a755052b02d3b2fb417735
+  - ref: refs/heads/queue
+    old: 549b093d4bd03d8a0fa4b6fce0468a1beba9491d
+    new: 4ff6f8e61eb7f96d3ca535c6d240f863ccd6fb7d
