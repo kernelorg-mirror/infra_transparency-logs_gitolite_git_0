@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 23 Feb 2015 09:37:09 -0000
-Message-Id: <160433065077.22617.4932967771282648731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Mon, 23 Feb 2015 10:01:05 -0000
+Message-Id: <160433065088.22617.1480690824938840054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/m68k-queue
-    old: fe20317023c3cf5084043d0397e66109d89abe3f
-    new: e20969b441701c21ef74d0069976adb9c6a9a0fa
+  - ref: refs/heads/sunxi/for-next
+    old: fff4852da4a81bdba1b48c44b870fd8d6cdf72db
+    new: 50997798fb8a1f4a419577146970a68689999d2e
+  - ref: refs/heads/sunxi/fixes-for-4.0
+    old: 0000000000000000000000000000000000000000
+    new: fdc0074c5fc8c7adb8186cbb123fe2082d9bd05f
