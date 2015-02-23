@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Mon, 23 Feb 2015 21:53:19 -0000
-Message-Id: <160433066037.22617.13033633399669412222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 23 Feb 2015 21:54:15 -0000
+Message-Id: <160433066048.22617.15521373763764344048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/linus
-    old: 22c5ba34989fe9669405ef00fe50346d90e5d31f
-    new: c869b5923abf30d27b298456d217d38e63bab7b1
+  - ref: refs/heads/master
+    old: bfa76d49576599a4b9f9b7a71f23d73d6dcff735
+    new: 4ff6f8e61eb7f96d3ca535c6d240f863ccd6fb7d
+  - ref: refs/heads/next
+    old: 6557bada461afeaa920a189fae2cff7c8fdce39f
+    new: 4ff6f8e61eb7f96d3ca535c6d240f863ccd6fb7d
