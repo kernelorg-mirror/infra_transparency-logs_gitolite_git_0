@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Mon, 23 Feb 2015 09:17:50 -0000
-Message-Id: <160433065039.22617.7850196893350457367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 23 Feb 2015 09:19:56 -0000
+Message-Id: <160433065046.22617.17424234712240899624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/v4.0-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2e0c59488ed2cd9f563dbbc0c8dadf1ff6d985d8
+  - ref: refs/heads/master
+    old: b834a59eafb2069708d28f388c2790d344440c61
+    new: dced269426c8ba5130527c361e44ca22c310e1f6
