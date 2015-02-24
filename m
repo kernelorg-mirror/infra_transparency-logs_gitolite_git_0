@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 24 Feb 2015 04:40:40 -0000
-Message-Id: <160433066595.22617.4800659078096279326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Tue, 24 Feb 2015 04:51:19 -0000
+Message-Id: <160433066605.22617.3711249531827862700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/i2c-bus-recover
-    old: f48aa1e40518eef78319baa6a1c40202bcf39b9c
-    new: 12684845d1fda52373c75583b4d1d2bc603862c8
+  - ref: refs/heads/master
+    old: 0af8f786c0bae8c10d9b463d72e72cc6e80c26a2
+    new: 80f6ab5c9c271d519fba937d9e80dd4ed80f608a
