@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Tue, 24 Feb 2015 19:09:45 -0000
-Message-Id: <160433067526.22617.7741534439736894096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Tue, 24 Feb 2015 19:13:04 -0000
+Message-Id: <160433067532.22617.17077816748491569380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/master
-    old: cac7f2429872d3733dc3f9915857b1691da2eb2f
-    new: c517d838eb7d07bbe9507871fab3931deccff539
+  - ref: refs/heads/base
+    old: 41089357e1874559458f672b9591436ffd3a12e9
+    new: d476d94f180af3f0fca77394651d4a98f4df1c54
