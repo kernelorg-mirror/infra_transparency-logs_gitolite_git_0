@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 24 Feb 2015 14:55:43 -0000
-Message-Id: <160433067087.22617.5834970633367587794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 24 Feb 2015 15:02:40 -0000
+Message-Id: <160433067098.22617.16229578112941223184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/mac80211_from_intel
-    old: 9d2bb95a9c38fccd4afe70a1c41d917a0826cb53
-    new: 6b69ef05a03b38a6caf42b55203a2bf1485ae2fb
+  - ref: refs/tags/fixes-for-v4.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f2e51ef6ecee981fecee095f4d91381bb11de47c
