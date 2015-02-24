@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 24 Feb 2015 17:25:40 -0000
-Message-Id: <160433067399.22617.12329024182904458942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 24 Feb 2015 17:35:40 -0000
+Message-Id: <160433067406.22617.6887284107022168971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/connman/connman
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 83929765bd1551e2ba982570e72b84aa3c7d70b7
-    new: 3404137684f84069a31c508e6e9923a5d707ede6
+    old: c517d838eb7d07bbe9507871fab3931deccff539
+    new: b24e2bdde4af656bb0679a101265ebb8f8735d3c
