@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Tue, 24 Feb 2015 15:52:16 -0000
-Message-Id: <160433067213.22617.9634117588775103435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 24 Feb 2015 16:12:49 -0000
+Message-Id: <160433067219.22617.11395856817176354263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/richacl
-    old: 0000000000000000000000000000000000000000
-    new: c511c983934a90e2094fbe319241fce432f9fde0
+  - ref: refs/heads/for-next
+    old: 0a0e720a9a931e76ac570fbc4fdf7de48c7b2897
+    new: 750aa781b34812b14b27454afce426db0c413cb2
