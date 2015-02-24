@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 24 Feb 2015 22:44:48 -0000
-Message-Id: <160433067824.22617.10641165684636628390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 24 Feb 2015 22:45:23 -0000
+Message-Id: <160433067834.22617.17039802720498391828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/x86/entry
-    old: 2de841c94229b71cfaa4f9ee8a090434a543845e
-    new: 2de8cf0a06368ff4051ff47a632afeef8e932631
+  - ref: refs/heads/for-next
+    old: 89241d6f088de833f2600f8cd4614bc6b3a05d6c
+    new: 9068f2f15d5fc7a5c9dc6e6963913216ede0c745
+  - ref: refs/tags/v4.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2e0c59488ed2cd9f563dbbc0c8dadf1ff6d985d8
