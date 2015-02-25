@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Wed, 25 Feb 2015 04:17:53 -0000
-Message-Id: <160433068139.22617.14371008106425331900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Wed, 25 Feb 2015 04:40:47 -0000
+Message-Id: <160433068147.22617.6417313940212655410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: dgc
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/merge
-    old: 31345e1a071e4e5f2fa8b6be5ca7d1cbce20cfca
-    new: c517d838eb7d07bbe9507871fab3931deccff539
-  - ref: refs/heads/next
-    old: d557b09800dab5dd6804e5b79324069abcf0be11
-    new: c517d838eb7d07bbe9507871fab3931deccff539
+  - ref: refs/heads/master
+    old: a8607c1c30e9f454d9b5bbb3afab0b07dc1716f5
+    new: e020a49a70b39aff224fb5bc0b2ef4e98697087c
