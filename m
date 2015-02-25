@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Wed, 25 Feb 2015 04:40:47 -0000
-Message-Id: <160433068147.22617.6417313940212655410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Wed, 25 Feb 2015 04:43:07 -0000
+Message-Id: <160433068154.22617.5393956266024167947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
   - ref: refs/heads/master
-    old: a8607c1c30e9f454d9b5bbb3afab0b07dc1716f5
-    new: e020a49a70b39aff224fb5bc0b2ef4e98697087c
+    old: e932fff3bfa26d7d197727fc89f2e8f5e9609128
+    new: 236e30b2b4dcb3e78c5f5219b66d90c7e9c464fd
