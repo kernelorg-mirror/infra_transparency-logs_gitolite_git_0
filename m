@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 25 Feb 2015 18:32:23 -0000
-Message-Id: <160433068748.22617.18283569272652077539@gitolite.kernel.org>
+Date: Wed, 25 Feb 2015 18:32:33 -0000
+Message-Id: <160433068759.22617.10608785267840334684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/nak/proc-r
-    old: d285b96a84bf62ce88ba0a43e167faffbb359eef
-    new: d2654cf114105a05000a791cf6021c5a3844f03a
+  - ref: refs/heads/nak/recv-leak
+    old: 7b9edf6ca9db55d943e55cdc145e363c12f97d35
+    new: 9a1da6889d68b4541661a42ca0c93e18159282ea
