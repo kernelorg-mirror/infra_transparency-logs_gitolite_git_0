@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Thu, 26 Feb 2015 17:23:12 -0000
-Message-Id: <160433070147.22617.3444488163460216637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 26 Feb 2015 17:40:15 -0000
+Message-Id: <160433070156.22617.7791639439379580631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: a1bec0dfdb53774fbc9e0f082a85562a5a9b02e2
-    new: 16a62c7ab3846a1996624cccc0e16dd4adb5deb0
+  - ref: refs/heads/testing/next
+    old: d1b0dea43b1633ae36b94aaf011ce2121aa3e401
+    new: 2b399a2a8b064eb0bf65c5ae8496c532055baf4d
