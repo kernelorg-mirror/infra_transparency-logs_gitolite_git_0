@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Thu, 26 Feb 2015 16:52:01 -0000
-Message-Id: <160433070081.22617.17979467286261700761@gitolite.kernel.org>
+Date: Thu, 26 Feb 2015 16:53:38 -0000
+Message-Id: <160433070088.22617.8458667128802568260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,21 @@ service: git-receive-pack
 user: bp
 repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/final-microcode-fixes
-    old: 0019282115fd19aa8c3de992f78276aefb3df302
+  - ref: refs/heads/for-next
+    old: 30263b4052c6bf337641e24b64eaa87fe57adf8d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/mce_inj
-    old: 0232259780ff55b35088d91ab1d311e7a887c793
+  - ref: refs/heads/mce-fb
+    old: d7436e97a2707010e8b44899687a0ce386f85f01
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/microcode-fixes-for-3.18-p2
-    old: 2f1119e9e77a9c3f2fe540e46b37dd8a387c38d4
+  - ref: refs/heads/microcode-fixes-for-3.19
+    old: ef907425caa00644256c05cde1e7a3f2980152a8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/ras-for-3.19
-    old: 8dcf32ea220d87ca517e164de85d336480c9d172
+  - ref: refs/heads/microcode-fixes-for-3.21
+    old: 9e5a456821b75e171692221eeaa478973867ab7b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ras-for-3.20
+    old: 83737691e586cd2767fa4fc87cd41251d1a49e9e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-queue
+    old: b34630014dad0ba69aadd8deb231ddc6d2efcf53
     new: 0000000000000000000000000000000000000000
