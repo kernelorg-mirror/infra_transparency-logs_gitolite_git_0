@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 26 Feb 2015 22:02:07 -0000
-Message-Id: <160433070924.22617.18424012234914123976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Thu, 26 Feb 2015 22:02:27 -0000
+Message-Id: <160433070935.22617.6570253394606412558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 9248faef66cdd616d15f5901e0d6447c679fccef
-    new: 7bb8bd34c133c44f561208a46962e8843bb670fe
-  - ref: refs/heads/hwmon-staging
-    old: ec8e587de6d0d6d9522822150190bf2d0c9f9de2
-    new: 709fd22ab4ad8c3c2494f82163fdf8f80a3d69d8
+  - ref: refs/heads/master
+    old: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
+    new: c517d838eb7d07bbe9507871fab3931deccff539
