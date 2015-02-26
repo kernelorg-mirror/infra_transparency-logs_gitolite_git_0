@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Thu, 26 Feb 2015 17:20:25 -0000
-Message-Id: <160433070136.22617.6040728453998666698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Thu, 26 Feb 2015 17:23:12 -0000
+Message-Id: <160433070147.22617.3444488163460216637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
   - ref: refs/heads/master
-    old: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
-    new: c517d838eb7d07bbe9507871fab3931deccff539
+    old: a1bec0dfdb53774fbc9e0f082a85562a5a9b02e2
+    new: 16a62c7ab3846a1996624cccc0e16dd4adb5deb0
