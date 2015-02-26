@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Thu, 26 Feb 2015 08:12:34 -0000
-Message-Id: <160433069480.22617.9342193284839207657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Thu, 26 Feb 2015 08:23:40 -0000
+Message-Id: <160433069488.22617.6665823831839066365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
+  - ref: refs/heads/features
+    old: 2aa7c23d8a9bbc50360ec5867d52803a744ba802
+    new: c9c64393f49a5c358595fd76670a41e42ee7b3b1
+  - ref: refs/heads/fixes
+    old: b5f5ae6070d7e168bbf4514a869ab1f94e981ead
+    new: 4c91ea3fab35d015024df1a27d1da14feeb74426
+  - ref: refs/heads/for-linus
+    old: b5f5ae6070d7e168bbf4514a869ab1f94e981ead
+    new: 4c91ea3fab35d015024df1a27d1da14feeb74426
   - ref: refs/heads/master
-    old: 46a6ff217defaae4648afc5d490e04212dfe8c0b
-    new: 2d962a84d624af628bf4b87eee1cdd24c38ded46
+    old: c517d838eb7d07bbe9507871fab3931deccff539
+    new: b24e2bdde4af656bb0679a101265ebb8f8735d3c
