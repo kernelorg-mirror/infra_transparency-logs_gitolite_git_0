@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 26 Feb 2015 13:56:35 -0000
-Message-Id: <160433069797.22617.6911897995037101808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 26 Feb 2015 14:01:44 -0000
+Message-Id: <160433069804.22617.17791404042971144159@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/fscache-fixes
-    old: 1f4bd4ca2c1ae24cfd4984a0ec618905ddf4bf60
-    new: bab9a8e45f7b5e917a8e976c37b23b46774e3642
-  - ref: refs/tags/fscache-fixes-20150226
+  - ref: refs/heads/fm10k-queue
     old: 0000000000000000000000000000000000000000
-    new: d6e3698241e3c15335c69e3a725dc47fdc020a44
+    new: 009f33ed6f9d9da0141c2d18b1c7912d2d9be7c1
