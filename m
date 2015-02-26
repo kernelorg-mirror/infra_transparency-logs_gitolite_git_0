@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 26 Feb 2015 07:09:17 -0000
-Message-Id: <160433069441.22617.16592821971326336444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 26 Feb 2015 07:29:26 -0000
+Message-Id: <160433069449.22617.8569532025442176081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
   - ref: refs/heads/master
-    old: 8aee4f95fb08ec22bcc878d4c901c96b2faf02b5
-    new: fedd5bc9699c256fc2b716f43f34baf37fb75ef6
+    old: b84982642e9ac6dc293da2a285ae30a0fb163977
+    new: 46a6ff217defaae4648afc5d490e04212dfe8c0b
