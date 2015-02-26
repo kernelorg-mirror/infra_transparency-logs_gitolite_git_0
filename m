@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 26 Feb 2015 10:05:10 -0000
-Message-Id: <160433069543.22617.13495972082039066447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 26 Feb 2015 10:15:48 -0000
+Message-Id: <160433069550.22617.559326513091724652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/ib-mfd-extcon-gpio-regulator-4.1
-    old: 0000000000000000000000000000000000000000
-    new: 575ef7f6d5df2aec86f407c76c0b95b3064e4b30
+  - ref: refs/heads/master
+    old: 5d51dc2a7f04d01b33505737fce0f7325c6487b8
+    new: f5cd0f62314db4cdb5deb5a9a8421de88f042237
