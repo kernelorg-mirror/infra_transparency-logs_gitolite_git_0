@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 26 Feb 2015 04:42:46 -0000
-Message-Id: <160433069335.22617.16477343473329028992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 26 Feb 2015 05:55:22 -0000
+Message-Id: <160433069345.22617.8054427817616653372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/tags/backport/v3.14.28-ltsi+v3.14.33/snapshot5.wip3
-    old: d8e49561c6c272177d936f5860442ff7a50054c3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/backport/v3.14.28-ltsi+v3.14.33/snapshot5.wip2
-    old: 0000000000000000000000000000000000000000
-    new: c942e403213cad6ef0b7e88d976626da114f9deb
+  - ref: refs/heads/for-next
+    old: 41cedb22657fe80d9f3e6ff1cd78477e20b71226
+    new: d04dc60fbb123a87949b44de7b32870a0c2063e2
