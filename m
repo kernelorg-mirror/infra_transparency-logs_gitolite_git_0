@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 26 Feb 2015 06:20:32 -0000
-Message-Id: <160433069398.22617.16791340009839397547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Thu, 26 Feb 2015 06:44:15 -0000
+Message-Id: <160433069408.22617.4071466354454932194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/tags/renesas-simple-pm-bus-for-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 174eb281c94a8eb98fcbd545be4431dad2428663
+  - ref: refs/heads/master
+    old: 0bcdef97009a99fb9ef8426e3fef72b69f0dd156
+    new: a1bec0dfdb53774fbc9e0f082a85562a5a9b02e2
