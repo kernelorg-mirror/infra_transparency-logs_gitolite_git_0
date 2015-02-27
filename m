@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 27 Feb 2015 14:54:56 -0000
-Message-Id: <160433071867.22617.3108234466569247402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Fri, 27 Feb 2015 14:55:14 -0000
+Message-Id: <160433071878.22617.270017736459164481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/stable/for-linus-3.20
-    old: 6c5b599942788a3bb24de1e0fdd0d377cfe0d67a
-    new: 25bf4d7da59fb505cccfe46aed0a5b776ba644d2
-  - ref: refs/heads/stable/for-linus-4.0
-    old: 5054daa285beaf706f051fbd395dc36c9f0f907f
-    new: b8f05c8803fce899d79ca66f8d7f348cf15fb40e
+  - ref: refs/heads/for-next
+    old: 0937e3b025f70e33f018aa55ee8d32b8731730a7
+    new: 56224c2dc716820b52f9cb73edb79b02d4e4549e
