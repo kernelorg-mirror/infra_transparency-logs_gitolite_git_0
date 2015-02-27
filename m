@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Fri, 27 Feb 2015 16:39:59 -0000
-Message-Id: <160433072024.22617.4299445789349976541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 27 Feb 2015 16:50:42 -0000
+Message-Id: <160433072032.22617.3118774755658785222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/thp/refcounting/v4
-    old: cfc5733bec0b0120215ff4b7ad5111f41a75f12b
-    new: ccc22ce61f4766a0f59bbac65cadbfd1f113041f
+  - ref: refs/heads/fixes
+    old: fb3d1c085c05e0e4b112d915dbd06b20b259e6c5
+    new: d94260832d0d78aba398de361c0416a93cabc046
+  - ref: refs/heads/for-linus
+    old: fb3d1c085c05e0e4b112d915dbd06b20b259e6c5
+    new: d94260832d0d78aba398de361c0416a93cabc046
+  - ref: refs/heads/master
+    old: b24e2bdde4af656bb0679a101265ebb8f8735d3c
+    new: 4f671fe2f9523a1ea206f63fe60a7c7b3a56d5c7
