@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 27 Feb 2015 17:43:12 -0000
-Message-Id: <160433072124.22617.1091168296813095889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
+Date: Fri, 27 Feb 2015 17:49:44 -0000
+Message-Id: <160433072133.22617.9367193590784647865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: sumits
+repo: pub/scm/linux/kernel/git/sumits/dma-buf
 changes:
-  - ref: refs/heads/master
-    old: 9391976a4da0d2a30abdb8d2704cfc7bf4bf9aab
-    new: c91799c50a14137ecee6d60d2f1d9ab8bc895e52
+  - ref: refs/heads/for-next
+    old: 817bd7253291fc69d83d4340a7e186f3e6933169
+    new: 56a4d3e2e2d4423812e44b30c880fe190bc10c44
