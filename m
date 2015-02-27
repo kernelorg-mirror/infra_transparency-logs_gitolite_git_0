@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 27 Feb 2015 19:10:31 -0000
-Message-Id: <160433072256.22617.18302392293516609300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Fri, 27 Feb 2015 19:13:32 -0000
+Message-Id: <160433072265.22617.7667933074884785928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/dm-for-4.0
-    old: 5f027a3bf184d1d36e68745f7cd3718a8b879cc0
-    new: df9d4a45c462ae8ab71b9a271d4cf14495dceed8
+  - ref: refs/heads/for-next
+    old: aa04dae454d087376d97f44710c4422df030a8f2
+    new: c517d838eb7d07bbe9507871fab3931deccff539
