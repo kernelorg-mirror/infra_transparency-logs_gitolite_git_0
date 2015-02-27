@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 27 Feb 2015 17:56:06 -0000
-Message-Id: <160433072186.22617.8087498597161221575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Fri, 27 Feb 2015 17:58:38 -0000
+Message-Id: <160433072194.22617.1266705447618622499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/master
-    old: 575daeea39a3d4b636098e0117505dad143124e0
-    new: 35f6e81a75db2562acdd99d21dd53eed797b0c9a
+  - ref: refs/tags/master-2015-02-27
+    old: 0000000000000000000000000000000000000000
+    new: baba7e9a024a27bdb14b3467862f54242086e865
