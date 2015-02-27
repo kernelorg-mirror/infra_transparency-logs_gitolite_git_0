@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Fri, 27 Feb 2015 14:55:14 -0000
-Message-Id: <160433071878.22617.270017736459164481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 27 Feb 2015 15:01:23 -0000
+Message-Id: <160433071888.22617.14568895039068493371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
   - ref: refs/heads/for-next
-    old: 0937e3b025f70e33f018aa55ee8d32b8731730a7
-    new: 56224c2dc716820b52f9cb73edb79b02d4e4549e
+    old: d379ecbac533d3ac45c7f155b1fc1b760abace6e
+    new: 3a79d0e74e58eeb2e574809ff6985d46b8267339
