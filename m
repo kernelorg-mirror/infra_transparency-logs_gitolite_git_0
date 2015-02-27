@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 27 Feb 2015 21:29:52 -0000
-Message-Id: <160433072590.22617.1270226512819370394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Fri, 27 Feb 2015 21:30:44 -0000
+Message-Id: <160433072597.22617.15626573492940372952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/topic/hda-unbind
-    old: 0000000000000000000000000000000000000000
-    new: f532209e9ee27785d14291411381cf19cbdad96a
+  - ref: refs/heads/qcom/scm-cleanup
+    old: 369c424c170508c06de35f7d8a53798ae1b3bd27
+    new: 3490bbd569f331e8074bda43677c616f56428c98
