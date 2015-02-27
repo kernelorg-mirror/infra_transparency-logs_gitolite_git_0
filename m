@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 27 Feb 2015 01:21:56 -0000
-Message-Id: <160433071303.22617.9251514659397512543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 27 Feb 2015 01:22:09 -0000
+Message-Id: <160433071310.22617.11743969799007529538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/staging-testing
-    old: 9729018cd6012e0628a3f97269fdbe252ce2e26a
-    new: 9a174ad446c90d2b6a748c701efe127b2c47c315
+  - ref: refs/tags/renesas-sh-drivers-for-v4.0
+    old: 0000000000000000000000000000000000000000
+    new: 927d1e2351081a4506b893f3833b539dea0ba3ad
