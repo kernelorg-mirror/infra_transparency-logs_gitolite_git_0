@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sat, 28 Feb 2015 00:55:17 -0000
-Message-Id: <160433073025.22617.18141245205660310106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net
+Date: Sat, 28 Feb 2015 01:04:55 -0000
+Message-Id: <160433073032.22617.10986074078905776983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net
 changes:
-  - ref: refs/tags/yama-4.0
-    old: 0000000000000000000000000000000000000000
-    new: 38dfa587de769b095125b074f268ce7c46461f8c
+  - ref: refs/heads/master
+    old: 65d13461d7c3fa822ff2000d2c0fe5f5b1943cb9
+    new: 5beb5c90c1f54d745da040aa05634a5830ba4a4c
