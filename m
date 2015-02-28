@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Sat, 28 Feb 2015 01:05:41 -0000
-Message-Id: <160433073041.22617.3276777298809368051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Sat, 28 Feb 2015 01:12:35 -0000
+Message-Id: <160433073050.22617.14680246370370767477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 009f33ed6f9d9da0141c2d18b1c7912d2d9be7c1
-    new: 721a57a02dfc81b6d63b93b8ca23be3004b61515
+  - ref: refs/heads/testing/next
+    old: 563f081b18c02f9b7fb4fb27b608d6b87bba8369
+    new: 41dbf8b1dc45a41c8573fb4637080dcfa97c055e
