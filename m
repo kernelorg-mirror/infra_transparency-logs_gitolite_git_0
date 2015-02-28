@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Sat, 28 Feb 2015 10:33:51 -0000
-Message-Id: <160433073227.22617.4546836614981733766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Sat, 28 Feb 2015 11:11:28 -0000
+Message-Id: <160433073234.22617.17257061666561649186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 66c046b407166686aeea2e8c0abfa1c4e4b94f26
-    new: df586cbb6be97aaf55b9a01e1d0ab01bc03d70d1
+  - ref: refs/heads/queue
+    old: f32d144e432a1fe04fdd03e2fecef7ecf0911f24
+    new: 58b9d40853d3d75be695e4a8e1508c59a185e495
