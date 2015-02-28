@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Sat, 28 Feb 2015 12:28:33 -0000
-Message-Id: <160433073420.22617.6646606966765321492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sat, 28 Feb 2015 14:28:34 -0000
+Message-Id: <160433073428.22617.16783165732805169126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/ixgbe-queue
-    old: 31639b94cadc03727d0ae1f048e9688dd508883f
-    new: 5beb5c90c1f54d745da040aa05634a5830ba4a4c
+  - ref: refs/heads/dave-drm-fixes
+    old: 7f551b1eee63dca6571fc44329b807aab7d5fc5c
+    new: 21689a440bdc90650b7ee3803ec11cfabd21409e
