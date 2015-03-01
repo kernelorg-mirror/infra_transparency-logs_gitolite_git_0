@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Sun, 01 Mar 2015 09:51:15 -0000
-Message-Id: <160433074386.22617.7982821936426931797@gitolite.kernel.org>
+Date: Sun, 01 Mar 2015 09:51:22 -0000
+Message-Id: <160433074394.22617.17141879115583490665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/master
-    old: 2f2e8d0e04308ba15ebdedf51e778fb2694fcea4
-    new: 4afc0defa60f9308f80d352614790131e86aa9ac
-  - ref: refs/heads/test/hda-dev-old
+  - ref: refs/tags/sound-4.0-rc2
     old: 0000000000000000000000000000000000000000
-    new: 69563f4df4b5de4a767b5bcc1f5345f14313ba2a
+    new: 2e91cf41ed0b58a2b87949c2d4aed7c66bd32a04
