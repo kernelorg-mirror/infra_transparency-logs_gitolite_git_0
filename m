@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Sun, 01 Mar 2015 17:39:05 -0000
-Message-Id: <160433074568.22617.6592464363383645772@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Sun, 01 Mar 2015 17:48:17 -0000
+Message-Id: <160433074575.22617.10009114495291266098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/tags/for_autotest
-    old: 349ca5d7bb6520709d740f7292762bace34d22d4
-    new: 31c5e7b633426a3cced2561dff31773d1f1318e2
-  - ref: refs/tags/for_autotest_next
-    old: 349ca5d7bb6520709d740f7292762bace34d22d4
-    new: 31c5e7b633426a3cced2561dff31773d1f1318e2
-  - ref: refs/tags/for_upstream
-    old: 349ca5d7bb6520709d740f7292762bace34d22d4
-    new: 31c5e7b633426a3cced2561dff31773d1f1318e2
+  - ref: refs/heads/master
+    old: ebdac0005bf4e0e9a7a582ce2afa6fa3ca301956
+    new: d9c71758595cad72c8278179eabf17017615f704
