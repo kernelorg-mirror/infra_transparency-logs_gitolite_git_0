@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 01 Mar 2015 23:12:11 -0000
-Message-Id: <160433074691.22617.14069745932722847983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sun, 01 Mar 2015 23:12:29 -0000
+Message-Id: <160433074699.22617.15317769306824484739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/v4.1-armsoc/soc
-    old: 475dc0f793c716fb44c6921bcdf5f6d84ee1b32d
-    new: 451b820f62dfc499c4bac1b30871b845a955e414
+  - ref: refs/heads/staging-testing
+    old: 0c596a31ec3c3db2fe5ee78e9f46ae2e0bcb9aa0
+    new: f40e06f0b7fe1f7244349b753cc22e67f69cded4
