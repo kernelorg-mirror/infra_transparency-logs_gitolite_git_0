@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Sun, 01 Mar 2015 17:48:28 -0000
-Message-Id: <160433074583.22617.8129895873811453265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Sun, 01 Mar 2015 18:12:49 -0000
+Message-Id: <160433074589.22617.16778909043270066315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/tags/v20
-    old: 0000000000000000000000000000000000000000
-    new: b3358eeac876957c9e22cb11ff9483cc70cb4f9e
+  - ref: refs/heads/master
+    old: d349782eb54b74f5c9f3b9e5f583323c782b1191
+    new: a5b15d5b0871151ab12abad75f01a6202d8150c8
