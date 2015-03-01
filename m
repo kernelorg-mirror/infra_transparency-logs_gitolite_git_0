@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/keithp/linux-2.6
-Date: Sun, 01 Mar 2015 00:44:01 -0000
-Message-Id: <160433074010.22617.4125664587548834930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Sun, 01 Mar 2015 01:43:07 -0000
+Message-Id: <160433074018.22617.13094705222432701902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: keithp
-repo: pub/scm/linux/kernel/git/keithp/linux-2.6
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/chaoskey
+  - ref: refs/heads/for-x86-4.0
     old: 0000000000000000000000000000000000000000
-    new: 4e9a526c8cd887eb2e65a6729f0c3529781f604a
+    new: 81a5e641886ffc7e050cc50d3a788919baadcff4
