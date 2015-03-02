@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Mon, 02 Mar 2015 11:36:18 -0000
-Message-Id: <160433075542.22617.6272681989083223399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Mon, 02 Mar 2015 11:43:12 -0000
+Message-Id: <160433075550.22617.17078811910211001226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/metag-fixes-v4.0-1
+  - ref: refs/tags/gpio-v4.0-2
     old: 0000000000000000000000000000000000000000
-    new: ed58206cb14276c7d09bdfafca3f92adfabde31c
+    new: fa6c3ff8691db5c9c823df541634cfc07e531dbf
