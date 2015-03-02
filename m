@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Mon, 02 Mar 2015 12:14:10 -0000
-Message-Id: <160433075571.22617.3190179689315454446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 02 Mar 2015 12:16:43 -0000
+Message-Id: <160433075582.22617.16494207414190986485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/randconfig-4.0-next
-    old: 0000000000000000000000000000000000000000
-    new: edd68f8d41e147fb8209062f205a83ae5dc9dc88
+  - ref: refs/heads/perf/urgent
+    old: 4861f87cd3d133f03e3b39b6650f4e12f1a9e421
+    new: 021f5f12f2ab44874193c68fb19eea154493f83a
