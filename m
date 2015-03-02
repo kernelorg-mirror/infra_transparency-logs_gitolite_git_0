@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Mon, 02 Mar 2015 07:45:25 -0000
-Message-Id: <160433075413.22617.14405343735271203500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Mon, 02 Mar 2015 08:15:16 -0000
+Message-Id: <160433075420.22617.6121867492320267719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/master
-    old: 37bec9e4184a0d48fd469be6ccf9c1423720c2c2
-    new: 3b73c184ca1bd818c0f7259d9312ebb7b8498b62
+  - ref: refs/tags/backport/v3.14.28-ltsi+v3.14.33/snapshot5
+    old: 8e2b82360247bf6396451ad95a645eba1d2bf3dc
+    new: 0000000000000000000000000000000000000000
