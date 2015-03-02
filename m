@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
-Date: Mon, 02 Mar 2015 02:47:25 -0000
-Message-Id: <160433075077.22617.11681356746072679683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 02 Mar 2015 02:49:47 -0000
+Message-Id: <160433075085.22617.15328917266981652261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/omap-pending
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/for-v4.0-rc/omap-fixes-a
-    old: 0000000000000000000000000000000000000000
-    new: 7f1175a3dc7a9388262ad4cb6ed405d9284b4033
+  - ref: refs/heads/staging-testing
+    old: cb6ec7f6f5f7506dddc6bba9c204e2dab6dc07c0
+    new: b7d6b43b4d20cd5b8aa0e56fc1f9185837cd608a
