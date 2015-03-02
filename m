@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Mon, 02 Mar 2015 11:32:58 -0000
-Message-Id: <160433075534.22617.17318932551789774810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Mon, 02 Mar 2015 11:36:18 -0000
+Message-Id: <160433075542.22617.6272681989083223399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/multiplatform-4.0-rc1
+  - ref: refs/tags/metag-fixes-v4.0-1
     old: 0000000000000000000000000000000000000000
-    new: b7374f7f2b37b8305dcbd3e425ae4297a2008b95
+    new: ed58206cb14276c7d09bdfafca3f92adfabde31c
