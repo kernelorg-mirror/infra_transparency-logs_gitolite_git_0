@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 02 Mar 2015 06:34:59 -0000
-Message-Id: <160433075405.22617.8496754999489575509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Mon, 02 Mar 2015 07:45:25 -0000
+Message-Id: <160433075413.22617.14405343735271203500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
   - ref: refs/heads/master
-    old: 1d97b73f7fa098ff1f3e1f6f671ea280d31d8a35
-    new: 8bcbe02ae769f1753eb19d57897d71c731d57772
-  - ref: refs/tags/next-20150302
-    old: 0000000000000000000000000000000000000000
-    new: 5a4373521b2047ec668a9978c91599eb6dddd710
+    old: 37bec9e4184a0d48fd469be6ccf9c1423720c2c2
+    new: 3b73c184ca1bd818c0f7259d9312ebb7b8498b62
