@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/cachefilesd
-Date: Mon, 02 Mar 2015 15:08:05 -0000
-Message-Id: <160433075786.22617.1289571081798005439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 02 Mar 2015 15:16:02 -0000
+Message-Id: <160433075793.22617.17516119183472678164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/cachefilesd
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/format-2
-    old: e60809609aa99e943ce6c9fa5b766c56df9996be
-    new: 3fd9a1a4374b35d947c456aaa3aed9efed69a4cf
+  - ref: refs/heads/master
+    old: f038f4f18ea834d0ddcecbd8f452dba56785aa87
+    new: 945c53760c02ac1bc005154c68bf429ed6336693
+  - ref: refs/tags/man-pages-3.81
+    old: 0000000000000000000000000000000000000000
+    new: b2c80abfc6ec33b67fbf05246e9451ce60a43a03
