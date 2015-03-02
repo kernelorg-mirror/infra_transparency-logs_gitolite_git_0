@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Mon, 02 Mar 2015 05:14:40 -0000
-Message-Id: <160433075289.22617.7578857136375102550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 02 Mar 2015 05:19:03 -0000
+Message-Id: <160433075297.22617.1853099921398676580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/backport/v3.18.7/snapshot.wip
-    old: 0000000000000000000000000000000000000000
-    new: d599424447a1f22ed1954c1b408dc2e0aef0af86
+  - ref: refs/heads/master
+    old: 26caa3469a2de617d95c29371571a9585603a023
+    new: 287f3a943fef58c5c73e42545169443be379222f
