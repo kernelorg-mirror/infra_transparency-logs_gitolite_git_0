@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 02 Mar 2015 12:11:43 -0000
-Message-Id: <160433075564.22617.8681850061496188963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Mon, 02 Mar 2015 12:14:10 -0000
+Message-Id: <160433075571.22617.3190179689315454446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: d2a185e428685fa150ce28ebc4cb81a4827ba739
-    new: 8247239e41cce468251a642c16707951488b8d16
+  - ref: refs/heads/randconfig-4.0-next
+    old: 0000000000000000000000000000000000000000
+    new: edd68f8d41e147fb8209062f205a83ae5dc9dc88
