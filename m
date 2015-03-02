@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 02 Mar 2015 12:39:52 -0000
-Message-Id: <160433075643.22617.10604981545057636997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Mon, 02 Mar 2015 12:44:10 -0000
+Message-Id: <160433075652.22617.8269363525923777503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/master
-    old: 6616e3b734421e376431d26b0e056a1368fcd07d
-    new: a9f32191ef5959c88b757953ee1937f09e4d37ed
+  - ref: refs/heads/urgent
+    old: 405c84052a38b980194505914426899649310526
+    new: 6d9ff473317245e3e5cd9922b4520411c2296388
