@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 02 Mar 2015 02:58:13 -0000
-Message-Id: <160433075136.22617.2358366018673648876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y
+Date: Mon, 02 Mar 2015 03:17:35 -0000
+Message-Id: <160433075144.22617.16343244795386307246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: lizf
+repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y
 changes:
-  - ref: refs/heads/staging-testing
-    old: aff0dff965604b22119b0c5fa7751dc78bf5d96a
-    new: 361008f2380201ab182909b30463ff4d9dc573a6
+  - ref: refs/heads/linux-3.4.y-test
+    old: 0000000000000000000000000000000000000000
+    new: 24eb0f35bfec996b9dcaf235bae7a71aafeac5c6
