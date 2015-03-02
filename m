@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 02 Mar 2015 10:43:24 -0000
-Message-Id: <160433075485.22617.2557854611768383206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Mon, 02 Mar 2015 10:49:05 -0000
+Message-Id: <160433075492.22617.2874315350695504954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: dvrabel
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/linux-next
-    old: cb81f48bc2a36ccf9940a65767d9fc66aa5418c6
-    new: 1179c21e89171e824172afe5519e71e7033ca770
-  - ref: refs/tags/for_linus
-    old: 43139023ac63e85da7ed73c822e9a47b76fdfdd4
-    new: b9e92d9887a865be2ac5bdb9bb9c277f64df202b
+  - ref: refs/heads/master
+    old: bdec41963890f8ed9ad89f8b418959ab3cdc2aa3
+    new: a38ecbbd0be025a6ecbbfd22d2575a5b46317117
+  - ref: refs/heads/stable/for-linus-4.0
+    old: b8f05c8803fce899d79ca66f8d7f348cf15fb40e
+    new: 604b91fee4fc53ddc83c221c9bbce771898ec872
