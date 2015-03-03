@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 03 Mar 2015 03:23:31 -0000
-Message-Id: <160433076641.22617.6305095956543321607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwessel/kgdb
+Date: Tue, 03 Mar 2015 03:25:23 -0000
+Message-Id: <160433076652.22617.1010567358826239969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jwessel
+repo: pub/scm/linux/kernel/git/jwessel/kgdb
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 3d4bcbe4d5a934e6c8e60260cceccae4025c80e4
-    new: 04fb67a08f70f8d6d6d77d34fbb59b41077caa1f
+  - ref: refs/heads/kgdb-next
+    old: dd8f30cc0550f36861ddfa42c27cc5c580b0bf8c
+    new: 2d289f14f00a0da6bae7c8415fc8dd9d030458b8
