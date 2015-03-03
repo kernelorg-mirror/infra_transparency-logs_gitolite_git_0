@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 03 Mar 2015 17:31:07 -0000
-Message-Id: <160433077700.22617.9825495413629437170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 03 Mar 2015 17:57:45 -0000
+Message-Id: <160433077707.22617.11371479525046389600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 97e4a7a21edf5901c8cd60715c81b880b7a3be12
-    new: f1d3e86a2456a68a65b90c6d2128a9520902b870
+  - ref: refs/heads/master
+    old: db3ecdee1cf0538f11832f7ef66945c4dd903918
+    new: 13a7a6ac0a11197edcd0f756a035f472b42cdf8b
+  - ref: refs/tags/v4.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2e0c59488ed2cd9f563dbbc0c8dadf1ff6d985d8
+  - ref: refs/tags/v4.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 548a887e1f1437a60c5a3f6cbe6a076a8741aacc
