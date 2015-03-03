@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 03 Mar 2015 00:19:18 -0000
-Message-Id: <160433076506.22617.277390378659963353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Tue, 03 Mar 2015 00:36:39 -0000
+Message-Id: <160433076514.22617.10441394904573273051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/tags/renesas-soc-for-v4.1
+  - ref: refs/heads/cmt-speech-2
     old: 0000000000000000000000000000000000000000
-    new: a6276abe0de00d7c65b8ef29a313d7a55acb984f
+    new: 968130e8b39d2263a215d5611e2f7a874b7c8273
