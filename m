@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 03 Mar 2015 16:26:26 -0000
-Message-Id: <160433077609.22617.17923436037129849099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 03 Mar 2015 16:42:02 -0000
+Message-Id: <160433077619.22617.17880911862443193954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/cleanups-for-4.1-v2
-    old: 0000000000000000000000000000000000000000
-    new: 258ece02126a67af263746e1ae5f8ddf0d492e14
+  - ref: refs/heads/for-mfd-next
+    old: 912778d67d301c75777898eb2167a5476850bd85
+    new: 97e4a7a21edf5901c8cd60715c81b880b7a3be12
