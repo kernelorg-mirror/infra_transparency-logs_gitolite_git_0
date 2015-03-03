@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 03 Mar 2015 14:27:26 -0000
-Message-Id: <160433077427.22617.265927869956833167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 03 Mar 2015 14:27:35 -0000
+Message-Id: <160433077437.22617.12161812272037926202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,98 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/omap
-    old: 8af4baa7087a0ae74c6ee29d4d979a60e14b119e
-    new: a651530cb37496abe89585d0950ae6c82d95f72e
-  - ref: refs/heads/topic/rt5677
-    old: cbca4076d156c93cedadabb0e463ba0db16bb166
-    new: 05a25fd53e75ab893cb7b4a49f01994b877ded2c
-  - ref: refs/heads/fix/simple
+  - ref: refs/heads/fix/doc
     old: 0000000000000000000000000000000000000000
-    new: 31f3032c1a5504259f6fa8e0c7f8d2d3e2f5db48
+    new: c6331ba3d2d68758f36dbc3e09e648d312c24d97
+  - ref: refs/heads/fix/fsl-dspi
+    old: 0000000000000000000000000000000000000000
+    new: 973fbce69ed8e79b5fe3ad19cfecb581a7ef8048
+  - ref: refs/heads/fix/img-spfi
+    old: 0000000000000000000000000000000000000000
+    new: f165ed63370cfcc3a459cbd855822559f375a538
+  - ref: refs/heads/fix/imx
+    old: 0000000000000000000000000000000000000000
+    new: a02bb401f8ae264be782ee57d98bdd99f14c8022
+  - ref: refs/heads/fix/pxa
+    old: 0000000000000000000000000000000000000000
+    new: c517d838eb7d07bbe9507871fab3931deccff539
+  - ref: refs/heads/fix/pxa2x
+    old: 0000000000000000000000000000000000000000
+    new: c517d838eb7d07bbe9507871fab3931deccff539
+  - ref: refs/heads/fix/pxa2xx
+    old: 0000000000000000000000000000000000000000
+    new: c517d838eb7d07bbe9507871fab3931deccff539
+  - ref: refs/heads/topic/atmel
+    old: 0000000000000000000000000000000000000000
+    new: 1369dea6496f10d536bcd8282bb21a1b982a912e
+  - ref: refs/heads/topic/config
+    old: 0000000000000000000000000000000000000000
+    new: 78d97a5736d1c03d9c2e5cf7804d49599decb90d
+  - ref: refs/heads/topic/core
+    old: 0000000000000000000000000000000000000000
+    new: 682a71b28406a53bdc05c4c0d48443af72f1298e
+  - ref: refs/heads/topic/dln2
+    old: 0000000000000000000000000000000000000000
+    new: 2b5e368e4195749e50188dca4394ac8d25ff39f2
+  - ref: refs/heads/topic/falcon
+    old: 0000000000000000000000000000000000000000
+    new: 7f6d62a2adc6c3a8eb7bbdceea2630634eb2d535
+  - ref: refs/heads/topic/fsf
+    old: 0000000000000000000000000000000000000000
+    new: 2c658e212ce7e40ace56d9441c8c5634d4d420e3
+  - ref: refs/heads/topic/fsl
+    old: 0000000000000000000000000000000000000000
+    new: 38455d7ac2e383d747ddee0189c7d8c078b29b09
+  - ref: refs/heads/topic/fsl-dspi
+    old: 0000000000000000000000000000000000000000
+    new: ceadfd8de067e37d52e2af6bb60016cb90342fe8
+  - ref: refs/heads/topic/gpio
+    old: 0000000000000000000000000000000000000000
+    new: 650705cf73f810c8af4e65a4042a9b6c91667544
+  - ref: refs/heads/topic/img-spfi
+    old: 0000000000000000000000000000000000000000
+    new: 6e0050ec8e909a5ed7d062552cd4fd223d286687
+  - ref: refs/heads/topic/imx
+    old: 0000000000000000000000000000000000000000
+    new: e8361f70a85c3ecd8d5b971d4d8abcbb0f8586de
+  - ref: refs/heads/topic/inline
+    old: 0000000000000000000000000000000000000000
+    new: fc9e0f71f2d7ea43fa3ba0bea68586d1462cb5a7
+  - ref: refs/heads/topic/meson
+    old: 0000000000000000000000000000000000000000
+    new: 9caf5067b9cb92c4383909ad1748c804ce223c7d
+  - ref: refs/heads/topic/mxs
+    old: 0000000000000000000000000000000000000000
+    new: f2234691d7d7c6154f6d850365cf6cf63cc6eb74
+  - ref: refs/heads/topic/orion
+    old: 0000000000000000000000000000000000000000
+    new: 23244404e2ae788b19245adb1eb604cce1270e72
+  - ref: refs/heads/topic/pxa2xx
+    old: 0000000000000000000000000000000000000000
+    new: 9064bf3c3cdf92f6b9ac6634ff570dedf0035992
+  - ref: refs/heads/topic/qup
+    old: 0000000000000000000000000000000000000000
+    new: 0667dd5f6c203480f2e8dcb3fc039ef723453a2f
+  - ref: refs/heads/topic/rockchip
+    old: 0000000000000000000000000000000000000000
+    new: 97cf56697a31e083c04aa3ec30710f24bbdac86f
+  - ref: refs/heads/topic/samsung
+    old: 0000000000000000000000000000000000000000
+    new: 75d30c51f8a841d4f40b76fb6ce23927f8f140cf
+  - ref: refs/heads/topic/sh-msiof
+    old: 0000000000000000000000000000000000000000
+    new: 19f0ad0942d560d33afedc66a27fe7d6e67373dc
+  - ref: refs/heads/topic/sirf
+    old: 0000000000000000000000000000000000000000
+    new: ecedf5c8ed978116c57b4661651747d4bf3387b5
+  - ref: refs/heads/topic/st-ssc
+    old: 0000000000000000000000000000000000000000
+    new: b85bfc444c426f476e68000d5b7e64a3200c3892
+  - ref: refs/heads/topic/ti-qspi
+    old: 0000000000000000000000000000000000000000
+    new: 060556a9bd7ac8d819c7321a3e7f73bfa1276f1d
+  - ref: refs/heads/topic/xilinx
+    old: 0000000000000000000000000000000000000000
+    new: 34093cb97abe9298a19a96b1b2f1714e28f8e67f
