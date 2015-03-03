@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Tue, 03 Mar 2015 06:54:03 -0000
-Message-Id: <160433076785.22617.8042800406370973400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Tue, 03 Mar 2015 06:55:38 -0000
+Message-Id: <160433076793.22617.9993545192708621847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/usb-linus
-    old: aa91def41a7bb1fd65492934ce6bea19202b6080
-    new: c7d373c3f0da2b2b78c4b1ce5ae41485b3ef848c
+  - ref: refs/heads/work-next
+    old: 0000000000000000000000000000000000000000
+    new: c57d2a8eba225f95c029488ade26c95b97f517e0
