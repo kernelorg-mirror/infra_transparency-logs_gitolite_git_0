@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 03 Mar 2015 17:25:36 -0000
-Message-Id: <160433077692.22617.7982123035130750482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 03 Mar 2015 17:31:07 -0000
+Message-Id: <160433077700.22617.9825495413629437170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: a38ecbbd0be025a6ecbbfd22d2575a5b46317117
-    new: 13a7a6ac0a11197edcd0f756a035f472b42cdf8b
-  - ref: refs/tags/v4.0-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 548a887e1f1437a60c5a3f6cbe6a076a8741aacc
+  - ref: refs/heads/for-mfd-next
+    old: 97e4a7a21edf5901c8cd60715c81b880b7a3be12
+    new: f1d3e86a2456a68a65b90c6d2128a9520902b870
