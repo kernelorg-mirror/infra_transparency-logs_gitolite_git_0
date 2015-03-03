@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 03 Mar 2015 11:23:55 -0000
-Message-Id: <160433077117.22617.662591903703089406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 03 Mar 2015 11:31:15 -0000
+Message-Id: <160433077128.22617.10678710949834389528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: 305c7941ee56738167e226d2782b6755510b3bfe
-    new: 6184a7debc6a0f957d4a04ff084048d34841e168
+  - ref: refs/tags/kvm-s390-master-20150303
+    old: 8d86e61f324f16d6b0664bb971a03fd3fcdda876
+    new: ab73d25c051612e048aaab29b18dc7088a55e053
