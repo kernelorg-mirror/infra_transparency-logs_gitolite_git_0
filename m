@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 04 Mar 2015 13:57:21 -0000
-Message-Id: <160433079578.22617.4140075578891883354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 04 Mar 2015 14:11:08 -0000
+Message-Id: <160433079584.22617.16293152319333174891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/topic/hda-regmap
-    old: 238afa9890477b5ab7953ed707a9006c714cce25
-    new: e4695d96d596fd279fa4aeeae5a9e85003b7124d
+  - ref: refs/heads/bleeding-edge
+    old: 07e825db91f5d4b2542bb0946e31a69c73486100
+    new: 4060bbfc8904b70d5dc5c34c8f9a811618ec800f
+  - ref: refs/heads/linux-next
+    old: 07e825db91f5d4b2542bb0946e31a69c73486100
+    new: 4060bbfc8904b70d5dc5c34c8f9a811618ec800f
