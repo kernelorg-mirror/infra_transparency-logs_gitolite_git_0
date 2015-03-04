@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Wed, 04 Mar 2015 21:57:14 -0000
-Message-Id: <160433080205.22617.17402630396260637061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 04 Mar 2015 21:58:08 -0000
+Message-Id: <160433080213.22617.17285792168366974749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 2f56f6be47dbc6883e28107edfe2f9f98f4d5a24
-    new: 3a65f63ff6780d35aec355b440eb39bbfbe1b8f5
+  - ref: refs/heads/renesas/sh7372-soc-removal
+    old: 0000000000000000000000000000000000000000
+    new: c6535e1e0361157ea073b57b626d0611b7c4c7a0
