@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 04 Mar 2015 08:19:01 -0000
-Message-Id: <160433079004.22617.5068542153510836664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Wed, 04 Mar 2015 08:22:46 -0000
+Message-Id: <160433079012.22617.1571448131242670088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: f1d3e86a2456a68a65b90c6d2128a9520902b870
-    new: c7f585fe46d834d5837db7fbe205c46b94f81dc2
+  - ref: refs/heads/test/hda-regmap
+    old: d6ed653636c86f22c4014916e72659b04d0a2ded
+    new: 7b9b19cf381b1014c1e7017088b5154c6a16b3f3
