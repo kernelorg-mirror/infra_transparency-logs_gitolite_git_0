@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 04 Mar 2015 12:21:10 -0000
-Message-Id: <160433079331.22617.15549373893963850442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 04 Mar 2015 12:23:54 -0000
+Message-Id: <160433079341.22617.8823117927806228897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,86 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/fix/fsl-dspi
-    old: 973fbce69ed8e79b5fe3ad19cfecb581a7ef8048
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/imx
-    old: a02bb401f8ae264be782ee57d98bdd99f14c8022
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pxa
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pxa2x
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pxa2xx
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: 1369dea6496f10d536bcd8282bb21a1b982a912e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/config
-    old: 78d97a5736d1c03d9c2e5cf7804d49599decb90d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 682a71b28406a53bdc05c4c0d48443af72f1298e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dln2
-    old: 2b5e368e4195749e50188dca4394ac8d25ff39f2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/falcon
-    old: 7f6d62a2adc6c3a8eb7bbdceea2630634eb2d535
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsf
-    old: 2c658e212ce7e40ace56d9441c8c5634d4d420e3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl
-    old: 38455d7ac2e383d747ddee0189c7d8c078b29b09
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: ceadfd8de067e37d52e2af6bb60016cb90342fe8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/gpio
-    old: 650705cf73f810c8af4e65a4042a9b6c91667544
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/inline
-    old: fc9e0f71f2d7ea43fa3ba0bea68586d1462cb5a7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/meson
-    old: 9caf5067b9cb92c4383909ad1748c804ce223c7d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/mxs
-    old: f2234691d7d7c6154f6d850365cf6cf63cc6eb74
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/orion
-    old: 23244404e2ae788b19245adb1eb604cce1270e72
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: 9064bf3c3cdf92f6b9ac6634ff570dedf0035992
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qup
-    old: 0667dd5f6c203480f2e8dcb3fc039ef723453a2f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rockchip
-    old: 97cf56697a31e083c04aa3ec30710f24bbdac86f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/samsung
-    old: 75d30c51f8a841d4f40b76fb6ce23927f8f140cf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: 19f0ad0942d560d33afedc66a27fe7d6e67373dc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sirf
-    old: ecedf5c8ed978116c57b4661651747d4bf3387b5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/st-ssc
-    old: b85bfc444c426f476e68000d5b7e64a3200c3892
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ti-qspi
-    old: 060556a9bd7ac8d819c7321a3e7f73bfa1276f1d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/xilinx
-    old: 34093cb97abe9298a19a96b1b2f1714e28f8e67f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/core
+    old: 509102760da3a21831e763560ba4715760e3fbda
+    new: b4dd6e928f85f3940c0d899ea7a869991848be7b
