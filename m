@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 04 Mar 2015 21:55:40 -0000
-Message-Id: <160433080197.22617.2279853174959986635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 04 Mar 2015 21:57:14 -0000
+Message-Id: <160433080205.22617.17402630396260637061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/next
-    old: 4710be56d76ef994ddf59087aad98c000fbab9a4
-    new: a6c5170d1edea97c538c81e377e56c7b5c5b7e63
+  - ref: refs/heads/master
+    old: 2f56f6be47dbc6883e28107edfe2f9f98f4d5a24
+    new: 3a65f63ff6780d35aec355b440eb39bbfbe1b8f5
