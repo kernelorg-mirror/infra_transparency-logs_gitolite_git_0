@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 04 Mar 2015 22:04:55 -0000
-Message-Id: <160433080276.22617.6114600074717704175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Wed, 04 Mar 2015 22:05:10 -0000
+Message-Id: <160433080284.22617.9219250377153825274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/next/dt
-    old: 466641f23d237915179dd3604ab6ec42732c7f13
-    new: 8f4edb9efd47578e351fb7efe90bf2369e946921
+  - ref: refs/heads/superblock-scaling
+    old: 0000000000000000000000000000000000000000
+    new: d119f33d7f868e92c2d7fd21da1aade94584994d
