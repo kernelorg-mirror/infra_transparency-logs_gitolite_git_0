@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 04 Mar 2015 21:59:55 -0000
-Message-Id: <160433080241.22617.11411975094148758144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Wed, 04 Mar 2015 22:01:59 -0000
+Message-Id: <160433080251.22617.8706412791923021463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/heads/next/dt
-    old: 0000000000000000000000000000000000000000
-    new: 998b4ca7e4aa073a804df30098f4cca9d9498744
-  - ref: refs/heads/renesas/dt
-    old: 0000000000000000000000000000000000000000
-    new: b8e8ea127d00f1b0c18d8c1ae1b8388e190d5052
+  - ref: refs/tags/ecryptfs-4.0-rc2-fixes
+    old: c39fe4af54dc4aa11697dbbc5229bf98656ffb7c
+    new: 0000000000000000000000000000000000000000
