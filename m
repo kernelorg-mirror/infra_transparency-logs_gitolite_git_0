@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Wed, 04 Mar 2015 19:50:30 -0000
-Message-Id: <160433079966.22617.2002491693429709757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 04 Mar 2015 19:55:52 -0000
+Message-Id: <160433079977.22617.12924902600314466546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/multiplatform-4.0-next
-    old: 4510d03924a87f54307090a2c30f3f4f1aefc639
-    new: d95a37f7fc9dec88b25073fe0346f91c5ef2ac6d
+  - ref: refs/heads/master
+    old: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
+    new: c517d838eb7d07bbe9507871fab3931deccff539
+  - ref: refs/heads/v4.1-armsoc/dts
+    old: f36abc869886ac91f88c72d21835497686228558
+    new: c38e1328ceadc0b345ddd914c13ac1abfb048209
