@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
-Date: Wed, 04 Mar 2015 05:29:08 -0000
-Message-Id: <160433078825.22617.7095495422580225523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 04 Mar 2015 05:44:29 -0000
+Message-Id: <160433078837.22617.2469125473782834923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sumits
-repo: pub/scm/linux/kernel/git/sumits/dma-buf
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/dma-buf-for-4.0
-    old: 0000000000000000000000000000000000000000
-    new: 9e2a8988fc765b61b1734975aba1f6696bdf1329
+  - ref: refs/heads/master
+    old: 4f2d3d66071d472363a458b2cd58c80e8364dc9e
+    new: b6cd2e0095444ae79a96c4747d5796b9adfc3f82
