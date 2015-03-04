@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 04 Mar 2015 01:37:40 -0000
-Message-Id: <160433078534.22617.14299594790027360321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 04 Mar 2015 01:42:03 -0000
+Message-Id: <160433078545.22617.3680930836886160447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 2cabcb5b1dce047fa62e232feecba849e8b15ea3
-    new: 412487720686a79fcd6425b1ebd88c0693b370b2
-  - ref: refs/heads/linux-next
-    old: 2cabcb5b1dce047fa62e232feecba849e8b15ea3
-    new: 412487720686a79fcd6425b1ebd88c0693b370b2
-  - ref: refs/heads/master
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 13a7a6ac0a11197edcd0f756a035f472b42cdf8b
+  - ref: refs/heads/f22
+    old: 77250bbb6856568e93098d7809f3cb4bc4456250
+    new: 6784e7519fd819d85cef5115b9808298859d56ce
+  - ref: refs/tags/kernel-4.0.0-0.rc2.git0.1.fc22
+    old: 0000000000000000000000000000000000000000
+    new: 173ba90e59a917091199a87b99eafd80dd2ea234
