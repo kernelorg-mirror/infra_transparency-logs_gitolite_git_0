@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 04 Mar 2015 22:33:38 -0000
-Message-Id: <160433080612.22617.14761275654189908681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 04 Mar 2015 22:41:22 -0000
+Message-Id: <160433080622.22617.10460188935508783593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-4.1/upstream
-    old: 68c18c61b23c28d4741fda0df81bc6ec40bfd14b
-    new: f3dddf2432e3123ef34b470129295641f7513d26
-  - ref: refs/heads/for-next
-    old: 2e4a39266fc04243000f861f7c30a829781e9394
-    new: 37b42e8255a6637ac9d0c2760f40c3a89aee434c
+  - ref: refs/heads/rcu/dev
+    old: adf08d96e008df785f8d46cafc2eb812e6246b3a
+    new: a56e08bbc86cffe3e8ce718efb9585a3188d0f48
+  - ref: refs/heads/rcu/next
+    old: adf08d96e008df785f8d46cafc2eb812e6246b3a
+    new: a56e08bbc86cffe3e8ce718efb9585a3188d0f48
+  - ref: refs/heads/dev.2015.03.03c
+    old: 0000000000000000000000000000000000000000
+    new: a56e08bbc86cffe3e8ce718efb9585a3188d0f48
