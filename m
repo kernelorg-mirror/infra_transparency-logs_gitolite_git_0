@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 05 Mar 2015 01:24:36 -0000
-Message-Id: <160433080877.22617.12508043652052752896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Thu, 05 Mar 2015 01:50:55 -0000
+Message-Id: <160433080885.22617.15600352005253254428@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/tags/renesas-sh73a0-multiplatform-for-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 52ef2031d206010ec846f8f443cdcc6fe92e88c3
+  - ref: refs/heads/userfault15-v3.19-rc5
+    old: e6fa6094bad72d715936ed62b97ff932613026a7
+    new: 0000000000000000000000000000000000000000
