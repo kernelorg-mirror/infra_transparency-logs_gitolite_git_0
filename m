@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Thu, 05 Mar 2015 10:40:47 -0000
-Message-Id: <160433081240.22617.8778064161127325045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Thu, 05 Mar 2015 10:43:37 -0000
+Message-Id: <160433081247.22617.17745646474681460623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/tags/v4.0-rc2-dts
-    old: 0000000000000000000000000000000000000000
-    new: 14c72266712d0b2e4a910e306705754a995d4435
+  - ref: refs/heads/at91-4.0-fixes
+    old: 288ceec64fd8fc5af8b38e46d161bf24e281d1b3
+    new: 5957457a2d96e4c9b2fecd40f29cdb3bb841d75e
