@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Thu, 05 Mar 2015 03:19:29 -0000
-Message-Id: <160433080924.22617.5029190203318879746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 05 Mar 2015 03:32:38 -0000
+Message-Id: <160433080935.22617.9082098045081962934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/cpumask-next
-    old: 0000000000000000000000000000000000000000
-    new: f754909a13e848900abee1014ca29b9b4e33b6ff
+  - ref: refs/tags/next-20141205
+    old: 3db98dadbf5b75d2ee49dc208576f4334a9e52ce
+    new: 0000000000000000000000000000000000000000
