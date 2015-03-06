@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 06 Mar 2015 15:11:52 -0000
-Message-Id: <160433083079.22617.14270803756932264761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Fri, 06 Mar 2015 15:19:54 -0000
+Message-Id: <160433083086.22617.11967188552586952808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/v3.14-rt-rebase
-    old: 42a23784231c35ae5e49499df6d20be071632e2b
-    new: 499aac21df8037217e1cfa94a2d7fa5f2ba3b3ea
-  - ref: refs/tags/v3.14.34-rt31-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 882921737f1231792df48672adbb24b4106c6145
+  - ref: refs/heads/for-linus
+    old: c4ce0da8ec62d83c96e29db7dadd6d3985344bb3
+    new: c064a0de1bfb07c34a3798822c7e1636eea866e8
