@@ -1,16 +1,79 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 06 Mar 2015 14:40:09 -0000
-Message-Id: <160433083039.22617.1830809898556104230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 06 Mar 2015 14:41:23 -0000
+Message-Id: <160433083049.22617.7628170156496394941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/kvm-arm64/vhe
-    old: c6aac71a3c7f2e8bdd5bb0ec43a5d9bcd33272ad
-    new: 4878682e4acf9f2da620a0088e4b35a120eda028
+  - ref: refs/heads/v3.14-rt
+    old: 13183ef2dec4ab599aaac988f8506941d7428d30
+    new: 287fe3d1679207114e42153d3259e3565f3c9b1d
+  - ref: refs/tags/v3.10.68
+    old: 0000000000000000000000000000000000000000
+    new: c7f7df65b3a57ba46cf1d46e9da14bf2a5db92a3
+  - ref: refs/tags/v3.10.68-rt72
+    old: 0000000000000000000000000000000000000000
+    new: 3fca6a49cd69c6adbd261b0e36d814282eacfbea
+  - ref: refs/tags/v3.10.69
+    old: 0000000000000000000000000000000000000000
+    new: c67479ccb8b8b44c2dda5ca3e6315c9b9a16b4e1
+  - ref: refs/tags/v3.10.69-rt73
+    old: 0000000000000000000000000000000000000000
+    new: 1442efe22cb86de9c9e9c2b1043107e661c1b103
+  - ref: refs/tags/v3.10.70
+    old: 0000000000000000000000000000000000000000
+    new: 3cd1b212b0fc753a59c5247e3daa43c295026465
+  - ref: refs/tags/v3.12.38
+    old: 0000000000000000000000000000000000000000
+    new: ad113637521356d7cb40195d9eb0aca0efa7eda7
+  - ref: refs/tags/v3.14.32
+    old: 0000000000000000000000000000000000000000
+    new: 26e69695b8b0235fce1bfe4255a41a0cfb0ea85a
+  - ref: refs/tags/v3.14.32-rt29
+    old: 0000000000000000000000000000000000000000
+    new: f4998fcb82c4bba33243ca377c92b8db9d3a836c
+  - ref: refs/tags/v3.14.33
+    old: 0000000000000000000000000000000000000000
+    new: 7af00c15e1582fb2a24d048cd8fc7e0f356a2424
+  - ref: refs/tags/v3.14.33-rt30
+    old: 0000000000000000000000000000000000000000
+    new: 2c688fceef41f5ef0cfe56b2925abbc7320a85ef
+  - ref: refs/tags/v3.14.34
+    old: 0000000000000000000000000000000000000000
+    new: 016325ba2df9af902134c8447d85af494f8abeef
+  - ref: refs/tags/v3.14.34-rt31
+    old: 0000000000000000000000000000000000000000
+    new: d3cddda6f45bda1d0da6c9348664e5b9a1d2e249
+  - ref: refs/tags/v3.18.6
+    old: 0000000000000000000000000000000000000000
+    new: 7815811686225031c8d77871d4cdf646468a428f
+  - ref: refs/tags/v3.18.7
+    old: 0000000000000000000000000000000000000000
+    new: 2ae6caede3ac3b422321990064f604ba9a4db95e
+  - ref: refs/tags/v3.18.8
+    old: 0000000000000000000000000000000000000000
+    new: 2c374f8a9600e83c3ad4ba5571d5a5b810884ef7
+  - ref: refs/tags/v3.19
+    old: 0000000000000000000000000000000000000000
+    new: e24f071559c7a928a3033e9fe9f68e52f4f6ec01
+  - ref: refs/tags/v3.2.65-rt95
+    old: 0000000000000000000000000000000000000000
+    new: cc235c62cf6cf1a0223944e4ffe86dbae65ab850
+  - ref: refs/tags/v3.2.66-rt96
+    old: 0000000000000000000000000000000000000000
+    new: c01a145eb0aec5b8ee85de2e4298f09676e97d9d
+  - ref: refs/tags/v3.2.67
+    old: 0000000000000000000000000000000000000000
+    new: 623bd15466ed80badb6095b2c223247e32c1cbac
+  - ref: refs/tags/v4.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2e0c59488ed2cd9f563dbbc0c8dadf1ff6d985d8
+  - ref: refs/tags/v4.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 548a887e1f1437a60c5a3f6cbe6a076a8741aacc
