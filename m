@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Fri, 06 Mar 2015 03:24:21 -0000
-Message-Id: <160433082446.22617.12569770809739934460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Fri, 06 Mar 2015 03:45:31 -0000
+Message-Id: <160433082456.22617.911150318471844101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: da6c0d2f52390fe7ed6c40f6aa9799edfeb19dcb
-    new: f4f408f9f37cbc18a7c42c05591964684287cb76
+  - ref: refs/heads/for-next
+    old: b34f87d46fc2c88474eba996231d08b88484196c
+    new: 3728fb205d1fd88b8569029bd327db4d27e9fedd
