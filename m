@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sat, 07 Mar 2015 08:52:24 -0000
-Message-Id: <160433084185.22617.16947351401069025609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Sat, 07 Mar 2015 08:54:19 -0000
+Message-Id: <160433084194.22617.4412886168604374142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/topic/hda-regmap
-    old: f42c3b6ce24a23030a44cb23a7a8a179a38d02bc
-    new: 56fcdc43f6f50287dd1ed1cd5dffc7863e830bb6
+  - ref: refs/heads/master
+    old: eb9f75d88ebc0c17c1025972e5298ab965fee31b
+    new: 3f1615340acea54e21f4b9d4d65921540dca84b2
