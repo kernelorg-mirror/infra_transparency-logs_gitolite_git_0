@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Sat, 07 Mar 2015 21:25:14 -0000
-Message-Id: <160433084669.22617.12410382611911817400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Sat, 07 Mar 2015 21:32:43 -0000
+Message-Id: <160433084678.22617.1234856772943782098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/perf/lzma
-    old: 0000000000000000000000000000000000000000
-    new: 26aa15333dc9fc53195db890552e08adb0903f23
+  - ref: refs/heads/for-x86-4.0-rc2-aslr
+    old: 8dd9c9f4ec49c574741d8aa3bf7337b558e11bb7
+    new: 5703c0d13745ab2b78a4d734bc41bc15661fe1d4
