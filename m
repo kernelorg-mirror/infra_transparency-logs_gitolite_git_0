@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Sat, 07 Mar 2015 07:40:37 -0000
-Message-Id: <160433084136.22617.7106313649846884308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 07 Mar 2015 08:31:10 -0000
+Message-Id: <160433084146.22617.16984955016326865343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-x86-4.0-rc2-aslr
-    old: 8f64946abda0972338c4b11e7d4afaac8d54644b
-    new: 8dd9c9f4ec49c574741d8aa3bf7337b558e11bb7
+  - ref: refs/heads/master
+    old: fad99646bd5e9e5cf78637701931518b8a55890e
+    new: 6d4d7dc97b0134bdf62dd745652aaea74e4b7d33
