@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Sat, 07 Mar 2015 18:01:11 -0000
-Message-Id: <160433084550.22617.11683601640598265286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 07 Mar 2015 18:02:36 -0000
+Message-Id: <160433084556.22617.73793728947638897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: aa5e18320788728476e84e2140aa736bc5525c87
-    new: 9ad55991113345b4da9b180a6da32458c36ecf47
+  - ref: refs/heads/rcu/dev
+    old: 7bc5bc7a591f9bfe852a1dad5aec42c5ac693e81
+    new: dc8809d42a483804eae2487d5993b24c5223ca1e
+  - ref: refs/heads/rcu/next
+    old: 7bc5bc7a591f9bfe852a1dad5aec42c5ac693e81
+    new: dc8809d42a483804eae2487d5993b24c5223ca1e
+  - ref: refs/heads/dev.2015.03.07a
+    old: 0000000000000000000000000000000000000000
+    new: dc8809d42a483804eae2487d5993b24c5223ca1e
+  - ref: refs/heads/hotplug.2015.03.07a
+    old: 0000000000000000000000000000000000000000
+    new: 648e26c232151379e28c09623929edb4eca88ab5
