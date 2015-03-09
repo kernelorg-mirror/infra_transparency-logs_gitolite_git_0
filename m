@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 09 Mar 2015 19:03:20 -0000
-Message-Id: <160433086936.22617.18102520036428662737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 09 Mar 2015 19:06:57 -0000
+Message-Id: <160433086945.22617.17153624294936480942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/wip
-    old: 8ca689c6c8a4c67b4ee9d0357320a651d1287730
-    new: d29fb58b946e361dc7ca86a1cf727d33a0a1a418
+  - ref: refs/heads/rawhide
+    old: b0764e010ddf15f620f9ad6a233294041438d470
+    new: 7402200ccf3cbd8674f9730cebf1f08504767f31
+  - ref: refs/tags/kernel-4.0.0-0.rc3.git0.1.fc23
+    old: 0000000000000000000000000000000000000000
+    new: 0e5caf45ae4f962787d56fb6afdb1aa977ca3c10
