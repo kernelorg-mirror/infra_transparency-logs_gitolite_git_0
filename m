@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-next
-Date: Mon, 09 Mar 2015 12:20:31 -0000
-Message-Id: <160433086239.22617.1111863007042851111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 09 Mar 2015 12:31:31 -0000
+Message-Id: <160433086247.22617.18231550299566310762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: d7ed7474a87d5515a3860473b650bbb1e047f9e5
-    new: fc6c6c2b8a2e1fbaa9e864af62c873dae15420ea
+  - ref: refs/heads/topic/hda-core
+    old: ad329b828ac7e2b75dcc4aa276c2ea4362f9b307
+    new: de1fec1510eeaaedf824ac8b3c8e62f666b64b10
+  - ref: refs/heads/topic/hda-regmap
+    old: 56fcdc43f6f50287dd1ed1cd5dffc7863e830bb6
+    new: f002bd612791398d46b7d9a4583be520062a99bd
