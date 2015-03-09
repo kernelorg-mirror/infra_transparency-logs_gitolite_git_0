@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-linux
-Date: Mon, 09 Mar 2015 17:04:49 -0000
-Message-Id: <160433086719.22617.17180202684573057592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Mon, 09 Mar 2015 17:32:26 -0000
+Message-Id: <160433086726.22617.5054277101950817016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/linux/kernel/git/clrkwllms/rt-linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/v3.18.9-rt4
-    old: 0000000000000000000000000000000000000000
-    new: ac2a20b4075e31f381f1c1d276ad48298824d03c
+  - ref: refs/heads/test/hda-dev2
+    old: 684db29404600fe506aff1851e23c3b9e7371540
+    new: c541951f33bd697424ddbaa5ee4c47637e59d630
