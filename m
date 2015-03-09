@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Mon, 09 Mar 2015 10:09:04 -0000
-Message-Id: <160433086034.22617.14716196233003102441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 09 Mar 2015 10:13:19 -0000
+Message-Id: <160433086043.22617.16765995694611220089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: c83d45d5685f63e02f4b038e20450a28232d4da2
-    new: 3265c4babe93832167cb148083a0544548c23e6a
+  - ref: refs/heads/perf/ctf
+    old: 0000000000000000000000000000000000000000
+    new: 5d9ac73037cda52e28b9c5d771fc4d7651668e8f
