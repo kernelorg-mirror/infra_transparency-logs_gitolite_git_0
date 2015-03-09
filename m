@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Mon, 09 Mar 2015 12:47:02 -0000
-Message-Id: <160433086311.22617.8212212877144611109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 09 Mar 2015 12:53:46 -0000
+Message-Id: <160433086319.22617.8547843109131004130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/fbdev-fixes-4.0
+  - ref: refs/heads/kdbus
     old: 0000000000000000000000000000000000000000
-    new: dc23eafdd2d71986bcc51d135e39d4fd031fba7b
+    new: b7270dd9f7d48c1f2ef20a48eeb5f73afcdae21d
