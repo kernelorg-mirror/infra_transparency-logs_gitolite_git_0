@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 09 Mar 2015 14:04:13 -0000
-Message-Id: <160433086407.22617.10813211125738182715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Mon, 09 Mar 2015 14:35:05 -0000
+Message-Id: <160433086417.22617.14520037078189201571@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/m68k-queue
-    old: bf7e5b81293c4d9bc3c78fc8d5f4f706e24b23d6
-    new: fa04d038372850541bf2b1184656ea549c06e2df
+  - ref: refs/heads/testing
+    old: 3a65f63ff6780d35aec355b440eb39bbfbe1b8f5
+    new: 3ca3098841d19b9ef16ae611aef29941147c551e
