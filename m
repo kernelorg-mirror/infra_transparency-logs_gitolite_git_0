@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Mon, 09 Mar 2015 21:25:21 -0000
-Message-Id: <160433087195.22617.6652061733299306377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 09 Mar 2015 21:32:50 -0000
+Message-Id: <160433087203.22617.11735443414571395271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/test/hda-dev2
-    old: c541951f33bd697424ddbaa5ee4c47637e59d630
-    new: 2a8d1601de45eeb5905b80bf9c26d8475b4a6a51
+  - ref: refs/heads/hwmon
+    old: 13a7a6ac0a11197edcd0f756a035f472b42cdf8b
+    new: 9eccca0843205f87c00404b663188b88eb248051
+  - ref: refs/heads/hwmon-next
+    old: f6d9e83413c4e89c63a92eb469ebc9940c357a88
+    new: 18fd303fea21c98b0b72534e6db47e80d12bf311
