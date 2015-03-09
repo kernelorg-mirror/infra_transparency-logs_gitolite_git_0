@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 09 Mar 2015 18:03:11 -0000
-Message-Id: <160433086864.22617.11906812705349655271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
+Date: Mon, 09 Mar 2015 18:17:35 -0000
+Message-Id: <160433086875.22617.18078538298366492265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: ak
+repo: pub/scm/linux/kernel/git/ak/linux-misc
 changes:
-  - ref: refs/tags/tip_x86_fpu_2
+  - ref: refs/heads/perf/hsw-event-constraints
     old: 0000000000000000000000000000000000000000
-    new: 46bf0ffe9235bb1efc5e36ce033ffb180c53b6a8
+    new: 646836a5ee6435e37de44f0e282752600b26af62
