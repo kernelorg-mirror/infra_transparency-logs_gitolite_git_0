@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Mon, 09 Mar 2015 08:45:47 -0000
-Message-Id: <160433085939.22617.14502901642394992472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 09 Mar 2015 09:26:13 -0000
+Message-Id: <160433085950.22617.16384670474034671069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/work/pinmux
+  - ref: refs/tags/linux-can-fixes-for-4.0-20150309
     old: 0000000000000000000000000000000000000000
-    new: 6451de7a04d9d2e576f274bf6f213f8696ff2aab
+    new: 239f2df6011315352e804ee21fece3ec3d3dc8fe
