@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 09 Mar 2015 08:37:41 -0000
-Message-Id: <160433085930.22617.10987114636043296859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Mon, 09 Mar 2015 08:45:47 -0000
+Message-Id: <160433085939.22617.14502901642394992472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/tip_x86_cacheinfo
+  - ref: refs/heads/work/pinmux
     old: 0000000000000000000000000000000000000000
-    new: 3b2c2d99b70efc2e82b886a167629d64dcd20eac
+    new: 6451de7a04d9d2e576f274bf6f213f8696ff2aab
