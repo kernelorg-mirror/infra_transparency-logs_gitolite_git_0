@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 09 Mar 2015 17:48:18 -0000
-Message-Id: <160433086811.22617.5005360624315610964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 09 Mar 2015 17:50:03 -0000
+Message-Id: <160433086820.22617.12094783740977493048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: axboe
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/testing/next
-    old: c5fe9f7b35c6563313ced40c3fbbc29077d14c80
-    new: a99e5de6f60136748ef4b7990b355e447a4f0517
+  - ref: refs/heads/perf/lzma
+    old: 0000000000000000000000000000000000000000
+    new: bedeb4c0e0222dfbc127da6860355eae2f07ecc6
