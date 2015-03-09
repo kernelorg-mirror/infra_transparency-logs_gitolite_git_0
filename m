@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Mon, 09 Mar 2015 12:03:50 -0000
-Message-Id: <160433086172.22617.10645995447635567326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Mon, 09 Mar 2015 12:03:53 -0000
+Message-Id: <160433086179.22617.10057243700225979599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/v3.19.x
-    old: 8e2e9e473f3f37c58afb80477354732b139c8231
-    new: 6b1e8226e481004112f38115fde135317d67feda
+  - ref: refs/heads/igb-queue
+    old: 6c09fa09d468d730eecd7122122175da772d3b09
+    new: c247f0534cc5a5a547a343903f42295a471844e2
