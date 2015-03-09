@@ -1,52 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Mon, 09 Mar 2015 17:01:05 -0000
-Message-Id: <160433086711.22617.3185576849346539423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-linux
+Date: Mon, 09 Mar 2015 17:04:49 -0000
+Message-Id: <160433086719.22617.17180202684573057592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: clrkwllms
+repo: pub/scm/linux/kernel/git/clrkwllms/rt-linux
 changes:
-  - ref: refs/tags/linux-3.10.69
+  - ref: refs/heads/v3.18.9-rt4
     old: 0000000000000000000000000000000000000000
-    new: 638bad38e1ba73b4fd7d885c4294270d8bf2967f
-  - ref: refs/tags/linux-3.10.70
-    old: 0000000000000000000000000000000000000000
-    new: 1e489a6a2ef628a354a7f751e01ece22af3f5129
-  - ref: refs/tags/linux-3.10.71
-    old: 0000000000000000000000000000000000000000
-    new: 9d5c602c783819886328f15a245432aa930b9960
-  - ref: refs/tags/linux-3.12.38
-    old: 0000000000000000000000000000000000000000
-    new: c180b6d0c7b7c7e0e4373c4398c972dedb2ef734
-  - ref: refs/tags/linux-3.14.33
-    old: 0000000000000000000000000000000000000000
-    new: d8614b45829943cc268e1efd6b93b558db67f02f
-  - ref: refs/tags/linux-3.14.34
-    old: 0000000000000000000000000000000000000000
-    new: a906cc96a7104c9e36dc953ccd2c56547fb73841
-  - ref: refs/tags/linux-3.14.35
-    old: 0000000000000000000000000000000000000000
-    new: 7ff8825952e11ee3f79850908b7db48b365676d6
-  - ref: refs/tags/linux-3.18.7
-    old: 0000000000000000000000000000000000000000
-    new: 1c098ea9be0130a843df11ff3fce0aecdfb519be
-  - ref: refs/tags/linux-3.18.8
-    old: 0000000000000000000000000000000000000000
-    new: e6afd8e2c4dbcd4ebe4906b02826d2f199c4bccd
-  - ref: refs/tags/linux-3.18.9
-    old: 0000000000000000000000000000000000000000
-    new: 9596a3ea15b2eacce38af646f25ad797a54fa2f4
-  - ref: refs/tags/linux-3.19.1
-    old: 0000000000000000000000000000000000000000
-    new: 71ba012312b6e123f42583e7db1a2cac624f936b
-  - ref: refs/tags/linux-3.2.67
-    old: 0000000000000000000000000000000000000000
-    new: ae200e74123a5f1f9be8bdaaf069286541534c3d
-  - ref: refs/tags/linux-3.2.68
-    old: 0000000000000000000000000000000000000000
-    new: b9fdf62a7d2855768c1338f8d2472c1e0f09dae6
+    new: ac2a20b4075e31f381f1c1d276ad48298824d03c
