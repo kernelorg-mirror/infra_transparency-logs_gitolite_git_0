@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 09 Mar 2015 06:16:48 -0000
-Message-Id: <160433085666.22617.17201078126217837375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Mon, 09 Mar 2015 06:23:01 -0000
+Message-Id: <160433085674.22617.17457063589336304163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/fixes
-    old: ecb9b4241f696b746215b1de36106258bc8ed957
+  - ref: refs/heads/for-linus
+    old: 89422ad6f894c03dee85a3cdb6b33cec3e0b805b
     new: 9eccca0843205f87c00404b663188b88eb248051
-  - ref: refs/heads/master
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 9eccca0843205f87c00404b663188b88eb248051
-  - ref: refs/heads/next
-    old: b27960717bad3799ce5623eb0884a65bd3cb98f3
-    new: d826e611272a3eaf5a078b14b1f00f1017efe4d2
