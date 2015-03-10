@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 10 Mar 2015 16:30:08 -0000
-Message-Id: <160433088290.22617.8722896570540315652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 10 Mar 2015 16:43:51 -0000
+Message-Id: <160433088301.22617.14348922304647746325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/pci
-    old: 51abef20e88318a4f5f3ed8a67274997b5be2c61
-    new: d5c2c551643ae77c57190cd55abbac39156625c2
+  - ref: refs/heads/master
+    old: 97bf6af1f928216fd6c5a66e8a57bfa95a659672
+    new: 9eccca0843205f87c00404b663188b88eb248051
