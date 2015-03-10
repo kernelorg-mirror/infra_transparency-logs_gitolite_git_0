@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 10 Mar 2015 20:34:28 -0000
-Message-Id: <160433088677.22617.14205567871752649855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 10 Mar 2015 20:37:35 -0000
+Message-Id: <160433088684.22617.4074766790843230606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/testing/next
-    old: a99e5de6f60136748ef4b7990b355e447a4f0517
-    new: d5a568103a9f197b851d3a1da1f9c9a0f62dabcd
+  - ref: refs/heads/master
+    old: 3556d6928f4ad7fb860b801d8695880a50213f33
+    new: 5a4263029aff9046cfa4e444ea79cb215b2e4c48
