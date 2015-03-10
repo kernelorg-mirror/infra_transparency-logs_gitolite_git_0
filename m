@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 10 Mar 2015 20:16:02 -0000
-Message-Id: <160433088615.22617.10395566514453708037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 10 Mar 2015 20:16:08 -0000
+Message-Id: <160433088626.22617.1693954972287336813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,20 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/core
-    old: cde72ccfdd5920abb0413d16240c1551de3bd13a
+  - ref: refs/heads/fix/atmel
+    old: 76e1d14b316d6f501ebc001e7a5d86b24ce5b615
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/da9210
-    old: 4d9cbff5aae65880e3d1e44357924fafc8d8bea0
+  - ref: refs/heads/fix/doc
+    old: c6331ba3d2d68758f36dbc3e09e648d312c24d97
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/enable
-    old: c517d838eb7d07bbe9507871fab3931deccff539
+  - ref: refs/heads/fix/img-spfi
+    old: f165ed63370cfcc3a459cbd855822559f375a538
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rk808
-    old: 28249b0c2fa361cdac450a6f40242ed45408a24f
+  - ref: refs/heads/fix/pl022
+    old: cd6fa8d2ca53cac3226fdcffcf763be390abae32
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/ti-qspi
+    old: 006110476478c69c399d0cd25888eefab0e69267
     new: 0000000000000000000000000000000000000000
