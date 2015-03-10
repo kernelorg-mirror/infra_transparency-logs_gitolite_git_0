@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 10 Mar 2015 17:48:57 -0000
-Message-Id: <160433088449.22617.15474081737232880126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Tue, 10 Mar 2015 18:07:55 -0000
+Message-Id: <160433088460.22617.4154924740537999835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/master
-    old: 3855634deb051bbce155d149bca05b99a3528d5d
-    new: 7c23aaf2eacdd10825237160cb8005efd7222061
+  - ref: refs/heads/superblock-scaling
+    old: d119f33d7f868e92c2d7fd21da1aade94584994d
+    new: f69934199b2864efb762d094a03d22c2ab9b7166
