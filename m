@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 10 Mar 2015 19:22:57 -0000
-Message-Id: <160433088509.22617.4402490175596088696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 10 Mar 2015 19:48:46 -0000
+Message-Id: <160433088517.22617.8506563594113729972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/wip
-    old: 07e731c0bea46c9f32971c1b4222620d4a5b71f5
-    new: b6753dcc28ff9d4b9d6f9250a95cf4992acba725
+  - ref: refs/heads/master
+    old: ebea66797df93c938913f7d1fc579026a9665fac
+    new: 1cd65e52665cfbf939c923baea51748e359abfa5
