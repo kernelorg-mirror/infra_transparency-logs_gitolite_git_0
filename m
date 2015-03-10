@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 10 Mar 2015 17:01:05 -0000
-Message-Id: <160433088345.22617.10325646901087533196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Tue, 10 Mar 2015 17:13:12 -0000
+Message-Id: <160433088356.22617.6193520248599315957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/pci
-    old: d5c2c551643ae77c57190cd55abbac39156625c2
-    new: 142e24cdf7d06f75a46a31566cfdcdb4fccf6698
+  - ref: refs/heads/devel
+    old: 25f9515bb27282e9629357c5894f55ae47dc266f
+    new: f6ad395bad57dcd15c6423715d15d91363a62ae8
+  - ref: refs/heads/for-next
+    old: 25f9515bb27282e9629357c5894f55ae47dc266f
+    new: f6ad395bad57dcd15c6423715d15d91363a62ae8
