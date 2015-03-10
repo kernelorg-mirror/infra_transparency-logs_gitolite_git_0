@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Tue, 10 Mar 2015 18:07:55 -0000
-Message-Id: <160433088460.22617.4154924740537999835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 10 Mar 2015 18:08:42 -0000
+Message-Id: <160433088472.22617.4635743770555677936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/superblock-scaling
-    old: d119f33d7f868e92c2d7fd21da1aade94584994d
-    new: f69934199b2864efb762d094a03d22c2ab9b7166
+  - ref: refs/heads/master
+    old: 4788146e2f0aba15d89ca7593e4cf7fd65a8ffb9
+    new: ebea66797df93c938913f7d1fc579026a9665fac
