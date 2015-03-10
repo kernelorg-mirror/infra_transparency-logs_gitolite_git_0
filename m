@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 10 Mar 2015 16:13:32 -0000
-Message-Id: <160433088272.22617.9392404332294467302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Tue, 10 Mar 2015 16:21:49 -0000
+Message-Id: <160433088279.22617.6556245912445712293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: marcelo
-repo: pub/scm/virt/kvm/kvm
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/queue
-    old: 4ff6f8e61eb7f96d3ca535c6d240f863ccd6fb7d
-    new: 1170adc6dd9e94d3cefb6eefe1f44b308d882515
+  - ref: refs/heads/stable-3.12-queue
+    old: 4f877b0c89a891eaea726b7972217c8252b250c7
+    new: 7baf34ccb79c727f55b41cc4e5f2bdb40dcf5010
