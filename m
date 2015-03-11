@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Wed, 11 Mar 2015 14:51:51 -0000
-Message-Id: <160433089862.22617.10852159742248612517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 11 Mar 2015 14:52:31 -0000
+Message-Id: <160433089871.22617.4459361863417848873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/at91-fixes3
-    old: 131eee1ca9e614f937f60711712ca94e8c1530f5
-    new: 92c61f51982e92b14a862c214f6ee2875995bf44
+  - ref: refs/heads/master
+    old: 2520e5af66d18264193bfe442c911f92ebe07594
+    new: 311804498c914496f41de4817f93815c21dc969c
