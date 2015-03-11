@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Wed, 11 Mar 2015 14:18:50 -0000
-Message-Id: <160433089700.22617.8544524564182069811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Wed, 11 Mar 2015 14:20:51 -0000
+Message-Id: <160433089708.22617.12586871147082202925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/queue
-    old: 323f3c7577074c5f81ac3efdb3a88858ab38c10c
-    new: fd663598a381a81157b1261c8a666098576af6b2
+  - ref: refs/heads/at91-4.0-fixes
+    old: 5957457a2d96e4c9b2fecd40f29cdb3bb841d75e
+    new: 7bd2eff2a4fc1ddf250e42142e4fb9a493c38e52
