@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 11 Mar 2015 17:49:33 -0000
-Message-Id: <160433090235.22617.10361771134053420579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 11 Mar 2015 17:52:51 -0000
+Message-Id: <160433090244.22617.14650437110770431580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/for_autotest
-    old: 6d2ca4a8e2f4fae3701106dcaf29bd1891f9c84e
-    new: d19228b53460ed5f519c81047d3f26dba95d1a02
-  - ref: refs/tags/for_autotest_next
-    old: 6d2ca4a8e2f4fae3701106dcaf29bd1891f9c84e
-    new: d19228b53460ed5f519c81047d3f26dba95d1a02
-  - ref: refs/tags/for_upstream
-    old: 6d2ca4a8e2f4fae3701106dcaf29bd1891f9c84e
-    new: d19228b53460ed5f519c81047d3f26dba95d1a02
+  - ref: refs/heads/for-4.1/wacom
+    old: 8fac1722140019d6a53f7b280f8b785707a16f66
+    new: 71fa641ebbfd2402bdb76d3c6ba7e4a2d1eb2dfc
+  - ref: refs/heads/for-next
+    old: ee563084ebf892775c7a6c6b0bef000c093356f4
+    new: fc72078332dbc8c38dd84181c5d6a851a53de531
