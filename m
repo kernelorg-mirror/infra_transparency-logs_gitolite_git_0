@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Wed, 11 Mar 2015 14:32:55 -0000
-Message-Id: <160433089783.22617.5860827317962515935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 11 Mar 2015 14:34:22 -0000
+Message-Id: <160433089790.22617.844929385903683475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/at91-fixes3
-    old: 0000000000000000000000000000000000000000
-    new: 131eee1ca9e614f937f60711712ca94e8c1530f5
+  - ref: refs/heads/pci
+    old: ccfb90c947a5124b5644747f0aaf47032eafadba
+    new: e88ecdc28ff47de22b6fab7f37c080c1956b2aaa
