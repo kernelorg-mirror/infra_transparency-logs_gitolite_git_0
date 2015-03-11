@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geoff/petitboot
-Date: Wed, 11 Mar 2015 19:31:00 -0000
-Message-Id: <160433090313.22617.5709196183607842367@gitolite.kernel.org>
+Date: Wed, 11 Mar 2015 19:31:46 -0000
+Message-Id: <160433090321.22617.8119960130725595976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: geoff
 repo: pub/scm/linux/kernel/git/geoff/petitboot
 changes:
-  - ref: refs/heads/clean-fixes
-    old: 0000000000000000000000000000000000000000
-    new: f5cc6a45aec68e583b171db2bcb2f2754182a887
+  - ref: refs/heads/master
+    old: 6fe301b9d7922cc0a3a6d1d2c93570b4d24f7e73
+    new: e330e3f5adf78d3ba77217995a4bc3cd1fd16f4c
