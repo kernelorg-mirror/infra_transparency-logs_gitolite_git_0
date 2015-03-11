@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 11 Mar 2015 19:32:40 -0000
-Message-Id: <160433090343.22617.12309120647310683638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 11 Mar 2015 19:39:44 -0000
+Message-Id: <160433090350.22617.3322992704766863486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 5f237425f352487a2e3fdef2f0557eedcd97d898
-    new: affb8172de395a6e1db52ed9790ca0456d8c29a9
+  - ref: refs/heads/for-linus
+    old: 59294a01d7037f63fb8bf994af10ce63c618770a
+    new: b71783a0857ee4450e056171076a4636b0cea96b
