@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Wed, 11 Mar 2015 11:51:59 -0000
-Message-Id: <160433089446.22617.17456092652782564292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 11 Mar 2015 11:57:28 -0000
+Message-Id: <160433089454.22617.2150687592762440364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 794345d409ad2ab082ebdff4c26b9487434f5a58
-    new: 7f2674cb733c76781ae0c7479bb36c32701883e4
-  - ref: refs/heads/for-4.1/soc
+  - ref: refs/heads/topic/intel
+    old: 1a5ab21c2e0f3d6b25ee9f7ca3429fac57027f76
+    new: 556f2c66ebdbd075220ad5f1156487ad22cbd5f4
+  - ref: refs/heads/topic/rcar
+    old: d3b1c0badbc86c034af55704ea88c1e656b402fe
+    new: 530b7b4a52365ce2a250669b87e964a843bdbedb
+  - ref: refs/heads/fix/control
     old: 0000000000000000000000000000000000000000
-    new: eb47d274d2852365ce8d16c3273b64245e1a9bcc
-  - ref: refs/heads/for-4.1/dt
-    old: 0000000000000000000000000000000000000000
-    new: aa9a1be08cb8445df7f6e9c971e0d67fd64a3739
+    new: 87a8b286e2f63c048a586dc677140d4a5b5808aa
