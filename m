@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/virtio-serial
-Date: Wed, 11 Mar 2015 11:15:10 -0000
-Message-Id: <160433089412.22617.6444607648858435386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 11 Mar 2015 11:15:34 -0000
+Message-Id: <160433089423.22617.15221630961847025864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/virtio-serial
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/tags/vser-for-2.3-1
-    old: 0000000000000000000000000000000000000000
-    new: aa2f73e0bd36386bc295525a698492ed22fb4d88
+  - ref: refs/heads/for-next
+    old: 67d7bc487075a0155a6d6d477f266b5bb370a238
+    new: 054d3e1f9a995e13b8be07482fe5c1c42655223d
