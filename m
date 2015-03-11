@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/mm-next
-Date: Wed, 11 Mar 2015 15:36:07 -0000
-Message-Id: <160433090056.22617.6791277445164780883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 11 Mar 2015 15:39:03 -0000
+Message-Id: <160433090065.22617.5775333526932957112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/mm-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/master
-    old: cca28a5fda5d8fa69982bdb54341eeeb3eab215a
-    new: d55ce21862ce1baaa25f543239bdf2026b858ec3
-  - ref: refs/tags/mm-next-031115
-    old: 0000000000000000000000000000000000000000
-    new: d55ce21862ce1baaa25f543239bdf2026b858ec3
+  - ref: refs/heads/tty-testing
+    old: 079119a2c7c83506ad753e7b95e9ed253e9963f9
+    new: 48d7ff0eaacbe5a51037bdb06a8a0a729b804b5f
