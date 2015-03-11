@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 11 Mar 2015 23:40:53 -0000
-Message-Id: <160433090660.22617.14521674729450310299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 11 Mar 2015 23:46:53 -0000
+Message-Id: <160433090669.22617.10918423086481397231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/renesas-soc-cleanup2-for-v4.1
-    old: f411dec64ae16f92bc420769468f335506bdfb41
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/wip
+    old: 0218d7c1a944ec63272f004c6f0997a51b55ddc7
+    new: d88fb65adb35aed6595baf1a457ba34e517d1018
