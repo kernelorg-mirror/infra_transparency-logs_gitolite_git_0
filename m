@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 11 Mar 2015 14:32:29 -0000
-Message-Id: <160433089775.22617.2300129966058194662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Wed, 11 Mar 2015 14:32:55 -0000
+Message-Id: <160433089783.22617.5860827317962515935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/stable/for-linus-4.0
-    old: 85e40b0539b24518c8bdf63e2605c8522377d00f
-    new: c072bbb46c0e8064ee4467176aef087a0e3dd41d
+  - ref: refs/tags/at91-fixes3
+    old: 0000000000000000000000000000000000000000
+    new: 131eee1ca9e614f937f60711712ca94e8c1530f5
