@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Wed, 11 Mar 2015 13:15:11 -0000
-Message-Id: <160433089618.22617.15062553597728133918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 11 Mar 2015 13:33:22 -0000
+Message-Id: <160433089628.22617.9595393529397180823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/website
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/v2015-03-11-01
-    old: 0000000000000000000000000000000000000000
-    new: 27af86738d021f6f51c5fd784a1e54f098a54e79
+  - ref: refs/heads/char-misc-linus
+    old: 9eccca0843205f87c00404b663188b88eb248051
+    new: 3d7a8278fdfdea5be4c647853171a0df5d13c1d3
