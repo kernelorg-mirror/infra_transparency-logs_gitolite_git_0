@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Thu, 12 Mar 2015 12:22:08 -0000
-Message-Id: <160433091409.22617.8427570737855689906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 12 Mar 2015 12:25:55 -0000
+Message-Id: <160433091416.22617.17111622740598197057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/superblock-scaling
-    old: f69934199b2864efb762d094a03d22c2ab9b7166
-    new: 0144c55f91ca5d7c1625cc23e31d6a2a2a184814
+  - ref: refs/heads/next
+    old: 26713ee3023bd0480aa9e9212421d44367e19bb0
+    new: b4dbcf6c088078648e6d4308d3547a0caa581ded
