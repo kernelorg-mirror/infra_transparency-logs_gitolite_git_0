@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Thu, 12 Mar 2015 01:27:13 -0000
-Message-Id: <160433090758.22617.7687890546693376443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Thu, 12 Mar 2015 01:39:49 -0000
+Message-Id: <160433090768.22617.17644914393056911058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/for-rafael
-    old: 90325533c492f99e77dabdc2adba833e4e525b61
-    new: 3694aac5f3cc34f1ba8e550140fd5f2698b3814e
+  - ref: refs/heads/master
+    old: 6587457b4b3d663b237a0f95ddf6e67d1828c8ea
+    new: 9eccca0843205f87c00404b663188b88eb248051
+  - ref: refs/heads/pending-rebases
+    old: cf9d3993020c88e05226f6cfca340f308cc66222
+    new: 6eee971ed9590c5a033e402e431746a4e6536f07
