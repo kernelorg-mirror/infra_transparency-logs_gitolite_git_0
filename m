@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 13 Mar 2015 16:36:45 -0000
-Message-Id: <160433093149.22617.1314059837053811428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 13 Mar 2015 16:40:30 -0000
+Message-Id: <160433093156.22617.3063087286429311388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 6576fe4afc1203d27a5f4c8f5511f44203f4e333
-    new: eacb44dff98559d4682072c0061e1ecb63687e9c
+  - ref: refs/tags/linux-kselftest-4.0-rc4
+    old: 492300be09e1b70424b559687c8007b7bb92a7bc
+    new: 0000000000000000000000000000000000000000
