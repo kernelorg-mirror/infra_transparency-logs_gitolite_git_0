@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Fri, 13 Mar 2015 16:51:16 -0000
-Message-Id: <160433093178.22617.9325888781066751157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Fri, 13 Mar 2015 16:54:19 -0000
+Message-Id: <160433093185.22617.15087636553623860835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/tags/linux-kselftest-4.0-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 81563c8661ce3977849355b4b1ac9c0fd917b400
+  - ref: refs/heads/at91-4.1-cleanup
+    old: e80b5fde7d615ab5d6ecbcbd0c42c4d0e2be44de
+    new: c36855f912bf6c0e0d7d692966fb76fc5d939695
