@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 13 Mar 2015 10:51:35 -0000
-Message-Id: <160433092577.22617.3442833341353201058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Fri, 13 Mar 2015 11:06:27 -0000
+Message-Id: <160433092586.22617.5229261478775022679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: c07921dfc80ca83e5e6f9907167c13b97826f930
-    new: a440dbac8d318882326655c9874c3b2654aa8104
+  - ref: refs/heads/at91-4.1-cleanup
+    old: 0c42ab1a7c54a8d4129609f15cf6f8cac182d5e3
+    new: 063a95b38848bffc550a4aa4fa1df95fe5c8c31d
