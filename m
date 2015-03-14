@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sat, 14 Mar 2015 12:49:35 -0000
-Message-Id: <160433093577.22617.6590271837222297322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Sat, 14 Mar 2015 13:50:05 -0000
+Message-Id: <160433093587.22617.3281248362938190724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/queue
-    old: aeda9130c38e2e0e77c1aaa65292c2f5a81107a8
-    new: 1a74847885cc87857d631f91cca4d83924f75674
+  - ref: refs/tags/linux-can-fixes-for-4.0-20150314
+    old: 0000000000000000000000000000000000000000
+    new: 4e37558f9a03aedc59ea1a83ae1ba98c4180b94f
