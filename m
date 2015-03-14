@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 14 Mar 2015 16:40:18 -0000
-Message-Id: <160433093669.22617.17842672133149404081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Sat, 14 Mar 2015 16:48:25 -0000
+Message-Id: <160433093681.22617.17793159589391106862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/master
-    old: 5fb0f7fa7f6e70ac6d8fca07733e55f6dae2969d
-    new: 0be952c13be80ccdd3cb0d1ba25099de9468ac1b
+  - ref: refs/heads/at91-next
+    old: 644f457e8d2092fd797c3e28c26fd93a2be674c8
+    new: 89b0a99047bb67487cedc3dae1dd2891702a5870
