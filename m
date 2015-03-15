@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 15 Mar 2015 09:28:45 -0000
-Message-Id: <160433094091.22617.2900193658051097200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sun, 15 Mar 2015 09:29:01 -0000
+Message-Id: <160433094100.22617.9102168499053949296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/m68k-queue
-    old: fa04d038372850541bf2b1184656ea549c06e2df
-    new: 41a45d938a55235152a693a8b44781b026d83088
+  - ref: refs/heads/usb-linus
+    old: 313e1a0a5f86cb129aa4542f61702a4bbb2079b9
+    new: 963ffa3e97d4011cbc545d4236179f227e199f3f
