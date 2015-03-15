@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 15 Mar 2015 20:14:39 -0000
-Message-Id: <160433094450.22617.16878827363837395257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Sun, 15 Mar 2015 20:24:29 -0000
+Message-Id: <160433094460.22617.6176332735065286827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mturquette
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/fixes-post-3.20-rc1
-    old: 3608688973e8c85fbcd9b7e72b90e224b8d01526
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/clk-fixes-for-linus
+    old: ad2b330984b8c14fd694a06bf551bb98ff24926e
+    new: 1df39138692307a0e52630bb9db767a207770d08
