@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Sun, 15 Mar 2015 21:50:57 -0000
-Message-Id: <160433094529.22617.6238861907689388957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Sun, 15 Mar 2015 21:51:19 -0000
+Message-Id: <160433094536.22617.16055485396398264597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/da9063-da9210-rquirk-for-v4.1
-    old: 46dd8a809effdc7ebe6ec760e3e421d5ac2a40f1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/da9063-da9210-quirk-for-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 46dd8a809effdc7ebe6ec760e3e421d5ac2a40f1
+  - ref: refs/heads/for-x86-4.0-rc2-aslr
+    old: d596257330c28bb80a3e0909e7f002da90e69096
+    new: aa76581ec7bc0209a12d528e07f38b6f4ca4e192
