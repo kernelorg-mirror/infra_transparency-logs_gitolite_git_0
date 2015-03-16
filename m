@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 16 Mar 2015 18:10:43 -0000
-Message-Id: <160433096090.22617.13087859603741842946@gitolite.kernel.org>
+Date: Mon, 16 Mar 2015 18:11:01 -0000
+Message-Id: <160433096100.22617.8049953211810561238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: aegl
 repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/pstore
-    old: a6b8978c54b771308f6f1692b9735ac0bb087cc2
+  - ref: refs/tags/please-pull-pstore
+    old: 4734fabda53c98cc8fc384c31907a4be76e98e24
     new: 0000000000000000000000000000000000000000
