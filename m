@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Mon, 16 Mar 2015 18:13:29 -0000
-Message-Id: <160433096107.22617.17497008506963505320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
+Date: Mon, 16 Mar 2015 18:15:47 -0000
+Message-Id: <160433096115.22617.15376501164797632065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 811bf9624b53f3cb8e78120c5bbbcde880416645
-    new: 278edfc07875779a69277f6c5773ec9318a994ee
+  - ref: refs/heads/next
+    old: a6b8978c54b771308f6f1692b9735ac0bb087cc2
+    new: 62f269ef819156889b121ae27998e928b784c219
