@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 16 Mar 2015 14:08:53 -0000
-Message-Id: <160433095499.22617.7267073503483015955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+Date: Mon, 16 Mar 2015 14:12:36 -0000
+Message-Id: <160433095506.22617.9229848050143247368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
 changes:
-  - ref: refs/heads/master
-    old: d527effae177ff41e5d7a91ff3b2b4701b13d0bd
-    new: 9569bbb2a4302dab8e689fd16569c3ddba68066e
+  - ref: refs/heads/build
+    old: 7ce89b6ecea339b751873aecd2a8e0718349da1d
+    new: 0d8d4e8a71596a7f4cc7ef63592e68ec36d52663
