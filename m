@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 16 Mar 2015 08:38:25 -0000
-Message-Id: <160433094811.22617.3918841419057048527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 16 Mar 2015 08:49:06 -0000
+Message-Id: <160433094818.22617.5645537300159030365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: aefedc1a4cfe4c874b8a7ac743f9deedc289d9e6
-    new: 8e4e2ee5d80875177e03d57b807e0784f3d91e0e
+  - ref: refs/heads/testing
+    old: 07c2171570247639d24f2f5f1565cc358192d43e
+    new: 3d1eb29b1b7765585f3262c0d203e00b62e65ce2
