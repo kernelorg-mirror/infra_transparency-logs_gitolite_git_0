@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Tue, 17 Mar 2015 09:08:52 -0000
-Message-Id: <160433096889.22617.16936071394058534118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Tue, 17 Mar 2015 09:11:57 -0000
+Message-Id: <160433096896.22617.9783003096937872146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/test/hda-dev3
-    old: 34f3b8047594c8e0390b382f87b3173ad8a7faa4
-    new: ee763a059beafde0ebc2897bb07403bb33c2ad09
+  - ref: refs/heads/exynos-drm/for-next
+    old: 917d67900576c17cd6e191cd01832caeea1bea3f
+    new: 5c1bf0dc3e9320a271f1d55eb1a37564f7c7527a
