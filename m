@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Tue, 17 Mar 2015 04:12:02 -0000
-Message-Id: <160433096722.22617.8681737716956688883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 17 Mar 2015 04:33:06 -0000
+Message-Id: <160433096732.22617.7417321697468689107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: de3b5a5704e988148bc33ae1db20b717118e8e4b
-    new: 336aa005e7d2bc2a8b2fd2645a84c969485ce0a4
+    old: d5e8e85c1b3ed82223d5914b48f624e1834afbc2
+    new: 38c7cd663afc623a857579597753c7690e5f011c
