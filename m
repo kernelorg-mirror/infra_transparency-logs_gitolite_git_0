@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Tue, 17 Mar 2015 01:37:58 -0000
-Message-Id: <160433096645.22617.4110852631928122076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Tue, 17 Mar 2015 01:44:35 -0000
+Message-Id: <160433096652.22617.17652343327932605672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/master
-    old: 906cf3ae19f26d4c8f4018663453b0eaa3b711ed
-    new: 959340849420c05e535f0800db2e9f9ed2dd61d9
+  - ref: refs/tags/virtio-next-for-linus
+    old: e961fd1b682e2aa334a7d796bc220a8ece672d9e
+    new: 02892694132413596988acd99b730c202b181b07
