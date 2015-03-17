@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 17 Mar 2015 17:49:14 -0000
-Message-Id: <160433097773.22617.8203598056300895595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 17 Mar 2015 17:59:10 -0000
+Message-Id: <160433097784.22617.17973780483846971663@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/hikey-3.18
-    old: 0000000000000000000000000000000000000000
-    new: 0887ccc539813790817331813d36ec619ca3879f
+  - ref: refs/heads/master
+    old: fa4335d71a1408d0112c15874538f3f4e153ba01
+    new: 19c5ce9c5ff80a26cba3afb3684d56539444ee40
