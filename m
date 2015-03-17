@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Tue, 17 Mar 2015 07:33:53 -0000
-Message-Id: <160433096804.22617.13468894386202905654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Tue, 17 Mar 2015 07:44:26 -0000
+Message-Id: <160433096815.22617.6404323756916669212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
-  - ref: refs/heads/master
-    old: 72000df2c01d6927319ad7e3f43460f6d0227de5
-    new: c9e44474f27e251fcdc1b52d7bd0a7607af4473a
+  - ref: refs/heads/test/hda-dev3
+    old: 0000000000000000000000000000000000000000
+    new: 34f3b8047594c8e0390b382f87b3173ad8a7faa4
