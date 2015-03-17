@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 17 Mar 2015 19:59:48 -0000
-Message-Id: <160433098110.22617.13788995339530121542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 17 Mar 2015 20:02:25 -0000
+Message-Id: <160433098117.22617.9477071851313770111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/hikey
-    old: 0887ccc539813790817331813d36ec619ca3879f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/merge
+    old: 0000000000000000000000000000000000000000
+    new: 429ad0f0ac896f5e529b2f9e7babca1bfc3606b9
