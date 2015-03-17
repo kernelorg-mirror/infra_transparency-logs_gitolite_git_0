@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Tue, 17 Mar 2015 13:13:44 -0000
-Message-Id: <160433097270.22617.12050203835116303628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 17 Mar 2015 13:15:25 -0000
+Message-Id: <160433097276.22617.4109436506330534048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/dirty-bgs-fix
-    old: 0000000000000000000000000000000000000000
-    new: 464919a88ec615bf7f22085730ac72cfe735df0d
+  - ref: refs/heads/master
+    old: fbea15652ee7e8ad04a268ab2618bdabdb51433b
+    new: fc7dcd72064c979ab6625c034accc45b85783921
