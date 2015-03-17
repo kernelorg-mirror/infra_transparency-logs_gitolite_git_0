@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 17 Mar 2015 19:54:46 -0000
-Message-Id: <160433098103.22617.9607761416765237336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Tue, 17 Mar 2015 19:59:48 -0000
+Message-Id: <160433098110.22617.13788995339530121542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/arm64/dynamic-patching
-    old: 0000000000000000000000000000000000000000
-    new: 8601253c16828ccc5fa1d6970624db744a3e1ba4
+  - ref: refs/heads/hikey
+    old: 0887ccc539813790817331813d36ec619ca3879f
+    new: 0000000000000000000000000000000000000000
