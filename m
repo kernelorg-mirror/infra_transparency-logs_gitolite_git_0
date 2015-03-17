@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 17 Mar 2015 12:28:45 -0000
-Message-Id: <160433097207.22617.1607373001657476122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 17 Mar 2015 12:34:33 -0000
+Message-Id: <160433097215.22617.13118848277175640122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-linus
-    old: 91e63158cc24d6ee3a1551cc8277df0003e1a7a0
-    new: 85c00fe68d72cc52f78043f275559b6df613ff9e
-  - ref: refs/heads/for-next
-    old: ac5b718e03d46fd5bd89a9c4c34193880ba0a6a5
-    new: 96dd154ed1b0ad1b4331a34f6fd61cde0ca5c16c
+  - ref: refs/heads/devel
+    old: 878ce05894284d3eb683e7d249d09c796c02d73b
+    new: 570000bb562014b6ab09734ccfe5cf813d7b93c4
+  - ref: refs/heads/dwapb-hack
+    old: fb5adc4ecb3c2460896c5534f637f4fd227e3119
+    new: f7b3cbcbd25b533c854203f99a8b9ec30a121a81
