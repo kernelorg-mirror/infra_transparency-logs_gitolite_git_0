@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Tue, 17 Mar 2015 18:05:00 -0000
-Message-Id: <160433097792.22617.9896385644805250026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
+Date: Tue, 17 Mar 2015 18:07:40 -0000
+Message-Id: <160433097800.22617.4085266447865802819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: kgene
+repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/devel
-    old: 2631cc26bea2d89cee07dcea8592a5ee4bff7c78
-    new: 9b90a94f582f55b0402dac7e063bcca301f4a769
   - ref: refs/heads/for-next
-    old: 2631cc26bea2d89cee07dcea8592a5ee4bff7c78
-    new: 9b90a94f582f55b0402dac7e063bcca301f4a769
+    old: ad8389c293152f517e82e3f40ba2a212c20d85c6
+    new: d6e9fa7d2eb60cd2ae22bc4a970ce6fa951a08aa
+  - ref: refs/heads/v4.1-next/mach-samsung
+    old: 70e9d7b59f5d56cb83ace31380ac75531fbbb591
+    new: 1cd3de0a27687e07457fd561e61480d2d2278875
