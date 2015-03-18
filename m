@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
-Date: Wed, 18 Mar 2015 20:55:07 -0000
-Message-Id: <160433104803.22617.11005275814453952055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 18 Mar 2015 21:07:38 -0000
+Message-Id: <160433104810.22617.7594483075662482386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/drm-exynos
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/-next
-    old: 0000000000000000000000000000000000000000
-    new: 038108a9fa60486086ec84e99d39300efa9aa268
+  - ref: refs/heads/staging-testing
+    old: 267d9c8a6557d30c5ff01da8b8b0c3d07d82d14c
+    new: 0b5cf51500a62b5abcaaa9f63600e10fa95cddd8
