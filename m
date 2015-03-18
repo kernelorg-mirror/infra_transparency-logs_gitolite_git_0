@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
-Date: Tue, 17 Mar 2015 23:50:25 -0000
-Message-Id: <160433098257.22617.14733537631220149812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Wed, 18 Mar 2015 00:05:16 -0000
+Message-Id: <160433098264.22617.9935271075634251407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/efitools
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/tags/v1.5.3
-    old: 0000000000000000000000000000000000000000
-    new: 3fca29e7e282919db84cb8b26a2adf4b74ecb60c
+  - ref: refs/heads/hikey-3.18
+    old: 0887ccc539813790817331813d36ec619ca3879f
+    new: 12036797941cd30c77c7376e06e91170678d9f13
