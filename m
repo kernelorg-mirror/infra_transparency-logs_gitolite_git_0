@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 18 Mar 2015 18:50:02 -0000
-Message-Id: <160433104593.22617.14517125581391439669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 18 Mar 2015 18:56:49 -0000
+Message-Id: <160433104603.22617.12370820661367580730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/io-threads
-    old: 42a8f0b05d44f7703689794e89396d619d80e0f7
-    new: 261e3513058c9dd2fe3e65aecb2a29262cd05022
+  - ref: refs/heads/x86/entry
+    old: 200312642a1e1ef770dab1dd6bb926a102dc2e35
+    new: 5ad9db538a1f0c27454ce8bc1972933b7f2f7a68
