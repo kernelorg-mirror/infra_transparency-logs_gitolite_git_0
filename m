@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Wed, 18 Mar 2015 09:44:22 -0000
-Message-Id: <160433098796.22617.15764953526865695778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Wed, 18 Mar 2015 09:53:24 -0000
+Message-Id: <160433098807.22617.5943987930699806852@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/master
-    old: d8bdff59cea141d2e5f7e98c1b11d3e0271640bd
-    new: d6b6cb1d3e6f78d55c2d4043d77d0d8def3f3b99
+  - ref: refs/heads/for-next
+    old: 6a57f2a7bb7deb65e74c477a39f9216b07887d9d
+    new: c8113f1bf4fe69b33154836d2dcf5d4e6e287c6c
