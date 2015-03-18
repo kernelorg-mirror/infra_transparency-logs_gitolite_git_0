@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 18 Mar 2015 17:06:47 -0000
-Message-Id: <160433104520.22617.8972238763777814416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 18 Mar 2015 17:08:51 -0000
+Message-Id: <160433104530.22617.8757777597992046738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: 61ad5e49f9e438dedb0533da75fc82856c7a00a3
-    new: 4897ebed5c18ce2eaab9ddf002d7b4d237a0b2d1
+  - ref: refs/heads/master
+    old: a61bfa65facebd64403c94ebdab50323ce8942b2
+    new: b65885d29d41c7245bbd98769e781f77e8d9ed5b
