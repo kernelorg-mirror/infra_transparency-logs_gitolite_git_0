@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Thu, 19 Mar 2015 16:00:58 -0000
-Message-Id: <160433105860.22617.10263213809127412270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Thu, 19 Mar 2015 16:14:48 -0000
+Message-Id: <160433105870.22617.991329283028452022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/fixes
-    old: 9a0b57451ae8142c74d65bddb6d7765818babbed
-    new: 67d8712dcc70aa16d8e14a52eb73870e3cbddfc2
+  - ref: refs/heads/userfault
+    old: dc7af9f778487e0e1cf9679d3f13f297ddbc904d
+    new: b40df138a8237cc60d9df968a95ae87f50749601
