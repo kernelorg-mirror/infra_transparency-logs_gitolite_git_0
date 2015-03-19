@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Thu, 19 Mar 2015 17:39:13 -0000
-Message-Id: <160433106097.22617.2623324647209538480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Thu, 19 Mar 2015 17:45:35 -0000
+Message-Id: <160433106106.22617.10327414837880901994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/heads/userfault
-    old: b9a8851ae7f028a85d2f7f3038a4967df639855e
-    new: e020e641ce5ee0c304d6d9549d11150d72eab743
+  - ref: refs/heads/base
+    old: 236e30b2b4dcb3e78c5f5219b66d90c7e9c464fd
+    new: 23a806695fa7f596397c5653ac832a2539211e67
