@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Thu, 19 Mar 2015 18:16:33 -0000
-Message-Id: <160433106140.22617.12446028094552705755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 19 Mar 2015 18:17:14 -0000
+Message-Id: <160433106152.22617.12750223526787654316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-4.0-fixes
-    old: 6fa03e4ebd680ba74b14fb6a726afff90c26aaa5
-    new: 5067c0469c643512f24786990e315f9c15cc7d24
-  - ref: refs/heads/for-next
-    old: 6fa03e4ebd680ba74b14fb6a726afff90c26aaa5
-    new: 5067c0469c643512f24786990e315f9c15cc7d24
-  - ref: refs/heads/master
-    old: 9eccca0843205f87c00404b663188b88eb248051
-    new: 7b09ac704bac2de5bf0362793edc22a0094e381c
+  - ref: refs/heads/f21
+    old: 7d1de6eebb12ef9549b96b84ad45357fc44b1b31
+    new: d35719c109566403ad5822bed3fbc486e259ce90
+  - ref: refs/tags/kernel-3.19.2-200.fc21
+    old: 0000000000000000000000000000000000000000
+    new: 81b964856c7ab970541977ae15c3e7e788ee62de
