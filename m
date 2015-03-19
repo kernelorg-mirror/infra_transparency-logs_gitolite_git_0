@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Thu, 19 Mar 2015 00:00:33 -0000
-Message-Id: <160433105081.22617.16115863016384148789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Thu, 19 Mar 2015 00:12:39 -0000
+Message-Id: <160433105093.22617.12751255150768697993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/next
-    old: 74f0414b2f9a6b12df208a69baa21e22178a2463
-    new: 6b37729bd184fdd44f144c6cc4951b06b55bcf4b
+  - ref: refs/heads/master
+    old: cd7adf3bc55e3e09226334a1b76e90a2d349508e
+    new: 6e6384f8e2c748010cf7b43fe9e646c245f75b12
