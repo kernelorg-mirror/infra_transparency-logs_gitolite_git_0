@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 19 Mar 2015 11:36:25 -0000
-Message-Id: <160433105602.22617.10748934826401869576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/virtio-serial
+Date: Thu, 19 Mar 2015 12:07:45 -0000
+Message-Id: <160433105611.22617.7445122552464241930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: amit
+repo: pub/scm/virt/qemu/amit/virtio-serial
 changes:
-  - ref: refs/heads/master
-    old: d7d76e72f7057e776ea1cb8679a8c682cbdf0113
-    new: 78a43c053ad5105e8433ddf0f2567e61abb1e8a3
+  - ref: refs/tags/vser-for-2.3-3
+    old: 0000000000000000000000000000000000000000
+    new: e498f6afdd5c915b6358d72e6052fa760520cbe4
