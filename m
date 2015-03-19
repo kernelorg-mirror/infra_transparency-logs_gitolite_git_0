@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 19 Mar 2015 16:17:46 -0000
-Message-Id: <160433105880.22617.9698950959012152443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Thu, 19 Mar 2015 16:26:19 -0000
+Message-Id: <160433105892.22617.951666647568100853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: 524a38682573b2e15ab6317ccfe50280441514be
-    new: e9436fd971139ca1b78fca4ab2ed86365d276127
+  - ref: refs/heads/page-flags/v1
+    old: da79145b0a046465dc4bb00d6ba0cc08189c0a37
+    new: eded5ff79b6c622670c21a7b7ec94062f33b6eff
