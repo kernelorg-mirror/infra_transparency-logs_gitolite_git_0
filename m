@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 20 Mar 2015 14:48:45 -0000
-Message-Id: <160433107436.22617.6616122909107159348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Fri, 20 Mar 2015 14:56:49 -0000
+Message-Id: <160433107444.22617.18288113796017887494@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/master
-    old: 636d2d46a537a5235a18dc2cf2429d729c343bf8
-    new: afcc697cb8c588eef68bb635f790991411209089
+  - ref: refs/heads/superblock-scaling
+    old: 0144c55f91ca5d7c1625cc23e31d6a2a2a184814
+    new: f9bee3aade27434810b896c7843d187c24a3dc10
