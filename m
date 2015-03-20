@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 20 Mar 2015 05:50:02 -0000
-Message-Id: <160433106960.22617.9460879865144505966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
+Date: Fri, 20 Mar 2015 05:49:59 -0000
+Message-Id: <160433106969.22617.11452841004416844078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/tegra-pending
 changes:
-  - ref: refs/heads/io-threads
-    old: 70a9157bfc816fd2487f4f5162a9d38fb37c0341
-    new: 9f3d5874fb352b1cd16e53973228e70c35ed2b36
+  - ref: refs/heads/for-epmt
+    old: d6e6b58d45f479fe4e814757be732008341463bd
+    new: e8444885428c4257999e632eff35e8e8c8a8b504
