@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
-Date: Fri, 20 Mar 2015 14:40:04 -0000
-Message-Id: <160433107395.22617.17541583650430041894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 20 Mar 2015 14:40:41 -0000
+Message-Id: <160433107402.22617.8581079460207230774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ericvh
-repo: pub/scm/linux/kernel/git/ericvh/v9fs
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-next
-    old: f15844e0777fec936f87a87f97394f83911dacd3
-    new: 179a5bc4b8cbe68ca675057b960dd805867e41c4
+  - ref: refs/heads/master
+    old: 172d6eed1b0c6c278f9d60bd5d3076fcaf6c1376
+    new: 355ee3b8981ed4990fd069b097dd8ae0f7373920
