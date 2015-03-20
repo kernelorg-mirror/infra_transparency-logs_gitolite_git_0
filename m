@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Fri, 20 Mar 2015 00:44:59 -0000
-Message-Id: <160433106719.22617.14564291458636971432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Fri, 20 Mar 2015 00:47:26 -0000
+Message-Id: <160433106726.22617.9173724093615394180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/master
-    old: 23a806695fa7f596397c5653ac832a2539211e67
-    new: 720d110389f20012b478d376abcb3121c2fcb075
+  - ref: refs/heads/userfault
+    old: 6b3677d87c53b7d31326f14504dd354326780c56
+    new: 8d209c493a60c189c4f96c62061c262cab154f09
