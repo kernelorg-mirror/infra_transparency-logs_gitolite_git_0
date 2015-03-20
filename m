@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 20 Mar 2015 15:03:37 -0000
-Message-Id: <160433107451.22617.18427749362662986964@gitolite.kernel.org>
+Date: Fri, 20 Mar 2015 15:06:57 -0000
+Message-Id: <160433107459.22617.15653091879356228479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,39 +11,9 @@ service: git-receive-pack
 user: rostedt
 repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/v3.14-rt
-    old: 287fe3d1679207114e42153d3259e3565f3c9b1d
-    new: 9001336e1e5062158c9feaf69d8429f9de954af6
-  - ref: refs/tags/v3.10.70-rt75-rc2
+  - ref: refs/heads/v3.14-rt-rebase
+    old: 499aac21df8037217e1cfa94a2d7fa5f2ba3b3ea
+    new: e9b811fb7dcedf482ca5a0f49ad6e7e0fd728f7d
+  - ref: refs/tags/v3.14.34-rt32-rebase
     old: 0000000000000000000000000000000000000000
-    new: b2bb192969f9054198c08ab6ee8af9e2d08a94cc
-  - ref: refs/tags/v3.10.70-rt75-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ae73e3585e2e60588e6d9de6b13432cd24596ea0
-  - ref: refs/tags/v3.12.38-rt53-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 69a4960dd74d143cae6fdbb4b01eb267fa0c87c7
-  - ref: refs/tags/v3.12.38-rt53-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 699f84768a995d880a2cd755f88fc74054f0851b
-  - ref: refs/tags/v3.14.34-rt32
-    old: 0000000000000000000000000000000000000000
-    new: 64826b9ae9bcaf01d3781a7a0b0e3e53741953f3
-  - ref: refs/tags/v3.14.34-rt32-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 78275e097f436d7f6fe8c937cb468aff4b87e218
-  - ref: refs/tags/v3.14.34-rt32-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 61e12a14d8185f7b7fada082a089d29396da386a
-  - ref: refs/tags/v3.2.68-rt99-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eb0cbe173906fc55390b9a6f6d59e2a5ec258e74
-  - ref: refs/tags/v3.2.68-rt99-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 320e5a007fc436fdee872c4f387c759d03b15714
-  - ref: refs/tags/v3.4.106-rt132-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 3eb94c4344b86d0be980f4a02b279ecfcc0ce171
-  - ref: refs/tags/v3.4.106-rt132-rc3
-    old: 0000000000000000000000000000000000000000
-    new: c361ca4ee4cbf07984966385346e00efc4c5476b
+    new: 6252af5e1fdc94c5f07efb6933f04327b287896e
