@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 20 Mar 2015 01:47:52 -0000
-Message-Id: <160433106808.22617.15175064766446870648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
+Date: Fri, 20 Mar 2015 02:12:52 -0000
+Message-Id: <160433106816.22617.13224112639789443691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/tegra-pending
 changes:
-  - ref: refs/heads/wip
-    old: afb0601cefe474f8eeb9c66a2ecbabbc7a21e348
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-epmt
+    old: 173bfba8016d45725e996c8f7239817b779afa0a
+    new: c769fccb00d4c204b08a3a2a4f11be1f28c7f590
