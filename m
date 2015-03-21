@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 21 Mar 2015 18:52:03 -0000
-Message-Id: <160433108181.22617.15644568854906237023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Sat, 21 Mar 2015 18:52:53 -0000
+Message-Id: <160433108188.22617.14633352720043818364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: b314acaccd7e0d55314d96be4a33b5f50d0b3344
-    new: e477f3e01304f011f2fbc416241439019bf890ea
+  - ref: refs/tags/perf-core-for-mingo-2
+    old: 2f7c427075345d834d68fdde5ce9e5906958d6a7
+    new: a8db3e720204dcdd5e2da140f30be50b102e67c5
