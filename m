@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Sat, 21 Mar 2015 19:03:16 -0000
-Message-Id: <160433108195.22617.10451820837405436112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sat, 21 Mar 2015 19:24:47 -0000
+Message-Id: <160433108203.22617.7578184157259059547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/cmt-speech-3
+  - ref: refs/heads/fix/pcm512x
     old: 0000000000000000000000000000000000000000
-    new: 110e115a9845f1c95a26bd2245818e5db6e63339
+    new: 4d9b13c7cc803fbde59d7e998f7de2b9a2101c7e
