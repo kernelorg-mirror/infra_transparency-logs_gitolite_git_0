@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Sun, 22 Mar 2015 17:18:45 -0000
-Message-Id: <160433108431.22617.14084649015928818902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Sun, 22 Mar 2015 17:26:45 -0000
+Message-Id: <160433108439.22617.9684413532042107292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/tags/iwlwifi-for-kalle-2015-03-22
-    old: 1f16ea294d2ef63013740f4c8539e430b6c12dff
-    new: 4e7ed07808247a88fe3e883581e3292f6014bd39
+  - ref: refs/tags/linux-can-fixes-for-4.0-20150322
+    old: 0000000000000000000000000000000000000000
+    new: 631c6a6cd0480d08aa885f75aa46a67a19660bfb
