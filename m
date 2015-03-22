@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 22 Mar 2015 17:03:30 -0000
-Message-Id: <160433108408.22617.13744444996552231221@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Sun, 22 Mar 2015 17:13:25 -0000
+Message-Id: <160433108419.22617.9010503621465066876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/watchdog-next
-    old: e98f3f4aff1d5f576566abb99f5e0965ccc68d32
-    new: f4c5bd9c14de7f2118add705fe4e911611a90062
+  - ref: refs/tags/iwlwifi-for-kalle-2015-03-22
+    old: 0000000000000000000000000000000000000000
+    new: 1f16ea294d2ef63013740f4c8539e430b6c12dff
