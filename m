@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
-Date: Sun, 22 Mar 2015 02:55:39 -0000
-Message-Id: <160433108282.22617.6088938663483860488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Sun, 22 Mar 2015 05:54:16 -0000
+Message-Id: <160433108290.22617.15811052721459029752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ericvh
-repo: pub/scm/linux/kernel/git/ericvh/v9fs
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/for-next
-    old: 179a5bc4b8cbe68ca675057b960dd805867e41c4
-    new: f569d3ef8254d4b3b8daa4f131f9397d48bf296c
+  - ref: refs/heads/master
+    old: f93a25b38cbd840f26c9fd2dd8a6611a57b259b7
+    new: be0b5e635883678bfbc695889772fed545f3427d
