@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Mon, 23 Mar 2015 23:33:17 -0000
-Message-Id: <160433109927.22617.2603916442710728191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Mon, 23 Mar 2015 23:42:14 -0000
+Message-Id: <160433109934.22617.8356209675143504435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/sunxi/clocks-for-4.1
-    old: 71f32f56cb54303a1b6ce6811373f57d87de40d3
-    new: b712a623bd5c3b04b005e757945d43441e0aa4a8
-  - ref: refs/heads/sunxi/dt-for-4.1
-    old: 16119541c02056517aaf29336a5cf197cd212329
-    new: ca74f553482e57922c7b6a63ad7187c81b0a5421
-  - ref: refs/heads/sunxi/for-next
-    old: 0d63d060aa18523daa28dbbfc24b136a83f84687
-    new: 8f1cec41090552efe3b4b8ee48befd0d27d16933
+  - ref: refs/heads/iommu/fixes
+    old: d05321ecfd77b6204b28e5d98fb75befabf62b53
+    new: ac04f85a733b6af1faa10f7603e98bf07d2c4203
+  - ref: refs/heads/next
+    old: eccd732182ce85e16a6a1c1e04f5bdf3844e73f5
+    new: 6177dfb1170cdf7e36a789cc3dc663794f47e135
+  - ref: refs/heads/ppc/pamu
+    old: cd70d4659ff3ab7e25b29a6f70be5bcfd078db1f
+    new: f2fafdd954d743a0e68e5cd76dbef2f2454deefa
