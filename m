@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Mon, 23 Mar 2015 10:35:00 -0000
-Message-Id: <160433108934.22617.8996256844311799693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 23 Mar 2015 10:41:40 -0000
+Message-Id: <160433108945.22617.16588119570637504720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/tags/at91-cleanup4
-    old: 0000000000000000000000000000000000000000
-    new: 01b8afe471f2f61835bf39ea263ad2746f5a6be4
+  - ref: refs/heads/master
+    old: f40bff4239d45ac061044a8a79cf6868c62df345
+    new: c0e41fa76c5f3775c9479f6babcb94d54da08a51
