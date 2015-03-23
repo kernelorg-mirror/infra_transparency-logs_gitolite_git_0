@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 23 Mar 2015 16:22:57 -0000
-Message-Id: <160433109361.22617.1069418091288120336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Mon, 23 Mar 2015 16:23:53 -0000
+Message-Id: <160433109371.22617.9351571836443184369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/tags/mfd-fixes-4.0
-    old: 0000000000000000000000000000000000000000
-    new: d01fc482e8ed86faf0dfff521f589dc2f2e10931
+  - ref: refs/heads/master
+    old: b314acaccd7e0d55314d96be4a33b5f50d0b3344
+    new: 2077cef4d5c29cf886192ec32066f783d6a80db8
