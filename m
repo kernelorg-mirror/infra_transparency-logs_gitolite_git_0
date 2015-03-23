@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 23 Mar 2015 14:39:16 -0000
-Message-Id: <160433109266.22617.1010712134469705567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Mon, 23 Mar 2015 14:46:55 -0000
+Message-Id: <160433109274.22617.1272596234289530778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/v3.12-rt-rebase
-    old: f12d54c9a8d435fa4db1b30c83bce3473947b5d7
-    new: ddf41a98d894d5dffe81d373af3b2274d81ee0ed
-  - ref: refs/tags/v3.12.39-rt54-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 2f3086592093eb2cfa44242676d641dac62975da
+  - ref: refs/heads/at91-4.1-dt
+    old: 35762a624f82dbea7c62177bf3ef0cde0d0f84bc
+    new: ab7e0088bc5cf2dd5a4081bb2a6d2b9cd52e0f38
