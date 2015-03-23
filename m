@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 23 Mar 2015 22:25:45 -0000
-Message-Id: <160433109855.22617.17360819003383337046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 23 Mar 2015 22:42:58 -0000
+Message-Id: <160433109864.22617.2357689615767085511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: cf987c1bc5d4c7c6aeed3648118eaa008c1abf8d
-    new: fc102391aa7d596e036a45b6964516948626a4cd
+  - ref: refs/heads/bleeding-edge
+    old: a8e2ffb985dd1cd7da199403f5e5daca5e985084
+    new: 03c7ae737d27a510552e34a7358ada1392336037
+  - ref: refs/heads/linux-next
+    old: d98436a09dc1bd57a389d409367331714619410f
+    new: 03c7ae737d27a510552e34a7358ada1392336037
+  - ref: refs/heads/master
+    old: 4541c226057ab55f2ad6a330a0bb519a0000f9ba
+    new: bc465aa9d045feb0e13b4a8f32cc33c1943f62d6
