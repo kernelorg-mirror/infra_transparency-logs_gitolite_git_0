@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 24 Mar 2015 15:20:13 -0000
-Message-Id: <160433110700.22617.3272260343765625219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 24 Mar 2015 15:25:09 -0000
+Message-Id: <160433110710.22617.14976747518160161968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: edc02deab0225b3410179c8937e7cfb4058ced7c
-    new: 0999b431204df43dce8367377c13226bb0c4a9f8
+  - ref: refs/heads/for-next
+    old: fc102391aa7d596e036a45b6964516948626a4cd
+    new: 3bd8c5cc8867ab4503c08896cd4fd6d854ed5e1e
