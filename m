@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 24 Mar 2015 17:06:51 -0000
-Message-Id: <160433110929.22617.11261362246998592793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Tue, 24 Mar 2015 17:21:31 -0000
+Message-Id: <160433110938.22617.2660247478962612160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/tags/usb-for-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: ec1998af8a812132628b96ec4ae7c567cb553dfc
+  - ref: refs/heads/master
+    old: 12e4825aa905faebf8701644d3e80394fdb912e7
+    new: 1b71e2b02808094b16ba87a128ae1dbb5012718c
