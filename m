@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 24 Mar 2015 16:41:17 -0000
-Message-Id: <160433110857.22617.17677420145987439099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 24 Mar 2015 16:45:39 -0000
+Message-Id: <160433110867.22617.4382189573975610110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/testing/fixes
-    old: bc465aa9d045feb0e13b4a8f32cc33c1943f62d6
-    new: 65582a7f4ce5bd7a1fb61516d9c2476f4f166f4e
-  - ref: refs/heads/testing/next
-    old: a3dd3befd7cb7d445fcb7c51cd922bf89afe0762
-    new: 3e457371f436e89ce9239674828f9729a36b2595
+  - ref: refs/heads/for-linus
+    old: a736775db683174269c65c7c5cc8e5ee534e7681
+    new: 98dc0703735d9cfc483522d5ffbce0c0b07c1f86
+  - ref: refs/heads/master
+    old: 68c581d5e7d834d8e97534cafd60bd6716ee6fbc
+    new: dbea4032f8024e5ea886341f7c39cf023e30e828
+  - ref: refs/heads/next
+    old: 68c581d5e7d834d8e97534cafd60bd6716ee6fbc
+    new: dbea4032f8024e5ea886341f7c39cf023e30e828
