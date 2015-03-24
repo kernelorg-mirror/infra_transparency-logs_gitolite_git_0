@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Tue, 24 Mar 2015 06:27:20 -0000
-Message-Id: <160433110196.22617.16012328060652317488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 24 Mar 2015 07:09:00 -0000
+Message-Id: <160433110203.22617.18300202914576294513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/tags/wireless-drivers-for-davem-2015-03-24
-    old: 0000000000000000000000000000000000000000
-    new: 1ab0b21a397dcd6865c0af5c4c8a44ee96b53492
+  - ref: refs/heads/master
+    old: 8f2ddaac302a8ca364cb04efb19cd3b5cd058910
+    new: d5c1d8c567781932e3ab2c62e8fcfee0283d9580
