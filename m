@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Tue, 24 Mar 2015 16:39:25 -0000
-Message-Id: <160433110851.22617.4612828233845309919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 24 Mar 2015 16:41:17 -0000
+Message-Id: <160433110857.22617.17677420145987439099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 94100b52d1c03cded6564f0939780ae39805e07e
-    new: 4ee14ab5a132d856bcd5d0f6ee1c8236d74eee81
-  - ref: refs/heads/kbuild
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 4218affdf57f938c04e3a916a9685ee27079f377
-  - ref: refs/heads/kconfig
-    old: ad8d40cda3ad22ad9e8863d55a5c88f85c0173f0
-    new: 63a91033d52e64a22e571fe84924c0b7f21c280d
+  - ref: refs/heads/testing/fixes
+    old: bc465aa9d045feb0e13b4a8f32cc33c1943f62d6
+    new: 65582a7f4ce5bd7a1fb61516d9c2476f4f166f4e
+  - ref: refs/heads/testing/next
+    old: a3dd3befd7cb7d445fcb7c51cd922bf89afe0762
+    new: 3e457371f436e89ce9239674828f9729a36b2595
