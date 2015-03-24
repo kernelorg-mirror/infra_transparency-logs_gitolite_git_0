@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 24 Mar 2015 07:54:11 -0000
-Message-Id: <160433110286.22617.6008921366129952400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Tue, 24 Mar 2015 09:32:19 -0000
+Message-Id: <160433110296.22617.5094041202337587228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/perf/ctf
+  - ref: refs/heads/ci-for-usb-stable
     old: 0000000000000000000000000000000000000000
-    new: 6615db1f80073aa8c0517ae54dc95addfe0fd051
+    new: 3fd1dcca705178d4778386ecfb666ed68e91941d
