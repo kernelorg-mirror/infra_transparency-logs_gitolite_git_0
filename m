@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 24 Mar 2015 18:35:41 -0000
-Message-Id: <160433111091.22617.12799098168979392987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Tue, 24 Mar 2015 18:40:02 -0000
+Message-Id: <160433111102.22617.3779411958093912619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/master
-    old: a93ad65d375f216025902a73ff25900d82a9de25
-    new: 5037a17966967bde3f561cc543c9b3596afabf70
-  - ref: refs/heads/next
-    old: a93ad65d375f216025902a73ff25900d82a9de25
-    new: 5037a17966967bde3f561cc543c9b3596afabf70
+  - ref: refs/tags/v3.19.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 52c26bb6f15f0136c84fd2954ff332184b163913
