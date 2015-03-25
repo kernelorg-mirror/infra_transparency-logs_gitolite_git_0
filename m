@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Wed, 25 Mar 2015 14:56:10 -0000
-Message-Id: <160433112668.22617.11186187026546382227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 25 Mar 2015 15:03:49 -0000
+Message-Id: <160433112678.22617.16446159307414968511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/linus
-    old: fcb246c440dedd8bcff45770183d19b487775a3c
-    new: a25529c477e04c11e828ad9df7407f674f9e25cc
+  - ref: refs/heads/for-4.0/upstream-fixes
+    old: e2c7d8877e5caa2356b5bc8207535e83b126f653
+    new: b70b82580248b5393241c986082842ec05a2b7d7
+  - ref: refs/heads/for-next
+    old: b86e721df3bafda64306b2f4b86e86c646e4a0df
+    new: 9dc2fb473096b0cadb5cedcc61beb6409f63a1d8
