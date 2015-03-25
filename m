@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Wed, 25 Mar 2015 02:02:59 -0000
-Message-Id: <160433111669.22617.17484503783282334306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc-utils
+Date: Wed, 25 Mar 2015 02:10:19 -0000
+Message-Id: <160433111679.22617.5021940701138630011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc-utils
 changes:
-  - ref: refs/heads/rtl8723au-next
-    old: bb46cb1337a656611572fc1161adaf6ecb06072e
-    new: 3be8f854c34d80efae4cde01b91c0e502c08053f
+  - ref: refs/heads/master
+    old: f4eb241519f8d500ce6068a70d2389be39ac5189
+    new: 50b68547ad895803128519af71c31b9f14bfc791
