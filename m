@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/borntraeger/linux
-Date: Wed, 25 Mar 2015 12:15:05 -0000
-Message-Id: <160433112302.22617.8342424870826814242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 25 Mar 2015 12:18:15 -0000
+Message-Id: <160433112312.22617.14722123194291812391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/borntraeger/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/linux-next
-    old: c5b19946eb76c67566aae6a84bf2b10ad59295ea
-    new: 0f9d28ff0ba98a40d42cd71c039c598fc376d65e
+  - ref: refs/heads/perf/formula
+    old: 98f68e123cec40d63935f7a16f173e4343cf3ae0
+    new: 0000000000000000000000000000000000000000
