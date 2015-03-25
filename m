@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 25 Mar 2015 15:08:39 -0000
-Message-Id: <160433112687.22617.14796667993945589215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Wed, 25 Mar 2015 15:10:33 -0000
+Message-Id: <160433112697.22617.14693853239897904028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/perf/kmem-page-v4
-    old: 0000000000000000000000000000000000000000
-    new: e2401394f84ff9fc256efc8080bac2b7bc4cb897
+  - ref: refs/heads/amd-iommu
+    old: b326833308afadba5c169052dcf739981b647e9b
+    new: 2b2469172440048ba9035807e8f2aaecc1521be9
