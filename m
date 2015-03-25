@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
-Date: Wed, 25 Mar 2015 14:21:19 -0000
-Message-Id: <160433112603.22617.15852539330697620001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 25 Mar 2015 14:29:56 -0000
+Message-Id: <160433112611.22617.14420410371343719124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/tegra-pending
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-epmt
-    old: 9eccca0843205f87c00404b663188b88eb248051
-    new: 06e5801b8cb3fc057d88cb4dc03c0b64b2744cda
+  - ref: refs/heads/driver-core-testing
+    old: bea2b592fd18eb8ffa3fc4ad380610632d03a38f
+    new: d82d54af7b14092dc5934a8ce09170789c9ddb57
