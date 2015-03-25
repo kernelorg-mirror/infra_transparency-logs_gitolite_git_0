@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 25 Mar 2015 00:39:19 -0000
-Message-Id: <160433111535.22617.3521181013370466585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
+Date: Wed, 25 Mar 2015 01:00:11 -0000
+Message-Id: <160433111543.22617.4362141558426646792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/tegra-pending
 changes:
-  - ref: refs/tags/renesas-soc-cleanup3-for-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 39920a3c5723a5c5cfd447956e058b5f0e42212a
+  - ref: refs/heads/for-epmt
+    old: bc465aa9d045feb0e13b4a8f32cc33c1943f62d6
+    new: 28855005be1d6a0a041de46fd2e61da2b796abff
