@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
-Date: Wed, 25 Mar 2015 17:53:39 -0000
-Message-Id: <160433113004.22617.5073405840426024964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 25 Mar 2015 18:02:36 -0000
+Message-Id: <160433113015.22617.5723519757837770802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/tegra-pending
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/for-epmt
-    old: 4a3a6f86693922b29cf829c63f652b057f14619e
-    new: 6af714b069dc278d5d8e1b7afc13568f71d9aba8
+  - ref: refs/heads/queue
+    old: 1a74847885cc87857d631f91cca4d83924f75674
+    new: 26e54d577c4219091a574d673c7d8071cbb93068
