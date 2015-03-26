@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Thu, 26 Mar 2015 05:17:34 -0000
-Message-Id: <160433113597.22617.4349680585813827594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 26 Mar 2015 06:19:18 -0000
+Message-Id: <160433113605.22617.6510305975370929282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/perf/kmem-page-v4
-    old: e2401394f84ff9fc256efc8080bac2b7bc4cb897
-    new: 08282e06007d1d707724832f9f24c582016a1c62
+  - ref: refs/heads/pu
+    old: 0816fcb95d876e8c5e5972038cbcd4e2a3a12ec4
+    new: f6693cb9947db4e73a8beb9f9c255befde982df8
