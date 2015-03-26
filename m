@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 26 Mar 2015 03:39:36 -0000
-Message-Id: <160433113570.22617.9190122731353306638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 26 Mar 2015 04:15:11 -0000
+Message-Id: <160433113580.22617.15990341489729178163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: 9eccca0843205f87c00404b663188b88eb248051
-    new: 1ea72f5aad5674b2066ccf0ee11d379d9509feda
+  - ref: refs/heads/dsa-next
+    old: a0700c2c27f4e24ccfb0ff3f9444a428a78f718c
+    new: 6453f82e3af57ce89f63543187a68b56fb978684
