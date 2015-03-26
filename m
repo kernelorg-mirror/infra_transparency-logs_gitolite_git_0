@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 26 Mar 2015 17:55:30 -0000
-Message-Id: <160433114374.22617.13232451206548042502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 26 Mar 2015 18:01:19 -0000
+Message-Id: <160433114385.22617.9236941617260669399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-mingo
-    old: 78e691f4ae2d5edea0199ca802bb505b9cdced88
-    new: 42528795ac1c8d7ba021797ec004904168956d64
+  - ref: refs/heads/f22
+    old: 35235805dcc19ff779487e095653837b54004b05
+    new: 024d683ed49f26e1fa941f38d6575facf3e92490
+  - ref: refs/tags/kernel-4.0.0-0.rc5.git3.1.fc22
+    old: 0000000000000000000000000000000000000000
+    new: 95ede664be094f536594ab84049ce4536f628c3c
