@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 26 Mar 2015 11:09:56 -0000
-Message-Id: <160433113925.22617.1881848876709005326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Thu, 26 Mar 2015 11:33:12 -0000
+Message-Id: <160433113933.22617.2927805849027216819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/master
-    old: 43cc76e2631f3b0255bb4817d59d98746f1c309b
-    new: b2ae8c571bcfeaa4e373352debd7c30f68c907db
+  - ref: refs/heads/devel
+    old: 72065d32e9302d65d7e46a66cc866f7453ab5dca
+    new: fbd99cd10238695e42f8948dad667fef4cf23261
