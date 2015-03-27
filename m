@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 27 Mar 2015 09:34:55 -0000
-Message-Id: <160433115227.22617.13381678119993039607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 27 Mar 2015 09:35:16 -0000
+Message-Id: <160433115236.22617.6009464416544808945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 0c87731f0cf67ca9c4410aa3134e6ca0fbe8652e
-    new: 2484a82901849243a4aa60cd37ab95f50a38ed3f
-  - ref: refs/heads/rcu/next
-    old: 0c87731f0cf67ca9c4410aa3134e6ca0fbe8652e
-    new: 2484a82901849243a4aa60cd37ab95f50a38ed3f
-  - ref: refs/heads/dev.2015.03.24a
-    old: 0000000000000000000000000000000000000000
-    new: 2484a82901849243a4aa60cd37ab95f50a38ed3f
+  - ref: refs/heads/master
+    old: da99043dc42cbdb963077cb9d8e1c6845db2d1a7
+    new: 0b28c2ec37f356c9333361e5893dcad258e80e24
