@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Fri, 27 Mar 2015 14:09:23 -0000
-Message-Id: <160433115446.22617.4033326957874147725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Fri, 27 Mar 2015 14:12:47 -0000
+Message-Id: <160433115456.22617.3785306633542140780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0c36fead0aabc7847e8bacc0ff31fed985672309
-    new: 075b759be1bbdeb215d7eba6a0db70883ad5acb2
-  - ref: refs/heads/for-4.1/core-noarch
-    old: 0000000000000000000000000000000000000000
-    new: 2e3ac940f2754d7dc616aba1643a668954fe892f
-  - ref: refs/heads/for-4.1/core-s390
-    old: 0000000000000000000000000000000000000000
-    new: 21042d43b34129cef00d185b7aa2705d1249f879
+  - ref: refs/heads/for-joerg/arm-smmu/fixes
+    old: 0687606c6745168673a6824a69caf39b572f9b37
+    new: 06e5801b8cb3fc057d88cb4dc03c0b64b2744cda
+  - ref: refs/heads/for-joerg/arm-smmu/updates
+    old: 859a732e4f713270152c78df6e09accbde006734
+    new: 63979b8da30013ce58d8447f34dde60802d1ccba
+  - ref: refs/heads/for-next/perf
+    old: 00c59b952a9101e20bf28e9a9f202460068eea0d
+    new: 82d31a990fa4f76f7163055b3d622422247b8e61
+  - ref: refs/heads/for-rmk/perf
+    old: f114040e3ea6e07372334ade75d1ee0775c355e1
+    new: 9fd85eb502a78bd812db58bd1f668b2a06ee30a5
+  - ref: refs/heads/perf/cci
+    old: 409af2702cc58770172dc49525c7ee765aebbc34
+    new: 874c571414d5617f4042298986b6a826816ee885
