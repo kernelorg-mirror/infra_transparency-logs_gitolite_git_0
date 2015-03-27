@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 27 Mar 2015 21:50:16 -0000
-Message-Id: <160433116122.22617.8152851809949217159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/kvm-mips
+Date: Fri, 27 Mar 2015 21:51:41 -0000
+Message-Id: <160433116133.22617.2230739169202355108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/kvm-mips
 changes:
-  - ref: refs/heads/master
-    old: 3c435c1e472ba344ee25f795f4807d4457e61f6c
-    new: a39bdfb590f54d0f41d6a5b352b085322d007dcd
+  - ref: refs/tags/kvm_mips_20150327
+    old: 0000000000000000000000000000000000000000
+    new: 95e37bee40d18841e5a65842ec7f67f272aef7f9
