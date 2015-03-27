@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 27 Mar 2015 01:39:36 -0000
-Message-Id: <160433115007.22617.4069256912354854642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 27 Mar 2015 02:04:51 -0000
+Message-Id: <160433115015.22617.13718279499925234828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-linus
-    old: 83543057e484290256460b76c7d820e4b3786a48
-    new: 28fb8233be41f110782d57c9c2f6d9b8beefa731
   - ref: refs/heads/for-next
-    old: 915542e67118e79f0c94aa2bccc4a66708f3486b
-    new: 911d53c9bc4555b77c3b7caf23dba641b9654836
+    old: 074def59bce487ad059ecd6a71a0509cc8191ae8
+    new: 48a0c62ffe57b27d4215f0be90df91f605622f8c
+  - ref: refs/heads/iocb
+    old: 541a1338aeec85755cbc9425df7d5ed0109e43dd
+    new: e2e40f2c1ed433c5e224525c8c862fd32e5d3df2
