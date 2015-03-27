@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 27 Mar 2015 19:48:57 -0000
-Message-Id: <160433115988.22617.8267974095037547516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Fri, 27 Mar 2015 20:36:52 -0000
+Message-Id: <160433116000.22617.5453070202399890610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/x86/entry
-    old: 5ad9db538a1f0c27454ce8bc1972933b7f2f7a68
-    new: eeac7de873439bfb5cf49b04119f510fcbd5c040
+  - ref: refs/heads/richacl
+    old: 2743598850b5ac481b91b7fea5f6f00a04e8beae
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/richacl-wip
+    old: 7dd0190ac4a0418002481d4dbb3dfc4ba80cfe24
+    new: 0000000000000000000000000000000000000000
