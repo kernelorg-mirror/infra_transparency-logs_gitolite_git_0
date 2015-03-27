@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 27 Mar 2015 16:37:14 -0000
-Message-Id: <160433115747.22617.11101339494958188694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Fri, 27 Mar 2015 16:46:38 -0000
+Message-Id: <160433115757.22617.12667652081614427615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/usb-next
-    old: 96ee85c06515407453e2ac09d6fbdece0c791087
-    new: 65dd82ae453f5290be0ea83ed0f23163ea49c0eb
+  - ref: refs/tags/qcom-dt-for-4.1
+    old: 0000000000000000000000000000000000000000
+    new: ccaa0e7a9bf7ecfad58ec11d242dff497487d428
