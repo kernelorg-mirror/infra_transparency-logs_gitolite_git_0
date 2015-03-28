@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 28 Mar 2015 12:35:34 -0000
-Message-Id: <160433116524.22617.8245975033585503901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sat, 28 Mar 2015 13:06:35 -0000
+Message-Id: <160433116532.22617.16128382982033864270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/testing
-    old: 9444a300c2be3ce6266462e3171ceb6636cc62e8
-    new: 5e02849a682600c1663a333f95f0388d1c536108
+  - ref: refs/heads/master
+    old: 1e56b02e7f64b9b7768f27dd77d59971ed73eacd
+    new: 65f7ed69989b4c10458c62a06c7c416350f5cf37
