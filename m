@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 29 Mar 2015 15:17:32 -0000
-Message-Id: <160433116837.22617.15945607937313198239@gitolite.kernel.org>
+Date: Sun, 29 Mar 2015 15:20:12 -0000
+Message-Id: <160433116848.22617.5921969361679737993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jic23
 repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
   - ref: refs/heads/testing
-    old: 295db0ae7f6012d3d65402da360e7fbff27f2092
-    new: bad4d1a074c7ba29636b951520574e18aec4c7fe
+    old: bad4d1a074c7ba29636b951520574e18aec4c7fe
+    new: 5798cd23f87a93a7f187c0314804b9a736a5319a
