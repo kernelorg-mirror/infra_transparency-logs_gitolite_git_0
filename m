@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 30 Mar 2015 09:20:32 -0000
-Message-Id: <160433117570.22617.10426846642847349581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 30 Mar 2015 09:34:03 -0000
+Message-Id: <160433117580.22617.7101077756068329170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/v4.0-rc6-dts
-    old: 0000000000000000000000000000000000000000
-    new: 972df5c3b5aa48243e79a888000dde57ced4ff0a
+  - ref: refs/heads/master
+    old: 18476390382240fbe5608d1e2c5eedb671eaccbc
+    new: 85ffc940f7bb48c563323deff877037b14d5de4a
