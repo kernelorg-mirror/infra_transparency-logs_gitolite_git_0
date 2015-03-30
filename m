@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 30 Mar 2015 08:51:02 -0000
-Message-Id: <160433117525.22617.9633483423095932228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 30 Mar 2015 09:08:33 -0000
+Message-Id: <160433117536.22617.6784876280278338419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: d14fc2681e934ccfb602d039a3a84061f76f3c0f
-    new: 578e5b09277c9518c8ba4c712c38399acf39af47
+  - ref: refs/heads/hwmon-next
+    old: d720acace4d7989f0d5617868e8277221e882961
+    new: fcaf57b67dd03314ade476b847f246ae377160a8
+  - ref: refs/heads/hwmon-staging
+    old: 28af16ff5dd916bd98e15e3663f470bf1d4a9735
+    new: 0e45fa95071cad0449ea76220423149768479e0d
