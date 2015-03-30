@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/tegra-pending
-Date: Mon, 30 Mar 2015 06:47:22 -0000
-Message-Id: <160433117393.22617.1160069720150448065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 30 Mar 2015 07:15:36 -0000
+Message-Id: <160433117402.22617.4102439381260708358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/tegra-pending
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-epmt
-    old: 13a7a6ac0a11197edcd0f756a035f472b42cdf8b
-    new: 14c5a993015d348ac5f48f28910c4d29fe6e1e68
+  - ref: refs/heads/master
+    old: 91f595dda9d2f0cba59bb4e014bf552aa9b179d0
+    new: 3d9fc0e100ed5d2c9151da6bc55381aeafd2fce8
