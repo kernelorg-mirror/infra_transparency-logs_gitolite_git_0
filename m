@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 30 Mar 2015 04:31:35 -0000
-Message-Id: <160433117283.22617.6432746503433249125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 30 Mar 2015 05:09:12 -0000
+Message-Id: <160433117294.22617.7424486844229239350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/extcon-next-v4.1
+  - ref: refs/heads/merge-candidate
     old: 0000000000000000000000000000000000000000
-    new: 66bee35f29683fc4a9a530a1c56a0ec45e3f7d72
+    new: ba4b4d1d1d0e63d96762623ce39e11db879c393d
