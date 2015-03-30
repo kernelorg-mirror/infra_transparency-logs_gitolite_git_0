@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 30 Mar 2015 19:04:44 -0000
-Message-Id: <160433118172.22617.5310552142176829471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Mon, 30 Mar 2015 19:05:07 -0000
+Message-Id: <160433118180.22617.6886292562164505038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/crypto
-    old: 9bd57edcda975bf0dbd00178a68de75032c5f977
-    new: 4fb758aa4bf235ecd85786b4e819941dc534a0c0
+  - ref: refs/heads/for-next-core
+    old: 7b44d71af891148302b12c8ca223bbae3fc5a11e
+    new: 0000000000000000000000000000000000000000
