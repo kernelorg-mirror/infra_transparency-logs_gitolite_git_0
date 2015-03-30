@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 30 Mar 2015 01:23:37 -0000
-Message-Id: <160433117185.22617.17134070546910054954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Mon, 30 Mar 2015 01:42:10 -0000
+Message-Id: <160433117196.22617.9754444532887209756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/devel
-    old: 1b65c765f776c38d764624db544cdae377032c28
-    new: acfd153f4c6394d8ee8eb75f2f466ea6d645ed98
-  - ref: refs/tags/renesas-devel-20150330-v4.0-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 8fce252abc281f6f477bc63d0f6b8f053a668c4f
-  - ref: refs/tags/v4.0-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 560a83984c7d32dd40027c9920d3997d519e94a7
+  - ref: refs/heads/master
+    old: 661a5cdbe1183a0bb57cc130cdd82750d918f707
+    new: 294a899a3efba4fe71429034a4e22aeb65f96661
