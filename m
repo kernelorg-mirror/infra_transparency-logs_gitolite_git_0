@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Mon, 30 Mar 2015 08:10:28 -0000
-Message-Id: <160433117451.22617.13042471840785435759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Mon, 30 Mar 2015 08:12:11 -0000
+Message-Id: <160433117458.22617.11203880800884024798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/tags/v4.0-rc5
+  - ref: refs/tags/amd_severity
     old: 0000000000000000000000000000000000000000
-    new: 44138dfa09632152f3f52720bc07158d74949414
-  - ref: refs/tags/v4.0-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 560a83984c7d32dd40027c9920d3997d519e94a7
+    new: 6c69b2e039ef506011de8b13ea8dd4459ab816e2
