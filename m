@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Mon, 30 Mar 2015 17:26:37 -0000
-Message-Id: <160433118048.22617.10793930603848577085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 30 Mar 2015 17:27:50 -0000
+Message-Id: <160433118055.22617.13857349766390705875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: f897522468fac92b8673151113d6d251b51e6b33
-    new: 29059af3f2b5b2b4d5227cb0595833d1db5545dc
+  - ref: refs/heads/dm-for-4.0
+    old: 0000000000000000000000000000000000000000
+    new: cb926c4d4bb0fa944c7291ca0d6b6b800555b788
