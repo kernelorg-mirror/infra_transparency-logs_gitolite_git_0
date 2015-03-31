@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 31 Mar 2015 05:52:46 -0000
-Message-Id: <160433118468.22617.14437021205863355946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 31 Mar 2015 06:19:07 -0000
+Message-Id: <160433118478.22617.12848963412935530147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 1ea72f5aad5674b2066ccf0ee11d379d9509feda
-    new: 18e1d1b115f79ab1f9137f2b4c72f87c218a5fb9
+  - ref: refs/heads/timer/migrate-running-timer
+    old: 7ada06ac9a2b5680406b03e9ba2b756e5b2c2234
+    new: 36b1ad1cdc81d951990bf9ee9e80539a1bbc50ea
