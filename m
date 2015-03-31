@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 31 Mar 2015 07:29:45 -0000
-Message-Id: <160433118546.22617.10623543936491572927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 31 Mar 2015 07:36:55 -0000
+Message-Id: <160433118556.22617.15274696698286054227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/dev-queue
-    old: 04dc818faa266e2da950870a6a71acb7b43b106b
-    new: 6df0e9c57d3356c8293065013e3650bda7627e38
+  - ref: refs/heads/fast-xmit
+    old: 139581b0e067b3142c4640eb4e9d9830f3209da3
+    new: 540f2d28265c30ab6b5819a647a64e827a557d50
