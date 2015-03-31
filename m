@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Tue, 31 Mar 2015 09:36:18 -0000
-Message-Id: <160433118631.22617.17157594224892948281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
+Date: Tue, 31 Mar 2015 09:52:45 -0000
+Message-Id: <160433118639.22617.4748462825847458869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+repo: pub/scm/linux/kernel/git/ak/linux-misc
 changes:
-  - ref: refs/heads/master
-    old: 2555a385a92931285796a440fb500fa3b184666d
-    new: 864571586a7d7430a59d7fba1c979e1fb8ee88ce
-  - ref: refs/tags/v114
+  - ref: refs/remotes/h4/lto-4.0
     old: 0000000000000000000000000000000000000000
-    new: 864571586a7d7430a59d7fba1c979e1fb8ee88ce
+    new: 5811e8b9d8ec8598245e3311fe9fa8cae7830c63
