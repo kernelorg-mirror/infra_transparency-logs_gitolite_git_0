@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Tue, 31 Mar 2015 20:28:53 -0000
-Message-Id: <160433119365.22617.9550183999937752638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 31 Mar 2015 20:55:52 -0000
+Message-Id: <160433119376.22617.3794402808306757981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: b2249129f438799e251fe1e05d0b6f38dc6e63b4
-    new: f9c0d76eb47e115f64006a8406f6494387fc428c
+  - ref: refs/heads/master
+    old: 55c9081093f5552a44bd95d6674eb2f7bff00cb2
+    new: 5acac4bfa70465a1b7cb744f351e93ea3f14e6e8
