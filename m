@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mpx
-Date: Tue, 31 Mar 2015 23:56:50 -0000
-Message-Id: <160433119560.22617.17186427883798784183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Wed, 01 Apr 2015 00:08:31 -0000
+Message-Id: <160433120065.22617.15271596879405268567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-mpx
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/mpx-fenghua-20150331
-    old: 6413eb78a1ec19578fb0163aca03e95643624485
-    new: 11afc5e83f2e1005df59ad24ac8dd3dee6dfe4ea
+  - ref: refs/heads/for-pci-4.0-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5e75034937455db3db3449b9440e855e6a3ed6fc
