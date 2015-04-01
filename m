@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 01 Apr 2015 21:53:29 -0000
-Message-Id: <160433121407.22617.13595685007506912761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 01 Apr 2015 22:03:29 -0000
+Message-Id: <160433121414.22617.15979134281594312489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/afs
-    old: bfd4e9562c8769feadba9b5262200448656b8048
-    new: 53d5864bc673288f03bb7892a3cffa41a173082b
+  - ref: refs/heads/topic/intel
+    old: bb11239fc14c0750220920e2dfcad8222deb0c6e
+    new: 2c0ed6349287a15f7be73bba00e520106087cd1b
