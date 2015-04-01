@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 01 Apr 2015 20:19:07 -0000
-Message-Id: <160433121240.22617.10899237016612566453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 01 Apr 2015 20:20:29 -0000
+Message-Id: <160433121251.22617.13374266248644511478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/fsi
-    old: 1c6ae56c5d26d22e8ba9ea6d3a0afc8b22b4e207
-    new: 9a42ab04aae96d47cd86e065b5127e472fd9eab9
-  - ref: refs/heads/topic/intel
-    old: 2c0ed6349287a15f7be73bba00e520106087cd1b
-    new: bb11239fc14c0750220920e2dfcad8222deb0c6e
-  - ref: refs/heads/topic/rcar
-    old: 3b7843ff618f63d1776abd71de7eea9130987037
-    new: 969b8619069f0e4da767c54481dcc10812f949a5
+  - ref: refs/heads/topic/core
+    old: 5c9e719691eab8c5de8b1b68fc3da9f7c4470c38
+    new: 6261b06de565baafa590e58a531a1a5522cea0b6
+  - ref: refs/heads/fix/doc
+    old: 0000000000000000000000000000000000000000
+    new: cf39284d41f67964cf42b21bb386c012cf5b7f65
+  - ref: refs/heads/fix/palmas
+    old: 0000000000000000000000000000000000000000
+    new: e03826d5045e81a66a4fad7be9a8ecdaeb7911cf
