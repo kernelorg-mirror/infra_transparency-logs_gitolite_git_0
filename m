@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 02 Apr 2015 12:20:02 -0000
-Message-Id: <160433121959.22617.15175605386100494591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Thu, 02 Apr 2015 12:20:06 -0000
+Message-Id: <160433121970.22617.8724260350905880679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/f22
-    old: 2a389b41f29d2e7730e882fe5e4a0280932a01b5
-    new: 8f9482968e707f9625367bcabf1a112835c09a34
-  - ref: refs/tags/kernel-4.0.0-0.rc6.git1.1.fc22
-    old: 0000000000000000000000000000000000000000
-    new: 4d4b3e5a87f0ccda9d2da38ceb6fabde0d5f4164
+  - ref: refs/heads/for-4.1/wacom
+    old: 5fcad167315f224eaf6750b0fb85ee6c92f087cd
+    new: 0149931e6d2fa995fbcee590bb6cf9007a8839fc
+  - ref: refs/heads/for-next
+    old: 10dcaf31233a89990a548ff504d873d0f8d43aed
+    new: af73ad0a4ced974d73d7ff9c4384a7e350e0e42c
