@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 02 Apr 2015 00:39:31 -0000
-Message-Id: <160433121516.22617.3228127847396311381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 02 Apr 2015 00:51:32 -0000
+Message-Id: <160433121525.22617.12878167605939950757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: armansito
-repo: pub/scm/bluetooth/bluez
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 55ae8e29c0db882487bafa24cef58e0184cb95f1
-    new: b7e71ee8eb1727bac90125a352d3d3f5849d74bf
+  - ref: refs/heads/dev-queue
+    old: 42a7ca447c94889aa87e1e45608303082271202f
+    new: 20c2ddecf94ca55a9571ecea1ae7e805a0ae5cd2
