@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 02 Apr 2015 11:15:09 -0000
-Message-Id: <160433121893.22617.4071114399640600933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 02 Apr 2015 11:42:44 -0000
+Message-Id: <160433121904.22617.11911025638288958356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/tmp-rebase-for-delete
-    old: 10dcaf31233a89990a548ff504d873d0f8d43aed
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/since-3.19
+    old: 446638fa743fb4d277a5e6707ce59df7381dc336
+    new: 9799825fa30ce564d2543540bd1988e8db80e757
