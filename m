@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Thu, 02 Apr 2015 07:12:28 -0000
-Message-Id: <160433121684.22617.5330134174515985332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 02 Apr 2015 07:24:00 -0000
+Message-Id: <160433121695.22617.2292235649983003021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/timer/hrtimer-for-each-active-base
-    old: fee2d1f4e4a0edd42b2ff7e73514d4a7abab4224
-    new: 909ec44dbfcc4898ecaf86f72e311f78756b21a8
+  - ref: refs/heads/untested-9p
+    old: b770cbf9f4486852fd9ae34c4aa192a56e80e0a9
+    new: 54faca4a492ad638ab78f56661b8e45573df447d
