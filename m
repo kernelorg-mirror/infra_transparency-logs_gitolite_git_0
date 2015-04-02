@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 02 Apr 2015 13:31:26 -0000
-Message-Id: <160433122050.22617.2889933538583217308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 02 Apr 2015 13:33:20 -0000
+Message-Id: <160433122057.22617.12659624688718221566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/fscache-fixes
-    old: bab9a8e45f7b5e917a8e976c37b23b46774e3642
-    new: 4a47132ff472a0c2c5441baeb50cf97f2580bc43
-  - ref: refs/tags/fscache-fixes-20150402
-    old: 0000000000000000000000000000000000000000
-    new: ddad4b05c06404558d8ff6bdc9226aad5dfc3162
+  - ref: refs/heads/dave-drm-fixes
+    old: 8218c3f4df3bb1c637c17552405039a6dd3c1ee1
+    new: 91fd89660ba2e8ee59a587294fa9b17761691b05
