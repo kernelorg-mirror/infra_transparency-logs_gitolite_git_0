@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
-Date: Thu, 02 Apr 2015 17:10:37 -0000
-Message-Id: <160433122228.22617.11274136685298684410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 02 Apr 2015 17:26:03 -0000
+Message-Id: <160433122237.22617.3269319009618364256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: roland
-repo: pub/scm/linux/kernel/git/roland/infiniband
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 147d1da951cf067badb7d3585002e1eb46719f83
-    new: 8494057ab5e40df590ef6ef7d66324d3ae33356b
-  - ref: refs/heads/master
-    old: bfa76d49576599a4b9f9b7a71f23d73d6dcff735
-    new: e42391cd048809d903291d07f86ed3934ce138e9
-  - ref: refs/heads/ummunot
-    old: 98c3c701c8c42d19e38c475062bfad0268a348d5
-    new: ac4233bcd208123030deb121cc33ea03baa78763
+  - ref: refs/heads/perf/core
+    old: 3b79130d9eef7ea5db92737ab35a0626d3752f89
+    new: 502a953ac027a8b58306f2c626c7d3f784d29259
