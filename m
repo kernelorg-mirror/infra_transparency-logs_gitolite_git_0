@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 03 Apr 2015 16:08:05 -0000
-Message-Id: <160433123424.22617.4502920813636959354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Fri, 03 Apr 2015 16:35:22 -0000
+Message-Id: <160433123431.22617.9846954438066092116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/tags/for-4.1
-    old: 0000000000000000000000000000000000000000
-    new: e6bae4e396b3d494329633d470e3d98e8edb94ad
+  - ref: refs/heads/base
+    old: 475bfd3d67fa8f7e9cbc08a943b5e8cb6f70044d
+    new: 6d1966dfd6e0ad2f8aa4b664ae1a62e33abe1998
