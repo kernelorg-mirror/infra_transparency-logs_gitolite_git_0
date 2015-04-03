@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 02 Apr 2015 22:27:25 -0000
-Message-Id: <160433122528.22617.15355517131687146264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 03 Apr 2015 00:01:31 -0000
+Message-Id: <160433122535.22617.567125117828063231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 6ee0d490a082d26a5a8fdb75ff9f1fd03f101740
-    new: b989abebf1d953eb0a703c372d7f322b1ee7431b
+  - ref: refs/heads/v4.1/extcon
+    old: bad9cb23691d58b14c8ae599c0f7c4e1ee0fd6e6
+    new: 0000000000000000000000000000000000000000
