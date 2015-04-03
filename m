@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Fri, 03 Apr 2015 00:47:19 -0000
-Message-Id: <160433122577.22617.10623733206682200198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 03 Apr 2015 01:08:12 -0000
+Message-Id: <160433122585.22617.1248327694713064898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 7b44d71af891148302b12c8ca223bbae3fc5a11e
-    new: a9a8b56d0e3e3c98881ba6ad767a5d6e6ca29fe8
+    old: 4e8a4830dc9f0883d5302b871adb9e6179338d24
+    new: 8f778bbc542ddf8f6243b21d6aca087e709cabdc
