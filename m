@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Sun, 05 Apr 2015 22:54:11 -0000
-Message-Id: <160433124741.22617.4128701816886248437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Sun, 05 Apr 2015 23:01:59 -0000
+Message-Id: <160433124751.22617.14762799645191025487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/tags/backports-20150313
-    old: 0000000000000000000000000000000000000000
-    new: dee58910619ed3570662370af13db8e1698b8696
+  - ref: refs/heads/master
+    old: 6be88670fc59d50426f90f734a36b90e1de7d148
+    new: 9421ce10ad87f799263bddad74b91e2166f020a1
