@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Sun, 05 Apr 2015 06:28:53 -0000
-Message-Id: <160433124499.22617.12196976243727880332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 05 Apr 2015 07:35:51 -0000
+Message-Id: <160433124506.22617.5489740967832104724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-next
+    old: 751e2216899cb143fe1d5909fe762870faa945f6
+    new: eab0fbfa41040f4f76b173cad17c0c8ed40cba33
   - ref: refs/heads/master
-    old: bda77e1ccf13e1ca5b6eaec034b4a0311e34e138
-    new: 4f2fdb9d18aaf906aaa1ec0f5c5eaf01552eae5f
+    old: f671309f76ed5678cbbda143b74b5c41e2f0924d
+    new: 49c7ee4c61c655dbe32ab4e0ed7736f2e3e499d2
