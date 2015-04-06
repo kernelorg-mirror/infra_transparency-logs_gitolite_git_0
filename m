@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 06 Apr 2015 03:57:26 -0000
-Message-Id: <160433124773.22617.16988992968374833208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Mon, 06 Apr 2015 05:03:15 -0000
+Message-Id: <160433124785.22617.10495339612393505075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/v4.2/extcon-usb-gpio
-    old: 0000000000000000000000000000000000000000
-    new: 8ab455cc7bf28330a10da30fed8f85558e919f7a
+  - ref: refs/heads/master
+    old: 6051e2ad6fe2553d5ae247ffadeb082746567e00
+    new: 5fb212be0fac4903bb4269bae69bff29d2344a6c
