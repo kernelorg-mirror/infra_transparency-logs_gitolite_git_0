@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
-Date: Mon, 06 Apr 2015 21:39:23 -0000
-Message-Id: <160433125462.22617.2193479189740327806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 06 Apr 2015 22:39:50 -0000
+Message-Id: <160433125470.22617.279584438444098358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: legion
-repo: pub/scm/linux/kernel/git/legion/kbd
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
   - ref: refs/heads/master
-    old: 64ff5f27e34da54d9b406163f2670f895a7a70b1
-    new: 4f4aad5938be9dcd15ca2963823fc3f6c5c7b7e1
+    old: 8d0ff2d79d493faec6df87b8d54230c3adea8ae0
+    new: 9fadb2db0bc3eba348d115cd4a00454618d88e6f
