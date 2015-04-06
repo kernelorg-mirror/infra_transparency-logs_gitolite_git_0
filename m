@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 06 Apr 2015 23:32:35 -0000
-Message-Id: <160433125506.22617.14140867381558256934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 06 Apr 2015 23:47:36 -0000
+Message-Id: <160433125514.22617.11720261566183146815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: deeb8525f9bcea60f5e86521880c1161de7a5829
+  - ref: refs/heads/tmp.perf/core
+    old: a6ee71dd2814dff89670b3764ac9fbb897366312
+    new: ee29d360c70c34122f917aec832de760d882a4bf
