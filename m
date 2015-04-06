@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/crda
-Date: Mon, 06 Apr 2015 20:21:14 -0000
-Message-Id: <160433125364.22617.14275491839478984529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 06 Apr 2015 20:28:58 -0000
+Message-Id: <160433125371.22617.17789908596784395879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/crda
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/v3.18
+  - ref: refs/tags/linux-kselftest-4.1-rc1
     old: 0000000000000000000000000000000000000000
-    new: 286e35a01234134bd3d96f121010476ff2a4b714
+    new: f6b52077848e90c04c8e4c8c2d7c93eb3355fa42
