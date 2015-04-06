@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Mon, 06 Apr 2015 18:47:40 -0000
-Message-Id: <160433125239.22617.12465332185155869505@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 06 Apr 2015 18:49:57 -0000
+Message-Id: <160433125249.22617.12955082056880212698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: bd13d13b9fdd2a8d27baff453411b02043522981
-    new: ab822196008ec6f07c6bcb36b0d3f5647830d052
+  - ref: refs/heads/topic/fsl-dspi
+    old: 95bf15f386417f3ba80bb860c1385b1ebfdcdffa
+    new: f9d9c83fcf09bedca55c09eccdf62563b725e564
