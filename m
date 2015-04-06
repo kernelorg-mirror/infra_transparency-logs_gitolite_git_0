@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Mon, 06 Apr 2015 14:17:04 -0000
-Message-Id: <160433125052.22617.7527215184955909937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 06 Apr 2015 14:20:50 -0000
+Message-Id: <160433125060.22617.11245739796463211324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/clkevt/migrate-to-new-per-state-api
-    old: b065384b250ddba843be607a74853033372b22a7
-    new: 3e64bb30539e698c7a02205c9db3255420a7aee0
+  - ref: refs/heads/master
+    old: 2588906be2e1abbb13c1139c718441d1a6804614
+    new: 2b1f1a35b5f2d21fd6653b4cd4cb93f095e4b398
