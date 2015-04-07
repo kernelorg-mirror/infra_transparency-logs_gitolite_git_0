@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Tue, 07 Apr 2015 18:00:32 -0000
-Message-Id: <160433126537.22617.12109730657978026757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 07 Apr 2015 18:00:56 -0000
+Message-Id: <160433126545.22617.17613263132281697143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/linus
-    old: 17a9e762b05f12c2c331e81f3ef0ff7b3a8d540c
-    new: b2d29f68ecf00cb06e9d43fac9253da8506a5467
+  - ref: refs/heads/testing/next
+    old: 3e457371f436e89ce9239674828f9729a36b2595
+    new: bbc78c07a51f6fd29c227b1220a9016e585358ba
