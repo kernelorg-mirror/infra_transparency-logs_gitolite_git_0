@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 07 Apr 2015 10:55:09 -0000
-Message-Id: <160433125967.22617.16327944970437116073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 07 Apr 2015 11:08:56 -0000
+Message-Id: <160433125973.22617.14169047809708296536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/topic/fsl-dspi
-    old: f9d9c83fcf09bedca55c09eccdf62563b725e564
-    new: 63031ed6b8bd69d4baff6a46f5c9b79b51bd1eaa
+  - ref: refs/heads/clkevt/migrate-to-new-per-state-api
+    old: 04ab06addce1b81948ffce33e66da9319163de3f
+    new: 604cf81621455092f99f952367ae1d6cd142fb0c
