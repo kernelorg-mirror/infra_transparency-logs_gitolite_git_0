@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Tue, 07 Apr 2015 19:42:26 -0000
-Message-Id: <160433126634.22617.3746658846742341954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 07 Apr 2015 19:49:07 -0000
+Message-Id: <160433126647.22617.1063953076659044135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/fixes
-    old: c875f421097a55d9126159957a2d812b91c9ce8c
-    new: f8b3d8a5af7559a58613384cd23fc03a3c787acf
+  - ref: refs/heads/experimental
+    old: d0788c261b373b59df6058bb47da77a41948bebc
+    new: 8888e97543f2239ac3ead14c66013205d8ee42e8
