@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Tue, 07 Apr 2015 08:41:56 -0000
-Message-Id: <160433125715.22617.14757568483483785105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 07 Apr 2015 08:45:19 -0000
+Message-Id: <160433125724.22617.7855701920441409983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/sunxi-dt-for-4.1-bis
-    old: 0000000000000000000000000000000000000000
-    new: 20860228c05260b9f0cf50967e0d69969cfd5d92
+  - ref: refs/heads/master
+    old: c3dd2ecd5fcaf30860d5fcfd74edfd70a3dd7603
+    new: b1c9817eff80d250450aa16fc85641c209eacecd
