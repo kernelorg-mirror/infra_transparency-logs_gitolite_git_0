@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 07 Apr 2015 16:46:02 -0000
-Message-Id: <160433126422.22617.10813322323747872961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 07 Apr 2015 16:50:15 -0000
+Message-Id: <160433126434.22617.924292125102813182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/ftrace/enum
-    old: a1f9aa049c13a39c0f1dd6f77e9817127254b1d7
-    new: 7023f450bc37888981a188fbad92c17c1268ad99
+  - ref: refs/heads/master
+    old: 589067ae4142d4058076e26333d6393a08ec49df
+    new: bca03c959ab377010d87bef2679890a4a4e66e37
