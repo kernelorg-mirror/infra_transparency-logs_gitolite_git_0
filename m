@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
-Date: Tue, 07 Apr 2015 14:33:49 -0000
-Message-Id: <160433126278.22617.6705768462819467620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 07 Apr 2015 15:05:13 -0000
+Message-Id: <160433126285.22617.17986110759573332869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/xen
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/stable/for-jens-4.1
-    old: 6e7444d5d9034c862f8d4631ba2b15a6bd8c887c
-    new: 77387b82d1b2bada25a7b566ab7716408fedc5e9
+  - ref: refs/heads/master
+    old: d5f5063d149e17180ea5429de251e80ae7952e93
+    new: 0b4137c4b59526977d841b3d9add2bc68ad4b1e5
