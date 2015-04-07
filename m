@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 07 Apr 2015 22:58:13 -0000
-Message-Id: <160433127005.22617.17369160478301430458@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Tue, 07 Apr 2015 23:08:54 -0000
+Message-Id: <160433127020.22617.12327556128644699849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/kexec-v9
-    old: 934ad9e3cf7ec573bb75ba89ec6e785231f96e45
-    new: ec7ebb78b362094a612952290f823efc52c6c94b
+  - ref: refs/heads/hdmi-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 038108a9fa60486086ec84e99d39300efa9aa268
