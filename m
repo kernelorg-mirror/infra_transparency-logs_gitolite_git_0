@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Wed, 08 Apr 2015 23:15:24 -0000
-Message-Id: <160433128242.22617.7146461509821641344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 08 Apr 2015 23:18:54 -0000
+Message-Id: <160433128251.22617.13939112000598593192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/next
-    old: 910681de70b79b5c54c8741b681fe18c06488766
-    new: 65e7bb2a34fe7b5fc3ae4532308150c600188118
+  - ref: refs/tags/v4.1-rockchip-dts2
+    old: 0000000000000000000000000000000000000000
+    new: 6510b4809270640f59cc58b0663938a97c90a34c
