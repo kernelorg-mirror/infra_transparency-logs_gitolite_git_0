@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 08 Apr 2015 17:51:08 -0000
-Message-Id: <160433127884.22617.1757289533557302622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Wed, 08 Apr 2015 17:57:36 -0000
+Message-Id: <160433127893.22617.430429155964427361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
-  - ref: refs/heads/hikey
-    old: 0000000000000000000000000000000000000000
-    new: ec84e21e6e53f904b285a274456508cff13c6330
+  - ref: refs/heads/master
+    old: 0b67c43ce36a9964f1d5e3f973ee19eefd3f9f8f
+    new: aadd51aa71f8d013c818a312bb2a0c5714830dbc
