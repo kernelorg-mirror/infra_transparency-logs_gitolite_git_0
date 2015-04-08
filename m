@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Wed, 08 Apr 2015 06:16:03 -0000
-Message-Id: <160433127270.22617.8104602706433945707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Wed, 08 Apr 2015 06:36:52 -0000
+Message-Id: <160433127284.22617.2026672722710070538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/clkevt/migrate-to-new-per-state-api
-    old: 250a2918575de861fe3b28cc83644422f3a95a41
-    new: 3555b8510e96d8df1e97fc45636e968dd4e4cf72
+  - ref: refs/heads/ci-for-usb-next
+    old: 80c4b00dd0bee2ff5f430fae7e96d9599d36682f
+    new: 0c4d6af42d8375e003f0e4626f2f661862b5df4b
