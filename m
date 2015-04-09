@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 09 Apr 2015 21:31:50 -0000
-Message-Id: <160433129476.22617.203545745313374977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
+Date: Thu, 09 Apr 2015 21:31:54 -0000
+Message-Id: <160433129484.22617.11083070716103164375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: rw
+repo: pub/scm/linux/kernel/git/rw/misc
 changes:
-  - ref: refs/heads/nak/dcache-oob-read
-    old: bd7de191a866216813c2c4b791541f076ec510de
-    new: 98524b8a20472ed46ee7aa810efb4012fffd1ed8
+  - ref: refs/heads/exec_domain_rip_v1
+    old: 0000000000000000000000000000000000000000
+    new: b86e38a1300e012bce4e4ea38c66cd7185651904
