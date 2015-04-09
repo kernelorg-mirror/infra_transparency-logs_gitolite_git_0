@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y
-Date: Thu, 09 Apr 2015 06:47:38 -0000
-Message-Id: <160433128461.22617.2379884645844350084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 09 Apr 2015 07:19:40 -0000
+Message-Id: <160433128469.22617.18396492728571719725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lizf
-repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/linux-3.4.y-test
-    old: 1659c758d184dc3e18d03079901b04a2cd648105
-    new: 5726ef2fc1fe894b7977b1cb716b76bd3bc693ec
+  - ref: refs/heads/master
+    old: 0fe29fd1cd77ffbdb8e36ec1715868d9d8011c9b
+    new: 94910d419a506a8e21333cc87ffb80db8b89d88a
