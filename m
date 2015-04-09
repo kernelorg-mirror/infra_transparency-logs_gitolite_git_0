@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 09 Apr 2015 04:20:44 -0000
-Message-Id: <160433128414.22617.18144784199868243445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Thu, 09 Apr 2015 04:46:15 -0000
+Message-Id: <160433128424.22617.3889948258327466881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/hwmon-staging
-    old: 5d1497e8ec26f4465ad3fc7084c6d43bec83f0f3
-    new: 9def866041be467c5af4b15e6824fc960d2b840d
+  - ref: refs/heads/clkevt/migrate-to-new-per-state-api
+    old: 3555b8510e96d8df1e97fc45636e968dd4e4cf72
+    new: 2236481fdf5755f870e2d53992f4b1961025ae80
