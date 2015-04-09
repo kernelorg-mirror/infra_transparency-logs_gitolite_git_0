@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Thu, 09 Apr 2015 04:46:15 -0000
-Message-Id: <160433128424.22617.3889948258327466881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 09 Apr 2015 05:10:15 -0000
+Message-Id: <160433128431.22617.5691258736555469862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/clkevt/migrate-to-new-per-state-api
-    old: 3555b8510e96d8df1e97fc45636e968dd4e4cf72
-    new: 2236481fdf5755f870e2d53992f4b1961025ae80
+  - ref: refs/heads/master
+    old: 6ae0d972664134b82a6dd164a01e8adbebeaffe3
+    new: ecc46a1780eee9d4e5dd7aaa0e7d4c10365c7050
+  - ref: refs/heads/next
+    old: 85735d76ca4ac11dd4059dfd973b4df8b42f8776
+    new: e6f34013ab1a0471ed903d4996e78cac8c1a20aa
+  - ref: refs/heads/pu
+    old: 29cf487128fabf739adf20a7efda15e8423d56f1
+    new: 8c0175bd264a9366dc876172f1e577bbca6d153f
