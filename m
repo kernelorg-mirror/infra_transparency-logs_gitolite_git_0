@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 09 Apr 2015 21:29:05 -0000
-Message-Id: <160433129356.22617.14760783738133699883@gitolite.kernel.org>
+Date: Thu, 09 Apr 2015 21:30:01 -0000
+Message-Id: <160433129364.22617.17876427062724955177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/aslr/offset2lib
-    old: 38f454f200599fd9cf65e9ba494a240dea6d518f
-    new: 4a08a3ec3a9e92784f0918960d3a4e5ccce11092
+  - ref: refs/heads/format-security
+    old: 95420c349194d1b570270ba1b1567d85461761c3
+    new: 6669b8bbde7c78a097b6e9080a15ca274334ecec
