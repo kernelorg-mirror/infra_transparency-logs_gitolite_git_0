@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 09 Apr 2015 08:56:55 -0000
-Message-Id: <160433128599.22617.16293601954150174444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 09 Apr 2015 09:27:24 -0000
+Message-Id: <160433128606.22617.2486039879492730561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/locking/core
-    old: 7bd3e239d6c6d1cad276e8f130b386df4234dcd7
-    new: 58995a9a5b292458f94a2356b8c878230fa56fe0
-  - ref: refs/heads/x86/asm
-    old: 8b3607b5b8c591d8bf045911cb7c90ecaa6e7b73
-    new: a37f34a325d90856314ccd4994e1070dcc6bdcc4
-  - ref: refs/heads/x86/cleanups
-    old: 7f99f8b94c9355acdb14f1be28cb19aac741da68
-    new: b44915927ca88084a7292e4ddd4cf91036f365e1
+  - ref: refs/heads/for-mfd-next
+    old: ba867bc60a44cb8519b7d674c8ab37d139da6910
+    new: e554a99ee8d09132e80dc467433c9a4df9054645
