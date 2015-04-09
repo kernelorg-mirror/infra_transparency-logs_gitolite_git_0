@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
-Date: Thu, 09 Apr 2015 21:31:54 -0000
-Message-Id: <160433129484.22617.11083070716103164375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 09 Apr 2015 21:32:00 -0000
+Message-Id: <160433129494.22617.11298012897187133255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/misc
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/exec_domain_rip_v1
-    old: 0000000000000000000000000000000000000000
-    new: b86e38a1300e012bce4e4ea38c66cd7185651904
+  - ref: refs/heads/nak/devtmpfs-safe
+    old: 21169571844981f5445f28cd149abc44eec15143
+    new: d55953deef6f5db09742e7a2e9882bb9073086fb
