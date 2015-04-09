@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Thu, 09 Apr 2015 01:02:24 -0000
-Message-Id: <160433128340.22617.4635136499902103226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Thu, 09 Apr 2015 01:44:17 -0000
+Message-Id: <160433128351.22617.17038739973583098364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/extcon-next
-    old: 66bee35f29683fc4a9a530a1c56a0ec45e3f7d72
-    new: f9471ff9a895eda926f0ca7b055acc27abed6235
+  - ref: refs/tags/rcar-gen2/v1.9.3
+    old: 0000000000000000000000000000000000000000
+    new: b8c95e74917270c92dbd843acb3fe14c14fbd007
+  - ref: refs/heads/bsp/v3.10.31-ltsi/rcar-gen2-1.9.3
+    old: 0000000000000000000000000000000000000000
+    new: 8928901d1e750d470389276320a81bce4b922e6a
