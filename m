@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Fri, 10 Apr 2015 15:54:30 -0000
-Message-Id: <160433130478.22617.14473596843767183294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 10 Apr 2015 15:56:23 -0000
+Message-Id: <160433130486.22617.5639750800491291015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/multiplatform-4.0-next
-    old: 1431dcc75b9bcbbd30269c8a94ebe19bbe3d1d73
-    new: f5dcf4e38be6aa2da72f5b238864e5d3d03eadf3
+  - ref: refs/heads/misc
+    old: a776e39416cc4580b5a1688c3e44258888955996
+    new: cad2e03d8607793fd71a830b4b41fc8e9e9995ea
