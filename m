@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 10 Apr 2015 20:24:47 -0000
-Message-Id: <160433130677.22617.16556498482049252779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Fri, 10 Apr 2015 20:27:19 -0000
+Message-Id: <160433130687.22617.3453796862205645043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/for-4.1/sensor-hub
-    old: 62fad137bb1fc1dd08352aba18e7e13d0d682ef3
-    new: b2eafd7282fdfd148fc09032540b0ff42bfedfbf
-  - ref: refs/heads/for-next
-    old: b48800fbdb186e909c4d5b1ac391452ad04fe95f
-    new: e7f236eb0af94052832468029f39d3656206e93f
+  - ref: refs/heads/master
+    old: a89d5329d414c601c220505c5173afecb4438dba
+    new: 943c30de80aea38b81159f250e3087830f2ca31e
