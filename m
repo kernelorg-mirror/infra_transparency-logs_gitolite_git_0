@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/stm32
-Date: Fri, 10 Apr 2015 14:41:28 -0000
-Message-Id: <160433130357.22617.6243554937290913918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 10 Apr 2015 14:53:01 -0000
+Message-Id: <160433130364.22617.5623666615851771995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/stm32
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/dev/stm32_v6
-    old: 0000000000000000000000000000000000000000
-    new: b0eeb2b0208b6b6dc07e5476b4e7b146b71068e3
+  - ref: refs/heads/misc
+    old: eef77801b56b098cd7e1daf8a03854dd203a051c
+    new: d09c78f8f3ab6dc77dd12049447921ba4a132bc2
