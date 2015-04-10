@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 10 Apr 2015 17:06:04 -0000
-Message-Id: <160433130507.22617.1782126472198839498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 10 Apr 2015 17:22:51 -0000
+Message-Id: <160433130515.22617.3744593340622739275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 3b10db23c0411524357c5834731df2e24897b53b
-    new: 2bbd681ba2bfa0f3805fb541b0840b96893c5727
-  - ref: refs/heads/master
-    old: 06e5801b8cb3fc057d88cb4dc03c0b64b2744cda
-    new: f22e6e847115abc3a0e2ad7bb18d243d42275af1
+  - ref: refs/heads/topic/core
+    old: 6553bf06a369683408895b87e5172aa99a9266bd
+    new: a5053a8e200e865ab786384df3f985a3cbb346fe
+  - ref: refs/heads/topic/fsl
+    old: 6ffa84df2b26b1ba78f6a55b373b9513c93017d6
+    new: fba854b6e1fdc5cf8f3fdaf68fcb8779bcc30ec4
+  - ref: refs/heads/topic/fsl-ssi
+    old: 299e7e97cc33d2d8894250ae2a3101bfb5670141
+    new: ca2641891d8f0503f166502d168690c1e7d38e49
