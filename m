@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 11 Apr 2015 00:32:25 -0000
-Message-Id: <160433130901.22617.15396114411332678105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 11 Apr 2015 01:08:32 -0000
+Message-Id: <160433130909.22617.13665751672304469421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 55291066ff75ff75f1c75a8444369ba044615bb3
-    new: 06df5800665fbaf71fd0628d7b938109c73e5dde
+  - ref: refs/heads/master
+    old: cfc4957b46d78115351ad6ff3ce0cd0da7b83730
+    new: 3259b12ae1c79c146809829412ddc0d11a1b8e26
