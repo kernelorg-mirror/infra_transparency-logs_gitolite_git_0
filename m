@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sun, 12 Apr 2015 11:54:46 -0000
-Message-Id: <160433131433.22617.9709792824848720085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sun, 12 Apr 2015 13:51:57 -0000
+Message-Id: <160433131439.22617.13788159134347116973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/fix/fsl-ssi
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pcm512x-urgent
-    old: 14f0413ce3c400a74213a861bc8f47dca5e4d231
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/debugfs
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rt86
-    old: c517d838eb7d07bbe9507871fab3931deccff539
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 32b262a1632cca0abe280c50e0b0d84a13c2530c
+    new: 5600f73afd221716a8f7b4f6247c30fe015d524d
