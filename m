@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
-Date: Mon, 13 Apr 2015 12:58:02 -0000
-Message-Id: <160433132513.22617.16271577607004609225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 13 Apr 2015 13:00:06 -0000
+Message-Id: <160433132520.22617.3558964813685574254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/build
-    old: d72a1039cef6978ff335c78ecd337d1aeaa20a0f
-    new: f3ab043c620574344afb4d34dffe82e8258522be
+  - ref: refs/heads/rcu/dev
+    old: 265f40690e3a96f700640b5176aca87e7c1e24e1
+    new: 99bf254f8f6ac77222e98c95535ad38512ee9e34
+  - ref: refs/heads/dev.2015.04.13a
+    old: 0000000000000000000000000000000000000000
+    new: 99bf254f8f6ac77222e98c95535ad38512ee9e34
