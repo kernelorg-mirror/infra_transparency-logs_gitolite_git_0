@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Mon, 13 Apr 2015 04:30:48 -0000
-Message-Id: <160433131890.22617.6067636780659423925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Mon, 13 Apr 2015 05:01:37 -0000
+Message-Id: <160433131897.22617.3184596123077142121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
   - ref: refs/heads/for-next
-    old: a448f8f1b744611fb1867ea811170cca2a9a6588
-    new: 6a63ef064b2444883ce8b68b0779d0c739d27204
-  - ref: refs/heads/xfs-misc-fixes-for-4.1-3
-    old: 0000000000000000000000000000000000000000
-    new: 21c3ea18819b5f650c75f59a0457415bc05d2b17
+    old: b4dd93cb44090c8c295d09982b13a70c5d839236
+    new: bb30b042fe33ad384bc86661b5a022cfc77ee8c9
