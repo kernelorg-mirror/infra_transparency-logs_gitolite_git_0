@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 13 Apr 2015 10:57:58 -0000
-Message-Id: <160433132357.22617.5719609346448624305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 13 Apr 2015 11:33:23 -0000
+Message-Id: <160433132368.22617.251922045132485618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/renesas-drivers-2015-03-16-v3.19-rc4
-    old: 21b3f56ea9f6390013d8dffe35afe958a3b7d56a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core/rcu
+    old: 4bfe186dbe0a058680e4bfb0d673194f0ceaffd4
+    new: 590ee7dbd569a012df705a5204fc5f1066f52b8c
