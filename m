@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 13 Apr 2015 03:18:46 -0000
-Message-Id: <160433131866.22617.15230879546257328892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Mon, 13 Apr 2015 04:11:44 -0000
+Message-Id: <160433131875.22617.1598576729888445813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
   - ref: refs/heads/master
-    old: 8dbcedd702fe9cd51731c203626c90f200992d20
-    new: a6721909c2d0b751b1bd5e16556a9be821ec6d41
-  - ref: refs/heads/next
-    old: 8dbcedd702fe9cd51731c203626c90f200992d20
-    new: a6721909c2d0b751b1bd5e16556a9be821ec6d41
+    old: 828d265c785670377a1bf31bce175d723ffef0dc
+    new: 4413914418e0180250a49b9b530cbec0bff05ba7
