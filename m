@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 13 Apr 2015 23:38:20 -0000
-Message-Id: <160433133567.22617.9961911585906669970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 13 Apr 2015 23:51:20 -0000
+Message-Id: <160433133575.22617.1789987875080838451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/please-pull-pstore
+  - ref: refs/heads/at91/cleanup4_bis
     old: 0000000000000000000000000000000000000000
-    new: 5bde1d6c7c44f3110ec5b80168aec5ec8a66080b
+    new: 2e57dc087c27b8b0bd4a9e5f2c6f28f3cd0b47ff
