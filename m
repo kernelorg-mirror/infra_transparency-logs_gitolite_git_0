@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
 Date: Mon, 13 Apr 2015 16:11:47 -0000
-Message-Id: <160433132958.22617.5828761349030635692@gitolite.kernel.org>
+Message-Id: <160433132968.22617.9808081723278097844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: aeb9a30ba4e99bfaf33a0986562766d8480a3e4c
-    new: 9ff89c5d9c6ca57d7fe683ee5d74229198080075
+  - ref: refs/heads/seccomp/tip
+    old: 903f7a21b5c4d38e5a4a77be25be2743357d49b7
+    new: 6f2c511e6715df0326a4778cc440313d4bb6ec1d
