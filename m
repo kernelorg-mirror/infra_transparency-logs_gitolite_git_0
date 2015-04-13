@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Mon, 13 Apr 2015 13:06:00 -0000
-Message-Id: <160433132550.22617.8325886636813966281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 13 Apr 2015 13:19:46 -0000
+Message-Id: <160433132558.22617.15209741060610661475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/build
-    old: 1d31088f727508657dedb8fb001be2b0b50ecc98
-    new: 311b006751bde3ad1f5e835895b589ed764f6975
+  - ref: refs/tags/spi-v4.1
+    old: 0000000000000000000000000000000000000000
+    new: 75f6944690c55b7b564110688cfc7e360923b42f
