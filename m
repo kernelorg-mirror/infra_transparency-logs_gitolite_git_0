@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 13 Apr 2015 01:50:03 -0000
-Message-Id: <160433131813.22617.1512863200111940890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 13 Apr 2015 01:50:48 -0000
+Message-Id: <160433131823.22617.11503592692293966599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/io-threads
-    old: 8b34aeef5f3620fbdd3ca20684062109c0846e90
-    new: e9e967e2999911bed30112532c4ae48c6ec3fb83
+  - ref: refs/tags/v4.0
+    old: 0000000000000000000000000000000000000000
+    new: f68c461e712a798548ba3d976523209e7d775418
+  - ref: refs/tags/v4.0-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2191b3832b01c9d2cee0c1a85c46c187a8d02035
