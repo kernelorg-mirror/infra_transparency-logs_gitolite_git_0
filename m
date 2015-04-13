@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Mon, 13 Apr 2015 10:11:11 -0000
-Message-Id: <160433132295.22617.16466211249919691832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 13 Apr 2015 10:16:00 -0000
+Message-Id: <160433132305.22617.14557530733633942173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/fast-xmit
-    old: 42f107062dc4c8e8c2fa01465cef4308bf0dbcda
-    new: 285254cb98f35e5d4935f900fcb69a0aa73833d7
+  - ref: refs/tags/renesas-drivers-2015-04-13-v4.0
+    old: 0000000000000000000000000000000000000000
+    new: 6a650b0fd773ecc6c76c18e1346cdb23a0c2521a
+  - ref: refs/tags/renesas-devel-20150413-v4.0
+    old: 0000000000000000000000000000000000000000
+    new: 69d41071d484c41c4613a5c1c1b84ab0fd7594d1
+  - ref: refs/tags/v4.0
+    old: 0000000000000000000000000000000000000000
+    new: f68c461e712a798548ba3d976523209e7d775418
