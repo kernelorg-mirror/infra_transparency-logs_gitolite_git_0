@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 14 Apr 2015 16:57:05 -0000
-Message-Id: <160433134242.22617.1191419980231243404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 14 Apr 2015 17:05:29 -0000
+Message-Id: <160433134253.22617.7796689687280072537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/kvm-arm64/lazy-fp-new
-    old: 0000000000000000000000000000000000000000
-    new: 87d254507e993112bc375bf2c0ee3d21c9aeeb97
+  - ref: refs/heads/for-linus
+    old: 92bac83dd79e60e65c475222e41a992a70434beb
+    new: 85a3685852d9ac7d92be9d824533c915a4597fa4
