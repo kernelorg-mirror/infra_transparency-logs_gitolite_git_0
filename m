@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mpe/linux
-Date: Tue, 14 Apr 2015 11:26:57 -0000
-Message-Id: <160433134001.22617.17847362267357811218@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 14 Apr 2015 12:01:47 -0000
+Message-Id: <160433134011.22617.1133277896071881463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/mpe/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/fixes
-    old: 1cced5015b171415169d938fb179c44fe060dc15
-    new: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
-  - ref: refs/heads/master
-    old: 1cced5015b171415169d938fb179c44fe060dc15
-    new: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
+  - ref: refs/heads/timers-nohz-for-linus
+    old: 9b01f5bf3999a3db5b1bbd9fdfd80d8d304e94ee
+    new: 1524b745406a85ba201cb25df72110c1ccac0f72
