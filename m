@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Tue, 14 Apr 2015 13:52:37 -0000
-Message-Id: <160433134135.22617.13564729702675936323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 14 Apr 2015 14:40:29 -0000
+Message-Id: <160433134146.22617.10932264814812585391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/clkevt/migrate-to-new-per-state-api
-    old: 61bc7fdb10a980fc890cad7e8146868c3efeb6fd
-    new: a912ba7d21a40b7b60462f282f5172a74b3783ac
+  - ref: refs/heads/master
+    old: dd5db227559bb6d0b94273c65e55c05211900e2a
+    new: 21acd7153f2b916de5ee32d33f61bdb034677df0
