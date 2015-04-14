@@ -1,106 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 14 Apr 2015 10:38:48 -0000
-Message-Id: <160433133957.22617.3132471423799783667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 14 Apr 2015 10:50:50 -0000
+Message-Id: <160433133968.22617.2272583778258391110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/fix/fsl-dspi
-    old: e689d6df8257f92abf59e93736632b79c9b2aa66
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/img-spfi
-    old: 8543d0e72d4340001d756bd89bee70ce239e1ea5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/imx
-    old: f511ab09dfb0fe7b2335eccac51ff9f001a32e4a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rockchip
-    old: 754ec43c0184aae48f5a8c917d8282449ab564a9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: ea467326e36b496a92c677cbbed1dfd03b707aaf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm2385
-    old: b716c4ffc6a2b0bfbcf9619880f335be11b65708
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm2835
-    old: 704f32d48af221fd6d6ffcafe679f04ddcf5e7f6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm53xx
-    old: b3e7766bc459af941c311a3cb03f2082b2fe60ba
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bitbang
-    old: 232a5adc5199891efde6c844fd15b8d4d18245e6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/blackfin
-    old: 057f6061a1972b0d63383cbbbb98795e8ef0a752
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/cadence
-    old: 38b6484e5b7be96ec93ec2c29b752b7d9540e9d4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 22de3ef94bd191537227a7f1bb0908f368601f03
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw
-    old: 207cda93f0446c2da5461a37252c7468ddc1c2bc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/err
-    old: ff61eb422024a4614f898c1c73625e222b219a5d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-cspi
-    old: 7f43a87e06e2f19892ff3f278e0181cbf9901b15
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: 63031ed6b8bd69d4baff6a46f5c9b79b51bd1eaa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/img-spfi
-    old: 8c2c8c03cdcb9b0a75b5585e611715fdd8096c38
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: e8361f70a85c3ecd8d5b971d4d8abcbb0f8586de
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/of-id
-    old: 09355402325819675027eda25aba7026a325390c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap-100k
-    old: db91841b58f9ad0ecbb81ed0fa496c3a1b67fd63
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap-uwire
-    old: d4f9dcd1ac94e61e097951fd3dfb1cdf000a2660
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pl022
-    old: 7183d1ebda477c48e5f51f854a766c96b6c0e142
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pm
-    old: ea022bbb0090975a21c581d8405fbe90043a6eda
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: eecacf73a40f37e74dc9d0453283c79b91f34d51
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qup
-    old: 612762e82ae6058d69b4ce734598491bf030afe7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rockchip
-    old: 76b17e6e4923e4138ed9a4d480cba148ff239dc9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rspi
-    old: c9bc3e8bf04225968f1cee34b50216263ed58000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: 0744ea2a01cb75a750e8594b046102fc68fa45b3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sc18is602
-    old: b4e27545224e263d271a9d9aa8763357a7e40eaa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev
-    old: 956b200a846e324322f6211034c734c65a38e550
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev-test
-    old: 30061915be6e3a2c2a4bc4f22a229d4eb7b7cc65
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: bca537e81493f11e99cc47ed7eb7d179410ee762
+    new: d9d26aeb01578ce9f80e8129052f9539d0b85cc8
