@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Tue, 14 Apr 2015 12:43:43 -0000
-Message-Id: <160433134059.22617.18199768168788919732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 14 Apr 2015 12:53:02 -0000
+Message-Id: <160433134065.22617.7734250686410006459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/backlight-for-linus-4.1
-    old: 0000000000000000000000000000000000000000
-    new: c66a29eb902216e0aa5de293b2bb1ee952a6d146
+  - ref: refs/heads/bleeding-edge
+    old: 518b4e272d99dcb13699b229ea480bc845c141f6
+    new: b07576ab4d6eb0469d0ebce79c2eb45633c3cd5d
