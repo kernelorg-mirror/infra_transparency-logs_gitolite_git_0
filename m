@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 14 Apr 2015 12:57:02 -0000
-Message-Id: <160433134092.22617.8911530315331448631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 14 Apr 2015 13:28:10 -0000
+Message-Id: <160433134099.22617.4779554471569701841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: daa83f1214961a1ea87abd920a96f7c872c3bad4
-    new: 4768ed96ab8b7464cb9223725d5f268ca20b6f7b
+  - ref: refs/heads/clkevt/migrate-to-new-per-state-api
+    old: 2236481fdf5755f870e2d53992f4b1961025ae80
+    new: 61bc7fdb10a980fc890cad7e8146868c3efeb6fd
