@@ -1,58 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 14 Apr 2015 15:58:59 -0000
-Message-Id: <160433134212.22617.9494793556138563376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 14 Apr 2015 16:08:52 -0000
+Message-Id: <160433134221.22617.1198340640121832537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/gfs2-merge-window
-    old: 0000000000000000000000000000000000000000
-    new: 66810bce27d7a5dd362920b311a2619b96d715dd
-  - ref: refs/tags/next-20150223
-    old: 0000000000000000000000000000000000000000
-    new: 3460e9ab039edefd6237f714c9a8dadf8dbb8cc3
-  - ref: refs/tags/next-20150224
-    old: 0000000000000000000000000000000000000000
-    new: d6fa655ce1a1695263c52152c4cfb09f680f7ad7
-  - ref: refs/tags/next-20150225
-    old: 0000000000000000000000000000000000000000
-    new: a527bba66fa43ae536cf33b6b67296e7ccd7d1f2
-  - ref: refs/tags/next-20150330
-    old: 0000000000000000000000000000000000000000
-    new: 7cd36f3f6ace9dc960fd01043dd86f8857830573
-  - ref: refs/tags/next-20150408
-    old: 0000000000000000000000000000000000000000
-    new: a561041ebb8327c2988616edf6ca5250182f7595
-  - ref: refs/tags/next-20150413
-    old: 0000000000000000000000000000000000000000
-    new: 22db78d0d08f31d713ff76566390d6d336202ff6
-  - ref: refs/tags/v4.0
-    old: 0000000000000000000000000000000000000000
-    new: f68c461e712a798548ba3d976523209e7d775418
-  - ref: refs/tags/v4.0-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2e0c59488ed2cd9f563dbbc0c8dadf1ff6d985d8
-  - ref: refs/tags/v4.0-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 548a887e1f1437a60c5a3f6cbe6a076a8741aacc
-  - ref: refs/tags/v4.0-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 4288c7642bbc65e806cba72ea7d6fe3d210e381e
-  - ref: refs/tags/v4.0-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 327b326bcb2d2426d3727ba473d89c30a55b0dbb
-  - ref: refs/tags/v4.0-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 44138dfa09632152f3f52720bc07158d74949414
-  - ref: refs/tags/v4.0-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 560a83984c7d32dd40027c9920d3997d519e94a7
-  - ref: refs/tags/v4.0-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 2191b3832b01c9d2cee0c1a85c46c187a8d02035
+  - ref: refs/heads/master
+    old: b79013b2449c23f1f505bdf39c5a6c330338b244
+    new: 31f7dc796998d2967e999a0f9229d8a50c7b348d
