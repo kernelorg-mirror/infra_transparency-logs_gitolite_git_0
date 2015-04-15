@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 15 Apr 2015 19:03:48 -0000
-Message-Id: <160433135279.22617.7608618577435350639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 15 Apr 2015 19:08:12 -0000
+Message-Id: <160433135289.22617.5878446044900415365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: c7f94520e988c9313c09e2768874c99d3b062dcc
-    new: c1c21f4e60ed4523292f1a89ff45a208bddd3849
+  - ref: refs/heads/for-next
+    old: f1d36c2d711166aaa84f373d895c255647bb74fd
+    new: bb668734c4c960c8f61f017585b323b97e5f47b5
