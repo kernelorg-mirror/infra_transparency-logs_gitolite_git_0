@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y
-Date: Wed, 15 Apr 2015 15:24:53 -0000
-Message-Id: <160433135058.22617.10771533131764879939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
+Date: Wed, 15 Apr 2015 15:27:30 -0000
+Message-Id: <160433135069.22617.10834131177200432732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: lizf
-repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y
+repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
 changes:
-  - ref: refs/heads/linux-3.4.y
-    old: 28895317f9a7d726cd13fc9b5447cb5dcb5cd22c
-    new: 56b48fcda5076d4070ab00df32ff5ff834e0be86
-  - ref: refs/tags/v3.4.107
-    old: 0000000000000000000000000000000000000000
-    new: 17147d93d16434bc224a0b4d2aa8f3cab0144c2b
+  - ref: refs/heads/master
+    old: 7ce75f1e04fa9e428d2767ab6b68cf3d9bebcc0a
+    new: 0b38a5e578410bd569ce4f49f523caaded72c815
