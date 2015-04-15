@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 15 Apr 2015 10:01:23 -0000
-Message-Id: <160433134886.22617.16672163518003263637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Wed, 15 Apr 2015 10:02:41 -0000
+Message-Id: <160433134893.22617.2998138651515334914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/stable/for-linus-4.1
+  - ref: refs/heads/thp/refcounting/v5
     old: 0000000000000000000000000000000000000000
-    new: 0b97b03d88b40bfbd7ff0e069186a137d9786d43
+    new: d8c03cf9e17c0739cd2ecb380916a0be3cd2a019
