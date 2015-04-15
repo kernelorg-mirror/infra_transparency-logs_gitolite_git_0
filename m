@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 15 Apr 2015 16:03:04 -0000
-Message-Id: <160433135121.22617.17345971340472016457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 15 Apr 2015 16:06:49 -0000
+Message-Id: <160433135132.22617.3636034989844286438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 2bbd681ba2bfa0f3805fb541b0840b96893c5727
-    new: c7f94520e988c9313c09e2768874c99d3b062dcc
-  - ref: refs/heads/master
-    old: f22e6e847115abc3a0e2ad7bb18d243d42275af1
-    new: bb0fd7ab0986105765d11baa82e619c618a235aa
+  - ref: refs/heads/fix/rcar
+    old: 2f78dd7f40264697afed4c2ac0890df8f0588e49
+    new: d1acba2fdebb449bad01e7cf77a9f9730dfaca6e
+  - ref: refs/heads/topic/intel
+    old: a5e5e12bd4ed5cd1123ace4300b5c07230fbf21e
+    new: ebec996aa3593516c81de87992b7c6baf97da34f
+  - ref: refs/heads/fix/qcom
+    old: 0000000000000000000000000000000000000000
+    new: 96f05be37f4ece1dffba92d4ae079a486a4cf6df
