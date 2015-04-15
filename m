@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 15 Apr 2015 04:19:41 -0000
-Message-Id: <160433134740.22617.6452878434771956223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
+Date: Wed, 15 Apr 2015 04:22:58 -0000
+Message-Id: <160433134748.22617.17184200319108756235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: vapier
+repo: pub/scm/linux/kernel/git/vapier/blackfin
 changes:
-  - ref: refs/heads/master
-    old: 2481bc75283ea10e75d5fb1a8b42af363fc4b45c
-    new: bb0fd7ab0986105765d11baa82e619c618a235aa
+  - ref: refs/heads/headers
+    old: c28f41d7bb080caaf04eb7779ebcbe87bba17333
+    new: f327dc60c6ab96b16442382e4e624d22b1841b57
