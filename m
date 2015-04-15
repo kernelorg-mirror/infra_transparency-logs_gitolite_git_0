@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 15 Apr 2015 07:34:17 -0000
-Message-Id: <160433134821.22617.9686649499857298114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 15 Apr 2015 07:44:58 -0000
+Message-Id: <160433134828.22617.13892848484652636053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 35f5ce212026a7456946d58c078b02d1794e5ed2
-    new: fb5e230888b2b734a061e853b3729acdaae7a537
-  - ref: refs/tags/next-20150415
-    old: 0000000000000000000000000000000000000000
-    new: 1d6784e5e9c625a97ef86d259d904143cbb1c213
+  - ref: refs/heads/dev-queue
+    old: 1600c392cbd1c750e4a179ca36e1748f6aad0c68
+    new: 9ef4e3cb4bb47f966eed7f72354a4eeef48615b5
