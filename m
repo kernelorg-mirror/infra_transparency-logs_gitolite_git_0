@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 15 Apr 2015 02:13:53 -0000
-Message-Id: <160433134695.22617.6858273192400046840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Wed, 15 Apr 2015 02:17:55 -0000
+Message-Id: <160433134702.22617.5886302103010306927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/master
-    old: 6c8a53c9e6a151fffb07f8b4c34bd1e33dddd467
-    new: 8691c130fae136bb2b7d0554422a2dff4c6ac169
+  - ref: refs/heads/n900-camera
+    old: c113c59e69353b316ca07781364bc9828806146f
+    new: 9679564fd2b4bb6de850b35da47219b15bdbaa65
