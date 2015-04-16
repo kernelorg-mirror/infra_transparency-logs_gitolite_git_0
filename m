@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 16 Apr 2015 17:21:04 -0000
-Message-Id: <160433136202.22617.1015472754509413146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 16 Apr 2015 17:26:32 -0000
+Message-Id: <160433136212.22617.9892689906100163560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/for_linus
-    old: 6981498d7956e3177b6f74926aa4a5c2a45b4edb
-    new: 3adc12e9648291149a1e3f354d0ad158fc2571e7
+  - ref: refs/tags/scsi-misc
+    old: afd45fdb42bb690fbe7ce90f204dff249e40cda0
+    new: 1d175aeaf611205ae3621165e949dd7924213509
