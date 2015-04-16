@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Thu, 16 Apr 2015 12:51:21 -0000
-Message-Id: <160433135966.22617.3046364877749989898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 16 Apr 2015 13:01:37 -0000
+Message-Id: <160433135973.22617.3446360646512920070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6a63ef064b2444883ce8b68b0779d0c739d27204
-    new: 542c311813d5cb2e6f0dfa9557f41c829b8fb6a0
-  - ref: refs/heads/xfs-dio-extend-fix
-    old: 0000000000000000000000000000000000000000
-    new: 0cefb29e6a63727bc7606c47fc538467594ef112
+  - ref: refs/heads/i2c/attach_adapter_removal_with_arm_compile-experimental
+    old: ba9a5b1aff649006bfff8f6c4f5ae98d18b9ac3b
+    new: 4671664a9d116506f594dcbd6e69e4a485c7c738
