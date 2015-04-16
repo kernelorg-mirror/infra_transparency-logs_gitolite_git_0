@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Thu, 16 Apr 2015 09:50:37 -0000
-Message-Id: <160433135847.22617.16808834790447986846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 16 Apr 2015 10:06:49 -0000
+Message-Id: <160433135858.22617.3808911399563357278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/hrtimer/drop-hrtimer-active-calls
-    old: ec8e4b839d2fd6725511fa30fc8e1b2f18ee7c25
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/timer/hrtimer-for-each-active-base
-    old: e3e13f0203bed5412ecb6e39893af5bd3c75d0e5
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched/urgent
+    old: 746db9443ea57fd9c059f62c4bfbf41cf224fe13
+    new: 2df8406a439bdeacbb5b74bbf91c376447d447dc
+  - ref: refs/heads/x86/urgent
+    old: 22ef882e6b5bd2bf668d10b1e2be3dc2fc365b99
+    new: 6a16dda86ebbcfe690c753c3fb469b4f9ad5a5ef
