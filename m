@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 16 Apr 2015 13:01:37 -0000
-Message-Id: <160433135973.22617.3446360646512920070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
+Date: Thu, 16 Apr 2015 13:15:21 -0000
+Message-Id: <160433135981.22617.10783212302546216493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux
 changes:
-  - ref: refs/heads/i2c/attach_adapter_removal_with_arm_compile-experimental
-    old: ba9a5b1aff649006bfff8f6c4f5ae98d18b9ac3b
-    new: 4671664a9d116506f594dcbd6e69e4a485c7c738
+  - ref: refs/heads/for-kirill
+    old: 0000000000000000000000000000000000000000
+    new: f3de79f90b3efb7b4dc9ad0441adef9281f367ac
