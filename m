@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 16 Apr 2015 20:48:03 -0000
-Message-Id: <160433136403.22617.17881560378257785050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Thu, 16 Apr 2015 20:55:42 -0000
+Message-Id: <160433136410.22617.3418551907489911286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 64470f5978e636a0b0ca9b48195809cf2f5070f4
-    new: 84fce9db4d7eaebd6cb2ee30c15da6d4e4daf846
+  - ref: refs/heads/master
+    old: f22e6e847115abc3a0e2ad7bb18d243d42275af1
+    new: a83f5d6a11ced6f43ec467a95fe8cc76e1c96cfd
