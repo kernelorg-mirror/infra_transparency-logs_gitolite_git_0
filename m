@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Fri, 17 Apr 2015 21:25:16 -0000
-Message-Id: <160433137537.22617.9087927604620715629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 17 Apr 2015 21:31:05 -0000
+Message-Id: <160433137545.22617.17325489463607627678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/socfpga_for_next_arria10
-    old: 21a780fbd4085ad92d7ab51fd2499f69b2f76f0d
-    new: 5181995c5277f28bc1c2114e9d670b0d713d9730
+  - ref: refs/heads/master
+    old: e076b7c1343e0810880e6b909445f06921f31067
+    new: 04b7fe6a4a231871ef681bc95e08fe66992f7b1f
