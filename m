@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Fri, 17 Apr 2015 18:36:32 -0000
-Message-Id: <160433137346.22617.656376917131961296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 17 Apr 2015 18:43:27 -0000
+Message-Id: <160433137356.22617.4018785124863977867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-linus
-    old: 453dcdb5ba048011d823cd31710f78ce2fd57da3
-    new: 7d3beab16dd9eee86bb1a4dd05b51159fc7772f0
-  - ref: refs/heads/next
-    old: b0820254ee690469f3882467f713cbd882b0e93b
-    new: fb3844d034b852f95090882d041cc1f5c8d07d61
+  - ref: refs/heads/rawhide
+    old: 119ebc97565bdb547b07420eb3101c9f181eee2d
+    new: 924e3b47aa8202361636a25b27d86a2dc78740d0
+  - ref: refs/tags/kernel-4.1.0-0.rc0.git7.1.fc23
+    old: 0000000000000000000000000000000000000000
+    new: 1257ac49cb91986156c44bf4ad7715432f0d99c1
