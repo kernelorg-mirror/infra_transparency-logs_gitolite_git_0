@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 17 Apr 2015 21:32:00 -0000
-Message-Id: <160433137552.22617.6376211324612707235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
+Date: Fri, 17 Apr 2015 21:59:14 -0000
+Message-Id: <160433137559.22617.6588791350275954541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: glikely
+repo: pub/scm/linux/kernel/git/glikely/linux
 changes:
-  - ref: refs/heads/pu
-    old: f4f95923691efacc78ab5354c09c05836f7544d6
-    new: 4efb9cd82f7539f7fbf44e950c0b2ac078b13142
+  - ref: refs/tags/devicetree-for-linus
+    old: 0261878d48fdd380e30d2564c2b72094252f4742
+    new: 60f44e8727f8d07baea5e0f741bdf3ac5b3cd14d
