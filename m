@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 17 Apr 2015 17:33:51 -0000
-Message-Id: <160433137252.22617.6367742933799574207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 17 Apr 2015 17:39:42 -0000
+Message-Id: <160433137260.22617.8421305071082908882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: c3ffe6d2c9733729307799a60e1ae09a9878e697
-    new: 8b86a61da37cbbcf4bd6e87fda494a59b1cf16c4
+  - ref: refs/heads/rawhide
+    old: fcc8d8678b602a2cc9946c107182017add9d6623
+    new: 119ebc97565bdb547b07420eb3101c9f181eee2d
+  - ref: refs/tags/kernel-4.1.0-0.rc0.git6.1.fc23
+    old: 0000000000000000000000000000000000000000
+    new: 7639b960eb69810db80ce22fe01c451467d03025
