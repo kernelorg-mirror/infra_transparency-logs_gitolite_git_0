@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/misc-tests
-Date: Fri, 17 Apr 2015 21:18:46 -0000
-Message-Id: <160433137517.22617.4062870348500800377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Fri, 17 Apr 2015 21:23:10 -0000
+Message-Id: <160433137527.22617.6305683088549553938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/misc-tests
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: 6522dfcac5dfbf2ad31920d529a2a42d57359b6f
-    new: b4c19321394d0de16282ea0a02f53af0643ee25c
+  - ref: refs/heads/socfpga_for_next_arria10
+    old: 7d77123b1bf6cddc06cde76732ecc2bc37fbe510
+    new: 21a780fbd4085ad92d7ab51fd2499f69b2f76f0d
