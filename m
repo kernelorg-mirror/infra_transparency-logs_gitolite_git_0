@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Fri, 17 Apr 2015 09:01:53 -0000
-Message-Id: <160433136725.22617.732883240340851547@gitolite.kernel.org>
+Date: Fri, 17 Apr 2015 09:02:21 -0000
+Message-Id: <160433136733.22617.15945794302614810186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,30 +11,51 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/master
-    old: d790be3863b28fd22e0781c1a3ddefcbfd5f7086
-    new: 4fc8adcfec3da639da76e8314c9ccefe5bf9a045
-  - ref: refs/heads/pl08x-dma
-    old: a8e16fc6386205fe147ef22280ef8a7f1b35d389
-    new: c1e66a9107e4df50c5bd79f6908352e556882b86
-  - ref: refs/heads/st-sensors
-    old: 7b91f003f4e1dc5e1f803557a600588002a78691
-    new: 2afd75a79a033e79bb97746fd75e7b1ba61f500f
-  - ref: refs/heads/stmpe
-    old: 8fe9cc13f5918cc1fab114639a11684c2ef7d610
-    new: f689bbcc00360ed473085f769b93871e5a9c12c4
-  - ref: refs/heads/tc3589x-devicetree
-    old: 7f6908397a0cd11ec14cd1528115039a6dc08031
-    new: 9f6940864ff4724cba664bf767b13bf9d7e6f3a3
-  - ref: refs/heads/ux500-core
-    old: 29417fe80ad2fd4f62f00dcca96c7198870e5642
-    new: e052f191ab47072d043e03641ca64a46b04d4fa9
-  - ref: refs/heads/ux500-devicetree-cleanup
-    old: bfa6fdb62e4cad7a9376eefa6da8ea2d29e2adc8
-    new: e790dbf89f41eb93565e5ff842b15d6358b54f94
-  - ref: refs/heads/defconfig
+  - ref: refs/tags/v3.19
     old: 0000000000000000000000000000000000000000
-    new: f389a4861681297129db5a18dd42b981ba44f215
-  - ref: refs/heads/stmpe-cleanup
+    new: e24f071559c7a928a3033e9fe9f68e52f4f6ec01
+  - ref: refs/tags/v3.19-rc1
     old: 0000000000000000000000000000000000000000
-    new: 121f96efb865b561f3c5fd963859dd2b168a3acc
+    new: 30c0735c980547061c94ed4ff4e3e6a0b9611ac4
+  - ref: refs/tags/v3.19-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
+  - ref: refs/tags/v3.19-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
+  - ref: refs/tags/v3.19-rc4
+    old: 0000000000000000000000000000000000000000
+    new: b615659d48a613fd2cc6fd8b5f35194ff00d0b61
+  - ref: refs/tags/v3.19-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
+  - ref: refs/tags/v3.19-rc6
+    old: 0000000000000000000000000000000000000000
+    new: d84422ebc1dc4397355e56ea36a8605089afd12a
+  - ref: refs/tags/v3.19-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 9d9ad3a9bd1afe27724b287052dccc0cf87eb6d3
+  - ref: refs/tags/v4.0
+    old: 0000000000000000000000000000000000000000
+    new: f68c461e712a798548ba3d976523209e7d775418
+  - ref: refs/tags/v4.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2e0c59488ed2cd9f563dbbc0c8dadf1ff6d985d8
+  - ref: refs/tags/v4.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 548a887e1f1437a60c5a3f6cbe6a076a8741aacc
+  - ref: refs/tags/v4.0-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 4288c7642bbc65e806cba72ea7d6fe3d210e381e
+  - ref: refs/tags/v4.0-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 327b326bcb2d2426d3727ba473d89c30a55b0dbb
+  - ref: refs/tags/v4.0-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 44138dfa09632152f3f52720bc07158d74949414
+  - ref: refs/tags/v4.0-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 560a83984c7d32dd40027c9920d3997d519e94a7
+  - ref: refs/tags/v4.0-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2191b3832b01c9d2cee0c1a85c46c187a8d02035
