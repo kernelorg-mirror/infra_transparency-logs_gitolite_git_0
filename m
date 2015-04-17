@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
-Date: Fri, 17 Apr 2015 14:50:15 -0000
-Message-Id: <160433137139.22617.2101230673662739393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Fri, 17 Apr 2015 15:06:55 -0000
+Message-Id: <160433137148.22617.17403636004045581422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: glikely
-repo: pub/scm/linux/kernel/git/glikely/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/devicetree/next
-    old: a2166ca5f3204794e8b59f01c93a0f1564e3e138
-    new: a51e015efcbef6169af0398c743618300c245e8f
+  - ref: refs/heads/master
+    old: f800c25b7a762d445ba1439a2428c8362157eba6
+    new: 54e514b91b95d6441c12a7955addfb9f9d2afc65
+  - ref: refs/heads/might-rebase/khugepaged-freezer-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: e75adf0bb8a937930932957aaedc4a22d2ea7475
