@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Fri, 17 Apr 2015 16:40:26 -0000
-Message-Id: <160433137215.22617.8934910494901329794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/roland/infiniband
+Date: Fri, 17 Apr 2015 17:00:01 -0000
+Message-Id: <160433137222.22617.214126210871015433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: roland
+repo: pub/scm/linux/kernel/git/roland/infiniband
 changes:
-  - ref: refs/heads/timer/migrate-running-timer-v2
-    old: 445a82f9a1e520b121ab2e4d5bd21be99e577367
-    new: 375085127e439b71c0580c8dc2d7f10330e41b0f
+  - ref: refs/heads/for-next
+    old: 8494057ab5e40df590ef6ef7d66324d3ae33356b
+    new: c1c2fef6cfb04cf30a56bb37cff40d3498d7edbf
