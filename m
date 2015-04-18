@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sat, 18 Apr 2015 19:55:12 -0000
-Message-Id: <160433138233.22617.15387803245700734214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 18 Apr 2015 20:43:09 -0000
+Message-Id: <160433138239.22617.8841716384367110739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: 8e005052f21b79f0189ad26711cfe4044b404bce
-    new: 0f0175702e2e16f05577bf71aa70cf4409d6f0b4
-  - ref: refs/heads/for-next2
-    old: 0000000000000000000000000000000000000000
-    new: bbee149a1c938614ad6b55790ed980207d95dc44
+  - ref: refs/heads/master
+    old: 04b7fe6a4a231871ef681bc95e08fe66992f7b1f
+    new: 34a984f7b0cc6355a1e0c184251d0d4cc86f44d2
