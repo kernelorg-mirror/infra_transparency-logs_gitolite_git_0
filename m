@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Mon, 20 Apr 2015 07:05:20 -0000
-Message-Id: <160433138798.22617.7501863770204885490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 20 Apr 2015 07:05:35 -0000
+Message-Id: <160433138809.22617.4331045454155392227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: holtmann
-repo: pub/scm/network/nfc/neard
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: c9ad1e8dfb3365b039ec8059a805b560447c36bc
-    new: 0ba961c0033dc80f312744dd523eabec0b416086
+    old: 322685d0aac3b64f2d9c121b35f138d2a35f6bbc
+    new: 9bd20fb44d9967ac367fe6a2c36844eab16d23ae
