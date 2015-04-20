@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 20 Apr 2015 12:26:02 -0000
-Message-Id: <160433139042.22617.13332740243593544032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Mon, 20 Apr 2015 12:38:13 -0000
+Message-Id: <160433139052.22617.17181096260499993646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/master
-    old: 6a650b0fd773ecc6c76c18e1346cdb23a0c2521a
-    new: 7d05c2ecccc4e39787b9be1b3eda7e1307864cfa
+  - ref: refs/tags/cpumask-next-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 6636b1b88880a4d3de1a2fd33ffd496a5d116d7f
