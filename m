@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
-Date: Mon, 20 Apr 2015 19:06:58 -0000
-Message-Id: <160433139460.22617.922466460275425416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 20 Apr 2015 19:17:59 -0000
+Message-Id: <160433139468.22617.15352723902068805262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/remoteproc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/remoteproc-4.1-next
-    old: 0000000000000000000000000000000000000000
-    new: b83f6939a4aaeaa14f7badea50ee35a0903712c3
+  - ref: refs/heads/master
+    old: 85a3a82533565abdf0f1550e28cafd1d5732286a
+    new: 81edaba5fbc014b752dc407e94873fb0e03a18a4
