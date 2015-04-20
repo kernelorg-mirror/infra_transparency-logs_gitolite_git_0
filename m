@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Mon, 20 Apr 2015 12:50:51 -0000
-Message-Id: <160433139063.22617.9693045518988311568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 20 Apr 2015 12:58:32 -0000
+Message-Id: <160433139069.22617.17719921668866434389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/perf/tui-cleanup-v2
-    old: 0000000000000000000000000000000000000000
-    new: 29fcd19721a4b15af5b8e02615f1764dd1d84dcf
+  - ref: refs/heads/for-next
+    old: e9894254520b079928a4f17ffcdc1a37efb0178e
+    new: d8f6ad85cbb740b7e8ca5275b12838fab685540c
