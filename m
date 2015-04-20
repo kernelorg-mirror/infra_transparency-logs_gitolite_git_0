@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Mon, 20 Apr 2015 14:25:01 -0000
-Message-Id: <160433139143.22617.12406179556959268834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Mon, 20 Apr 2015 14:30:03 -0000
+Message-Id: <160433139154.22617.11506805372514649368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/for-next
-    old: 2ea825a9f1adf7fcd155f8853b157dcfeed4972d
-    new: c4b00d27e405a4c421c170d322b68380737af660
+  - ref: refs/heads/n900-camera
+    old: 870c39cf10c274dfcf3bdf7b5fb52cba6dff5681
+    new: d43a17a4e564ce3e42c177cbf920c73438a603ca
