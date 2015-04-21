@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Tue, 21 Apr 2015 09:49:08 -0000
-Message-Id: <160433139955.22617.4036579387140622955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 21 Apr 2015 10:05:03 -0000
+Message-Id: <160433139963.22617.13514828504935696598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/autofs-5.0-stable
-    old: eea033057fe6d85b4e7a2e297ffff32e87cb5ee4
-    new: bda8dbb85df6f0bdeeb061dc8866a371677d5187
+  - ref: refs/tags/char-misc-4.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 16b4a13dd501d9d824179ffd98462c43c2f7bf47
