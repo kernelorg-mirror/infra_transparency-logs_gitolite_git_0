@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Tue, 21 Apr 2015 16:04:34 -0000
-Message-Id: <160433140203.22617.13754812224193105226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Tue, 21 Apr 2015 16:14:16 -0000
+Message-Id: <160433140210.22617.7406913973656612105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 3426bb8de3a655aa6668e92ee92eb35f0db86582
-    new: ac2b2d0c957eded5afdef9a6e0e1dc6d5aa2715e
+  - ref: refs/heads/for-next
+    old: 34f4bd6f4a73da02bb63ae5d2a01c99a21522903
+    new: 0000000000000000000000000000000000000000
