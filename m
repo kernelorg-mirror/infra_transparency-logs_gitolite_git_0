@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Tue, 21 Apr 2015 08:53:56 -0000
-Message-Id: <160433139922.22617.11873013814715260991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
+Date: Tue, 21 Apr 2015 09:19:24 -0000
+Message-Id: <160433139928.22617.14990200789287894841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: sumits
+repo: pub/scm/linux/kernel/git/sumits/dma-buf
 changes:
-  - ref: refs/heads/master
-    old: b9e5c8bc881295fcb0c05990ed215bcc4fc11988
-    new: fe68a621ecfb6d2d01980d2853ffe1f6e0655fc2
+  - ref: refs/heads/for-next
+    old: 56a4d3e2e2d4423812e44b30c880fe190bc10c44
+    new: 72449cb47b0104c32ff8fb9380ade9113375d8d1
