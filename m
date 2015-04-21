@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 21 Apr 2015 10:09:21 -0000
-Message-Id: <160433139973.22617.3843106605864466543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Tue, 21 Apr 2015 10:28:42 -0000
+Message-Id: <160433139984.22617.11716222812019500154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/tty-4.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 40b21fb5339b8843bb3c9f0e8cb9afc0975341f2
+  - ref: refs/heads/master
+    old: 6818c1016e830262ca504de998f251e132af52d7
+    new: 512d16b30a75e5d02269f9f6fbfb3ac000546f60
