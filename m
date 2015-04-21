@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 21 Apr 2015 02:20:18 -0000
-Message-Id: <160433139718.22617.6244255189651926804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Tue, 21 Apr 2015 02:34:08 -0000
+Message-Id: <160433139724.22617.16815165058933888568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
   - ref: refs/heads/master
-    old: 79319a052cb0ae862954fe9f6e606417f1698ddb
-    new: 646da63172f660ba84f195c1165360a9b73583ee
+    old: c15e19413286a6e93faea1120e13bbde3bfeb76f
+    new: 97ea6fc299cc3abf082de630bd5057f8ae33a5da
