@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 21 Apr 2015 19:51:02 -0000
-Message-Id: <160433140330.22617.8949192470462779858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ericvh/v9fs
+Date: Tue, 21 Apr 2015 19:53:25 -0000
+Message-Id: <160433140340.22617.8474253147114494724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: ericvh
+repo: pub/scm/linux/kernel/git/ericvh/v9fs
 changes:
-  - ref: refs/heads/master
-    old: 1fc149933fd49a5b0e7738dc0853dbfbac4ae0e1
-    new: 1d11437f4fd02f9b5d3749675a1232216787dcc6
+  - ref: refs/heads/v9fs-devel
+    old: f569d3ef8254d4b3b8daa4f131f9397d48bf296c
+    new: 95a16ced94be5e8d7a6f4baff17f441ada6cbd51
