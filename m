@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Tue, 21 Apr 2015 14:02:57 -0000
-Message-Id: <160433140135.22617.5357860616549993522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 21 Apr 2015 14:36:27 -0000
+Message-Id: <160433140146.22617.17869652539440426045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: 68a2913407d8defac36f381e4877507a06e57c8e
-    new: aa219a0dd7774e2454a5687e7d38e947a131cdee
+  - ref: refs/heads/master
+    old: 23446ef1e0a6eda79049a655cb1645691b129645
+    new: d3d52b20e9374a6553c7a6cbe9ff0a9e08df10f9
