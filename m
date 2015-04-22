@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Wed, 22 Apr 2015 16:01:37 -0000
-Message-Id: <160433141343.22617.12752964957483653114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Wed, 22 Apr 2015 16:03:41 -0000
+Message-Id: <160433141350.22617.14092132910899908212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/n900-camera
-    old: d43a17a4e564ce3e42c177cbf920c73438a603ca
-    new: e2b71d7b216422cc61d0ab87ac06b2bfd7dd9866
+  - ref: refs/heads/for-linus
+    old: 6d7fdb0ab351b33d4c12d53fe44be030b90fc9d4
+    new: f77303bddabf73ebccb60f613b77da391f933cf6
