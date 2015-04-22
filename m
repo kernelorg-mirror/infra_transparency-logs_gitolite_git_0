@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 22 Apr 2015 14:44:59 -0000
-Message-Id: <160433141228.22617.2709379220805533981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 22 Apr 2015 14:46:45 -0000
+Message-Id: <160433141238.22617.6173767709123123242@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/master
-    old: bb0fd7ab0986105765d11baa82e619c618a235aa
-    new: db4fd9c5d072a20ea6b7e40276a9822e04732610
+  - ref: refs/heads/fast-xmit
+    old: be41d4b2193464a3f820c084bc1fdc57466a1a0f
+    new: 7ff09e6859d26f0132e3053152327ba6ac75f32e
