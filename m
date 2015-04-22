@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 22 Apr 2015 20:06:36 -0000
-Message-Id: <160433141588.22617.13764114475129242042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 22 Apr 2015 20:19:30 -0000
+Message-Id: <160433141595.22617.13244070927718741042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/timers/core
-    old: 272325c4821f052092c41feac21f4a1a46f0ad48
-    new: 9183034879a1196714836c8142340c850c747323
+  - ref: refs/heads/rawhide
+    old: 21423c460b86f1c6d066c8461f79d6adcdd09be8
+    new: 359ba45ac47d58d61deda90b8a87643789314b74
+  - ref: refs/tags/kernel-4.1.0-0.rc0.git12.1.fc23
+    old: 0000000000000000000000000000000000000000
+    new: c195a5eca967f5979b7791bce5af6168559847e2
