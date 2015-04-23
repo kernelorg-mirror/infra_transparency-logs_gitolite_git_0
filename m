@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Thu, 23 Apr 2015 16:14:33 -0000
-Message-Id: <160433142312.22617.16304108769822606188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/realmz6/blackfin-linux
+Date: Thu, 23 Apr 2015 16:19:37 -0000
+Message-Id: <160433142323.22617.13602378148594459033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: realmz6
+repo: pub/scm/linux/kernel/git/realmz6/blackfin-linux
 changes:
-  - ref: refs/tags/please-pull-pstore
-    old: 5bde1d6c7c44f3110ec5b80168aec5ec8a66080b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
+    new: 1d016f3cca926e020e69447ff462bbcf4fd73488
