@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 23 Apr 2015 00:07:01 -0000
-Message-Id: <160433141698.22617.9905891629247801703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Thu, 23 Apr 2015 01:48:09 -0000
+Message-Id: <160433141705.22617.10591338676928343604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/linux-3.4
-    old: adecc452383b9394e75417c4516924ac00519ac0
-    new: 6c5c8d9a60702e02beedc2bd71396fdd50bdf919
+  - ref: refs/tags/xfs-for-linus-4.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 966ced320ab3b11d7c927c69dc81c7fc01fe25ee
