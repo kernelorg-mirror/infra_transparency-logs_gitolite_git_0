@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 23 Apr 2015 17:36:08 -0000
-Message-Id: <160433142398.22617.4286239453282573897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Thu, 23 Apr 2015 17:41:21 -0000
+Message-Id: <160433142405.22617.9270865548478356127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: efb9759660fb8622da1741860e736385175c8517
-    new: fcdd5f09c03bfc95f196dfa781ff447c5cbcc319
+  - ref: refs/heads/integration-4.1
+    old: c7dd5f4d39048dc075796b53aede1c5d7711c561
+    new: 9f433238891b1b243c4f19d3f36eed913b270cbc
