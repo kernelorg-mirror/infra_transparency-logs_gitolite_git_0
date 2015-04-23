@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 23 Apr 2015 12:57:44 -0000
-Message-Id: <160433142079.22617.8866593093187382946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 23 Apr 2015 13:14:28 -0000
+Message-Id: <160433142089.22617.10411059684603029206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/pwm/for-4.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: e2d929ef96db47cffc858c193040894662efada4
+  - ref: refs/heads/queue
+    old: fd1d0ddf2ae92fb3df42ed476939861806c5d785
+    new: b5cece70abcb95d640fdaceb67f16670c16125be
