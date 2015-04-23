@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Thu, 23 Apr 2015 15:52:21 -0000
-Message-Id: <160433142290.22617.1738959389596846102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 23 Apr 2015 15:52:50 -0000
+Message-Id: <160433142301.22617.10512859347820306229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/mm-deferred-meminit-v7r1
-    old: 0000000000000000000000000000000000000000
-    new: 68b24810c6e56a1f119a9328eda28201605d8085
+  - ref: refs/heads/master
+    old: 4fce14820c1b0a3fd399719f970e0c3ae40dd270
+    new: 37a06a87f20d93c2cec3db9aaf0360a322b703dd
