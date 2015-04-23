@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 23 Apr 2015 21:33:56 -0000
-Message-Id: <160433142551.22617.15514365559802550532@gitolite.kernel.org>
+Date: Thu, 23 Apr 2015 21:39:59 -0000
+Message-Id: <160433142558.22617.13585738760649076679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: snitzer
 repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
   - ref: refs/heads/wip
-    old: bd81af000dbd13681abbb907fbd6c5568dcefb67
-    new: 0dce1dd12f21422208336f2cc459ba7966f5e4e4
+    old: 0dce1dd12f21422208336f2cc459ba7966f5e4e4
+    new: 85520cc69f8ac87e559011bb635f6eec1d4f722e
