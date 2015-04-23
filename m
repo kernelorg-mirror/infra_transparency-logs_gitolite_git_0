@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Thu, 23 Apr 2015 01:48:09 -0000
-Message-Id: <160433141705.22617.10591338676928343604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Thu, 23 Apr 2015 02:50:02 -0000
+Message-Id: <160433141712.22617.14527524885284791876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/tags/xfs-for-linus-4.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 966ced320ab3b11d7c927c69dc81c7fc01fe25ee
+  - ref: refs/heads/master
+    old: 400cd0fff11b5b6bd9cd88bbb99f81331f6a97c3
+    new: 8a16f59b66e5198050ec735998692ba9436a9884
