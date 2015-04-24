@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 24 Apr 2015 10:19:31 -0000
-Message-Id: <160433143031.22617.14235183331656920910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Fri, 24 Apr 2015 10:19:47 -0000
+Message-Id: <160433143041.22617.6623196875182371489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/master
-    old: a3e464ca43618e362ad3c2e20573de23d725bee6
-    new: 4851deca54795eedd68d851b31bedfccd4c2993c
+  - ref: refs/heads/testing
+    old: f31e8d4f7b44092b6b2ab3a6b1d4079836b6955a
+    new: dc0565ce6e34be06730312e79b226b7408a543c8
