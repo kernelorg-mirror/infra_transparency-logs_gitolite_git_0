@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Fri, 24 Apr 2015 10:53:26 -0000
-Message-Id: <160433143049.22617.16654279856873610240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Fri, 24 Apr 2015 11:23:17 -0000
+Message-Id: <160433143057.22617.983127773225704634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/v4.2/extcon-next
-    old: d870a59d2d85c4fb1e45d74b49b0b185377fb7cf
-    new: 913c3dc904cd7412a02683ea8c8afe357f049b69
+  - ref: refs/heads/richacl-wip
+    old: 7aa95cce04f2392492073ba69a1111cc4c161487
+    new: 0000000000000000000000000000000000000000
