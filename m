@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Sun, 26 Apr 2015 06:55:31 -0000
-Message-Id: <160433144107.22617.6359484947968612747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 26 Apr 2015 09:39:25 -0000
+Message-Id: <160433144117.22617.17535915233164613137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/next
-    old: b7e6c6ac0d33b3c1123a37f039bf08131e427340
-    new: f824d7fdcbaf3be443d6e5fc442fd351533cc39e
-  - ref: refs/heads/pu
-    old: a60876b30d009797649c2952bca36c6786e20f7c
-    new: a268983bceca089454db9b7eead5e97750419c08
+  - ref: refs/heads/master
+    old: b31c3872cd72a7dbd0ca8e32f71b378ff7c9cee2
+    new: 7e0c1528fdd00e93e681caeeb0a75f285f4b8adc
