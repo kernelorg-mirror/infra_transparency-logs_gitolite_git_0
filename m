@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 27 Apr 2015 22:30:07 -0000
-Message-Id: <160433145873.22617.5118845596728734938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Mon, 27 Apr 2015 23:20:16 -0000
+Message-Id: <160433145880.22617.7513405600441338299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/linux-3.18.y-queue
-    old: acd3617fd11532a915d7fd50a27c3688965c9657
-    new: 33c9cfd8cb9e2c81c9756f6aaf14aa6a6b80cc8a
+  - ref: refs/heads/master
+    old: b357a364c57c940ddb932224542494363df37378
+    new: 22a8f237c0551bae95ffcd2a7ff17d6f5fcce7e7
