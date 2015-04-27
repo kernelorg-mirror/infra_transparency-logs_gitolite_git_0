@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Mon, 27 Apr 2015 12:49:10 -0000
-Message-Id: <160433144906.22617.10571142050709921894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Mon, 27 Apr 2015 12:56:58 -0000
+Message-Id: <160433144918.22617.16015936774677679032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 1be735fc0329d08b1e9ba6eab79588cc02378c16
-    new: a1d375f9a7e33daa1bc6c963da81391ca1b5c798
-  - ref: refs/heads/kbuild
-    old: 41b585b2ed793db6f02ec87d0026d73382e8180a
-    new: ee4eb20dbce91751c248399e8a0cf9b8813adf5a
-  - ref: refs/heads/misc
-    old: 33236415ece63d5689411f3ddb676eeb93af2698
-    new: dca0c0246fb739bccdd19ff2bfd0f02ccffdb07c
+  - ref: refs/heads/master
+    old: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
+    new: b787f68c36d49bb1d9236f403813641efa74a031
+  - ref: refs/heads/perf/fixes
+    old: 13a7a6ac0a11197edcd0f756a035f472b42cdf8b
+    new: 334b58500d3a059d8725d16e1b15354cb14a0007
+  - ref: refs/heads/perf/updates
+    old: cb2b2f4439c6db951a981738a707e4a2779986bd
+    new: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
