@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 27 Apr 2015 17:02:52 -0000
-Message-Id: <160433145248.22617.16177726660395917472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Mon, 27 Apr 2015 17:17:04 -0000
+Message-Id: <160433145255.22617.1294677288332426196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-2
-    old: 0000000000000000000000000000000000000000
-    new: 7e8b77e095fbaa6ddf474632aa4c007b38dd13a2
+  - ref: refs/heads/fixes-base
+    old: 6302ce4d80aa82b3fdb5c5cd68e7268037091b47
+    new: b787f68c36d49bb1d9236f403813641efa74a031
