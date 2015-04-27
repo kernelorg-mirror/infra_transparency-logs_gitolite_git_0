@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rpi/linux-rpi
-Date: Mon, 27 Apr 2015 18:32:50 -0000
-Message-Id: <160433145508.22617.259616255768344879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 27 Apr 2015 18:33:22 -0000
+Message-Id: <160433145518.22617.5590663685460449626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/rpi/linux-rpi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-rpi-next
-    old: a52e75959f466e8dea1347ff3b675784dce178e7
-    new: 31fd7fe00b0d81f0d1707d1685df4bbe1df886ee
+  - ref: refs/tags/staging-4.1-rc1
+    old: de2fec88f4da119efd394fd930c87501ac150981
+    new: 0000000000000000000000000000000000000000
