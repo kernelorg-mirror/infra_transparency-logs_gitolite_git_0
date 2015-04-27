@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 27 Apr 2015 12:27:45 -0000
-Message-Id: <160433144851.22617.6300935143648930940@gitolite.kernel.org>
+Date: Mon, 27 Apr 2015 12:28:03 -0000
+Message-Id: <160433144859.22617.11105677893432466575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,9 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/devel
-    old: 1dfe0d159dc7f7b6d1734b2010aabda2bbe87d5a
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/fixes
-    old: b99e6fb86541e4dc28f5c3ff7418347fa9d8d29c
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/for-next
-    old: b99e6fb86541e4dc28f5c3ff7418347fa9d8d29c
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/master
-    old: bb0fd7ab0986105765d11baa82e619c618a235aa
-    new: b787f68c36d49bb1d9236f403813641efa74a031
+  - ref: refs/tags/v4.0
+    old: 0000000000000000000000000000000000000000
+    new: f68c461e712a798548ba3d976523209e7d775418
+  - ref: refs/tags/v4.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0ff6850711723750817e8f28d60d6555f32f2a4d
