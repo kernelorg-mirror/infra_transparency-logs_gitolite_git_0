@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 27 Apr 2015 14:57:36 -0000
-Message-Id: <160433145097.22617.1081880479381697924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
+Date: Mon, 27 Apr 2015 15:17:24 -0000
+Message-Id: <160433145108.22617.7731942920867890881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: tj
+repo: pub/scm/linux/kernel/git/tj/wq
 changes:
-  - ref: refs/heads/pci/enumeration-yw7
-    old: 2681a1f3d2011d4cbb888d3e974a13bda85d225c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/enumeration-yw8
-    old: 4a5e3fc210d3aef19eaa32255183534aa4ac031d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 6ba94429c8e7b87b0fff13c5ac90731b239b77fa
+    new: b05a79280b346eb24ddb73b39988398015291075
+  - ref: refs/heads/master
+    old: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
+    new: b787f68c36d49bb1d9236f403813641efa74a031
+  - ref: refs/heads/for-4.2
+    old: 0000000000000000000000000000000000000000
+    new: b05a79280b346eb24ddb73b39988398015291075
