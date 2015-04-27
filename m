@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Mon, 27 Apr 2015 11:26:42 -0000
-Message-Id: <160433144811.22617.11264472480077114869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Mon, 27 Apr 2015 12:24:40 -0000
+Message-Id: <160433144818.22617.527521615663331667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/might-rebase/kaslr-offset-export
-    old: b787f68c36d49bb1d9236f403813641efa74a031
-    new: ee2267c92bbf9ebfcd30866e2aea338c11cca231
+  - ref: refs/heads/ep93xx
+    old: ec6f34e5b552fb0a52e6aae1a5afbbb1605cc6cc
+    new: 0000000000000000000000000000000000000000
