@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Mon, 27 Apr 2015 15:17:24 -0000
-Message-Id: <160433145108.22617.7731942920867890881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Mon, 27 Apr 2015 15:32:38 -0000
+Message-Id: <160433145118.22617.10873694932906318682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: sstabellini
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 6ba94429c8e7b87b0fff13c5ac90731b239b77fa
-    new: b05a79280b346eb24ddb73b39988398015291075
-  - ref: refs/heads/master
-    old: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/for-4.2
-    old: 0000000000000000000000000000000000000000
-    new: b05a79280b346eb24ddb73b39988398015291075
+  - ref: refs/heads/devel/for-linus-4.1
+    old: b0c7fd5839ae7988b2a3036c13844cac79a5d594
+    new: ea3f4d338fbbb8fc6bd92fddbb28397ce891895b
