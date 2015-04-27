@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 27 Apr 2015 20:23:42 -0000
-Message-Id: <160433145733.22617.303996077286598004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Mon, 27 Apr 2015 20:31:56 -0000
+Message-Id: <160433145740.22617.2612962625267123454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/fixes
-    old: 65582a7f4ce5bd7a1fb61516d9c2476f4f166f4e
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/next
-    old: bbc78c07a51f6fd29c227b1220a9016e585358ba
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/testing/next
-    old: bbc78c07a51f6fd29c227b1220a9016e585358ba
-    new: b787f68c36d49bb1d9236f403813641efa74a031
+  - ref: refs/heads/urgent
+    old: 98b228f55014870092c15d7d168fecac69f2f12a
+    new: 8324bb672516becfed5fb7c4722227be86fbf6a3
