@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/libs/ieee1394/libraw1394
-Date: Tue, 28 Apr 2015 21:33:04 -0000
-Message-Id: <160433147084.22617.8342546084603723258@gitolite.kernel.org>
+Date: Tue, 28 Apr 2015 21:33:36 -0000
+Message-Id: <160433147091.22617.13640068201060421627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: stefanr
 repo: pub/scm/libs/ieee1394/libraw1394
 changes:
-  - ref: refs/tags/v2.1.1
-    old: ce4128fc59932932522410985f9d00189dd950b6
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: a8ebe6334b5b7800a8cca882ed416063790a7a76
+    new: 042ddc6d1e0d56de91b365ab894d7ac836c786e1
