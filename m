@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Tue, 28 Apr 2015 18:08:16 -0000
-Message-Id: <160433146754.22617.14877443124538596366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Tue, 28 Apr 2015 18:19:18 -0000
+Message-Id: <160433146766.22617.10889369806690984924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 79e81b5da5dd9c554684643efe29b1122944b47d
-    new: c17c997d5613c22bed9e38299139d0736141d6d7
+  - ref: refs/heads/nd-v2
+    old: 0000000000000000000000000000000000000000
+    new: 042093003e20e40ef1208e9cceaa57d6db984622
