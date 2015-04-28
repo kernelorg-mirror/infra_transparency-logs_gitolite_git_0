@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 28 Apr 2015 13:29:07 -0000
-Message-Id: <160433146584.22617.17585504947157384610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Tue, 28 Apr 2015 14:16:37 -0000
+Message-Id: <160433146592.22617.10699967435938537219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 285144acb79759e9867b2ea86bb2cc40a71b90c7
-    new: 71278ece8ff657000b23545cb318cfc44ec4ae5c
+  - ref: refs/heads/mm-deferred-meminit-v7r6
+    old: 0000000000000000000000000000000000000000
+    new: 721f051e05793ff83eeac7c408f4bcbc7ec9417b
