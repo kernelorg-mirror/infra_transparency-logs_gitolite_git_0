@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 28 Apr 2015 19:41:10 -0000
-Message-Id: <160433146961.22617.6508221745775825279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Tue, 28 Apr 2015 19:55:00 -0000
+Message-Id: <160433146970.22617.6006406161154102724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/topic/topology
-    old: a03e8a309b9180938254e3cd8febfc8e22d564b0
-    new: 735df7c211539a2680ec4cc60949237cede80701
+  - ref: refs/heads/qcom/all
+    old: 0000000000000000000000000000000000000000
+    new: 099f3b9674bbf668e83fb68bc8a4aec7e0b45135
