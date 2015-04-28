@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
-Date: Tue, 28 Apr 2015 19:26:05 -0000
-Message-Id: <160433146866.22617.7730958698741544093@gitolite.kernel.org>
+Date: Tue, 28 Apr 2015 19:26:10 -0000
+Message-Id: <160433146876.22617.9720475423649905164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: galak
 repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
   - ref: refs/heads/qcom/soc
-    old: e5fdad68d47ed344832b7ca4e18b2e9708d8141e
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 0a01e0c0eed4d6c445652b61236ff488d6099b20
