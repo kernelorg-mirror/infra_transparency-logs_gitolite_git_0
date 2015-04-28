@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
-Date: Tue, 28 Apr 2015 19:27:09 -0000
-Message-Id: <160433146907.22617.7854711557418580252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Tue, 28 Apr 2015 19:27:02 -0000
+Message-Id: <160433146917.22617.3526813787730495125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: galak
-repo: pub/scm/linux/kernel/git/galak/linux-qcom
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/qcom/arm64
-    old: 0000000000000000000000000000000000000000
-    new: a190a1ce9a51d3edd52de1b721276d780e0906bb
+  - ref: refs/heads/next
+    old: f46131eeef79208c7dfb02247e19668e3db1f3d4
+    new: e393ad9bcf4607581907dfcac8e5411ba665cb07
