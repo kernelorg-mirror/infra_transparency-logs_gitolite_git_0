@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 29 Apr 2015 19:51:29 -0000
-Message-Id: <160433148141.22617.7204160554292521684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Wed, 29 Apr 2015 19:55:12 -0000
+Message-Id: <160433148148.22617.13349625180983852131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/socfpga_for_next-dt
-    old: 483a71d1505f2e094624f976f043071f0119f2b0
-    new: 940f014205ba8372d44ea4c529dd77c3c4488599
+  - ref: refs/heads/for-4.2/kaslr
+    old: 5d4351ba654c2f25eb4f6883db742a16bccbb36b
+    new: 535b3ddc285825c058cef3436a9aa207edffa6cd
+  - ref: refs/heads/for-next
+    old: 63c67eb910e0309ea46a777693ec63bd8238ed6b
+    new: fd683e86d17e498fc2104b92fab9fefdd6b0ee13
