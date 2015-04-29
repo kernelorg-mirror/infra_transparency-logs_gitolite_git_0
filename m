@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 29 Apr 2015 18:31:29 -0000
-Message-Id: <160433148001.22617.486135722109591947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Wed, 29 Apr 2015 18:42:24 -0000
+Message-Id: <160433148009.22617.6698378620216321486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/wip2
-    old: 4ee0fb436e7310c28fcc3fa3e66be39b32d48ef1
-    new: 79091eaf3c822f049c4f9a2b903b418499d0f771
+  - ref: refs/heads/might-rebase/kaslr-offset-export
+    old: 1a718e2df7a56d695021b2ced966b10e01596e90
+    new: 5f514b91a18942869984b51e7441bcec51deaadf
