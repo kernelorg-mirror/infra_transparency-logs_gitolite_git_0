@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Wed, 29 Apr 2015 18:42:24 -0000
-Message-Id: <160433148009.22617.6698378620216321486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 29 Apr 2015 18:46:54 -0000
+Message-Id: <160433148016.22617.5737530724002957075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/might-rebase/kaslr-offset-export
-    old: 1a718e2df7a56d695021b2ced966b10e01596e90
-    new: 5f514b91a18942869984b51e7441bcec51deaadf
+  - ref: refs/heads/master
+    old: 39376ccb1968ba9f83e2a880a8bf02ad5dea44e1
+    new: 3f300ff41d89fe9674b8dbab950ba2572639ee8d
