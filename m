@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Wed, 29 Apr 2015 14:17:17 -0000
-Message-Id: <160433147811.22617.6443609958951471244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Wed, 29 Apr 2015 14:24:38 -0000
+Message-Id: <160433147818.22617.13599290572378804825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
   - ref: refs/heads/master
-    old: 497a5df7bf6ffd136ae21c49d1a01292930d7ca2
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/review-printk-ext-console
-    old: 0000000000000000000000000000000000000000
-    new: c2710a19d626e3644dd2c3c38136eaaea3cbc79f
+    old: 56b7f5d90856ead67c6619772f7e1e739cba1597
+    new: 24b1c251dfcd02877c40d7e52288c9bc2dc7ff35
