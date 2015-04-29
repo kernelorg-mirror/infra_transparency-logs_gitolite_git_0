@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
 Date: Wed, 29 Apr 2015 20:14:41 -0000
-Message-Id: <160433148178.22617.15949820876531660268@gitolite.kernel.org>
+Message-Id: <160433148186.22617.11659063555416929561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/v4.0.1-1
-    old: 0000000000000000000000000000000000000000
-    new: 5b9ee5a78fc522b6d20f6c69a33ab75c9d5a581b
+  - ref: refs/tags/for_autotest
+    old: e788b4ee0f0921ff95e51113e341890a2151252b
+    new: 356fb50308e63391a7122d1e81da815b37569af3
+  - ref: refs/tags/for_autotest_next
+    old: e788b4ee0f0921ff95e51113e341890a2151252b
+    new: 356fb50308e63391a7122d1e81da815b37569af3
+  - ref: refs/tags/for_upstream
+    old: e788b4ee0f0921ff95e51113e341890a2151252b
+    new: 356fb50308e63391a7122d1e81da815b37569af3
