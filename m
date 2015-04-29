@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Wed, 29 Apr 2015 16:39:11 -0000
-Message-Id: <160433147954.22617.6272890556411561029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Wed, 29 Apr 2015 16:49:53 -0000
+Message-Id: <160433147962.22617.7374895490548293232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
   - ref: refs/heads/master
-    old: 7a63b209db7f7aefeec6f4a9336c96aca2c0d66a
-    new: b787f68c36d49bb1d9236f403813641efa74a031
+    old: 76a00ec6684317902e536365b89531431e7f8867
+    new: 020d54bdf73e691b90b75d3abfd8e6f06cd1f637
