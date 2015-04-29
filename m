@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/demarchi/linux
-Date: Wed, 29 Apr 2015 20:51:20 -0000
-Message-Id: <160433148226.22617.9424824149695844698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Wed, 29 Apr 2015 21:10:12 -0000
+Message-Id: <160433148235.22617.596730312645667218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/linux/kernel/git/demarchi/linux
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/stable-3.19.y-minnow
-    old: 00e777b73bbbae3be566564e54d5d2c97a633264
-    new: 0bc5bc6c1a41f8146eef2debec6bc52015656c85
+  - ref: refs/heads/for-next
+    old: 04fca0e390e80d88c2f959aef86e0bb7f26fea01
+    new: ea0159423486f8db95ad653ff0814c9fcd26cb41
