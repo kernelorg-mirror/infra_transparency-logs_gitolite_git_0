@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Wed, 29 Apr 2015 15:33:58 -0000
-Message-Id: <160433147910.22617.2360883714293632596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 29 Apr 2015 16:02:48 -0000
+Message-Id: <160433147922.22617.12180007499863803403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 9b6338406adb79c3181fc0e1cc771c0b37d7273f
-    new: daeb8f1881ece3950b93e98ae86aa3da06d5bf0c
-  - ref: refs/tags/v117
-    old: 0000000000000000000000000000000000000000
-    new: daeb8f1881ece3950b93e98ae86aa3da06d5bf0c
+  - ref: refs/heads/bleeding-edge
+    old: 025d229115bff36ee9578e5247f88bcdc24b16a3
+    new: a46a5284f01d40bfd6cc3932ab757d99d5d42013
+  - ref: refs/heads/linux-next
+    old: 025d229115bff36ee9578e5247f88bcdc24b16a3
+    new: a46a5284f01d40bfd6cc3932ab757d99d5d42013
