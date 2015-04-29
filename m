@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Wed, 29 Apr 2015 10:41:31 -0000
-Message-Id: <160433147637.22617.10967190788083426960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
+Date: Wed, 29 Apr 2015 10:56:20 -0000
+Message-Id: <160433147645.22617.16800081457115809506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/hda-emu
 changes:
-  - ref: refs/heads/usb-linus
-    old: b787f68c36d49bb1d9236f403813641efa74a031
-    new: 82ee3aeb9295c5fc37fd2ddf20f13ac2b40ec97d
+  - ref: refs/heads/master
+    old: 111d9bf773cfcf2c6af4a036b067bc3f59bea03b
+    new: 3ce338f02d15dfc32a2fa4d0f5a71df5cb796c1f
