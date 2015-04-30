@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Thu, 30 Apr 2015 08:02:21 -0000
-Message-Id: <160433148568.22617.10138686493524971404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 30 Apr 2015 08:08:49 -0000
+Message-Id: <160433148579.22617.2930842450365679924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/at91-next
-    old: d8a291a1177804af4ed05c790c02f228b8fbc23a
-    new: da80a9f204eb215f4ef5c730d07e5b421aea7353
+  - ref: refs/heads/extcon-next
+    old: fb823d0f81562f19f8a37bfa6d62934224215959
+    new: 50a6733e3da599ecef60a7abbdff381069d2a0a0
