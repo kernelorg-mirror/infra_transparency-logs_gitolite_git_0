@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 30 Apr 2015 05:11:13 -0000
-Message-Id: <160433148393.22617.10344969238007087693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 30 Apr 2015 05:11:45 -0000
+Message-Id: <160433148401.22617.10273195483016545309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/defconfig-for-v4.2
-    old: 500dfa4e3d68d16a9d8264ccc4cc1dffa8a0c2b2
-    new: 7ab4a3b9923c50a619870ef27e617efde8ea111a
-  - ref: refs/heads/devel
-    old: 7a645884858101db49556bf96b46d0afe27f9655
-    new: f3e18a0b15fd88593b7ed4379daad9232b9f1ddd
-  - ref: refs/heads/next
-    old: 7a645884858101db49556bf96b46d0afe27f9655
-    new: f3e18a0b15fd88593b7ed4379daad9232b9f1ddd
-  - ref: refs/tags/renesas-next-20150430v2-v4.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3652882930655d949f21779f7da18c3ae7e29b10
-  - ref: refs/tags/renesas-devel-20150430v2-v4.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 9697df5b882ed7fb4fe9ae33c3d0034fb2334759
+  - ref: refs/heads/for-next
+    old: 49c4a4c5244d2c1a25ec1e01dbb4fba3813d237d
+    new: 85abf3ec5fa663c9638ef2d10d9623880a26458e
+  - ref: refs/heads/master
+    old: 1995e0a928e40704257a3b8c55aa5f96bab9bae6
+    new: 0c034f94dea2b01575fcbdcffa44e3cc1d6c740c
+  - ref: refs/heads/topic/hda
+    old: 0dd76f36efa43fa75a568b0d24736a9e51d51170
+    new: 2bd1f73f4242ee19d8c610bcffe6e7a813451ce0
