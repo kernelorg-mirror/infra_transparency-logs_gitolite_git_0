@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 30 Apr 2015 10:35:26 -0000
-Message-Id: <160433148777.22617.16540045792275175952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Thu, 30 Apr 2015 10:41:39 -0000
+Message-Id: <160433148788.22617.8871769141313779826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/tags/v2.26.2
-    old: 0000000000000000000000000000000000000000
-    new: 69f224b8e53ec64e5edbc4d62d3d5f12f14b4453
+  - ref: refs/heads/next
+    old: 35dcc1464e7390ae1c5f0a4e1cd4dec16ce4b3c4
+    new: 009dfbe21a9f86b298d14cab49f63154a673707d
