@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 30 Apr 2015 05:15:13 -0000
-Message-Id: <160433148452.22617.5040053736464916957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 30 Apr 2015 05:16:04 -0000
+Message-Id: <160433148468.22617.8257236887476459058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 6b1330a4f1b25f474aa2b9bcaf941e26abfe30af
-    new: fa94df196faef18a84eb92040b2d85c375ee48c9
-  - ref: refs/tags/next-20150430
+  - ref: refs/tags/renesas-sh-drivers-for-v4.1
     old: 0000000000000000000000000000000000000000
-    new: 7af0b9da12599e53afb081995de517f6e18007fc
+    new: 787dcf22a63cb90ea3bd2651c11c45e07737d159
