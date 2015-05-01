@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Fri, 01 May 2015 09:30:54 -0000
-Message-Id: <160433150359.22617.2496769704816011423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 01 May 2015 10:10:11 -0000
+Message-Id: <160433150366.22617.17793906493582922432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/mm-deferred-meminit-v8r3
-    old: 0000000000000000000000000000000000000000
-    new: 2639876a46dc75593912d43edd3521a59abd90b8
+  - ref: refs/heads/perf/urgent
+    old: 0140e6141e4f1d4b15fb469e6912b0e71b7d1cc2
+    new: 8cc67c3b9366699b35775912e0bb91b4f845a57a
