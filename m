@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Fri, 01 May 2015 04:36:34 -0000
-Message-Id: <160433150270.22617.7584393548345129988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 01 May 2015 07:42:16 -0000
+Message-Id: <160433150280.22617.12744506413584822250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 104ffdb75fbceb20a8dc068d8a890c4b9a70d217
-    new: e31b87bcf11e3d04e86cce25f002ab77788a216a
+  - ref: refs/heads/staging-next
+    old: b97c3c1a0b538a61fb1cab057738ccb64ae51e4d
+    new: fd5e2fd053e1042b12343fb6649449081ec1bab4
