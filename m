@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 01 May 2015 17:59:38 -0000
-Message-Id: <160433150694.22617.18231227934732850743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
+Date: Fri, 01 May 2015 18:28:43 -0000
+Message-Id: <160433150703.22617.5766888684426401683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: tj
+repo: pub/scm/linux/kernel/git/tj/misc
 changes:
-  - ref: refs/heads/for-next
-    old: 086cc672e1cb600b9c17688a4aa44560db858c03
-    new: 86fbca4923f956dae31247e68dc73ffdfd6e5cb0
+  - ref: refs/heads/review-netconsole-ext-console
+    old: 21c7fef6fef08025ac65db4acb91c809ce76f0c7
+    new: aeb52fc12e6cbd90ed2082c1d2db403155363666
