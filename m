@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
-Date: Sat, 02 May 2015 08:29:23 -0000
-Message-Id: <160433150986.22617.4993596138025480184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mpe/linux
+Date: Sat, 02 May 2015 10:27:51 -0000
+Message-Id: <160433150995.22617.7352618590401002348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/remoteproc
+user: mpe
+repo: pub/scm/linux/kernel/git/mpe/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 315491e5d6ee66838a18a8ca0c14e6ffb376e48c
-    new: 172e6ab1caffcd2dd2910b44d88d096f2c6985fa
+  - ref: refs/heads/fixes
+    old: 68fc378ce332cc4efd7f314d3e6e15e83f53ebf2
+    new: 0aab3747091db309b8a484cfd382a41644552aa3
