@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sat, 02 May 2015 13:17:37 -0000
-Message-Id: <160433151205.22617.7852444209381701406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 02 May 2015 13:24:05 -0000
+Message-Id: <160433151211.22617.8424811355031115104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: c53452ad9edf627ac9142f191cb643cda2e0c3b5
-    new: 118c5f37f0641e4e587411eb5b9caff418858fb7
+    old: c80ba1d99a27df4400a0c579cd2d4ce23d0de944
+    new: 8bea8ae3e315233ad29c4b360638cb03bcca4c76
