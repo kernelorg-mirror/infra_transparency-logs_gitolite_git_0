@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 02 May 2015 04:19:46 -0000
-Message-Id: <160433150893.22617.7035088829699079141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sat, 02 May 2015 05:23:25 -0000
+Message-Id: <160433150900.22617.13225147383129301010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
   - ref: refs/heads/master
-    old: 64887b6882de36069c18ef2d9623484d6db7cd3a
-    new: 6c3c1eb3c35e8856d6dcb01b412316a676f58bbe
+    old: 09db3df91183dd591d63c42d046c70777295e14f
+    new: 187dfd110c8e25d1a6c15ce5c6149515322943c4
