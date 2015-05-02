@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/hwspinlock
-Date: Sat, 02 May 2015 07:49:04 -0000
-Message-Id: <160433150947.22617.7826446535388539007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sat, 02 May 2015 08:00:47 -0000
+Message-Id: <160433150953.22617.16908641556524820079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/hwspinlock
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: ceca89e89ee21a3af050c3ea4c634b3be0e34d51
-    new: 19a0f61224d2d91860fa8291ab63cb104ee86bdd
+  - ref: refs/heads/master
+    old: e757b91154d4a52ecbb598ea8adb3735b573784e
+    new: 7291261fc45848eea379074bfe200c3a83919039
