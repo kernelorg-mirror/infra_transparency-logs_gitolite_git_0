@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 03 May 2015 04:50:44 -0000
-Message-Id: <160433151588.22617.16082587421005077464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Sun, 03 May 2015 05:44:54 -0000
+Message-Id: <160433151595.22617.7932979641507002217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/dev
-    old: 6ddb2447846a8ece111e316a2863c2355023682d
-    new: 2c869b262a10ca99cb866d04087d75311587a30c
-  - ref: refs/heads/origin
-    old: 1efff914afac8a965ad63817ecf8861a927c2ace
-    new: 6ddb2447846a8ece111e316a2863c2355023682d
+  - ref: refs/heads/extcon-next
+    old: f13a3635581a0a3d4d310bc9c7822f8aa780fd45
+    new: c9ca95d470be6741e7a74d39fb3c534ec5c9ee9c
+  - ref: refs/heads/master
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: 7a63b209db7f7aefeec6f4a9336c96aca2c0d66a
