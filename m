@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 03 May 2015 21:21:23 -0000
-Message-Id: <160433151777.22617.5370715079024340007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Sun, 03 May 2015 22:02:16 -0000
+Message-Id: <160433151786.22617.17853444544020276644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
   - ref: refs/heads/master
-    old: 3333222484dc7e46fd17cc1d394088fb0d963e6c
-    new: 61f06db00e06b436dca4725c200c891ae8a4a92d
+    old: 85c4eb3781e33188487230aa09505273693bbeb8
+    new: b2e1332449796ddc572aa8e934e90add8b72d07e
