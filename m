@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sun, 03 May 2015 06:13:22 -0000
-Message-Id: <160433151605.22617.125654961587960969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+Date: Sun, 03 May 2015 06:20:25 -0000
+Message-Id: <160433151612.22617.11034417184447914241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/heads/v4.2/extcon-next
-    old: ef652443fac6105ffa83139d53895811cb03e64f
-    new: 22d61e60d2d56216e29e2de66cb4f642eded0fb2
+  - ref: refs/heads/master
+    old: 503aea33965650ad8d64e1d311a316e37b75b563
+    new: 7bb369a5a0ac4b1446572466bf8a77dedc6cf489
