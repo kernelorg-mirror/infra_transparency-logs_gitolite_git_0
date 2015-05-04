@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Mon, 04 May 2015 19:58:01 -0000
-Message-Id: <160433153196.22617.6596151405797358909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 04 May 2015 20:09:49 -0000
+Message-Id: <160433153203.22617.16474066357624910377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/review-netconsole-ext-console
-    old: aeb52fc12e6cbd90ed2082c1d2db403155363666
-    new: f9530ac244c12a89837736269a1930291a360875
+  - ref: refs/heads/master
+    old: 0650c0b8d9efe5b1205116a2febcb984c6c98472
+    new: b7ba7b469a4ffc2907c355a3c0873173567d9038
