@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 04 May 2015 02:10:02 -0000
-Message-Id: <160433151863.22617.14988739647355449818@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/demarchi/linux
+Date: Mon, 04 May 2015 02:17:25 -0000
+Message-Id: <160433151870.22617.18209882792005728091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: demarchi
+repo: pub/scm/linux/kernel/git/demarchi/linux
 changes:
-  - ref: refs/heads/master
-    old: 101a6fd387801bbe164eafea3950b98f8e6440bb
-    new: 8663da2c0919896788321cd8a0016af08588c656
+  - ref: refs/heads/stable-3.19.y-minnow
+    old: 0bc5bc6c1a41f8146eef2debec6bc52015656c85
+    new: 80f1792c5691154871c185c41250906373443177
