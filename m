@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 04 May 2015 13:05:03 -0000
-Message-Id: <160433152514.22617.3667212561533092921@gitolite.kernel.org>
+Date: Mon, 04 May 2015 13:05:38 -0000
+Message-Id: <160433152521.22617.12068974274339515599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,42 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/dapm
-    old: beb9969b8a644991dbfdaf18b9f1161a39a91df8
-    new: 40b7bea10ae09595da5d66228d93e3920306790d
-  - ref: refs/heads/topic/intel
-    old: 044d9601a9dd11ff0e3173ebe34fd30434bd0beb
-    new: 17119a4657066ccefd9a530ab1b07073d97776f8
-  - ref: refs/heads/topic/rcar
-    old: da620d722a7b7b16bf8571150acd7fd9e155809f
-    new: 596f74ec275b0ec608e9450c937c6a29ba91b352
-  - ref: refs/heads/topic/samsung
-    old: eb8ca0fa5d724976c8832ea5aea09f14fa83d437
-    new: 1a3e2f1d6f65cb7cfb1e504e4337f1d31510ca6f
-  - ref: refs/heads/topic/da7210
-    old: 0000000000000000000000000000000000000000
-    new: c682363cec52e0eab82e908be04197e79c5e5006
-  - ref: refs/heads/topic/qcom
-    old: 0000000000000000000000000000000000000000
-    new: 3c803da266e1a960e0569a154acafb5703ae8b60
+  - ref: refs/heads/fix/dapm
+    old: a2d97723cb3a7741af81868427b36bba274b681b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/email
+    old: 9d7dd6cd2a1d0d307be6bf783e40e7fda17d6dba
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/fsl-ssi
+    old: 28ecc0b658e2ac882faa80e7ff1d72d144299bd0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/intel
+    old: 8faf141a9903477910387af062ece04ea7d730ed
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/pm
+    old: aae013d646aae8787b76255d1a1cadd7f64a47dd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/qcom
+    old: 96f05be37f4ece1dffba92d4ae079a486a4cf6df
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rcar
+    old: d1acba2fdebb449bad01e7cf77a9f9730dfaca6e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rt5645
+    old: 53f9b3baa937e0cbdd75ea11b3c824462e4359b2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rt5677
+    old: 60a8d62b8497c23eb3d48149af7e55dac2dd83a2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/samsung
+    old: c479163a1b6ab424786fbcd9225b4e3c1c58eb0b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/tfa9879
+    old: 427ced4b203dfea4f08b1298cd1f88e19039fca4
+    new: 0000000000000000000000000000000000000000
   - ref: refs/heads/topic/rsnd
-    old: 0000000000000000000000000000000000000000
-    new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/topic/tas751x
-    old: 0000000000000000000000000000000000000000
-    new: 5676f5c3fde96ce36ac3839145eccd83671e2112
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/zte
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: 0000000000000000000000000000000000000000
