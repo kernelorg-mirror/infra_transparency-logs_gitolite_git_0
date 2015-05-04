@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Mon, 04 May 2015 23:38:07 -0000
-Message-Id: <160433153414.22617.15599996742213724659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 04 May 2015 23:45:03 -0000
+Message-Id: <160433153425.22617.16679939999964632047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: b2e1332449796ddc572aa8e934e90add8b72d07e
-    new: fa8a17bb8d5d9d05f4413de0acd9c6d9738ae1cd
+  - ref: refs/heads/bleeding-edge
+    old: 7c61a1aa5462bee7ad74a0cd5d1d5e19752f7896
+    new: abb3e828af58e34ba8b20dcd86449127a046c163
