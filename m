@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 04 May 2015 09:04:39 -0000
-Message-Id: <160433152228.22617.3200871139947863484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Mon, 04 May 2015 09:13:44 -0000
+Message-Id: <160433152239.22617.13335089274791073629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/for-4.2
+  - ref: refs/tags/mmotm-2015-04-30-15-43
     old: 0000000000000000000000000000000000000000
-    new: 2b8520f1f256cdbec68b6c29bfeecc6538ad81f7
+    new: 939073df9e7a499963addf79a0d82d49e68e329d
