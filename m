@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 05 May 2015 16:00:45 -0000
-Message-Id: <160433154139.22617.5581686326274949352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 05 May 2015 16:04:22 -0000
+Message-Id: <160433154147.22617.17677542688715523009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: beb9356fdc3d377f27eec6fd2cb07b97bb1927d4
-    new: db939c9b26e9cd2b030e7cdb4ebcf94d38302757
+  - ref: refs/heads/smm
+    old: a14fd21ad74a417f6a2ba173b3d13a68ef4c7196
+    new: f82cce72dd6610501348878a4c5e1a1c87f562f2
