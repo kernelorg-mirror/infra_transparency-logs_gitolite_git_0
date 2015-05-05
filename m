@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 05 May 2015 13:26:13 -0000
-Message-Id: <160433153955.22617.15079016503806991372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Tue, 05 May 2015 13:30:48 -0000
+Message-Id: <160433153964.22617.6556983059558813567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: 8d5c25856859bd826aca4b88103552a80b344cef
-    new: f603f1f342547b597450b9d1e1e00b3e07c6e41b
+  - ref: refs/heads/for-4.2
+    old: 3b6eefc1c9381f4222de755c131c0718e9faac2a
+    new: 5d3abf8ff67f49271a42c0f7fa4f20f9e046bf0e
+  - ref: refs/heads/for-next
+    old: edfd02d0c2ad2f0d011a5dddaaef909877306e07
+    new: bf165d702397760e55280b2113ab65eff55930fb
