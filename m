@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Wed, 06 May 2015 05:37:16 -0000
-Message-Id: <160433154626.22617.10973685637681149140@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 06 May 2015 06:04:22 -0000
+Message-Id: <160433154633.22617.9736988353056869808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/extcon-next
-    old: 2bfc82f84b2d57eba1d5d33754ef13461a5c11e5
-    new: 1401512465b865f1f05812ab0150a8e3a420007f
+  - ref: refs/heads/testing
+    old: 9dd3c797496affd699805c8a9d8429ad318c892f
+    new: 844e0edf42d1847b974427b5597009f1de45496c
