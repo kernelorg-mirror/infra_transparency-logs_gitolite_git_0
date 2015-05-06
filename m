@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Wed, 06 May 2015 14:26:09 -0000
-Message-Id: <160433155110.22617.16402439153826180475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Wed, 06 May 2015 14:29:54 -0000
+Message-Id: <160433155121.22617.12304837061320661262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/META
-    old: b6b2764e06daa4ebf8007fdc7b636836cc6924d8
-    new: d1a96f6a5cc28b01adb3f276fb9461478df0f98f
-  - ref: refs/heads/master
-    old: f47dcab661317796a0ad7b384f3b845d3b8414c1
-    new: 843186fa4c178fd09054864e5ee2d9ce8ebbe310
+  - ref: refs/heads/for-4.2
+    old: 5d3abf8ff67f49271a42c0f7fa4f20f9e046bf0e
+    new: 4b9d64ee04a4033213454b384d5ec2dcd5e25b84
+  - ref: refs/heads/for-next
+    old: 8c4abb9cca673d3c42e3e8a0759cd437a15fe0ed
+    new: 236c810081dd58a44fec1e16495481f412cb3145
