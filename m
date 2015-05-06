@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Wed, 06 May 2015 11:30:24 -0000
-Message-Id: <160433154840.22617.1409254253492376784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 06 May 2015 11:30:41 -0000
+Message-Id: <160433154848.22617.16776477976682859067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-4.2/clk
-    old: 4a656e55adb9123c224495776d4bb5b7833921df
-    new: 5c8d49686e3d10812459604c561efee18b5e1a66
-  - ref: refs/heads/for-next
-    old: 4ec67245d15cc6f0273b8a7b20a6273b1423de10
-    new: 4fd17a72612679a3a9ce10f5bfafa7c6ca121c63
+  - ref: refs/heads/master
+    old: f603f1f342547b597450b9d1e1e00b3e07c6e41b
+    new: e3a55b5399d55200c024fe0c2984dc7ad049da44
