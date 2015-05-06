@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 06 May 2015 07:22:18 -0000
-Message-Id: <160433154681.22617.17191916615289323067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 06 May 2015 07:30:14 -0000
+Message-Id: <160433154689.22617.16247615064102868651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/perf/threaded-v4
-    old: 841680bfa2e96f08296a8467d7eead06b8222549
-    new: 59d609e0999c0d87f62e57123d8596380a392cff
+  - ref: refs/heads/x86/urgent
+    old: de71ad2c97862eae1516aa36528cc3b317c17b2f
+    new: c102cb097d9371c2c60049d041ab1f8bdca5ccc2
