@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 07 May 2015 06:24:59 -0000
-Message-Id: <160433156028.22617.5197500494417274271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 07 May 2015 06:26:32 -0000
+Message-Id: <160433156039.22617.11255061805954435319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,59 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/v3.18.11
+  - ref: refs/tags/v3.18-rc5
     old: 0000000000000000000000000000000000000000
-    new: 2ff9b80b1e89dd0b027cb024676fb5e963dcd79e
-  - ref: refs/tags/v3.18.12
-    old: 0000000000000000000000000000000000000000
-    new: a2cbcedd956f551933103fb51001cd059b9c331c
-  - ref: refs/tags/v3.18.13
-    old: 0000000000000000000000000000000000000000
-    new: 9b9cefed76857f4067e98a12c19a793cf8f395f3
-  - ref: refs/tags/v3.19
-    old: 0000000000000000000000000000000000000000
-    new: e24f071559c7a928a3033e9fe9f68e52f4f6ec01
-  - ref: refs/tags/v3.19-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 30c0735c980547061c94ed4ff4e3e6a0b9611ac4
-  - ref: refs/tags/v3.19-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9d3d0a958af86c1f52c59ed8932b8915b07c04c2
-  - ref: refs/tags/v3.19-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 1746eaa6b7f74b6a25d43fd57f51b6bf0fafaeae
-  - ref: refs/tags/v3.19-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b615659d48a613fd2cc6fd8b5f35194ff00d0b61
-  - ref: refs/tags/v3.19-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 49e185e202071d50250678cd8c3ca8ad667d47a4
-  - ref: refs/tags/v3.19-rc6
-    old: 0000000000000000000000000000000000000000
-    new: d84422ebc1dc4397355e56ea36a8605089afd12a
-  - ref: refs/tags/v3.19-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 9d9ad3a9bd1afe27724b287052dccc0cf87eb6d3
-  - ref: refs/tags/v3.19.1
-    old: 0000000000000000000000000000000000000000
-    new: 379aaf31aa51d4b65a7820187a2ebb4684abd25d
-  - ref: refs/tags/v3.19.2
-    old: 0000000000000000000000000000000000000000
-    new: d661a24703e5e1415f1c37dcbccfc8ec3fd1a6fe
-  - ref: refs/tags/v3.19.3
-    old: 0000000000000000000000000000000000000000
-    new: d699881000ca7a7dc9847fc0b7a0f43b667f23b0
-  - ref: refs/tags/v3.19.4
-    old: 0000000000000000000000000000000000000000
-    new: 4a8ae273d05f26b6de1db4185fbc85eaec05ed63
-  - ref: refs/tags/v3.19.5
-    old: 0000000000000000000000000000000000000000
-    new: 9da8e5d0127f1a5aa05c41085911fe3515817212
-  - ref: refs/tags/v3.19.6
-    old: 0000000000000000000000000000000000000000
-    new: 258caee7523db22be1c3ec81b0f740d2a9a52e7e
-  - ref: refs/tags/v3.19.7
-    old: 0000000000000000000000000000000000000000
-    new: 15ca934c3bdf5d84375089f97730044a897ec741
+    new: d9d0c8bfbf103d15a640cf04349bf762644614f2
