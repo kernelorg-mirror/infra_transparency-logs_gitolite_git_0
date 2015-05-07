@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 07 May 2015 06:13:20 -0000
-Message-Id: <160433155957.22617.14936887421199751165@gitolite.kernel.org>
+Date: Thu, 07 May 2015 06:14:33 -0000
+Message-Id: <160433155965.22617.10732733572707746642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,18 +11,102 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/tags/backport/v4.0.2/snapshot1
+  - ref: refs/heads/backport/v4.0.1/snapshot
     old: 0000000000000000000000000000000000000000
-    new: 0c2771d0b5b959d16b98dc91442c4cdd1909b06e
-  - ref: refs/heads/backport/v4.0.2/snapshot
+    new: 83c42f151f91ae92070cf7b9a1fe09d152b7e69e
+  - ref: refs/heads/backport/v4.0/ak4642
     old: 0000000000000000000000000000000000000000
-    new: 23b31ff6c6b779f05a113cd432700387724d230a
-  - ref: refs/tags/v4.0.2
+    new: 383c892714cf8e506c800ea4e8a24ccbddbae8cc
+  - ref: refs/heads/backport/v4.0/cpg
     old: 0000000000000000000000000000000000000000
-    new: 11e87e9f13f4b7adb74ec9f0b89b801055e126e5
-  - ref: refs/tags/v4.0.1
+    new: fa1f11a855d3e4638aede8215ecba47db3d54315
+  - ref: refs/heads/backport/v4.0/dmaengine
     old: 0000000000000000000000000000000000000000
-    new: f39c0a7fdb5939166c7c9357ac7ea9eac3ff7ca6
-  - ref: refs/tags/v4.0
+    new: cf172cbcb1c51a926914e3b6cbf79e8c842f4a99
+  - ref: refs/heads/backport/v4.0/drm
     old: 0000000000000000000000000000000000000000
-    new: f68c461e712a798548ba3d976523209e7d775418
+    new: 26bf34841339532d0658cf735e7b3360248db454
+  - ref: refs/heads/backport/v4.0/gic
+    old: 0000000000000000000000000000000000000000
+    new: f62aaad8271d67a2c8ac239eb3496a1972126fe5
+  - ref: refs/heads/backport/v4.0/gpio-rcar
+    old: 0000000000000000000000000000000000000000
+    new: 50cd9f5a97b61e074fd937ca03fff53352c78e2e
+  - ref: refs/heads/backport/v4.0/i2c-rcar
+    old: 0000000000000000000000000000000000000000
+    new: 39b19c415aa692f9819f48c83392fe76e309fe20
+  - ref: refs/heads/backport/v4.0/irq-renesas-irqc
+    old: 0000000000000000000000000000000000000000
+    new: ed09c05c806d921914646783052756e64c5c46c8
+  - ref: refs/heads/backport/v4.0/mach-shmobile
+    old: 0000000000000000000000000000000000000000
+    new: 579967d55449c90dee7071bd56c096477c3ef838
+  - ref: refs/heads/backport/v4.0/of
+    old: 0000000000000000000000000000000000000000
+    new: 3beb0c3857a54e62d62d909a9651b232887b0027
+  - ref: refs/heads/backport/v4.0/pci-rcar-gen2
+    old: 0000000000000000000000000000000000000000
+    new: d835eed013b3b3736be33e03eacacf5664e9659d
+  - ref: refs/heads/backport/v4.0/pcie-rcar
+    old: 0000000000000000000000000000000000000000
+    new: 6b8f9f38f8f88505aca7d6bb359c5db58a4bb3c9
+  - ref: refs/heads/backport/v4.0/phy-rcar-gen2-usb
+    old: 0000000000000000000000000000000000000000
+    new: e6f867e6537d73c80993d9651298b79e9d17fc3b
+  - ref: refs/heads/backport/v4.0/pinctrl
+    old: 0000000000000000000000000000000000000000
+    new: c45a795739c2a0411d8e259eb037ff3d488a7374
+  - ref: refs/heads/backport/v4.0/rcar-du
+    old: 0000000000000000000000000000000000000000
+    new: 7cff5b6934ceabd56793fc6aa463a9456a12b25f
+  - ref: refs/heads/backport/v4.0/rcar-snd
+    old: 0000000000000000000000000000000000000000
+    new: d88dc0e4cb8dedc0de5745b06801183b02b4c85d
+  - ref: refs/heads/backport/v4.0/rcar-vin
+    old: 0000000000000000000000000000000000000000
+    new: 19a5a273695862d2dc51a0213ef7a21a35613436
+  - ref: refs/heads/backport/v4.0/rspi
+    old: 0000000000000000000000000000000000000000
+    new: c8b51b3f8931e20a949f04b06eb9b363917a9429
+  - ref: refs/heads/backport/v4.0/sh-cmt
+    old: 0000000000000000000000000000000000000000
+    new: 4ee740428ca5139133586ea783ea3631a9515628
+  - ref: refs/heads/backport/v4.0/sh-drivers
+    old: 0000000000000000000000000000000000000000
+    new: 0b0858801f2d1f52fb403b13cc8aef5d69b36f48
+  - ref: refs/heads/backport/v4.0/sh-eth
+    old: 0000000000000000000000000000000000000000
+    new: 98f7d73508abddf51488b87c853e5d16a7000d9a
+  - ref: refs/heads/backport/v4.0/sh-mmcif
+    old: 0000000000000000000000000000000000000000
+    new: 179e7b44b1f0009bc0282be244bf9e3f8ec936a2
+  - ref: refs/heads/backport/v4.0/sh-mobile-sdhi
+    old: 0000000000000000000000000000000000000000
+    new: f4e20a79323c5637384041727c043131ead86729
+  - ref: refs/heads/backport/v4.0/sh-msiof
+    old: 0000000000000000000000000000000000000000
+    new: 4181207e8f7bd65d9e3999bbb9abbac0b8f145ae
+  - ref: refs/heads/backport/v4.0/sh-pfc
+    old: 0000000000000000000000000000000000000000
+    new: d7a71e6fa38bda03c257a319c56482aa226525ff
+  - ref: refs/heads/backport/v4.0/sh-sci
+    old: 0000000000000000000000000000000000000000
+    new: b09852d4dbd1c0c1cb893a97f0e4787b20495655
+  - ref: refs/heads/backport/v4.0/sh-tmu
+    old: 0000000000000000000000000000000000000000
+    new: 54d1852de54e34e0b08583437d94a8fb117458d2
+  - ref: refs/heads/backport/v4.0/shdma
+    old: 0000000000000000000000000000000000000000
+    new: 9c3ae70955757e8f5c8e4904ab1781640a62ac01
+  - ref: refs/heads/backport/v4.0/simple-pm-bus
+    old: 0000000000000000000000000000000000000000
+    new: f7c8f4d7b4a005beca58937a36ab68ecc2032c61
+  - ref: refs/heads/backport/v4.0/snapshot
+    old: 0000000000000000000000000000000000000000
+    new: 9b0a7856de4842ea196c2b66dfa00724a5d64054
+  - ref: refs/heads/backport/v4.0/usbhs
+    old: 0000000000000000000000000000000000000000
+    new: 01b07962d689a4ed76dc1de738e640c00ef161f9
+  - ref: refs/heads/backport/v4.0/vsp1
+    old: 0000000000000000000000000000000000000000
+    new: 39a8804455fb23f09157341d3ba7db6d7ae6ee76
