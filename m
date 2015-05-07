@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 07 May 2015 05:44:25 -0000
-Message-Id: <160433155929.22617.14972645257238324816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mlin/linux
+Date: Thu, 07 May 2015 06:01:57 -0000
+Message-Id: <160433155938.22617.13586683801592641268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mlin
+repo: pub/scm/linux/kernel/git/mlin/linux
 changes:
-  - ref: refs/tags/renesas-fixes-for-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 753771b2a5603e5c92dc6a5a3a730b9e40649f63
+  - ref: refs/heads/block-generic-req
+    old: 5757504936f2f8b99030ad6cbc019e626f0207e7
+    new: 5ad7028a7c2b5fae6be9678c3afe2e65ead653a4
