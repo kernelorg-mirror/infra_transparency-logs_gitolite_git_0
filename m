@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 07 May 2015 18:38:23 -0000
-Message-Id: <160433156702.22617.17025696408357868227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 07 May 2015 18:39:23 -0000
+Message-Id: <160433156711.22617.8708395384283727579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/testing/next
-    old: e499123ed780df64a35e6cc0a8c892b282fa71a4
-    new: ac33cdb166811223cc3b47d276aa82ef877f6362
+  - ref: refs/tags/for-f2fs-4.1-rc3
+    old: dcc7095b70735f7903bdcb1d31e85a16018e68a0
+    new: 0000000000000000000000000000000000000000
