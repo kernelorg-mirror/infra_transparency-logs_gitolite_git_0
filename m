@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mlin/linux
-Date: Thu, 07 May 2015 06:01:57 -0000
-Message-Id: <160433155938.22617.13586683801592641268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 07 May 2015 06:11:43 -0000
+Message-Id: <160433155949.22617.6134728749735411775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mlin
-repo: pub/scm/linux/kernel/git/mlin/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/block-generic-req
-    old: 5757504936f2f8b99030ad6cbc019e626f0207e7
-    new: 5ad7028a7c2b5fae6be9678c3afe2e65ead653a4
+  - ref: refs/heads/master
+    old: 5f343bf20bf433898391817c797afdd906362229
+    new: 3f3b5c75cb4ff7d80cf0fac3c6a1017cf8494c55
