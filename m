@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 07 May 2015 11:15:22 -0000
-Message-Id: <160433156274.22617.8971524581182465484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 07 May 2015 11:18:05 -0000
+Message-Id: <160433156281.22617.9328930379098535927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,38 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: fc087e4d6a24b04ad5769bc405c3e605dffc1da3
-    new: 0c17177353707bfedd9565429a76a5bd0ade58d2
-  - ref: refs/heads/for-next
-    old: f32a0fa48ab151b499e8eb80233a1595433c8f46
-    new: d8cc0568bab68552497cac8438d2bc48f07aeeb2
+  - ref: refs/heads/fix/dapm
+    old: a2d97723cb3a7741af81868427b36bba274b681b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/email
+    old: 9d7dd6cd2a1d0d307be6bf783e40e7fda17d6dba
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/fsl-ssi
+    old: 28ecc0b658e2ac882faa80e7ff1d72d144299bd0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/intel
+    old: 8faf141a9903477910387af062ece04ea7d730ed
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/pm
+    old: aae013d646aae8787b76255d1a1cadd7f64a47dd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/qcom
+    old: 96f05be37f4ece1dffba92d4ae079a486a4cf6df
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rcar
+    old: d1acba2fdebb449bad01e7cf77a9f9730dfaca6e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rt5677
+    old: 60a8d62b8497c23eb3d48149af7e55dac2dd83a2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/samsung
+    old: c479163a1b6ab424786fbcd9225b4e3c1c58eb0b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/tfa9879
+    old: 427ced4b203dfea4f08b1298cd1f88e19039fca4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/zte
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: 0000000000000000000000000000000000000000
