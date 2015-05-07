@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Thu, 07 May 2015 05:37:55 -0000
-Message-Id: <160433155911.22617.1254560789908003218@gitolite.kernel.org>
+Date: Thu, 07 May 2015 05:38:40 -0000
+Message-Id: <160433155920.22617.12397355053678942600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot-merge
-    old: 653816e20da5ebd3107e60b00e7f0fc806248817
-    new: e9c6118886f7671155b460c71b257e9df95aff17
-  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot21-merge
+  - ref: refs/heads/backport/v3.10.31-ltsi/snapshot
+    old: 3891dc23f6d8ff63ae9d19f3a33941107f1e581a
+    new: e0a23bfcd5881349c217facfb6b061185aede5be
+  - ref: refs/tags/backport/v3.10.31-ltsi/snapshot21
     old: 0000000000000000000000000000000000000000
-    new: 18352a03150c63b30ffcf2be5b1b9d2fe3c3d371
+    new: e2b1eb485bb61d7eabad47f5527070ad13ad170e
