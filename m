@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
-Date: Thu, 07 May 2015 12:01:51 -0000
-Message-Id: <160433156358.22617.10914485509344241414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Thu, 07 May 2015 12:04:39 -0000
+Message-Id: <160433156368.22617.3547134180800747892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/sti
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/sti-defconfig-for-v4.2
-    old: 0000000000000000000000000000000000000000
-    new: cb6a7a9e00fda1d51880ac0e93ad54a87034e822
+  - ref: refs/heads/rtc-next
+    old: 00e53ad65453f6bc42d16e545f5caadee35f8834
+    new: 8493e961a033d07542e827f07c66f3b2d02ec123
