@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Fri, 08 May 2015 19:21:19 -0000
-Message-Id: <160433158081.22617.15195159160723108608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 08 May 2015 20:02:51 -0000
+Message-Id: <160433158092.22617.15155061787615884187@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-next
-    old: 939cc52c4821a15f46910670a6abb5accc7c0739
-    new: 77b0ffdc4bbd267e9589aa025047e512322fc643
-  - ref: refs/heads/v4.2-next/dt-samsung
-    old: fb1aeedb61adcb7651eada9eb79ddfa11f21f085
-    new: 88792555125ce7043769c22f83166cca5e1255bd
+  - ref: refs/tags/dm-4.1-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: 81e87098ff6e67dc8932946bc0e9c9abdc5d6467
