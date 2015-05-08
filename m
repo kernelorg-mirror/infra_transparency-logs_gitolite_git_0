@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
-Date: Fri, 08 May 2015 09:04:28 -0000
-Message-Id: <160433157278.22617.1848312362421327017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Fri, 08 May 2015 09:21:23 -0000
+Message-Id: <160433157289.22617.11120591800021224742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/ipvs-fixes-for-v4.1
-    old: 0000000000000000000000000000000000000000
-    new: f30bf2a5cac6c60ab366c4bc6db913597bf4d6ab
+  - ref: refs/heads/master
+    old: ee08ec021ea261442318e7417db22c8499ff56c7
+    new: c12f2984f17442a234f961e5360f9bf56f1d419e
