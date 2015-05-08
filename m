@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Fri, 08 May 2015 17:57:45 -0000
-Message-Id: <160433157984.22617.13096008131854594014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 08 May 2015 18:07:45 -0000
+Message-Id: <160433157991.22617.2164601575816952858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/userfault
-    old: 58003598f4f632fae90a69b1a44820acec468c37
-    new: 024c39bc1fa25c373d1bdb7bdc00fe3ab1bc5fbf
+  - ref: refs/heads/for-linus
+    old: 0c17177353707bfedd9565429a76a5bd0ade58d2
+    new: 0247eac2bf98758b84aa0ac868265f501eb9adc7
+  - ref: refs/heads/for-next
+    old: d8cc0568bab68552497cac8438d2bc48f07aeeb2
+    new: 7c3fc272dc05d03c12351fce5471a1aacb6b1ec5
