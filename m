@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 08 May 2015 02:21:42 -0000
-Message-Id: <160433157034.22617.8382763165809145058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/demarchi/linux
+Date: Fri, 08 May 2015 03:37:48 -0000
+Message-Id: <160433157043.22617.9628804691353607714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: demarchi
+repo: pub/scm/linux/kernel/git/demarchi/linux
 changes:
-  - ref: refs/heads/master
-    old: 5198b44374adb3f6143459a03c37f103f8a09548
-    new: 3e0283a53f7d2f2dae7bc4aa7f3104cb5988018f
+  - ref: refs/heads/stable-3.19.y-minnow
+    old: 80f1792c5691154871c185c41250906373443177
+    new: 5f695df0759ea9b37205773e8823683488a068c6
