@@ -1,16 +1,43 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 08 May 2015 12:23:00 -0000
-Message-Id: <160433157551.22617.9647359253749164587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Fri, 08 May 2015 12:33:26 -0000
+Message-Id: <160433157558.22617.1094287745438790196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/tty-linus
-    old: 5ebe6afaf0057ac3eaeb98defd5456894b446d22
-    new: 66cf1d8473780fcb1a90e86fd19ba276520deb14
+  - ref: refs/tags/mmotm-2015-02-25-21-19
+    old: 0000000000000000000000000000000000000000
+    new: 62410d6d11cac388f8b42cabfec81d6ae0093895
+  - ref: refs/tags/mmotm-2015-03-04-16-59
+    old: 0000000000000000000000000000000000000000
+    new: cec67a446b3c26e0756c7f54c5f5542126bbf20f
+  - ref: refs/tags/mmotm-2015-03-12-15-17
+    old: 0000000000000000000000000000000000000000
+    new: 91d8dd9220b1ff87f9a320a0016bc21bf0b2c2d1
+  - ref: refs/tags/mmotm-2015-03-19-16-38
+    old: 0000000000000000000000000000000000000000
+    new: a739548afb660069872d66af7a5b774f252228f5
+  - ref: refs/tags/mmotm-2015-03-24-17-02
+    old: 0000000000000000000000000000000000000000
+    new: 12050ed595c39715984541cdefcb8cef68dc7b40
+  - ref: refs/tags/mmotm-2015-04-01-14-54
+    old: 0000000000000000000000000000000000000000
+    new: 32d5e80bb095fc21cb0d6530c081c3e284d328de
+  - ref: refs/tags/mmotm-2015-04-07-16-35
+    old: 0000000000000000000000000000000000000000
+    new: 55313c08f175c0b1fd6cfb08d07d5286b1ae67d9
+  - ref: refs/tags/mmotm-2015-04-23-16-38
+    old: 0000000000000000000000000000000000000000
+    new: 8281183ccb65f48a4feaf59b75e7ffd4d25b6022
+  - ref: refs/tags/mmotm-2015-04-30-15-43
+    old: 0000000000000000000000000000000000000000
+    new: 939073df9e7a499963addf79a0d82d49e68e329d
+  - ref: refs/tags/mmotm-2015-05-05-16-25
+    old: 0000000000000000000000000000000000000000
+    new: 351610a2d7ce78771fd8e628d94847893c667869
