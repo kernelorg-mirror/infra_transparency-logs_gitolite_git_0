@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Sat, 09 May 2015 14:05:13 -0000
-Message-Id: <160433158441.22617.11789892181817738748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Sat, 09 May 2015 14:40:04 -0000
+Message-Id: <160433158448.22617.9310002755859138966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/master
-    old: 73b25f66dcae45d74e1641c52a3d96d041788e4e
-    new: 6e65104504feaff41848defcef9c2c16c119f90c
+  - ref: refs/heads/richacl-wip
+    old: 4dc6f5559a0f0295da70a981320834d29e17f695
+    new: 3ed0f8866b126dc773d178fd392ab580ca0057ce
