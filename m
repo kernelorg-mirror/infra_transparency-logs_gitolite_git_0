@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Sat, 09 May 2015 01:03:30 -0000
-Message-Id: <160433158253.22617.14278737152958135134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sat, 09 May 2015 02:35:18 -0000
+Message-Id: <160433158263.22617.10863420804011755270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/next
-    old: 488c7455d74ce0c354ea833c7fbbb6ba0a2330e9
-    new: 6d909256bfdb07b408020543322164a6acb430c9
+  - ref: refs/heads/master
+    old: 776fe773141f5faa21a49a5da61cb5f813a92c7f
+    new: 708033f2a1da0da7d3bfd57f0c4f92d4cb6be64a
