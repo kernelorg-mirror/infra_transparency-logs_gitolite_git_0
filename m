@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Sat, 09 May 2015 11:45:40 -0000
-Message-Id: <160433158413.22617.9617097507694039756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Sat, 09 May 2015 12:57:43 -0000
+Message-Id: <160433158420.22617.1059248874025479186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 7b51d85aaffba2836aa2db444b53106652c637b6
-    new: bab528e208093362746187a7940b29e5a0f6c37d
+  - ref: refs/heads/rtc-next
+    old: 878253f790695d937d14cc5e804d0f0a1309f338
+    new: 950aad25a58215db19cdf609915e05ce55d888f3
