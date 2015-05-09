@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sat, 09 May 2015 08:06:50 -0000
-Message-Id: <160433158384.22617.6695349068232384209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sat, 09 May 2015 11:41:46 -0000
+Message-Id: <160433158394.22617.17000118565751414320@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 8438d8250ad4fa3869f1de24584f9472b2e28eef
-    new: a0bb65317eb11553365f1ad9561f46e612ee37f8
+  - ref: refs/heads/topic/omap
+    old: 0000000000000000000000000000000000000000
+    new: 8a32222693af0edf4ad0ed2c6c4c9e383fd922dd
