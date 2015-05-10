@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/stm32
-Date: Sun, 10 May 2015 07:11:41 -0000
-Message-Id: <160433158891.22617.9476824277093943187@gitolite.kernel.org>
+Date: Sun, 10 May 2015 07:38:01 -0000
+Message-Id: <160433158899.22617.2274930089716501502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mcoquelin
 repo: pub/scm/linux/kernel/git/mcoquelin/stm32
 changes:
-  - ref: refs/heads/playground/v8
-    old: 0000000000000000000000000000000000000000
-    new: d636ab790174100f8117a51fd7d47a60603df0f1
+  - ref: refs/heads/stm32_v8
+    old: 6901bd2bcc22d0323b4369de86cd14d6b19e1fd3
+    new: 0000000000000000000000000000000000000000
