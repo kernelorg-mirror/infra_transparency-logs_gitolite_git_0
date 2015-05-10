@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 10 May 2015 19:38:43 -0000
-Message-Id: <160433159066.22617.10777752665310543379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sun, 10 May 2015 19:47:06 -0000
+Message-Id: <160433159077.22617.14530484364244761435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/testing
-    old: 85417e82dcc2ac12b24510d3f601635e368aa07b
-    new: feca56ff400b7b166c86af9ff5c131d1d33cf615
+  - ref: refs/heads/link_path_walk
+    old: 10c19ba4944b3332bdd5d013aec089c122a5390b
+    new: 35cef94536dc9f44ccbcd168042bc2b7baad37f1
