@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 11 May 2015 07:22:12 -0000
-Message-Id: <160433159486.22617.3568959062165845577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 11 May 2015 07:24:58 -0000
+Message-Id: <160433159493.22617.3911065912747280111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/tags/simple-mfd
-    old: 0000000000000000000000000000000000000000
-    new: f1dd828789738db0b2ee073f95223d9618d56aa6
-  - ref: refs/tags/v4.1-rc2
-    old: 0000000000000000000000000000000000000000
-    new: d657ab5e916bf043d76080c003ab8eb9efe5cb9e
-  - ref: refs/tags/v4.1-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 15712d02596a983465c650a31c40e0ed3597e90c
+  - ref: refs/heads/pci
+    old: da2f84d1270d203027d82f778d5bcc1f7a49bab0
+    new: bc1f7c4c915a7c727741c4d27a2795e1039eacd3
+  - ref: refs/tags/for_autotest
+    old: 356fb50308e63391a7122d1e81da815b37569af3
+    new: e800127e4539dd3bf673e3b6920311d9d9c5591b
+  - ref: refs/tags/for_autotest_next
+    old: 356fb50308e63391a7122d1e81da815b37569af3
+    new: e800127e4539dd3bf673e3b6920311d9d9c5591b
+  - ref: refs/tags/for_upstream
+    old: 356fb50308e63391a7122d1e81da815b37569af3
+    new: e800127e4539dd3bf673e3b6920311d9d9c5591b
