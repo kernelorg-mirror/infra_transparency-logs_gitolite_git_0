@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Mon, 11 May 2015 07:45:21 -0000
-Message-Id: <160433159530.22617.6328483532244031366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 11 May 2015 07:57:05 -0000
+Message-Id: <160433159537.22617.9445071585172540196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/ras/ras
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/ras_for_4.2
-    old: 0000000000000000000000000000000000000000
-    new: ec6c1bfc854e52751bae607772fc37260c946442
+  - ref: refs/heads/master
+    old: 67eccade2d38f790b0698b6e2cbcd6282b21e534
+    new: 97b5bf5d9a4377b650560a20f4a0f8ad6a9f40d8
