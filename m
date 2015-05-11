@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 11 May 2015 19:12:18 -0000
-Message-Id: <160433160593.22617.7874717940629809128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Mon, 11 May 2015 19:13:46 -0000
+Message-Id: <160433160602.22617.6815238128981741823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/tags/socfpga_updates_for_v4.2
-    old: 0000000000000000000000000000000000000000
-    new: 49cf61cc1a3290930353cc1e58e6df0f66530c18
+  - ref: refs/heads/next
+    old: 6d909256bfdb07b408020543322164a6acb430c9
+    new: bcacb3e5fd10309d0c33fe0e2b8c55425e73fab6
