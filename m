@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 11 May 2015 16:30:12 -0000
-Message-Id: <160433160245.22617.7531838208480791090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
+Date: Mon, 11 May 2015 16:34:57 -0000
+Message-Id: <160433160256.22617.18234021992250779703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: tj
+repo: pub/scm/linux/kernel/git/tj/misc
 changes:
-  - ref: refs/heads/for-linus
-    old: 786030577eba79cddc4714b2bfef9912e3f98f27
-    new: c8b350424d1862619c311204290cd42bae4ebaa3
-  - ref: refs/heads/for-next
-    old: 8ae58225eb5fd93a0e59a955c46b395a652516da
-    new: 235f687a1a98cd004ad491a48eb2f46ba3e9794e
+  - ref: refs/heads/review-netconsole-ext-console
+    old: f9530ac244c12a89837736269a1930291a360875
+    new: 2af01ae3d64a510b0aebb0bab3813dc4be5e3622
