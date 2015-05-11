@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 11 May 2015 19:38:09 -0000
-Message-Id: <160433160643.22617.8360745911722476415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 11 May 2015 20:05:55 -0000
+Message-Id: <160433160650.22617.10243925137702329800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/topic/topology
-    old: 2a0e80bc2b6f915f3678c32cbd1aaeba62294918
-    new: b086920f9fae776d0f897cbd3285fee36b0b2da5
+  - ref: refs/heads/wip
+    old: 67f3e003bcc0d9023e57fdcd610cbc60d226828f
+    new: dba367d6dc68433e1b36bb0fb459e49f2857f24e
