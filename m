@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 11 May 2015 07:08:37 -0000
-Message-Id: <160433159470.22617.14683217542811544452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Mon, 11 May 2015 07:21:54 -0000
+Message-Id: <160433159478.22617.6118110260526408285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
   - ref: refs/heads/master
-    old: 675b3fb9606dc62afe1542b12f7b2ac3dbf753e5
-    new: f17107cb8886e291269242246bda0a3ddfadaab0
-  - ref: refs/tags/next-20150511
-    old: 0000000000000000000000000000000000000000
-    new: 23071c993436bf95b8a0c572221dc1ff92df3f16
-  - ref: refs/tags/v4.1-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 15712d02596a983465c650a31c40e0ed3597e90c
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: 030bbdbf4c833bc69f502eae58498bc5572db736
+  - ref: refs/heads/simple-mfd
+    old: e248627111d370ffe3beeb1acf0c6ee050b0c4af
+    new: 48f1a9a4e268dec7c7f3e79339cfb85699c48eb0
