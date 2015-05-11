@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Mon, 11 May 2015 13:33:08 -0000
-Message-Id: <160433159924.22617.7991936266626731235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 11 May 2015 14:02:30 -0000
+Message-Id: <160433159931.22617.10317535852167650265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/at91-next
-    old: da80a9f204eb215f4ef5c730d07e5b421aea7353
-    new: 3c6a00e3921335e287c57f28a99db66a6a2096fd
+  - ref: refs/heads/perf/core
+    old: ac44724d21f4376a2be8e4fdec81b25a38911e17
+    new: bffc0d7d8f103968c9a5f9e78f3588af05e63841
