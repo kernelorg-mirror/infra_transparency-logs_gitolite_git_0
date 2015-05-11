@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Mon, 11 May 2015 19:13:46 -0000
-Message-Id: <160433160602.22617.6815238128981741823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Mon, 11 May 2015 19:17:55 -0000
+Message-Id: <160433160609.22617.17947745893480262442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/next
-    old: 6d909256bfdb07b408020543322164a6acb430c9
-    new: bcacb3e5fd10309d0c33fe0e2b8c55425e73fab6
+  - ref: refs/heads/for_4.2/keystone
+    old: 29a278938b1dbcea2d840d3dd81079113db9e721
+    new: a6ba4234e474f1caebec211c949846ac2956a332
