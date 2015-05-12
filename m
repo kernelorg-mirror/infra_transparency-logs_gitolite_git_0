@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Tue, 12 May 2015 01:00:14 -0000
-Message-Id: <160433160786.22617.3350207283248381792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 12 May 2015 01:03:24 -0000
+Message-Id: <160433160797.22617.8884616679506578802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/for-linus
+  - ref: refs/heads/f21
+    old: a655dd73991d3ef9f1095c83d157668ca2ae7f2d
+    new: c2e35deadbc4580e0be1e56edcaa1e120e1f3683
+  - ref: refs/tags/kernel-3.19.8-200.fc21
     old: 0000000000000000000000000000000000000000
-    new: f9b1d093667a2627c863bf6267452344e41af0ac
-  - ref: refs/heads/k.o/for-4.1-rc
-    old: 0000000000000000000000000000000000000000
-    new: 940fd304d233534038365f56d30c29ed7fd7416b
+    new: 2f156f8626076424544b846872e8a99c43c12810
