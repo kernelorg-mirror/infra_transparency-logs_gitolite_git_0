@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 12 May 2015 00:09:20 -0000
-Message-Id: <160433160776.22617.7921130364177829467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
+Date: Tue, 12 May 2015 01:00:14 -0000
+Message-Id: <160433160786.22617.3350207283248381792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: dledford
+repo: pub/scm/linux/kernel/git/dledford/rdma
 changes:
-  - ref: refs/heads/perf/core
-    old: a20d8770bc1636e46823c6542ef5bc6922e15614
-    new: 891dd5e7d256c9cebf6b398a5f7953c32008488d
+  - ref: refs/tags/for-linus
+    old: 0000000000000000000000000000000000000000
+    new: f9b1d093667a2627c863bf6267452344e41af0ac
+  - ref: refs/heads/k.o/for-4.1-rc
+    old: 0000000000000000000000000000000000000000
+    new: 940fd304d233534038365f56d30c29ed7fd7416b
