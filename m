@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 12 May 2015 20:36:59 -0000
-Message-Id: <160433161963.22617.1621462261216495732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 12 May 2015 20:38:17 -0000
+Message-Id: <160433161972.22617.8175130204029723362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: b787f68c36d49bb1d9236f403813641efa74a031
-    new: 8d487a43c36b54a029d74ad3b0a6a9d1253e728a
-  - ref: refs/heads/i2c/for-next
-    old: b787f68c36d49bb1d9236f403813641efa74a031
-    new: f6505fbabc426b9e293da5bb702ace2eb1ccf87d
   - ref: refs/heads/master
     old: b787f68c36d49bb1d9236f403813641efa74a031
-    new: 5ebe6afaf0057ac3eaeb98defd5456894b446d22
+    new: 030bbdbf4c833bc69f502eae58498bc5572db736
+  - ref: refs/heads/v4.2-armsoc/dts
+    old: cabd2ea21636ba7268232b8e2102671f47d2923f
+    new: 9ab79be0da98e371f1d2f9c01ac25745639718d1
