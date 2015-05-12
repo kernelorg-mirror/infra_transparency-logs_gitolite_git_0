@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Tue, 12 May 2015 17:58:25 -0000
-Message-Id: <160433161806.22617.10646634616618322029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 12 May 2015 18:07:43 -0000
+Message-Id: <160433161813.22617.5979204941541713666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/devel
-    old: 1e560f927dd1e1363c20521866c775a012d9ab4b
-    new: 075859c5ce14f993b6fb5e72efa90c792de43123
-  - ref: refs/heads/for-next
-    old: 1e560f927dd1e1363c20521866c775a012d9ab4b
-    new: 075859c5ce14f993b6fb5e72efa90c792de43123
+  - ref: refs/heads/baltos
+    old: 72be8e6789e80d6874ce37095d39d18a866bb2e0
+    new: 3faafff977744a00956ab7feba658b0158e43924
