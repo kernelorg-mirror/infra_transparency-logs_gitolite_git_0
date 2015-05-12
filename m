@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 12 May 2015 10:44:51 -0000
-Message-Id: <160433161251.22617.16270883003895619870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 12 May 2015 10:44:55 -0000
+Message-Id: <160433161262.22617.3761766652252630093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 95748d53499026cd5e7996f897a509a436a6f4ee
-    new: 55bd9495b2ee6ee52345046f9a9282a6b69e9c62
+  - ref: refs/heads/topic/rcar
+    old: 596f74ec275b0ec608e9450c937c6a29ba91b352
+    new: ae11a9be5a9bfc085ab3e0b7d2ea7cd01bc1d477
