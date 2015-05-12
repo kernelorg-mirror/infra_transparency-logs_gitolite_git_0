@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 12 May 2015 17:50:38 -0000
-Message-Id: <160433161780.22617.6743555931393269099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 12 May 2015 17:51:43 -0000
+Message-Id: <160433161791.22617.14417766213313441691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/topic/topology
-    old: b086920f9fae776d0f897cbd3285fee36b0b2da5
-    new: 068319e39882e6a017542116387ab006d6537bc2
+  - ref: refs/heads/baltos
+    old: 0000000000000000000000000000000000000000
+    new: 72be8e6789e80d6874ce37095d39d18a866bb2e0
