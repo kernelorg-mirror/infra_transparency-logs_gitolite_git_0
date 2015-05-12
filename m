@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 12 May 2015 12:14:14 -0000
-Message-Id: <160433161333.22617.14682648977973375915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 12 May 2015 12:17:27 -0000
+Message-Id: <160433161344.22617.2282472298410591106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-4.1/upstream-fixes
-    old: 5006c1052aafa01dab5b0e643b7dac755b41f3bb
-    new: 2d94e5224e81c58986a8cf44a3bf4830ce5cb96e
+  - ref: refs/heads/devel
+    old: ff71880006795290f371caae13e740491ec76956
+    new: b8a3f52e9824841fb1a79de649fc3487f734bc9f
+  - ref: refs/heads/fixes
+    old: d2d05c65c40e067ca5898399069053f095c67d6f
+    new: f230e8ffc03f17bd9d6b90ea890b8252a8cc1821
   - ref: refs/heads/for-next
-    old: 09f6f31e82f11c79de9de0984d4213e1db9e5769
-    new: d8e205a6f8c2738a2826952d0b48ebaad2633de8
+    old: 10fc7f870b720479b0e7dba556d9d2040f0d6484
+    new: f67ae34276660acf4896cdc2e8941d5ecdfc17f3
+  - ref: refs/heads/master
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: 4cfceaf0c087f47033f5e61a801f4136d6fb68c6
