@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 12 May 2015 22:22:59 -0000
-Message-Id: <160433162051.22617.13617640814160812679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 12 May 2015 22:50:06 -0000
+Message-Id: <160433162062.22617.500850080117188390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 030bbdbf4c833bc69f502eae58498bc5572db736
-    new: 4cfceaf0c087f47033f5e61a801f4136d6fb68c6
+  - ref: refs/heads/bleeding-edge
+    old: f214e445b3926cbbd39eb30452acf016efbc49c4
+    new: 89da942fa13225c2ddd3ec12c5b83df9292c7f39
+  - ref: refs/heads/linux-next
+    old: f214e445b3926cbbd39eb30452acf016efbc49c4
+    new: d2715336d086ac10821852492de4f6506e271958
