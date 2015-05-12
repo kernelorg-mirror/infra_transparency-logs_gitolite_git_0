@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 12 May 2015 15:58:47 -0000
-Message-Id: <160433161685.22617.13391963294890249286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 12 May 2015 16:05:33 -0000
+Message-Id: <160433161692.22617.15103072541792824156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/wip
-    old: 9671877b47112ccbbd7d854a6a9dbba599acaa41
-    new: 50000c8d38fab7b8a4e1b4f69faedf3e060eabfa
+  - ref: refs/heads/sunxi/dt
+    old: 0000000000000000000000000000000000000000
+    new: f3022c6ca06e0b8d8e77c94da1af5f41210e52ba
