@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 13 May 2015 08:47:31 -0000
-Message-Id: <160433162522.22617.12495794191194662970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
+Date: Wed, 13 May 2015 08:57:37 -0000
+Message-Id: <160433162529.22617.16544675929334486936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/sti
 changes:
-  - ref: refs/heads/irq/core
-    old: dbf07cf0c846c3a0d3f97976931cb4ae78f730e2
-    new: 63781394c540dd9e666a6b21d70b64dd52bce76e
+  - ref: refs/heads/sti-dt-for-v4.2
+    old: b3d37f92a79a329c392712da5e71fdd6c0258c3a
+    new: 56439ab0e3ba2e62fe824f879ebea980f6a0e072
