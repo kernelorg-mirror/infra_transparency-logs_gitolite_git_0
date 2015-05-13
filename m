@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 13 May 2015 20:43:39 -0000
-Message-Id: <160433163607.22617.4200532512599034968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 13 May 2015 21:00:16 -0000
+Message-Id: <160433163614.22617.5166184893626174217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/link_path_walk
-    old: 1c33738585751cf7f2df356fef0253119c616c71
-    new: 56d7d07b34796bea4cb5d7014442eb685d4ef7f6
+  - ref: refs/heads/locking/core
+    old: c7114b4e6c53111d415485875725b60213ffc675
+    new: 6ce47fd961fa8fb206433789d7754c73cab3b5d0
