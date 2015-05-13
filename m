@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Wed, 13 May 2015 17:07:35 -0000
-Message-Id: <160433163321.22617.408802796853010133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 13 May 2015 17:09:13 -0000
+Message-Id: <160433163331.22617.17179820902573094758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/v4.0.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: df6c1b1dfa2e93e4d9bafe52c35acb26d8cb4518
+  - ref: refs/heads/testing/next
+    old: d1b88a83a8ddc977237e8530873c9e8208eb2cd9
+    new: 1c14905ef951fb968c8da90e4e64be02c309a2ae
