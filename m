@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 13 May 2015 13:53:31 -0000
-Message-Id: <160433162944.22617.2088480061573252216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 13 May 2015 13:53:43 -0000
+Message-Id: <160433162952.22617.15036708882040506541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/tags/v4.1-rockchip-socfixes2
+  - ref: refs/tags/socfpga_updates_for_v4.2
     old: 0000000000000000000000000000000000000000
-    new: 71c169c848f03d2bc912b8a0d6ae8e19b282f4b7
+    new: d60b1ec67b69688cc0932ce80ab531ac40d19ba0
