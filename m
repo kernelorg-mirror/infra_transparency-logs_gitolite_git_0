@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 13 May 2015 13:08:13 -0000
-Message-Id: <160433162849.22617.16074866200086025611@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Wed, 13 May 2015 13:20:26 -0000
+Message-Id: <160433162856.22617.12524095622022725588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/master
-    old: 9200391d41969a1915fae43dd8904ef3e126fd48
-    new: a19876310ed96fd173958c36b1a5a48ebf5397da
+  - ref: refs/heads/for-4.2/clk
+    old: 5c8d49686e3d10812459604c561efee18b5e1a66
+    new: 36b7be6d3ea8f434f1e0723f3fb0e85c3e00ebc2
+  - ref: refs/heads/for-next
+    old: 4fd17a72612679a3a9ce10f5bfafa7c6ca121c63
+    new: 44566c1aaf7f838f222a688eb56c8720a3fdd010
