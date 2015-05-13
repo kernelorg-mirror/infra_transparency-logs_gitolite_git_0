@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Wed, 13 May 2015 10:15:05 -0000
-Message-Id: <160433162616.22617.14304195968413621161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Wed, 13 May 2015 10:18:39 -0000
+Message-Id: <160433162624.22617.1117842783944798368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: bdddbf6996c0b9299efc97b8f66e06286f3aa8c9
-    new: 6d7258ca937027ae86d6d5938d7ae10b6d68f4a4
+  - ref: refs/heads/next-4.2
+    old: 565d1dda44da500a8b5bfe9e3430ac1e08fb3ee3
+    new: 0000000000000000000000000000000000000000
