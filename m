@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 13 May 2015 16:02:22 -0000
-Message-Id: <160433163234.22617.5315456409897720843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Wed, 13 May 2015 16:06:01 -0000
+Message-Id: <160433163245.22617.13523967608289950453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/tegra/soc
+  - ref: refs/heads/arm/perf/heterogeneous-pmus
     old: 0000000000000000000000000000000000000000
-    new: 7892158a96629c46c46dfae52eaf951f51222cf5
+    new: e3a1ea5e08d774f77513488afa4ceaeefde83d26
