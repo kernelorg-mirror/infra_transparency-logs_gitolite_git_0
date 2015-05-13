@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 13 May 2015 10:25:16 -0000
-Message-Id: <160433162683.22617.3469066079590354213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Wed, 13 May 2015 10:34:10 -0000
+Message-Id: <160433162690.22617.18106077421014165026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/auto-latest
-    old: e22cd71891175ae938e10af7fa8e529e8cbf437b
-    new: 0b8e04adb97cf1052c1a27743f7407d649c032be
+  - ref: refs/heads/topic/topology
+    old: 068319e39882e6a017542116387ab006d6537bc2
+    new: 3afaa9896b10a0d26e175d2ef958e3dd46363f45
