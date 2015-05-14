@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Thu, 14 May 2015 00:13:41 -0000
-Message-Id: <160433163757.22617.7054671935619861939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 14 May 2015 00:20:20 -0000
+Message-Id: <160433163769.22617.15594953614542087746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/master
-    old: 3a85a50517b1ac335b8dab764a9e42354fe3e25a
-    new: 8946ca0b4afbbd4d21503e9dcfccfe945f8272cd
+  - ref: refs/heads/dev
+    old: 84eed7ce4971398d40d070b96e9d2cae3f3ac94c
+    new: 71e6dc5798f150cb5d6f45e52fd44b6440c68f22
