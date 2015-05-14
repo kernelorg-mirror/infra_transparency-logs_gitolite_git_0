@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 14 May 2015 08:50:59 -0000
-Message-Id: <160433164064.22617.2951509033967952035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rpi/linux-rpi
+Date: Thu, 14 May 2015 09:07:49 -0000
+Message-Id: <160433164074.22617.15762858991264869712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+repo: pub/scm/linux/kernel/git/rpi/linux-rpi
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 71e6042cbb0d9416b148eb77aeb46495354fdc23
-    new: 82f1e29aec9c24f5fde40c983695309edeb9fc97
+  - ref: refs/heads/for-rpi-next-dt
+    old: 0000000000000000000000000000000000000000
+    new: 1215baa7a391713dd1d015c209bd87c0a5d89db6
+  - ref: refs/heads/for-rpi-next-soc
+    old: 0000000000000000000000000000000000000000
+    new: 33a9f5bc1547b563b072b8ac1c453d861aeef0b8
