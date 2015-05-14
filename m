@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
-Date: Thu, 14 May 2015 16:05:31 -0000
-Message-Id: <160433164404.22617.4370082803925611636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Thu, 14 May 2015 16:14:42 -0000
+Message-Id: <160433164415.22617.17901137432182259686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/sti
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/sti-next
-    old: 75c8813f34d56fc51381a706f9758d000b57e7c3
-    new: 71e4c37766e24499f9abf402c9c779bc4b85acb5
+  - ref: refs/heads/ux500-dt
+    old: df44ad87abcbe3bbba18b7e34555f343256e7b21
+    new: 0000000000000000000000000000000000000000
