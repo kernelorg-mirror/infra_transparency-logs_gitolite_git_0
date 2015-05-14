@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 14 May 2015 15:50:03 -0000
-Message-Id: <160433164370.22617.2849676043311121366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
+Date: Thu, 14 May 2015 15:53:09 -0000
+Message-Id: <160433164382.22617.5747183947324065832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/sti
 changes:
-  - ref: refs/heads/master
-    old: 2378826d96532b390bd4cb08d3946b497a9b0e51
-    new: 081c2dc3d8dd768aa17cea66584af55d744b6662
+  - ref: refs/tags/sti-dt-for-v4.2-2
+    old: 0000000000000000000000000000000000000000
+    new: bf43d373bfd2cf5c37bdb2d45b8aa17109f7988e
