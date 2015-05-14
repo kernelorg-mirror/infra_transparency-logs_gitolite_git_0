@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 14 May 2015 12:20:40 -0000
-Message-Id: <160433164205.22617.11130987750014735707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 14 May 2015 12:28:44 -0000
+Message-Id: <160433164217.22617.7669305015296077862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/perf/stat_14
-    old: 0000000000000000000000000000000000000000
-    new: 015297df4f1492d3359f5f47588f9858eafb7cbe
+  - ref: refs/heads/for-SDP-upstream
+    old: ce089db85e0216091da24329547474666e8b2645
+    new: 0000000000000000000000000000000000000000
