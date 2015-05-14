@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mpx
-Date: Thu, 14 May 2015 21:52:41 -0000
-Message-Id: <160433164618.22617.5131569858431710376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 14 May 2015 22:35:11 -0000
+Message-Id: <160433164628.22617.6301930652168219384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-mpx
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/mpx-v21-fpufixes
-    old: 0000000000000000000000000000000000000000
-    new: 34a22c23265dc59a5c3dccea910bdeb9d49f6c06
+  - ref: refs/heads/perf/core
+    old: b390d850607346162467bf1805a365e07de7c079
+    new: 70923bd26c732ac2d9e248d80214df6dfd75f78c
