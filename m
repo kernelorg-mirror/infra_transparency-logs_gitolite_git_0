@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 15 May 2015 20:48:28 -0000
-Message-Id: <160433166111.22617.10788332872648516521@gitolite.kernel.org>
+Date: Fri, 15 May 2015 20:48:37 -0000
+Message-Id: <160433166121.22617.2631735977929237632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: deller
 repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/for-next
-    old: d045c77c1a69703143a36169c224429c48b9eecd
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 4b470f120817a16ea28da6141ea6e3a3040b297b
