@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 15 May 2015 22:29:44 -0000
-Message-Id: <160433166405.22617.3798373725191229451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 15 May 2015 22:31:47 -0000
+Message-Id: <160433166413.22617.1018441078932938528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/wakeirq-tmp-testing-2015-05-13
-    old: 04d7e303d96a09c137e581300f39b1f9af5a8c16
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pu
+    old: 3507ab7051132e8a56caf147a830e9896e91e643
+    new: 523c3ed89ae8086960fac2fc79025a04c7803864
