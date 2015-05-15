@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
-Date: Fri, 15 May 2015 22:52:10 -0000
-Message-Id: <160433166421.22617.15011837324007180640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Fri, 15 May 2015 22:58:25 -0000
+Message-Id: <160433166428.22617.11780778579945636142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/uml
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/for-linus-4.1-rc4
-    old: 0000000000000000000000000000000000000000
-    new: a718c92219b35e8a75175fde85c4566ac5730273
+  - ref: refs/heads/for-testing
+    old: eff238a99dbb67034d63aadc0a2c212a139a8c42
+    new: 513d98ba1adfa9e3178b6fc3b2fa57a622283d32
