@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Sat, 16 May 2015 03:38:12 -0000
-Message-Id: <160433167028.22617.16597491175323822229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Sat, 16 May 2015 04:00:58 -0000
+Message-Id: <160433167040.22617.6316137114201974070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/v4.2/devfreq-event
-    old: a4351c6386bca151f0421eb3d54892afef46a045
-    new: f43ad2bc84892a583551e5bab9b0380e683f7ccf
+  - ref: refs/heads/dev
+    old: 7ae629ac876c017e03dcedc1f191d45a6b761942
+    new: 57a88fcc539bb32618aa207963984edc8ebff087
