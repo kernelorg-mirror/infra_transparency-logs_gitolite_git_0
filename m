@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Sat, 16 May 2015 19:57:28 -0000
-Message-Id: <160433167260.22617.7047963444700765955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Sat, 16 May 2015 20:47:29 -0000
+Message-Id: <160433167271.22617.16668563821232128399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/y2038-syscalls
-    old: f0422f7b2b386d9d9765025716d2ff7dd52e2ac0
-    new: 057b3fafd45432e68dffabfcb3907a04e7262619
+  - ref: refs/heads/master
+    old: 4133fc0952cbe724161b729fb4cc63a29b5bbbfe
+    new: 3e2186e021125cc84560ed3633df1dc6341e9f6f
