@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Mon, 18 May 2015 03:43:41 -0000
-Message-Id: <160433167885.22617.3129225183238971117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 18 May 2015 03:48:32 -0000
+Message-Id: <160433167896.22617.5956065810476906116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: de133464c9e70808d3e5a861294bc55940988178
-    new: b9fbe709de4dbe663613ebb852f35aef2467872c
+  - ref: refs/heads/topic/dapm
+    old: b8faaba4a655d58b67ba28598c22a48aa844b489
+    new: 3054716d4ff720378cda96dbafcd87e99164782c
