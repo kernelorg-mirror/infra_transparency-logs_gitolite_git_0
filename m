@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 18 May 2015 20:35:44 -0000
-Message-Id: <160433168855.22617.9907294929377811339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 18 May 2015 20:43:53 -0000
+Message-Id: <160433168865.22617.16302659698542993552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
+  - ref: refs/heads/for-4.2
+    old: c9802a4be6611520dd99d91d0d9c4efcaa0fa281
+    new: 2d32d10103bc94ad2461864664b61ea98c930619
   - ref: refs/heads/for-next
-    old: 1272574bf94874a644ea82fad321034c15b157ac
-    new: a3e3213676d8208328ef9f79936f94e583c0ec90
+    old: beb856eebad6e16e7587c868e20a3b56a97cd38e
+    new: 8b66171ef957d51d9192e0bcf970045ac494aac9
