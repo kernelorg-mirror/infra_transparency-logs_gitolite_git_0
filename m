@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 18 May 2015 05:59:02 -0000
-Message-Id: <160433167956.22617.6274019427973859936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 18 May 2015 06:16:01 -0000
+Message-Id: <160433167966.22617.17316116174571897673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/v1.42.13
-    old: 0000000000000000000000000000000000000000
-    new: ece1a3d0c47edb2c1176195682cd366e53771492
+  - ref: refs/heads/upstream
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: c0655fe9b0901a968800f56687be3c62b4cce5d2
