@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 18 May 2015 14:09:54 -0000
-Message-Id: <160433168376.22617.11871399446691327953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 18 May 2015 14:25:31 -0000
+Message-Id: <160433168384.22617.8054891318832499812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: f8d9485dc28f976ed5665cbe75ef4a55d5f84ee1
-    new: 946b568f43690b8c12954b58cc58278f336b5187
+  - ref: refs/heads/queue
+    old: d13c7a023a217fa361d56896130b3180a066f8bf
+    new: b8dc695507855f0652a2886c0e556a99f59b1e5b
+  - ref: refs/heads/smm
+    old: 135e8c25e8511827c81673f82f0ee55bdf294935
+    new: ce57ce66b8e2d9380b0c8aee4e0c9f36b27509f1
