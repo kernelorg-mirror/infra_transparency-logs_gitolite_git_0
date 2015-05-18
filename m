@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Mon, 18 May 2015 11:58:08 -0000
-Message-Id: <160433168291.22617.1407397277718863485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-inet_diag/python-inet_diag
+Date: Mon, 18 May 2015 12:08:35 -0000
+Message-Id: <160433168302.22617.14810292854724731678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: jkastner
+repo: pub/scm/libs/python/python-inet_diag/python-inet_diag
 changes:
-  - ref: refs/heads/testing
-    old: de2ad486cb6cfdf3ef79a96a18d78bb1b135c0e0
-    new: 8faf491e642011f449d6405be52bedb70964aed6
+  - ref: refs/tags/v0.2
+    old: c6cafcf43a72c9bc1f3c5138cd4099ed56e4de35
+    new: 0000000000000000000000000000000000000000
