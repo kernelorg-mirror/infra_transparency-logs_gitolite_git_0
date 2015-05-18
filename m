@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Mon, 18 May 2015 11:28:22 -0000
-Message-Id: <160433168269.22617.4575363559867403651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 18 May 2015 11:28:13 -0000
+Message-Id: <160433168280.22617.4512005291484961092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 10e59202c78e8203b772134dfb806ce29cbde8ef
-    new: 27c9d1f20f7a7e0f496add411594ef576033b80e
+  - ref: refs/heads/for_next
+    old: 3adc12e9648291149a1e3f354d0ad158fc2571e7
+    new: 942d702e719607da308c00af1b63804bf88cb030
