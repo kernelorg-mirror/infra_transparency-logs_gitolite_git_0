@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Tue, 19 May 2015 13:51:28 -0000
-Message-Id: <160433170121.22617.16138615135453258945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Tue, 19 May 2015 13:51:48 -0000
+Message-Id: <160433170129.22617.9047185397243781861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 3863fe024b3054e01aa741ed5989a7daa0515076
-    new: b0f155ada4c819f06aa32b4c906e7e76350c7ec1
+  - ref: refs/tags/at91-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 2f6ed6358183f6205038799bc5d1f05a20e60c7d
