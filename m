@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Tue, 19 May 2015 14:09:59 -0000
-Message-Id: <160433170172.22617.16208103117786961845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 19 May 2015 14:10:12 -0000
+Message-Id: <160433170183.22617.16536598384735602548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 1e70897d0e20f988abedcf73b33684ecd2be9511
+  - ref: refs/heads/master
+    old: 4bbadba8b8521ddb8ae4757d08c07edf1dcafde6
+    new: 2670b0c3aa63c47d9ab816a000e94c988cd1e692
