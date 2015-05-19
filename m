@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 19 May 2015 00:49:51 -0000
-Message-Id: <160433169299.22617.8169496715523595040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mpx
+Date: Tue, 19 May 2015 00:49:52 -0000
+Message-Id: <160433169310.22617.2384011223386278876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-mpx
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 05e66e960b50d9f06b7b1856597e4dc60d7d2d78
-    new: 5dfdf5b7105d4595d70cdcc12f4ddb9bd928a973
+  - ref: refs/heads/mpx-v22
+    old: 3296e154f9a1de094d3e60f5638b9d4823936c97
+    new: fe798595d50cde7486a80b5a3479d2776287a9d4
