@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Wed, 20 May 2015 20:19:58 -0000
-Message-Id: <160433171989.22617.1424598243713520376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 20 May 2015 20:20:05 -0000
+Message-Id: <160433171997.22617.5357575684755951730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 92eb8ce1ac0dd96016680bc48b3a93dbff15c3d5
+  - ref: refs/heads/master
+    old: 72ffc5a10191ec613d85e885fbb854ee31a4cda9
+    new: 521e00006ab4e7ff14e5001577a9c216c823b3d1
