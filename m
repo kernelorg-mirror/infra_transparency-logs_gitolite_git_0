@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 20 May 2015 19:42:06 -0000
-Message-Id: <160433171950.22617.5452086247908258724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Wed, 20 May 2015 20:03:38 -0000
+Message-Id: <160433171958.22617.15701040761198712817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/topic/topology
-    old: 4f9fe2ed7e243ace73656a97afd124cb4db7e2eb
-    new: 21f07d36d90d5894916da5fdd2f75267fae980b1
+  - ref: refs/heads/atomic-modesetting
+    old: 1c8d012170db7194e542218b009776b664a2b5fa
+    new: 85ad28f43f3fd3bab2678dc756aaf966835d617f
