@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Wed, 20 May 2015 05:26:14 -0000
-Message-Id: <160433171163.22617.8194448919643288289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 20 May 2015 05:41:09 -0000
+Message-Id: <160433171172.22617.1936799727926381639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/clkevt/state-helpers
-    old: 0000000000000000000000000000000000000000
-    new: faadc243e85288c9b9c27ea3c80010d13d07939e
+  - ref: refs/heads/exynos-drm-next
+    old: cec32a47010647e8b0603726ebb75b990a4057a4
+    new: d139d6854cfcd18b23fd0d83e0c0396ed0823f0a
