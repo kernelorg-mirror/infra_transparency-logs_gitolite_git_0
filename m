@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 21 May 2015 18:19:27 -0000
-Message-Id: <160433173097.22617.15194336637736325657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Thu, 21 May 2015 18:37:49 -0000
+Message-Id: <160433173104.22617.882103570358988887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/for-next
-    old: 9a7eb85965cfc651c3d6b51e07e69c532c521445
-    new: 1a2fc7d4e4cc89506e2711e11df138132c10ee7c
+  - ref: refs/heads/superblock-scaling
+    old: 4eb221b9c9a069e255967e99bed5e44b707b9224
+    new: 691ed82b9a2bb56d313135761527e7b0b1578e72
