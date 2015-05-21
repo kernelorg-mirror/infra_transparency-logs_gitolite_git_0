@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 21 May 2015 22:57:37 -0000
-Message-Id: <160433173475.22617.17272447112534471270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 21 May 2015 23:23:36 -0000
+Message-Id: <160433173482.22617.14261267422715995385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/omap-for-v4.2/hsmmc-wakeirq-for-ulf
-    old: 0000000000000000000000000000000000000000
-    new: 7d2a9db3647f90fa6e8aeb6e0cafeb7b469e0a24
+  - ref: refs/heads/master
+    old: 614919c3d9b38465e0aa377312f3f015fdd228b6
+    new: b66ba8d5a4d7ebcd140de808574c4c93fc71acaf
