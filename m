@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Thu, 21 May 2015 04:03:28 -0000
-Message-Id: <160433172314.22617.14550439582463691951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Thu, 21 May 2015 04:29:53 -0000
+Message-Id: <160433172325.22617.1528686592413529013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/perf/builtin-json-1
-    old: 0000000000000000000000000000000000000000
-    new: 0a9c049eccb452f89a7ea0a7307b719e345ebff5
+  - ref: refs/heads/linux-3.12.y
+    old: 6d4397ac828d4198fbec7bf0acd4ce0d832139da
+    new: bce42abf2e94d34c3a0cff4bf51740d27792dd88
