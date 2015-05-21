@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
-Date: Thu, 21 May 2015 19:37:30 -0000
-Message-Id: <160433173134.22617.10599403484458606102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 21 May 2015 19:38:10 -0000
+Message-Id: <160433173141.22617.321008171044543077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/drm-exynos
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/atomic-modesetting
-    old: 85ad28f43f3fd3bab2678dc756aaf966835d617f
-    new: 78d02b0be9b4d14fb2db4aea31044a65e23196fd
+  - ref: refs/heads/for-next
+    old: 1a2fc7d4e4cc89506e2711e11df138132c10ee7c
+    new: 9e24be5980bad087a7f1d18fb8c4519e1e6ba2c8
