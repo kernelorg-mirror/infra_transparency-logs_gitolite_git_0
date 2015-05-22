@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 22 May 2015 20:17:05 -0000
-Message-Id: <160433174516.22617.8585315261208880868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 22 May 2015 20:24:08 -0000
+Message-Id: <160433174526.22617.16935035385697949156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/omap-for-v4.2/dt-pt1
-    old: 0000000000000000000000000000000000000000
-    new: 7d8222dd10ad7991978b0da9cb25c83031a18eea
+  - ref: refs/heads/master
+    old: 47cc84ce0c2fe75c99ea5963c4b5704dd78ead54
+    new: 93a33a584e2a49a217118148125944fd02d47b54
