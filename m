@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 22 May 2015 10:35:54 -0000
-Message-Id: <160433173731.22617.7878241430646785270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 22 May 2015 10:50:23 -0000
+Message-Id: <160433173740.22617.8435402726538087976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/baseline-2015
-    old: ac0083e4c9b0af3620374a56da07f9cf71b9a5c4
-    new: 64ee690157da098484bfbe52fcb4723accf772b9
-  - ref: refs/heads/baseline-2015-sgx
-    old: 4b1e606f2dcff3c9723b6fea81d68fab803bc842
-    new: 3a51589aad73db1a63f1cf331d08cf93c8ddb21b
+  - ref: refs/heads/v4.2/extcon-next
+    old: fe07c3a3f40a2bcf0172a1c50598a5e6c726baab
+    new: 4287a4ac18fe3d3886ca2f1fd6b30b9610717b6e
