@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 22 May 2015 13:19:25 -0000
-Message-Id: <160433173960.22617.15884466693892056131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 22 May 2015 13:20:04 -0000
+Message-Id: <160433173968.22617.9232840354922562484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
   - ref: refs/heads/for-next
-    old: 52e09058f54add33eaf9ab924350fba16556f154
-    new: 05f90203d63ffbc4024dc244c930b3df7f2fb5f9
+    old: 0f7d67e436660061f0e460bbe76c36bc8076797e
+    new: b983a154c1eb5cc24ca943159389ea55c15796a4
