@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 22 May 2015 15:31:10 -0000
-Message-Id: <160433174123.22617.12429717859345938695@gitolite.kernel.org>
+Date: Fri, 22 May 2015 15:31:49 -0000
+Message-Id: <160433174132.22617.12498216051935733210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/broadcom/soc
+  - ref: refs/heads/rockchip/dts
     old: 0000000000000000000000000000000000000000
-    new: ed5cd8163da8d3e02ef83b84e42d555d40bab96a
+    new: cdcc8b6b241912fe0fd60e447453d87c644b1619
