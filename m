@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Fri, 22 May 2015 14:06:01 -0000
-Message-Id: <160433174038.22617.14463052160559490545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Fri, 22 May 2015 14:30:43 -0000
+Message-Id: <160433174045.22617.10371366172449531814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/tags/v4.1-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 8ba8113a05841e52fdd34ed0055b9c551068312c
+  - ref: refs/heads/multiplatform-4.2-next
+    old: e9f52772be74a8277dabb08e0be18ef968e45494
+    new: cb21bec2eddc253e7533e2506933118233b79965
