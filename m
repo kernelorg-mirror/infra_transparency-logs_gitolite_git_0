@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 22 May 2015 20:24:08 -0000
-Message-Id: <160433174526.22617.16935035385697949156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Fri, 22 May 2015 20:25:46 -0000
+Message-Id: <160433174537.22617.9798500884386124390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: 47cc84ce0c2fe75c99ea5963c4b5704dd78ead54
-    new: 93a33a584e2a49a217118148125944fd02d47b54
+  - ref: refs/heads/topic/topology
+    old: 86f873add4e6238c34fe1116e43608ac9c549c73
+    new: 2e756d7096cd5d2041eae53e31a2d7527e89c75b
