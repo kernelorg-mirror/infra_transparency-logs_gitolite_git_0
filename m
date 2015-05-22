@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 21 May 2015 23:58:29 -0000
-Message-Id: <160433173490.22617.9152496895322513616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 22 May 2015 00:16:14 -0000
+Message-Id: <160433173497.22617.3217565226174870780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 412dbad2c7e273b48e8477247c74b2ad65c452d2
-    new: 15397f153cfd69c2164c1fa593e26707ed1a3e72
-  - ref: refs/heads/master
-    old: c37f6d3879634ca44ef93659690bb1732bbfaab9
-    new: 3a38958d2477b718d1011fb88c24c4f264ee9700
-  - ref: refs/heads/next
-    old: c37f6d3879634ca44ef93659690bb1732bbfaab9
-    new: 3a38958d2477b718d1011fb88c24c4f264ee9700
+  - ref: refs/heads/x86/entry
+    old: 316078c963faa2cf154288c0309fbc79f3a0dec1
+    new: 5bf75d3abce25ec615048075705f120b331aaf0b
