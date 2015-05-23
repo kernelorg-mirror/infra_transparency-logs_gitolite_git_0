@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Sat, 23 May 2015 03:33:00 -0000
-Message-Id: <160433174792.22617.10284533822829647043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Sat, 23 May 2015 03:46:00 -0000
+Message-Id: <160433174801.22617.8184854242103659443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/samsung-defconfig-2nd
-    old: 29bdf97a3fe872889568655979c054fec10743d5
-    new: 23ef5450429f0c729e3519680c3957838bc3cc58
+  - ref: refs/heads/for-linus
+    old: 082a75dad84d79d1c15ea9e50f31cb4bb4fa7fd6
+    new: 521a04d06a729e5971cdee7f84080387ed320527
