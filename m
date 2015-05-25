@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 25 May 2015 00:11:40 -0000
-Message-Id: <160433175675.22617.5991346978953352821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 25 May 2015 01:28:12 -0000
+Message-Id: <160433175681.22617.13445247027946664953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-4.2
-    old: eab6ee1ce3c4678224d70338134f7a02005768cb
-    new: 766a2d9796327b9fe7581b51601c15dec5082885
-  - ref: refs/heads/for-next
-    old: ff7e7ce9df3e553af636d3e3bb00441cc10e6832
-    new: c583816d27d035e801c1772ce881d21f6c156d3e
+  - ref: refs/heads/master
+    old: 5b13966693c540f6a6a8d708842b3bce35d0fec7
+    new: ba155e2d21f6bf05de86a78dbe5bfd8757604a65
+  - ref: refs/tags/v4.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 03c4f667368424eb7ee88eaf8cea11587ee7c64f
