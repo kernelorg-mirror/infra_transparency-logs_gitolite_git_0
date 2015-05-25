@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Mon, 25 May 2015 03:32:46 -0000
-Message-Id: <160433175720.22617.6537754477214569028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Mon, 25 May 2015 03:42:20 -0000
+Message-Id: <160433175727.22617.5522710094745582715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
   - ref: refs/heads/master
-    old: 64c46b098b969502a74c8b0fd97e6f5e4aa07e21
-    new: 8b927bf3b80de4b0a49e6b6e4a56293e9baec364
+    old: da461477b3b181b431cbbe1389c71086e3b1dc08
+    new: 9ff45de041877957d7b7afd9b66d20629f0103a6
