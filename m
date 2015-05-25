@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 25 May 2015 12:35:34 -0000
-Message-Id: <160433176069.22617.65886989278973339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 25 May 2015 13:02:48 -0000
+Message-Id: <160433176077.22617.5961648470225178610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/auto-latest
-    old: 982578dabcf029b47c37ffabdfd9bf46e44f62aa
-    new: 98a3254b18e3940a54c559a02b9f9bc8e392f26a
-  - ref: refs/heads/master
-    old: ad1f162475e76ef6fd94c5931dd255aacbc876dc
-    new: fc67ef2bab6292f10ce78fa04e2375daa9492533
+  - ref: refs/heads/fix/fmtbit
+    old: 0000000000000000000000000000000000000000
+    new: e712bfca1ac1f63f622f87c2f33b57608f2a4d19
+  - ref: refs/heads/topic/fsl-spdif
+    old: 0000000000000000000000000000000000000000
+    new: f490f326178a6fec87a9bc3d35525bc9cb96ef0e
+  - ref: refs/heads/topic/gpio-jack
+    old: 0000000000000000000000000000000000000000
+    new: e616d2eba6d1ac8f3268cdf5d7b0424072c89a8d
+  - ref: refs/heads/topic/hda
+    old: 0000000000000000000000000000000000000000
+    new: b787f68c36d49bb1d9236f403813641efa74a031
