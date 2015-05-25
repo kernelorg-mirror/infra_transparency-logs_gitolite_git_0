@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Mon, 25 May 2015 19:07:17 -0000
-Message-Id: <160433176270.22617.12799629091848458176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Mon, 25 May 2015 20:27:13 -0000
+Message-Id: <160433176278.22617.10396673545514408229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: bff6b89f86f5f4884e844300c5dc729b3d405681
-    new: 04b8c8143d46453a443ac32bfcd76ec952605765
+  - ref: refs/heads/devel
+    old: c04629788f376bea047a5a8f1be78fba29add73d
+    new: 589fca16c14adec7ebeb601e22850826e18b8f8d
+  - ref: refs/heads/for-next
+    old: c04629788f376bea047a5a8f1be78fba29add73d
+    new: 589fca16c14adec7ebeb601e22850826e18b8f8d
