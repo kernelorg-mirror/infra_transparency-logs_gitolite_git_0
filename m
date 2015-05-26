@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Tue, 26 May 2015 15:10:30 -0000
-Message-Id: <160433176949.22617.9852897434899344317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-stable
+Date: Tue, 26 May 2015 15:14:24 -0000
+Message-Id: <160433176959.22617.3010505359272685972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: a429e3e4ed7c8a358a9a49c8caaea904cfe04564
-    new: 77d79ae6d9039083bb07c12b688754e71e1409ab
+  - ref: refs/tags/v2.6.32.66
+    old: 0000000000000000000000000000000000000000
+    new: c592edeacc6aeafa82cf2b79d656410bf18b9f5c
+  - ref: refs/tags/v3.12.43
+    old: 0000000000000000000000000000000000000000
+    new: 2968fcedc99b8b37773bbb3a87021e4c7ead1dc3
+  - ref: refs/tags/v3.18.14
+    old: 0000000000000000000000000000000000000000
+    new: 13c17b8cedad9e350f169494a5cd0ebf7420690a
+  - ref: refs/tags/v4.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 03c4f667368424eb7ee88eaf8cea11587ee7c64f
