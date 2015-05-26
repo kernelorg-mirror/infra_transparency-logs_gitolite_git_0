@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
-Date: Tue, 26 May 2015 19:21:40 -0000
-Message-Id: <160433177396.22617.3398493453981014890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 26 May 2015 19:23:58 -0000
+Message-Id: <160433177403.22617.12407993626049258710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: galak
-repo: pub/scm/linux/kernel/git/galak/linux-qcom
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/qcom-arm64-for-4.2
-    old: 0000000000000000000000000000000000000000
-    new: 19faebc42d78acaf377cfa8f016431fa83a1a001
+  - ref: refs/heads/experimental
+    old: 7644a68f38d2345134e1752b431a80739657584a
+    new: 523d371ef86584a28def5d23288babffdbcf5f85
