@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Tue, 26 May 2015 07:28:48 -0000
-Message-Id: <160433176573.22617.6977259889727963279@gitolite.kernel.org>
+Date: Tue, 26 May 2015 08:06:44 -0000
+Message-Id: <160433176582.22617.1156331420879949210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: lee
 repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: 6d1238d838a15e825d8e5f6be439293bbe549768
-    new: 67a6b10546ea6f85fbc3ef0a70719ea9ce5dd980
+  - ref: refs/heads/for-backlight-fixes
+    old: f2bfceeb1bf57d185611753f3ad3cd237a8b28c9
+    new: 68feaca0b13e453aa14ee064c1736202b48b342f
