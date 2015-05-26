@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 26 May 2015 20:28:54 -0000
-Message-Id: <160433177465.22617.18304472635984056937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 26 May 2015 20:34:03 -0000
+Message-Id: <160433177476.22617.2220595121983615712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/fwsign-pkcs7
-    old: 0000000000000000000000000000000000000000
-    new: 436dc2c14d05d0a3ad852a68e587959ad4af94d8
+  - ref: refs/heads/usb-next
+    old: 909eacd748b3c8d15e6a239aa67f7828885d798e
+    new: 2cfef79ddce42e9604293424381b2e59913f600c
