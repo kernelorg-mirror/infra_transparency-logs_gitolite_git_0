@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mattst88/alpha
-Date: Tue, 26 May 2015 19:43:57 -0000
-Message-Id: <160433177432.22617.444496089158323631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/galak/linux-qcom
+Date: Tue, 26 May 2015 19:48:59 -0000
+Message-Id: <160433177441.22617.8481654609834386596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mattst88
-repo: pub/scm/linux/kernel/git/mattst88/alpha
+user: galak
+repo: pub/scm/linux/kernel/git/galak/linux-qcom
 changes:
-  - ref: refs/heads/for-linus
-    old: a8b253b9f253c05e5e10b829b8d1fb24556f4b56
-    new: cceaeddc2edf710141563c65808b5cea6829b925
+  - ref: refs/tags/qcom-soc-for-4.2
+    old: 0000000000000000000000000000000000000000
+    new: cca7e8107a088d5be3fd386abc286bc344d61cdf
