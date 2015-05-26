@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 26 May 2015 09:16:02 -0000
-Message-Id: <160433176688.22617.13682337835615726830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 26 May 2015 09:40:13 -0000
+Message-Id: <160433176699.22617.11048541944520911764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: 4ce31fbea69a36ee2c232d2019a6e26daa616fda
-    new: ff441962ca3ef0b41ad84f27db40b85b5925a88f
+  - ref: refs/heads/topic/topology-upstream
+    old: 0000000000000000000000000000000000000000
+    new: 0ddc09277a9d8b0c43426a8e8543a47a94aee81d
