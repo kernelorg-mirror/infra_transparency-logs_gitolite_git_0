@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 26 May 2015 16:10:08 -0000
-Message-Id: <160433177161.22617.8433616786940997256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Tue, 26 May 2015 16:24:18 -0000
+Message-Id: <160433177172.22617.7347130797588781191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/modsign-pkcs7-20150515
-    old: 0000000000000000000000000000000000000000
-    new: e888c4455b8d1b7e8e9bb708b597c513b4417094
-  - ref: refs/tags/modsign-pkcs7-20150526
-    old: 0000000000000000000000000000000000000000
-    new: e223e5aed79faa00103b75c0a0df2df4c76793eb
+  - ref: refs/heads/master
+    old: 7a194ddcbc45f7c70cd3660f29fcce2d77c86f73
+    new: bba2a6f6e45cb5181399b05738e5ece31cc2b196
