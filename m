@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Tue, 26 May 2015 07:03:37 -0000
-Message-Id: <160433176545.22617.2993083326589055404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Tue, 26 May 2015 07:05:15 -0000
+Message-Id: <160433176551.22617.17382466438641301490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 56f0147ac8dcef49c4ee476bb7160eae6c7389c2
-    new: 4a27c73452a9e31285e1ae033d4add32a4f3c70c
+  - ref: refs/heads/for-next
+    old: 85e57c7f936fb6ee1b2e7ef44d9d2ee1cb1ab453
+    new: 9cfc3ea41c4f9db514a7fdde9b77657b5aeaa46c
