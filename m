@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mpx
-Date: Wed, 27 May 2015 16:13:03 -0000
-Message-Id: <160433178471.22617.6890381322311159058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 27 May 2015 16:14:25 -0000
+Message-Id: <160433178481.22617.16550023506010851083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-mpx
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/mpx-v23
-    old: 0000000000000000000000000000000000000000
-    new: 663eef3320dd95e675110a610839c5a1acf298b4
+  - ref: refs/heads/master
+    old: a8b253b9f253c05e5e10b829b8d1fb24556f4b56
+    new: 1b887bf31dd6e2f8cef80d205d6e9949a7dd98cc
