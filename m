@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 27 May 2015 21:28:02 -0000
-Message-Id: <160433178904.22617.4766953603792042148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 27 May 2015 21:44:09 -0000
+Message-Id: <160433178911.22617.6995625919794207482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/socfpga_for_next-dt_part4
-    old: 0000000000000000000000000000000000000000
-    new: df20c1fcf722f5067d4f7ade89d6a9cc07173691
+  - ref: refs/heads/perf/core
+    old: dddc7ee32fa13efc66afa71ebd83bce545c8392a
+    new: 6632c4b4e96c668e19173fa17f2c58c60490bac3
