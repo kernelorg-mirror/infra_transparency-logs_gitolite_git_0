@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 27 May 2015 17:08:15 -0000
-Message-Id: <160433178576.22617.17962385202636850471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 27 May 2015 17:22:08 -0000
+Message-Id: <160433178585.22617.12536358126950663506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: ce0e5c522d3924090c20e774359809a7aa08c44c
-    new: f4ecf29fd78d19a9301e638eaa1419e5c8fbdce1
+  - ref: refs/heads/testing/next
+    old: 47a82730b54c2757ca5c89a82a9727ca0129af9d
+    new: c0452f6e1b3fd072ab63d01d30e2584506d8ece9
