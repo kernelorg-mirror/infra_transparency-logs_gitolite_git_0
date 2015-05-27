@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 27 May 2015 20:36:29 -0000
-Message-Id: <160433178820.22617.8995548039681624805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Wed, 27 May 2015 20:37:12 -0000
+Message-Id: <160433178830.22617.2456931615433879560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 4b470f120817a16ea28da6141ea6e3a3040b297b
-    new: 7ffb9e116fb0abe12b29c81d56bb8a9f498ee1a9
+  - ref: refs/heads/atomic-modesetting
+    old: 0a127d8637e58900e0693955d784058b623b71a8
+    new: 3e093c79f5d83a2fe500ee23e74e6a1d4909aceb
