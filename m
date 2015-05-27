@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 27 May 2015 22:34:33 -0000
-Message-Id: <160433178960.22617.4460850957747007746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 27 May 2015 22:44:34 -0000
+Message-Id: <160433178967.22617.327540920722737671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/acpica
-    old: ff284f37fc0e6f3b51ede85c5944d571b640ac0f
-    new: f3b6ced236259a87829b829e8e542ff53bfb9a4f
+  - ref: refs/heads/cap_ambient
+    old: 003b2a2d3e6ad9f4853e248d853f73448ca7b002
+    new: 73608318a0e642628da6b00490dc2e16f962e321
