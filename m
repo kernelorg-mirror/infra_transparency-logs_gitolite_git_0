@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 28 May 2015 14:23:31 -0000
-Message-Id: <160433179628.22617.14645707158585500786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 28 May 2015 14:23:51 -0000
+Message-Id: <160433179636.22617.14745999220953117391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/fwsign-pkcs7
-    old: b7cc57b4b4751278ff01dfa6073a6feddf4bc1e4
-    new: ed4ca64fa5bc84eff5734735b05fcdf657daa681
+  - ref: refs/tags/omap-for-v4.2/hsmmc-wakeirq-for-ulf
+    old: 7d2a9db3647f90fa6e8aeb6e0cafeb7b469e0a24
+    new: 0000000000000000000000000000000000000000
