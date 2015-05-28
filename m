@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Thu, 28 May 2015 01:36:59 -0000
-Message-Id: <160433179105.22617.13159510378573379014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 28 May 2015 02:03:32 -0000
+Message-Id: <160433179116.22617.14832185593291428614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/fixes
-    old: 8829fd02186d5ae4a6a439efb1b7da8e51633561
-    new: f36963c9d3f6f415732710da3acdd8608a9fa0e5
+  - ref: refs/tags/libnd-for-jens
+    old: 5f6c4b6887cffef1125310c071a9287756057cbe
+    new: 0000000000000000000000000000000000000000
