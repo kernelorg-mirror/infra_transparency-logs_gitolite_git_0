@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Thu, 28 May 2015 13:27:28 -0000
-Message-Id: <160433179577.22617.464136965204808224@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Thu, 28 May 2015 13:47:18 -0000
+Message-Id: <160433179584.22617.10291957454878870846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
   - ref: refs/heads/master
-    old: b3337419b3a53e70caeb64f97f1c5250d298f3a0
-    new: 0cbd0905dd4a70e3586fd65cac4d7db7baf9f5ac
+    old: aefa441b150279dd8d25658e018898a3fe9a6769
+    new: 38fe44e61a894f1c7b3e60b0614030271070ea53
