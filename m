@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/salsa-lib
-Date: Fri, 29 May 2015 14:22:12 -0000
-Message-Id: <160433180662.22617.15744614319925843930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 29 May 2015 14:25:30 -0000
+Message-Id: <160433180673.22617.15560801262274406474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/salsa-lib
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: b4a47a4cc4bcceff11970d39bb1902c1f68dd17c
-    new: 2ec1f2acc8c647a801a1538619cb90b9fd487e67
+  - ref: refs/heads/renesas/defconfig2
+    old: 0000000000000000000000000000000000000000
+    new: f2a5cefbbb2c69253a8a8aa7f7f77b22f0595811
