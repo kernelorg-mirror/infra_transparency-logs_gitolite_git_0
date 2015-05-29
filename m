@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 29 May 2015 14:14:15 -0000
-Message-Id: <160433180641.22617.48953372127857230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 29 May 2015 14:18:47 -0000
+Message-Id: <160433180651.22617.13133919697755316476@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/for-next
-    old: 23ceb63239e9cf05ac2ac30310efa5be517dd857
-    new: e95dc0944dea0624ef5b29f63f0f19988924afdf
+  - ref: refs/heads/for-HS-upstream
+    old: 27ecd25c222c8ea73486faa5ac719135d60434b6
+    new: be282773afa48bfbf724047dea2356614b445d8e
