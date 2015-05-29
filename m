@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Fri, 29 May 2015 20:57:34 -0000
-Message-Id: <160433181059.22617.13219160291241336773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 29 May 2015 21:12:29 -0000
+Message-Id: <160433181069.22617.14669126723286372913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/todo
-    old: 63c40aeb0ebce0d1587a93a58470678118c81f23
-    new: edb72b0679eefd1b2407cfb1345308e92671887c
+  - ref: refs/tags/fixes-for-linus
+    old: 360812162380ac29b8521d8083e36dc5ea39c6e1
+    new: a787229598838e67364b21030b2954e35ccbe5d3
