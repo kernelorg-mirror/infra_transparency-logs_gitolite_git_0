@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 29 May 2015 16:50:02 -0000
-Message-Id: <160433180863.22617.15863251810712798863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 29 May 2015 17:11:17 -0000
+Message-Id: <160433180873.22617.9906349615456773031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-4.2/drivers
-    old: a0a931d6a2c1fbc5d5966ebf0e7a043748692c22
-    new: 75619bfa904d0f2840b4274eb92ce47b2e1c472e
-  - ref: refs/heads/for-linus
-    old: 10d784eae2b41e25d8fc6a88096cd27286093c84
-    new: fec558b5f178d9eb35d2ed76f15489c60e3590bd
-  - ref: refs/heads/for-next
-    old: cca58e6fe213ab09a568ce8be84bebc66d821e43
-    new: 4a7569742043d77c3f71b6d7c8b49c6cf73c144e
+  - ref: refs/heads/arm64/dynamic-patching
+    old: c8785290140a8b1469ad46eff8066bdd07a612bd
+    new: 3c7097e06abe1ea53f7468999fb2204d93e3be5b
+  - ref: refs/heads/kvm-arm64/vhe
+    old: 812757da11f7b7dd2fb0b662f1b6432ccadeaef9
+    new: 36047a5726efd3222a4a128642393e3b92b9ffed
