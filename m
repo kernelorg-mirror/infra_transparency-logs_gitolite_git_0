@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Thu, 28 May 2015 23:19:16 -0000
-Message-Id: <160433180091.22617.14096078046488932217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-framebuffer
+Date: Fri, 29 May 2015 00:16:54 -0000
+Message-Id: <160433180101.22617.9364138466570081665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-framebuffer
 changes:
-  - ref: refs/heads/master
-    old: 76d7c457659dfc05d5a23cd0b21fea333d1788cd
-    new: ed6c4136f1571bd6ab362afc3410905a8a69ca42
+  - ref: refs/heads/simple-arch_phys-20150528
+    old: 0000000000000000000000000000000000000000
+    new: 29b0c802f84943cac3658927452a2da4c976c632
