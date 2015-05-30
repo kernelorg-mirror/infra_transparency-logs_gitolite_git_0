@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sat, 30 May 2015 16:48:02 -0000
-Message-Id: <160433181428.22617.12567700031353097236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sat, 30 May 2015 17:45:16 -0000
+Message-Id: <160433181438.22617.16480145121853806262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-mingo
-    old: 8d7dc9283f399e1fda4e48a1c453f689326d9396
-    new: 0868aa22167d93dd974c253d259c3e6fd47a16c8
+  - ref: refs/heads/x86/entry
+    old: b103366e548d47ac109b3224f4d585d97333166c
+    new: 180d94e07c6e79a346c4688d0dcea3f7d8aaff46
