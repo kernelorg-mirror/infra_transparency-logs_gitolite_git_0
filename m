@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 30 May 2015 00:21:53 -0000
-Message-Id: <160433181211.22617.3287233857075832535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-framebuffer
+Date: Sat, 30 May 2015 00:24:33 -0000
+Message-Id: <160433181219.22617.9146157887868556701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-framebuffer
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 2865737d04dc026a7ee06fbb016480a1957bd71c
-    new: a448b641736d150e3b944c7d405a0ece07f0f192
+  - ref: refs/heads/rename-dma-wc-20150529-v1
+    old: 0000000000000000000000000000000000000000
+    new: 6bfa456cd91e779882d00644895c87907ed1113d
