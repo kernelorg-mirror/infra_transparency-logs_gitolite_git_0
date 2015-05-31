@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
-Date: Sun, 31 May 2015 17:54:29 -0000
-Message-Id: <160433182165.22617.2693836073945810206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sun, 31 May 2015 18:16:46 -0000
+Message-Id: <160433182179.22617.9659793626393885793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: 841b151cfd49e03e6531891e8cef0a5f3de83d40
-    new: bc00aeb9dcfe7a9a72763dbf4d257dd9a2c44e7a
+  - ref: refs/heads/misc
+    old: d56dfb41f5354209e077479a8b75271e550c034b
+    new: b9ea9dcdb9ac43cd83c2c9f47116c3852447e72d
