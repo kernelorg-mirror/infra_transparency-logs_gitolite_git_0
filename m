@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sun, 31 May 2015 18:17:55 -0000
-Message-Id: <160433182192.22617.902564018938462711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 31 May 2015 18:30:38 -0000
+Message-Id: <160433182205.22617.670926522294354597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: d56dfb41f5354209e077479a8b75271e550c034b
-    new: b9ea9dcdb9ac43cd83c2c9f47116c3852447e72d
+  - ref: refs/heads/master
+    old: e002273b37821941623d231b5c7346778b486c9b
+    new: 2c0932d45c813df44aba7b5e691aa5e1dad0789b
+  - ref: refs/heads/next
+    old: e002273b37821941623d231b5c7346778b486c9b
+    new: 2c0932d45c813df44aba7b5e691aa5e1dad0789b
