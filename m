@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 01 Jun 2015 20:17:38 -0000
-Message-Id: <160433184071.22617.16102488334673503717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 01 Jun 2015 20:20:19 -0000
+Message-Id: <160433184081.22617.3606792887379165060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/testing
-    old: d55c670cbc54b2270a465cdc382ce71adae45785
-    new: 31a418986a5852034d520a5bab546821ff1ccf3d
+  - ref: refs/heads/omap-for-v4.1/fixes
+    old: 8770d0898af7f0f0a8e88ce702b02a9ca326254f
+    new: 7a6cb0abe1aa63334f3ded6d2b6c8eca80e72302
