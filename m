@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 01 Jun 2015 14:50:02 -0000
-Message-Id: <160433183701.22617.13795326194369748030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/salsa-lib
+Date: Mon, 01 Jun 2015 14:55:29 -0000
+Message-Id: <160433183710.22617.11149342869126360592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/salsa-lib
 changes:
   - ref: refs/heads/master
-    old: ec4dde5948a52c5bf8dcfe3b1c43912ddef2538e
-    new: a53d4f7847273faeef9795ad7a3f5865b0c22840
+    old: 1d0b0177421b42da1e6bfc6e36fb2a788b144f81
+    new: baaaa1a61a57740973c3cdb15ff61e97057d1955
