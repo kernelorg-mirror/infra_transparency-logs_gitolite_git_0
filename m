@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 01 Jun 2015 22:26:19 -0000
-Message-Id: <160433184181.22617.4950951571213358940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 01 Jun 2015 22:29:22 -0000
+Message-Id: <160433184188.22617.15932409777606721278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/omap-for-v4.2/wakeirq-drivers
+  - ref: refs/heads/perf/shadow
     old: 0000000000000000000000000000000000000000
-    new: aeff70d402616ed882eb46a973842ee9d2ea8c0f
+    new: 542fca36dda0e0075086f9b788aaea2f311b7edd
