@@ -1,25 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 01 Jun 2015 11:51:25 -0000
-Message-Id: <160433183514.22617.15533021782614128416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Mon, 01 Jun 2015 12:13:14 -0000
+Message-Id: <160433183522.22617.12028645019368830687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
   - ref: refs/heads/master
-    old: ff441962ca3ef0b41ad84f27db40b85b5925a88f
-    new: 8540f161da51353f66c09f59cffc93713a539e4e
-  - ref: refs/tags/renesas-drivers-2015-06-01-v4.1-rc6
+    old: c0655fe9b0901a968800f56687be3c62b4cce5d2
+    new: 1113cdfe7d2c1fe08b64caa3affe19260e66dd95
+  - ref: refs/heads/st-sensors
+    old: 51f884793b85c2415269f807fca0af1f81111733
+    new: 234e59046909381df3e2779a4233ee3ac1e1318a
+  - ref: refs/heads/kasan
     old: 0000000000000000000000000000000000000000
-    new: 8540f161da51353f66c09f59cffc93713a539e4e
-  - ref: refs/tags/renesas-devel-20150601-v4.1-rc6
+    new: b6bf3c45f8481e89e2b75e78a3ace49678526975
+  - ref: refs/heads/next
     old: 0000000000000000000000000000000000000000
-    new: fbb011d2ce401b7ae5f48d19560eb052f74ee4da
-  - ref: refs/tags/v4.1-rc6
+    new: e394c5783934b2c0d6f5d0238ef874959c138602
+  - ref: refs/heads/ux500-dt-for-arm-soc
     old: 0000000000000000000000000000000000000000
-    new: 986aef29e5bff76d9844d62218b9b7c264531a7f
+    new: 724814b4fada4a353728c3caa8ad2809c64893b6
