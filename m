@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 01 Jun 2015 16:14:15 -0000
-Message-Id: <160433183893.22617.6453612070551787224@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 01 Jun 2015 16:18:04 -0000
+Message-Id: <160433183903.22617.9705583181741321235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/tags/please-pull-rusty
-    old: 64a62587cdf371b5dc26dcbc2e9c85ef022fd833
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/socfpga_for_next_arm_updates_part2
+    old: 0000000000000000000000000000000000000000
+    new: 5a7269e1bb36545c44b6f60dabe90df81e461885
