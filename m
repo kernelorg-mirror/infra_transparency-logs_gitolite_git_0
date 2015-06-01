@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Mon, 01 Jun 2015 09:33:59 -0000
-Message-Id: <160433183426.22617.972359771006120550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Mon, 01 Jun 2015 09:39:20 -0000
+Message-Id: <160433183437.22617.2303367556497648866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.2
-    old: 8070239f97283b0995f44eef7d65054e88e20559
-    new: 0eb14a8dad7d586df1e15702cb76f87a374a88b7
-  - ref: refs/heads/sunxi/for-next
-    old: b2c3cb3cd6585422b5b33df45ed9f216af35485d
-    new: 82c7ba436931e2469848de511f8445c6f1d7bc87
+  - ref: refs/heads/for-next
+    old: b2ad14a3738701d0b90cd40341b84af13c2fd2a2
+    new: 2055596568899ca7428fdd2cf1a8df548b9afcc9
