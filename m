@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Mon, 01 Jun 2015 12:27:43 -0000
-Message-Id: <160433183538.22617.8440114418537856564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 01 Jun 2015 12:40:04 -0000
+Message-Id: <160433183546.22617.16276759426530853813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/dt-for-armsoc
-    old: 0000000000000000000000000000000000000000
-    new: 825eeddcbcc1eb3412b0def4753272ae38a168d8
-  - ref: refs/tags/v4.1-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 8ba8113a05841e52fdd34ed0055b9c551068312c
+  - ref: refs/heads/for-4.2/logitech
+    old: f4e1eb966256b15335054fac7b304f14e4965b5d
+    new: 8a09b4fadf320cef081e1539975a97793cfb9076
+  - ref: refs/heads/for-next
+    old: 5b508e01b8086df8b21fb127dc6a442ca3d545d6
+    new: 1fb1c98e3be33a119e2b1dff03786ec356546d0e
