@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/salsa-lib
-Date: Mon, 01 Jun 2015 14:58:23 -0000
-Message-Id: <160433183731.22617.7940581584582489300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Mon, 01 Jun 2015 15:02:55 -0000
+Message-Id: <160433183738.22617.11135340713066968983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/salsa-lib
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
-  - ref: refs/tags/v0.1.6
-    old: 0051ec589f94ed2c66470ae4b0dcb7bdc54756b7
-    new: fdfc4cfa02be5c91c6b26c2fac7b7e85ba37997e
+  - ref: refs/heads/master
+    old: 2715f198d78933c1e664af12a7faed6725a3569a
+    new: a9c1cc49fc5b226d407f060aa9ba203c4e7e638f
