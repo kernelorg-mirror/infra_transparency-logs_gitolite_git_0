@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Mon, 01 Jun 2015 16:03:27 -0000
-Message-Id: <160433183832.22617.1491775649287781978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 01 Jun 2015 16:03:36 -0000
+Message-Id: <160433183843.22617.12228868568387960713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 82c7ba436931e2469848de511f8445c6f1d7bc87
-    new: 04ba4a9f138fb88c31f0641d236baba7a923e224
+  - ref: refs/heads/ux500/dt-2
+    old: 0000000000000000000000000000000000000000
+    new: 724814b4fada4a353728c3caa8ad2809c64893b6
