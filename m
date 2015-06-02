@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Tue, 02 Jun 2015 17:17:34 -0000
-Message-Id: <160433185485.22617.3142690736790751797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 02 Jun 2015 17:18:20 -0000
+Message-Id: <160433185493.22617.17022617230715086021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next/core
-    old: d00a3810c16207d2541b7796a73cca5a24ea3742
-    new: 9acdc2af0c0b836183b7f31f630bbed341a7cf4d
+  - ref: refs/heads/topic/dapm
+    old: 4a6c2aa19d5b6dcd6078d1e0db2a88407b926ded
+    new: 5353f65b859255a07e8bf5c096be4d5d268b46e8
+  - ref: refs/heads/topic/intel
+    old: 616268292b274d57aa02d20815f68ad2bd7e1cf7
+    new: edd8ed496b98f1b9d9fda5170a90fe41e7f86e6e
+  - ref: refs/heads/topic/max98090
+    old: 0000000000000000000000000000000000000000
+    new: bb13f0e08d16a6a303aab786b2aaf2ca76747cfb
+  - ref: refs/heads/topic/tas3a227e
+    old: 0000000000000000000000000000000000000000
+    new: a650bb3422acb1fc96d7af28dce1ddde2fb8eb86
