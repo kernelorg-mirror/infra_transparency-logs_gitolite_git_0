@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Tue, 02 Jun 2015 20:55:29 -0000
-Message-Id: <160433185755.22617.14114804402987967075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 02 Jun 2015 20:56:48 -0000
+Message-Id: <160433185766.22617.17646261922005855558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/for-next
-    old: bc1cdfd174669a98df5428b35849d285d2acb79e
-    new: 507a76d5f7014f945e21d614394f24dacb2f3711
-  - ref: refs/heads/for-4.1/upstream-fixes
+  - ref: refs/heads/fix/core
+    old: 8e76ef88f607174082023f50b87fe12dcdbe5db5
+    new: 4b786458ed99eae9e9d9984a1624a79e9bf6cebb
+  - ref: refs/heads/topic/core
     old: 0000000000000000000000000000000000000000
-    new: 9a1bd63cdae4b623494c4ebaf723a91c35ec49fb
+    new: b787f68c36d49bb1d9236f403813641efa74a031
