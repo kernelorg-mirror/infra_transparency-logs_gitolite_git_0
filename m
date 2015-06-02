@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 02 Jun 2015 12:38:15 -0000
-Message-Id: <160433185106.22617.1993477247634401603@gitolite.kernel.org>
+Date: Tue, 02 Jun 2015 12:46:59 -0000
+Message-Id: <160433185114.22617.867562963849100715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/kdbus-backmerge-test
-    old: 0000000000000000000000000000000000000000
-    new: 384ede7c5f52ff89d90bf3008360c5f7c0d6fcbf
+  - ref: refs/heads/char-misc-next
+    old: b144ce2d37619e05afdb0a15676500d76a64b1be
+    new: 1f656ff3fdddc2f59649cc84b633b799908f1f7b
