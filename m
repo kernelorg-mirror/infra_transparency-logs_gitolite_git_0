@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux
-Date: Tue, 02 Jun 2015 22:33:41 -0000
-Message-Id: <160433185905.22617.9782107380997993248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-stable
+Date: Tue, 02 Jun 2015 22:35:52 -0000
+Message-Id: <160433185913.22617.3341720317187386740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-stable
 changes:
-  - ref: refs/heads/init-v4.1-rc6
+  - ref: refs/heads/linux-4.0.y-queue
     old: 0000000000000000000000000000000000000000
-    new: e863e0dc282cbf1bb681adf1e881ef91c5e824cd
+    new: ca31d42ee885163c2843f95a5e9ebf86a8cfbb7d
