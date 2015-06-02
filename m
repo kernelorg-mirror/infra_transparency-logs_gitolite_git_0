@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Tue, 02 Jun 2015 01:58:02 -0000
-Message-Id: <160433184376.22617.2234653458733330391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Tue, 02 Jun 2015 02:14:42 -0000
+Message-Id: <160433184384.22617.14962749082421473221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/master
-    old: 7518ae5297997d370503ffb3b4876556ea7dcfc4
-    new: c195c0e5ca1afe764619649b8a39c6a0ec33043c
+  - ref: refs/heads/richacl-wip
+    old: 929094507f93c8d4688e3efed79e4e6346f4f599
+    new: e4b76b780fd5c69165a7403b277b40407da84be1
