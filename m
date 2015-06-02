@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 02 Jun 2015 15:28:48 -0000
-Message-Id: <160433185383.22617.7489448156331376412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Tue, 02 Jun 2015 15:42:29 -0000
+Message-Id: <160433185390.22617.5726717679646436352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/tags/omap-for-v4.2/soc-pt1-take2
-    old: 0000000000000000000000000000000000000000
-    new: a4d838784e61039748e453caebf83835270a644a
+  - ref: refs/heads/btrfs-next
+    old: 089720aa00b78c57a2651644287f73c715a01e05
+    new: b35357bd343cce09e1b9fb75d187287cd91a3892
