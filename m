@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 02 Jun 2015 13:57:20 -0000
-Message-Id: <160433185231.22617.15209128549195109690@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Tue, 02 Jun 2015 14:22:06 -0000
+Message-Id: <160433185239.22617.9484463936249886463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/devel
-    old: 5b441eba3ab928ad1a2e9478fae6aa1397048860
-    new: 7e9236ff3d92ec326f29a20d86add10f1ff4e9b3
+  - ref: refs/tags/phy-for-v4.2
+    old: 0000000000000000000000000000000000000000
+    new: dad1e3add0fbc155980000edc2ac063ba6d0276b
