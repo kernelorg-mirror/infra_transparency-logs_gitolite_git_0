@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Tue, 02 Jun 2015 20:11:48 -0000
-Message-Id: <160433185745.22617.8405658193446801768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Tue, 02 Jun 2015 20:55:29 -0000
+Message-Id: <160433185755.22617.14114804402987967075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
   - ref: refs/heads/for-next
-    old: 14b6f2472e51997734847f1ad3406285579cb3dc
-    new: f1c41264c91cf372865e318099a0079d860937aa
+    old: bc1cdfd174669a98df5428b35849d285d2acb79e
+    new: 507a76d5f7014f945e21d614394f24dacb2f3711
+  - ref: refs/heads/for-4.1/upstream-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 9a1bd63cdae4b623494c4ebaf723a91c35ec49fb
