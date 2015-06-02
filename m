@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Tue, 02 Jun 2015 09:48:08 -0000
-Message-Id: <160433184867.22617.10834595355413124610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Tue, 02 Jun 2015 10:00:17 -0000
+Message-Id: <160433184878.22617.11080144663029037018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/master
-    old: 696416936851f3f80cc721cee38553fddbdb868f
-    new: 4f0c7fc91728a0c9aca211cbab5ae69bd08335d5
+  - ref: refs/heads/richacl-wip
+    old: e4b76b780fd5c69165a7403b277b40407da84be1
+    new: 5ef72d85c109a6424fd7eb1a7ba4927dd64be7e9
