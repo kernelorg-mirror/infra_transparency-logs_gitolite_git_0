@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 03 Jun 2015 11:04:35 -0000
-Message-Id: <160433187154.22617.3672729915569746634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 03 Jun 2015 11:11:38 -0000
+Message-Id: <160433187161.22617.9017529747817981903@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: 80b27a3319a49fd70aa4ece04f07492c2e9731b9
-    new: 9ef7adfa7c0b548665ef3248228d548586e693ca
+  - ref: refs/heads/integration-4.2
+    old: 0000000000000000000000000000000000000000
+    new: 97f532c23ba990d50f60b70ebb11b7697b0ecb6f
