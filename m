@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
-Date: Wed, 03 Jun 2015 20:34:02 -0000
-Message-Id: <160433187592.22617.765108907438726101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Wed, 03 Jun 2015 20:38:34 -0000
+Message-Id: <160433187600.22617.12862751658824710109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/drm-exynos
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/cleanup
-    old: 0000000000000000000000000000000000000000
-    new: f6d0836786dff5747fb347b74064423953278f48
+  - ref: refs/heads/linux-2.6.32.y
+    old: b473606512cb679a58f7fc0ba2775343ffdd9cbf
+    new: 00b90e79ccf06fc1c7357e52e028435f8ec1cf11
