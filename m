@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Wed, 03 Jun 2015 01:32:26 -0000
-Message-Id: <160433186155.22617.15053269964545951753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 03 Jun 2015 01:32:39 -0000
+Message-Id: <160433186162.22617.14322277151548065648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: ba155e2d21f6bf05de86a78dbe5bfd8757604a65
-    new: c65b99f046843d2455aa231747b5a07a999a9f3d
+  - ref: refs/heads/master
+    old: 5db13884ddd34d98b41bed137bcb9cd9a716c123
+    new: 932dd8a61fec829096458dcef114b1cad11b5295
