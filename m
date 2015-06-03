@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux
-Date: Wed, 03 Jun 2015 21:54:12 -0000
-Message-Id: <160433187627.22617.10196472751526456880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 03 Jun 2015 22:24:44 -0000
+Message-Id: <160433187636.22617.1865991529362376038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux
+user: mturquette
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/init-v4.1-rc6
-    old: c1032cc2ca7717d18ba598589ac2ab734ea48db2
-    new: 3491bfd125cd3d2b7654e2244fb1c262c7212049
+  - ref: refs/heads/clk-next
+    old: 20db7092e478c33a2bf5254063c51f5db6443959
+    new: ae8d4048fada71a77144e0f05e8612f90b9501f0
