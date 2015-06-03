@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 03 Jun 2015 06:35:36 -0000
-Message-Id: <160433186716.22617.9053494187432502619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Wed, 03 Jun 2015 06:54:54 -0000
+Message-Id: <160433186725.22617.8399450676771899688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
   - ref: refs/heads/master
-    old: c5ac8acd61725c81598d4acbd6ac61f26aee49e9
-    new: 8704ca2a1dc61a0a0b300d62caa4ffaa699eadf5
+    old: 8b2b9fbf7e4e1b2e866239d46248431f719ba2c1
+    new: 42bbd6ecca5065debf99260923689ae52df7230d
