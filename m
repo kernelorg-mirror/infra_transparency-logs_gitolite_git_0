@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 03 Jun 2015 11:27:26 -0000
-Message-Id: <160433187182.22617.12017354318259291732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 03 Jun 2015 11:27:36 -0000
+Message-Id: <160433187189.22617.10713363948535763621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/dra7-dss-arch
-    old: 703dced40e76a51f6710f54faf641031e6f849f1
-    new: c006b7dc77823e70475351c2edf8c7da6283ea28
+  - ref: refs/heads/master
+    old: df905ceae3883f024282d00824ce33040097ac86
+    new: 529498cde04537211cc3aa8f920c371b91c0f7d8
