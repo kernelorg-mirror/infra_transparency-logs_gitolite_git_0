@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Wed, 03 Jun 2015 11:11:38 -0000
-Message-Id: <160433187161.22617.9017529747817981903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Wed, 03 Jun 2015 11:25:07 -0000
+Message-Id: <160433187168.22617.803417902778255746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/integration-4.2
+  - ref: refs/heads/dra7-dss-arch
     old: 0000000000000000000000000000000000000000
-    new: 97f532c23ba990d50f60b70ebb11b7697b0ecb6f
+    new: 703dced40e76a51f6710f54faf641031e6f849f1
