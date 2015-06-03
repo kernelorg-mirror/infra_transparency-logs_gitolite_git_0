@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
-Date: Wed, 03 Jun 2015 17:18:58 -0000
-Message-Id: <160433187530.22617.17473205371823190366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 03 Jun 2015 17:20:28 -0000
+Message-Id: <160433187540.22617.7421902216658276456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/intel-iommu
-    old: 703ea48431ceb8b4da6a1d3e9f50800e71460d0d
-    new: ae7dbe07d402a94481597e097008d37b3d1cd177
+  - ref: refs/heads/for-next/core
+    old: 3e5b5009873aa4a3d709a7eada1258d3d7d3c47d
+    new: 8f6a30d3a5c182a31486d4a81d065a13135c8bdd
