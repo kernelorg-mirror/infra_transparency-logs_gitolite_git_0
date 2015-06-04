@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 04 Jun 2015 05:59:12 -0000
-Message-Id: <160433187946.22617.2162034834371644528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 04 Jun 2015 06:11:43 -0000
+Message-Id: <160433187957.22617.6077426453278787644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/kdbus
-    old: 384ede7c5f52ff89d90bf3008360c5f7c0d6fcbf
-    new: 3451de5a838c23fe32d13b3e283c9470413d0cfa
+  - ref: refs/heads/for-next
+    old: ce8f4069dce88de31ee2e68047e8c028f95c5f22
+    new: c895891f06462f361a2cd864f9b960e346e09832
