@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 04 Jun 2015 08:40:39 -0000
-Message-Id: <160433188038.22617.638487810596444096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 04 Jun 2015 08:48:05 -0000
+Message-Id: <160433188047.22617.6487809976637296321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/topic/topology
-    old: 9222ce2f04af79293b7c0f30c5c5c5f2001ac7b9
-    new: 932ae8809469770a07ce19d6967d2ce303befa08
+  - ref: refs/heads/devel
+    old: 3b0213d56eb7f78c9a0e78dfcd9ec077bb1cf4e9
+    new: e2bfba418598951733aff5822ca617efdbc06715
