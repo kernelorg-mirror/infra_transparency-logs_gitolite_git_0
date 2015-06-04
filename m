@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 04 Jun 2015 00:43:29 -0000
-Message-Id: <160433187779.22617.15826638936072613578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Thu, 04 Jun 2015 01:09:55 -0000
+Message-Id: <160433187788.22617.2677690351533365479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/tags/rcar-gen2/v1.9.4
     old: 0000000000000000000000000000000000000000
-    new: 77bdccab2043fe07611d65be0e4cc666807fd73e
+    new: a95ff3125f28056e714e5d702314dc7b84e3fb37
+  - ref: refs/heads/bsp/v3.10.31-ltsi/rcar-gen2-1.9.4
+    old: 0000000000000000000000000000000000000000
+    new: ef3cb04de0d01178a64fea73ffa4c5e21e79f310
