@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 05 Jun 2015 13:11:45 -0000
-Message-Id: <160433189381.22617.5577334121125474812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 05 Jun 2015 13:16:49 -0000
+Message-Id: <160433189391.22617.17513151726396581151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 4b4414608737f8ae17413e02a6e8f740b986a439
-    new: 8489ae2bdf755e75b7d0d64d8b2285a60905d397
+  - ref: refs/heads/watchdog-next
+    old: bebf09e74c36f83e44c25a0542a32a95a5af3b3f
+    new: d0b6a62a4d9c03be20f6ddfdb7a208a2c1bd4498
