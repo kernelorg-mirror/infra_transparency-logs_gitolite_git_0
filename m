@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 05 Jun 2015 09:54:37 -0000
-Message-Id: <160433189308.22617.6755115818110697545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 05 Jun 2015 10:05:40 -0000
+Message-Id: <160433189318.22617.1797586235765036754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/psci/rework
-    old: 0000000000000000000000000000000000000000
-    new: 6b0f2bc8b74b6a3108ae12471a6d69f1768d5334
+  - ref: refs/heads/master
+    old: 4a102a4871fdb415f4de5af9ffb7a2fb8926b5d1
+    new: 6a768b55165f8b09bf95fc018b771261ddf64084
