@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/scottwood/linux
-Date: Fri, 05 Jun 2015 06:54:08 -0000
-Message-Id: <160433189178.22617.9042512959810432843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 05 Jun 2015 07:38:38 -0000
+Message-Id: <160433189188.22617.10940104298121524010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: scottwood
-repo: pub/scm/linux/kernel/git/scottwood/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/next
-    old: 1357febf903c8d1f42bd1cc593e76e8318e4a098
-    new: f1b3b4450dcbfd0098b6fc3b00f4880701550c83
+  - ref: refs/heads/master
+    old: 70a9fec73b0a28337b4cf2cfd4741241c2758d17
+    new: ebfc3611348bf2162bd61d07b7ad34b3966d4ce2
