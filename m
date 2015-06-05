@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 05 Jun 2015 13:56:22 -0000
-Message-Id: <160433189483.22617.4093763464837409078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 05 Jun 2015 13:58:02 -0000
+Message-Id: <160433189491.22617.11453794865164330648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/usb-next
-    old: b3d424e3dcbb5eba572baae30e1052b2fff7b51e
-    new: 4e47dcf78d2fa0b6316b6d563a055fdcc93bd222
+  - ref: refs/heads/for-next
+    old: c895891f06462f361a2cd864f9b960e346e09832
+    new: 8dc0a56529f5d60bbb927049d48245b1a7989bf8
