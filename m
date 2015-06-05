@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 05 Jun 2015 14:50:02 -0000
-Message-Id: <160433189543.22617.4760198089646424558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 05 Jun 2015 15:17:01 -0000
+Message-Id: <160433189554.22617.400446249808513621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 2236df3d9d6bc053039a5c2185cff43ea5015111
-    new: c44ff5115df69f0040aef9677bf48966d72adb81
+  - ref: refs/heads/next
+    old: e69fab5df45f993cb3b8cc0625a7791e86450a99
+    new: 05ff30bb56c6b3d3000519d6e02ed35678ddae3b
