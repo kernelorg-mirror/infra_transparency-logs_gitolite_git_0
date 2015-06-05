@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 05 Jun 2015 01:18:21 -0000
-Message-Id: <160433189052.22617.13637450213479273306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 05 Jun 2015 02:18:48 -0000
+Message-Id: <160433189062.22617.51648930667017522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/for-next
-    old: e7a9a5bbaa78e92e6b76bdb51d4c4f6da35c0812
-    new: 63a4aea556704acba1529df8f896ed65b93e66c1
+  - ref: refs/heads/libxfs-4.1-update
+    old: d72f6c8efe92fc6c5fc5914c508fc43e9fa10d03
+    new: e104a5b516157f574574ca11a5a03fb7f23cc45b
