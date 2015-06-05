@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 05 Jun 2015 16:56:40 -0000
-Message-Id: <160433189713.22617.13846883342191128850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 05 Jun 2015 17:05:35 -0000
+Message-Id: <160433189725.22617.16615986674185144932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/pci-v4.1-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: 15148cd186a21f2a90c25bd73e734079e4dea584
+  - ref: refs/heads/dev-queue
+    old: 38002b66e37514353feda0da91602863d7ff9ea8
+    new: 3a478874719a4a8021bafb5b99aaf296a28a6774
