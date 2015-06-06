@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Sat, 06 Jun 2015 18:27:48 -0000
-Message-Id: <160433190496.22617.2047584777984565285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 06 Jun 2015 18:31:54 -0000
+Message-Id: <160433190507.22617.17280206004673562181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/release/LinuxCore12
-    old: d6b6134f5a7acab7356eebf4b882fc9b22562a0c
-    new: da6a2865021139c80006984ffab044acb1e4531a
+  - ref: refs/heads/for-testing
+    old: 888cb1a7d1510af1d10676aa7ea3ea651a7c5610
+    new: c97648cb2f34661d1f48bb62a9acefb11b85f866
