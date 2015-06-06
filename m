@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Sat, 06 Jun 2015 17:18:44 -0000
-Message-Id: <160433190450.22617.9431846609977490211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Sat, 06 Jun 2015 17:50:12 -0000
+Message-Id: <160433190462.22617.13444677264708629761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for-HS-upstream
-    old: fd21cd2e70b685d8b15f8e75261acd8922143420
-    new: dec8d046c090cbe34ebf30399097212a81e05ea4
+  - ref: refs/heads/master
+    old: 5b4338d9bd643ae3f580816326f569990d58a7be
+    new: bf06b43fbea9f5483ee9fcaa6129fb96d00cb87d
