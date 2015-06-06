@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Sat, 06 Jun 2015 01:12:53 -0000
-Message-Id: <160433190119.22617.7207014903297867735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/ibft
+Date: Sat, 06 Jun 2015 01:13:11 -0000
+Message-Id: <160433190133.22617.6163959238823822981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/ibft
 changes:
-  - ref: refs/heads/clk-next
-    old: d3000d0d4a2b326a3b98df53b53adcd3beead72e
-    new: 761d3e328c503c8428cec54e33196e49f5c46e55
+  - ref: refs/heads/stable/for-linus-4.1
+    old: 0000000000000000000000000000000000000000
+    new: e6050b61df8a8765ce4e99da0b593d781c7fdfb1
