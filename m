@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 08 Jun 2015 21:26:48 -0000
-Message-Id: <160433192687.22617.276283853039394048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Mon, 08 Jun 2015 21:43:05 -0000
+Message-Id: <160433192698.22617.13055088231747838770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/usb-testing
-    old: e3e64f3f99d9e70973fb1ae7d02825fe2bb9eef2
-    new: b0a252ed983b8e6339e01749029749adbaa890de
+  - ref: refs/heads/master
+    old: ab714817d7e891608d31f6996b1e4c43cf2bf342
+    new: 06044b15c6bf55ba2e900be7aaf3a000ff85a7e3
