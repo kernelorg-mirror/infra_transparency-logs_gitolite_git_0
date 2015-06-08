@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 08 Jun 2015 17:40:28 -0000
-Message-Id: <160433191917.22617.12778082076368885566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 08 Jun 2015 17:41:04 -0000
+Message-Id: <160433191929.22617.17906342163573048285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-next
-    old: 77bdccab2043fe07611d65be0e4cc666807fd73e
-    new: 52acc11e94828adc358a8e53a3e40bc73967a29c
+  - ref: refs/heads/master
+    old: e26081808edadfd257c6c9d81014e3b25e9a6118
+    new: d4a4f75cd8f29cd9464a5a32e9224a91571d6649
