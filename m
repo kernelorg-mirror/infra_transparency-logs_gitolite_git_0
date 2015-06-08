@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 08 Jun 2015 13:59:03 -0000
-Message-Id: <160433191566.22617.8247461232982526782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 08 Jun 2015 14:07:45 -0000
+Message-Id: <160433191575.22617.12407697371136043291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/x86/apic
-    old: 5bce3c4c68c7d86f8742c9e25814238975563bae
-    new: 501b32653ebf49114cccb9afbf9150cf18fd8700
+  - ref: refs/heads/master
+    old: c447e76b4cabb49ddae8e49c5758f031f35d55fb
+    new: d4a4f75cd8f29cd9464a5a32e9224a91571d6649
