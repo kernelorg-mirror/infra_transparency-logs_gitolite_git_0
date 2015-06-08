@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Mon, 08 Jun 2015 11:44:05 -0000
-Message-Id: <160433191472.22617.9121631989882808050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 08 Jun 2015 11:44:49 -0000
+Message-Id: <160433191482.22617.4935450321593337794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 39d94eaa76e774f7dc4f3f338bf576d850f2ba11
-    new: 49280625eb826ab07882e91fb84023a54317317f
+    old: 7cd84d7209e54b7c6a95572ce09af15126dcacaf
+    new: 2eeac871697ac24a77b6d7953bd711b490e83ac7
