@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/infiniband/libibverbs
-Date: Mon, 08 Jun 2015 13:38:53 -0000
-Message-Id: <160433191535.22617.14024505891286233980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 08 Jun 2015 13:41:34 -0000
+Message-Id: <160433191545.22617.16885991121709979160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/libs/infiniband/libibverbs
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 990ca025d0ad967b6f266bae700bf82a4ceaff1a
-    new: 252749ced9cacc991f116ebc99d4f5e4e15e55cc
+  - ref: refs/heads/x86/apic
+    old: 501b32653ebf49114cccb9afbf9150cf18fd8700
+    new: 5bce3c4c68c7d86f8742c9e25814238975563bae
