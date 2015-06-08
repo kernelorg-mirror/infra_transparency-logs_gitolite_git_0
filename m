@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 08 Jun 2015 21:11:22 -0000
-Message-Id: <160433192643.22617.11776657386224757067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Mon, 08 Jun 2015 21:17:21 -0000
+Message-Id: <160433192654.22617.10220951723078877114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/tags/for_linus
-    old: eae087523abfce70333ee67f5e2120e2e93a2ab3
-    new: d90893bfb10322cb2dc6ca27950acc9b6ea35bdb
+  - ref: refs/heads/master
+    old: 7a662998b8ec3e5ca6e15917398982957a518b4f
+    new: ab714817d7e891608d31f6996b1e4c43cf2bf342
