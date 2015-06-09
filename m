@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/tuna
-Date: Tue, 09 Jun 2015 23:14:26 -0000
-Message-Id: <160433194467.22617.6077421420571890663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 09 Jun 2015 23:22:23 -0000
+Message-Id: <160433194478.22617.16683779158586471736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/tuna
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 21c9b91feadf33d6d7be5b4d311eef2dfde5bfaf
-    new: 4b3c3b16e4301aea0dcc84772d4fa79d60f5c114
+  - ref: refs/heads/fix/core
+    old: c456b89a93664d6ff0aba1ced9dd88b88df2505a
+    new: a7068e3932eee8268c4ce4e080a338ee7b8a27bf
