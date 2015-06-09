@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux
-Date: Tue, 09 Jun 2015 23:10:34 -0000
-Message-Id: <160433194458.22617.6609949297614104231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/tuna
+Date: Tue, 09 Jun 2015 23:14:26 -0000
+Message-Id: <160433194467.22617.6077421420571890663@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/tuna
 changes:
-  - ref: refs/heads/init-v4.1-rc6
-    old: e2c786fdde1fbe596f93a32bf46b6e9863eeb4ea
-    new: 154df8aa70571106eb1e90ce93cf7ca3ed589f58
+  - ref: refs/heads/master
+    old: 21c9b91feadf33d6d7be5b4d311eef2dfde5bfaf
+    new: 4b3c3b16e4301aea0dcc84772d4fa79d60f5c114
