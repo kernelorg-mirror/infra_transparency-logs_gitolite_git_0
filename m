@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Tue, 09 Jun 2015 13:48:25 -0000
-Message-Id: <160433193714.22617.10061179771695628958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rt-tests
+Date: Tue, 09 Jun 2015 13:56:18 -0000
+Message-Id: <160433193724.22617.15419843623343589718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: jkacur
+repo: pub/scm/linux/kernel/git/jkacur/rt-tests
 changes:
-  - ref: refs/heads/linux-3.18.y-queue
-    old: 51af817611f2c0987030d024f24fc7ea95dd33e6
-    new: af1f9d92cb53b5487a08bdb19c7aef73d15bca2d
+  - ref: refs/heads/master
+    old: 857cdd5320ce1f293f5dbcbec79cc8fe22b0bebf
+    new: 4f891fbf1ed7d0dfd2d847c2a16ed5025a94a492
