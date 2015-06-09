@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
-Date: Tue, 09 Jun 2015 06:11:59 -0000
-Message-Id: <160433193148.22617.10341143355872261943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Tue, 09 Jun 2015 06:31:51 -0000
+Message-Id: <160433193159.22617.5182671711148283865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build-unstable
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/build
-    old: 22c2770e5a432ff66c1a203a8416eb20647036a1
-    new: 2fdc1e0b1460c72bd715bac4075035fd425007b1
+  - ref: refs/heads/libnvdimm-for-next
+    old: 9e129b8909b3a3d7d70e1c3fd5e802a0ffd1a2c1
+    new: 28ee9527a7a633f82db767e5ea2668acec58372c
