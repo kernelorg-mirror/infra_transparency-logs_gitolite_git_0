@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Tue, 09 Jun 2015 01:39:22 -0000
-Message-Id: <160433192947.22617.14327273728911737776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 09 Jun 2015 02:01:11 -0000
+Message-Id: <160433192959.22617.13826621827315575394@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 013e855043149ec998085bd94896379e08578acd
-    new: 655de2751dec5594807cb0a613e80fb48b06bc59
+  - ref: refs/heads/next
+    old: 42a9699a9fa179c0054ea3cf5ad3cc67104a6162
+    new: 9fc2b4b436cff7d8403034676014f1be9d534942
