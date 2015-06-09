@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Tue, 09 Jun 2015 12:54:58 -0000
-Message-Id: <160433193672.22617.5430315084254927649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-tests
+Date: Tue, 09 Jun 2015 13:11:34 -0000
+Message-Id: <160433193684.22617.2485091009260885969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: clrkwllms
+repo: pub/scm/linux/kernel/git/clrkwllms/rt-tests
 changes:
-  - ref: refs/heads/linux-next
-    old: 210d150e1f5da506875e376422ba31ead2d49621
-    new: fa5f6add30c7094da7738b6744b5f6ce454475f8
+  - ref: refs/heads/master
+    old: 3fed00ff8d2c0cdbc5ba078cbd60ce3cfcee615f
+    new: 4f891fbf1ed7d0dfd2d847c2a16ed5025a94a492
