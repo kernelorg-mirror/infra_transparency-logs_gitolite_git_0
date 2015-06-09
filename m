@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 09 Jun 2015 08:49:18 -0000
-Message-Id: <160433193376.22617.18286797426634727881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 09 Jun 2015 08:56:10 -0000
+Message-Id: <160433193387.22617.18095079139653038968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/v4.1-rc7-dts
-    old: 0000000000000000000000000000000000000000
-    new: 924d864d425f2250fa9a1eb8d6904e29719a881e
+  - ref: refs/heads/master
+    old: 9a4d3d4ba17c93def2b4dc3126eba30716d15469
+    new: e5719b661a978f7d23042c140979351951f970bb
