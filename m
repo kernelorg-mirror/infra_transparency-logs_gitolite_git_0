@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 09 Jun 2015 11:31:27 -0000
-Message-Id: <160433193560.22617.16483572547447916429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 09 Jun 2015 11:39:11 -0000
+Message-Id: <160433193570.22617.53924203218680658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-HS-upstream
-    old: 2d2138a517b6bf9a7a5e113c31b8afb76a485594
-    new: 93d8f8d6dbf3df131d46a6b943ca71b36188885c
+  - ref: refs/heads/master
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: d4a4f75cd8f29cd9464a5a32e9224a91571d6649
