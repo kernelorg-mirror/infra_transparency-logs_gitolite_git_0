@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Wed, 10 Jun 2015 18:21:35 -0000
-Message-Id: <160433195558.22617.12334584962424149565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 10 Jun 2015 18:29:20 -0000
+Message-Id: <160433195566.22617.5105940085773631707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/devel
-    old: 589fca16c14adec7ebeb601e22850826e18b8f8d
-    new: c7551d847a2336c299dff27b33ff48913fb11ee3
+  - ref: refs/heads/dsa-next
+    old: 52a976c7c9d6657fdca623321b9f1abb573ccb9a
+    new: 0000000000000000000000000000000000000000
