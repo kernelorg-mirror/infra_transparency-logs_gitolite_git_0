@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 10 Jun 2015 04:49:18 -0000
-Message-Id: <160433194619.22617.12352162960419674411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Wed, 10 Jun 2015 05:33:23 -0000
+Message-Id: <160433194632.22617.18390422999286222006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/for-4.2
-    old: a966a4edf8d557a37446393439cd0db6612d4db8
-    new: 4a705c5c786dc7f85051ed262bb05a4ca275dded
-  - ref: refs/heads/for-next
-    old: a966a4edf8d557a37446393439cd0db6612d4db8
-    new: 4a705c5c786dc7f85051ed262bb05a4ca275dded
+  - ref: refs/heads/master
+    old: 29358c93d5b31add99e5519f513b9ff8182515f5
+    new: 4d9d2e48ceb9d3577ba09379993b30abc4957e38
+  - ref: refs/tags/v3.2.3
+    old: 0000000000000000000000000000000000000000
+    new: 1959a3a69eb24235a2f927a6e4b862e24edb18ef
