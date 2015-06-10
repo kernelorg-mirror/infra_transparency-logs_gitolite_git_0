@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 10 Jun 2015 18:29:46 -0000
-Message-Id: <160433195573.22617.1506944128070074374@gitolite.kernel.org>
+Date: Wed, 10 Jun 2015 18:30:16 -0000
+Message-Id: <160433195582.22617.17575901677025752714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: groeck
 repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/restart-handler
-    old: 6cd6d94d96d9b1cd8a62da91aac44cf56e301e75
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/restart-staging
-    old: baa17c668663ecf3eb21db5b5267b49f66ffbf8a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 181e505952c5e4b4beb287d0022ea3cd20f23e74
+    new: e64f638483a21105c7ce330d543fa1f1c35b5bc7
