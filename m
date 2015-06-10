@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 10 Jun 2015 02:52:41 -0000
-Message-Id: <160433194583.22617.2163352548458987338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 10 Jun 2015 03:29:27 -0000
+Message-Id: <160433194594.22617.17754974756572021238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/irqflags-v2
-    old: 0000000000000000000000000000000000000000
-    new: 3bf14a95f177227efdefe87ab81ff05e79d14513
+  - ref: refs/heads/master
+    old: 6651ee070b3124fe9b9db383e3a895a0e4aded65
+    new: c3eee1fb1d308564ada5f7ea57bc51efc6130b37
