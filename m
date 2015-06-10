@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 10 Jun 2015 12:01:01 -0000
-Message-Id: <160433194946.22617.11481525207214571666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Wed, 10 Jun 2015 12:28:04 -0000
+Message-Id: <160433194958.22617.14237757086726842091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/btrfs-next
-    old: 4c8e5cad155776c481466963c6a8d422977b4bab
-    new: f56188c5fe3910f6f9b612cb8ddfe4a83e804591
+  - ref: refs/heads/master
+    old: e4a906688cee27c2bbef2c0965fd5ebdb5b84fb9
+    new: 976e4a008b11d53a94593f90cda8cb44f9bf091a
