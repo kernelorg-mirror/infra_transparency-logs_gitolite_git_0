@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 10 Jun 2015 18:15:32 -0000
-Message-Id: <160433195551.22617.11857737714900721944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
+Date: Wed, 10 Jun 2015 18:21:35 -0000
+Message-Id: <160433195558.22617.12334584962424149565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: cooloney
+repo: pub/scm/linux/kernel/git/cooloney/linux-leds
 changes:
-  - ref: refs/heads/perf/per_task
-    old: 0000000000000000000000000000000000000000
-    new: 7c72a1187d4eecce9fe5fc6052d80c5cbd1b4105
+  - ref: refs/heads/devel
+    old: 589fca16c14adec7ebeb601e22850826e18b8f8d
+    new: c7551d847a2336c299dff27b33ff48913fb11ee3
