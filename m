@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 10 Jun 2015 16:55:10 -0000
-Message-Id: <160433195280.22617.56466153053166689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 10 Jun 2015 16:56:40 -0000
+Message-Id: <160433195288.22617.17774681925332410251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/irqflags
-    old: db9c3124b3b84a7a4a9d84ac12a3d806ac64148e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ps3-queue
+    old: a7664c8f1767eb3ca5952466076460d1136085bc
+    new: 9cac5292fe761f6ec810e189b7c90f8d5a917839
