@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Wed, 10 Jun 2015 15:57:11 -0000
-Message-Id: <160433195203.22617.3867215988318960307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 10 Jun 2015 15:58:37 -0000
+Message-Id: <160433195211.22617.13372678061858590444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/iommu/devel
-    old: 86314ac024b13ce9c6ea9474bab6a2431e9c9727
-    new: ccef83f684f2dfe402e608e827e895079d3c3969
+  - ref: refs/heads/dm-4.2
+    old: a47fa34e46f7510ddc58dd7715571294e23e3282
+    new: 1febe10170dcd063aea945ab0ca05335e7bfa15e
