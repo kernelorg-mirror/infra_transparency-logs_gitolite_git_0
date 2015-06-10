@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 10 Jun 2015 17:41:52 -0000
-Message-Id: <160433195475.22617.6828516958359426011@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 10 Jun 2015 17:46:33 -0000
+Message-Id: <160433195483.22617.16700963986901192116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 9f90fa6ae0ac532759f3c00247744e2a76d27ed3
-    new: 6d0f99e5e3dc7032005b5cae69c8ff6519b9fb13
-  - ref: refs/heads/for-next
-    old: 1a95508998e4752b9226a7896c1dcefd5f7f51ec
-    new: 13d24a118211ce7e61b3cbed722e8013cb9f5901
+  - ref: refs/heads/for-merge-2
+    old: 7603a7e46432aeb1d118a7d01ea2dcb314f37daa
+    new: 1d082300a03a735c006739907e6aea082007663c
