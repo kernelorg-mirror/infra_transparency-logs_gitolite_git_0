@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Wed, 10 Jun 2015 12:36:33 -0000
-Message-Id: <160433194982.22617.9522332090833397962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 10 Jun 2015 13:05:06 -0000
+Message-Id: <160433194994.22617.5591821120984449237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/mm-vmscan-lessipi-v7r4
+  - ref: refs/tags/mac80211-next-for-davem-2015-06-10
     old: 0000000000000000000000000000000000000000
-    new: 2499e1114a74063a4214a832a5894384ce5b52e5
+    new: a93562d14245b924c117c5bc2e878baec1faa7df
