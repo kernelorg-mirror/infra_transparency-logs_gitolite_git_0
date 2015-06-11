@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Thu, 11 Jun 2015 13:05:36 -0000
-Message-Id: <160433196810.22617.14893101702254028107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+Date: Thu, 11 Jun 2015 13:12:20 -0000
+Message-Id: <160433196819.22617.17716895756984968684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
 changes:
-  - ref: refs/heads/clkevt/migrate-to-new-per-state-api-v1
-    old: 0000000000000000000000000000000000000000
-    new: f8b6d42e96f126f91f946744dbb94d5933b82ff5
+  - ref: refs/heads/build
+    old: 8ca60d796c843c633888120408f7b23bd3cf2674
+    new: c28ca5a8d7dd93f355903460cd47f9ecb7d4cfad
