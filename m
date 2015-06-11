@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 11 Jun 2015 22:55:12 -0000
-Message-Id: <160433197667.22617.4166263555881134729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 11 Jun 2015 22:56:44 -0000
+Message-Id: <160433197676.22617.8395215148221062668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-chris
-    old: 22a93886a6aa078ac06c5815587956bca033cbb8
-    new: 754ebefb6190190a885d7ab44925a661d4ee73cf
+  - ref: refs/heads/master
+    old: 7ec0bb227aa6fb8c622bec91933e865b37dc58f2
+    new: d205ce5c18d4fc072371889c589aeb0bbc43ce96
