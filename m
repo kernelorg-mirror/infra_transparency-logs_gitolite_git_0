@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 11 Jun 2015 14:50:01 -0000
-Message-Id: <160433196997.22617.9447913636180521036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 11 Jun 2015 14:52:10 -0000
+Message-Id: <160433197006.22617.15941412336613486498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 7a717ac6e6f154deebfe2af75a82ca0a76025453
-    new: c08ad04c17e63c275ff477b21460ed6fa3b493f9
+  - ref: refs/heads/exynos-drm-next
+    old: 873b42c292cce2aea4390e23a709050c22f90c93
+    new: 78e5db46208dacb2fdab07055f5a5b56bcdb476a
