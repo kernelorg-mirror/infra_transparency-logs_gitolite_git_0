@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Thu, 11 Jun 2015 12:36:19 -0000
-Message-Id: <160433196801.22617.7358135362247750945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Thu, 11 Jun 2015 13:05:36 -0000
+Message-Id: <160433196810.22617.14893101702254028107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/tags/efi-next
-    old: 6653f012b6e06c0993b3396d1f26e2be9b3bb20d
-    new: d720986e08f21c0986af12ae1d71e5a13010292d
+  - ref: refs/heads/clkevt/migrate-to-new-per-state-api-v1
+    old: 0000000000000000000000000000000000000000
+    new: f8b6d42e96f126f91f946744dbb94d5933b82ff5
