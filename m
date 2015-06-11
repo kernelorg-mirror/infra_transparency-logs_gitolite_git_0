@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Thu, 11 Jun 2015 16:24:26 -0000
-Message-Id: <160433197137.22617.12907413096327781473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Thu, 11 Jun 2015 16:28:57 -0000
+Message-Id: <160433197147.22617.8027869604275130004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/heads/socfpga_for_next_arm_updates_part3
+  - ref: refs/heads/mm-vmscan-lessipi-v7r7
     old: 0000000000000000000000000000000000000000
-    new: b653ff9977898ce350e5493a5678342bb2329c77
+    new: 22f13d0730d1f7bf083d8ad7dd946f0f81a7ff1e
