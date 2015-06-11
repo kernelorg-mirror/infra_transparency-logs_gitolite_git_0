@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Thu, 11 Jun 2015 16:03:23 -0000
-Message-Id: <160433197047.22617.14324738475689665658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 11 Jun 2015 16:04:36 -0000
+Message-Id: <160433197055.22617.9751570722133271665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/mm-vmscan-lessipi-v7r6
-    old: 0000000000000000000000000000000000000000
-    new: 22f13d0730d1f7bf083d8ad7dd946f0f81a7ff1e
+  - ref: refs/heads/staging-testing
+    old: 78a66b00d97c89a43b1ee753814913c55ec2e3ee
+    new: a75034345b3026f1cf5668e70688ea53184e49c1
