@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 11 Jun 2015 00:13:24 -0000
-Message-Id: <160433196135.22617.1604653222483307861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 11 Jun 2015 00:24:13 -0000
+Message-Id: <160433196146.22617.1005829133157825504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 52acc11e94828adc358a8e53a3e40bc73967a29c
-    new: e8247cd795c52bdc03b6045e14661acf0b261e2e
+  - ref: refs/heads/master
+    old: e64f638483a21105c7ce330d543fa1f1c35b5bc7
+    new: 2bfc60dd2869745f5bbed9583c517cc76e3db924
