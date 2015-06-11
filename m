@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-Date: Thu, 11 Jun 2015 13:54:15 -0000
-Message-Id: <160433196883.22617.1711878292395821319@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 11 Jun 2015 13:55:03 -0000
+Message-Id: <160433196895.22617.6359690836414905902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 2b085948d08effadc2397e0e1436e643258b036e
-    new: e13d9c086c14d7553656d9def163d6102211e2f9
+  - ref: refs/heads/exynos-drm-next
+    old: f59aed20bd167aa21e8d69ad76b44da58268e6a2
+    new: 945f296002d851e01f37c35ca5d09c56abc4008c
