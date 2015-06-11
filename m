@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Thu, 11 Jun 2015 18:52:20 -0000
-Message-Id: <160433197233.22617.12198390281269900397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-stable
+Date: Thu, 11 Jun 2015 19:01:12 -0000
+Message-Id: <160433197243.22617.3595851002295726802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-stable
 changes:
-  - ref: refs/heads/x86/rdtsc
-    old: 2b2c48cf74571f4ce8262b4a0d7d513930ba17ae
-    new: f426d9a07420c1a601df004621df174f54dd2213
+  - ref: refs/heads/master
+    old: ba155e2d21f6bf05de86a78dbe5bfd8757604a65
+    new: d4a4f75cd8f29cd9464a5a32e9224a91571d6649
