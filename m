@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 12 Jun 2015 22:15:20 -0000
-Message-Id: <160433199270.22617.16759178712850541760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/demarchi/linux
+Date: Fri, 12 Jun 2015 23:00:37 -0000
+Message-Id: <160433199278.22617.8788438716331583209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: demarchi
+repo: pub/scm/linux/kernel/git/demarchi/linux
 changes:
-  - ref: refs/heads/dm-4.2
-    old: 36a61350df8793f0c4873a9010ce952f11b5a5f2
-    new: 3fbf39cc36c07d60b99ecf2b59b5960ad14f76c3
+  - ref: refs/heads/stable-4.0.y-minnow
+    old: 05940de709bdb661a99f445ba3ce8aab3dc452fa
+    new: 478dfb4e8ff48e8fda0162314ca75536781089f9
