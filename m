@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 12 Jun 2015 05:48:29 -0000
-Message-Id: <160433198303.22617.6656252940899227483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
+Date: Fri, 12 Jun 2015 05:50:41 -0000
+Message-Id: <160433198310.22617.211247724924427239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/hda-emu
 changes:
-  - ref: refs/heads/x86/rdtsc
-    old: f426d9a07420c1a601df004621df174f54dd2213
-    new: 74a6ce566af3a46cab74201cde113f0a15781629
+  - ref: refs/heads/master
+    old: bbf0d38ac59a825677e3abb93e5029da7ebad8e3
+    new: 6ca38cec464ecf0e7c6e872dc7506d154da82ef4
