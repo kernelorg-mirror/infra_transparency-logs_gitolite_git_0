@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 12 Jun 2015 10:18:21 -0000
-Message-Id: <160433198591.22617.9979622460671945710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 12 Jun 2015 10:43:32 -0000
+Message-Id: <160433198598.22617.14186024253275711578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/topic/core
-    old: b787f68c36d49bb1d9236f403813641efa74a031
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 8dc0a56529f5d60bbb927049d48245b1a7989bf8
+    new: 99e62ef2edcc8f088bbc33e4e855d974898424b6
