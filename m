@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 12 Jun 2015 23:05:19 -0000
-Message-Id: <160433199292.22617.4433750275659091769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Fri, 12 Jun 2015 23:10:08 -0000
+Message-Id: <160433199300.22617.16894505672890202343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/dev-queue
-    old: 40b0c67d5b3b350e65d4fbe33dbb97eace9fae09
-    new: 06e361dadb1d39bfcee0398fb0f5b1749b97f12a
+  - ref: refs/tags/nfc-next-4.2-1
+    old: 0000000000000000000000000000000000000000
+    new: cbc95fc1b27cf287b91cea4e546d0b5a264aff02
