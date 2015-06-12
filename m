@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rt-linux
-Date: Fri, 12 Jun 2015 14:05:37 -0000
-Message-Id: <160433198808.22617.3557121442948514951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 12 Jun 2015 14:42:19 -0000
+Message-Id: <160433198818.22617.12963593280117778799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/linux/kernel/git/clrkwllms/rt-linux
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/v4.0.5-rt3
-    old: 0000000000000000000000000000000000000000
-    new: 5176ad2263ae0fd0798f76a4197219d54bea750a
+  - ref: refs/heads/for-chris
+    old: 22a93886a6aa078ac06c5815587956bca033cbb8
+    new: e57320406707d0f653dcb598bdeaee4648afc23f
