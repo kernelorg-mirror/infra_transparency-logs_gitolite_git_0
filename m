@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 12 Jun 2015 02:42:10 -0000
-Message-Id: <160433198219.22617.976244320877471474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 12 Jun 2015 03:58:25 -0000
+Message-Id: <160433198231.22617.11876208758605254387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/dev-queue
-    old: 0dc89432b8b6ac99c1eb8cba6c1410d82e37045b
-    new: 3b9a14f8368be49d9a07dbdcfcf6ff1cc92f9c85
+  - ref: refs/heads/for-next-4.2
+    old: 2c02588e7414448f9895fa4238e60ccbe9cca9aa
+    new: 6522256df2685ac26e33c8c98cf10d70a71b6608
