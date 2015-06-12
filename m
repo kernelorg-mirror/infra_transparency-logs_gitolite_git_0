@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 12 Jun 2015 00:52:03 -0000
-Message-Id: <160433198054.22617.3487480145834820825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Fri, 12 Jun 2015 00:52:35 -0000
+Message-Id: <160433198062.22617.15346081384404290949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/linux-3.18.y-queue
-    old: 25798d3d216334361a51ac37429a83c1faa5e97d
-    new: 6d1637919e07a42598bebd1c04a9c565cc7ea6da
+  - ref: refs/heads/master
+    old: 0f71312959ed8f7692deaedeb35d7612004f8d72
+    new: 60432109a5cb0687d255cd0d022ae7711e6340f5
