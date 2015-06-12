@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/hwspinlock
-Date: Fri, 12 Jun 2015 07:54:48 -0000
-Message-Id: <160433198398.22617.17557662199465857335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 12 Jun 2015 08:15:13 -0000
+Message-Id: <160433198410.22617.18119205182988150423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/hwspinlock
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 19a0f61224d2d91860fa8291ab63cb104ee86bdd
-    new: b97cadee805e49e823ffd5ad692bb4a9bbda248e
+  - ref: refs/heads/master
+    old: d0504f4d8fc4618ee0d6f8124a10da0a007ff347
+    new: c63264def3393dd123bfa630a7a46b5d6d2d6038
