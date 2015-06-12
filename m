@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 12 Jun 2015 13:04:37 -0000
-Message-Id: <160433198724.22617.16695741317707462808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 12 Jun 2015 13:05:59 -0000
+Message-Id: <160433198735.22617.9263774971266061842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,29 +9,20 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/atmel
-    old: 0ef9dc139db2fca304ce4eadb5b8fb40d3dedb5e
-    new: 061981ff8cc8793d0e6526b9e1c7476322f566ee
-  - ref: refs/heads/topic/intel
-    old: 859c34bd3cabfc79106f9fcb5c55fb4af3eb3ce2
-    new: fd35e37510e940ef360cde5adfa35eb4fdfe018c
-  - ref: refs/heads/topic/rt5645
-    old: 0b0cefc8fd105f379989164f3ef7e5b4a0d44c1f
-    new: 25c8888ad65f812c847ae58398a5f8f1b20b0a95
-  - ref: refs/heads/topic/simple
-    old: e0ae225b7e96e50daaa3ca8d3cd2c944ce48e007
-    new: 85a4bfd895778960dc2d655087ac7ff442b6ab9e
-  - ref: refs/heads/fix/intel
+  - ref: refs/heads/topic/ilim
     old: 0000000000000000000000000000000000000000
-    new: ffb3722b9778c92fd05b187fd99ec34dbf31e580
-  - ref: refs/heads/fix/wm8960
+    new: 36e4f839de59b6216a16cdf5c1d3263f4dbd9421
+  - ref: refs/heads/topic/pull
     old: 0000000000000000000000000000000000000000
-    new: a077e81ec61e07a7f86997d045109f06719fbffe
-  - ref: refs/heads/topic/hda
+    new: 23c779b9f9161d6568d3b2fca06e70ad182c480c
+  - ref: refs/heads/topic/qcom
     old: 0000000000000000000000000000000000000000
     new: b787f68c36d49bb1d9236f403813641efa74a031
-  - ref: refs/heads/topic/rt286
+  - ref: refs/heads/topic/soft-start
     old: 0000000000000000000000000000000000000000
-    new: bc08f96b5fa783132c278d7a48a1c18feca5813f
+    new: 57f66b78860968fc7eddc9ce25f8e57f7e5000bd
+  - ref: refs/heads/topic/sys-load
+    old: 0000000000000000000000000000000000000000
+    new: 22a10bca280073f81e9e2d9fed6f90a3bcf00236
