@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 12 Jun 2015 07:28:42 -0000
-Message-Id: <160433198386.22617.16299556443629801729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ohad/hwspinlock
+Date: Fri, 12 Jun 2015 07:54:48 -0000
+Message-Id: <160433198398.22617.17557662199465857335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: ohad
+repo: pub/scm/linux/kernel/git/ohad/hwspinlock
 changes:
-  - ref: refs/heads/master
-    old: a92470e6626af03f6fd0fad0eb9bb94105604262
-    new: 64448e3cf84827e658d85eaede3cab6caa5d13b6
+  - ref: refs/heads/for-next
+    old: 19a0f61224d2d91860fa8291ab63cb104ee86bdd
+    new: b97cadee805e49e823ffd5ad692bb4a9bbda248e
