@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 12 Jun 2015 10:03:56 -0000
-Message-Id: <160433198567.22617.13317868562335645986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Fri, 12 Jun 2015 10:11:06 -0000
+Message-Id: <160433198575.22617.659099084817664731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/arm64/dynamic-patching
-    old: bbca89c7506c644e8bcc56c94fc274858d9e4e74
-    new: c6d168f99ca6a1a412874f325f963ba453903971
-  - ref: refs/heads/kvm-arm64/vhe
-    old: f111f3d4e3decd7b24c341665e5f67a04ed8989d
-    new: 2b4f2331c0252defd4c073d783779eeb16763fbd
+  - ref: refs/heads/master
+    old: 70f36507d0c3277e4a5424ca0c6c2a002ae42768
+    new: 5d667ef6e01be22343b07a1f5d5a976962e3103e
