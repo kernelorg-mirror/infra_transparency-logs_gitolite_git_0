@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sat, 13 Jun 2015 00:43:01 -0000
-Message-Id: <160433199554.22617.7542242658081545341@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sat, 13 Jun 2015 01:55:51 -0000
+Message-Id: <160433199564.22617.8537913353112270789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/usb-next
-    old: df0c6ea853e3a865ddd2ab2d5bfd82fc27845736
-    new: 50641056d833813b71b0ad51823f7ded8dd62e7f
+  - ref: refs/heads/master
+    old: 1c14119597368a4fe4e3fec6641eea415c6ff762
+    new: c9ebca96e1e8aec601a1bb2df9122fc3200ad8d3
