@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brodo/pcmcia
-Date: Sun, 14 Jun 2015 19:37:07 -0000
-Message-Id: <160433200294.22617.1941682897069114153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Sun, 14 Jun 2015 19:58:20 -0000
+Message-Id: <160433200301.22617.5722249660929437943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brodo
-repo: pub/scm/linux/kernel/git/brodo/pcmcia
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 2fb22a8042fe96b4220843f79241c116d90922c4
-    new: d19319affb6c84ef45185588f63dc28f8ff95ea3
+    old: a2f0fad32b0d0022c7e5706d333d74a9579f3742
+    new: 758f0d4b16e0508aa47a4a4d06eacba0d66e24d5
