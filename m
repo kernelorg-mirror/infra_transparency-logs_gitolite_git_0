@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 14 Jun 2015 09:28:16 -0000
-Message-Id: <160433200173.22617.17291505894969218823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sun, 14 Jun 2015 12:55:16 -0000
+Message-Id: <160433200183.22617.1598460746257093773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/m68k-queue
-    old: f7a4ce571f2b96eeacda2226679328475209837d
-    new: c10849620426fdeb0a03c35344493d8b2c9b4c95
+  - ref: refs/heads/master
+    old: bf596e95de8b69486ab1b43de73fa2f45c7b9ed4
+    new: 36b84a688246bd1f47541e9175a9bd0fee88bc43
