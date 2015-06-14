@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 14 Jun 2015 15:04:50 -0000
-Message-Id: <160433200204.22617.2699364447797680245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Sun, 14 Jun 2015 16:20:59 -0000
+Message-Id: <160433200215.22617.11195459838050513072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/testing
-    old: a858c7dab4b9b6a0b5742c39b10408780ca315c8
-    new: 23f93cde93efed59ca82d2687a2fab6a93eaafcc
+  - ref: refs/heads/linux-3.18.y
+    old: 324d8201ba64861b8cf7750aeef08aea062b691a
+    new: d048c068d00da7d4cfa5ea7651933b99026958cf
+  - ref: refs/heads/linux-3.18.y-queue
+    old: 324d8201ba64861b8cf7750aeef08aea062b691a
+    new: d048c068d00da7d4cfa5ea7651933b99026958cf
+  - ref: refs/tags/v3.18.16
+    old: 0000000000000000000000000000000000000000
+    new: a7b28e92cae6a5d671453d96e404fab02b22b1f2
