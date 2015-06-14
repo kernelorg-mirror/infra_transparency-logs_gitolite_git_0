@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Sun, 14 Jun 2015 14:54:35 -0000
-Message-Id: <160433200194.22617.12336100721154334352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 14 Jun 2015 15:04:50 -0000
+Message-Id: <160433200204.22617.2699364447797680245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/mm-vmscan-lessipi-v7r12
-    old: 0000000000000000000000000000000000000000
-    new: 934fddf822d6464adc84e77d1a8fa1ce40b58804
+  - ref: refs/heads/testing
+    old: a858c7dab4b9b6a0b5742c39b10408780ca315c8
+    new: 23f93cde93efed59ca82d2687a2fab6a93eaafcc
