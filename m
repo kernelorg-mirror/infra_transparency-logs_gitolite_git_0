@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Mon, 15 Jun 2015 14:43:54 -0000
-Message-Id: <160433200827.22617.14777016200973226579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 15 Jun 2015 14:50:03 -0000
+Message-Id: <160433200833.22617.10421036344362632184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/linux-4.1-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 2a1216b2a5e13035cdbde528d288e1f7f45aa504
+  - ref: refs/heads/master
+    old: b85dfd30cb37318587018ee430c2c1cfabf3dabc
+    new: 0f57d86787d8b1076ea8f9cbdddda2a46d534a27
