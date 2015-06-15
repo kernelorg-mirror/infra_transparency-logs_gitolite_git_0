@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 15 Jun 2015 16:45:20 -0000
-Message-Id: <160433200942.22617.16045058756945269331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Mon, 15 Jun 2015 16:49:37 -0000
+Message-Id: <160433200952.22617.268802209850216502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/topic/topology
-    old: b4646b0905243c540a313d30188a833ddf442ff5
-    new: 9823eddb423b7dae9f0a50f74a07264c5d8fa071
+  - ref: refs/heads/fix/core
+    old: 0000000000000000000000000000000000000000
+    new: 15b8d2c41fe5839582029f65c5f7004db451cc2b
