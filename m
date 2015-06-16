@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 16 Jun 2015 19:27:08 -0000
-Message-Id: <160433202451.22617.12025139572092323173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 16 Jun 2015 19:29:51 -0000
+Message-Id: <160433202459.22617.4938404635895090733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/experimental
-    old: 4b2053b384994261f536043d41e079950d930b55
-    new: 9611f225d383a2edbdf74ca7f00c8d0b1e56dc45
+  - ref: refs/heads/master
+    old: e70b03071c5d43ea7a63b007a1c4bf285a2772d1
+    new: f3de1613abd5085b1f36eb6007e3484708719590
+  - ref: refs/heads/next
+    old: e70b03071c5d43ea7a63b007a1c4bf285a2772d1
+    new: f3de1613abd5085b1f36eb6007e3484708719590
