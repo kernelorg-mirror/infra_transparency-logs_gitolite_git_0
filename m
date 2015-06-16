@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Tue, 16 Jun 2015 13:57:10 -0000
-Message-Id: <160433202264.22617.10486515755538211373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
+Date: Tue, 16 Jun 2015 14:29:12 -0000
+Message-Id: <160433202270.22617.10385134456505159214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
 changes:
   - ref: refs/heads/master
-    old: 348216ac869dcd96453cbd0945fab7f6291bc59d
-    new: 0e05ba5627ba8f2426f44cad2a429f644d087037
+    old: 44cf7944b459f28362bd783854b06913450f9bd3
+    new: ce2c83eb4070b7ae47e8fe0bc89f07950fe1e78c
