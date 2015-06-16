@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 16 Jun 2015 01:26:40 -0000
-Message-Id: <160433201617.22617.3626138715681359309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Tue, 16 Jun 2015 01:47:20 -0000
+Message-Id: <160433201629.22617.14081636986692716230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: 108029323910c5dd1ef8fa2d10da1ce5fbce6e12
-    new: 0bca0d18547c9eca7c6f1fdf20b0ab919f043400
+  - ref: refs/heads/dave-drm-next
+    old: ae45577324d1f749c907840247d443696ac3bc7a
+    new: 284b2884a967dbd98b4c4cf7a8b583f974affca4
