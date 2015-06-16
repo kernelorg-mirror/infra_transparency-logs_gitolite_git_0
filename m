@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 16 Jun 2015 13:05:17 -0000
-Message-Id: <160433202189.22617.4846716862416121470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Tue, 16 Jun 2015 13:14:39 -0000
+Message-Id: <160433202197.22617.1630055030519112108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/queue
-    old: 4f85c694a18aafb78ac55f1243413396124ea297
-    new: 1263af6a1120d02511f8aa8b3dcd4ad2f2803fd6
+  - ref: refs/heads/next-for-4.2
+    old: 0000000000000000000000000000000000000000
+    new: 24fd03c87695a76f0517df42a37e51b1597d2c8a
