@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 16 Jun 2015 21:36:50 -0000
-Message-Id: <160433202587.22617.12536340927663929077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 16 Jun 2015 21:41:13 -0000
+Message-Id: <160433202598.22617.5296630524621154915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/staging-testing
-    old: 68905a14e49c97bf49dacd753e40ddd5b254e2ad
-    new: 56df900cb44d18c3ffaf16e09b83aaf37d912cc5
+  - ref: refs/heads/for-next
+    old: 9c5cb4288373fa2e9830e61121ef820eb03772e3
+    new: 92206f554f9cda4b28487d8468a5f93bfbebced8
+  - ref: refs/heads/for-4.2/rmi
+    old: 0000000000000000000000000000000000000000
+    new: 10e87dc42a086c256b25334b6c1c89214feba9a7
