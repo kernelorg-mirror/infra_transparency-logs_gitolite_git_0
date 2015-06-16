@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 16 Jun 2015 21:05:51 -0000
-Message-Id: <160433202522.22617.8159985378880794272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux
+Date: Tue, 16 Jun 2015 21:26:24 -0000
+Message-Id: <160433202533.22617.15359037226031715933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux
 changes:
-  - ref: refs/heads/tmp.perf/top-toggle-enable-events
-    old: 0000000000000000000000000000000000000000
-    new: f8bf12c624ef6e2e96bbf43f172f2e508901ccf8
+  - ref: refs/heads/init-v4.1-rc6
+    old: 9ae7b768ee73cbb69ab40af885b442a087c45e06
+    new: bc3e452003d02b8ec21546490aaed36003a83864
