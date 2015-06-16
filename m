@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cooloney/linux-leds
-Date: Tue, 16 Jun 2015 17:16:14 -0000
-Message-Id: <160433202371.22617.17601965846397144824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Tue, 16 Jun 2015 17:28:19 -0000
+Message-Id: <160433202381.22617.2731484335097930668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cooloney
-repo: pub/scm/linux/kernel/git/cooloney/linux-leds
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/heads/devel
-    old: 0d19394aee95d402474b8996c9fa589354e697ce
-    new: 683127a4bcc0eaf44e8ebe9b8a62baf3af92b0f7
-  - ref: refs/heads/for-next
-    old: 0d19394aee95d402474b8996c9fa589354e697ce
-    new: 683127a4bcc0eaf44e8ebe9b8a62baf3af92b0f7
+  - ref: refs/heads/master
+    old: 0fc7018d0be707c3f48fe78ef6276636d7eae65a
+    new: fe50bacba850c5ec9264f0cd1aaefd7a533ca4b6
