@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Tue, 16 Jun 2015 15:22:31 -0000
-Message-Id: <160433202325.22617.13618483215623584296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Tue, 16 Jun 2015 15:36:08 -0000
+Message-Id: <160433202333.22617.9646334888848488233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/userfault21
-    old: fccbdf1ff49fcce14ad4352ba6588c59d1046013
-    new: 6dbbec68b2b61245c0104836434b7a9d357eb760
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: 5f9f1e3fe327440a9d405f4af8feb16ff7a909eb
