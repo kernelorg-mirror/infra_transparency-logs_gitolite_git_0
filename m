@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Wed, 17 Jun 2015 07:33:13 -0000
-Message-Id: <160433203022.22617.4533744162879443900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Wed, 17 Jun 2015 08:06:45 -0000
+Message-Id: <160433203029.22617.7068663608616607313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/usb-linus
-    old: df72d588c54dad57dabb3cc8a87475d8ed66d806
-    new: 0f57d86787d8b1076ea8f9cbdddda2a46d534a27
+  - ref: refs/heads/master
+    old: 74e16dfefed35b1c45d4b7ca2a355ed035b0cb49
+    new: f2c5bf4ad1c385dfc41205e3ad06b0ebe75bd1b3
