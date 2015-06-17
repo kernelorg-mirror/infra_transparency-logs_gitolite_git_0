@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Wed, 17 Jun 2015 08:49:48 -0000
-Message-Id: <160433203044.22617.8400257243002777265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 17 Jun 2015 08:50:42 -0000
+Message-Id: <160433203055.22617.15779455750681940670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/queue
-    old: 1cb35f34dde62778990efb3ae522b0a83409e203
-    new: e2d997366dc5b6c9d14035867f73957f93e7578c
+  - ref: refs/heads/master
+    old: 8f7977002ad6bfba6e96c90034faee02f200baab
+    new: 9e7cff750b5a17267d315dd52bd14003e360a355
