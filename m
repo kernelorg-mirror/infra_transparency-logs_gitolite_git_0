@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Wed, 17 Jun 2015 07:27:57 -0000
-Message-Id: <160433203001.22617.9409858886822961538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 17 Jun 2015 07:29:06 -0000
+Message-Id: <160433203011.22617.14771013836308804073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 0ef07b08958ae8b13e7a1464e12b5126cf848735
-    new: 74e16dfefed35b1c45d4b7ca2a355ed035b0cb49
+  - ref: refs/heads/queue
+    old: 1263af6a1120d02511f8aa8b3dcd4ad2f2803fd6
+    new: 1cb35f34dde62778990efb3ae522b0a83409e203
