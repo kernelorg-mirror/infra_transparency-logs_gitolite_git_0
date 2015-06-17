@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
-Date: Wed, 17 Jun 2015 07:05:22 -0000
-Message-Id: <160433202981.22617.5085626730996161396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Wed, 17 Jun 2015 07:06:54 -0000
+Message-Id: <160433202991.22617.2458191025697905936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/remoteproc
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/for-next
-    old: 172e6ab1caffcd2dd2910b44d88d096f2c6985fa
-    new: a01bc0d5f557bd8becd0ba75d09c39192004697e
+  - ref: refs/heads/master
+    old: d958db47f6b281b15fcc064e9d9b620bd71583b1
+    new: 0ef07b08958ae8b13e7a1464e12b5126cf848735
