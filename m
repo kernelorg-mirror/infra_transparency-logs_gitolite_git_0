@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 17 Jun 2015 19:05:37 -0000
-Message-Id: <160433203896.22617.11820003901547073010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 17 Jun 2015 19:36:14 -0000
+Message-Id: <160433203908.22617.3095437961392796092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/i2c-duty-cycle
-    old: 9e7e6038a2d77691f239ed754ee76a9cc1e5718c
-    new: 950487712877b9d5c7fa6e3faa7656150f662b48
+  - ref: refs/heads/pci
+    old: 69295e893a688776a5a2619197d71d9a0348f2ad
+    new: e352ced61b6030232338de59fd3fc69633b0755b
+  - ref: refs/tags/for_autotest
+    old: 3c3670ac386a8c0f169f1fa7b419827221455d02
+    new: 5e761bd0a109c520dd3ddcf2a27c0676f9fb1775
+  - ref: refs/tags/for_autotest_next
+    old: 3c3670ac386a8c0f169f1fa7b419827221455d02
+    new: 5e761bd0a109c520dd3ddcf2a27c0676f9fb1775
+  - ref: refs/tags/for_upstream
+    old: 3c3670ac386a8c0f169f1fa7b419827221455d02
+    new: 5e761bd0a109c520dd3ddcf2a27c0676f9fb1775
