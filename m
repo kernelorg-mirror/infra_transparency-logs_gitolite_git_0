@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Thu, 18 Jun 2015 02:56:28 -0000
-Message-Id: <160433204198.22617.5153357312136290857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Thu, 18 Jun 2015 04:02:29 -0000
+Message-Id: <160433204209.22617.17479193179302449819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/clkevt/clocksource/set-state
-    old: 17ad9baf34fe7dba60319ab939dc39cfcc7e7240
-    new: 57d736f8a23b6b6a003bd52a7f08f4fd68934867
+  - ref: refs/heads/master
+    old: a4b46514b05fb563065b8160e4fb75314877182a
+    new: c15f90861ea6d89442881c3c66b891fcc0990c00
