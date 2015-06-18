@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 18 Jun 2015 19:20:42 -0000
-Message-Id: <160433205017.22617.9424755952493193063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Thu, 18 Jun 2015 19:37:39 -0000
+Message-Id: <160433205024.22617.13901769679146253190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/master
-    old: 62184395b3f5b3fc9c08f57c852aca7fb340363e
-    new: 7065339f71d6b1c1b6e80790ed86e517a506359b
+  - ref: refs/heads/for-next
+    old: 86066914edff2316cbed63aac8a87d5001441a16
+    new: e7ccaf5fe1590667b3fa2f8df5c5ec9ba0dc5b85
