@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 18 Jun 2015 22:58:22 -0000
-Message-Id: <160433205318.22617.18027354716835323277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 18 Jun 2015 22:58:39 -0000
+Message-Id: <160433205329.22617.14599804784543084919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 66709041ffca3676479a086b16c3b8b6965b1a29
-    new: a3053da26e914ab9d7fe25b03d35bbe5a2a718c0
-  - ref: refs/heads/rcu/next
-    old: 66709041ffca3676479a086b16c3b8b6965b1a29
-    new: a3053da26e914ab9d7fe25b03d35bbe5a2a718c0
-  - ref: refs/heads/dev.2015.06.10a
-    old: 0000000000000000000000000000000000000000
-    new: a3053da26e914ab9d7fe25b03d35bbe5a2a718c0
+  - ref: refs/heads/sched/hrtimers
+    old: 6f9aad0bc37286c0441b57f0ba8cffee50715426
+    new: cbce1a686700595de65ee363b9b3283ae85d8fc5
