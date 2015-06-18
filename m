@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Thu, 18 Jun 2015 18:54:16 -0000
-Message-Id: <160433205009.22617.4011173255044162937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 18 Jun 2015 19:20:42 -0000
+Message-Id: <160433205017.22617.9424755952493193063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/x86/entry
-    old: a411b3890d8381ba697cfaeb2bac4d27b87935c6
-    new: af091790385fe0b8b484c9ead56e4486734cbcbf
+  - ref: refs/heads/master
+    old: 62184395b3f5b3fc9c08f57c852aca7fb340363e
+    new: 7065339f71d6b1c1b6e80790ed86e517a506359b
