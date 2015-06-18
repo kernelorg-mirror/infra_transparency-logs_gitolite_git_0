@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Thu, 18 Jun 2015 15:18:06 -0000
-Message-Id: <160433204821.22617.363647371248569516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 18 Jun 2015 15:24:08 -0000
+Message-Id: <160433204830.22617.12615643915932034003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/queue
-    old: 4839ddc27b7212ec58874f62c97da7400c8523be
-    new: c62e631d4a8e41493c6341d8259e996ed5fc11e3
+  - ref: refs/heads/master
+    old: 93ccb8476179a83cccfbed4ddcbdfc9ab05f89c3
+    new: 4677729502fa2dfb7da1d90e1183df71a51066c2
