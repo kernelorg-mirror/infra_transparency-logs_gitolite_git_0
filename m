@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 19 Jun 2015 19:48:25 -0000
-Message-Id: <160433206483.22617.4531410587977342754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 19 Jun 2015 19:50:02 -0000
+Message-Id: <160433206490.22617.11306078057970845955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo
-    old: 1de90a30c8cf6fbad1d01a0d33fe3fab76822170
-    new: 9d790ffbe20160e4fa9658864fc5649800f92b9e
+  - ref: refs/heads/for-4.2/drivers
+    old: e112af0dc9f55099b948e55077504a44b4162c79
+    new: 71feb364e7faadc681e714f7fdc2bede208ba26c
+  - ref: refs/heads/for-next
+    old: 909b126edac342545b8c7dc31b978bce8b95b676
+    new: 22e97cb83c2d96f7d0c552d7f4967c4d9b3ab091
