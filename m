@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 19 Jun 2015 22:27:14 -0000
-Message-Id: <160433206572.22617.5250459291207237357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Fri, 19 Jun 2015 22:56:34 -0000
+Message-Id: <160433206582.22617.5283439739788436820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/devel
-    old: 323de9efdf3e75d1dfb48003a52e59d6d9d4c7a5
-    new: daecdc66968f122fe53038ded8cb7abe93e0aa8c
-  - ref: refs/heads/for-next
-    old: 323de9efdf3e75d1dfb48003a52e59d6d9d4c7a5
-    new: daecdc66968f122fe53038ded8cb7abe93e0aa8c
+  - ref: refs/heads/dev-queue
+    old: 62bfd321eaada83b9555d16e806007d7b32d4a10
+    new: 4274f1d26e7b07d9e5375b98ef676cfe7be7b0f4
