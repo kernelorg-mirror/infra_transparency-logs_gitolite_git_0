@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 19 Jun 2015 19:09:34 -0000
-Message-Id: <160433206385.22617.3158701680347429587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Fri, 19 Jun 2015 19:09:48 -0000
+Message-Id: <160433206396.22617.14613283762266474074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: bp
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/master
-    old: 1b52261168466b9da2bc53ca06f953df5e9b6f81
-    new: 9f03d83afe164fd2858df38ef42fc586a7cf1542
+  - ref: refs/heads/ras-for-3.20
+    old: 83737691e586cd2767fa4fc87cd41251d1a49e9e
+    new: 0000000000000000000000000000000000000000
