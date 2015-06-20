@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Sat, 20 Jun 2015 07:05:52 -0000
-Message-Id: <160433206691.22617.4243501617534496112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sat, 20 Jun 2015 07:14:29 -0000
+Message-Id: <160433206699.22617.10575319452214579859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/for-pci-v4.1-rc8
-    old: fb8693ee4caff49f47482bd899059435321bd9f8
-    new: c069ccb64abcc06e5e92f416807aaf060ad5cb0f
+  - ref: refs/heads/master
+    old: cccba94fa0795de2b4fa98b8618ea6a632f08496
+    new: 428d3361954bf2e58809b90117e1d3dcd2322850
