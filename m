@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Sun, 21 Jun 2015 20:44:21 -0000
-Message-Id: <160433207421.22617.3597120277624429172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Sun, 21 Jun 2015 20:55:16 -0000
+Message-Id: <160433207429.22617.13197807173601848191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/for-pci-v4.1-rc8
-    old: c4e33ef1d23a2f43aad12c09da45a664fafbd924
-    new: 83a6c04a3104d5949cbca4bb971b05f06eff29b8
+  - ref: refs/heads/next
+    old: e082f56313f374d723b0366978ddb062c8fe79ea
+    new: 37b8d27de5d0079e1ecef2711061048e13054ebe
