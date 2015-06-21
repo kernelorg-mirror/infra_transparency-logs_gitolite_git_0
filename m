@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Sun, 21 Jun 2015 16:55:34 -0000
-Message-Id: <160433207284.22617.3936016512115169650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Sun, 21 Jun 2015 16:55:31 -0000
+Message-Id: <160433207294.22617.10569796277498930418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/master
-    old: 941742f49762ba4c908510f036b09a46c1b14513
-    new: ecdd1409ba8b6fd68af2f6440b6d595c5df52410
+  - ref: refs/heads/for-pci-v4.1-rc8
+    old: ac4c38fc2e19d5eee9f38a2aa729fbc89a5baa07
+    new: c4e33ef1d23a2f43aad12c09da45a664fafbd924
