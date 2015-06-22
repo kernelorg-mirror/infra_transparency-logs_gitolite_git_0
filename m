@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Mon, 22 Jun 2015 07:24:03 -0000
-Message-Id: <160433207671.22617.16018897699230257800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 22 Jun 2015 07:32:31 -0000
+Message-Id: <160433207681.22617.2690301861590973484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/pmem-api
-    old: aa051dbd460e739715720d9598797ce3d16795df
-    new: 2df49efc0809b2483fe9f0071fdff330b06e7e5c
+  - ref: refs/heads/perf-core-for-linus
+    old: 066450be419fa48007a9f29e19828f2a86198754
+    new: a9a3cd900fbbcbf837d65653105e7bfc583ced09
