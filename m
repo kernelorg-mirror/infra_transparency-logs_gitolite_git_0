@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 23 Jun 2015 10:22:35 -0000
-Message-Id: <160433209577.22617.3852087622422509961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Tue, 23 Jun 2015 10:29:51 -0000
+Message-Id: <160433209585.22617.16917105615388853854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 754bc547f0a79f7568b5b81c7fc0a8d044a6571a
-    new: 12b322ac85208de564ecf23aa754d796a91de21f
+  - ref: refs/tags/regmap-v4.2
+    old: 0000000000000000000000000000000000000000
+    new: 91e1df4173fccdaba82f336f42ad99805346cc74
