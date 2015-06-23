@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-Date: Tue, 23 Jun 2015 16:01:58 -0000
-Message-Id: <160433210021.22617.9923293851257317753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 23 Jun 2015 16:03:18 -0000
+Message-Id: <160433210030.22617.5397690697842633653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/tags/v0.4.8
+  - ref: refs/tags/regulator-v4.2
     old: 0000000000000000000000000000000000000000
-    new: 7adf3d82861b8c84db5ddfdf794fc26ba937802f
+    new: 71621edebb1cabaff1d3182bba9fda0f79794bdf
