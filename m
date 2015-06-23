@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Tue, 23 Jun 2015 09:10:56 -0000
-Message-Id: <160433209422.22617.3257715764248921260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Tue, 23 Jun 2015 09:11:26 -0000
+Message-Id: <160433209429.22617.14377475494556497099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/iommu-updates-v4.2
+  - ref: refs/tags/linux-3.10.81
     old: 0000000000000000000000000000000000000000
-    new: 06cd1b6f77863e09cd483ad1311ef2335e10090a
-  - ref: refs/tags/v4.1
+    new: 7ea1e41fcfd0eee1504351b197b9d073936163ef
+  - ref: refs/tags/linux-3.14.45
     old: 0000000000000000000000000000000000000000
-    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
-  - ref: refs/tags/v4.1-rc7
+    new: 42e24e00a0139a53dbb8a773f4bc2e1b95661f75
+  - ref: refs/tags/linux-4.0.6
     old: 0000000000000000000000000000000000000000
-    new: b6b66985b1569bffc4f2043335eb774ea2d42538
-  - ref: refs/tags/v4.1-rc8
-    old: 0000000000000000000000000000000000000000
-    new: ead046ad8f469fc0c7cd719126a76c7db24bbbf4
+    new: 379a5fc53759c4ddc2b3510288f90f40d1ae13be
