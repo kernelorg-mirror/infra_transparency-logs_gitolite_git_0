@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 23 Jun 2015 14:39:56 -0000
-Message-Id: <160433209856.22617.17686283542439742325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Tue, 23 Jun 2015 15:00:46 -0000
+Message-Id: <160433209867.22617.10666250220162503648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/master
-    old: b6ac069532218027f2991cba01d7a72a200688b0
-    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
+  - ref: refs/tags/backlight-for-linus-4.2
+    old: 0000000000000000000000000000000000000000
+    new: d2cb66bed1fe1283e6857b9c221ef7693089c4f9
