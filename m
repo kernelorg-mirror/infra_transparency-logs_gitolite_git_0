@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 23 Jun 2015 17:57:04 -0000
-Message-Id: <160433210110.22617.15315353365809064119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 23 Jun 2015 18:02:06 -0000
+Message-Id: <160433210122.22617.5759666723893403597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/f22
-    old: a52d23c921bc363347db339209cded82116150ce
-    new: e81823411e4111ac50d550789d0ad7814776c89b
-  - ref: refs/tags/kernel-4.0.6-300.fc22
-    old: 0000000000000000000000000000000000000000
-    new: 96299f9e64ab818089215c5e333640e6676d5ad9
+  - ref: refs/heads/i2c/for-current
+    old: 8366610283d08564f65a1af2ec8458df08418727
+    new: b953c0d234bc72e8489d3bf51a276c5c4ec85345
+  - ref: refs/heads/i2c/for-next
+    old: 36f909cdafdc88e7916b73a8cfce3b2e08ad4047
+    new: cae30642c6f9ab63210974102a47ff454ba52a20
+  - ref: refs/heads/master
+    old: 0f57d86787d8b1076ea8f9cbdddda2a46d534a27
+    new: b953c0d234bc72e8489d3bf51a276c5c4ec85345
