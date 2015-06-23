@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 23 Jun 2015 16:25:06 -0000
-Message-Id: <160433210048.22617.2863005481742329576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 23 Jun 2015 16:45:25 -0000
+Message-Id: <160433210055.22617.4215185449367909322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/trace-v4.2
+  - ref: refs/tags/for-linus
+    old: a3928c3dedfdc31746def3289852022459aed587
+    new: 81aa8297401d897e4546df35655d15fe074e6473
+  - ref: refs/tags/kvm-4.2-1
     old: 0000000000000000000000000000000000000000
-    new: c89b4b2b80647a1ba9bf4368f4ef7b0a02f0aabc
+    new: 81aa8297401d897e4546df35655d15fe074e6473
