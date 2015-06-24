@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Wed, 24 Jun 2015 08:58:01 -0000
-Message-Id: <160433211002.22617.3429332185232580642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 24 Jun 2015 08:58:09 -0000
+Message-Id: <160433211009.22617.14541224867913564596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,23 +9,80 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
   - ref: refs/heads/fix/core
-    old: 15b8d2c41fe5839582029f65c5f7004db451cc2b
+    old: a7068e3932eee8268c4ce4e080a338ee7b8a27bf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/field
-    old: 921cc29473a0d7c109105c1876ddb432f4a4be7d
+  - ref: refs/heads/fix/doc
+    old: 43343f8d804a84db9b671c95fa253fc1793bf34a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/max77686
+    old: c53403a37cf083ce85da720f18918f73580d0064
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/wm831x
+    old: 29454738f96233466d5bfacf86c7a8d49f79ae27
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/88pm8607
+    old: 0cfeddbded4ad41dba5faccf3c5ecfe5619ae9eb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arizona
+    old: 9a6c2febdc7fc9ad2fc8b7a7bdb49ae476f424c1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/cleanup
+    old: 7cf225b98a7b899323edeb3ef709da880fa88481
     new: 0000000000000000000000000000000000000000
   - ref: refs/heads/topic/core
-    old: 7ca6759fa5cf97b1d822ec526d625d80482b8d6f
+    old: 5751a99fe971262f3701922d116bcde7e9045b17
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/defaults
-    old: 1c79771a7270278e6ff486edf4dfeb8c4fc01ee0
+  - ref: refs/heads/topic/da9062
+    old: 050d0f2de1d3c2034ebf6d66ba30fe97019002f2
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/irq
-    old: e723f2ceb1ab571c660b1a1db31cb71aa2c0b29d
+  - ref: refs/heads/topic/da9063
+    old: d87aef9164a57527f2ac36c226a4e60b20695656
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/reg-params
-    old: a2f776cbb8271d7149784207da0b0c51e8b1847c
+  - ref: refs/heads/topic/doc
+    old: 126187dafd221d672abc2c9839453023b884b5c9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fan53555
+    old: fda87a4283cf45f33d6a4eae645f6f3238e0e5dd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/gpio
+    old: 9eac5fdfabc67603fcdc5b59079ff6da90e17a16
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/ilim
+    old: 36e4f839de59b6216a16cdf5c1d3263f4dbd9421
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/lp8755
+    old: 840499aa001313bac50eb43690e5c991b3999217
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max14577
+    old: cab344d3417b5fa56c0f92303bac60e48032b026
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max77693
+    old: 39d23308668dc6edda39b9f4119a4127b77859cc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max77843
+    old: 6986f44c4c339fc9646a01f5eb296cba7c4efde7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max8973
+    old: 366604ec0d7f5d16438090615a4b72c5be402c1b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/of
+    old: 130daa3f3570890d9082a06b8c36951a9ef630b6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pull
+    old: 23c779b9f9161d6568d3b2fca06e70ad182c480c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pwm
+    old: ab101e35448b777a62a5e02155783ec93d4c77db
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qcom
+    old: 419d06a1cf58d9b99b25b5f578418b80070043a3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/soft-start
+    old: c751ad0dd640f4ce9269acd7a54de5ba8092e99e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/sys-load
+    old: 22a10bca280073f81e9e2d9fed6f90a3bcf00236
     new: 0000000000000000000000000000000000000000
