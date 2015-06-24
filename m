@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 24 Jun 2015 17:15:18 -0000
-Message-Id: <160433211333.22617.17598405784435904244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 24 Jun 2015 17:47:07 -0000
+Message-Id: <160433211344.22617.6576136740495430953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/master
-    old: 6eae81a5e2d6646a61146501fd3032a340863c1d
-    new: e3d8238d7f5c3f539a29f5ac596cd342d847e099
+  - ref: refs/heads/v3.12-rt
+    old: 869683d824e909455152250a5de3bb87848de816
+    new: b2c41831b695d2dc5c77203afdcfe75f27bce1c3
