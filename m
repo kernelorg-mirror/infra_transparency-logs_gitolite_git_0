@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Wed, 24 Jun 2015 04:29:43 -0000
-Message-Id: <160433210811.22617.13690689135685554879@gitolite.kernel.org>
+Date: Wed, 24 Jun 2015 04:29:52 -0000
+Message-Id: <160433210822.22617.13099234993387116002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sre
 repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/tags/mfd-mmc-fixes-3.15-rc4
-    old: 1b22fc0ab9e86d5b55c1dd148e3c2eebb7dc303e
+  - ref: refs/tags/mfd-regulator-v3.16-1
+    old: 57e5f4899b2c43c0252d33a7c354c1899452c411
     new: 0000000000000000000000000000000000000000
