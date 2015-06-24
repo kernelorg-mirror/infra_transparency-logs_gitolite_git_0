@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Wed, 24 Jun 2015 13:44:03 -0000
-Message-Id: <160433211170.22617.12199219228099425234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 24 Jun 2015 14:12:44 -0000
+Message-Id: <160433211176.22617.10003591640710064629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/edac-for-4.2-2
+  - ref: refs/heads/v3.18-rt
     old: 0000000000000000000000000000000000000000
-    new: aec9940d6bb7ece2264811c780569610daba3fea
+    new: 2ab403919b5b80b0fbce1f99cf023fecd13d7b95
