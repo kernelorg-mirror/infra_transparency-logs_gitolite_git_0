@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Wed, 24 Jun 2015 00:23:03 -0000
-Message-Id: <160433210440.22617.13561091277955395366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Wed, 24 Jun 2015 00:42:40 -0000
+Message-Id: <160433210448.22617.7857447730866851487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/modules-next
-    old: b51d23e4e9fea6f264d39535c2a62d1f51e7ccc3
-    new: 38183b9c31cf21d8996d6eee2e3a14508b20c418
-  - ref: refs/heads/pending-rebases
-    old: ae18026f930f86b0c11c160e94770934408a4851
-    new: a5660f5fe7a61a995d28a984c2120240cb801f63
+  - ref: refs/heads/for-pci-v4.1-rc8
+    old: 61cb9e42f74f5e94f6ebee4afd4746936d3fe743
+    new: 18a3a630d6196d0d20f63cb7d258feae144842bc
