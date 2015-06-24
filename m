@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 24 Jun 2015 16:09:10 -0000
-Message-Id: <160433211261.22617.12332335094917161774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 24 Jun 2015 16:10:04 -0000
+Message-Id: <160433211267.22617.10045106565895846694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/pci
-    old: 110f43895cb9668a702cca291b0973d653b4e4b5
-    new: d46f7c9e648d8098ac73b36834ac81237b8c2c2d
+  - ref: refs/heads/v3.14-rt-rebase
+    old: 57cdd6833121e744eba90becbdc687a92ea3c66d
+    new: c22e3ccf2112dcf905bb28922dd152b66990151c
