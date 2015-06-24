@@ -1,79 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 24 Jun 2015 08:58:21 -0000
-Message-Id: <160433211017.22617.5198925056265192076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 24 Jun 2015 09:03:26 -0000
+Message-Id: <160433211024.22617.16902214043200417969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/fix/core
-    old: 4b786458ed99eae9e9d9984a1624a79e9bf6cebb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-dspi
-    old: 9deef024a12ebae4965c89837f662905ac88944b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-espi
-    old: 7a0a1759f7b157f56b8f291f3664db4b65963c8a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/orion
-    old: ce2f6ea1cbd41d78224f703af980a6ceeb0eb56a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pl022
-    old: ea6055c46eda1e19e02209814955e13f334bbe1b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ath79
-    old: 83f0f398a0a64a6e94dccb5a812c67648cedef29
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: 11f2764fe7d803b5c8ac329710342ca0c5e9a790
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm2835
-    old: 29ad1a7a9e08f1d2b6795c5278a0c0fd23679ded
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/davinci
-    old: e0b047bd8fc73b35ba1081097e0223eb778d982c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: 812d6f6345d88632c11aeb602ef26f4616dabfa0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/gpio
-    old: 5c2301a990f166e095a134e25644f845abaf6168
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: db1b8200e0d0ff8102a1836e4bd6baf1be4f564d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap2-mcspi
-    old: c4339ac775b0558373bb6882b8355cf6e85d5709
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/orion
-    old: 4dacccfac69494ba70248b134352f299171c41b7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa
-    old: 8422ddf762c6168a261b5ba07eeaa2f1238ba8c2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rb4xx
-    old: b2b3024ca5853b3ea6390a3388e4761fc16e0655
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rspi
-    old: cc2e9328ed09cfd07c2b18e7d9d1826f30df9ec0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: 23f6d39ec0a7c33630e80ba6607dffe7788a4c42
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: 3789c85206dd4efed58c83d1c29e865f22514410
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sirf
-    old: 5bcc3b0bbee576acf91bed481549998851c5fe56
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev
-    old: 99472cc08a8bda2c56bceec3693193cc87a33ef1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/zynq
-    old: 2c05136c28048406552723685bcaf632d3d93ef1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for_linus
+    old: 3adc12e9648291149a1e3f354d0ad158fc2571e7
+    new: 792352cb160e654f0b64182550ee702a790fe4d0
