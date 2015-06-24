@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 24 Jun 2015 09:54:08 -0000
-Message-Id: <160433211053.22617.2454670527513116718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 24 Jun 2015 10:12:30 -0000
+Message-Id: <160433211064.22617.17692993532030122673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/pinctrl-v4.2-1
-    old: 0000000000000000000000000000000000000000
-    new: 0121f88104011b26c82024e7267714c04ec1fa16
+  - ref: refs/heads/master
+    old: 204621551b2a0060a013b92f7add4d5c452fa7cb
+    new: 3a07bd6fead4f00f67b1bf5f551e686661c4f52c
