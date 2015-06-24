@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 24 Jun 2015 16:10:04 -0000
-Message-Id: <160433211267.22617.10045106565895846694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 24 Jun 2015 16:10:40 -0000
+Message-Id: <160433211274.22617.7366163449351751482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/v3.14-rt-rebase
-    old: 57cdd6833121e744eba90becbdc687a92ea3c66d
-    new: c22e3ccf2112dcf905bb28922dd152b66990151c
+  - ref: refs/heads/master
+    old: 5879ae5fd052a63d5ac0684320cb7df3e83da7de
+    new: 6eae81a5e2d6646a61146501fd3032a340863c1d
+  - ref: refs/tags/arm64-upstream
+    old: 3ead8c7200916bf37bf82492ba444b646b753647
+    new: 49beebce8858f5457899c9872cb5cb533d4f2ea7
