@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Thu, 25 Jun 2015 16:44:03 -0000
-Message-Id: <160433212844.22617.5486814978049941939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Thu, 25 Jun 2015 16:52:18 -0000
+Message-Id: <160433212855.22617.14934247692119295493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/byt
-    old: 28ff420dd33ec299217bad7d526ff3bfd163b551
-    new: 5b2d50b6970b74705c1b232e3a91ab0a4e77c9d5
+  - ref: refs/heads/master
+    old: 6165094bc4ebd9a28c4679ba3f713886768590e2
+    new: 05b698e1720aa935565c644c8c2971824e12c6f3
