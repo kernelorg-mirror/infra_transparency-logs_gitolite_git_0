@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Thu, 25 Jun 2015 20:13:29 -0000
-Message-Id: <160433212995.22617.109095942260653239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 25 Jun 2015 20:17:34 -0000
+Message-Id: <160433213002.22617.6809621602742360074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: daa6293492f812aebe98ff96661f98b06e8af0eb
-    new: 7c3e29ee509f3987732764ac97df2a2232085c59
+  - ref: refs/heads/perf/core
+    old: 83b2ea257eb1d43e52f76d756722aeb899a2852c
+    new: a22e99cd74a31dee4b5241bd60a256c629c808da
