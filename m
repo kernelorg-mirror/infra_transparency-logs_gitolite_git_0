@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 25 Jun 2015 21:26:02 -0000
-Message-Id: <160433213045.22617.12916919362564044258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Thu, 25 Jun 2015 21:32:36 -0000
+Message-Id: <160433213055.22617.5836094840820553625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/tmp.perf/pt
-    old: 5bb88ee7cc3b7d5b62fb3ca75c94bfa850a28841
-    new: 439ad895a2aecea09416206f023336297cc72efe
+  - ref: refs/heads/review-blkcg-stats-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: e038858ccc2e90cb755502ff944566f006da760b
