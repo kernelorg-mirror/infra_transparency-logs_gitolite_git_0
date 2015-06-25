@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Thu, 25 Jun 2015 21:50:18 -0000
-Message-Id: <160433213076.22617.5278206411511358666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 25 Jun 2015 22:33:41 -0000
+Message-Id: <160433213083.22617.3726926878354887179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: d4a4f75cd8f29cd9464a5a32e9224a91571d6649
-    new: aefbef10e3ae6e2c6e3c54f906f10b34c73a2c66
-  - ref: refs/heads/test-merge-for-4.2
-    old: 0000000000000000000000000000000000000000
-    new: fe794dde56e07b7c8e27715fba9b52e23d10dbd8
+  - ref: refs/heads/experimental
+    old: 67f780e08c625bb9723703958afa0998bf1a111e
+    new: 52f57c0785335b8a735d81fef6e5711eca7c7d9f
