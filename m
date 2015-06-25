@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Thu, 25 Jun 2015 01:45:13 -0000
-Message-Id: <160433212071.22617.15943869259482175387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 25 Jun 2015 01:47:55 -0000
+Message-Id: <160433212078.22617.6389307073672884824@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: b0708b7a67a80458a4987875c30b60f3ac9c7640
-    new: 56645669d57f2f31fec6f77879603a1cd24d43a4
+  - ref: refs/heads/exynos-drm/for-next
+    old: ebe38541480738825b1f9ffc46b17684992989dd
+    new: 6eae81a5e2d6646a61146501fd3032a340863c1d
