@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Thu, 25 Jun 2015 13:11:09 -0000
-Message-Id: <160433212686.22617.16262159747341654556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 25 Jun 2015 13:29:30 -0000
+Message-Id: <160433212692.22617.3733151775871330368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/master
-    old: c46a024ea5eb0165114dbbc8c82c29b7bcf66e71
-    new: f01cae4e1a9bc845ee125cdb763ccf18298d3fdc
+  - ref: refs/heads/ti/2015
+    old: 89bbe76c08ff2980e02df932cfc0763aa4c19dd8
+    new: a1bd2064152e63d2ea79ff6f2466432df286af9f
