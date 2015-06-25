@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 25 Jun 2015 07:01:32 -0000
-Message-Id: <160433212377.22617.15681037757684741688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
+Date: Thu, 25 Jun 2015 07:10:49 -0000
+Message-Id: <160433212388.22617.5910953787647296111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jdelvare
+repo: pub/scm/linux/kernel/git/jdelvare/staging
 changes:
-  - ref: refs/heads/for-linus
-    old: 60b93030b44a8c2cd015cebe5624fd7552ec67ec
-    new: 650474fb737c3e0ea0f6ab8e43c2cd161080ce5c
-  - ref: refs/heads/for-next
-    old: 60b93030b44a8c2cd015cebe5624fd7552ec67ec
-    new: 650474fb737c3e0ea0f6ab8e43c2cd161080ce5c
+  - ref: refs/heads/dmi-for-linus
+    old: 5c1ac56b51b9d222ab202dec1ac2f4215346129d
+    new: 9ea650c804404e55dbf17c928203141282e759ab
   - ref: refs/heads/master
-    old: f65c0fe266e7367149530ec6a8c645563d7a3d52
-    new: 764d1c732083ca32efb58390bdcd8453c662110e
+    old: 110bc76729d448fdbcb5cdb63b83d9fd65ce5e26
+    new: aefbef10e3ae6e2c6e3c54f906f10b34c73a2c66
