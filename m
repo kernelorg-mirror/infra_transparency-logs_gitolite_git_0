@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
-Date: Fri, 26 Jun 2015 18:13:54 -0000
-Message-Id: <160433213956.22617.5875392568139634016@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 26 Jun 2015 18:26:05 -0000
+Message-Id: <160433213967.22617.10683722717017088456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 011cb197a84ed547c2b6b12a86adbeec1be0fdaf
-    new: 7c258670ce655659a4c8d1013676c55e74d09ee7
+  - ref: refs/heads/experimental
+    old: 45537863050061841a38f165f7bf32f03a33f175
+    new: 84d8acf62489e81a8f02fb3328605042de600eb3
