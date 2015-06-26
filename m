@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 26 Jun 2015 01:46:45 -0000
-Message-Id: <160433213340.22617.13025999486029244644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 26 Jun 2015 01:58:29 -0000
+Message-Id: <160433213351.22617.5117537977011704480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/v4.2/devfreq-event
-    old: ddb660d6d5e105fd8cca671d0dad2a3e0876ca5c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 64e22b86854227b4d13a57fa02f26472bc426812
+    new: c13c81006314ad76c2b31824960a900385601b8b
