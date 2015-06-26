@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 26 Jun 2015 01:30:48 -0000
-Message-Id: <160433213297.22617.12924742715865278281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Fri, 26 Jun 2015 01:40:08 -0000
+Message-Id: <160433213308.22617.3847877388524803513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 11f68686065a5634b09b374e988eb82c83a34d24
-    new: 132c242d95063f0c362597e74ee6759403a3f700
+  - ref: refs/heads/master
+    old: d4a4f75cd8f29cd9464a5a32e9224a91571d6649
+    new: 64e22b86854227b4d13a57fa02f26472bc426812
