@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 27 Jun 2015 11:32:44 -0000
-Message-Id: <160433214658.22617.12386442730634267349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Sat, 27 Jun 2015 11:39:12 -0000
+Message-Id: <160433214665.22617.17488374546689072214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/irq/npci-msi
-    old: 34433d16c99519ee160f35a6f11afc53606616e4
-    new: 506d138eefae498c39ad4012d28c673b13cc1ae6
+  - ref: refs/heads/for-next
+    old: 2924cd18c434c79ee777dc63616a8505045d7509
+    new: 21000721af5bd65a2d77725c0d7ffc9ef62c0e3b
