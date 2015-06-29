@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 29 Jun 2015 12:45:08 -0000
-Message-Id: <160433215380.22617.14315476190037578928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 29 Jun 2015 12:51:29 -0000
+Message-Id: <160433215391.22617.16046625240981978950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/for-next
-    old: 39b0f1e9290880a6c905f639e7db6b646e302a4f
-    new: c63f887bdae80858c7cebf914f45f69bbaa88e8d
+  - ref: refs/heads/for-4.2/picolcd
+    old: 0000000000000000000000000000000000000000
+    new: 4b8a8262086ece4b7eb34bd2e40cce3b3c9c7079
