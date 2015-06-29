@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 29 Jun 2015 20:21:02 -0000
-Message-Id: <160433215848.22617.776083764003353545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Mon, 29 Jun 2015 20:44:56 -0000
+Message-Id: <160433215859.22617.13858403527959281810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: 472cfe7127760d68b819cf35a26e5a1b44b30f4e
-    new: 47af6b0c940f6e39a39513d29899da4c0da92610
+  - ref: refs/heads/for-linus-4.2
+    old: 0000000000000000000000000000000000000000
+    new: 5a5003df98d5a7f6834227885b7c9728f767cc27
