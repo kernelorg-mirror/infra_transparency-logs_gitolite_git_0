@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 29 Jun 2015 12:51:29 -0000
-Message-Id: <160433215391.22617.16046625240981978950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 29 Jun 2015 13:20:16 -0000
+Message-Id: <160433215398.22617.17146271763258763271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-4.2/picolcd
-    old: 0000000000000000000000000000000000000000
-    new: 4b8a8262086ece4b7eb34bd2e40cce3b3c9c7079
+  - ref: refs/heads/master
+    old: 14867b0f723ab98821f5535561342d7c76fc28f3
+    new: f078134257f228b9b0a229997b27f6f0b2dbd8da
