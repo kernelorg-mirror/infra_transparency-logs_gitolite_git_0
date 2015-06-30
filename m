@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 30 Jun 2015 15:57:43 -0000
-Message-Id: <160433216541.22617.2046861244433350978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 30 Jun 2015 16:00:46 -0000
+Message-Id: <160433216548.22617.1690206573610073713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-linus-4.2
-    old: 6684fa1cdb1ebe804e9707f389255d461b2e95b0
-    new: 30b03d05e07467b8c6ec683ea96b5bffcbcd3931
+  - ref: refs/heads/master
+    old: 43c9fad942b5afb9e03801c0721d83160fa5b0dd
+    new: 132c242d95063f0c362597e74ee6759403a3f700
+  - ref: refs/tags/pm+acpi-4.2-rc1-2
+    old: 0000000000000000000000000000000000000000
+    new: e2c724391119639313ea905ae164d5ba08fd78eb
