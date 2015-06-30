@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 30 Jun 2015 21:10:30 -0000
-Message-Id: <160433216695.22617.7434396423751059012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 30 Jun 2015 21:11:17 -0000
+Message-Id: <160433216705.22617.9869200429527310351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 36bce5485c0419b61e484ce86e9473507daca949
-    new: 3007ed189ea9b1ffe9849853207c04a107c5e18b
+  - ref: refs/heads/testing/next
+    old: a5f55f83477ba3956c78caf103a0b1287858aa95
+    new: 1203022ad66d3a022ad9df918a8061bf16e7528e
