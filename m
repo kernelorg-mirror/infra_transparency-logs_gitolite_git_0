@@ -1,16 +1,37 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 30 Jun 2015 02:50:02 -0000
-Message-Id: <160433216225.22617.17759737885905563858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Tue, 30 Jun 2015 03:52:11 -0000
+Message-Id: <160433216233.22617.17098843907592487405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/master
-    old: f5cd2907de1e6c8281dfeb565c1dc94630e708b0
-    new: 94815a5c8366a9290167e8539f29994c2d43d15c
+  - ref: refs/tags/v4.1
+    old: 0000000000000000000000000000000000000000
+    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
+  - ref: refs/tags/v4.1-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 15712d02596a983465c650a31c40e0ed3597e90c
+  - ref: refs/tags/v4.1-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 8ba8113a05841e52fdd34ed0055b9c551068312c
+  - ref: refs/tags/v4.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 03c4f667368424eb7ee88eaf8cea11587ee7c64f
+  - ref: refs/tags/v4.1-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 986aef29e5bff76d9844d62218b9b7c264531a7f
+  - ref: refs/tags/v4.1-rc7
+    old: 0000000000000000000000000000000000000000
+    new: b6b66985b1569bffc4f2043335eb774ea2d42538
+  - ref: refs/tags/v4.1-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ead046ad8f469fc0c7cd719126a76c7db24bbbf4
+  - ref: refs/tags/xfs-for-linus-4.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 4465e1fd7692b5461ce35f28a9ba8f3512f0c795
