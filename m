@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Tue, 30 Jun 2015 21:29:38 -0000
-Message-Id: <160433216750.22617.11861523510492455582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 30 Jun 2015 21:42:25 -0000
+Message-Id: <160433216758.22617.230090361166146590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/pu
-    old: 35b479278c508798d342c2686302cfe1aecf6a25
-    new: 6e0a48c23f47326fcbf05bed70ae17ead330fd63
+  - ref: refs/heads/renesas/ip-core-switch-v2-on-4.1-experimental
+    old: ddd2139f4e833b37fb913db990d222ff476e91fa
+    new: 1e607258f6e3eeac76f93c2d677ac1d1445082be
