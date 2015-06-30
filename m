@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 30 Jun 2015 07:38:51 -0000
-Message-Id: <160433216310.22617.9809662277121923768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 30 Jun 2015 09:23:17 -0000
+Message-Id: <160433216317.22617.8268307639867033011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/irq/npci-msi
-    old: 3a6697f2c062543560ef8d4eac016f90a4f7c649
-    new: 6b231c9ea10be69803aae8c72413b025924a6628
+  - ref: refs/heads/master
+    old: 289b153340ea52772ee060f7d7ab3da473703edb
+    new: f2f731deb883299880ac16a1dccb3a3865c9f7cd
