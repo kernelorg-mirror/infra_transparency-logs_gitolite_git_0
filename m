@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 30 Jun 2015 21:42:25 -0000
-Message-Id: <160433216758.22617.230090361166146590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/legion/kbd
+Date: Tue, 30 Jun 2015 21:42:58 -0000
+Message-Id: <160433216770.22617.9114465772797956642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: legion
+repo: pub/scm/linux/kernel/git/legion/kbd
 changes:
-  - ref: refs/heads/renesas/ip-core-switch-v2-on-4.1-experimental
-    old: ddd2139f4e833b37fb913db990d222ff476e91fa
-    new: 1e607258f6e3eeac76f93c2d677ac1d1445082be
+  - ref: refs/heads/master
+    old: 7c56638cf44dd40388f7a8723c0b8ea228685b33
+    new: 15fef06b29eb193fd9bb786c300981de0c4f17b2
