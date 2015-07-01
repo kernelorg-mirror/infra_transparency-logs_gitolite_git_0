@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 01 Jul 2015 22:54:59 -0000
-Message-Id: <160433218173.22617.9694567071277734488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Wed, 01 Jul 2015 23:06:51 -0000
+Message-Id: <160433218184.22617.12689993061274319616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
   - ref: refs/heads/master
-    old: 44b061f77f70e21031444e3611dfddbb80b4defc
-    new: 6ac15baacb6ecd87c66209627753b96ded3b4515
+    old: e7e0ac1ee49d8f7c6000c4037be58e44ac0f6044
+    new: dacded0c70b11fe3edbd888abcc63dc198c0990c
+  - ref: refs/tags/v121
+    old: 0000000000000000000000000000000000000000
+    new: dacded0c70b11fe3edbd888abcc63dc198c0990c
