@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 01 Jul 2015 00:52:12 -0000
-Message-Id: <160433217334.22617.12914479758743629032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Wed, 01 Jul 2015 01:54:19 -0000
+Message-Id: <160433217340.22617.12957636959159433951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/testing/next
-    old: 3106df0e61637ae71f35705e167366355c627e09
-    new: 76282a6b472df4cb8d9d27a42307a9868599b8a4
+  - ref: refs/tags/arc-4.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0b65c8fce4374daab3197b938c578a6841d762de
