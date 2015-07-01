@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Wed, 01 Jul 2015 23:06:51 -0000
-Message-Id: <160433218184.22617.12689993061274319616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Wed, 01 Jul 2015 23:06:50 -0000
+Message-Id: <160433218194.22617.7849548711417398569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: e7e0ac1ee49d8f7c6000c4037be58e44ac0f6044
-    new: dacded0c70b11fe3edbd888abcc63dc198c0990c
-  - ref: refs/tags/v121
-    old: 0000000000000000000000000000000000000000
-    new: dacded0c70b11fe3edbd888abcc63dc198c0990c
+  - ref: refs/heads/linux-3.18.y-queue-tmp
+    old: adeeea97d76e6dc4daae6a1250bcae39ecc4b914
+    new: 8ef5837b10810896179fca7e0414242df2ed1ccd
