@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/glikely/linux
-Date: Wed, 01 Jul 2015 00:23:13 -0000
-Message-Id: <160433217326.22617.17598085707838948229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 01 Jul 2015 00:52:12 -0000
+Message-Id: <160433217334.22617.12914479758743629032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: glikely
-repo: pub/scm/linux/kernel/git/glikely/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/devicetree/next
-    old: becfc3c86df963491ff1d5ffc6131a06af6bb851
-    new: 48a9b733e644ab4cc8e2a98950a36ddb12b8c54e
+  - ref: refs/heads/testing/next
+    old: 3106df0e61637ae71f35705e167366355c627e09
+    new: 76282a6b472df4cb8d9d27a42307a9868599b8a4
