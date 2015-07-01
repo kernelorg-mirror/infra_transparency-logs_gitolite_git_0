@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 01 Jul 2015 21:21:44 -0000
-Message-Id: <160433218061.22617.7064902113256394873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 01 Jul 2015 21:29:41 -0000
+Message-Id: <160433218071.22617.3504253015601578154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: d5ece3202c51f93ec3fa1360041d853b7ed098b3
-    new: e10b16adb13b04004da86a422f4e5f484d645e84
+  - ref: refs/heads/bleeding-edge
+    old: 3902c0f9e938d4c744528199697f6b08a1f03c6c
+    new: 6791f82fbce99bb4337eb43b4be573e4d9725e1f
