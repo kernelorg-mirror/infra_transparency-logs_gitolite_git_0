@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 01 Jul 2015 08:01:33 -0000
-Message-Id: <160433217561.22617.15472385975273089833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Wed, 01 Jul 2015 08:20:32 -0000
+Message-Id: <160433217571.22617.11020253562519586415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/timers-urgent-for-linus
-    old: 24bfcb100959c8641a627b5604d967243f8f240c
-    new: 65f26062cd8f653dac11d3c00d326f7f57b5e098
+  - ref: refs/heads/master
+    old: 7b48f45797be7c4bdbb772de80efe6bdcd78e81d
+    new: b922622ec6efad1f28ad13053fd17e744614f77b
