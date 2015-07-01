@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Wed, 01 Jul 2015 17:45:41 -0000
-Message-Id: <160433217926.22617.13529593504441572089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 01 Jul 2015 18:04:43 -0000
+Message-Id: <160433217934.22617.15086636310059619558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: mturquette
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/userfault
-    old: 864224d9ce7973874e99f32f698b2e8f42becd22
-    new: 981f53e20505e9fb58983bbe575745468bda85fe
+  - ref: refs/tags/clk-for-linus-4.2
+    old: 0000000000000000000000000000000000000000
+    new: 7b054b11dc9e79cf5d096d5daaa74c9a878ba331
