@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Thu, 02 Jul 2015 23:14:50 -0000
-Message-Id: <160433218873.22617.12296252801685053529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 02 Jul 2015 23:16:20 -0000
+Message-Id: <160433218881.22617.12494645752437648262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/clk-next
-    old: 358bdf892f6bfacf20884b54a35ab038321f06f9
-    new: 644ac7f3562c0c4d8702e87922a6efaf91f91cf5
+  - ref: refs/tags/acpica-4.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: e16d91880ea4737c95aa1e7492520cccdd61382b
