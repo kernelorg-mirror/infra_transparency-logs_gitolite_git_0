@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 02 Jul 2015 15:50:02 -0000
-Message-Id: <160433218521.22617.16576297018445931308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Thu, 02 Jul 2015 16:22:46 -0000
+Message-Id: <160433218529.22617.6378031166366017215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
   - ref: refs/heads/for-linus
-    old: a20135ffbc44545596f9b99c970de097fb497bdd
-    new: 758dd7fdffd60507624edce34fff122a63163b3f
+    old: 521a04d06a729e5971cdee7f84080387ed320527
+    new: 5a60e87603c4c533492c515b7f62578189b03c9c
