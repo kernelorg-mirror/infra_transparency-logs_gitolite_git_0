@@ -1,52 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 02 Jul 2015 18:33:03 -0000
-Message-Id: <160433218625.22617.12085926836232284108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 02 Jul 2015 18:42:20 -0000
+Message-Id: <160433218633.22617.84817935812302867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/v3.10-rt-rebase
-    old: 6df13398c9be0bdc25850e380bd5174b339271e7
-    new: de4960c4e177701a838635d45434ed31234f322c
-  - ref: refs/tags/v3.10.82
-    old: 0000000000000000000000000000000000000000
-    new: 67e723c5afcbd23c1811c5184dcc41db8708c865
-  - ref: refs/tags/v3.10.82-rt89
-    old: 0000000000000000000000000000000000000000
-    new: 6a0936026a5bb73eba32f8d867f33b24476d85ab
-  - ref: refs/tags/v3.10.82-rt89-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 74a4b7fe9a1279d9c108363d94e498fbec0340d2
-  - ref: refs/tags/v3.14.45-rt45
-    old: 0000000000000000000000000000000000000000
-    new: 2b9f328469ef6b27e8dac7bac804ff68ea408673
-  - ref: refs/tags/v3.14.46
-    old: 0000000000000000000000000000000000000000
-    new: 6c13ef2e57f1d5fe14a183bb84d1284f1ac0e326
-  - ref: refs/tags/v3.14.46-rt46
-    old: 0000000000000000000000000000000000000000
-    new: db79c9e2924ec24e7497a949201be17bee136590
-  - ref: refs/tags/v3.14.46-rt46-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 8436fdabe991b47d20e524d8c3d35877f4231c25
-  - ref: refs/tags/v3.18.17
-    old: 0000000000000000000000000000000000000000
-    new: 16f6fe5f57c6636ca1ac78d2eead75e59377715b
-  - ref: refs/tags/v3.18.17-rt14
-    old: 0000000000000000000000000000000000000000
-    new: 79b60143afe560f94116e9f28099f5a8786f13d6
-  - ref: refs/tags/v3.18.17-rt14-rebase
-    old: 0000000000000000000000000000000000000000
-    new: e9424596ee631c07159939435e1cee0674537055
-  - ref: refs/tags/v4.0.7
-    old: 0000000000000000000000000000000000000000
-    new: 84a9937ce330d75fd7ebbdc4b499139c03573d0d
-  - ref: refs/tags/v4.1.1
-    old: 0000000000000000000000000000000000000000
-    new: c32ff5fa95f407dc2098c3de3c74683a7ae2ca2f
+  - ref: refs/heads/master
+    old: 4da3064d1775810f10f7ddc1c34c3f1ff502a654
+    new: a611fb75d0517fce65f588cde94f80bb4052c6b2
