@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Thu, 02 Jul 2015 09:00:56 -0000
-Message-Id: <160433218368.22617.6740757336185224098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 02 Jul 2015 09:30:15 -0000
+Message-Id: <160433218378.22617.2570988378005206908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/dev-queue
-    old: 279c6c7fa64f5763e6b9f05e7ab3840092e702e7
-    new: 4da3064d1775810f10f7ddc1c34c3f1ff502a654
+  - ref: refs/heads/for-linus
+    old: 0755e74b8f04d17cea09fa342a788025b2b50e2e
+    new: 0689a86ae814f39af94a9736a0a5426dd82eb107
