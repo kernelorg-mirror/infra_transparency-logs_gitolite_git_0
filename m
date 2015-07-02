@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Thu, 02 Jul 2015 07:25:48 -0000
-Message-Id: <160433218316.22617.1683933336772388423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 02 Jul 2015 08:27:20 -0000
+Message-Id: <160433218323.22617.13778010904820830588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
-  - ref: refs/tags/v4.1-rc8
-    old: 0000000000000000000000000000000000000000
-    new: ead046ad8f469fc0c7cd719126a76c7db24bbbf4
+  - ref: refs/heads/master
+    old: ca0ff10d111ff98fd8fed84b63592566babee599
+    new: e6911111b12e9e2ae35f3c86b8df77d310c92847
