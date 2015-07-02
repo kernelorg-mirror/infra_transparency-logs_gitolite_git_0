@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 02 Jul 2015 09:30:15 -0000
-Message-Id: <160433218378.22617.2570988378005206908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 02 Jul 2015 09:36:48 -0000
+Message-Id: <160433218388.22617.13692387742315813326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/for-linus
-    old: 0755e74b8f04d17cea09fa342a788025b2b50e2e
-    new: 0689a86ae814f39af94a9736a0a5426dd82eb107
+  - ref: refs/heads/master
+    old: c42064a684f3413dfce249c5bd6ebe0cb0a16908
+    new: 3639fe543c06c79e8c7a4872844c95d7d9b61299
