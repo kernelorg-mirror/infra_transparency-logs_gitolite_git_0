@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 03 Jul 2015 01:03:21 -0000
-Message-Id: <160433218902.22617.5711378120885828052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 03 Jul 2015 03:19:36 -0000
+Message-Id: <160433218909.22617.9470243978333595997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 07b45cdc1f5370312e5f9b4d4d68a47980ba2f7d
-    new: 9bdc771f2c29a11920f477fba05a58e23ee42554
-  - ref: refs/heads/linux-next
-    old: 07b45cdc1f5370312e5f9b4d4d68a47980ba2f7d
-    new: 9bdc771f2c29a11920f477fba05a58e23ee42554
-  - ref: refs/heads/master
-    old: 5c3950970b91df6a15db66ec4498bac9b12f4002
-    new: 9bdc771f2c29a11920f477fba05a58e23ee42554
+  - ref: refs/heads/for-next
+    old: 0c0845c49d2805ee736823ebe5b90cdad228d129
+    new: b488748afff7d2291bc3025c2927a0bcf2e242ae
+  - ref: refs/heads/libxfs-4.2-rc1-update
+    old: 0000000000000000000000000000000000000000
+    new: e736ab9b351ad3300dd223b6e4a4e3fdbf37afca
