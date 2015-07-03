@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 03 Jul 2015 16:15:34 -0000
-Message-Id: <160433219140.22617.8747213440681384049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 03 Jul 2015 16:17:44 -0000
+Message-Id: <160433219147.22617.11777152096408612105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: 314b40bbeab66a0e307c90488a27df7deb4e26ac
-    new: d8936315c3329a9f0fd33f3d7f3d5e55f3c2e1b4
+  - ref: refs/heads/irq/npci-msi
+    old: 38f239b043f4367f9673071a7fe7d7a3cd7cdc4e
+    new: 517d9e364156997e46240f1389c20e3bf01ec445
