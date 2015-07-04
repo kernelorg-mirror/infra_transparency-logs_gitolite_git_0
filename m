@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 04 Jul 2015 21:43:22 -0000
-Message-Id: <160433219621.22617.14863834446271221743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Sat, 04 Jul 2015 21:43:40 -0000
+Message-Id: <160433219631.22617.17940621234440769774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
+  - ref: refs/heads/META
+    old: d1a96f6a5cc28b01adb3f276fb9461478df0f98f
+    new: e1e50e1fa22632b579763f299adb3f4b15c5df63
   - ref: refs/heads/master
-    old: 1b3618b60a487fa219c5381a9c983a00c40e6477
-    new: 5c755fe142b421d295e7dd64a9833c12abbfd28e
+    old: 5d4d89277556606acdd9a9316874270918a3d6cc
+    new: 58828df560f63aa7d738a3215c1eb260b31048ec
