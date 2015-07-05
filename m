@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 05 Jul 2015 22:33:05 -0000
-Message-Id: <160433219896.22617.4798979057664628367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 05 Jul 2015 22:44:28 -0000
+Message-Id: <160433219903.22617.4985147162533466075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 9bdc771f2c29a11920f477fba05a58e23ee42554
-    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
-  - ref: refs/heads/linux-next
-    old: 9bdc771f2c29a11920f477fba05a58e23ee42554
-    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
   - ref: refs/heads/master
-    old: 9bdc771f2c29a11920f477fba05a58e23ee42554
+    old: ba155e2d21f6bf05de86a78dbe5bfd8757604a65
     new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
