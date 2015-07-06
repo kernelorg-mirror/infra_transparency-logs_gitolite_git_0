@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 06 Jul 2015 08:57:28 -0000
-Message-Id: <160433220336.22617.15124036201214416335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 06 Jul 2015 09:02:54 -0000
+Message-Id: <160433220346.22617.10184168847761745866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/v4.2-rc1-dts
-    old: 0000000000000000000000000000000000000000
-    new: b9dbe0ace703b83de8630fd6c7efae8a091048d6
+  - ref: refs/heads/for-linus
+    old: 0689a86ae814f39af94a9736a0a5426dd82eb107
+    new: e828b23734bfebe30e95964302bbb801d02fddf6
+  - ref: refs/heads/for-next
+    old: 0689a86ae814f39af94a9736a0a5426dd82eb107
+    new: e828b23734bfebe30e95964302bbb801d02fddf6
+  - ref: refs/heads/master
+    old: 9cffee19332ba6926a42cffb9e6ee9914a8c7ea0
+    new: 914ad2422fc98e51c39c6b947a58125753c7f84b
