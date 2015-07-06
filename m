@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 06 Jul 2015 08:52:45 -0000
-Message-Id: <160433220320.22617.9696841467723476451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 06 Jul 2015 08:57:15 -0000
+Message-Id: <160433220327.22617.11296685184467669131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 954aff691a658bd142e9abb055c38d454229cfed
-    new: b8cd22adc6aa2d4fea3f7a3ff01481eef2178647
+  - ref: refs/heads/master
+    old: 1c22cd0e37bfa267c9d268aaa84bfa1d0a5dbed5
+    new: cbc1b6449172cae0510b3030ac60f7ebfbc753e9
