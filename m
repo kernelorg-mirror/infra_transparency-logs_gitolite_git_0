@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 06 Jul 2015 22:56:42 -0000
-Message-Id: <160433221446.22617.12355066883754787227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Mon, 06 Jul 2015 22:58:49 -0000
+Message-Id: <160433221454.22617.14294363062596113566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/yama/tip
-    old: b953c0d234bc72e8489d3bf51a276c5c4ec85345
-    new: 1c4c7159ed2468f3ac4ce5a7f08d79663d381a93
+  - ref: refs/heads/clk-fixes
+    old: 72960429affac7a6dbb20ffd1d708fc422d18d51
+    new: 7b2a4635b84b4dbb07c93201a8c0aea82ed65e4f
