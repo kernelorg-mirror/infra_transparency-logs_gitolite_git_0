@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 06 Jul 2015 14:59:05 -0000
-Message-Id: <160433220700.22617.2833072955552643309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 06 Jul 2015 15:01:23 -0000
+Message-Id: <160433220707.22617.7217807660688412752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/tags/kdbus-4.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5a480873204dc3060c9060e5d618a0bb74dd4f24
-  - ref: refs/tags/kdbus-update-4.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0eebff955ee3d53aa4773ef845bc079ca595171f
-  - ref: refs/tags/v4.2-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1e951912027ea6873da6985b91e50c47f645ae1a
+  - ref: refs/heads/master
+    old: d4a4f75cd8f29cd9464a5a32e9224a91571d6649
+    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
