@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Mon, 06 Jul 2015 09:58:39 -0000
-Message-Id: <160433220378.22617.533317907197465398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 06 Jul 2015 09:59:43 -0000
+Message-Id: <160433220390.22617.12307540605967405226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/clkevt/clocksource/set-state
-    old: 57fce9f74f7735a46bbc699d59753498ca72e8db
-    new: 994ced924fe60a263fc0372dec619e764cfc49bd
+  - ref: refs/heads/usb-linus
+    old: 0f57d86787d8b1076ea8f9cbdddda2a46d534a27
+    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
