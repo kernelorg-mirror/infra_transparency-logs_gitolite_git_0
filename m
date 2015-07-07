@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 07 Jul 2015 18:20:22 -0000
-Message-Id: <160433222593.22617.12849241923989192446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Tue, 07 Jul 2015 18:20:39 -0000
+Message-Id: <160433222601.22617.18110920554500715037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/base
-    old: 6d1966dfd6e0ad2f8aa4b664ae1a62e33abe1998
-    new: 1e951912027ea6873da6985b91e50c47f645ae1a
+  - ref: refs/heads/master
+    old: f90998ad046297a9fc838f1e0e0a425c098b738d
+    new: ee43f460031b9d2cdb9a3d7b06587c5448b2eee8
