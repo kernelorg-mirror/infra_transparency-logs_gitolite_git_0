@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Tue, 07 Jul 2015 09:04:42 -0000
-Message-Id: <160433221919.22617.15643850592819468427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 07 Jul 2015 09:09:15 -0000
+Message-Id: <160433221926.22617.11159750254752364231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 0b954d89932c36215841182ac132b18080c95d0d
-    new: 3831c99b0dcd5e73adddfd78b0768d79cfafc8a9
+  - ref: refs/heads/fix/intel
+    old: 0000000000000000000000000000000000000000
+    new: 8bc76c8bf6e5d96985eb05afe1b94699d580eb68
