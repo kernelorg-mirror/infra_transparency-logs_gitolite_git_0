@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 07 Jul 2015 17:19:16 -0000
-Message-Id: <160433222549.22617.3365300005773312955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 07 Jul 2015 17:26:12 -0000
+Message-Id: <160433222557.22617.11906134934660429519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/irq/msi_domain
-    old: df3dd2ccf26c3da769434d962f9475cc0b183cf6
-    new: 53eb331db1b5653a372a255beb089675ee12d864
+  - ref: refs/tags/fixes-for-v4.2-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9f12e07e29f7fa7a8009953d039be25b1eefd2a5
