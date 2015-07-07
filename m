@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 07 Jul 2015 10:35:46 -0000
-Message-Id: <160433222031.22617.9881693323563835870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Tue, 07 Jul 2015 10:36:13 -0000
+Message-Id: <160433222042.22617.866198558737439522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/irq/gic-irq-vcpu-affinity
-    old: 0a4ceb5c0f5ce965e9d8224d541d436b6455b6e3
-    new: 89df59f94fe34e1074efe7622207f3bc04a5e1bb
+  - ref: refs/heads/fixes
+    old: a8956a7b7232da5f4ce4a305c72a54cc5e4a8307
+    new: b32aadc1a8ed84afbe924cd2ced31cd6a2e67074
