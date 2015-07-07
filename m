@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Tue, 07 Jul 2015 14:40:06 -0000
-Message-Id: <160433222340.22617.2006512328375406981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 07 Jul 2015 14:55:23 -0000
+Message-Id: <160433222348.22617.2185061972004376076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/userfault
-    old: 56fb88aa9bada9b3e22e42cc41dbd5ed89d467fe
-    new: 2ec5ec6d2fa478f9c38a515f449f80b2f9ee353a
+  - ref: refs/heads/irq/npci-msi
+    old: 517d9e364156997e46240f1389c20e3bf01ec445
+    new: 53eb331db1b5653a372a255beb089675ee12d864
