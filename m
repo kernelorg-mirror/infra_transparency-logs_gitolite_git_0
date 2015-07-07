@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 07 Jul 2015 15:21:34 -0000
-Message-Id: <160433222355.22617.17342741076356108288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 07 Jul 2015 15:25:36 -0000
+Message-Id: <160433222363.22617.6757994740719357996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/irqflags
-    old: 64b9a5c929f72d51dde4c6cf7bce627823b01aa6
-    new: 1ffd39d6e532c82bba8887212f59c34185086e48
+  - ref: refs/tags/testendian1
+    old: 0000000000000000000000000000000000000000
+    new: c9c2c8ced04617c5bc1d6f2421019da6a47c1bf0
