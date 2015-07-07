@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 07 Jul 2015 12:39:09 -0000
-Message-Id: <160433222171.22617.8399136952152630922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 07 Jul 2015 12:57:07 -0000
+Message-Id: <160433222182.22617.9744375932543894329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/pci
-    old: 27d85c54bf389343ab940f7b2af66e4147cf4ce7
-    new: 0d5e14eb6b1b5d5f4a3c3c1891210a5680042401
-  - ref: refs/tags/for_autotest
-    old: cd980144c7610f53db275f1edf0bac9a52ea7b0a
-    new: fdfce1df8dad32149716f74d86c5c9e07385a050
-  - ref: refs/tags/for_autotest_next
-    old: cd980144c7610f53db275f1edf0bac9a52ea7b0a
-    new: fdfce1df8dad32149716f74d86c5c9e07385a050
-  - ref: refs/tags/for_upstream
-    old: cd980144c7610f53db275f1edf0bac9a52ea7b0a
-    new: fdfce1df8dad32149716f74d86c5c9e07385a050
+  - ref: refs/heads/auto-latest
+    old: 9f34634702dd5f8f903999964492372ad26124c0
+    new: 8b13a36d5fb864e30a656d198774612bcb45a207
+  - ref: refs/heads/master
+    old: b88be19fa09bee9a3165d408c8cc3fe6ceb66609
+    new: f55b0fda71a19bdd0d8d30e2204725254ddea71e
