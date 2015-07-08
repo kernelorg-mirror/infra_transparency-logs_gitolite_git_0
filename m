@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Wed, 08 Jul 2015 07:12:39 -0000
-Message-Id: <160433223057.22617.11186059976239663005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 08 Jul 2015 07:13:08 -0000
+Message-Id: <160433223064.22617.14148693682674568568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 2b93f7ee0836d1dbcfcf8560dd2a34cd51b3ff21
-    new: d8b49b40536ee757135ca996a20345fe118a130c
+  - ref: refs/tags/test1
+    old: 8d2a72e1e5e1b157e27c1c0f9dc6255c56d6b875
+    new: 0000000000000000000000000000000000000000
