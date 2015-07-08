@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Wed, 08 Jul 2015 15:53:16 -0000
-Message-Id: <160433223482.22617.11579738683905079853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 08 Jul 2015 16:04:22 -0000
+Message-Id: <160433223490.22617.9916580344679224018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/v4.3/testing
-    old: 0000000000000000000000000000000000000000
-    new: 28565dc0e6b532f60b00d97c11fa4296ab54d7a1
+  - ref: refs/heads/kvm-arm64/vhe
+    old: ad3b4abc97292d9ed6e91df374fb9f1612d4667b
+    new: 95c19427fb8511ad245041c2d4d34b00d16a8c29
