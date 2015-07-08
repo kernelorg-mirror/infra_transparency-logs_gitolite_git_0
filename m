@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 08 Jul 2015 14:29:30 -0000
-Message-Id: <160433223390.22617.3027906515100042446@gitolite.kernel.org>
+Date: Wed, 08 Jul 2015 14:29:52 -0000
+Message-Id: <160433223400.22617.9597071857898143222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,24 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/integrator-dt
-    old: c6545a31ea3139e49352e502d6f3b5c0732f5d19
-    new: 31add8078d01a87ae820a5e76af11b5ee090d8fa
-  - ref: refs/heads/master
-    old: 030bbdbf4c833bc69f502eae58498bc5572db736
-    new: d6ac4ffc61ace6ed6f183e9fd7f207c0ddafb897
-  - ref: refs/heads/msm8660
-    old: e86d0e44bce1883209e3d0510a96f0a149910962
-    new: ee8932212b09c0f895f7e91e40e38a005b585bbd
-  - ref: refs/heads/realview-dt
-    old: f3d654c88a0b4f26b0765fcdfd4e7c3e4d0717d5
-    new: d85836c45a6f48d2b3bc7eb465136299937e3284
-  - ref: refs/heads/various
-    old: 5c2f7cd65b9120ae093db92f30bde9389446e220
-    new: bddc2ce38b906b804042151f39aa1b5f7849f460
-  - ref: refs/heads/ep93xx
+  - ref: refs/tags/v4.1
     old: 0000000000000000000000000000000000000000
-    new: b6a9e4659251bb44a21fe8af4812645326f99965
+    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
+  - ref: refs/tags/v4.1-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 8ba8113a05841e52fdd34ed0055b9c551068312c
+  - ref: refs/tags/v4.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 03c4f667368424eb7ee88eaf8cea11587ee7c64f
+  - ref: refs/tags/v4.1-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 986aef29e5bff76d9844d62218b9b7c264531a7f
+  - ref: refs/tags/v4.1-rc7
+    old: 0000000000000000000000000000000000000000
+    new: b6b66985b1569bffc4f2043335eb774ea2d42538
+  - ref: refs/tags/v4.1-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ead046ad8f469fc0c7cd719126a76c7db24bbbf4
+  - ref: refs/tags/v4.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1e951912027ea6873da6985b91e50c47f645ae1a
