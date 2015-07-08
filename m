@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 08 Jul 2015 03:34:42 -0000
-Message-Id: <160433222989.22617.2234384439225307236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 08 Jul 2015 05:38:13 -0000
+Message-Id: <160433222998.22617.4017694332805255167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 8e551e96341aa57779ea93a87c857ae61a057f11
-    new: 878d23f7e000b1b74bd28409c881e06b934b21fe
-  - ref: refs/tags/next-20150708
+  - ref: refs/tags/test1
     old: 0000000000000000000000000000000000000000
-    new: 9e470623118c7ce859287575d742157c52f52b07
+    new: 9eecceb1d5cb52efbcd163772efd2f3c09e2db16
