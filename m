@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 08 Jul 2015 21:30:37 -0000
-Message-Id: <160433224717.22617.13634361015710564524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Wed, 08 Jul 2015 21:31:08 -0000
+Message-Id: <160433224724.22617.14070696045019527766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 0000000000000000000000000000000000000000
-    new: efc5120b8259243fa945d0028450c0a7a5a4b9ef
+  - ref: refs/tags/fixes-for-linus
+    old: 21323fef3ce5c4e94f869c091820030243183906
+    new: c270dae294b398b82b8154d184a14298d5d5f614
