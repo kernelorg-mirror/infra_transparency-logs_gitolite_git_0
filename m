@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 08 Jul 2015 16:04:22 -0000
-Message-Id: <160433223490.22617.9916580344679224018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 08 Jul 2015 16:10:09 -0000
+Message-Id: <160433223497.22617.9423127276513048144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/kvm-arm64/vhe
-    old: ad3b4abc97292d9ed6e91df374fb9f1612d4667b
-    new: 95c19427fb8511ad245041c2d4d34b00d16a8c29
+  - ref: refs/heads/for-next
+    old: 4b470f120817a16ea28da6141ea6e3a3040b297b
+    new: 0000000000000000000000000000000000000000
