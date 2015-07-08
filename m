@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Wed, 08 Jul 2015 05:56:06 -0000
-Message-Id: <160433223025.22617.9749945850983761147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 08 Jul 2015 06:45:14 -0000
+Message-Id: <160433223033.22617.2719747384780396666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
-    old: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
-    new: 955646792742a2d79d046561e326c4e32c7d2580
+  - ref: refs/heads/irq/msi_domain
+    old: 53eb331db1b5653a372a255beb089675ee12d864
+    new: 1476787688ae0338e38a3a2387d74d62674dbc27
