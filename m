@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 08 Jul 2015 15:02:15 -0000
-Message-Id: <160433223463.22617.10045326014898220288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Wed, 08 Jul 2015 15:10:03 -0000
+Message-Id: <160433223474.22617.908354181341338960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/for-next
-    old: 5bfaa924477b7513a59d84a1b56d76dfae8dfc62
-    new: b19332285d2b7079344c4e96e078a06db3d95a04
+  - ref: refs/heads/topic/topology
+    old: ef63883bd1ca2b4fed5be036e2244510a4f3aff2
+    new: 1c133e49b1f83ec375c50d765591197e029d045f
