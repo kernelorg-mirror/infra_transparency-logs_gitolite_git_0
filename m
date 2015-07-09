@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Thu, 09 Jul 2015 20:30:06 -0000
-Message-Id: <160433225690.22617.8903640906313109839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 09 Jul 2015 20:33:50 -0000
+Message-Id: <160433225697.22617.6097421813662000433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/block/for-linus
-    old: 0000000000000000000000000000000000000000
-    new: a322baad1003798312741b0cb97bd2c7511ccf61
-  - ref: refs/heads/review-blkcg-cpd-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 6dd34f0c32a4988f201fed43f760a51ce23d3b19
+  - ref: refs/heads/i2c/for-current
+    old: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
+    new: 4f001fd30145a6a8f72f9544c982cfd3dcb7c6df
+  - ref: refs/heads/i2c/for-next
+    old: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
+    new: 4f001fd30145a6a8f72f9544c982cfd3dcb7c6df
