@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 09 Jul 2015 18:01:09 -0000
-Message-Id: <160433225587.22617.8166718751709893922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Thu, 09 Jul 2015 18:13:49 -0000
+Message-Id: <160433225594.22617.7484047141637928839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/nohz/kmod-v2
-    old: 0000000000000000000000000000000000000000
-    new: 42613c237705cd6814f6ff90a2b64bd8f57700b5
+  - ref: refs/heads/perf/urgent
+    old: ebf2d2689de551d90965090bb991fc640a0c0d41
+    new: 45820c294fe1b1a9df495d57f40585ef2d069a39
