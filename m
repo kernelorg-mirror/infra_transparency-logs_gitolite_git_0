@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 09 Jul 2015 18:46:22 -0000
-Message-Id: <160433225645.22617.6809101244249122160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 09 Jul 2015 19:32:20 -0000
+Message-Id: <160433225653.22617.902654325833965847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: 948cea14487af7d6e8b8007dc24a5361869f410b
-    new: b6d30968d86c45a7bb599eaca13ff048d3fa576c
-  - ref: refs/heads/next
-    old: 948cea14487af7d6e8b8007dc24a5361869f410b
-    new: b6d30968d86c45a7bb599eaca13ff048d3fa576c
+    old: 00bac9db3df46a97ea9690385c17dfd99e9c4402
+    new: 148c3413c381e97edb6da7f0e93583e8cf1bcfbc
