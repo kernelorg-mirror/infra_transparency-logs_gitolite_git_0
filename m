@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Thu, 09 Jul 2015 08:41:59 -0000
-Message-Id: <160433225228.22617.12382503971127505728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 09 Jul 2015 08:49:18 -0000
+Message-Id: <160433225236.22617.18321440771546768983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: c2f9286ad48ea043472f911e53b6cbed1bbf509a
-    new: 5f01feb61918a5ee239ee429f597793a5fb526a6
+  - ref: refs/heads/usb-linus
+    old: f98a7aa81eeeadcad25665c3501c236d531d4382
+    new: d23f47d4927fd2f61b3a754d83c7bcec215b5cfe
