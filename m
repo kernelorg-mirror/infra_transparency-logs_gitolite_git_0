@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Thu, 09 Jul 2015 01:47:11 -0000
-Message-Id: <160433225022.22617.4433343352162600918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Thu, 09 Jul 2015 01:54:59 -0000
+Message-Id: <160433225031.22617.17250053553609702400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
   - ref: refs/heads/master
-    old: aefbef10e3ae6e2c6e3c54f906f10b34c73a2c66
-    new: 15b191ed82d699963fd71e60c5883a064832b579
+    old: 7e6ac790a16133f9f68adef83937bfc39106c033
+    new: 81693cdeca9e9db9b1db62f84e10318f1b644e52
