@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 09 Jul 2015 19:32:20 -0000
-Message-Id: <160433225653.22617.902654325833965847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 09 Jul 2015 19:38:22 -0000
+Message-Id: <160433225660.22617.10082082701522894496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 00bac9db3df46a97ea9690385c17dfd99e9c4402
-    new: 148c3413c381e97edb6da7f0e93583e8cf1bcfbc
+  - ref: refs/heads/hwmon-staging
+    old: a3564488863243543ceafba1c04c8c07535b57f2
+    new: 89ccbc1158c0798903cdacfd92097952f079c378
