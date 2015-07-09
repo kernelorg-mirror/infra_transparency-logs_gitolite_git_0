@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
-Date: Thu, 09 Jul 2015 01:54:59 -0000
-Message-Id: <160433225031.22617.17250053553609702400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 09 Jul 2015 03:16:38 -0000
+Message-Id: <160433225039.22617.6087834558517569767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
   - ref: refs/heads/master
-    old: 7e6ac790a16133f9f68adef83937bfc39106c033
-    new: 81693cdeca9e9db9b1db62f84e10318f1b644e52
+    old: f6dbc6ca9618391e4f30c415a0a09b7af35f7647
+    new: 2d1417cd9e4d9cb6f8446a3927e612787a56b04a
