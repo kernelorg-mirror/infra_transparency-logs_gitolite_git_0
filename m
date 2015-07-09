@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 09 Jul 2015 18:14:36 -0000
-Message-Id: <160433225631.22617.10441202421800273033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 09 Jul 2015 18:34:55 -0000
+Message-Id: <160433225638.22617.9996922403536516524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: abf9b5f800eb13e53543ff284177efb538dc68fd
-    new: 1dd302231e5335cd8de83570ce3def6324da2776
+  - ref: refs/heads/x86/entry
+    old: ca7b468490d7c4286867efc0093ef23d723d92eb
+    new: 6bb7b985bd6f33a5df4e946bc0a41ce2ae3ac558
