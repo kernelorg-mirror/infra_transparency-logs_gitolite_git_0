@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Thu, 09 Jul 2015 03:16:38 -0000
-Message-Id: <160433225039.22617.6087834558517569767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 09 Jul 2015 03:24:39 -0000
+Message-Id: <160433225047.22617.7752669338783436985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
   - ref: refs/heads/master
-    old: f6dbc6ca9618391e4f30c415a0a09b7af35f7647
-    new: 2d1417cd9e4d9cb6f8446a3927e612787a56b04a
+    old: c517d838eb7d07bbe9507871fab3931deccff539
+    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
