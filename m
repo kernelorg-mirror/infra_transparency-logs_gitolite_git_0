@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 10 Jul 2015 19:05:26 -0000
-Message-Id: <160433226893.22617.248770780912705322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 10 Jul 2015 19:48:52 -0000
+Message-Id: <160433226901.22617.2234388404736253863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/for-linus-4.2
-    old: 5a5003df98d5a7f6834227885b7c9728f767cc27
-    new: 9689457b5b0a2b69874c421a489d3fb50ca76b7b
+  - ref: refs/heads/for-next
+    old: 5584d37564c3631a051a921d92d80c4525491a01
+    new: 0000000000000000000000000000000000000000
