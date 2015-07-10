@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 10 Jul 2015 00:58:50 -0000
-Message-Id: <160433226028.22617.4756762383092638345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 10 Jul 2015 01:06:22 -0000
+Message-Id: <160433226035.22617.8060016122289162029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 45f756acdc298f2217d68118ec59dc292e909b8f
-    new: 0236e8afbcaeab73b446223a89dcb472d8daf623
+  - ref: refs/heads/x86/entry
+    old: 6bb7b985bd6f33a5df4e946bc0a41ce2ae3ac558
+    new: 4b0bc14bb9adfd593915e31733af7e672e591179
