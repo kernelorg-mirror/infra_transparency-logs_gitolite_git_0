@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Fri, 10 Jul 2015 21:20:49 -0000
-Message-Id: <160433226963.22617.16158456121732757207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Fri, 10 Jul 2015 21:30:35 -0000
+Message-Id: <160433226974.22617.15551991894479762730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/tags/clk-fixes-for-linus
-    old: 9dc43978db931cbb1cb59666d19db686b894ea57
-    new: de56a019a863daa68f734e200413cbf536381be7
+  - ref: refs/tags/please-pull-ras-for-4.3
+    old: 0000000000000000000000000000000000000000
+    new: 8e7be5c4846934e1743b8b570c779f6010baa5a5
