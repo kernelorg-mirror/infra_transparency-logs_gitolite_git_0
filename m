@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Fri, 10 Jul 2015 05:40:20 -0000
-Message-Id: <160433226149.22617.1219777629715200236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 10 Jul 2015 05:47:00 -0000
+Message-Id: <160433226156.22617.3214325667796255944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-pci-v4.3-next
-    old: c27c3711a42f61ea9ed9bbabf9b5d4af51e802eb
-    new: ec94cc75f1fb2706ad189da4e763f42099872ca7
+  - ref: refs/tags/next-20150410
+    old: 2eb9d1ed9f716cd58c7e3d0e5752e02a5ae631fe
+    new: 0000000000000000000000000000000000000000
