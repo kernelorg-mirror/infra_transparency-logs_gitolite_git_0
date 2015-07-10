@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 10 Jul 2015 13:16:24 -0000
-Message-Id: <160433226437.22617.2593547463617947144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Fri, 10 Jul 2015 13:28:05 -0000
+Message-Id: <160433226446.22617.2028503757321644938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/tags/usb-serial-4.2-rc2
+  - ref: refs/tags/v4.1.1
     old: 0000000000000000000000000000000000000000
-    new: df92eee7204c57f2e48dbe143c661a5529875075
+    new: 1d8968bc309d47b845c3ea662c3389224354e6c2
