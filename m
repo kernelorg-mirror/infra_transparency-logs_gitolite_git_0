@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Sat, 11 Jul 2015 07:12:50 -0000
-Message-Id: <160433227113.22617.5143483334403967972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 11 Jul 2015 07:40:27 -0000
+Message-Id: <160433227121.22617.14209608388451128709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-pci-v4.3-next
-    old: 409f8f7d311e0a1cd057abcb6f3aa35d0a5e2647
-    new: bce78f0620aff73bb99df7e498c250f6bbd40a93
+  - ref: refs/heads/renesas/emma-i2c
+    old: 4d219b89db2140b2225c930cbbe184f53d069591
+    new: a5bd6e7ad582c4dd4405917eab3f916ebe0e61fd
