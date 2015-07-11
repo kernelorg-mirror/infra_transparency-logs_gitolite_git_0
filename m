@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Sat, 11 Jul 2015 06:45:51 -0000
-Message-Id: <160433227104.22617.12382941143914343082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Sat, 11 Jul 2015 07:12:50 -0000
+Message-Id: <160433227113.22617.5143483334403967972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/master
-    old: a4e2405cc5d20ed6d58c4874325856e80e76a7f8
-    new: 9d7b372f0514d829b2f712aac5b85eaab2dc0cb2
+  - ref: refs/heads/for-pci-v4.3-next
+    old: 409f8f7d311e0a1cd057abcb6f3aa35d0a5e2647
+    new: bce78f0620aff73bb99df7e498c250f6bbd40a93
