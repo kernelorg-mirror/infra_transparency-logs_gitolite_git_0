@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 11 Jul 2015 09:05:55 -0000
-Message-Id: <160433227130.22617.6784416177767529367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Sat, 11 Jul 2015 11:01:28 -0000
+Message-Id: <160433227140.22617.4563665582897333731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/renesas/emma-i2c
-    old: a5bd6e7ad582c4dd4405917eab3f916ebe0e61fd
-    new: 9178688b917f9ae833f4a0a76820a74bc1bc38cc
+  - ref: refs/heads/master
+    old: ba29becd770ffec90f3af896daffac6b9acec608
+    new: 9d7b372f0514d829b2f712aac5b85eaab2dc0cb2
