@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 13 Jul 2015 13:55:56 -0000
-Message-Id: <160433228423.22617.12762309165397046195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 13 Jul 2015 14:08:21 -0000
+Message-Id: <160433228434.22617.10404297200039170919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/imx/dt
-    old: 7b61dba640006c209ec2b0b34f59fd0aa0bc267a
-    new: c08e6ae0ad3bd6785100dd381c2b9bd5f248e305
+  - ref: refs/heads/perf/stat_script_8
+    old: 0000000000000000000000000000000000000000
+    new: 325cf7c5b66e10ca16f53fc8241683ca46d7c6fa
