@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 13 Jul 2015 19:25:45 -0000
-Message-Id: <160433228724.22617.1046348403397929269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Mon, 13 Jul 2015 19:27:11 -0000
+Message-Id: <160433228734.22617.16271338961976671292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/x86/apic
-    old: cb17b2a674f2059343f997599b4b001e64eec516
-    new: c149e4cd08ba01f4d2d0104f469d5f5419294e06
+  - ref: refs/heads/master
+    old: 1e68e54c9f3f4dabb29b636839a3b6619f279746
+    new: 16b82a12120e19e2aacec6e54c7b5ec996807290
