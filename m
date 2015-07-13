@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 13 Jul 2015 20:42:16 -0000
-Message-Id: <160433228878.22617.13857701943236387184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Mon, 13 Jul 2015 20:42:28 -0000
+Message-Id: <160433228887.22617.4186484510770665481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/irq/ia64
+  - ref: refs/tags/iio-fixes-for-4.2b
     old: 0000000000000000000000000000000000000000
-    new: 686fd19e09a86c1aa28902ac6967f6d1f886942e
+    new: b05fd09aa55dbfb7f79abfc4362381f1cfc3db9f
