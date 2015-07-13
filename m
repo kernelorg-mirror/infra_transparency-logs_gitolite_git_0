@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 13 Jul 2015 19:12:59 -0000
-Message-Id: <160433228705.22617.5215384859226957556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 13 Jul 2015 19:18:55 -0000
+Message-Id: <160433228713.22617.4710016039003267654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/iio-fixes-for-4.2a
-    old: 0000000000000000000000000000000000000000
-    new: 418cf777b96d5d1261487dd1f51e5ab0e31617ce
+  - ref: refs/tags/perf-urgent-for-mingo
+    old: 0047b413bb80f611507c735721e3c8ba4e1fbb58
+    new: acfa657daafe5278e1835cedf4b1e338f173164a
