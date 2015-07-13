@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 13 Jul 2015 15:26:33 -0000
-Message-Id: <160433228499.22617.18138781997304804328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 13 Jul 2015 15:50:13 -0000
+Message-Id: <160433228510.22617.1996446397901091162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/modsign-pkcs7
-    old: 37ed1446c1a686dcf67a75ab34f5ea0653b2df7a
-    new: 6e229f80fce341c70a3b66960bb4113e4068b38a
+  - ref: refs/heads/master
+    old: c7e9ad7da219cf3f8a7cc45eb1c02fdd91199e8d
+    new: bc0195aad0daa2ad5b0d76cce22b167bc3435590
+  - ref: refs/tags/v4.2-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 7e67591243ec4ae951e69811b6b155c2c2ca8447
