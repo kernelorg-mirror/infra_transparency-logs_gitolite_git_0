@@ -1,52 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Tue, 14 Jul 2015 12:19:15 -0000
-Message-Id: <160433230921.22617.4749036349907467114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 14 Jul 2015 12:25:43 -0000
+Message-Id: <160433230928.22617.2649675540429592124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/v4.0-rc2
-    old: 548a887e1f1437a60c5a3f6cbe6a076a8741aacc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0-rc3
-    old: 4288c7642bbc65e806cba72ea7d6fe3d210e381e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0-rc4
-    old: 327b326bcb2d2426d3727ba473d89c30a55b0dbb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0-rc5
-    old: 44138dfa09632152f3f52720bc07158d74949414
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0-rc6
-    old: 560a83984c7d32dd40027c9920d3997d519e94a7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0-rc7
-    old: 2191b3832b01c9d2cee0c1a85c46c187a8d02035
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0.1
-    old: f39c0a7fdb5939166c7c9357ac7ea9eac3ff7ca6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0.2
-    old: 11e87e9f13f4b7adb74ec9f0b89b801055e126e5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0.3
-    old: dff58d1bddcc7a8adad4684b9195dc3e4b8fa7f8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0.4
-    old: b89bc5b1004ecc83d07e309421a18710ca85bfb9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0.5
-    old: 4f868bbc38096b192560fd7181b7bc236014175b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0.6
-    old: 8cfe67fbd76b2506404295196c49e7fbc056e7ba
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.0.8
-    old: 5a24886caf5dfc8021e254c91f395a3df37f8f04
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: ae745302c0a3e2b5b768690f631fc14db44467e7
+    new: c9d8a409e5aca6e9db6f03decee1e589092c86fc
