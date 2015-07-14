@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Tue, 14 Jul 2015 06:40:03 -0000
-Message-Id: <160433229494.22617.15474290983257558720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 14 Jul 2015 06:55:35 -0000
+Message-Id: <160433229501.22617.15473896032532336792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-pci-v4.3-next
-    old: 1367c496a36c472a1e7a9699a42f55fde3e77fad
-    new: da057268c86644c98cfac28165e48848d87703a6
+  - ref: refs/heads/irq/npci-msi-do-not-build
+    old: 94e9e39e9f9d574644aa4c20ddb6b4d0d8f455c0
+    new: 02f9bfe2ea908b7de843a9f97a853f14f83bf13f
