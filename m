@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 14 Jul 2015 17:03:29 -0000
-Message-Id: <160433231153.22617.14640101831877171584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 14 Jul 2015 17:04:17 -0000
+Message-Id: <160433231161.22617.14610080781197031485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/irq/npci-msi-do-not-build
-    old: 8407173324a564fa8ecf964fe297114dce5eb358
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 552bc94ebeeb189d0ac682dae95cf05e6b72d7fd
+    new: bc0195aad0daa2ad5b0d76cce22b167bc3435590
