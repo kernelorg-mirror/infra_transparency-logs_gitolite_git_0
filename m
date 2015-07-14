@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 14 Jul 2015 07:26:17 -0000
-Message-Id: <160433229514.22617.10040700172189549753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 14 Jul 2015 07:29:04 -0000
+Message-Id: <160433229522.22617.15878551317951924192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/irq/npci-msi-do-not-build
-    old: 02f9bfe2ea908b7de843a9f97a853f14f83bf13f
-    new: 5b8cb11c803689e8563cce74c6266f6becd79353
+  - ref: refs/heads/imx/dt
+    old: c08e6ae0ad3bd6785100dd381c2b9bd5f248e305
+    new: 6a68694850976c789a14a47018544e09ffbd2aa7
