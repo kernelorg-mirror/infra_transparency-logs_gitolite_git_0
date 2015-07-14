@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 14 Jul 2015 17:55:03 -0000
-Message-Id: <160433231206.22617.15833173521444063402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 14 Jul 2015 18:26:11 -0000
+Message-Id: <160433231213.22617.14020294797594786798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/irq/npci-msi-v2
-    old: 40cd344beecefc64857c684feac370be20f0f90d
-    new: e5716189fd8a70466dfed88eb7e5c4dea4e48aa6
+  - ref: refs/heads/master
+    old: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
+    new: bc0195aad0daa2ad5b0d76cce22b167bc3435590
+  - ref: refs/heads/v4.3-armsoc/dts
+    old: 1a1b698b115467242303daf5fe1d3c9886c2fa17
+    new: cde669fa71cfb6fdbd579c409b08a5cfa1863584
