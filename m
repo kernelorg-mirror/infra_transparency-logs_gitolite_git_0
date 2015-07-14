@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Tue, 14 Jul 2015 12:10:52 -0000
-Message-Id: <160433230501.22617.4353144720276695679@gitolite.kernel.org>
+Date: Tue, 14 Jul 2015 12:10:53 -0000
+Message-Id: <160433230508.22617.16884316564700879195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/tags/v2.6.14.1
-    old: 0085b013825371c37ca6c85cca3b208c3b805553
+  - ref: refs/tags/v2.6.14.2
+    old: bf0f574e453dfb44332857d744da6f1c66fa6bc4
     new: 0000000000000000000000000000000000000000
