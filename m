@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Tue, 14 Jul 2015 12:09:07 -0000
-Message-Id: <160433230185.22617.734314175448980965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 14 Jul 2015 12:09:57 -0000
+Message-Id: <160433230191.22617.1801767794042100421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/v4.0.7
-    old: 84a9937ce330d75fd7ebbdc4b499139c03573d0d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/i2c/for-next
+    old: ea4d8e8530975efbcb57d2809a3bf4929a7d983b
+    new: 19e0ff4233826c0f6a4688dc3e966f10934fc9fd
