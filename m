@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 14 Jul 2015 07:46:55 -0000
-Message-Id: <160433229581.22617.12966469310686934560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Tue, 14 Jul 2015 08:01:17 -0000
+Message-Id: <160433229591.22617.6551134625195422105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/omap-for-v4.2/fixes
-    old: ae745302c0a3e2b5b768690f631fc14db44467e7
-    new: 3a76158723b646dfee51330fb0f3f4e610992f0c
+  - ref: refs/tags/ipvs-fixes-for-v4.2
+    old: 0000000000000000000000000000000000000000
+    new: e3895c0334d0ef46e80f22eaf2a52401ff6d5a67
