@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
-Date: Tue, 14 Jul 2015 08:01:17 -0000
-Message-Id: <160433229591.22617.6551134625195422105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 14 Jul 2015 08:13:10 -0000
+Message-Id: <160433229602.22617.4201385108947402822@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/ipvs-fixes-for-v4.2
-    old: 0000000000000000000000000000000000000000
-    new: e3895c0334d0ef46e80f22eaf2a52401ff6d5a67
+  - ref: refs/heads/master
+    old: c5995d58236b492c9f607d4462041098d299aa6f
+    new: 435d1e517476d0263c9b5d7cb1d3a0ac1778eb24
