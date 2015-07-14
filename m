@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 14 Jul 2015 08:35:51 -0000
-Message-Id: <160433229633.22617.8425376183719244760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Tue, 14 Jul 2015 08:47:39 -0000
+Message-Id: <160433229642.22617.2415154007803242071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/irq/npci-msi-do-not-build
-    old: 5b8cb11c803689e8563cce74c6266f6becd79353
-    new: a73ae756b20e69dfb41dcc6e01cb469e4ed8385c
+  - ref: refs/heads/tip-microcode-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9f3c2cf70ad2eedc5c7dfee7fddabe0601112af3
