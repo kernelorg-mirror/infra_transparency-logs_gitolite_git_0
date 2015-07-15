@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 15 Jul 2015 20:11:10 -0000
-Message-Id: <160433233601.22617.6603861159087307655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 15 Jul 2015 20:12:18 -0000
+Message-Id: <160433233608.22617.16094187208529060541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/review-blkcg-stats-cleanup
-    old: e038858ccc2e90cb755502ff944566f006da760b
-    new: 3319075d04a7a3f5b685528456f5a495924bcea0
+  - ref: refs/heads/master
+    old: f760b87f8f12eb262f14603e65042996fe03720e
+    new: 97d6e2b636c6e07b99965f3db9f20950d7de2ecc
