@@ -1,34 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 15 Jul 2015 00:44:29 -0000
-Message-Id: <160433231611.22617.2428880767057635028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 15 Jul 2015 01:20:38 -0000
+Message-Id: <160433231622.22617.13537389777302875785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/dev.2015.07.14b
-    old: 5328049f9aae369f6f6cc9dc20148f533c95710a
-    new: 88e0b06769eb7e64b586834d6c88fce5dc7d1f82
-  - ref: refs/heads/rcu/dev
-    old: 5328049f9aae369f6f6cc9dc20148f533c95710a
-    new: 88e0b06769eb7e64b586834d6c88fce5dc7d1f82
-  - ref: refs/heads/rcu/next
-    old: 5328049f9aae369f6f6cc9dc20148f533c95710a
-    new: 88e0b06769eb7e64b586834d6c88fce5dc7d1f82
-  - ref: refs/heads/torture.2015.07.14b
-    old: 0000000000000000000000000000000000000000
-    new: 03329e3c35526f1ed110bb696932357b35167434
-  - ref: refs/heads/doc.2015.07.14b
-    old: 0000000000000000000000000000000000000000
-    new: 6f6e6fbcdc558fd1df305882509ed4cadbd5212f
-  - ref: refs/heads/initexp.2015.07.14b
-    old: 0000000000000000000000000000000000000000
-    new: 85d3f03053d4d2a7fa6fac81200e1a9c68d59f59
-  - ref: refs/heads/fixes.2015.07.14b
-    old: 0000000000000000000000000000000000000000
-    new: bfa73697663331d9cb7e6ce37e26c69bccced9f1
+  - ref: refs/heads/staging-testing
+    old: cef853810edcfffb9203b59637eebb916cfaa759
+    new: 71b9f42eac9722d8dc39a5b2771255e2a6214eee
