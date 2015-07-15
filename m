@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 15 Jul 2015 20:53:32 -0000
-Message-Id: <160433233639.22617.17375311359728815457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 15 Jul 2015 20:56:50 -0000
+Message-Id: <160433233647.22617.13874243284385292430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/tags/v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
-  - ref: refs/tags/v4.1-rc7
-    old: 0000000000000000000000000000000000000000
-    new: b6b66985b1569bffc4f2043335eb774ea2d42538
-  - ref: refs/tags/v4.1-rc8
-    old: 0000000000000000000000000000000000000000
-    new: ead046ad8f469fc0c7cd719126a76c7db24bbbf4
+  - ref: refs/heads/x86/entry
+    old: c569c376dc9eda79399f517973352d6369380954
+    new: 87ff18d39bb6faf853795e53bb8e7395321ba5ca
