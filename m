@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 15 Jul 2015 10:42:00 -0000
-Message-Id: <160433232585.22617.17563298953695733659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 15 Jul 2015 10:49:21 -0000
+Message-Id: <160433232595.22617.4122039856229114445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/next
-    old: 692fbb89fa0b8028f402e33eb912474e11b5f435
-    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
+  - ref: refs/heads/irq/npci-msi-v2
+    old: e5716189fd8a70466dfed88eb7e5c4dea4e48aa6
+    new: d23b6d6f9c277fca06bc47a021abb349a89772fd
