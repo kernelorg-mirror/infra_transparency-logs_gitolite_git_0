@@ -1,31 +1,37 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 15 Jul 2015 11:44:59 -0000
-Message-Id: <160433232675.22617.2754249394511042711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 15 Jul 2015 11:55:31 -0000
+Message-Id: <160433232684.22617.11757148725334828796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/devel
-    old: ac1d036a3b335fc140bd76c0b028858b38fe94b5
-    new: b40dc4b676787dd223fe534f8402ed98bb32d630
-  - ref: refs/heads/marzen-reference-board-removal-for-v4.3
-    old: 02e23ddf230b8a3dca6dc636adaa09d33aee3c03
-    new: c32ab1ab5e47f73d20df71f8ddfd09eeb7cf9978
-  - ref: refs/heads/next
-    old: be77d8237df3fecc865fe620d29af5c15edca3be
-    new: 81cedd027ea29309ff5eed417c1f65ea13d57dd2
-  - ref: refs/tags/renesas-devel-20150715v2-v4.2-rc2
+  - ref: refs/heads/topic/rt5645
+    old: f2a763858a7d0236d658116918c7b1e2c7a5e0cf
+    new: f312bc59d21bed7593199a1921468868150954fa
+  - ref: refs/heads/fix/fsl-spdif
     old: 0000000000000000000000000000000000000000
-    new: 84a5ddf331d686de9aede44100f6be391f6f306f
-  - ref: refs/tags/renesas-next-20150715v2-v4.2-rc1
+    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
+  - ref: refs/heads/topic/const
     old: 0000000000000000000000000000000000000000
-    new: d6385f033924ee6775dbd146a29d9b52ad3f8518
-  - ref: refs/heads/fixes-for-v4.2
+    new: 64793047558781330a1d13b159a2bc9385bdf97f
+  - ref: refs/heads/topic/da732x
     old: 0000000000000000000000000000000000000000
-    new: 7dfdef772a301bb93e2c4c9cdc9d18d6a5d83af7
+    new: a01da00cbccc162a86c78f61ed4ca55dad35440f
+  - ref: refs/heads/topic/fsl-spdif
+    old: 0000000000000000000000000000000000000000
+    new: 89e0e250f92b0b0233337043ddf76f261916036c
+  - ref: refs/heads/topic/mediatek
+    old: 0000000000000000000000000000000000000000
+    new: 27bc1dd24488ce2a13e5c59aaf6d3202e519e21e
+  - ref: refs/heads/topic/owner
+    old: 0000000000000000000000000000000000000000
+    new: 1c07a4de5baad76585f7ffb86b5b0bc34c33e8a6
+  - ref: refs/heads/topic/sirf-codec
+    old: 0000000000000000000000000000000000000000
+    new: 8e2175d42e435b7957bfaa921fc27cb40e923372
