@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Wed, 15 Jul 2015 15:24:25 -0000
-Message-Id: <160433233081.22617.3203808806000973822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 15 Jul 2015 15:29:29 -0000
+Message-Id: <160433233091.22617.17455866143047923695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/for-4.2-fixes
-    old: 08c85d2a599d967ede38a847f5594447b6100642
-    new: cda57b1b05cf7b8b99ab4b732bea0b05b6c015cc
-  - ref: refs/heads/for-next
-    old: 173858baa2264c01fe0cc344463f6ee9180890cc
-    new: eed19599c066fd679d84bdc1a7835ea3ad435505
+  - ref: refs/heads/sched/urgent
+    old: d49db342f0e276b354383b3281c5668b6b80f5c2
+    new: 103637a5b947af7e6abb8d19b341acff6fbf1ec3
