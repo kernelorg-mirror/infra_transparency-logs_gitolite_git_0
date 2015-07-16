@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 16 Jul 2015 07:36:25 -0000
-Message-Id: <160433234108.22617.7773995380369371306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Thu, 16 Jul 2015 07:39:04 -0000
+Message-Id: <160433234117.22617.8397915018178701205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/pci
-    old: 4421c6a38a37d558b8e6f82d2d54aee30350f57f
-    new: 4479dcbd449ee6e5e8ba7afc005eab5c77a528cf
+  - ref: refs/tags/linux-can-fixes-for-4.2-20150716
+    old: 0000000000000000000000000000000000000000
+    new: eaf2d810e110297e327f0b7e9adb877342afe7c4
