@@ -1,130 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Thu, 16 Jul 2015 22:21:49 -0000
-Message-Id: <160433235104.22617.3456101044185363757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 16 Jul 2015 22:23:29 -0000
+Message-Id: <160433235115.22617.2389592521994520901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/64bit-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: ed98b0ce14eceadaa4bc111c54f2dfcdf648e8aa
-  - ref: refs/tags/arm-soc-fixes-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 06022e64290b7a811da87e1a777bff1615a4ff1b
-  - ref: refs/tags/arm64-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: fb2632b287f7aa0e83300498e1556d5ed8da76cd
-  - ref: refs/tags/armsoc-arm64
-    old: 0000000000000000000000000000000000000000
-    new: ee10a0082d280b45c6d0e4fab8fdfdffb994ff51
-  - ref: refs/tags/armsoc-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 7f95b72c9e12b7d188e362d20ed0a6507437b530
-  - ref: refs/tags/armsoc-defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 422a38070061a751c3a88564ea57a93fb0e055fb
-  - ref: refs/tags/armsoc-drivers
-    old: 0000000000000000000000000000000000000000
-    new: de87d5b8b5f67e19bad52895586275cc21f3be47
-  - ref: refs/tags/armsoc-dt
-    old: 0000000000000000000000000000000000000000
-    new: bfc386af6a494eb48322a7aa5f6d42ac5b6269a5
-  - ref: refs/tags/armsoc-fixes
-    old: 0000000000000000000000000000000000000000
-    new: d1e977270c6434d093dda098214e0156ee72b979
-  - ref: refs/tags/armsoc-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 8202692f41f384968de04a270a12743c84208a89
-  - ref: refs/tags/armsoc-for-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 30d54652f43b7fe83f314a49959ff2627291aeea
-  - ref: refs/tags/armsoc-for-rc3
-    old: 0000000000000000000000000000000000000000
-    new: c3d57d432ce34521926895a07f38bdba108ec2e8
-  - ref: refs/tags/armsoc-for-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 48f80c6b7b0a5aad40dd7b2e366fed280a90b958
-  - ref: refs/tags/armsoc-for-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 2deac077d586092b6f8033df24bded5a1847e312
-  - ref: refs/tags/armsoc-for-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 444628a1183125ecbf3f489031caae41b3134522
-  - ref: refs/tags/armsoc-for-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e5537b35335eced6e0737a3eae51231d333eac3b
-  - ref: refs/tags/armsoc-late
-    old: 0000000000000000000000000000000000000000
-    new: b3010ae06ef0cce1638ec077c03bf9d8f2f27203
-  - ref: refs/tags/armsoc-multiplatform
-    old: 0000000000000000000000000000000000000000
-    new: 7e7251f7f3ed8a57f89e6397e3c7499b7a641fc6
-  - ref: refs/tags/armsoc-soc
-    old: 0000000000000000000000000000000000000000
-    new: 846635ab1be49d07b74fc97fa70b085f2a08167c
-  - ref: refs/tags/at91-cleanup-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 5e0835036f19a5af66374075d461cc16fffffd1d
-  - ref: refs/tags/cleanup-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 81189a631d2f9fb59d31c6905b5ece47fa191f83
-  - ref: refs/tags/defconfig-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 9b21b84b0db34037010839b72f28dc0b3dbb2b67
-  - ref: refs/tags/drivers-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: e5ae3439ce55494b9751152371bb26605a95abc9
-  - ref: refs/tags/dt-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: bd9163ec4899e5ba47543b8247896ce77d9047b1
-  - ref: refs/tags/dt2-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 991e892a65b244af5ad94ce594ea1bf5623b881a
-  - ref: refs/tags/fixes-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: a787229598838e67364b21030b2954e35ccbe5d3
-  - ref: refs/tags/fixes-nc-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 035391b2ba5be8eb21243297920f4ea819d3b44f
-  - ref: refs/tags/fixes-non-critical-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 7f15ade533a1da2120e047f0c894636ede7a94a0
-  - ref: refs/tags/iommu-config-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: b337cf2249ce0102745bed38be1392a289a91199
-  - ref: refs/tags/keystone-dts-fixes
-    old: 0000000000000000000000000000000000000000
-    new: dae71c4fae36445d82841141b268cc960980b934
-  - ref: refs/tags/omap-gpmc-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 66bf65785cb9ba0c2a3e3c018ea44e8e58576969
-  - ref: refs/tags/soc-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 5b831032928aaba39cccd03c124ebce020b3ae87
-  - ref: refs/tags/v4.1
-    old: 0000000000000000000000000000000000000000
-    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
-  - ref: refs/tags/v4.1-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 03c4f667368424eb7ee88eaf8cea11587ee7c64f
-  - ref: refs/tags/v4.1-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 986aef29e5bff76d9844d62218b9b7c264531a7f
-  - ref: refs/tags/v4.1-rc7
-    old: 0000000000000000000000000000000000000000
-    new: b6b66985b1569bffc4f2043335eb774ea2d42538
-  - ref: refs/tags/v4.1-rc8
-    old: 0000000000000000000000000000000000000000
-    new: ead046ad8f469fc0c7cd719126a76c7db24bbbf4
-  - ref: refs/tags/v4.2-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 1e951912027ea6873da6985b91e50c47f645ae1a
-  - ref: refs/tags/v4.2-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 7e67591243ec4ae951e69811b6b155c2c2ca8447
+  - ref: refs/heads/master
+    old: 81925e7d56e916c2e5b76f03e4a4c96582bdc730
+    new: 0c60f9aaa51672a995e2edaeda3d699c55e7f33a
