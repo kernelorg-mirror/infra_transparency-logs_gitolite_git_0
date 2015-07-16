@@ -1,19 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 16 Jul 2015 12:24:13 -0000
-Message-Id: <160433234363.22617.11396855565635923137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 16 Jul 2015 12:24:32 -0000
+Message-Id: <160433234374.22617.1156213816520718122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/topic/img-spfg
+  - ref: refs/tags/v4.0
     old: 0000000000000000000000000000000000000000
-    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
-  - ref: refs/heads/topic/spidev
+    new: f68c461e712a798548ba3d976523209e7d775418
+  - ref: refs/tags/v4.0-rc2
     old: 0000000000000000000000000000000000000000
-    new: ffe2288828cb3aa45f6752d99ec7113f5135d1fa
+    new: 548a887e1f1437a60c5a3f6cbe6a076a8741aacc
+  - ref: refs/tags/v4.0-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 4288c7642bbc65e806cba72ea7d6fe3d210e381e
+  - ref: refs/tags/v4.0-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 327b326bcb2d2426d3727ba473d89c30a55b0dbb
+  - ref: refs/tags/v4.0-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 44138dfa09632152f3f52720bc07158d74949414
+  - ref: refs/tags/v4.0-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 560a83984c7d32dd40027c9920d3997d519e94a7
+  - ref: refs/tags/v4.0-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2191b3832b01c9d2cee0c1a85c46c187a8d02035
+  - ref: refs/tags/v4.1
+    old: 0000000000000000000000000000000000000000
+    new: 8c36ccaef5b771db296df5d8ef1ecf03037b80f8
+  - ref: refs/tags/v4.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0ff6850711723750817e8f28d60d6555f32f2a4d
+  - ref: refs/tags/v4.1-rc2
+    old: 0000000000000000000000000000000000000000
+    new: d657ab5e916bf043d76080c003ab8eb9efe5cb9e
+  - ref: refs/tags/v4.1-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 15712d02596a983465c650a31c40e0ed3597e90c
+  - ref: refs/tags/v4.1-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 8ba8113a05841e52fdd34ed0055b9c551068312c
+  - ref: refs/tags/v4.1-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 03c4f667368424eb7ee88eaf8cea11587ee7c64f
+  - ref: refs/tags/v4.1-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 986aef29e5bff76d9844d62218b9b7c264531a7f
+  - ref: refs/tags/v4.1-rc7
+    old: 0000000000000000000000000000000000000000
+    new: b6b66985b1569bffc4f2043335eb774ea2d42538
+  - ref: refs/tags/v4.1-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ead046ad8f469fc0c7cd719126a76c7db24bbbf4
+  - ref: refs/tags/v4.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 1e951912027ea6873da6985b91e50c47f645ae1a
+  - ref: refs/tags/v4.2-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 7e67591243ec4ae951e69811b6b155c2c2ca8447
