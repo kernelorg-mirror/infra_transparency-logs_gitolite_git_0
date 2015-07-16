@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Thu, 16 Jul 2015 07:39:04 -0000
-Message-Id: <160433234117.22617.8397915018178701205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 16 Jul 2015 07:52:44 -0000
+Message-Id: <160433234124.22617.11785328917299718809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/linux-can-fixes-for-4.2-20150716
+  - ref: refs/heads/omap-for-v4.3/soc
     old: 0000000000000000000000000000000000000000
-    new: eaf2d810e110297e327f0b7e9adb877342afe7c4
+    new: 228e5fadba3c7d6ef39bac087cd086ab9d68d945
