@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 16 Jul 2015 14:18:19 -0000
-Message-Id: <160433234481.22617.8291798692128704045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 16 Jul 2015 14:26:04 -0000
+Message-Id: <160433234491.22617.2442586130919608052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/queue/irq/pinctrl
-    old: 0000000000000000000000000000000000000000
-    new: b690112836c1c462b3bb23e6cd61675235ecc656
+  - ref: refs/heads/dm-4.2
+    old: f46c158cd34ffbec1f6f11a48baf341cc44b6694
+    new: 255eac20054e90ac7a52b3e179b61de1168a8fe6
