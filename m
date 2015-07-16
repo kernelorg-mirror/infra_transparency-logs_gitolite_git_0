@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 16 Jul 2015 09:35:35 -0000
-Message-Id: <160433234186.22617.2987788667565429257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 16 Jul 2015 09:38:00 -0000
+Message-Id: <160433234196.22617.10571753829151798062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/releasepage
-    old: 3855bd03fea11050e65f1f4140d274876c4d7bd7
-    new: c35d10e622bfaea5e5d7d55da026dce4e8f0c23c
+  - ref: refs/heads/vhost-user
+    old: de3114de1a215d72bf85e215381f637c5b2a1ecd
+    new: 9ef49c504abd8c844d44ed48927522795039d640
