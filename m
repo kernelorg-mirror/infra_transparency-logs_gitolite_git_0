@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 16 Jul 2015 12:23:35 -0000
-Message-Id: <160433234353.22617.3618613482570094872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 16 Jul 2015 12:24:13 -0000
+Message-Id: <160433234363.22617.11396855565635923137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/v4.3-armsoc/dts
-    old: cde669fa71cfb6fdbd579c409b08a5cfa1863584
-    new: 6158e6d004e8b030442ae900a9dd84e0de6b1613
+  - ref: refs/heads/topic/img-spfg
+    old: 0000000000000000000000000000000000000000
+    new: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
+  - ref: refs/heads/topic/spidev
+    old: 0000000000000000000000000000000000000000
+    new: ffe2288828cb3aa45f6752d99ec7113f5135d1fa
