@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Fri, 17 Jul 2015 13:30:38 -0000
-Message-Id: <160433235855.22617.13411211275409963704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Fri, 17 Jul 2015 13:32:17 -0000
+Message-Id: <160433235866.22617.4832405493254432947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/tags/mac80211-for-davem-2015-07-17
-    old: 0000000000000000000000000000000000000000
-    new: dc0dc98cfc56abab9b1a13ff6d42253f09c8f821
+  - ref: refs/heads/master
+    old: 2d6f0600b2cd755959527230ef5a6fba97bb762a
+    new: b1ccc8f4b63109f9e56fadf72274714dfb000123
