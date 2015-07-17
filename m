@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 17 Jul 2015 13:50:20 -0000
-Message-Id: <160433235887.22617.13303345081250823610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 17 Jul 2015 14:25:50 -0000
+Message-Id: <160433235894.22617.1769221988072919475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-linus-4.2
-    old: 9689457b5b0a2b69874c421a489d3fb50ca76b7b
-    new: ed958762644b404654a6f5d23e869f496fe127c6
+  - ref: refs/heads/master
+    old: c15df306fc79c672573f1cc2ebdfcb32d7e68780
+    new: 2ae5655e728ee19e35017fd293b7fbc36b941ada
