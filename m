@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Fri, 17 Jul 2015 12:15:46 -0000
-Message-Id: <160433235781.22617.16900437838132035861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
+Date: Fri, 17 Jul 2015 12:40:04 -0000
+Message-Id: <160433235792.22617.8613753506518893752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf
 changes:
-  - ref: refs/heads/mm-meminit-followup-v1r4
-    old: 0000000000000000000000000000000000000000
-    new: f72c2462a68e51bf7fb4cbf52f222862b70c50b1
+  - ref: refs/heads/master
+    old: 484836ec2de24d9a7c6471f022b746d947698725
+    new: e933dfe3b37694e138c891d1f7bfb9ea79d4e599
