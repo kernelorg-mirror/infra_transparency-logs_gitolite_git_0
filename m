@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 19 Jul 2015 21:56:33 -0000
-Message-Id: <160433236881.22617.6502023124858295954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sun, 19 Jul 2015 22:04:02 -0000
+Message-Id: <160433236892.22617.5701744617362587451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 10b97f38a9439eb911c7ec577b375674c743ca78
-    new: 52721d9d3334c1cb1f76219a161084094ec634dc
-  - ref: refs/tags/v4.2-rc3
-    old: 0000000000000000000000000000000000000000
-    new: a0ff0d2281af2d44f49e2b8f05199778c152a6a4
+  - ref: refs/heads/pmem-api
+    old: ef2a0166818dee17e0778c74c6d55c2f4a015214
+    new: 5b9f8a6877e3e597916f9182b7eab967730ce1d1
