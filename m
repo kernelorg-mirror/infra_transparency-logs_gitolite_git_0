@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 19 Jul 2015 10:01:22 -0000
-Message-Id: <160433236771.22617.1483478866736743912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sun, 19 Jul 2015 13:59:14 -0000
+Message-Id: <160433236779.22617.5407008887794886331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: d309509f84725f99326cc73d3b00aae096b374ae
-    new: fc92cb910ebdcbc65f29cb619439f470348ecbf0
+  - ref: refs/heads/master
+    old: 023ad3b19795905cc0062b96fd055b55ff1913a3
+    new: da31981e88dbcc8f126fe8ed5b71153b2f89f01e
