@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 20 Jul 2015 18:56:26 -0000
-Message-Id: <160433237851.22617.18411983668937232228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Mon, 20 Jul 2015 18:56:04 -0000
+Message-Id: <160433237862.22617.18406675945062941878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/perf/core
-    old: 7e819d712391905d5e5e008e2144b2f238e179c2
-    new: 891ba802f592acd91492abd3a34bf14e88169b38
+  - ref: refs/heads/linux-next
+    old: cdf764d59bc6c21a26e6f3388143f4889e35029d
+    new: 6b1152ec14c72fb5fc5ad99ef12cf9f5dc2c47e6
+  - ref: refs/heads/vhost-next
+    old: cdf764d59bc6c21a26e6f3388143f4889e35029d
+    new: 6b1152ec14c72fb5fc5ad99ef12cf9f5dc2c47e6
+  - ref: refs/heads/virtio-next
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/for_linus
+    old: 0000000000000000000000000000000000000000
+    new: a8ae54c2a5daee53df31cca9d3666d564d8cad0a
+  - ref: refs/tags/uaccess_for_upstream
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
