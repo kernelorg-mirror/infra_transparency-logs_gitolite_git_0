@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 20 Jul 2015 18:56:04 -0000
-Message-Id: <160433237862.22617.18406675945062941878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 20 Jul 2015 18:59:25 -0000
+Message-Id: <160433237869.22617.4326912669857546124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/linux-next
-    old: cdf764d59bc6c21a26e6f3388143f4889e35029d
-    new: 6b1152ec14c72fb5fc5ad99ef12cf9f5dc2c47e6
-  - ref: refs/heads/vhost-next
-    old: cdf764d59bc6c21a26e6f3388143f4889e35029d
-    new: 6b1152ec14c72fb5fc5ad99ef12cf9f5dc2c47e6
-  - ref: refs/heads/virtio-next
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/for_linus
-    old: 0000000000000000000000000000000000000000
-    new: a8ae54c2a5daee53df31cca9d3666d564d8cad0a
-  - ref: refs/tags/uaccess_for_upstream
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 9d37e6679dfddbb5fa605fb2d7ff448f7cd6d038
+    new: 52721d9d3334c1cb1f76219a161084094ec634dc
