@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Mon, 20 Jul 2015 07:44:17 -0000
-Message-Id: <160433237098.22617.6811382915007505052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 20 Jul 2015 08:00:23 -0000
+Message-Id: <160433237105.22617.11658189698501863694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/for_linus
-    old: 792352cb160e654f0b64182550ee702a790fe4d0
-    new: 70f19f5869c5accfd9f371c099f21c71516591b2
+  - ref: refs/heads/for-next
+    old: 624b71ee20acba269e348eb6bdd516d47b9d30fa
+    new: 52721d9d3334c1cb1f76219a161084094ec634dc
