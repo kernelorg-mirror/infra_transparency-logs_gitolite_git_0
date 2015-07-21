@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-n900
-Date: Tue, 21 Jul 2015 07:33:10 -0000
-Message-Id: <160433238846.22617.4778066678820047569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 21 Jul 2015 07:39:25 -0000
+Message-Id: <160433238855.22617.15238601184876633014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-n900
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/n900-v4.2
-    old: 0000000000000000000000000000000000000000
-    new: 1083900d5ddeb57f44b3ea64e89c7991394d083f
+  - ref: refs/heads/for-linus
+    old: 5022813ddb28b7679e8285812d52aaeb7e1e7657
+    new: 6c3d91193d829bf58a35a10650415b05a736ca6c
+  - ref: refs/heads/master
+    old: e1bc317f4f89a88aab95b3a06fe2076d7c73903e
+    new: 09511b74672876a1f3d9b86563a11813bca52822
