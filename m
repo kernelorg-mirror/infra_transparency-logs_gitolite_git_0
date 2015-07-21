@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 21 Jul 2015 01:45:16 -0000
-Message-Id: <160433238510.22617.18201284121238019779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 21 Jul 2015 01:45:36 -0000
+Message-Id: <160433238517.22617.520989694284634625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 60ae436f5731fc579d400f0c05edada34576b780
-    new: a4a7b1abb7b054b0a6bf54eb3f618e2168c1676a
+  - ref: refs/heads/for-next
+    old: 1e9dd23020c24c2a25352c274568b216a7b6c850
+    new: 929709779cf7aa9a405678312e54425697a4e309
