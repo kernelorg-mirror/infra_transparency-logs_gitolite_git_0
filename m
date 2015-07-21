@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-n900
-Date: Tue, 21 Jul 2015 07:26:15 -0000
-Message-Id: <160433238820.22617.3484629161217564988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 21 Jul 2015 07:30:19 -0000
+Message-Id: <160433238830.22617.13354544930261494484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-n900
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/mini-v4.2
-    old: 0000000000000000000000000000000000000000
-    new: f1376b91c1c765cf041235c14ac44c04d56fd2a9
+  - ref: refs/heads/master
+    old: a7a6268590bdc6760df52570a1df41654e3096ba
+    new: a84e32894191cfcbffa54180d78d7d4654d56c20
