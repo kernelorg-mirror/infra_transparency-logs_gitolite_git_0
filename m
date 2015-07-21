@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 21 Jul 2015 11:03:54 -0000
-Message-Id: <160433239056.22617.2222099269080592764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Tue, 21 Jul 2015 11:12:53 -0000
+Message-Id: <160433239063.22617.58321040430843564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-next
-    old: e8dd9fdfbd6bb9448f213a2498603d8d8c23d91e
-    new: 299b4166ff1b3ccf8698083ea3ee073b502f470d
+  - ref: refs/heads/for-usb-linus
+    old: 79c1befd8dfccad77ef85f2325cf626e24edc523
+    new: 7e4a10c34bfae77278fa1f9ea17d7a474854a39b
