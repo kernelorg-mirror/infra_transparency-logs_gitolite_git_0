@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
-Date: Wed, 22 Jul 2015 12:57:05 -0000
-Message-Id: <160433240275.22617.1434574432072342609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Wed, 22 Jul 2015 13:01:25 -0000
+Message-Id: <160433240284.22617.3917452251416102638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/sti
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/sti-next
-    old: 71e4c37766e24499f9abf402c9c779bc4b85acb5
-    new: 3959ffe115b0dbc5b1481fe593ae4095407722c4
+  - ref: refs/heads/richacl-wip
+    old: 48291fa13fd0c37a2b0f1959b2e7daf5551ad8d8
+    new: 3a1638cdfe7fdd6007b51cf60c32b23c60d93d37
+  - ref: refs/heads/richacl-2015-07-22
+    old: 0000000000000000000000000000000000000000
+    new: 3a1638cdfe7fdd6007b51cf60c32b23c60d93d37
