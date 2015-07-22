@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 22 Jul 2015 18:48:24 -0000
-Message-Id: <160433240641.22617.9435975303101999026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 22 Jul 2015 19:12:52 -0000
+Message-Id: <160433240648.22617.5766732022995112651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/irq/npci-msi-v3
-    old: 0000000000000000000000000000000000000000
-    new: f117ad53714d64c9f4c9493384daab85c30e1b34
+  - ref: refs/heads/x86/nmi
+    old: 02ee6b8e05a002ebae6d74aa73d0cb01a58dfb0b
+    new: c5612317ee96146d4f6aa0fb0de16bfc4051be41
