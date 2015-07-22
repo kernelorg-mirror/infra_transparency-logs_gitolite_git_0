@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 22 Jul 2015 08:45:14 -0000
-Message-Id: <160433240078.22617.16222213817646697814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 22 Jul 2015 08:58:35 -0000
+Message-Id: <160433240087.22617.14664952345230283363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for_next
-    old: 70f19f5869c5accfd9f371c099f21c71516591b2
-    new: 1e2c71eeb5be53530cfd5152f9001686f7c874f9
+  - ref: refs/heads/v4.3-armsoc/dts
+    old: 4863dcd394019b542ac968870cba734d27e992e0
+    new: 117ccc11ac271e446e6f0d65ed75d426a376ad45
