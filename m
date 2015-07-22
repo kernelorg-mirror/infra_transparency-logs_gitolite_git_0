@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 22 Jul 2015 12:46:34 -0000
-Message-Id: <160433240267.22617.9520886251951806918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
+Date: Wed, 22 Jul 2015 12:57:05 -0000
+Message-Id: <160433240275.22617.1434574432072342609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/sti
 changes:
-  - ref: refs/heads/master
-    old: a2d0dbb4333a70510a7c9f68b118fd32f80ef0f3
-    new: cbcafba2bbfad34efff3c4e0b80038f1dd6646b3
+  - ref: refs/heads/sti-next
+    old: 71e4c37766e24499f9abf402c9c779bc4b85acb5
+    new: 3959ffe115b0dbc5b1481fe593ae4095407722c4
