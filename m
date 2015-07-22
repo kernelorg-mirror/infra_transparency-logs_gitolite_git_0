@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/stm32
-Date: Wed, 22 Jul 2015 17:03:52 -0000
-Message-Id: <160433240515.22617.5417114878536444524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Wed, 22 Jul 2015 17:05:59 -0000
+Message-Id: <160433240526.22617.11464852078415361927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/stm32
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/tags/stm32-dt-for-v4.3-1
-    old: 0000000000000000000000000000000000000000
-    new: 4f0ee17ba420e930661e1fa1754d31bcb40a153a
+  - ref: refs/heads/rtc-next
+    old: 71012219126b421104121fcd9b6da7b3abbf3c18
+    new: 062ee8a438470a1ae96dff4f4c85fe8e15d24929
