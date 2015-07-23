@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 23 Jul 2015 14:03:29 -0000
-Message-Id: <160433241685.22617.390043696166197539@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Thu, 23 Jul 2015 14:23:30 -0000
+Message-Id: <160433241696.22617.11047204740633859561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/v4.3/devfreq-event
-    old: ef663a7c1eb96ea32c703bcc52a77aa9264deb7e
-    new: 0b0e76173f8c5f01afadc982e12b1c95dfd1ccb3
+  - ref: refs/heads/master
+    old: fda8b18c515a5e2caf821887ceafb42c35094eaf
+    new: c5dfd654d0ec0a28fe81e7bd4d4fd984a9855e09
