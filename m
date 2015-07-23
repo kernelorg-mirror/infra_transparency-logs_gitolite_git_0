@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 23 Jul 2015 14:51:46 -0000
-Message-Id: <160433241793.22617.2057072184684690569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
+Date: Thu, 23 Jul 2015 14:55:32 -0000
+Message-Id: <160433241799.22617.7482505066752311992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: pjw
+repo: pub/scm/linux/kernel/git/pjw/omap-pending
 changes:
-  - ref: refs/heads/dev-queue
-    old: aa91edd3cf8177d1fd9342ff16dd3753078e2b91
-    new: e6b0e59dbf8693780ae83b7651937102cca00d8b
+  - ref: refs/tags/for-v4.3/omap-hwmod-prcm-a
+    old: 0000000000000000000000000000000000000000
+    new: 94ba578b7427771dc127e940a533731a612dfad6
