@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 23 Jul 2015 16:16:02 -0000
-Message-Id: <160433242093.22617.11402177386464129934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 23 Jul 2015 16:18:43 -0000
+Message-Id: <160433242104.22617.15235611189181400955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for-mfd-fixes
-    old: e0c21530fa91f119bfca19640a67380c6b14f12a
-    new: 905638f73d053774e5174f613362e78171e2e099
+  - ref: refs/heads/pci/resource
+    old: 0000000000000000000000000000000000000000
+    new: dff22d2054b5dbb1889f20c03959dd0c494fab8c
