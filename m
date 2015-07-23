@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 23 Jul 2015 16:30:01 -0000
-Message-Id: <160433242126.22617.7761187515169591263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 23 Jul 2015 16:33:59 -0000
+Message-Id: <160433242136.22617.11466748044594669183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/timers/core-v4
+  - ref: refs/heads/topic/ac97
     old: 0000000000000000000000000000000000000000
-    new: 2e9d80bececd2cb49aeddaf61660de76730559f9
+    new: 310398f5e4618e9a0f6fd0c4b152401daf06c215
