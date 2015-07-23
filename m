@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/stm32
-Date: Thu, 23 Jul 2015 05:19:30 -0000
-Message-Id: <160433241234.22617.11039834829252572441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 23 Jul 2015 05:26:56 -0000
+Message-Id: <160433241245.22617.12461360875660573984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/stm32
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/tags/stm32-dt-for-v4.3-1b
+  - ref: refs/heads/v4.x/exynos5433-dts
     old: 0000000000000000000000000000000000000000
-    new: c042e8fe8c9b902c5a7d5bbfe68216704fbff9aa
+    new: 1b73875d93dc5e4fcd06c27fcfbf7cfafa1faa26
