@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 23 Jul 2015 04:31:36 -0000
-Message-Id: <160433241213.22617.12240625628170235943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/stm32
+Date: Thu, 23 Jul 2015 05:12:09 -0000
+Message-Id: <160433241223.22617.8077597935888039156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/stm32
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: a63444375f08a18a6b2286351606f08d6e9fa63d
-    new: 154322f47376fed6ab1e4b350aa45fffa15a61aa
+  - ref: refs/heads/next/dt-for-v4.3b
+    old: 0000000000000000000000000000000000000000
+    new: 2303553f3f32cb508c7818ebfda78a13d3c10d37
