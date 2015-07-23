@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Thu, 23 Jul 2015 21:10:26 -0000
-Message-Id: <160433242522.22617.2668537252152133034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Thu, 23 Jul 2015 21:25:48 -0000
+Message-Id: <160433242533.22617.17175186864692915336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/tags/backports-20150710
-    old: 0000000000000000000000000000000000000000
-    new: 81aef2786453da6fe4bc658bded0d3c39f99366b
+  - ref: refs/heads/cleanup
+    old: e908066cbe0297cfe39f00a402c12ff0c626a0b8
+    new: e7584c5e94102501fdf7a7fa45529f1656cc619a
