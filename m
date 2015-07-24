@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Fri, 24 Jul 2015 20:06:24 -0000
-Message-Id: <160433244253.22617.8106051704147010786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 24 Jul 2015 20:22:52 -0000
+Message-Id: <160433244261.22617.12271343154095503656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/for-pci-v4.2-rc3
-    old: ee5028ee0d89b647f460f4668e3404f6e9851ded
-    new: e31db2ec609ef2a3dc2e764395f125d62a615501
+  - ref: refs/heads/master
+    old: 45b4b782e8489bcf45a4331ee32f0f3037c5c3aa
+    new: afdf0b91bdf04bc66ee64e1ac44f0979c55749b1
