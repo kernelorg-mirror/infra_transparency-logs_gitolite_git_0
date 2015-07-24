@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 24 Jul 2015 08:44:10 -0000
-Message-Id: <160433243367.22617.3281561143488609785@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Fri, 24 Jul 2015 09:01:12 -0000
+Message-Id: <160433243376.22617.10701755419250239104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/tags/renesas-defconfig-for-v4.3
-    old: 0000000000000000000000000000000000000000
-    new: 2013420a008dc78efc8a96e2d642e8ecc15ed33e
+  - ref: refs/heads/for-mfd-fixes
+    old: 905638f73d053774e5174f613362e78171e2e099
+    new: fb9caeedafe61599371d057696bff3baef01f455
