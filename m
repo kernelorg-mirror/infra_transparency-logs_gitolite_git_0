@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 24 Jul 2015 09:01:12 -0000
-Message-Id: <160433243376.22617.10701755419250239104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 24 Jul 2015 09:11:06 -0000
+Message-Id: <160433243384.22617.6850244849692446099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-mfd-fixes
-    old: 905638f73d053774e5174f613362e78171e2e099
-    new: fb9caeedafe61599371d057696bff3baef01f455
+  - ref: refs/heads/master
+    old: f1461fe180f99ff44478a04bd2002c0f2d134831
+    new: 0fc33df73d3b46ffd110d15c473af95cdae3ccde
