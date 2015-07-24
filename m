@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 24 Jul 2015 12:12:50 -0000
-Message-Id: <160433243516.22617.1108247675694242921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 24 Jul 2015 12:33:31 -0000
+Message-Id: <160433243527.22617.16425351659196838210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/for-linus
-    old: df74365971edbccf702aa365f239739b6b378dee
-    new: 80779bb84a9f4f245d4e57478ba834db2fcb352c
+  - ref: refs/heads/master
+    old: a5f3263967a47483c2e2dea6395a597bdb696971
+    new: f9ffaac0d20a3c3204637c61e7c4dcc4ce7f22fe
