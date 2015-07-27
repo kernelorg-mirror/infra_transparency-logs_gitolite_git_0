@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 27 Jul 2015 12:43:25 -0000
-Message-Id: <160433246074.22617.17419315413651440720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 27 Jul 2015 12:47:46 -0000
+Message-Id: <160433246081.22617.11196577818014093255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/for-4.3/upstream
-    old: 3eb4351af42bd8b6de20daab07b204a85c35248f
-    new: ba53219809f4b3a08f21600a0f3b675620d518bc
-  - ref: refs/heads/for-next
-    old: 98e00e345516b516bb44b48352639ab58309181c
-    new: 9db7e4011d6e6c323db8a3203393ccdd45711a67
+  - ref: refs/heads/for_next
+    old: debeb29792f9bbb6b72ea2fc82088dc0fd9ec224
+    new: 926631c2012d22ab507ace95b3e5f5621f2c72b7
