@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 27 Jul 2015 20:55:00 -0000
-Message-Id: <160433246980.22617.9923525542079345288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 27 Jul 2015 20:56:11 -0000
+Message-Id: <160433246990.22617.15700443021119023777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/usb-linus
-    old: a14aad05c684e8c8c7b095b87de342bb97577ce4
-    new: 84b6b023cb332be67b808096aece039b6fec408c
+  - ref: refs/heads/pci
+    old: 92ce703cde93fda38d25e40c92ec5a8875be75b3
+    new: c147b5153e733a14fc65d2098e7036754c185ad1
+  - ref: refs/tags/for_autotest
+    old: f2df8993decd78e2f4f663ad58c50da6f5733b07
+    new: edd6ef63558b6be8967363fb0a978837cfc9670d
+  - ref: refs/tags/for_autotest_next
+    old: f2df8993decd78e2f4f663ad58c50da6f5733b07
+    new: edd6ef63558b6be8967363fb0a978837cfc9670d
+  - ref: refs/tags/for_upstream
+    old: f2df8993decd78e2f4f663ad58c50da6f5733b07
+    new: edd6ef63558b6be8967363fb0a978837cfc9670d
