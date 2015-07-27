@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Mon, 27 Jul 2015 08:33:07 -0000
-Message-Id: <160433245740.22617.5941513088288135755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 27 Jul 2015 08:38:55 -0000
+Message-Id: <160433245751.22617.15780474203631985938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/ci-for-usb-next
-    old: 99496ac0afd607cdeb933fd73f1ad17364887b39
-    new: ba576eb40b050708a7de57edf5b5f76e51c00c97
+  - ref: refs/heads/irq/npci-msi-v3
+    old: 984a5c7d777e8209b1a9c5ac10acded3610f0170
+    new: 5684dea84ac64d6b0abfd1c180799e575d3305cf
