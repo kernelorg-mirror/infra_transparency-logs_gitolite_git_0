@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 27 Jul 2015 18:36:17 -0000
-Message-Id: <160433246811.22617.15774510439155971630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 27 Jul 2015 18:37:02 -0000
+Message-Id: <160433246822.22617.15831401551269107585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/usb-linus
-    old: cbfe8fa6cd672011c755c3cd85c9ffd4e2d10a6f
-    new: a14aad05c684e8c8c7b095b87de342bb97577ce4
+  - ref: refs/heads/ps3-queue
+    old: 178eb14ad737be6f67d6589a56b0e9d94b1da317
+    new: acab0d6a1d61137e3e9d03f03b95909ca0bbcd3b
