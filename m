@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Mon, 27 Jul 2015 23:19:51 -0000
-Message-Id: <160433247168.22617.5286692647020058673@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 27 Jul 2015 23:28:00 -0000
+Message-Id: <160433247178.22617.15360209165057330386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-pci-v4.3-next
-    old: 1847efd9378b615c6facc8a463c2b06cefb1e458
-    new: ce9a8b88d5cd9d20af5216799f1ebb40901d7f8a
+  - ref: refs/heads/x86/nmi
+    old: b537c155d93eb60356b7e98a01840ed9da798cb6
+    new: 534ec2d181c479e3ec5d4a81af63a7047b563543
