@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Mon, 27 Jul 2015 16:08:10 -0000
-Message-Id: <160433246394.22617.11922236477842971566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Mon, 27 Jul 2015 16:14:36 -0000
+Message-Id: <160433246402.22617.4913483705849434230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/nohz/kmod-v3
-    old: 0000000000000000000000000000000000000000
-    new: 470ed6f10191864d28d2c8f4fd8a349ef58f427b
+  - ref: refs/heads/devel
+    old: 772d68355e2f65f71e0402e39aabfdea56f55083
+    new: 309585b0b931b291d0525b2830161ee76a2f23ff
