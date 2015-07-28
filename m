@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 28 Jul 2015 15:31:52 -0000
-Message-Id: <160433248034.22617.18383259505623624236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 28 Jul 2015 15:32:41 -0000
+Message-Id: <160433248042.22617.2263200522252291212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/xen-test-1
-    old: 7a2293d30f6057208e29320e010032ba97cef102
-    new: ce664ed73aac804ef2a16ddef45589dbeba55570
+  - ref: refs/heads/dev-test
+    old: 0145e822619c3b0ca41ae44a7f7e5f45aefa82fd
+    new: 117490c427ae9672f252954af0485a27de698ff2
