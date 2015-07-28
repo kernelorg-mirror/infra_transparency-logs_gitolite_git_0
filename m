@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 28 Jul 2015 08:58:13 -0000
-Message-Id: <160433247616.22617.9692674110911538082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Tue, 28 Jul 2015 09:00:27 -0000
+Message-Id: <160433247626.22617.4001709682142453676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/ib-mfd-base-acpi-dma-v4.3
-    old: 0000000000000000000000000000000000000000
-    new: d1922d00b6ecb3066d702ea7383d8e0b72f0ae10
+  - ref: refs/heads/master
+    old: cfb4378d58ed1834f789208064f0b1c8ca09fbc4
+    new: 8c0c7030cb8bdaaf1b1352cade94bbcba9f4d0d5
