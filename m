@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 28 Jul 2015 00:20:24 -0000
-Message-Id: <160433247226.22617.1411405270395924680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 28 Jul 2015 00:33:30 -0000
+Message-Id: <160433247233.22617.11689535585429358462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/marzen-reference-board-removal-for-v4.3
-    old: 8dd80b6d7c5bac89315d07c0c2495fe31d0cb348
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hwmon
+    old: cbfe8fa6cd672011c755c3cd85c9ffd4e2d10a6f
+    new: ef09ed6e111c437938f4f70e351c940c590e0954
