@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Tue, 28 Jul 2015 14:20:30 -0000
-Message-Id: <160433247924.22617.9846692638963778093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 28 Jul 2015 14:30:17 -0000
+Message-Id: <160433247934.22617.6019608050361722176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/for-linus
-    old: d262073421987b76c0501f1869c8fbe866ddc617
-    new: 5d6cc2bb7fa35af7e6a65d5ea5500162f66907fa
+  - ref: refs/heads/bleeding-edge
+    old: 84536c66ab9a44b2c88129234bb9de13f5cb4c38
+    new: e8dde28fdbc00cf640951b87c3c97fab16cf458f
