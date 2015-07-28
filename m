@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Tue, 28 Jul 2015 07:06:11 -0000
-Message-Id: <160433247428.22617.13063607851167208514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Tue, 28 Jul 2015 07:12:49 -0000
+Message-Id: <160433247439.22617.6914217522859828355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/master
-    old: 03952d98015326a07ae1cf7adb4c43265ec4058f
-    new: caa8c508494c5de3ea70b44804abfd003f6b0107
+  - ref: refs/heads/testing
+    old: 31a418986a5852034d520a5bab546821ff1ccf3d
+    new: 158cd4af8dedbda0d612d448c724c715d0dda649
