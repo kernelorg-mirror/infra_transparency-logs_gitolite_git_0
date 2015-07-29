@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 29 Jul 2015 12:10:20 -0000
-Message-Id: <160433248834.22617.10330287763107868991@gitolite.kernel.org>
+Date: Wed, 29 Jul 2015 12:16:28 -0000
+Message-Id: <160433248842.22617.1676124954494783732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: jikos
 repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
   - ref: refs/heads/for-next
-    old: e25a01a8cf527c2b8a22b3c3542d90c6011e3415
-    new: 825526abed65c5d530b37e6e60c7ad65f77d28b7
-  - ref: refs/heads/for-4.3/logitech
+    old: 825526abed65c5d530b37e6e60c7ad65f77d28b7
+    new: fa6a12841000d49ce176909d24d62ec92dec19c6
+  - ref: refs/heads/for-4.3/chicony
     old: 0000000000000000000000000000000000000000
-    new: c873d9aba7c9782b4dc74488ab964ed6cf54678f
+    new: 9a1d78a3780e0e37eeff11b377fc5fbb01446a36
