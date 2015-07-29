@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 29 Jul 2015 21:27:29 -0000
-Message-Id: <160433249425.22617.641934541137071281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 29 Jul 2015 21:40:41 -0000
+Message-Id: <160433249434.22617.5621479800351925185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: cbfe8fa6cd672011c755c3cd85c9ffd4e2d10a6f
-    new: eb6e72ba04be28ac613334dd359018c31719803a
+  - ref: refs/heads/x86/entry_ist
+    old: 2fadb6fb30bb1a36cb7cd0928c7591884627d893
+    new: bbd7a4c0bdf5be498147eb9950752544df5b9056
