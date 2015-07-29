@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Wed, 29 Jul 2015 14:00:03 -0000
-Message-Id: <160433248910.22617.2151180087525793456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Wed, 29 Jul 2015 14:01:38 -0000
+Message-Id: <160433248919.22617.7612210590772137488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/timers/nohz-for-tip
-    old: 0000000000000000000000000000000000000000
-    new: de734f89b67c2df30e35a09e7e56a3659e5b6ac6
+  - ref: refs/heads/richacl-wip
+    old: 8a69be0f2c74fc69d2f1488cb03a5a9d8aa6ffab
+    new: d47b6100220f03c304d53302f60b52751f87b19d
