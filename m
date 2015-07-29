@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 29 Jul 2015 00:23:41 -0000
-Message-Id: <160433248415.22617.8559572812905377035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 29 Jul 2015 00:59:09 -0000
+Message-Id: <160433248423.22617.7316463883328030331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: 9612a596da6967b3f2c8eb3edc00f2e28bcf7d8c
-    new: c4cfdd81c8fde84e2c75bc90533c7e1276937d3a
+  - ref: refs/heads/x86/tmp
+    old: ce664ed73aac804ef2a16ddef45589dbeba55570
+    new: db07dd865d74154f8c4b69b62cac2c0bf5daab43
