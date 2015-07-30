@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 30 Jul 2015 18:23:41 -0000
-Message-Id: <160433251063.22617.6111140467816309349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Thu, 30 Jul 2015 18:34:32 -0000
+Message-Id: <160433251071.22617.15884488706886760943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
   - ref: refs/heads/master
-    old: 86ea07ca846a7c352f39dd0b7d81f15f403c7db8
-    new: dbe08116b87cdc2217f11a78b5b70e29068b7efd
+    old: d257f2980feb431ac7f0ffa1978fb694f56c7782
+    new: 0642ffd6a864629c12a4cd7528782ed5b68ac69c
+  - ref: refs/heads/next
+    old: d257f2980feb431ac7f0ffa1978fb694f56c7782
+    new: 0642ffd6a864629c12a4cd7528782ed5b68ac69c
