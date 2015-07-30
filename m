@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Thu, 30 Jul 2015 10:21:18 -0000
-Message-Id: <160433250221.22617.16911097950468316515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Thu, 30 Jul 2015 10:46:13 -0000
+Message-Id: <160433250234.22617.8771327199659191635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 7e348d28a1304b6bd65325bb30f0b1c51a31b42f
-    new: eae1b8ecf83038e876eea31aaa933fd14980cc40
+  - ref: refs/heads/modsign-pkcs7
+    old: ecb31f6dd8e623cd20f4ec82cd66fcc124e2965c
+    new: 2f97e7baa90084dbe1640bbdb149e767344408cf
