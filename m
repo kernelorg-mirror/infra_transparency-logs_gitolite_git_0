@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Thu, 30 Jul 2015 21:01:15 -0000
-Message-Id: <160433251371.22617.1889185864164992278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 30 Jul 2015 21:03:14 -0000
+Message-Id: <160433251381.22617.17897147428080721292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/efi-urgent
-    old: c3a03d2867e7d2eab779c3444cf914aec81b21c0
-    new: b48ad6e0382e7169a936d5b786d78f06155b2c12
+  - ref: refs/heads/master
+    old: ce7fa78ce16e476a610e165dd0e8c1e85a75d60f
+    new: 951debb949f4adcfdd0cc6ca85c524243f3ead26
