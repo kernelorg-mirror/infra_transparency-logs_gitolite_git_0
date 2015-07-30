@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Thu, 30 Jul 2015 00:06:36 -0000
-Message-Id: <160433249586.22617.14885474917432722983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 30 Jul 2015 00:11:09 -0000
+Message-Id: <160433249594.22617.9327325765485930556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: e9465b90cc90836b57355f4433cf68722f640ec7
-    new: 3806030ae3517c40d53ca958a9c2c86230e98d0d
+  - ref: refs/heads/pmem-api
+    old: b2582993ac9cdeceeacc50ff2975895102b05d9c
+    new: 554164ad743343b4eb6902c924ec4d46ed3df7d8
