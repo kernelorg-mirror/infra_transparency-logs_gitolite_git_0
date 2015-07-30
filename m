@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 30 Jul 2015 00:21:11 -0000
-Message-Id: <160433249636.22617.6197052246409301653@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
+Date: Thu, 30 Jul 2015 00:21:58 -0000
+Message-Id: <160433249646.22617.13033483112484395496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: ak
+repo: pub/scm/linux/kernel/git/ak/linux-misc
 changes:
-  - ref: refs/heads/modsign-pkcs7
-    old: e8e9007e54dbaa1919fb3e0fad7e83782e0a4cd6
-    new: 56947c56a09a4dff9fc8087072436fd870474381
+  - ref: refs/heads/perf/stat-metrics
+    old: 0000000000000000000000000000000000000000
+    new: b35da93c4c01311cc20f89306dcd6e986455b54b
