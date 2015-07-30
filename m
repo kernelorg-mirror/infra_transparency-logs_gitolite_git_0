@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Thu, 30 Jul 2015 16:53:41 -0000
-Message-Id: <160433250925.22617.8105990128801808725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 30 Jul 2015 16:54:01 -0000
+Message-Id: <160433250934.22617.16521278994874937296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/at91-dt
-    old: 665ffe3a1793a20335d9279d437eebc1681dd2fe
-    new: 85fead23d9aac98b5868a78fcd524969df84de66
+  - ref: refs/heads/master
+    old: 4bb2e924c5c3afee75a353da374204b6c1e58dcd
+    new: 9cd46ab939877f1240c17d15485f1fb06f64bbbe
