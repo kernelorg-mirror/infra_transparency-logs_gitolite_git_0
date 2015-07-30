@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
-Date: Thu, 30 Jul 2015 09:28:03 -0000
-Message-Id: <160433250083.22617.12400183748954601025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 30 Jul 2015 09:44:32 -0000
+Message-Id: <160433250090.22617.3396069392972964593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/linux
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/amd-iommu-fixes
-    old: ab06cdc7a600e5f47ca5eb3c46a074fe959d44bc
-    new: 2cb33576990ff75f69699c604c7ac404044da358
+  - ref: refs/tags/mmotm-2015-07-29-16-47
+    old: 0000000000000000000000000000000000000000
+    new: 0a27b56812960e4e2f17732f350cbf394d903419
