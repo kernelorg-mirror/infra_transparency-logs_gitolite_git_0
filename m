@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 30 Jul 2015 19:28:48 -0000
-Message-Id: <160433251235.22617.7023367917893927167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 30 Jul 2015 19:30:31 -0000
+Message-Id: <160433251244.22617.11642952657321068470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/x86/core
-    old: 7ef3d7d58d9dc73ee3d4f8f56d0024c8cca8163f
-    new: c8b5db7de66b75330a96f9f1ad7376b89646c953
+  - ref: refs/heads/block-late-bio-splitting
+    old: f1ff95f5847a9bba1fd9d9c3bcb0d974568ac448
+    new: 55b9b9a6b8c974c44565403cec1cdcba279ffc95
