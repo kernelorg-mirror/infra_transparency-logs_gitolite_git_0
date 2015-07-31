@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Fri, 31 Jul 2015 07:07:53 -0000
-Message-Id: <160433251772.22617.4639084764149605459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 31 Jul 2015 07:09:29 -0000
+Message-Id: <160433251780.22617.10271497183997576641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: 2082cdf230574fa7482903730b584445ed3a2a08
-    new: 4135eea634b20c7f7285d134bd6dfe6b799fe226
+  - ref: refs/tags/extcon-fixes-for-4.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 5e32f640aa1b9eaa21b4bafcee976b9add270649
