@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Sat, 01 Aug 2015 11:18:35 -0000
-Message-Id: <160433253906.22617.13683550497182513635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Sat, 01 Aug 2015 11:18:47 -0000
+Message-Id: <160433253917.22617.11729834935580941157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,23 +9,20 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/88pm800
+  - ref: refs/heads/topic/pxa2xx
+    old: 1aae50a245736aec603c319fea2a83a90dc69aba
+    new: 34cadd9c1bcbd5ad5a1f379b013526a8046d4aed
+  - ref: refs/heads/topic/xcomm
+    old: f5e9fdaeb3ba48d9a5a6882614f42d0303355fae
+    new: 98c7863c36bdf20c07e38d8bea5261902b52f98d
+  - ref: refs/heads/fix/gqspi
     old: 0000000000000000000000000000000000000000
-    new: 322dfa6402ec08da1ca182ac0061a1cf2c5c3101
-  - ref: refs/heads/fix/core
+    new: 861a481c5ede75bf31bc118f1f7f6d1f420182b5
+  - ref: refs/heads/fix/mg-spfi
     old: 0000000000000000000000000000000000000000
-    new: 9f7e25edb1575a6d2363dc003f9cc09d840657e2
-  - ref: refs/heads/fix/max8973
+    new: 6a806a214af42ac951e2d85e64d1bf4463482e16
+  - ref: refs/heads/fix/spidev
     old: 0000000000000000000000000000000000000000
-    new: 127e10624232c5d605cad840d21af3b842541719
-  - ref: refs/heads/fix/s2mps11
-    old: 0000000000000000000000000000000000000000
-    new: 32c848e33ace75fce388cceff76223d12b46eaa3
-  - ref: refs/heads/fix/supply
-    old: 0000000000000000000000000000000000000000
-    new: 36a1f1b6ddc6d1442424e29548e790633ca39c7b
-  - ref: refs/heads/topic/fan53555
-    old: 0000000000000000000000000000000000000000
-    new: e80c47bd738badeaa70b1114d4cd75f892672bd3
+    new: 6fec919b61b66e7f92646a7bd6fada9850f5cedc
