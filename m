@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Mon, 03 Aug 2015 05:45:10 -0000
-Message-Id: <160433254687.22617.7927371118244100921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 03 Aug 2015 05:45:45 -0000
+Message-Id: <160433254697.22617.3888518110191829631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/pull_req_20150803
-    old: 0000000000000000000000000000000000000000
-    new: f83fcbabe1996ebe2362c0e87d67dfb76a04be03
+  - ref: refs/heads/master
+    old: 1df33a11454de804661c8e19cd0e464914eefc6d
+    new: ba7591d8b28bd16a2eface5d009ab0b60c7629a4
