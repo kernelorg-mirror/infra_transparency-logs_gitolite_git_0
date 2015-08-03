@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 03 Aug 2015 06:00:54 -0000
-Message-Id: <160433254754.22617.10937287970260731593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 03 Aug 2015 06:05:08 -0000
+Message-Id: <160433254763.22617.2694540449947481172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/renesas-marzen-board-removal-for-v4.3
-    old: 0000000000000000000000000000000000000000
-    new: 48c66029300a2c7244b2e9496d953be85a97cc3c
+  - ref: refs/heads/dev-queue
+    old: 33a94f9e553f2c8898fe619b101ccc6bee6cee26
+    new: 2da8337df5c1a4416bf9283395731bd96bfb724b
