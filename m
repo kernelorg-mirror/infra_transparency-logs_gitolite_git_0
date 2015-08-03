@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 03 Aug 2015 06:28:11 -0000
-Message-Id: <160433254823.22617.1213200488172151235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Mon, 03 Aug 2015 06:43:44 -0000
+Message-Id: <160433254830.22617.7475718131703627811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 37bd1ea52d362219b1882814cb75bb365736890f
-    new: d7020b43a16a74be48e4bb2730848485826fb27d
-  - ref: refs/tags/next-20150803
-    old: 0000000000000000000000000000000000000000
-    new: 6bc71bd40e06b547245ff59037dd973400619d07
+  - ref: refs/heads/for-next
+    old: 24c7d6c7316c72301bf8ecfc1189fd476176fd75
+    new: 109e2381749c1cfd94a0d22b2b54142539024973
