@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 03 Aug 2015 16:14:31 -0000
-Message-Id: <160433255597.22617.17658540227964549648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Mon, 03 Aug 2015 16:14:41 -0000
+Message-Id: <160433255607.22617.14801180416157238056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/topic/pxa2xx
-    old: 34cadd9c1bcbd5ad5a1f379b013526a8046d4aed
-    new: f47da2400e8828eda2ed4208fb312031f8b7d2ae
+  - ref: refs/heads/next
+    old: 56b3df4deb563832a2ab41d476fcf2ed30f73854
+    new: 9e486280a0173c61eb3426956aac15f48ed89e3e
