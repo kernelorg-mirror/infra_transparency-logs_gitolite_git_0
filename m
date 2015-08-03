@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 03 Aug 2015 16:40:56 -0000
-Message-Id: <160433255725.22617.10988641420166147195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Mon, 03 Aug 2015 16:45:57 -0000
+Message-Id: <160433255734.22617.8438901757722612996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
-  - ref: refs/heads/for-next
-    old: 450ed0db011d200a691591a75fdbcd7cae1a9b4a
-    new: 133ee0203bdd238708636a652c925dd908e81887
+  - ref: refs/heads/master
+    old: 32f18f7e25bca20431ed33407cd302cb6cdfc774
+    new: 4034abccaab61840f4d06ba2d857e28867fc46ed
