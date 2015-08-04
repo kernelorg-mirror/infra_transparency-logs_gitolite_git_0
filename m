@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 04 Aug 2015 13:26:53 -0000
-Message-Id: <160433256800.22617.17043848288531120030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 04 Aug 2015 13:41:56 -0000
+Message-Id: <160433256807.22617.9161497704692099754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/IM-PD1-PL110
-    old: b59fa7de9d7b26fe7069471d77fb94035e54a6d7
-    new: d0341397a9c7f667d507216d5f6eb7577accd2fc
+  - ref: refs/heads/for-4.3/wacom
+    old: 488abb5c70c19fd37264101d2b6ebee507e1f265
+    new: 3f14a63a544374225c17221a5058748360428dc3
+  - ref: refs/heads/for-next
+    old: 4869fd5e1992a7b6967a61aea11a753ad1bcdb8b
+    new: a59beef2c4cfd0f4e74c325c130c7760b79e1dc1
