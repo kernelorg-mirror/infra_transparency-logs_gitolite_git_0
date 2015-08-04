@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Tue, 04 Aug 2015 06:39:21 -0000
-Message-Id: <160433256617.22617.14087163634190326754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Tue, 04 Aug 2015 06:56:16 -0000
+Message-Id: <160433256627.22617.13520338258327008040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
   - ref: refs/heads/master
-    old: 78bbab93d8e8a90a2ed0d6cb036ddf36487afa08
-    new: 8c3016bc8446f2c3079d2665960d0a2ae980713c
+    old: f82108262e2fefef687c2dd43864bc0ac5cffefd
+    new: 6aaa20a96aa15486fad233072aeea77c443e2a1c
