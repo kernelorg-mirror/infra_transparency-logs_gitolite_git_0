@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 04 Aug 2015 20:19:35 -0000
-Message-Id: <160433257092.22617.7353874977450519665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/drm-exynos
+Date: Tue, 04 Aug 2015 20:29:05 -0000
+Message-Id: <160433257101.22617.2708007082136265564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/drm-exynos
 changes:
-  - ref: refs/tags/iwlwifi-next-for-kalle-2015-08-04
-    old: 0000000000000000000000000000000000000000
-    new: ea36a995791b17846070cf196e2a0d0141923e8b
+  - ref: refs/heads/cleanup
+    old: ce9ff4a17560b299aad4521062506574fa56940b
+    new: d01e1aaccb1174ae43472ef29a029e8a7bbf2fcb
