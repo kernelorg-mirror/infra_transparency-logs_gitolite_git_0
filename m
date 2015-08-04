@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 04 Aug 2015 16:10:06 -0000
-Message-Id: <160433256943.22617.9805820043713438900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 04 Aug 2015 16:28:20 -0000
+Message-Id: <160433256952.22617.1901265680931427876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/pci-v4.2-fixes-1
-    old: 0000000000000000000000000000000000000000
-    new: 353b7e68bbc4b0f3e5390d81a616cbbf35362273
+  - ref: refs/heads/master
+    old: 50d091b6bfb95dbfcaaf0f116b40fdcad83b2ee4
+    new: 6c84461c0cb0db3f4f56695ac9944451b34bf431
