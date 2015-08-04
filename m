@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 04 Aug 2015 15:37:36 -0000
-Message-Id: <160433256910.22617.3045676773856961493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Tue, 04 Aug 2015 15:42:39 -0000
+Message-Id: <160433256920.22617.10045846096087141259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.3_1_dts
-    old: 2e4c7588f6c1d24ae991a85140e05139e953c9b5
-    new: aa2c61833b47583be9f813a274843876f4f7384f
+  - ref: refs/heads/fixes
+    old: c934b3612747bde6c81cf10c2bbde956c6690aec
+    new: 257d5d9a9f19ee6c6801589c74791d5422c374e9
