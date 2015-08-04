@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 04 Aug 2015 00:04:15 -0000
-Message-Id: <160433256321.22617.6417944603882153237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 04 Aug 2015 00:17:05 -0000
+Message-Id: <160433256331.22617.9162142667432296390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/for-next
-    old: b488748afff7d2291bc3025c2927a0bcf2e242ae
-    new: 7d8b708010e1e29114b6c78eb684d86d3961bd0b
+  - ref: refs/heads/char-misc-testing
+    old: ccf97fe3ddac231655f1f8cacede6182a167de8b
+    new: 0bd38ae355227792dde3487779a9dc24d6b99631
