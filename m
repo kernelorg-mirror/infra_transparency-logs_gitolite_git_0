@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 04 Aug 2015 12:22:45 -0000
-Message-Id: <160433256779.22617.17318584430708697837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 04 Aug 2015 12:38:16 -0000
+Message-Id: <160433256785.22617.8471320446059502457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: 2c6567799debe6017b1a1e1f5695fbe632545521
-    new: 71b63dc14fc9728da7556b4b911b70ac56a3b8f3
+  - ref: refs/heads/next
+    old: c92ea7b9f7d256cabf7ee08a7627a5227e356dec
+    new: fdf036507f1fc036d5a06753e9e8b13f46de73e8
