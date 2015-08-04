@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Tue, 04 Aug 2015 13:03:12 -0000
-Message-Id: <160433256793.22617.7213811484006628601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Tue, 04 Aug 2015 13:26:53 -0000
+Message-Id: <160433256800.22617.17043848288531120030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: 76bea64c4c8d7fa911eb485c4c2b8583e813331e
-    new: a4198fd4b487afc60810f5a12b994721df220022
+  - ref: refs/heads/IM-PD1-PL110
+    old: b59fa7de9d7b26fe7069471d77fb94035e54a6d7
+    new: d0341397a9c7f667d507216d5f6eb7577accd2fc
