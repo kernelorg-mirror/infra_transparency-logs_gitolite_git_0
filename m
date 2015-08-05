@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Wed, 05 Aug 2015 01:56:59 -0000
-Message-Id: <160433257390.22617.9089008572658919432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Wed, 05 Aug 2015 02:06:21 -0000
+Message-Id: <160433257400.22617.6345735235945080162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/for-rafael
-    old: a622789aeebdeaa52d68bbc3930edbc3e820b54a
-    new: 172b5d9cd84253db20ba6b5db29101da43722592
+  - ref: refs/heads/master
+    old: aab816ad4960366b046429fb2b76b6b84572e616
+    new: 42e56be9aed107be2a8538a1d0ddac993723d309
