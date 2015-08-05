@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 05 Aug 2015 03:25:50 -0000
-Message-Id: <160433257464.22617.10404279876600337587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Wed, 05 Aug 2015 03:38:23 -0000
+Message-Id: <160433257473.22617.11000619274183704540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/for-linus
-    old: 97242f99a013950af63effa0732f8ef7db4e31ec
-    new: aa65fa35ba6b589a12a6025739c2d935dd743b5a
+  - ref: refs/heads/ci-for-usb-next
+    old: ea4d15ed1bfbb6d8dede3087130fc27b0d4e0acd
+    new: 90927dc3cd832b4e49f5a4cb7aabd011637a7854
