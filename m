@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Wed, 05 Aug 2015 09:49:10 -0000
-Message-Id: <160433257741.22617.14713796895010238864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 05 Aug 2015 09:53:21 -0000
+Message-Id: <160433257752.22617.9023342079839692192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/mm-pagealloc-watermarks-v2r6
-    old: 0000000000000000000000000000000000000000
-    new: 0798ad9cd8d541f5afebe2d8e39c76d345b88598
+  - ref: refs/heads/topic/rl6231
+    old: 213213d9d68e5fcb81a513a7d07ed6ee01294dea
+    new: 00a6d6e50ff34aa2351746422e4a1c85c7765b15
