@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Wed, 05 Aug 2015 03:18:34 -0000
-Message-Id: <160433257457.22617.16407457274763456663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 05 Aug 2015 03:25:50 -0000
+Message-Id: <160433257464.22617.10404279876600337587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-testing
-    old: 2dcac56d28519c3e8e55aaa9ffe2f46a58f32537
-    new: 54f56924834787c6aa77849faa135b4520954afd
+  - ref: refs/heads/for-linus
+    old: 97242f99a013950af63effa0732f8ef7db4e31ec
+    new: aa65fa35ba6b589a12a6025739c2d935dd743b5a
