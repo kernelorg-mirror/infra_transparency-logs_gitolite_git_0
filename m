@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 05 Aug 2015 13:02:13 -0000
-Message-Id: <160433258127.22617.7835574100308107412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+Date: Wed, 05 Aug 2015 13:10:21 -0000
+Message-Id: <160433258138.22617.483581115426275289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: acme
+repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
 changes:
-  - ref: refs/heads/topic/tegra
-    old: 0000000000000000000000000000000000000000
-    new: 8833c01af6aa8e42fcbc74d76646ead05d0183a7
+  - ref: refs/heads/master
+    old: 7adf3d82861b8c84db5ddfdf794fc26ba937802f
+    new: c7f561f5acbabb095c22709a1878e484e1134ae2
