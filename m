@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Thu, 06 Aug 2015 15:09:37 -0000
-Message-Id: <160433259490.22617.3396393151137804511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 06 Aug 2015 15:55:50 -0000
+Message-Id: <160433259499.22617.13750876629698935052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/mm-pagealloc-watermarks-v2r8
-    old: 0000000000000000000000000000000000000000
-    new: 2ae66d096136ed79c7c2b5aba2fdf730940e7444
+  - ref: refs/heads/perf/ebpf
+    old: b7727e695783da66343b9c10c73bf81fec163a22
+    new: 279fe945c0340d15335ad093a3065af38bc891cf
