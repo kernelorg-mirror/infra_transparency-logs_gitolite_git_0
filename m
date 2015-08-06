@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Thu, 06 Aug 2015 07:42:14 -0000
-Message-Id: <160433259112.22617.7160511935792635813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Thu, 06 Aug 2015 07:42:43 -0000
+Message-Id: <160433259119.22617.17689884887794682378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/imx/dt
-    old: 487bf31ed254e802258df9a4ac6f2d7cbb1edc7c
-    new: a006c61638efb794388eaa53f04b64e6ade40b3b
+  - ref: refs/heads/linux-next
+    old: 6569ffbcd7499e47fb9cb02727710eed1c58410a
+    new: 7d43d3852552ca36a9cb2ec166c5e27bbbc7a0a3
+  - ref: refs/heads/vhost-next
+    old: 6569ffbcd7499e47fb9cb02727710eed1c58410a
+    new: 7d43d3852552ca36a9cb2ec166c5e27bbbc7a0a3
+  - ref: refs/heads/virtio-next
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/uaccess_for_upstream
+    old: 0000000000000000000000000000000000000000
+    new: 0000000000000000000000000000000000000000
