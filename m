@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Thu, 06 Aug 2015 23:33:39 -0000
-Message-Id: <160433259758.22617.4297780595417642981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 06 Aug 2015 23:35:24 -0000
+Message-Id: <160433259769.22617.10818002256917839036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 688d5265ac0482b04c6e3fd9b92661d5f92861f6
-    new: aa20a3110ea9ff141b35ff6e9d1342b6ec4060dd
+    old: 8d685b6dd60cc902f119a363441f0bab72fa8d2e
+    new: 80fc418c9867012ace94dfa2e44f6e56c93ea66d
