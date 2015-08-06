@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 06 Aug 2015 16:21:52 -0000
-Message-Id: <160433259515.22617.8912968107378014594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 06 Aug 2015 16:22:30 -0000
+Message-Id: <160433259523.22617.9275833460078685676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 86c2e5755f089d7d828b8cec4bc7e427ac130e59
-    new: 98047ccd8e1413aa6cf937bffbffbc24b7b3972b
+  - ref: refs/heads/next
+    old: 5dbe135a153837ce9367bdfacf7aabfc6fb76f4b
+    new: b0a688ddcc5015eb26000c63841db7c46cfb380a
