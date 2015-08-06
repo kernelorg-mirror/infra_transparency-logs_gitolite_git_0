@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 06 Aug 2015 00:26:13 -0000
-Message-Id: <160433258918.22617.2869097949261288605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Thu, 06 Aug 2015 00:27:19 -0000
+Message-Id: <160433258925.22617.17713113379452409892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 2664e0386e813158b599a73164f8f7ddb2b0eb6d
-    new: 4816693286d4ff9219b1cc72c2ab9c589448ebcb
+  - ref: refs/heads/for-next
+    old: 0000000000000000000000000000000000000000
+    new: 4469942bbbe5ebf845e04971d8c74e9b6178f9fa
