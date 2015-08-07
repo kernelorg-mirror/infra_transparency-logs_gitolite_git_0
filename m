@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/tftp/tftp-hpa
-Date: Fri, 07 Aug 2015 18:56:45 -0000
-Message-Id: <160433260899.22617.17988889872719011762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 07 Aug 2015 18:57:36 -0000
+Message-Id: <160433260909.22617.5690948398192888920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hpa
-repo: pub/scm/network/tftp/tftp-hpa
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 7678ae7f14e5aa6792c4486d4eedcb2db887872c
-    new: b2b34cecc8cbc18ff6f1fc00bda6ae6e9011e6c7
+    old: 48900cb6af4282fa0fb6ff4d72a81aa3dadb5c39
+    new: d1163e91ce1efab514468085924de3b7afa1b0ca
