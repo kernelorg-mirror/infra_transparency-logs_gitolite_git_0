@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 07 Aug 2015 22:14:24 -0000
-Message-Id: <160433261110.22617.3721764195090024107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-stable
+Date: Fri, 07 Aug 2015 22:14:49 -0000
+Message-Id: <160433261117.22617.18283735502577710819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-stable
 changes:
-  - ref: refs/heads/review-cgroup-writeback-ext4-1
+  - ref: refs/tags/v3.12.46
     old: 0000000000000000000000000000000000000000
-    new: ca0104623c5879f4f71f0de53d00b8284e62ea9f
-  - ref: refs/heads/staging-testing
-    old: 4063ea9af6d287975732a0c992e7fe870591d365
-    new: 7fb539eda2be9fce93b7f1cc933ef318e9c3771b
+    new: e8c5e4997ccb1c1de276042a4c482edc1ab9c127
