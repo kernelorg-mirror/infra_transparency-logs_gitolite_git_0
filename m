@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Fri, 07 Aug 2015 22:22:47 -0000
-Message-Id: <160433261208.22617.2537839927187327696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 07 Aug 2015 22:28:14 -0000
+Message-Id: <160433261217.22617.782001425038422396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: c1b3475def4bca962cc8904cc0cdac22e7b6b6b3
-    new: 73958c651fbf70d8d8bf2a60b871af5f7a2e3199
+  - ref: refs/tags/staging-4.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 286ecfd392ac5523f86b57d5317b77c37d6a5b54
