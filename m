@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 07 Aug 2015 16:18:01 -0000
-Message-Id: <160433260797.22617.2684967013715328949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 07 Aug 2015 16:35:45 -0000
+Message-Id: <160433260806.22617.1386104110499394202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/dm-4.2-fixes-4
-    old: 0000000000000000000000000000000000000000
-    new: 0373028b4ef679ca16b06d8a9ff102a5d6358442
-  - ref: refs/tags/v4.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1881e83be5b9d3ea40d7b72a81098c68d7577fdb
+  - ref: refs/heads/topic/mtk
+    old: a568231f463225eb31593f71446a267a03ae0528
+    new: 4299aaaa5da01f46f9186c4bb958200cf9c73532
