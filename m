@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 07 Aug 2015 06:06:35 -0000
-Message-Id: <160433260054.22617.7871226063228137486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 07 Aug 2015 06:09:03 -0000
+Message-Id: <160433260062.22617.10322967815171616330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/topic/arm64-rcar-gen3-local-v5
-    old: 0000000000000000000000000000000000000000
-    new: 7e7fc58748fbd18c6f56cbd39bdf759b18b78eec
-  - ref: refs/heads/topic/arm64-rcar-gen3-v5
-    old: 0000000000000000000000000000000000000000
-    new: c7d940e03978f8fec0a76eeb3303c6310328f364
+  - ref: refs/heads/dev-queue
+    old: 16094c84a152315973e90cfed6b78dc8f773d6be
+    new: 85880cd3b12d7274e87e670cabbe6aa1e9480415
