@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 08 Aug 2015 19:05:12 -0000
-Message-Id: <160433261681.22617.5084464402145690953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Sat, 08 Aug 2015 19:21:10 -0000
+Message-Id: <160433261692.22617.18144765764504424212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/tags/iio-fixes-for-4.2d
-    old: 0000000000000000000000000000000000000000
-    new: eb2bad9e2857ae716883d865af048b4b655af44f
+  - ref: refs/heads/for-linus-4.2
+    old: 00d80e342c0f4f1990ab69f594ee1e2348e51dd9
+    new: aa1ef492b5a9442451843c681010a66f34e2ce9d
