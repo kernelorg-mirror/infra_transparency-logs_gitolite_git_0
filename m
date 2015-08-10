@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 10 Aug 2015 15:01:56 -0000
-Message-Id: <160433263031.22617.2167856444178794835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 10 Aug 2015 15:07:16 -0000
+Message-Id: <160433263041.22617.953042252306659077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: b31bb921cfbb54fc36598b53096891865e8eb8cc
-    new: 11f3303c44aba234982cd84c3b2fd369785ec3f2
+  - ref: refs/heads/block-late-bio-splitting
+    old: 07c19e7839e86e40156ed663fc6f5ffbdd1440d0
+    new: 93255596ac294fed4732253fd510bceb858a0066
