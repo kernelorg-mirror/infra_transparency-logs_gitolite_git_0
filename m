@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Mon, 10 Aug 2015 03:13:03 -0000
-Message-Id: <160433262257.22617.18123741297390961713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 10 Aug 2015 05:26:19 -0000
+Message-Id: <160433262267.22617.140642722080978139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/keystone-dts-late-fixes
-    old: 0000000000000000000000000000000000000000
-    new: f01fe7b394873416d9d06185f67bb8745f54e74f
+  - ref: refs/heads/for-next
+    old: 10971638701dedadb58c88ce4d31c9375b224ed6
+    new: f7644cbfcdf03528f0f450f3940c4985b2291f49
