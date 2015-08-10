@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 10 Aug 2015 15:51:53 -0000
-Message-Id: <160433263179.22617.10695082332185013958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Mon, 10 Aug 2015 15:56:13 -0000
+Message-Id: <160433263191.22617.6377471091878553362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/staging-linus
-    old: fb1de5a4c825a389f054cc3803e06116d2fbdc7e
-    new: f7644cbfcdf03528f0f450f3940c4985b2291f49
+  - ref: refs/tags/master-2015-08-10
+    old: 0000000000000000000000000000000000000000
+    new: 7e71bb428356104d4e3706ebe4f8c660a251e54c
+  - ref: refs/tags/v4.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 52c056f2619406a65358601d23251c0b7fba8e0e
