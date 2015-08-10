@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 10 Aug 2015 19:49:23 -0000
-Message-Id: <160433263465.22617.7810862604253288292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 10 Aug 2015 20:01:21 -0000
+Message-Id: <160433263472.22617.8209404620461254381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/iio-for-4.3b
-    old: 0000000000000000000000000000000000000000
-    new: c1396f3a17e9cd3635daf751117cef746d2ba4c0
+  - ref: refs/heads/for-next
+    old: af63f6f69ec663ef92448bdb2eb6ace176f84819
+    new: e2545d97b6cc0556fbd1099fca9271e3ca1d0b01
