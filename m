@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 10 Aug 2015 03:11:54 -0000
-Message-Id: <160433262246.22617.512612253238262747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Mon, 10 Aug 2015 03:13:03 -0000
+Message-Id: <160433262257.22617.18123741297390961713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/tags/socfpga_dts_for_v4.3_part_2
+  - ref: refs/tags/keystone-dts-late-fixes
     old: 0000000000000000000000000000000000000000
-    new: bad40f0996584fc160e8315b6865a6682e733c8b
+    new: f01fe7b394873416d9d06185f67bb8745f54e74f
