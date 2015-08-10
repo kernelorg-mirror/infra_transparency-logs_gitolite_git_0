@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Mon, 10 Aug 2015 15:56:16 -0000
-Message-Id: <160433263202.22617.5674853535882427551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 10 Aug 2015 16:05:47 -0000
+Message-Id: <160433263210.22617.8322618144531877691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: e76d5c8dd076614365c38d1655259132b81ef2ae
-    new: da4209cce9e178ff739970e2b9b3af8456e3f395
+  - ref: refs/tags/mfd-fixes-4.2
+    old: 0000000000000000000000000000000000000000
+    new: 36ef42ae964bdeec4734df419d93224892faf061
