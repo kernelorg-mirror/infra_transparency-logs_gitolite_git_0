@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 10 Aug 2015 14:44:39 -0000
-Message-Id: <160433262969.22617.3023861970955909176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 10 Aug 2015 14:47:54 -0000
+Message-Id: <160433262977.22617.12335146054136681339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/block-late-bio-splitting
-    old: 81b25b42c04830ad7934803f8cb086c6d38e64f0
-    new: 07c19e7839e86e40156ed663fc6f5ffbdd1440d0
+  - ref: refs/heads/dave-drm-fixes
+    old: 02bbc4dc6874df0e865aa0977f0046c5c1afd498
+    new: bdce3e7c729907e303396690b2b23b972c6717be
