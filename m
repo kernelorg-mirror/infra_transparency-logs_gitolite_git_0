@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 10 Aug 2015 14:41:59 -0000
-Message-Id: <160433262943.22617.7665182892285619222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 10 Aug 2015 14:42:21 -0000
+Message-Id: <160433262952.22617.12077141517113118017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/block-late-bio-splitting
-    old: d6df875bb65ef1ee10c91cf09cb58d009286321f
-    new: 81b25b42c04830ad7934803f8cb086c6d38e64f0
+  - ref: refs/heads/next
+    old: 4a9e5ca1a54a3cb4a5f85359f646638cec567607
+    new: cfd093bbb5fe84ec8c7bb069fe618159a8b601f5
