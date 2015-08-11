@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Tue, 11 Aug 2015 20:20:15 -0000
-Message-Id: <160433265402.22617.7170477538668116764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 11 Aug 2015 20:20:47 -0000
+Message-Id: <160433265409.22617.13476000441887099897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: b116d3d4588fe8b07caa7fb7d050fc590bd0c107
-    new: f74ba46479542dd040b3afe6fdf8dfef28cb51bf
+  - ref: refs/heads/pci/irq
+    old: 5f2269916b0e509f2926346b58209abfa8316143
+    new: 3e14675335a15e1a91573837a15ff3bbb50bc14f
