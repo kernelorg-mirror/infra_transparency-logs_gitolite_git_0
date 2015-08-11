@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 11 Aug 2015 18:01:07 -0000
-Message-Id: <160433265280.22617.5099560470875957835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Tue, 11 Aug 2015 18:18:46 -0000
+Message-Id: <160433265288.22617.1550773646154331373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/rtc-next
-    old: e4c3399bd4113e2ea05ad96da4167115dd48437c
-    new: f6cdc29110e3f6af97285d4fc3e56041067811f8
+  - ref: refs/heads/for-pci-v4.1
+    old: 7ffdb67d2d72bb0a65412340ce186fd56b163940
+    new: 8732fb8db62227c94de20d3236e6a36e82fa1054
