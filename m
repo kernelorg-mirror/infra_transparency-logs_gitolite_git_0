@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 11 Aug 2015 10:24:35 -0000
-Message-Id: <160433264306.22617.5889648688190925027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Tue, 11 Aug 2015 10:25:43 -0000
+Message-Id: <160433264314.22617.3167943906379267807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/master
-    old: 4227576726725a2c5f0e8c271769fbf0765b5b54
-    new: 9ce23516092475f14abbb8441d8af54f44b33b29
+  - ref: refs/heads/testing
+    old: 0b42c2863b3b9f79c42f0b877249007e5adfc921
+    new: 07a51cd3794960548627a27aae68c1446341db32
