@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 11 Aug 2015 09:21:42 -0000
-Message-Id: <160433264235.22617.13378509355508070601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 11 Aug 2015 09:39:06 -0000
+Message-Id: <160433264246.22617.2617189998591985963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/for-next
-    old: f7644cbfcdf03528f0f450f3940c4985b2291f49
-    new: af6c253b6158dd3ef82e0671842a57f6b5d719ba
+  - ref: refs/heads/perf/urgent
+    old: fed66e2cdd4f127a43fd11b8d92a99bdd429528c
+    new: 39dace397b43b18173622d6111d7972932df8c27
