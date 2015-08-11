@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Tue, 11 Aug 2015 22:22:56 -0000
-Message-Id: <160433265504.22617.8128961028327297947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 11 Aug 2015 22:30:12 -0000
+Message-Id: <160433265511.22617.3427413850741824753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/v4.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e84837c3908251707c7c161141fbf6173ee50c6a
-  - ref: refs/tags/v4.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1881e83be5b9d3ea40d7b72a81098c68d7577fdb
-  - ref: refs/tags/v4.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 52c056f2619406a65358601d23251c0b7fba8e0e
+  - ref: refs/heads/master
+    old: edf15b4d4b01b565cb5f4fd2e2d08940b9f92e2f
+    new: 58ccab91342c1cc1fe08da9b198ac5d763706c2e
