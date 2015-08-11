@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 11 Aug 2015 10:47:07 -0000
-Message-Id: <160433264380.22617.10205590796884740813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 11 Aug 2015 12:33:33 -0000
+Message-Id: <160433264391.22617.10367080760784602611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/for-linus-4.2
-    old: fcdf31a7c162de0c93a2bee51df4688ab0a348f8
-    new: c22fe519e7e2b94ad173e0ea3b89c1a7d8be8d00
+  - ref: refs/heads/perf/urgent
+    old: fed66e2cdd4f127a43fd11b8d92a99bdd429528c
+    new: 626d03e6e69ade39ac7f1ae15b9970e6b5ffa1d8
