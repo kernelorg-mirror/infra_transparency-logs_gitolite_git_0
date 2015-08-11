@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 11 Aug 2015 14:07:05 -0000
-Message-Id: <160433264575.22617.16377990267897835209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Tue, 11 Aug 2015 14:11:30 -0000
+Message-Id: <160433264584.22617.15002884313756371960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/ib-mfd-i2c-x86-watchdog-4.3
-    old: 0000000000000000000000000000000000000000
-    new: 2a7a0e9bf7b32e838d873226808ab8a6c00148f7
+  - ref: refs/heads/master
+    old: 443c0d7ed9d3815b3425ca12d65337d52b9a0c34
+    new: d3392f41f6d3cd0a034bd0aca47fabea2b47218e
