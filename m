@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 11 Aug 2015 13:59:37 -0000
-Message-Id: <160433264548.22617.4904757231421240141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Tue, 11 Aug 2015 14:00:54 -0000
+Message-Id: <160433264557.22617.5805330583786610414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 45bc1e960d6a0e4168c4a6c89e8efb1b482c14c7
-    new: 2776fdea7da7b1323b65f5a2fe4b945c1a4d3a17
+  - ref: refs/heads/v3.14-rt
+    old: 30bcf7e47d9cbce6a4fa058b34f3490183579f20
+    new: 9f65f14415cf5f78ec3d16e70ce133c1de691208
