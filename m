@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Tue, 11 Aug 2015 16:25:00 -0000
-Message-Id: <160433264883.22617.264615207796289088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 11 Aug 2015 16:24:58 -0000
+Message-Id: <160433264891.22617.4914622172508618386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: 1eaca97f95c7a2fb7ffe95638c21b7c7eaf9fa03
-    new: a64ead13d061653791eb87c30565d2f6e0d9edeb
+  - ref: refs/heads/for-next
+    old: 972a3045ec45a91173568f20b7f06502febc7833
+    new: c746ef1b64e96d5305d0ed079737dc167d9da455
