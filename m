@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 12 Aug 2015 14:53:18 -0000
-Message-Id: <160433266277.22617.2739230407960224232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 12 Aug 2015 15:08:51 -0000
+Message-Id: <160433266284.22617.18345040312488181083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/dm-4.3
-    old: 9081ee888cd2d58ad1ff1ff0e1226d38255d89f3
-    new: d2f3e298153de91c858b6bd29ce255e47063210e
+  - ref: refs/heads/am437x-add-arm-timers
+    old: c4dff312fb945de85e8edbf9b8a0b3a7ad74819f
+    new: cf2631e52d236fe2be67808e102d78c30826aecc
