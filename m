@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 12 Aug 2015 18:21:45 -0000
-Message-Id: <160433266539.22617.17586811984347427697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 12 Aug 2015 18:31:13 -0000
+Message-Id: <160433266548.22617.13196064517278480723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/irq/gic-irq-vcpu-affinity-v2
-    old: 0000000000000000000000000000000000000000
-    new: ea529dfc76ad50d39305ba1dd4cbed702b167cad
+  - ref: refs/heads/linux-3.10
+    old: 385ed299488ca26c650b99261a5924b1ba334661
+    new: cfcdef7fe516ba35466dff51b92f055733b4704d
