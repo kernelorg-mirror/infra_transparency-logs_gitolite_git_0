@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Wed, 12 Aug 2015 10:19:56 -0000
-Message-Id: <160433265926.22617.5907222305257147843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 12 Aug 2015 10:29:17 -0000
+Message-Id: <160433265935.22617.183754714982655453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 07a51cd3794960548627a27aae68c1446341db32
-    new: e69948a0a5309f3ef5715cb4ca7a9bd77d64e2cf
+  - ref: refs/heads/queue
+    old: f6596a60303f597e29416948a3cd3abf73fae378
+    new: f120cd6533d21075ab103ae6c225b1697853660d
