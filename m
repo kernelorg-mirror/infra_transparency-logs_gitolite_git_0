@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 12 Aug 2015 09:55:49 -0000
-Message-Id: <160433265875.22617.16554005504090679422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 12 Aug 2015 09:58:32 -0000
+Message-Id: <160433265883.22617.13599252934936613590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-linus-4.3
-    old: fbb57b089055dc8b6ac182c9717f94fc458a50a4
-    new: d09b9107c46e6798feef9f01bdb9846f71007392
+  - ref: refs/heads/master
+    old: 9ce23516092475f14abbb8441d8af54f44b33b29
+    new: 7fc9e0ec49ae66b9bd21bbf34c5ff677deb99b88
