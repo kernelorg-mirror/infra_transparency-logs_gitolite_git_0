@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 12 Aug 2015 18:58:47 -0000
-Message-Id: <160433266628.22617.15547271328412906194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Wed, 12 Aug 2015 19:12:58 -0000
+Message-Id: <160433266635.22617.16315164188991417126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: clrkwllms
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/fixes
-    old: 8f2777f53e3d5ad8ef2a176a4463a5c8e1a16431
-    new: 4f258a46346c03fa0bbb6199ffaf4e1f9f599660
+  - ref: refs/heads/master
+    old: 5f9f1e3fe327440a9d405f4af8feb16ff7a909eb
+    new: 6855394943356f01946df3b9161321c15afc2d73
