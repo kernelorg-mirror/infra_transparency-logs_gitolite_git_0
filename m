@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 11 Aug 2015 23:55:45 -0000
-Message-Id: <160433265645.22617.9236179397693795867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 12 Aug 2015 00:26:13 -0000
+Message-Id: <160433265652.22617.11062838911244423350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/clk-next
-    old: a86a1becb9a9f6bf656258a892babc8ca4cb01de
-    new: 3f953b20804f44c8d0f9d08570f9ab7d62353473
+  - ref: refs/heads/linux-3.4
+    old: 6c5c8d9a60702e02beedc2bd71396fdd50bdf919
+    new: 3659207c04eaf218d11718a84fafa3c99886db1c
