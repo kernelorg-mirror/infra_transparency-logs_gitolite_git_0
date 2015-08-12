@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Wed, 12 Aug 2015 19:12:58 -0000
-Message-Id: <160433266635.22617.16315164188991417126@gitolite.kernel.org>
+Date: Wed, 12 Aug 2015 19:13:10 -0000
+Message-Id: <160433266643.22617.2036464477266015783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: clrkwllms
 repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/master
-    old: 5f9f1e3fe327440a9d405f4af8feb16ff7a909eb
-    new: 6855394943356f01946df3b9161321c15afc2d73
+  - ref: refs/tags/v0.93
+    old: 0000000000000000000000000000000000000000
+    new: bb65160af9c7570a6ec4389239e53848c2ab61ec
