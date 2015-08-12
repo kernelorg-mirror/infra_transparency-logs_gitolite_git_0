@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 12 Aug 2015 12:50:20 -0000
-Message-Id: <160433266058.22617.6069942705557170992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/linux
+Date: Wed, 12 Aug 2015 12:58:44 -0000
+Message-Id: <160433266068.22617.10477133971258030577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: fbb57b089055dc8b6ac182c9717f94fc458a50a4
-    new: d09b9107c46e6798feef9f01bdb9846f71007392
+  - ref: refs/heads/integrity-next
+    old: 5bb077ed58b7e9daa3bfbed641618ba9132cb4fb
+    new: 0000000000000000000000000000000000000000
