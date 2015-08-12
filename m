@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 12 Aug 2015 01:38:06 -0000
-Message-Id: <160433265681.22617.6409201819503773187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 12 Aug 2015 01:44:14 -0000
+Message-Id: <160433265691.22617.8935746998058309019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/cpg-mstp-clock-domain-for-v4.3
-    old: 2daa8a5a8c0994893c2ca456303f0bf53e881cb9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ftrace/core
+    old: c93bf928fea22c61f6b5c04786b325c9bfbc0462
+    new: 9f61668073a8d80650622e792aff876db9ca23c6
