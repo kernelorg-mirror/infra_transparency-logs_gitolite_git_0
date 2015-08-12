@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Wed, 12 Aug 2015 04:22:22 -0000
-Message-Id: <160433265714.22617.6296249605205408113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 12 Aug 2015 05:06:35 -0000
+Message-Id: <160433265722.22617.344304160778087414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/next
-    old: 5ab16579020edb79e215b401399f88c7e07fdaf9
-    new: aa62efff65ba572814511efa68cb158fe9e960c4
+  - ref: refs/heads/dev-test
+    old: 48c098b1749357d8aa91ad3f58b4a130edd76094
+    new: 06f90d3757a6b7ff524cc112168488f31bbf830f
