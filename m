@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 12 Aug 2015 09:58:32 -0000
-Message-Id: <160433265883.22617.13599252934936613590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 12 Aug 2015 09:59:45 -0000
+Message-Id: <160433265893.22617.5244664595203938603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: 9ce23516092475f14abbb8441d8af54f44b33b29
-    new: 7fc9e0ec49ae66b9bd21bbf34c5ff677deb99b88
+  - ref: refs/tags/kvm-s390-next-20150812
+    old: 0000000000000000000000000000000000000000
+    new: 7fe845323600662676dc054bcd5b799824ccf47b
