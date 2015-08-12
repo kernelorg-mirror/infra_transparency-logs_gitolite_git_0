@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 12 Aug 2015 13:35:21 -0000
-Message-Id: <160433266165.22617.12101784620344916130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Wed, 12 Aug 2015 13:45:19 -0000
+Message-Id: <160433266174.22617.16021564108776382369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/master
-    old: b195df50400676bdeaacdca27051e1a71ccd570f
-    new: c1a0c66f231dcfd156cee1233709e62cb0a13378
-  - ref: refs/tags/next-20150812
-    old: 0000000000000000000000000000000000000000
-    new: 935f6874b07d464c4aeb4886ecde702c05bc51b5
+  - ref: refs/heads/next
+    old: 8229722e29da369a4e9512a5c18adb4028a7626b
+    new: 4cf8e8af8ac0a810f05ecc3fce440626b4dcb7e3
