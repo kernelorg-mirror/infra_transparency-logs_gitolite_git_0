@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Thu, 13 Aug 2015 18:15:03 -0000
-Message-Id: <160433268091.22617.15669994336935390673@gitolite.kernel.org>
+Date: Thu, 13 Aug 2015 18:23:32 -0000
+Message-Id: <160433268100.22617.7259910975411389468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,18 @@ service: git-receive-pack
 user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/heads/for-next
-    old: 23e200b8b47d96e238a5b329ba24920d0fcca709
-    new: a3f93b49c0404555d7e876ee9d65ba0161580485
-  - ref: refs/heads/v4.3-next/mach-samsung
-    old: 58c8866264d3242b6fd940079b3c2a64f1e00fb7
-    new: bdd2648e50508cbb2eb6d1c303e4d2d6d7505400
+  - ref: refs/tags/samsung-clk-driver
+    old: 0000000000000000000000000000000000000000
+    new: 27ec27c4c1d663121a3c0a3031c3ad268ae27a99
+  - ref: refs/tags/samsung-defconfig-new
+    old: 0000000000000000000000000000000000000000
+    new: 18e9f6c457b443d0ecf039b2840c6cf55a33d7e0
+  - ref: refs/tags/samsung-late-cpufreq-driver
+    old: 0000000000000000000000000000000000000000
+    new: ca54757b26fda8d578203cfd4976d7df67775150
+  - ref: refs/tags/samsung-late-dt
+    old: 0000000000000000000000000000000000000000
+    new: 3f12c08ebb39dd5e511c39519ebeabab3ed11687
+  - ref: refs/tags/samsung-soc
+    old: 0000000000000000000000000000000000000000
+    new: bb7bc225f03660ae2af7b91b1cd15d9d1319c275
