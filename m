@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Thu, 13 Aug 2015 07:13:18 -0000
-Message-Id: <160433267417.22617.3721822675055018294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 13 Aug 2015 07:16:05 -0000
+Message-Id: <160433267428.22617.1821359765413440527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 0b745db8a131b9b5e939ce0780a067ae68c29faa
-    new: a35ca1b7e359220770f6c5392ed8589dfc7d83d1
+  - ref: refs/heads/master
+    old: d5cf4023ebcbae13e14e3ab3c55cb744321b352e
+    new: e558017b558d2a477b68961b0da792d4346a01b4
