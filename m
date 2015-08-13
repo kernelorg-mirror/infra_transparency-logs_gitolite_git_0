@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 13 Aug 2015 08:06:50 -0000
-Message-Id: <160433267481.22617.8736452337173914200@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 13 Aug 2015 08:07:01 -0000
+Message-Id: <160433267488.22617.6002981596306060361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/omap-for-v4.3/soc-pt2
-    old: 0000000000000000000000000000000000000000
-    new: 38272114db204126f2c8cd8b3c63047878a293a2
+  - ref: refs/heads/sched-locking-for-linus
+    old: 9f40a51a35a0e1445cc4873251c3df2631eda294
+    new: 0000000000000000000000000000000000000000
