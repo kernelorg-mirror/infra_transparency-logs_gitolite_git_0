@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Fri, 14 Aug 2015 22:25:19 -0000
-Message-Id: <160433269577.22617.2159033852394555129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 14 Aug 2015 22:33:39 -0000
+Message-Id: <160433269587.22617.6003107906006688017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/kexec-hikey
-    old: 0000000000000000000000000000000000000000
-    new: ad103c8e5bfe8abaf15ffa0a37fe923541430faa
+  - ref: refs/tags/for-linus
+    old: 589bd68920762b8c6fc5d123756baec106b462f3
+    new: ce3d37dc1f4a001e89b67894282c4b1fb0f03b7e
