@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 14 Aug 2015 07:14:00 -0000
-Message-Id: <160433268922.22617.1612844112891497517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Fri, 14 Aug 2015 07:14:38 -0000
+Message-Id: <160433268930.22617.4322230575358690401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/x86-urgent-for-linus
-    old: 37868fe113ff2ba814b3b4eb12df214df555f8dc
-    new: 4809146b86c3d41ce588fdb767d021e2a80600dd
+  - ref: refs/heads/next
+    old: e4fc02f24c223ee8d668bf2d39bb8a2dbd61b40e
+    new: 0e38c35815f50e5a347977d76fb5eb4c3bf020b5
