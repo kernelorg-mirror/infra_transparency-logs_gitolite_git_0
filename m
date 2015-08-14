@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 14 Aug 2015 09:16:37 -0000
-Message-Id: <160433269000.22617.5122372742936932932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 14 Aug 2015 09:24:04 -0000
+Message-Id: <160433269008.22617.12554108281385883323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/for-next
-    old: 505936131ea71ec998344355f7e5e8af8d6b15dc
-    new: 929550b9f9f870d73489df98318a740183c2e955
+  - ref: refs/tags/mmotm-2015-08-13-15-29
+    old: 0000000000000000000000000000000000000000
+    new: 7dec9e549391702f42b06b331b2032c46e966f9c
