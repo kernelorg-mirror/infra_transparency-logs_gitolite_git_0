@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 14 Aug 2015 15:51:18 -0000
-Message-Id: <160433269200.22617.1354714524648228624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Fri, 14 Aug 2015 16:00:12 -0000
+Message-Id: <160433269211.22617.14854572500516234990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/tags/mac80211-next-for-davem-2015-08-14
-    old: 0000000000000000000000000000000000000000
-    new: 1da88b54515f6fa4b2b3e8effb81e963a42aaf8d
+  - ref: refs/heads/marvell/rtc
+    old: 5596ad246e25c6ffcfceba903aed120a409abb2f
+    new: e473ff0fe8548941ef67bf956a6b7943f4663ab1
