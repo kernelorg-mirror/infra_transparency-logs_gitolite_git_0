@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Fri, 14 Aug 2015 11:22:21 -0000
-Message-Id: <160433269032.22617.8596367185983175506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 14 Aug 2015 12:01:53 -0000
+Message-Id: <160433269039.22617.8949766026609092800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 22d4605ae647db5d90c88d9f66164c66867334ed
-    new: da458fd177570a96606747524d6221f36a029763
+  - ref: refs/heads/modsign-pkcs7
+    old: e9a5e8cc55286941503f36c5b7485a5aa923b3f1
+    new: 7567912d90463b28670c79b857cd579dd3653d68
+  - ref: refs/heads/modsign-pkcs7-2
+    old: 0c015088ed2bbe6d42728b7f71855cb429d11ea3
+    new: 7567912d90463b28670c79b857cd579dd3653d68
