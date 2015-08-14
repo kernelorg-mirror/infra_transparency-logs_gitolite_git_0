@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 14 Aug 2015 03:10:20 -0000
-Message-Id: <160433268676.22617.6049116675992423018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Fri, 14 Aug 2015 03:20:55 -0000
+Message-Id: <160433268687.22617.18160235521962435526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/for-testing
-    old: d4eaacc08c21bd1154ea041ca1178ed117e57346
-    new: b1015ff3dfabc10f87080d534fe915a0bb883c55
+  - ref: refs/heads/ci-for-usb-next
+    old: ac783d5023e1b8ec380837b3a061bebbc8fa227b
+    new: 96625eadca1bb8832fb502f0899a543695f1ba35
