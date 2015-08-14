@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Fri, 14 Aug 2015 12:18:54 -0000
-Message-Id: <160433269057.22617.2588527574391974054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Fri, 14 Aug 2015 13:16:22 -0000
+Message-Id: <160433269070.22617.11420675979131660656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: da458fd177570a96606747524d6221f36a029763
-    new: 8f486b88993b2801e2a68614c61aa9478670361b
+  - ref: refs/heads/stable-3.12-queue
+    old: a35ca1b7e359220770f6c5392ed8589dfc7d83d1
+    new: 20628fb97574da66fc3e6afbc49c69e91358991d
