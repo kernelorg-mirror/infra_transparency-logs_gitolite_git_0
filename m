@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sat, 15 Aug 2015 01:50:52 -0000
-Message-Id: <160433270048.22617.6235239426473413867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sat, 15 Aug 2015 01:52:34 -0000
+Message-Id: <160433270056.22617.1337931705249918178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/staging-testing
-    old: 049fbd9fcc848b667d9658618a4c09c706410813
-    new: 94a99b46116e82aee359265a1ce48ebffe37a479
+  - ref: refs/heads/libnvdimm-for-next
+    old: f6ef5a2a50816b58e3126206de13d0b9fdf89df5
+    new: d6028eab7c0ae0bbfaf2c05ddc5a7bdf522e7ca4
