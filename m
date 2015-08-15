@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 15 Aug 2015 02:24:52 -0000
-Message-Id: <160433270173.22617.1740320839383778172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Sat, 15 Aug 2015 02:25:01 -0000
+Message-Id: <160433270180.22617.15064675130400290327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/fix/rt5677
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/debugfs
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dynamic-pcm
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/hdmi
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
+  - ref: refs/heads/fix/rbtree
+    old: 8ef9724bf9718af81cfc5132253372f79c71b7e2
     new: 0000000000000000000000000000000000000000
