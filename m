@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Sat, 15 Aug 2015 03:11:13 -0000
-Message-Id: <160433270224.22617.11224872597266464952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 15 Aug 2015 03:37:10 -0000
+Message-Id: <160433270233.22617.16796573726834691588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/next
-    old: 0e38c35815f50e5a347977d76fb5eb4c3bf020b5
-    new: 3e5f206c00f73f535c914eedc8b91f424c5a14ab
+  - ref: refs/heads/staging-testing
+    old: e235727173626edf87c63b415d0363b411da299e
+    new: 93dee8eea02aefebe2d21128b5f742afe6671f23
