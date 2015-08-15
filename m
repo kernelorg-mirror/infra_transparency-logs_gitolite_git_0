@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Sat, 15 Aug 2015 01:27:48 -0000
-Message-Id: <160433269950.22617.17036803091641674729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 15 Aug 2015 01:35:15 -0000
+Message-Id: <160433269960.22617.1906842592096668519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/next
-    old: 74fefb9fe7fbb48accc82275227f77b0473d7781
-    new: 1afb9c539daebc2c8a7b33d0e0b8fc9f74671b02
+  - ref: refs/heads/staging-testing
+    old: 13d825edd4441dd3453de58d1bd2ade44d5ad2ab
+    new: 5babc1bc4d18f780200e3a794d2d553c6684554c
