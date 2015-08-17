@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 17 Aug 2015 18:34:11 -0000
-Message-Id: <160433271666.22617.12974960351500656416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 17 Aug 2015 19:07:23 -0000
+Message-Id: <160433271673.22617.2987077849728348728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/staging-testing
-    old: 2b5f12eac0ce4e6ffa5788400750da0a60fe8678
-    new: c4f83a5571981c92b028c8e9a9da827598905059
+  - ref: refs/heads/master
+    old: 755e3274aeee2561e4b535a42a5dcf21aa27cd1e
+    new: c2c32c428d4a6621d4026ff8a16729f96334932d
