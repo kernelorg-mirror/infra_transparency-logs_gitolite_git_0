@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 17 Aug 2015 11:24:15 -0000
-Message-Id: <160433271299.22617.12994045562465156702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Mon, 17 Aug 2015 11:50:30 -0000
+Message-Id: <160433271310.22617.2107022366216813324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/rtc-testing
-    old: 80f85d87f4ce535086527c459f3435faff92a071
-    new: 8db49af110ebf7617aa69b0ff636a9587bef9305
+  - ref: refs/heads/master
+    old: 58268e58e63550e24dee7d6125078ab2a2a22272
+    new: 9129c26da1711aba1e6295c28de8814301869732
