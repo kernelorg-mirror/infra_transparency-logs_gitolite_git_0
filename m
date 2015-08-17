@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 17 Aug 2015 14:51:58 -0000
-Message-Id: <160433271416.22617.6285078984090470297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 17 Aug 2015 14:52:26 -0000
+Message-Id: <160433271425.22617.15733384120268305131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/pinctrl-for-v4.4
-    old: a5ae4106e854dd255a7c236688079cc800b7fd33
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/tmp.perf/intel_pt
+    old: 399bb2d2dd378f345660f108184570c34d9f3ed5
+    new: 5efb1d5489520ce72232bbc28e9156f0ebddc44e
