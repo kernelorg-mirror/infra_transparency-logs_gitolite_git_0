@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 17 Aug 2015 20:09:48 -0000
-Message-Id: <160433271869.22617.15088387894274574821@gitolite.kernel.org>
+Date: Mon, 17 Aug 2015 20:49:05 -0000
+Message-Id: <160433271881.22617.2982244467709294601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,6 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/fix/rt5677
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/debugfs
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dynamic-pcm
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/hdmi
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/davinci-vcif
+    old: 0000000000000000000000000000000000000000
+    new: 553de19a0e2f21809bc3864d40308864652521eb
