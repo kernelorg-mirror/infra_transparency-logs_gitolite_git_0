@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Mon, 17 Aug 2015 13:03:27 -0000
-Message-Id: <160433271332.22617.2030386907367301384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 17 Aug 2015 13:43:15 -0000
+Message-Id: <160433271344.22617.12345009584386253664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: 9129c26da1711aba1e6295c28de8814301869732
-    new: dd43c4e92fbb135dcbf02845578db60be56a453a
+  - ref: refs/heads/for-next
+    old: 361c1066c939a88e3bb59364f47055b2a5fb3fd4
+    new: 6e146f5c41da7e9601fe92fb4d06b45431dbf95b
