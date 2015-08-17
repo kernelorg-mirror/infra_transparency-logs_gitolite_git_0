@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 17 Aug 2015 13:45:39 -0000
-Message-Id: <160433271354.22617.6770328148936666482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 17 Aug 2015 13:57:03 -0000
+Message-Id: <160433271365.22617.17778067833844673204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/devel
-    old: 929550b9f9f870d73489df98318a740183c2e955
-    new: a0a8bcf4670c2c696e6e83742539a5e0dd7a62d6
+  - ref: refs/heads/hwmon-staging
+    old: 8c7aca68b0211101510152ea5f2ddf046e2790d3
+    new: d0223b7d9e40aa7e0c2c1004be7b59a2a3b20339
