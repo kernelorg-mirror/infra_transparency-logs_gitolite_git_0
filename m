@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 18 Aug 2015 21:47:44 -0000
-Message-Id: <160433273152.22617.17461339063295762866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Tue, 18 Aug 2015 21:52:14 -0000
+Message-Id: <160433273162.22617.688593253385086043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/for-next
-    old: d073988e8433aadd06ffba4cc156413a8119024e
-    new: e9b1815cbe3af65181350799a92137aab851cb7a
-  - ref: refs/heads/next/defconfig
-    old: 5446584eeba48ae357435388fb39f35ee9e5d851
-    new: eab5a3184d60ad1cb41cf3ef094fd3595f6c607d
-  - ref: refs/heads/cros/ec-config
+  - ref: refs/heads/block/for-linus
+    old: f3f5da624e0a891c34d8cd513c57f1d9b0c7dadc
+    new: e162b219ae6a64be353f254bd4ba1c9627c67749
+  - ref: refs/heads/review-blkcg-for-jens
     old: 0000000000000000000000000000000000000000
-    new: 91f9e98e0d5e428b354bc005ad9d1ed755bb6472
+    new: 6e402024e4047482480f861e815a331780bfd2ae
