@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 18 Aug 2015 22:14:20 -0000
-Message-Id: <160433273213.22617.16770907351338445478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+Date: Tue, 18 Aug 2015 22:30:27 -0000
+Message-Id: <160433273221.22617.10263481875719781124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: tyhicks
+repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
 changes:
-  - ref: refs/heads/dev-queue
-    old: 00eb7c48a8f5f5532d14f4bcc997fada805eb1bb
-    new: d97de67b90810eb74e06a3ab01c11d74cf3c5325
+  - ref: refs/heads/next
+    old: 6d65261a09adaa374c05de807f73a144d783669e
+    new: 0dad87fcb732691bfd3183acccda6709e1e759ca
