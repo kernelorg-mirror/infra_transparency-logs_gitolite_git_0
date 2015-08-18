@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Tue, 18 Aug 2015 04:48:35 -0000
-Message-Id: <160433272235.22617.17393712201793781716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 18 Aug 2015 05:46:54 -0000
+Message-Id: <160433272243.22617.11609766787346157178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-rafael
-    old: 1d75d6809f875a8a0eb2c944d2857c935d709ceb
-    new: 6748cb284bc0be11c5725a4564448941ccd724c4
+  - ref: refs/heads/x86/entry
+    old: 195a117569580c318de9a75b9b98e899e13cf4b9
+    new: 295c223edb60030d782b00dbb9836a50e9ca5149
