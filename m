@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 18 Aug 2015 13:32:40 -0000
-Message-Id: <160433272497.22617.2791965892040246762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 18 Aug 2015 13:48:22 -0000
+Message-Id: <160433272505.22617.8322332127031140216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/timers/urgent
-    old: 54d46b7fbcbd00fe4b20a27208e5909facc714e3
-    new: d0023a1448abdcc892b8bca631e74bb1888efd02
+  - ref: refs/heads/leds-fixes-for-3.19
+    old: 0c86ac2c50647451d6a70dc900f8bb0ee3d485d9
+    new: 0000000000000000000000000000000000000000
