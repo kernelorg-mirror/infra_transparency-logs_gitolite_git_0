@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 18 Aug 2015 17:10:30 -0000
-Message-Id: <160433272802.22617.5255487559896554096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Tue, 18 Aug 2015 17:20:18 -0000
+Message-Id: <160433272809.22617.6926830665543787458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/tags/dmaengine-fix-4.2-rc8
-    old: 0000000000000000000000000000000000000000
-    new: b7a817d174597a715cb599e94696d21a171756eb
+  - ref: refs/heads/master
+    old: 0e1c454a80bc9f1516ebc910ceb257bc6733e6b4
+    new: 8a78a3b7d31b7e7346115e45235108a7ffb7ec85
