@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 18 Aug 2015 17:21:12 -0000
-Message-Id: <160433272816.22617.7644203672998566797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 18 Aug 2015 17:43:39 -0000
+Message-Id: <160433272823.22617.6426485250328020333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/dev-test
-    old: a561ba77aad00436216bbb8cc96a57063bb1ce95
-    new: 8e67404fe9e85ac3dd062249476286f0fc7eb4e7
+  - ref: refs/heads/master
+    old: 2af0a709134f842b67151d6b97d512184fcc4ad6
+    new: ce177c17aced9eba8a8f942ebab8d665038c0e60
