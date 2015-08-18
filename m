@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 18 Aug 2015 01:48:54 -0000
-Message-Id: <160433272158.22617.3476934189151813059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 18 Aug 2015 02:41:05 -0000
+Message-Id: <160433272166.22617.5900691979917132309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/hwmon-staging
-    old: 7c31b1a08b78ddbcd0da888c561825a0459440f5
-    new: c3e436d68219d9cade6fc6424b772eac011971cc
+  - ref: refs/heads/master
+    old: dd43c4e92fbb135dcbf02845578db60be56a453a
+    new: 6c3af955935223217f23ef0ae672d3842418ec50
