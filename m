@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
-Date: Tue, 18 Aug 2015 22:30:27 -0000
-Message-Id: <160433273221.22617.10263481875719781124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 18 Aug 2015 22:50:02 -0000
+Message-Id: <160433273229.22617.6983124684631394239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tyhicks
-repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/next
-    old: 6d65261a09adaa374c05de807f73a144d783669e
-    new: 0dad87fcb732691bfd3183acccda6709e1e759ca
+  - ref: refs/heads/for-4.3/blkcg
+    old: 0000000000000000000000000000000000000000
+    new: 69d7fde5909b614114343974cfc52cb8ff30b544
