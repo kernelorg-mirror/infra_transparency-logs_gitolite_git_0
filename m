@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 19 Aug 2015 16:23:51 -0000
-Message-Id: <160433273828.22617.14177177360628003433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 19 Aug 2015 16:28:43 -0000
+Message-Id: <160433273836.22617.13499422750767785417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: c9801d8296b0c3852fcd4a1a1fb5f77a7b2bf87e
-    new: 1d75107c5cbca52b1266bb80fdf49183b51bbdcf
+  - ref: refs/tags/asoc-v4.2-disable-topology
+    old: 0000000000000000000000000000000000000000
+    new: c2718edb00c047b03d8b2a366416de8c21ee6a08
