@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 19 Aug 2015 05:11:14 -0000
-Message-Id: <160433273351.22617.11948134094188683113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 19 Aug 2015 05:37:06 -0000
+Message-Id: <160433273363.22617.7750753584345001346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 7ccb0a9917a511de1d5f92980f26885484d9a914
+    new: 75da5131a630ff9db42c8ded216dbc52aa960946
   - ref: refs/heads/master
-    old: 287b3beb7053fc2545352a412b75e02971aa42ba
-    new: 0f69a38737538c8a265f75d26996818f98c899e4
+    old: d8d8f7b177249e9cfc2194a6a5d418fc88bb99dc
+    new: 544ce0056f70674380feef482194ee92de56f49e
