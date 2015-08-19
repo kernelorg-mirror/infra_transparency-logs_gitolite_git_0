@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 19 Aug 2015 16:37:58 -0000
-Message-Id: <160433273869.22617.11635242178254613167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Wed, 19 Aug 2015 17:17:58 -0000
+Message-Id: <160433273880.22617.8221547345407968896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/topic/qcom-smd
-    old: da65e367b67e15fc41cbf646c506c802dd5213b7
-    new: 5a286aae3d2c6e494fbcafdf4e911e2e976562a8
+  - ref: refs/heads/master
+    old: adca3c38d807b341a965d0aba8721d0784d8471b
+    new: aaee24accb9e374c04eb9672d5324160626462c5
