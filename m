@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 19 Aug 2015 16:33:35 -0000
-Message-Id: <160433273851.22617.15922437100904377204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 19 Aug 2015 16:37:37 -0000
+Message-Id: <160433273858.22617.3902953746211792219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: 59a51a6b4b94ed6a11279b78a547e22d4b194c70
-    new: e24b6c03a17b20fb6473b3679f7423fae5731d05
-  - ref: refs/heads/master
-    old: d308a36abc09117e20082a87fa5aaf31c523e3bf
-    new: 2f268a4d69b23ae38245c94f5be031cdfdae2db3
+  - ref: refs/heads/topic/rockchip
+    old: 86059653ea7ca7b30ed25d6bec5807ba59a4f2e6
+    new: ebb75c0bdba238013976b53e256f8d13216304e4
+  - ref: refs/heads/fix/arizona
+    old: 0000000000000000000000000000000000000000
+    new: 1cf5a330c05ae37a0a98ac7c9800a6f50d5579ec
