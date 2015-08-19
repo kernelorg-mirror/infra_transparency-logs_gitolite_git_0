@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 19 Aug 2015 03:05:28 -0000
-Message-Id: <160433273296.22617.13755685171292619358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 19 Aug 2015 03:10:01 -0000
+Message-Id: <160433273307.22617.13017394090049338540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/staging-testing
-    old: 507d7fc56154031a1d023d74e02ed9d3c4f4da31
-    new: 415bcb5c6eff630967baa4e671cebe883d83ee79
+  - ref: refs/heads/usb-next
+    old: 02dc2723f2b0b94bb3e47c08e1543b84b1836086
+    new: 44840dec6127e4d7c5074f75d2dd96bc4ab85fe3
