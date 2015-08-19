@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 19 Aug 2015 12:34:53 -0000
-Message-Id: <160433273601.22617.12470191278787007899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 19 Aug 2015 12:36:05 -0000
+Message-Id: <160433273609.22617.5663992364217300642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/next
-    old: 2727b5c88d454c6b75287a590edd3744c6374108
-    new: b776fbaea280916fcdaa69bd9aef959aa3691e19
+  - ref: refs/heads/master
+    old: dfa2755aba18b9ab2affa2ae0b673bed372c58dd
+    new: 1aba9ab44409ccd32240de10141ae5ea4eccf554
