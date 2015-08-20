@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 20 Aug 2015 22:06:07 -0000
-Message-Id: <160433275405.22617.1180031465411889036@gitolite.kernel.org>
+Date: Thu, 20 Aug 2015 22:06:18 -0000
+Message-Id: <160433275416.22617.10953388476913406434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/vsyscall
-    old: 3611afcfb3df858102bc26aa7ff651c0ad92131c
-    new: 17eae233b1e70a06426598fcfd205f0032d9abb0
+  - ref: refs/heads/yama/errors
+    old: 25dd638237a414a22fad23b1ee469000d8b14866
+    new: 874632afdefb66117ce8d3f4fbeeb28709cf69a7
