@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Thu, 20 Aug 2015 17:34:35 -0000
-Message-Id: <160433274668.22617.9202730164750067211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 20 Aug 2015 17:52:02 -0000
+Message-Id: <160433274675.22617.9696149384922529291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/next-merge
-    old: 0000000000000000000000000000000000000000
-    new: 32cf3e1f69b02f4dde97d2e0b949a8c75702e5e6
+  - ref: refs/heads/dev-test
+    old: 8e67404fe9e85ac3dd062249476286f0fc7eb4e7
+    new: f0fce78dde63466c91affe8987bda9eabe335eae
