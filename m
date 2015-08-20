@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Thu, 20 Aug 2015 13:12:23 -0000
-Message-Id: <160433274460.22617.13188746851242745027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 20 Aug 2015 13:38:01 -0000
+Message-Id: <160433274467.22617.13121732171833689733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 66376bcaeb4c6274ca2cf6b885773ed4f75a06f0
-    new: b805d16c96f715df3292c3704eea3c000019a7a0
+  - ref: refs/heads/for-next
+    old: af6c253b6158dd3ef82e0671842a57f6b5d719ba
+    new: 090749502ff20d7d9ec244036fe636b6bf0433b6
