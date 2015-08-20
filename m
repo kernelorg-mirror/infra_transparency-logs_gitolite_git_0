@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 20 Aug 2015 06:32:54 -0000
-Message-Id: <160433274255.22617.12730732491801404435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 20 Aug 2015 06:46:30 -0000
+Message-Id: <160433274265.22617.13945043000544988963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/for-linus
-    old: ae9c02b421139c4c44340b019e250a9969a91613
-    new: 7dfffb9541bca80bbf8df1869564f9220ee150d2
-  - ref: refs/heads/next
-    old: f337a044b9acbf7bb288d01cf70c06ad8a7ba8bf
-    new: f6aa26bc7f75e0ecc725a48823617c3064045043
+  - ref: refs/heads/for-next
+    old: 4e0e96af8b32a79608f5e3cac73c8f5b2e6baf90
+    new: 8773512d833bac28e3ff117bbdfea24db57a2fa4
