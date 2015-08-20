@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/blktrace
-Date: Thu, 20 Aug 2015 16:50:02 -0000
-Message-Id: <160433274621.22617.15011018191035351398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Thu, 20 Aug 2015 16:53:06 -0000
+Message-Id: <160433274631.22617.8776731363597834575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/blktrace
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: 88d38b4d0a5b33332fa80d7028a87c0717bb5d75
-    new: 2564a6029e55d6a0507ebb28a5a01f5dffb0bd56
+  - ref: refs/heads/integration-4.3
+    old: 46cd28555ffaa40162290dba203daad0ff6f7abd
+    new: b84b8390d6009cde5134f775a251103c14bbed74
