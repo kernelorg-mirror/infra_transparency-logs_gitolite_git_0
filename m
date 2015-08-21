@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Fri, 21 Aug 2015 19:59:25 -0000
-Message-Id: <160433276346.22617.8506566525912120371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Fri, 21 Aug 2015 20:58:31 -0000
+Message-Id: <160433276353.22617.17672452497952573465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/heads/master
-    old: 62423b6e29411bae212e5890e491dd9638f0c36b
-    new: a5d12b9fdcee05c0734adfb1a83baface44ffd08
+  - ref: refs/heads/mm-pagealloc-watermarks-v3r6
+    old: 0000000000000000000000000000000000000000
+    new: 1863a8013ec20696fc9aee818f4ab84bc76fb8e2
