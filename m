@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 21 Aug 2015 08:48:17 -0000
-Message-Id: <160433275746.22617.7736210118768215284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 21 Aug 2015 09:00:58 -0000
+Message-Id: <160433275756.22617.17858976570034365876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
   - ref: refs/heads/for-next
-    old: 2a17d7e80f1df44d6b94c3696d5eda44fe6638a8
-    new: b06ece93cf96b430587e77e01053b2b8f99cb750
+    old: 0000000000000000000000000000000000000000
+    new: fb4ac62e0632ab575eca9e611b5f5a0b55c058dc
