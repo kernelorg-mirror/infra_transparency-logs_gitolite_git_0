@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 21 Aug 2015 16:06:29 -0000
-Message-Id: <160433275991.22617.17354364928599963388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 21 Aug 2015 16:07:29 -0000
+Message-Id: <160433276001.22617.10176459126958820793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: d1a37a8b1372fa20bd01e256bd846c15a51e93c3
-    new: e6482457207bc47a4330b8d3e11cb47d71c38031
+  - ref: refs/heads/tegra/dt
+    old: 6909c6632fdbea441b5077b4f882c0bf4b71997e
+    new: 0000000000000000000000000000000000000000
