@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 21 Aug 2015 17:29:54 -0000
-Message-Id: <160433276241.22617.16044780627592557125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 21 Aug 2015 17:43:01 -0000
+Message-Id: <160433276248.22617.7246644843212216572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/for-next
-    old: fa4f18b4f402d3654415935511d8e0bb51a102b7
-    new: f09d4f26f6192ec9b060047cc7126e01980bb36c
-  - ref: refs/heads/master
-    old: eda52c82fe373832ca37d97a132c4c2d8b2746c3
-    new: a8d669cc5e6eb7aefe56849f45381531b149f64c
+  - ref: refs/heads/topic/doc
+    old: b486afbd1baf796a9e4b793b2f9121c12e1469af
+    new: c5f58f2d700ef484fc2fbaa9c624c6076109f989
+  - ref: refs/heads/topic/i2c
+    old: 0000000000000000000000000000000000000000
+    new: 9c9f7f675970ba1b888272f016157de21f69e7e2
