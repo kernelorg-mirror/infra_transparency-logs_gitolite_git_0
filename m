@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Fri, 21 Aug 2015 10:48:35 -0000
-Message-Id: <160433275837.22617.2617446813298531633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
+Date: Fri, 21 Aug 2015 11:18:26 -0000
+Message-Id: <160433275844.22617.3142225902679059299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux
 changes:
-  - ref: refs/tags/sound-4.2
+  - ref: refs/heads/selinux-wip
     old: 0000000000000000000000000000000000000000
-    new: 0d150c56dc6cbd9f9129302c3a509fbe78474322
+    new: 1a42a2b881e7847b3a98d6129f56270ca61a8cf7
