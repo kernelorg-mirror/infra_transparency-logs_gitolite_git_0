@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Fri, 21 Aug 2015 16:50:05 -0000
-Message-Id: <160433276175.22617.4655620326968200190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 21 Aug 2015 16:59:20 -0000
+Message-Id: <160433276182.22617.13165162076271390293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: ab3452a4da373944c3435ca33ec4604920a516f8
-    new: 02387b5f25bdba668c7fe2618697bae24f973667
+  - ref: refs/tags/pci-v4.2-fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: b3a00ff2defcaedab4605043c00048783d979a0c
