@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Sun, 23 Aug 2015 15:25:16 -0000
-Message-Id: <160433276938.22617.4659689283895704597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sun, 23 Aug 2015 15:59:53 -0000
+Message-Id: <160433276948.22617.566072583482522948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/dave-drm-next
-    old: 294947a5c7f6d228b70fcc51a89527e74a38a2c5
-    new: 44790462d041d3037d60b3bf88f30837a72006ff
+  - ref: refs/tags/scsi-fixes
+    old: 1603a6c3f3f753e78d87a19b595426b478de53ca
+    new: bdcacac56235363070362e77c0dcc000ba45b114
