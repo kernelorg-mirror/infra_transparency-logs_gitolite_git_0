@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 24 Aug 2015 20:32:30 -0000
-Message-Id: <160433277842.22617.15492149258800031765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 24 Aug 2015 20:50:02 -0000
+Message-Id: <160433277852.22617.17079715929617938673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/am437x-add-arm-timers
-    old: 39e8e13e083a5d5f42bed4eb2a19f2f32c44608c
-    new: 4e89f5242af32e0482ecd490368252dc58bcff8e
+  - ref: refs/heads/for-4.3/sg
+    old: db0fa0cb015794dd19f664933d49c6ce902ec1e1
+    new: f8bcbe62acd0e1ce9004b83e98a4af87ae385dcf
+  - ref: refs/heads/for-next
+    old: 1f8c703f92d39bcac2d766d566a21d92aa0f4b51
+    new: e34a5b3c2f88c211c293dcaba916a03fb49b2cf1
