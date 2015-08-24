@@ -1,34 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Mon, 24 Aug 2015 18:41:20 -0000
-Message-Id: <160433277734.22617.3720646894018908110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 24 Aug 2015 18:53:08 -0000
+Message-Id: <160433277745.22617.15399870112244679792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/v4.2-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 7e67591243ec4ae951e69811b6b155c2c2ca8447
-  - ref: refs/tags/v4.2-rc3
-    old: 0000000000000000000000000000000000000000
-    new: a0ff0d2281af2d44f49e2b8f05199778c152a6a4
-  - ref: refs/tags/v4.2-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e84837c3908251707c7c161141fbf6173ee50c6a
-  - ref: refs/tags/v4.2-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1881e83be5b9d3ea40d7b72a81098c68d7577fdb
-  - ref: refs/tags/v4.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 52c056f2619406a65358601d23251c0b7fba8e0e
-  - ref: refs/tags/v4.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: abb8a3b0b6fdb4f9ffe6fa90109a0f5ec0a4754d
-  - ref: refs/tags/v4.2-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 3ea11d4a2e3e1fad39c07dfc1ce8c952cec0a2c4
+  - ref: refs/heads/experimental
+    old: 518e4f1e9c71f265b7f8959e28c2119f09c1a21d
+    new: 20f34145cfbba04b44b8fbd29689bdcc0ab0b303
