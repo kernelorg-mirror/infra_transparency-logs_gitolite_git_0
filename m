@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 24 Aug 2015 11:50:47 -0000
-Message-Id: <160433277454.22617.8243934232921831845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 24 Aug 2015 12:01:57 -0000
+Message-Id: <160433277465.22617.6986817513335057562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 1ef981bcd18de26dc78bc79f092d6f4bb25e0e8f
-    new: a074b68fbe33158db1300f1da53292d7ec1d11ef
-  - ref: refs/tags/next-20150824
-    old: 0000000000000000000000000000000000000000
-    new: 8887383c3cb3e9d2063070fe05248f995bf87316
+  - ref: refs/heads/for-4.3/upstream
+    old: 3af4e5a95184d6d3c1c6a065f163faa174a96a1d
+    new: c9b57724b38d4c1555ee49418be3d76801e3327c
+  - ref: refs/heads/for-next
+    old: 14abe2e13099adb59109056a65742bff7d4d6300
+    new: 8e433b666751bee42390382c192f683b153be1a2
