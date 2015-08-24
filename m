@@ -1,19 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 24 Aug 2015 18:31:45 -0000
-Message-Id: <160433277723.22617.8204736856704360761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
+Date: Mon, 24 Aug 2015 18:41:20 -0000
+Message-Id: <160433277734.22617.3720646894018908110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: stefanr
+repo: pub/scm/linux/kernel/git/ieee1394/linux1394
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: b94deee83d72a087f71df9a2676b574151abd151
-    new: 9639dd22e79d75974567da5a60be740004d1079e
-  - ref: refs/heads/master
-    old: f7644cbfcdf03528f0f450f3940c4985b2291f49
-    new: c13dcf9f2d6f5f06ef1bf79ec456df614c5e058b
+  - ref: refs/tags/v4.2-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 7e67591243ec4ae951e69811b6b155c2c2ca8447
+  - ref: refs/tags/v4.2-rc3
+    old: 0000000000000000000000000000000000000000
+    new: a0ff0d2281af2d44f49e2b8f05199778c152a6a4
+  - ref: refs/tags/v4.2-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e84837c3908251707c7c161141fbf6173ee50c6a
+  - ref: refs/tags/v4.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1881e83be5b9d3ea40d7b72a81098c68d7577fdb
+  - ref: refs/tags/v4.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 52c056f2619406a65358601d23251c0b7fba8e0e
+  - ref: refs/tags/v4.2-rc7
+    old: 0000000000000000000000000000000000000000
+    new: abb8a3b0b6fdb4f9ffe6fa90109a0f5ec0a4754d
+  - ref: refs/tags/v4.2-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 3ea11d4a2e3e1fad39c07dfc1ce8c952cec0a2c4
