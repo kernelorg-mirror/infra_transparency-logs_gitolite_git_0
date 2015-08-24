@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Mon, 24 Aug 2015 14:58:36 -0000
-Message-Id: <160433277618.22617.871495819021543090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 24 Aug 2015 15:10:52 -0000
+Message-Id: <160433277629.22617.3598968417892816410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/for-next
-    old: b96186394ba162d11f7e3dc739f7c3b01c951fcb
-    new: afa50c336d92db06ccad1439fb5d7b94a5c1f79d
-  - ref: refs/heads/kbuild
-    old: 5b733faca671756dd41b7e24584374e2b1fc3c4d
-    new: d179e22762fd38414c4108acedd5feca4cf7e0d8
+  - ref: refs/heads/master
+    old: 73452f88dc2e4482b95f3c06c1d5766f54a40191
+    new: c3958e0a6f9e3c9b109aabc4f89c214abd9c9b62
