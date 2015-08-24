@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 24 Aug 2015 21:37:58 -0000
-Message-Id: <160433277912.22617.16074465021904212277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Mon, 24 Aug 2015 21:48:27 -0000
+Message-Id: <160433277919.22617.9155230702406029214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/cap_ambient
-    old: d907a199125d5dbfd8370079a6ac1af8777155a3
-    new: 34bb48e3d413856b970bc8a519211f839b6f595c
+  - ref: refs/heads/master
+    old: 9ec8d03c7c579a0d661fb7885b2627c0300f14c1
+    new: 4e9cbcdb899963d55b6bdcf935f1c595e99c3a85
