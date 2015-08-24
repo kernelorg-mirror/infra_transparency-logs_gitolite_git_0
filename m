@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Mon, 24 Aug 2015 01:18:17 -0000
-Message-Id: <160433277104.22617.6903663854369358115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 24 Aug 2015 01:26:54 -0000
+Message-Id: <160433277112.22617.2429308395029314772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/fixes
-    old: d65d31f17b5b9892ffdb8c30b283eba7220472f5
-    new: 275d7d44d802ef271a42dc87ac091a495ba72fc5
+  - ref: refs/heads/master
+    old: 2c6625cd545bdd66acff14f3394865d43920a5c7
+    new: eb63b34bdfbdd70a734c2a90d89117c5c6c605c2
