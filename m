@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Tue, 25 Aug 2015 01:41:22 -0000
-Message-Id: <160433278091.22617.7990628329940071128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 25 Aug 2015 01:59:43 -0000
+Message-Id: <160433278100.22617.9916282994247864369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: d5171c69adff6c11fcf6eace1fe9e0e2e0a2c7f9
-    new: ff15e4594b44088367caf9c049eb7e1bd78b13a0
+  - ref: refs/heads/topic/arm64-rcar-gen3-local-v7
+    old: 0000000000000000000000000000000000000000
+    new: 43cb4eed94906cb18d4ad7651e67a77748eec5cc
+  - ref: refs/heads/topic/arm64-rcar-gen3-v7
+    old: 0000000000000000000000000000000000000000
+    new: 286249649bfa08b32826ecfe9c6bd08533e799fc
