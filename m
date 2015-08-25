@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Tue, 25 Aug 2015 13:16:07 -0000
-Message-Id: <160433278485.22617.11831741911174820691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Tue, 25 Aug 2015 14:41:19 -0000
+Message-Id: <160433278493.22617.6997082069590824369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: 55e8dba1acc2e3e9d77226c3b08b25a02a0e3a3a
-    new: bf433416e67597ba105ece55b3136557874945db
+  - ref: refs/heads/devel
+    old: 15ee1f7d1432c8a781df5d8f92c18bd952088667
+    new: 00133ffbf150bf145a946b3f4ee7031503e9751e
