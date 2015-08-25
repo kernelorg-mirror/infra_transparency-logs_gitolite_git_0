@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 25 Aug 2015 02:46:20 -0000
-Message-Id: <160433278137.22617.16297982622078035811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Tue, 25 Aug 2015 02:57:42 -0000
+Message-Id: <160433278148.22617.15148916772142672379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/pci/misc
-    old: 1686177a07128959c84cc609e09f5aa544627639
-    new: 09981db5b0c9a6865aa39126b71bc87718577e4b
+  - ref: refs/heads/master
+    old: 6ba57695203d84edb1cc05bc82f1dc1bfb289f25
+    new: 3afd083ba3393964c2c3df7c9af1458cf46e57fa
