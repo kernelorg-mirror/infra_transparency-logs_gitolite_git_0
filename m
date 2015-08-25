@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 25 Aug 2015 23:47:25 -0000
-Message-Id: <160433279178.22617.3609021432001963895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 25 Aug 2015 23:48:02 -0000
+Message-Id: <160433279188.22617.10845134444984057554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/x86/entry
-    old: 5ee66494a1e8db5e1cb5edf5bdba0e7ce2cffead
-    new: 63e3c407da3e095c204226e013eb2847978dad66
+  - ref: refs/heads/for-linus
+    old: 5413fcdbe9e7ca32ce3f00fd5251dfa560b7484b
+    new: e308fd3bb2e469c4939d3f4bd22b468de3ed04ae
