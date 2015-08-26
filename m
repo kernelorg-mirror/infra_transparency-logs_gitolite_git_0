@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 26 Aug 2015 06:39:55 -0000
-Message-Id: <160433279388.22617.13457847668150740652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 26 Aug 2015 06:40:30 -0000
+Message-Id: <160433279399.22617.7761067962979411757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-next-merge
-    old: b28a960c42fcd9cfc987441fa6d1c1a471f0f9ed
-    new: ebc9e94db174c0d345c71c1022e2282bb6850d68
+  - ref: refs/heads/master
+    old: 1d5429cf57aad9feb9a33f8a1327a88298b7976d
+    new: 72fb85545e8aff7cf186763cbf07378bf913c721
