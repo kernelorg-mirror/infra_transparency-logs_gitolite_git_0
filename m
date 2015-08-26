@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Wed, 26 Aug 2015 21:13:49 -0000
-Message-Id: <160433279975.22617.7745422474921561855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Wed, 26 Aug 2015 21:14:28 -0000
+Message-Id: <160433279987.22617.7425353306659193704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/dev-queue
-    old: 771518867d61de03e8abeb39ad1dcd134aa4d066
-    new: 153b47767f0d9def10fd4ab736d3677fc3b91dbe
+  - ref: refs/heads/libnvdimm-pending
+    old: 6d5c8ce1c5c42f0d9fe67952817a6c616fb50bfb
+    new: 816ac3eb8ac91d898812ada5023061302a30c29e
