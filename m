@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 27 Aug 2015 16:47:44 -0000
-Message-Id: <160433280658.22617.8621925972047244559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 27 Aug 2015 16:50:02 -0000
+Message-Id: <160433280669.22617.12732447396045279020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: a5609c59ce6cf45d81cd9c7b1dafcbf6bca7dab6
-    new: 3e7fbbef16d395f249d748c9995c5d90d17327cf
-  - ref: refs/heads/linux-next
-    old: 5b1e6ec93c6b5ff4f68688451caa4068fee516a2
-    new: a5063b85e788796c409fac2eee1ffa99ee89d43a
+  - ref: refs/heads/master
+    old: f5db4b31b31504a1058339bc00488bf56ad1f0aa
+    new: f9ed72dde34e3d5253e206e4bc3edbc6373015d6
