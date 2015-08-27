@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Thu, 27 Aug 2015 14:40:41 -0000
-Message-Id: <160433280599.22617.3438600549427018291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 27 Aug 2015 14:57:58 -0000
+Message-Id: <160433280607.22617.2351110232802211687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: teigland
-repo: pub/scm/linux/kernel/git/teigland/linux-dlm
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/next
-    old: b96f465035f9fae83c1d8de3e80eecfe6877608c
-    new: b3a5bbfd780d9e9291f5f257be06e9ad6db11657
+  - ref: refs/heads/for-next/core
+    old: 5166c20ef95be89d10ffe0140e74df5cf26e9786
+    new: 674c242c9323d3c293fc4f9a3a3a619fe3063290
