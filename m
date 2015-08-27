@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 27 Aug 2015 10:55:59 -0000
-Message-Id: <160433280520.22617.10333695638466873542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 27 Aug 2015 11:51:28 -0000
+Message-Id: <160433280527.22617.12163836090873038728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/for-next
-    old: 9b28829d6da391f67a76dbba07a167e2b554bd10
-    new: 3d5926599a6bc551efc0c8b244469a711f0d0166
+  - ref: refs/heads/master
+    old: 72fb85545e8aff7cf186763cbf07378bf913c721
+    new: c8b28633daadcb50b7fc486c39ff213cd4418f99
