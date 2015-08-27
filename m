@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Thu, 27 Aug 2015 12:34:37 -0000
-Message-Id: <160433280542.22617.13306326592575557000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 27 Aug 2015 14:04:48 -0000
+Message-Id: <160433280552.22617.9375032794846390937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/alua.v4
-    old: 0000000000000000000000000000000000000000
-    new: 891f4f2d85372417858819e8e751adbb91b4e7f6
+  - ref: refs/heads/master
+    old: 1198e390514e6c0ce34411982228bb773e45ae5a
+    new: eac8f358b7e58aab81e0ac9a9bdb0bfdafba1f77
