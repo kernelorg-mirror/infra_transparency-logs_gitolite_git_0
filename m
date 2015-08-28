@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 28 Aug 2015 00:33:50 -0000
-Message-Id: <160433281232.22617.8378715494023287594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 28 Aug 2015 01:10:10 -0000
+Message-Id: <160433281242.22617.14277790814591353343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/powerpc-4.2-4
-    old: 0000000000000000000000000000000000000000
-    new: 73d9ead206942badb1662ec4aac27d7ed429d756
+  - ref: refs/heads/master
+    old: 95803812cfb3ece8ee1bb3747611ead48300fca2
+    new: 4941b8f0c2b9d88e8a6dacebf8b7faf603b98368
