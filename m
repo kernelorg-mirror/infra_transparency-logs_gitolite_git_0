@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Fri, 28 Aug 2015 15:31:07 -0000
-Message-Id: <160433281785.22617.7264506924181337153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Fri, 28 Aug 2015 15:31:58 -0000
+Message-Id: <160433281796.22617.8086119987154391632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/for_linus
-    old: 70f19f5869c5accfd9f371c099f21c71516591b2
-    new: 9181f8bf5abf4b9d59b12e878895375b84fe32ba
+  - ref: refs/heads/dataplane
+    old: 43f53f2039938851f60123a02ca07c31e2a5b470
+    new: 1b10dfb9bbf4d135626323762a1146de6ee8a070
