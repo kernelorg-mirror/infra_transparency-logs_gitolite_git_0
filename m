@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 28 Aug 2015 12:03:03 -0000
-Message-Id: <160433281615.22617.1639066311980567766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Fri, 28 Aug 2015 12:08:13 -0000
+Message-Id: <160433281622.22617.1970722402470995446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: e412f2a9dfd85b790d7d0317d00cbaf08666ac2a
-    new: b371a4f53176478cc6d1bc655bf53d436b1bc11f
+  - ref: refs/heads/for-next
+    old: a8ee8196f6a4f6534cbabf515c47d1f9cccf7ca7
+    new: 4d59ed85451befda203d72462f1b7ead0fde3267
