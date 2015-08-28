@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Fri, 28 Aug 2015 10:43:59 -0000
-Message-Id: <160433281571.22617.8741048169074571199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 28 Aug 2015 10:59:31 -0000
+Message-Id: <160433281579.22617.14644552684454069386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: cfece78f62e518572828c5a3c3046d249708295d
-    new: 5bff6536f7425a392b4a8368e0b3f69b21605082
+  - ref: refs/heads/gen3-wip
+    old: 0000000000000000000000000000000000000000
+    new: 7c9ac9dee41cd536d4cca0e99a7a279c722a75c8
