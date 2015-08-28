@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 28 Aug 2015 17:08:27 -0000
-Message-Id: <160433281841.22617.2454938462352963722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 28 Aug 2015 17:14:54 -0000
+Message-Id: <160433281851.22617.5565283797960765225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo
-    old: 4ae4433e888c31bd3df67bda84942c3ae7a1156d
-    new: ea4d13ce9d352ec13638849a21500034057ea51c
+  - ref: refs/heads/dev-test
+    old: 19b2c30d3cce928010138cae4b9e57c388aa065c
+    new: 54d71856428961124be26301b7997f2ad23be520
