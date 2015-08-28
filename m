@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 28 Aug 2015 08:18:32 -0000
-Message-Id: <160433281450.22617.4477872067715586383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 28 Aug 2015 08:23:12 -0000
+Message-Id: <160433281456.22617.17978694756352940062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: 268a62bf389a0fd5ba1b0649f6e8afab9e97bc81
-    new: 9c9ebb988e7ab14717cbf7262ffa3cf8b5f3a551
+  - ref: refs/tags/next-20150528
+    old: 9befeacb285e8bb593ab2427edea1dce69c2801c
+    new: 0000000000000000000000000000000000000000
