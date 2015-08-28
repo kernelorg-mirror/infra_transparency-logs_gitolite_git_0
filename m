@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Fri, 28 Aug 2015 06:47:01 -0000
-Message-Id: <160433281393.22617.5329474046577480628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Fri, 28 Aug 2015 07:10:06 -0000
+Message-Id: <160433281401.22617.1026752373503794491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/tags/perf-ebpf-for-acme-20150828
-    old: 0000000000000000000000000000000000000000
-    new: 69a15346e027629eec0f65c33ab1e5d1766786d7
+  - ref: refs/heads/master
+    old: ae6954971fb3a5413c665609082f48d0ef6e67a1
+    new: a6f143a2611338aa09b107078ccc76dd8c56909c
