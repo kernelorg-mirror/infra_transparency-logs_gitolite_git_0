@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Sat, 29 Aug 2015 09:38:16 -0000
-Message-Id: <160433282497.22617.9672671145732278409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Sat, 29 Aug 2015 10:41:19 -0000
+Message-Id: <160433282505.22617.16257475261378632267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/for-next
-    old: 5d18dcbd4790543b955ede7c37dad56d61fec3d5
-    new: 3b9f5df4732c1ca10472a77f4803f053af24fded
-  - ref: refs/tags/for-linus
-    old: 8a223f54d05b5e50a546858c316854c9d3d49bca
-    new: 9878d009639f2c41730fc0f968c5e3d489238c8d
+  - ref: refs/heads/extcon-next-v4.3
+    old: 0000000000000000000000000000000000000000
+    new: ac22a1d3386e195c57e299da3bfad97a061b9616
