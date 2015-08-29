@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sat, 29 Aug 2015 07:36:54 -0000
-Message-Id: <160433282463.22617.2980266246155713455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Sat, 29 Aug 2015 09:33:32 -0000
+Message-Id: <160433282470.22617.2433539015542075523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/tags/v4.2-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 3ea11d4a2e3e1fad39c07dfc1ce8c952cec0a2c4
+  - ref: refs/heads/topic/smbus-block
+    old: 28596dcaab318ca41a65ba46f690066016539b5f
+    new: 0000000000000000000000000000000000000000
