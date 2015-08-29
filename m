@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sat, 29 Aug 2015 10:44:38 -0000
-Message-Id: <160433282513.22617.9721505654127623682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Sat, 29 Aug 2015 14:13:48 -0000
+Message-Id: <160433282521.22617.9542534878580256718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: 2c6625cd545bdd66acff14f3394865d43920a5c7
-    new: c13dcf9f2d6f5f06ef1bf79ec456df614c5e058b
+  - ref: refs/heads/st-sensors
+    old: 777496b32d9686db481546c1ab94870fbfe051fc
+    new: 92cec6fd9073f7bd6f0d0f0245e3d117b3602175
+  - ref: refs/heads/ux500-core
+    old: 7fdea98a81f1e605f31ac08abcc7064bf59d737b
+    new: 27131c35f317146548c9d707df858fc04e61cf2a
+  - ref: refs/heads/ux500-bootfix-better
+    old: 0000000000000000000000000000000000000000
+    new: bd15b3088e687fb7c07ba9c9d5cfeb255d9c4e6f
