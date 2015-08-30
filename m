@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sun, 30 Aug 2015 08:01:02 -0000
-Message-Id: <160433282654.22617.9989631644471001337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Sun, 30 Aug 2015 09:22:31 -0000
+Message-Id: <160433282662.22617.17038573596739307097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/for-next-merge
-    old: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
-    new: db9e2f7959159da634da0eacb6375270ff216018
+  - ref: refs/heads/topic/smbus-block
+    old: 0000000000000000000000000000000000000000
+    new: 29332534e2b68b5889a40ccb6606ba0d06750a69
