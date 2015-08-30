@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Sun, 30 Aug 2015 20:00:43 -0000
-Message-Id: <160433282958.22617.9805577108018646498@gitolite.kernel.org>
+Date: Sun, 30 Aug 2015 20:00:54 -0000
+Message-Id: <160433282966.22617.11360482912531927206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,18 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/containerof
-    old: 3d89371efeee53131d2dd677bfb4d5fab49d0004
-    new: c00b92ae35298a2f99aa259e75e1e2ddfcf8d3a4
-  - ref: refs/heads/fixes
-    old: cbfe8fa6cd672011c755c3cd85c9ffd4e2d10a6f
-    new: c13dcf9f2d6f5f06ef1bf79ec456df614c5e058b
-  - ref: refs/heads/for-next
-    old: 929550b9f9f870d73489df98318a740183c2e955
-    new: 0c9fc10df211e0c931787a51c58caf487035f74e
-  - ref: refs/heads/master
-    old: cbfe8fa6cd672011c755c3cd85c9ffd4e2d10a6f
-    new: 64291f7db5bd8150a74ad2036f1037e6a0428df2
+  - ref: refs/tags/v4.2
+    old: 0000000000000000000000000000000000000000
+    new: ac9d1de8ac6a4eeed646f2bfc7791b0b3f532e38
+  - ref: refs/tags/v4.2-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1881e83be5b9d3ea40d7b72a81098c68d7577fdb
+  - ref: refs/tags/v4.2-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 52c056f2619406a65358601d23251c0b7fba8e0e
+  - ref: refs/tags/v4.2-rc7
+    old: 0000000000000000000000000000000000000000
+    new: abb8a3b0b6fdb4f9ffe6fa90109a0f5ec0a4754d
+  - ref: refs/tags/v4.2-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 3ea11d4a2e3e1fad39c07dfc1ce8c952cec0a2c4
