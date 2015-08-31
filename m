@@ -1,34 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 31 Aug 2015 08:59:48 -0000
-Message-Id: <160433283283.22617.8720328431953993051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Mon, 31 Aug 2015 08:58:49 -0000
+Message-Id: <160433283295.22617.16744644545729214259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/devel
-    old: e402bc6fd27f15b88db1c190522fd697bdd671d0
-    new: 292ea322e2f55ca795e94385d917a79df24bcf38
-  - ref: refs/heads/next
-    old: 078e7cdb7497230c026d59c4751f45d94ba8e260
-    new: 53d5bd1b09d2dc12bc844bbc47d48ff44226bc12
-  - ref: refs/heads/sh-drivers-for-v4.3
-    old: 3b6b5c1b04876c59f040a5dd039691a4762b13df
-    new: a42be497678087e2f92a25454992ca32c94b418c
-  - ref: refs/tags/renesas-devel-20150831-v4.2
+  - ref: refs/heads/akpm
+    old: e212aa6d8f14b98038bb6aae6b469559c1d023e8
+    new: 15e0fbc8a341b1acb11a3ce5c14de3a8877a6e6c
+  - ref: refs/heads/akpm-base
+    old: cd86a67f08c1a3b7daf21351fe68d404310cdf9f
+    new: c832453bd9034d2cde7e660cf3c0e483ed16c435
+  - ref: refs/heads/master
+    old: d1c9b4e0a86149145e56e3f65a4287a2397ea028
+    new: 4da7932545f1474564af3b2558b738c7a15ed853
+  - ref: refs/heads/stable
+    old: 95803812cfb3ece8ee1bb3747611ead48300fca2
+    new: 64291f7db5bd8150a74ad2036f1037e6a0428df2
+  - ref: refs/tags/next-20150831
     old: 0000000000000000000000000000000000000000
-    new: e46fe1942e6d37fd0ae08981bafa3cf23af9b4d9
-  - ref: refs/heads/sh-drivers-for-v4.4
-    old: 0000000000000000000000000000000000000000
-    new: 700120f084fb02d60ad470d2eb19cb7a88f44365
-  - ref: refs/tags/renesas-next-20150831-v4.2-rc1
-    old: 0000000000000000000000000000000000000000
-    new: aa2df9cfcd478ff3d4c766b2b2f714b91a477b48
+    new: 6cf0733f6045d082456586cfa654918b3974224b
   - ref: refs/tags/v4.2
     old: 0000000000000000000000000000000000000000
     new: ac9d1de8ac6a4eeed646f2bfc7791b0b3f532e38
