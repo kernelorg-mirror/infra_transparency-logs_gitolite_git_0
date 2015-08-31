@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 31 Aug 2015 13:50:23 -0000
-Message-Id: <160433283514.22617.2512879553277552811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+Date: Mon, 31 Aug 2015 13:50:59 -0000
+Message-Id: <160433283525.22617.3473365357543778340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: acme
+repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
 changes:
-  - ref: refs/heads/for-next
-    old: b2ea64b01d83a6f3e466cb071057810d365a87bf
-    new: c5992f610f78e6c9d0a78e8fef1066ad640e17e8
+  - ref: refs/heads/master
+    old: 6472928180cbd590ea564794608d5c44525c6967
+    new: 6000b1f731e364c5084aad3df48518681fbe4aae
