@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 31 Aug 2015 12:32:56 -0000
-Message-Id: <160433283464.22617.1642268310929798080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 31 Aug 2015 12:56:36 -0000
+Message-Id: <160433283472.22617.6379519677173737005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/wip-terminal
-    old: ce591150e6fbc61cf9132103df525bd802d5d854
-    new: ed06f6b04b12a38ccbcd13fc6e6a5d5e87f5691d
+  - ref: refs/heads/for-linus
+    old: 74d33293e467df61de1b1d8b2fbe29e550dec33b
+    new: e4ec73510812f24087a28ac8cbf1f77c9fb262e5
