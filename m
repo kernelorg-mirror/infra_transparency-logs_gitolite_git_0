@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 31 Aug 2015 17:06:31 -0000
-Message-Id: <160433283933.22617.8720096615828502152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Mon, 31 Aug 2015 17:15:03 -0000
+Message-Id: <160433283940.22617.2247220519852578457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: ea36e7fcf205f6c2a36c13619bbd4d0f67eac62d
-    new: d89e7d03eb2eb63c942b3ce685497240dd2592a5
+  - ref: refs/tags/v4.2-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 08966240631ac10e7b815b5bd4e4ab82d552ddc2
