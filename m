@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 31 Aug 2015 17:25:21 -0000
-Message-Id: <160433283957.22617.468372869069760849@gitolite.kernel.org>
+Date: Mon, 31 Aug 2015 17:27:19 -0000
+Message-Id: <160433283968.22617.4139269849095349221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/sched-urgent-for-linus
-    old: d49db342f0e276b354383b3281c5668b6b80f5c2
-    new: dd9d3843755da95f63dd3a376f62b3e45c011210
+  - ref: refs/heads/timers-nohz-for-linus
+    old: 8cb9764fc88b41db11f251e8b2a0d006578b7eb4
+    new: 555ee95a0a5a525ad2f1654fab0bd157de832b4f
