@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 31 Aug 2015 08:54:15 -0000
-Message-Id: <160433283257.22617.15752346434283458631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 31 Aug 2015 08:55:22 -0000
+Message-Id: <160433283266.22617.14832606925639089579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/irq-core-for-linus
-    old: f05218651be1ac6a6088e226bd7350fb6c154414
-    new: 01f779f4862b53810ba4eb247f57bd1ad31d1c18
+  - ref: refs/heads/master
+    old: b1713b135fb1ae4d52531a55f0687f985bffe271
+    new: 64291f7db5bd8150a74ad2036f1037e6a0428df2
