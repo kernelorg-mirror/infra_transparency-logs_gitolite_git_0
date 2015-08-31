@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 31 Aug 2015 07:06:40 -0000
-Message-Id: <160433283167.22617.7190229115554246725@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 31 Aug 2015 07:29:52 -0000
+Message-Id: <160433283178.22617.11202418422367157625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/topic/arm64-rcar-gen3-v8
-    old: 0000000000000000000000000000000000000000
-    new: 9f9780ba74b8eb768623bdc3e09f81f2bf3ff322
+  - ref: refs/heads/experimental
+    old: 4e02987949f4eace4db8b7514f6fd27dead53dcf
+    new: c6b12f92bcc27c72a2d6553a263bbf8b95ceb6c4
