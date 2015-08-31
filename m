@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 31 Aug 2015 14:21:02 -0000
-Message-Id: <160433283572.22617.1892044085337637342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Mon, 31 Aug 2015 14:27:44 -0000
+Message-Id: <160433283581.22617.14440306737322092972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/tags/v4.2
-    old: 0000000000000000000000000000000000000000
-    new: ac9d1de8ac6a4eeed646f2bfc7791b0b3f532e38
-  - ref: refs/tags/v4.2-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 52c056f2619406a65358601d23251c0b7fba8e0e
-  - ref: refs/tags/v4.2-rc7
-    old: 0000000000000000000000000000000000000000
-    new: abb8a3b0b6fdb4f9ffe6fa90109a0f5ec0a4754d
-  - ref: refs/tags/v4.2-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 3ea11d4a2e3e1fad39c07dfc1ce8c952cec0a2c4
+  - ref: refs/heads/topic/smbus-block
+    old: 29332534e2b68b5889a40ccb6606ba0d06750a69
+    new: 17649c90ff4c5246bb4babf6260029968a6d119d
