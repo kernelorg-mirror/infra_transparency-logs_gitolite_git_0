@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
-Date: Tue, 01 Sep 2015 12:44:50 -0000
-Message-Id: <160433285580.22617.6957545245022100736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Tue, 01 Sep 2015 12:47:41 -0000
+Message-Id: <160433285587.22617.6029167748391882310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/wagi/linux
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/master
-    old: f7644cbfcdf03528f0f450f3940c4985b2291f49
-    new: 65a99597f044c083983f4274ab049c9ec3b9d764
+  - ref: refs/tags/edac_for_4.3
+    old: 0000000000000000000000000000000000000000
+    new: 2daa3994594a7fa0005b73cff918f73612dd2648
