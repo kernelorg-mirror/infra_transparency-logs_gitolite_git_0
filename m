@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 01 Sep 2015 08:54:15 -0000
-Message-Id: <160433285386.22617.1529284475040836435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 01 Sep 2015 09:05:21 -0000
+Message-Id: <160433285395.22617.2252808073382490586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/topic/gen3-latest
-    old: 4420be307114f6fe07872f64133713a4cb78aafa
-    new: 95f7e363d116fd400d74db03c628e224bba2f896
+  - ref: refs/heads/flexcan-next
+    old: 9afdb64e0b4d91b28cf81118360e2a325e4e4fd3
+    new: 7742d72c8b5da256524a5fc83acbaf799c3651b7
