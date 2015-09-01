@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
-Date: Tue, 01 Sep 2015 15:37:04 -0000
-Message-Id: <160433285743.22617.1416165323456423964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 01 Sep 2015 15:40:36 -0000
+Message-Id: <160433285755.22617.5585703872823197387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 12d0ce0bf4146121bab09b65ddfabd47261dd676
-    new: 9840993b844b7f63f54a91e14c51d8ae2ba26c90
+    old: 7c426e3595708929d7d9c996b6e11f5a9714cffe
+    new: 75f01fcbafb857b0f15eca9e631f3b0a5f0249a1
