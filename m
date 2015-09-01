@@ -1,16 +1,91 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/virtio-serial
-Date: Tue, 01 Sep 2015 11:57:47 -0000
-Message-Id: <160433285509.22617.10963897333374618150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 01 Sep 2015 12:32:42 -0000
+Message-Id: <160433285521.22617.13810520901737118754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/virtio-serial
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/tags/vser-for-2.5
-    old: 0000000000000000000000000000000000000000
-    new: 452c12a234b9bc29a767ff50973452fb5a9b0c4c
+  - ref: refs/heads/fix/pbias
+    old: c329061be51bef655f28c9296093984c977aff85
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/88pm800
+    old: bf1fc23c80e61695e8e899354d17549a4946a9d0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/ad5398
+    old: ce317515b43f3e0b789b41df9b54e1608c783c5d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/axp20x
+    old: d4ea7d86457a8d0ea40ce77bdeda1fc966cc35ec
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/core
+    old: 099982fac0f3e884ed4af2178d4dcded69e0042e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/da9062
+    old: 736050c4c11a4907d381672d5396485045d78bab
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/da9210
+    old: 4245746037e379dc9f1388e422d52001cd431921
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/da9211
+    old: 7bd393543287b921f964a350166bf2866527a1b5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fan53555
+    old: e80c47bd738badeaa70b1114d4cd75f892672bd3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/isl9305
+    old: 5b87af4cca175c4f03f790f2b15be7e4dd436df9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/list
+    old: 609ca5f3cb32c2d11fd8cabe293ff3689e7d2613
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/lp872x
+    old: 804486b19de92449203f95027c2b207d8c5d5c79
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/ltc3589
+    old: 6cb6e6be41b5b42370e9028d7b691803295b097e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max77693
+    old: ee3010d0ab288d1c307464c1bd1dc3bf16aca7e4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max8973
+    old: b10c7f3cc948107fb992d3a14eeaa0fdfb5c95da
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/mt6311
+    old: 6d73aef11760017c37e448d84595dcb44e1c3827
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/ocp
+    old: 3a003baeec246f604ed1d2e0087560d7f15edcc6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/owner
+    old: a807a6cc29115a9a43c168fc0d4540b3d9284815
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pfuze100
+    old: a02daad70214a820988c045494a15dea047c16d4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pwm
+    old: 60cb65ebf49e6db114c3efeb3971064a6ddbea0e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qcom-smd
+    old: 5a286aae3d2c6e494fbcafdf4e911e2e976562a8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qcom-spmi
+    old: e2adfacde619d8e39dc8c02919bd2524d3c39588
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rk808
+    old: a13eaf02e2d6326a59f142db329faf4efb527e79
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/stub
+    old: 5127e31a6ce04bd41a020c0ba28a1c0915ab6da1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/tol
+    old: 30f93ca8323f0c21b789bea0f7db8e8e3a7915c6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/tps6586x
+    old: a70f0d027c83350ad46ca3e86e4c781bfed7fcc2
+    new: 0000000000000000000000000000000000000000
