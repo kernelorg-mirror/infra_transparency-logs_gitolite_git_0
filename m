@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Tue, 01 Sep 2015 12:54:45 -0000
-Message-Id: <160433285594.22617.5502365974956650607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 01 Sep 2015 12:58:43 -0000
+Message-Id: <160433285601.22617.6806843100487244199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/edac_for_4.3
-    old: 2daa3994594a7fa0005b73cff918f73612dd2648
-    new: f685d5f84e57e7c3bb50cdd8f633c3efcb72e80b
+  - ref: refs/heads/dm-4.3
+    old: dc9cee5db50afaf38506bc12eb479fb8ea536dba
+    new: cc7da0ba9c96699592d0a69d7d146ac6adcc18e7
