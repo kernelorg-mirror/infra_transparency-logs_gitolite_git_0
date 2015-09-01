@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 01 Sep 2015 01:14:26 -0000
-Message-Id: <160433285085.22617.11887247157844144999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 01 Sep 2015 01:14:46 -0000
+Message-Id: <160433285098.22617.7222720055677889261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/x86/entry_compat
-    old: aede3f0d738efaad4d82101a0e00cb765aa1c3d7
-    new: 564b0aca421aa4820ef6f6423aa5d9a89f999cba
+  - ref: refs/heads/devel
+    old: 292ea322e2f55ca795e94385d917a79df24bcf38
+    new: 30e015d4c9acf996efdbea418092496e4cc5d86d
+  - ref: refs/tags/renesas-devel-20150901-v4.2
+    old: 0000000000000000000000000000000000000000
+    new: 965a21577f6803306d56bcdda6d84adb360e2aec
