@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Wed, 02 Sep 2015 16:35:59 -0000
-Message-Id: <160433287904.22617.16966476684419276731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 02 Sep 2015 16:36:16 -0000
+Message-Id: <160433287913.22617.5210862736564305012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: c54b27c36d19ba7b473a9165e0e3453951db0cdc
-    new: 1ff2aa7ff15b4f62fae421bdfeb60bf4f9eb1400
-  - ref: refs/heads/rtl8723au-mac80211
-    old: d2eef94fb40cacfa0609f6e336e6c4588e005c0c
-    new: 264b2233f9e73ecbf9d0fd049aee4e0b15b11a2b
+  - ref: refs/heads/bleeding-edge
+    old: baf710bca1e3df3eb3016225c7cafaa757a76f80
+    new: ae982073095a44f004d7ffb9f271077abef9dbcf
+  - ref: refs/heads/linux-next
+    old: baf710bca1e3df3eb3016225c7cafaa757a76f80
+    new: ae982073095a44f004d7ffb9f271077abef9dbcf
