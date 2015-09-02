@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 02 Sep 2015 06:48:49 -0000
-Message-Id: <160433286929.22617.822876473556086800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Wed, 02 Sep 2015 07:09:06 -0000
+Message-Id: <160433286940.22617.4819923494664199993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/irq/gic-fixes
-    old: b3b9a025c8293d5fcdb183075360a51653de4591
-    new: 271fccc7fb27b9b827f2d230db655f5895236829
+  - ref: refs/heads/for-next
+    old: b06ece93cf96b430587e77e01053b2b8f99cb750
+    new: 7b554088d56e9df3ee5dff8989b44903965bad95
