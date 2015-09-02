@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 02 Sep 2015 12:34:52 -0000
-Message-Id: <160433287488.22617.2472975472803717429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 02 Sep 2015 12:51:17 -0000
+Message-Id: <160433287501.22617.13680225054037881255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
   - ref: refs/heads/master
-    old: 2c6625cd545bdd66acff14f3394865d43920a5c7
-    new: ae982073095a44f004d7ffb9f271077abef9dbcf
-  - ref: refs/heads/test-merge-for-4.3
-    old: 0000000000000000000000000000000000000000
-    new: a565500dc22f5738e364a1449dbedf97ea5bb59a
+    old: 2eca78be4719bc41ed34de588be39a239338bd6a
+    new: dd49c7d6d666489401d2e65d381f256cc931c50b
