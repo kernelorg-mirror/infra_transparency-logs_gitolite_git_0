@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 02 Sep 2015 20:55:15 -0000
-Message-Id: <160433288159.22617.16417248312341143441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 02 Sep 2015 21:26:55 -0000
+Message-Id: <160433288170.22617.14244743778089014550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: df910390e2db07a76c87f258475f6c96253cee6c
-    new: d975f309a8b250e67b66eabeb56be6989c783629
+  - ref: refs/tags/gpio-v4.3-1
+    old: 0000000000000000000000000000000000000000
+    new: d2dc004fa58927314be46a25ea2b3de363cfe121
