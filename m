@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 02 Sep 2015 21:26:55 -0000
-Message-Id: <160433288170.22617.14244743778089014550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Wed, 02 Sep 2015 21:30:29 -0000
+Message-Id: <160433288180.22617.8334709125081480806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/tags/gpio-v4.3-1
-    old: 0000000000000000000000000000000000000000
-    new: d2dc004fa58927314be46a25ea2b3de363cfe121
+  - ref: refs/heads/richacl-wip
+    old: 6294c6bbd1e0e635a5939713905d27212b04b0f9
+    new: 9c42c5c8eab00951776b378efaf69c1ccedcad63
