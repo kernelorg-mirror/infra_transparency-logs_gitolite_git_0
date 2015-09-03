@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Thu, 03 Sep 2015 23:05:32 -0000
-Message-Id: <160433289709.22617.17730043635094751588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
+Date: Thu, 03 Sep 2015 23:42:49 -0000
+Message-Id: <160433289717.22617.13760493771844166416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: dledford
+repo: pub/scm/linux/kernel/git/dledford/rdma
 changes:
-  - ref: refs/heads/richacl-wip
-    old: 9c42c5c8eab00951776b378efaf69c1ccedcad63
-    new: a878b920e0d9d0906795d2b78dc32f823cb619b7
+  - ref: refs/heads/master
+    old: 64291f7db5bd8150a74ad2036f1037e6a0428df2
+    new: dd5cdb48edfd34401799056a9acf61078d773f90
+  - ref: refs/tags/for-linus
+    old: 6ed2089f45b7c8258fb33e479fe6cd60b8b15db0
+    new: b6b820b2ecb1d762936eb9a93e706497ddf98475
+  - ref: refs/heads/k.o/for-4.3-v1
+    old: 0000000000000000000000000000000000000000
+    new: d1178cbcdcf91900ccf10a177350d7945703c151
