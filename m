@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 03 Sep 2015 10:02:56 -0000
-Message-Id: <160433288801.22617.6834704704860650136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 03 Sep 2015 10:17:39 -0000
+Message-Id: <160433288810.22617.10425928782125924027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 31bb26d67b4859861397f021cc7f8c461e25f6c4
-    new: f5956abbe4301c11216527422b7904a492b5f9a8
   - ref: refs/heads/master
-    old: c13dcf9f2d6f5f06ef1bf79ec456df614c5e058b
-    new: 64291f7db5bd8150a74ad2036f1037e6a0428df2
+    old: 8bdc69b764013a9b5ebeef7df8f314f1066c5d79
+    new: 1e1a4e8f439113b7820bc7150569f685e1cc2b43
