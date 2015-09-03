@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 03 Sep 2015 15:59:17 -0000
-Message-Id: <160433289093.22617.7812331974812447739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 03 Sep 2015 16:00:01 -0000
+Message-Id: <160433289104.22617.14966767602137700685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/tty-testing
-    old: c868cbb7e5c6d3c74b8d38c7c356444f2c807c28
-    new: dd5cdb48edfd34401799056a9acf61078d773f90
+  - ref: refs/tags/perf-urgent-for-mingo
+    old: 2961c327627e798de904693af04ce7cd0370bc8e
+    new: dc5e4cf5194db78c6dbb63ce1affabdec803d16d
