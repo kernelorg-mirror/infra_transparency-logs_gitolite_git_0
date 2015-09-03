@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 03 Sep 2015 05:27:19 -0000
-Message-Id: <160433288607.22617.12431019872777742880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 03 Sep 2015 05:29:30 -0000
+Message-Id: <160433288619.22617.5611891787188636361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-mingo
-    old: 5511900d171f441367f79f62f2ba4cfcbc380033
-    new: 19c90df08221b7de436c2823ac7d42c127f73bbe
-  - ref: refs/heads/rcu/dev
-    old: 18f5602a4aa97505890028690cf941c57b718c4e
-    new: 24fc1e7d163f14d537f5bad538c6080e4e6d04db
-  - ref: refs/heads/dev.2015.09.03b
-    old: 0000000000000000000000000000000000000000
-    new: 24fc1e7d163f14d537f5bad538c6080e4e6d04db
+  - ref: refs/heads/master
+    old: 20a17bf6c04e3eca8824c930ecc55ab832558e3b
+    new: 62da98656b62a5ca57f22263705175af8ded5aa1
