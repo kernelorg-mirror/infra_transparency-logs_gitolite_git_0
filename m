@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 03 Sep 2015 08:36:27 -0000
-Message-Id: <160433288774.22617.14826443142942908403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Thu, 03 Sep 2015 08:54:29 -0000
+Message-Id: <160433288784.22617.7155691232213363086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/topic/gen3-modemr-syscon-v1
-    old: dbe77a0e3216be44aeb55396d415b56f1df25bf3
-    new: b2a962122293e42da463eef5816afcaf36f19047
+  - ref: refs/heads/at91-next
+    old: 0000000000000000000000000000000000000000
+    new: 7234e9dee7d0df75de7ae14443a2306435750594
