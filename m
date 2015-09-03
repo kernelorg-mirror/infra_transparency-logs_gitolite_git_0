@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 03 Sep 2015 06:32:31 -0000
-Message-Id: <160433288682.22617.15211950261504026372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 03 Sep 2015 06:45:28 -0000
+Message-Id: <160433288690.22617.6121347510370891444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/dmaengine-4.3-rc1
+  - ref: refs/heads/acpi/device-probing
     old: 0000000000000000000000000000000000000000
-    new: 90c388940da4a0d21815e445e9b2e48477d82edb
+    new: 7a0ae7d2f0dd8943cc45f723bb58d65f0a255355
