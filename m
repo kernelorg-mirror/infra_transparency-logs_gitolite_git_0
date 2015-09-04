@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 04 Sep 2015 22:42:54 -0000
-Message-Id: <160433291134.22617.8339497533831269272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesper/cris
+Date: Fri, 04 Sep 2015 22:43:29 -0000
+Message-Id: <160433291142.22617.281814614558317737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: jesper
+repo: pub/scm/linux/kernel/git/jesper/cris
 changes:
-  - ref: refs/heads/perf/stat-metrics-6
-    old: 0000000000000000000000000000000000000000
-    new: 5da5dd2283ef6a4eb65a074ec684a157fdd94e9f
+  - ref: refs/heads/master
+    old: 8cd9234c64c584432f6992fe944ca9e46ca8ea76
+    new: 51e771c0d25b43d0f12b2c7c01939942becbbe28
