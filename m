@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 04 Sep 2015 09:01:35 -0000
-Message-Id: <160433290174.22617.838520722114755426@gitolite.kernel.org>
+Date: Fri, 04 Sep 2015 09:02:08 -0000
+Message-Id: <160433290181.22617.13517284047427770665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/topic/gen3-modemr-syscon-v1.rebase
-    old: 0000000000000000000000000000000000000000
-    new: 11aaf4d7b1ba2850360f94463c139cc544ee432f
+  - ref: refs/heads/topic/gen3-latest
+    old: d44a972cedc7defd059dc7865770c900a0fd202d
+    new: 172dc937584c5be9b854a85e20ca7620532a8893
