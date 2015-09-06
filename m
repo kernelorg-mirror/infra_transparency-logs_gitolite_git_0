@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Sun, 06 Sep 2015 06:35:21 -0000
-Message-Id: <160433291747.22617.17284538779155137480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Sun, 06 Sep 2015 08:21:47 -0000
+Message-Id: <160433291755.22617.6076117394887123473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/tags/perf-ebpf-for-acme
-    old: 0000000000000000000000000000000000000000
-    new: e80d325e8af2bba593bb556d4499a9d68de1bbc4
+  - ref: refs/heads/peter-usb-dev
+    old: 4c16a2a7f8d6c8ba9c4aefaa126a5961a4decde3
+    new: 44da1a9768187adf537ce6ee220257fd37fd8032
