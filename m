@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Sun, 06 Sep 2015 09:19:30 -0000
-Message-Id: <160433291790.22617.9517070249265477340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Sun, 06 Sep 2015 10:10:16 -0000
+Message-Id: <160433291801.22617.10359559433506264463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/tags/rtc-v4.3
-    old: 0000000000000000000000000000000000000000
-    new: 9c39bdd0ffdae48549646ae00747dec57e601dc2
+  - ref: refs/heads/pending
+    old: 85fc38b9c47c610a2dffc20be3c3baeb4d496dff
+    new: 92cf941d8818d620bb189313e6daaaf7505e8a96
