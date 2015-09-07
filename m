@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
-Date: Mon, 07 Sep 2015 17:50:36 -0000
-Message-Id: <160433292363.22617.13981559448477774384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 07 Sep 2015 18:34:09 -0000
+Message-Id: <160433292373.22617.1824559697344463765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lftan
-repo: pub/scm/linux/kernel/git/lftan/nios2
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/for-next
-    old: 5d1f06ec0f89a5a302563c4637c1492b60a70263
-    new: 0094dc40a97260b64313b169989952d3aa2013f6
+    old: 20f924902ff64b42da45b745eb189c68f2479d84
+    new: 0000000000000000000000000000000000000000
