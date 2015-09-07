@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 07 Sep 2015 15:59:51 -0000
-Message-Id: <160433292339.22617.9396174212906262260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 07 Sep 2015 17:11:31 -0000
+Message-Id: <160433292346.22617.11336136633048164886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/irq/non-pci-msi-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 485ff9c89dd2b008f693cb2ffed427446f75bbed
+  - ref: refs/heads/pu
+    old: 83414793de5f2e326c7060a3f720172283eb593e
+    new: 82ee4908c776b9c15302730c39970e4e6aa2c401
