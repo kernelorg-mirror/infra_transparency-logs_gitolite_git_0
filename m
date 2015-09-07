@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Mon, 07 Sep 2015 05:08:21 -0000
-Message-Id: <160433292037.22617.2949540612276382450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Mon, 07 Sep 2015 06:44:27 -0000
+Message-Id: <160433292047.22617.12144211917770814868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/for-next
-    old: 2852f7d41fd3d90ae7a9902b58953c8d6010ebcc
-    new: 28f55ccc9c768d93af14399fd945e5929d05073f
   - ref: refs/heads/master
-    old: 2852f7d41fd3d90ae7a9902b58953c8d6010ebcc
-    new: 28f55ccc9c768d93af14399fd945e5929d05073f
-  - ref: refs/tags/v4.2.0
-    old: 0000000000000000000000000000000000000000
-    new: e0f553bf845cc199fd2eb0e05d4067087b0500fb
+    old: a304e2d82a8c3e4f66d0707118bc53704b5d9c59
+    new: 7ab842d8a004f6cd75a9d7b3528e4a70819ce4ef
