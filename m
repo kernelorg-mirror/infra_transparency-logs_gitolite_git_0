@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Mon, 07 Sep 2015 06:44:27 -0000
-Message-Id: <160433292047.22617.12144211917770814868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 07 Sep 2015 07:11:01 -0000
+Message-Id: <160433292057.22617.12201738149388911511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
   - ref: refs/heads/master
-    old: a304e2d82a8c3e4f66d0707118bc53704b5d9c59
-    new: 7ab842d8a004f6cd75a9d7b3528e4a70819ce4ef
+    old: 9d0655fe2da4e22f9f2762a5d4fbd1941c53ecc2
+    new: b632f55c29cf516af266c92304844adb98ef5fbd
