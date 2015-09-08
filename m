@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 08 Sep 2015 03:39:17 -0000
-Message-Id: <160433292576.22617.14754955667958359279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 08 Sep 2015 05:17:30 -0000
+Message-Id: <160433292587.22617.5373039428831124814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/v4.3/devfreq-cooling
-    old: 0000000000000000000000000000000000000000
-    new: 06050064586bdca6204a8b2991896f935e6d5f66
+  - ref: refs/tags/next-20150604
+    old: 264a58294010db8a6895420e05f5877294901218
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20150605
+    old: f4cb90511148b28db5422b5db368b1b25a77b8c0
+    new: 0000000000000000000000000000000000000000
