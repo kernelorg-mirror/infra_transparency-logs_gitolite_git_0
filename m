@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 08 Sep 2015 14:15:21 -0000
-Message-Id: <160433292999.22617.2941839430050555306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 08 Sep 2015 14:17:15 -0000
+Message-Id: <160433293007.22617.15452442642381633254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/perf-core-for-mingo-2
-    old: bf70bb80c8353e68854af5d367cb364b92d0519e
-    new: f6edd3e209e69e8118a5ae5581beb1c9a7265d81
+  - ref: refs/heads/for-next
+    old: 8f8b516e4b1d9f2309a09febb07a265ea2a73083
+    new: 0000000000000000000000000000000000000000
