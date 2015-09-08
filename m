@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Tue, 08 Sep 2015 15:31:13 -0000
-Message-Id: <160433293218.22617.6492015753847494012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 08 Sep 2015 15:39:57 -0000
+Message-Id: <160433293225.22617.4795064478985530262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/for-linus
-    old: b6b820b2ecb1d762936eb9a93e706497ddf98475
-    new: 37166fac2121e6f7f828f8a5a268dd31bdb0f7fb
+  - ref: refs/tags/linux-kselftest-4.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: ec8a14d6bb76ba3f7200cb8fb85a5f0bd6625dfe
