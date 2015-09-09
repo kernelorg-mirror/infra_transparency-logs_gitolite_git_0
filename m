@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
-Date: Wed, 09 Sep 2015 16:34:22 -0000
-Message-Id: <160433294656.22617.11010865014224253034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 09 Sep 2015 16:36:51 -0000
+Message-Id: <160433294664.22617.18406265357005943167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rkuo
-repo: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 0000000000000000000000000000000000000000
-    new: 02cc2ccfe771677db3cd40a71837e1467ebc839a
+  - ref: refs/heads/perf/env
+    old: eefb0dbb1aa9799cf2f4d2b124fef0148aef5198
+    new: fa90f87c32e348959c0bb82a3667a8e3bf14877d
