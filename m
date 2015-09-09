@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 09 Sep 2015 22:06:05 -0000
-Message-Id: <160433294941.22617.16596628591943070878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Wed, 09 Sep 2015 22:09:41 -0000
+Message-Id: <160433294950.22617.11029894398287695725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/for-next-merge
-    old: 4004584675d24d8e886b03c013074cdfb76a0864
-    new: 8edb1554f7c2eb73cf70c9856aec01e786b9bcf9
+  - ref: refs/heads/master
+    old: 34ec565cf10fc59cc8d86e7d2347564b4f62f258
+    new: 0d2261211b7a618bf09c4293eff0c5eb88c92a98
+  - ref: refs/tags/v125
+    old: 0000000000000000000000000000000000000000
+    new: 0d2261211b7a618bf09c4293eff0c5eb88c92a98
