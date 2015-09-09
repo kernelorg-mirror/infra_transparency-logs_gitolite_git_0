@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joern/cancd
-Date: Wed, 09 Sep 2015 18:40:56 -0000
-Message-Id: <160433294688.22617.11816684391010189206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 09 Sep 2015 19:01:32 -0000
+Message-Id: <160433294699.22617.5704618469113078829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joern
-repo: pub/scm/linux/kernel/git/joern/cancd
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 45e5408abdbb0574e2a7f2f5eb70db034269c6b5
-    new: 7d12d51e6ab3bc3a67c7f8fe75476f09df27fc76
+  - ref: refs/heads/for-mingo
+    old: 19c90df08221b7de436c2823ac7d42c127f73bbe
+    new: dc3a04d551b5d21f1badbb39bfe8e5bc1289b184
+  - ref: refs/heads/rcu/next
+    old: 19c90df08221b7de436c2823ac7d42c127f73bbe
+    new: dc3a04d551b5d21f1badbb39bfe8e5bc1289b184
