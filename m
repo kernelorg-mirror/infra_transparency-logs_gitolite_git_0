@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 09 Sep 2015 07:38:12 -0000
-Message-Id: <160433294366.22617.6544035471329250098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Wed, 09 Sep 2015 08:12:07 -0000
+Message-Id: <160433294377.22617.5161682913627957495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/for-next
-    old: 1ab36387ea4face01aac3560b396b1e2ce07c4ff
-    new: 3249524451f17e131b99c6b19073daa7c6f3f197
+  - ref: refs/heads/fixes-for-4.3
+    old: 784346a752538b4e248f54b900e4b8cb99a68f16
+    new: 2e11065ec227768ff06865c1337261c1bdd5d30d
