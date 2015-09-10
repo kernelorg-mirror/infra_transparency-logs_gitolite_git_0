@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 10 Sep 2015 13:36:34 -0000
-Message-Id: <160433295569.22617.17902246888412375881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Thu, 10 Sep 2015 14:43:48 -0000
+Message-Id: <160433295576.22617.14250445635686675746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/heads/irq/gic-fixes-4.3-rc1
+  - ref: refs/heads/mm-pagealloc-watermarks-v4r7
     old: 0000000000000000000000000000000000000000
-    new: a09ed503d25967105d32c445264a519e2cd0c7ac
+    new: 58958dfa0d770aceb2c56c75988c125adb9d157a
