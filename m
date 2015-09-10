@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Thu, 10 Sep 2015 10:48:24 -0000
-Message-Id: <160433295443.22617.4273917585660478480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 10 Sep 2015 10:49:07 -0000
+Message-Id: <160433295449.22617.8963280691506334463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,38 +9,65 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/core
-    old: 2f9b660b2128c92d66f18ac7fbd7c39a91cec159
+  - ref: refs/heads/fix/bitbang
+    old: 26a67ec47a4c58fe79c6421c3dc3d697d322d2d6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/raw
-    old: 9a16ea900fadc88714e3a32214dea8e968ccd889
+  - ref: refs/heads/fix/img-spfi
+    old: 9176c6657b5c313cf504d157e6d91496ee5c8708
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 04782ca20a8ebb5acf0c35756a38964ae5ea7321
+  - ref: refs/heads/fix/omap2-mcspi
+    old: 5f74db105b1c0980c9863e7a7d1bc0525e0316e8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/debugfs
-    old: ad3a942bd22fd40a0f4ddaf2759946ce945662af
+  - ref: refs/heads/fix/orion
+    old: 38d6211e8565af5855385825a4fdc7261eb3740e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/doc
-    old: c5f58f2d700ef484fc2fbaa9c624c6076109f989
+  - ref: refs/heads/fix/xilinx
+    old: 16ea9b8ac45bf11d48af6013283e141e8ed86348
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/force-update
-    old: e874e6c7edc43436f73cf84157d9221f8b807c36
+  - ref: refs/heads/topic/atmel
+    old: bdbbd38106c9f72c569be18314f68387e384536c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/i2c
-    old: 9c9f7f675970ba1b888272f016157de21f69e7e2
+  - ref: refs/heads/topic/davinci
+    old: fa466c91970a0207d9384016cc7884a7f61834b6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/lockdep
-    old: 1ed8111443ae8caa455e7107031da36d1a6d351a
+  - ref: refs/heads/topic/dma
+    old: c37f45b5f1cdfcdc351d88950b32658c970582ca
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/raw
-    old: 07ea400e1b26726f21b2c2299d187d6eb7eb4324
+  - ref: refs/heads/topic/img-spfi
+    old: 93e3a9e9993ef018522b7005d97d8124b7e73385
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/seq-delay
-    old: 2de9d6006c190bb0f706e8404de94cd94293801f
+  - ref: refs/heads/topic/mpc512x-psc
+    old: 1f2112af11e4c330cd070464e95ba9f546b8959b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/smbus-block
-    old: 17649c90ff4c5246bb4babf6260029968a6d119d
+  - ref: refs/heads/topic/mtk
+    old: 39ba928f8b34720b60c68d4c1bb274ae219ab39e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pxa2xx
+    old: 757fe8d514a9bab55156dfb2c4a03e56ba96a028
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qspi
+    old: cb76b1ca9174aa29d4c7c0f4aef113be203b600c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rockchip
+    old: 99622f56110ee8cbfe8ecf2dd5e666f67cf4bb97
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/s3c24xx
+    old: 385a9c8fccc0308dbd8182c57b29a95e01e29688
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/s3c64xx
+    old: ed425dcf6afa2b206f6da7d7ec6a62501172b5c0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/sg
+    old: 65598c13fd66c3b5eac16d5b8eacc704aa17ce40
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/spidev
+    old: 89a6356676eba38e498507b5b67dcc07a714a149
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/stats
+    old: eca2ebc7e007c9e2b8f5ecfcfc74b53fbe68e42b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/xcomm
+    old: 98c7863c36bdf20c07e38d8bea5261902b52f98d
     new: 0000000000000000000000000000000000000000
