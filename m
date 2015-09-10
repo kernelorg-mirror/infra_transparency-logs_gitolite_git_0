@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Thu, 10 Sep 2015 11:40:19 -0000
-Message-Id: <160433295501.22617.10799768194603790739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Thu, 10 Sep 2015 12:34:23 -0000
+Message-Id: <160433295507.22617.8406092410932056887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/upstream
-    old: 51e771c0d25b43d0f12b2c7c01939942becbbe28
-    new: b8889c4fc6ba03e289cec6a4d692f6f080a55e53
-  - ref: refs/tags/media/v4.3-2
-    old: 0000000000000000000000000000000000000000
-    new: 25c3931e75126e007e7c034cf16ad8f14417231c
+  - ref: refs/heads/master
+    old: 4a82c1a0b1f2fb236183538e38731ed6cc073072
+    new: 7836b1dd10d3771ce24a25a68e74f52c1cb24d34
