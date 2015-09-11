@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 11 Sep 2015 04:46:40 -0000
-Message-Id: <160433295898.22617.4173049197065549754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Fri, 11 Sep 2015 05:29:21 -0000
+Message-Id: <160433295909.22617.3834574035191642552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/master
-    old: 22dc312d56ba077db27a9798b340e7d161f1df05
-    new: e9da37cd43049f5133e5953fe4bc9f469ada7153
-  - ref: refs/tags/next-20150911
-    old: 0000000000000000000000000000000000000000
-    new: a73352aac3279cceb8d943314fc8bf08dd8768db
+  - ref: refs/heads/for-rafael
+    old: 6748cb284bc0be11c5725a4564448941ccd724c4
+    new: 5f25f066f75a67835abb5e400471a27abd09395b
