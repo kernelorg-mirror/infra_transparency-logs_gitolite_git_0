@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Fri, 11 Sep 2015 13:16:56 -0000
-Message-Id: <160433296225.22617.4529680291217123546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 11 Sep 2015 14:14:15 -0000
+Message-Id: <160433296232.22617.12105076049753331363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
   - ref: refs/heads/master
-    old: 6fe2ca7bc1607243614ab2e7294ff78e66def412
-    new: 2a6a021ef73bcea35bf93e7ff2408cb6e30d5d90
+    old: 9da75de030bb6e49475ef37c8495d07e98cfeb33
+    new: 84cba178a3b88efe2668a9039f70abda072faa21
