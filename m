@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Sun, 13 Sep 2015 11:54:38 -0000
-Message-Id: <160433296933.22617.18281890675318802779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 13 Sep 2015 12:22:34 -0000
+Message-Id: <160433296944.22617.9272796329534062268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/mm-pagealloc-watermarks-v4r9
+  - ref: refs/heads/v4.3-armsoc/dts-fixes
     old: 0000000000000000000000000000000000000000
-    new: 7744d821975ea93c321268796bc2e341cea63dc4
+    new: a797451b3a595759b4df48150e611237d4bd204a
