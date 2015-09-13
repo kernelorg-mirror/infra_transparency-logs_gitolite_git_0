@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 13 Sep 2015 16:47:51 -0000
-Message-Id: <160433297130.22617.15707916385102568435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Sun, 13 Sep 2015 16:54:46 -0000
+Message-Id: <160433297137.22617.11812195905772818236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/staging-linus
-    old: d98229f0299d5d5a741873c5900159844b2b2de5
-    new: 8b5081c876bde9b1df5e96ee6990d5acd20c128b
+  - ref: refs/heads/sunxi/fixes-for-4.3
+    old: 0000000000000000000000000000000000000000
+    new: f594297830b29c8204c421fafe66001178ac0f9a
+  - ref: refs/heads/sunxi/dt-for-4.4
+    old: 0000000000000000000000000000000000000000
+    new: 95d0ba46ff901c073b93f327da4eec3c779987be
