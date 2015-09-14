@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 14 Sep 2015 19:48:56 -0000
-Message-Id: <160433298678.22617.10444817233001369437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 14 Sep 2015 19:56:47 -0000
+Message-Id: <160433298685.22617.16309042666010544539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/tags/clk-fixes-for-linus
-    old: e7e61e98460c55b0e5b684bba02c9fd21f75af8e
-    new: 4baaeb159d04cfaa15d76150b4f2ab5362842c49
+  - ref: refs/heads/ps3-queue
+    old: ea2e9bb05dea707e1c8f496e38c386e95a8e6ae1
+    new: f8cd0b5ece8ea7c26e924399a7ec0b3e7b1329f8
