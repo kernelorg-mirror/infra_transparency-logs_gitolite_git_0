@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 14 Sep 2015 14:55:46 -0000
-Message-Id: <160433298052.22617.16328416490115172844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Mon, 14 Sep 2015 15:03:29 -0000
+Message-Id: <160433298063.22617.9850105159442991860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/aarch64/devel
-    old: 70c46b9d6585f159e0a1a10a8fc9316f8f723781
-    new: d5c8ee1db81317d91dcb94464e98e2b66ea8ee80
-  - ref: refs/heads/perf/fixes
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 788b56be74e4f149ad6b087dbc03c516b9e1c04f
+  - ref: refs/heads/master
+    old: 1d9d1a01b02b2ce90e5fc7eeff109b5ad95ce0cd
+    new: 7ef7f3ec9830ebc3266da7d7bce1fe86ba04032a
