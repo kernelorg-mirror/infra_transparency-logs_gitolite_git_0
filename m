@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 14 Sep 2015 18:51:37 -0000
-Message-Id: <160433298534.22617.18185948009869137889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 14 Sep 2015 18:53:19 -0000
+Message-Id: <160433298544.22617.16699377219348708163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/topic/ak4613
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/blackfinn
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/da9055
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/wm8510
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/wm8523
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/wm8580
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: dd5cdb48edfd34401799056a9acf61078d773f90
+    new: 64d1def7d33856824d2c5c6fd6d4579d4d54bb87
