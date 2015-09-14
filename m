@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 14 Sep 2015 16:22:07 -0000
-Message-Id: <160433298244.22617.1073162566145838901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 14 Sep 2015 16:26:15 -0000
+Message-Id: <160433298254.22617.11018668330782417684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/hwmon-staging
-    old: da4852ade669d9ff16846627b944fd8cc77242ed
-    new: 127650583c90de94b0fec5057264d839b8ea28a6
+  - ref: refs/tags/perf-core-for-mingo-2
+    old: f6edd3e209e69e8118a5ae5581beb1c9a7265d81
+    new: 6390964a7058e426249f34fe5ddaa59452631acb
