@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Mon, 14 Sep 2015 17:24:37 -0000
-Message-Id: <160433298349.22617.12444258445750216345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 14 Sep 2015 17:53:00 -0000
+Message-Id: <160433298360.22617.7619772574022085890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/v4.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8a49eff98fd60628619a11f5da0fbf21b9bbd7ac
+  - ref: refs/heads/for-HS-upstream
+    old: 9bf20a810d5ff35a1b23ec889bb835d37b25b59e
+    new: b40e926fb988fbb83479f52822c60c083fe39899
