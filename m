@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Mon, 14 Sep 2015 03:34:14 -0000
-Message-Id: <160433297465.22617.14167440105051687087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Mon, 14 Sep 2015 04:06:22 -0000
+Message-Id: <160433297476.22617.15420121478187342305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/fixes
-    old: 0847e26a84faa0fcb4572d7e42d0a44cab69a83d
-    new: eba4f88d5af84e0fcaa5d6eb4fe35a75c47203cb
+  - ref: refs/heads/master
+    old: 0f69a38737538c8a265f75d26996818f98c899e4
+    new: 93d3b6b45ed9565d9740750557dc232792bacb80
