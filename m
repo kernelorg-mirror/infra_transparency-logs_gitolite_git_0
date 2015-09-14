@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 14 Sep 2015 15:35:28 -0000
-Message-Id: <160433298094.22617.1680599479555410150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Mon, 14 Sep 2015 15:46:25 -0000
+Message-Id: <160433298104.22617.6231860218191540155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/pci-4.4/host-designware
-    old: 59f6d039d7eaa0c851b712bc0aa1c804c727de61
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci-4.4/host-rcar
-    old: ae93c3763a294543fd790107e223023ae75cd93a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci-4.4/virtualization
-    old: fa47e4466c567b43bcf8e152a4425277b6d033d9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 7ef7f3ec9830ebc3266da7d7bce1fe86ba04032a
+    new: ef6c9ec3a45992d9e7ef4716d444252baf2013e1
