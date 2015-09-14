@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 14 Sep 2015 13:20:15 -0000
-Message-Id: <160433297931.22617.7284085884349150249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Mon, 14 Sep 2015 13:23:03 -0000
+Message-Id: <160433297938.22617.5407162089706597544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/for-next
-    old: 8f7e0a806db0a3ba33234af3c39d68ed8c144071
-    new: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
+  - ref: refs/tags/master-2015-09-14
+    old: 0000000000000000000000000000000000000000
+    new: 33e7885a0b5e343de0ea336944b2a20e627f72c5
+  - ref: refs/tags/v4.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 8a49eff98fd60628619a11f5da0fbf21b9bbd7ac
