@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-htmldocs
-Date: Mon, 14 Sep 2015 22:42:53 -0000
-Message-Id: <160433298925.22617.629068700807972834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 14 Sep 2015 22:48:46 -0000
+Message-Id: <160433298932.22617.1570190324123902264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-htmldocs
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 754b2b6e4fecd5bf5d7c144fc4effebbeaaa927d
-    new: 32af746de6ad79c9da1e27d09695a9bec7fa4df3
+  - ref: refs/heads/fixes
+    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
+    new: ae7858180510d6fd0dfaf66d209bc6103db1678f
