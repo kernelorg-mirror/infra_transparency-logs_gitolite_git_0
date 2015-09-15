@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/blktrace
-Date: Tue, 15 Sep 2015 14:50:02 -0000
-Message-Id: <160433299578.22617.6787617282316525076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Tue, 15 Sep 2015 14:59:14 -0000
+Message-Id: <160433299588.22617.1074519821618770433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/blktrace
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/master
-    old: 2564a6029e55d6a0507ebb28a5a01f5dffb0bd56
-    new: dd093eb1c48e0d86b835758b96a9886fb7773aa4
+  - ref: refs/heads/locking
+    old: cada5e8690902c533f6e66da5b151fca852efc95
+    new: 0000000000000000000000000000000000000000
