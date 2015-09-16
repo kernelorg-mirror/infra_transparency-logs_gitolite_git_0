@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 16 Sep 2015 03:13:53 -0000
-Message-Id: <160433300359.22617.727960831863422481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Wed, 16 Sep 2015 03:28:18 -0000
+Message-Id: <160433300367.22617.7834741410299021710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/heads/master
-    old: b1ab9086d7a039510e19c81c36aff610213fe1a0
-    new: c35d0979a52661b54e20b950786b7c4edccf2245
-  - ref: refs/tags/next-20150916
+  - ref: refs/tags/rcar-3.0.0
     old: 0000000000000000000000000000000000000000
-    new: 7982d18b6a4973530a34465d0c0f3ee27249fc73
+    new: 04b1287ae35c8510884cfc491219547fa44723c8
+  - ref: refs/heads/v4.2/rcar-3.0.x
+    old: 0000000000000000000000000000000000000000
+    new: c95631010bd6354ccb0bd6a1ee19abad0e19b138
