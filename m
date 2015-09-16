@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 16 Sep 2015 14:00:49 -0000
-Message-Id: <160433300598.22617.8094862441140753790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 16 Sep 2015 14:04:46 -0000
+Message-Id: <160433300609.22617.3345629735669084037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: ffa98e31dea5e6953a574db3bd7adbe1e751806d
-    new: 525850eccae6ad2ad79eadf3ac47237d0e07f761
+  - ref: refs/heads/queue
+    old: a1398eec9b96db1d606f773718cf9ff11e999c82
+    new: ca09f02f122b2ecb0f5ddfc5fd47b29ed657d4fd
