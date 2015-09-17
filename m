@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 17 Sep 2015 18:13:18 -0000
-Message-Id: <160433302364.22617.8580418587238518291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Thu, 17 Sep 2015 18:16:13 -0000
+Message-Id: <160433302371.22617.14845852543069234285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/RHEL-7
-    old: e863891c154419932617e101ef5549dda41f6e62
-    new: 327d765512135721a323822a8b10ac1539bd20c6
+  - ref: refs/heads/libnvdimm-fixes
+    old: 402bae597ec68b84498432f5a0069f28bfb807d6
+    new: ba8fe0f85e15d047686caf8a42463b592c63c98c
