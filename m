@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 17 Sep 2015 05:26:03 -0000
-Message-Id: <160433301572.22617.3657248429268467604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Thu, 17 Sep 2015 05:34:08 -0000
+Message-Id: <160433301581.22617.1708303192096029328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
   - ref: refs/heads/master
-    old: 145cb6aeb4c4dfd2e86991024ffe3bb90812c7b6
-    new: 56cee3ec683d68569e06f102d8c8eabbebff9a7f
+    old: eba348a75041d6f1ba67cd4410dd75768078677e
+    new: 4e478098ac0ac1b6ef9a70fcdc2ec8b93f1b59a1
