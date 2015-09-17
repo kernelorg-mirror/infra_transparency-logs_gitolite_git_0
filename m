@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Thu, 17 Sep 2015 11:24:40 -0000
-Message-Id: <160433301894.22617.211901874451144758@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Thu, 17 Sep 2015 11:28:21 -0000
+Message-Id: <160433301904.22617.2944233080615358952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.4
-    old: 95d0ba46ff901c073b93f327da4eec3c779987be
-    new: d75824276072bf4dd825e55fbd2a4705499b4f3b
-  - ref: refs/heads/sunxi/for-next
-    old: 9d73c13a139c119151e41ce78e36188aac73b272
-    new: 744c17b64b90b626635b70005f91e0b971a149de
-  - ref: refs/heads/sunxi/defconfig-for-4.4
+  - ref: refs/heads/for-next
+    old: bea5a17a8beb0bbc3a64fa8528477947bf45854c
+    new: d27eb50227d8c3e676d58444fe7a1b666a941177
+  - ref: refs/heads/for-4.4/clk
     old: 0000000000000000000000000000000000000000
-    new: be8becb81bdc6d4c1bb81808e252ed6bc2c7a2f1
+    new: 10d9be6ebe9199feb7680433a24b564a31a8f9b1
+  - ref: refs/heads/for-4.4/dt
+    old: 0000000000000000000000000000000000000000
+    new: 3f5331324f187b3dc7634c4fb4351f7bd36fad21
+  - ref: refs/heads/for-4.4/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 716d81e3508cad4f8c2fa4e48088646c0a9bbe7d
