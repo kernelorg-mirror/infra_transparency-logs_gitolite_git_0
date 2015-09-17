@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dacohen/intel-mid
-Date: Thu, 17 Sep 2015 23:15:12 -0000
-Message-Id: <160433302710.22617.17345566187872821399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 17 Sep 2015 23:35:02 -0000
+Message-Id: <160433302718.22617.7684228517432534037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dacohen
-repo: pub/scm/linux/kernel/git/dacohen/intel-mid
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 697bc9c35909af34a7a1173fac087305dab3aa90
-    new: e45de9098b59eb44957dc38b96de87ba2b677e97
+    old: 2e64126bb0fb581b55e52e51ec451ebb0d6769c8
+    new: d828755eae637c6ca39e30702e98abaf34cac146
