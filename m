@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 17 Sep 2015 08:37:57 -0000
-Message-Id: <160433301751.22617.2358373370656483846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Thu, 17 Sep 2015 08:45:32 -0000
+Message-Id: <160433301758.22617.15324909573205689512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/tags/renesas-clk-for-v4.4
-    old: 0000000000000000000000000000000000000000
-    new: 9ce23d2203dbfbe6a90ff43e43645ea115d76402
+  - ref: refs/heads/stable-3.12-queue
+    old: 5a5931d16be936812968dc61c9f03f732a4ea6c0
+    new: a4dd56237db4bfb24e12debd6b2f278b71eff364
