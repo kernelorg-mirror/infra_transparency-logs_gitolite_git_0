@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joern/cancd
-Date: Thu, 17 Sep 2015 01:14:15 -0000
-Message-Id: <160433301347.22617.3090474938290758119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 17 Sep 2015 01:17:17 -0000
+Message-Id: <160433301355.22617.17878267157123195465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joern
-repo: pub/scm/linux/kernel/git/joern/cancd
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 7d12d51e6ab3bc3a67c7f8fe75476f09df27fc76
-    new: 0f7e764aa8f86a5b4ef0bdafdbc65825ce167de8
+  - ref: refs/heads/dev-queue
+    old: 4be1f178fa8cc771b410d97f8046d0198c2702ce
+    new: df1ba4cbc360f16fd29de484e0f72ce7e7688a82
