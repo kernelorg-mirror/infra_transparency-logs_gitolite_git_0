@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Fri, 18 Sep 2015 10:06:18 -0000
-Message-Id: <160433303209.22617.5491860094721557033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 18 Sep 2015 10:19:24 -0000
+Message-Id: <160433303216.22617.3307793788628202220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/fixes-for-4.3
-    old: 923dc960b6e22d86847096e84f6dbfbd8be8b5bd
-    new: 2338f73d407d5abe2036d92716ba25ef5279c3d2
+  - ref: refs/heads/master
+    old: 127cea178d40fce57e67883862cdb55190cb3361
+    new: b596c0fb99453e83a1c05b0d7edbd85190e2055d
