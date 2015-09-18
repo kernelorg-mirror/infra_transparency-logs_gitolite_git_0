@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
-Date: Fri, 18 Sep 2015 01:22:54 -0000
-Message-Id: <160433302837.22617.10567429782295134464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 18 Sep 2015 04:04:19 -0000
+Message-Id: <160433302846.22617.17127008846132496594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lizf
-repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 0b448d2833fe0b65b4172f0651dbef0f31cfcbf9
-    new: 067a47f100a0cfb782b4efa9a16dcda78e1946dc
+    old: 58189ca7b27411c3dc9a5cb9eeee0906da684c59
+    new: 4671fc6d47e0a0108fe24a4d830347d6a6ef4aa7
