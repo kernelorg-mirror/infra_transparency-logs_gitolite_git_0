@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Fri, 18 Sep 2015 10:53:13 -0000
-Message-Id: <160433303258.22617.2411944420995870696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 18 Sep 2015 10:59:03 -0000
+Message-Id: <160433303268.22617.15517305016125567207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/led_fixes_for_4.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 4579e1465cf541833f9a89deb503b28de87aae45
+  - ref: refs/heads/master
+    old: 5d118b19981e6065605104d732b4b5f63b1ed7cd
+    new: ea66bc2f59d2a3339ff07c5f556ee4876538115d
