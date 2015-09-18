@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Fri, 18 Sep 2015 07:58:06 -0000
-Message-Id: <160433303037.22617.903117743443389679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 18 Sep 2015 07:59:08 -0000
+Message-Id: <160433303044.22617.14949626468247942414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: a4dd56237db4bfb24e12debd6b2f278b71eff364
-    new: f7f35e28f8d0628714d1b886a6a192d4d581a4a1
+  - ref: refs/heads/for-next
+    old: cd62238c328322ac108e4860298b7a5de6c50669
+    new: 6ba6d4146d1337824cfbf17511b5bde588e1d344
