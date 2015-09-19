@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Sat, 19 Sep 2015 22:08:52 -0000
-Message-Id: <160433304328.22617.6708627141998871414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Sat, 19 Sep 2015 22:09:05 -0000
+Message-Id: <160433304335.22617.15237018768518097169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/net/rds/4.4
-    old: 68c15aaf59fb88a36d04c70b5717b9bfda471e88
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 4baaeb159d04cfaa15d76150b4f2ab5362842c49
+    new: 6dc353412df490ca7ab123607cf3cd4480d4d791
