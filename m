@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/net-next
-Date: Sat, 19 Sep 2015 01:08:21 -0000
-Message-Id: <160433304044.22617.10997901630013353787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sat, 19 Sep 2015 01:18:41 -0000
+Message-Id: <160433304052.22617.12333727216566425260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/net-next
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: 1539a3cc09940bd5782480f487bc3045e565f3a2
-    new: 732df15afb85baba1a714f5e1b7fec7402f04180
+  - ref: refs/heads/imx/dt
+    old: 1154c5298047790b6893108653a38ed0236b9ab1
+    new: 74321d888c7afd424c47456e027e779c0041f047
