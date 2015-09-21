@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 21 Sep 2015 00:00:32 -0000
-Message-Id: <160433304646.22617.6953453059312850451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Mon, 21 Sep 2015 00:03:03 -0000
+Message-Id: <160433304654.22617.9432285955435233644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/x86/pv_msr
-    old: e0dcc9cbd1437429da9ff01b6bc016ec3794d9af
-    new: b9a0176d31979e0bcd9fe324d7dcb6f0baac9177
+  - ref: refs/heads/kvm-ppc-next
+    old: 4e33d1f0a145d48e8cf287954bbf791af8387cfb
+    new: 3eb4ee68254235e4f47bc0410538fcdaede39589
