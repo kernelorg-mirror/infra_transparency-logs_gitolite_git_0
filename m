@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 21 Sep 2015 04:36:57 -0000
-Message-Id: <160433304725.22617.1331401945928712941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 21 Sep 2015 04:37:25 -0000
+Message-Id: <160433304736.22617.17403000080338768406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: ab94a24ffadd1662857a864489a7dc08a7f2eb49
-    new: 87c2b2b9d7ca794ca6dd708ee6f5c204a6846749
+  - ref: refs/heads/staging-next
+    old: 0063fdfb12b4cafd98846a61ac600376dc1d2693
+    new: 3a8c41b50aa2782f3ba926944a2374b957705f33
