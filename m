@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 21 Sep 2015 20:32:46 -0000
-Message-Id: <160433306099.22617.5490424763973032803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/ti-soc-thermal
+Date: Mon, 21 Sep 2015 20:50:11 -0000
+Message-Id: <160433306106.22617.1461177329776963250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/ti-soc-thermal
 changes:
   - ref: refs/heads/master
-    old: 5bff6536f7425a392b4a8368e0b3f69b21605082
-    new: 7c014e35a018187462f2cd6c85259e080663ba2d
+    old: 692d24889b24f2da1f616be776ed995995c74e54
+    new: 21541ac06cf73aa96b7d8405156ef47045d3f035
