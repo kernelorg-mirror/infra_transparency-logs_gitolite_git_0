@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 21 Sep 2015 19:14:47 -0000
-Message-Id: <160433305929.22617.14051611361725866669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 21 Sep 2015 19:16:00 -0000
+Message-Id: <160433305940.22617.8267045697211195788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
+  - ref: refs/heads/for-4.4
+    old: 88622d80af827b23201d62bbc1697541308f85e9
+    new: b4c31dd30863bf303dd80394db37de28e7826b8e
   - ref: refs/heads/for-next
-    old: 8dfb65edad4d8d313db18b691a3bf47071a82ad0
-    new: 9b68e135e9ee73558205dd1d33160a0f3a7d60ed
-  - ref: refs/tags/for-linus
-    old: a029e3f303982e2a50e0a0366f6fd9383fd47aa7
-    new: 60e05b889be40a1513c7004baaa9b465cdd4941f
+    old: 8124f70f0ae6500238e7a75dd1ea87a291cef420
+    new: 1e9c5f4a2d8dc3e1bba13031cefd887bd05f7409
