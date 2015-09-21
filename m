@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 21 Sep 2015 19:13:04 -0000
-Message-Id: <160433305918.22617.15979488435458555275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 21 Sep 2015 19:14:47 -0000
+Message-Id: <160433305929.22617.14051611361725866669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/dev
-    old: c08ee240e3965d655d52c8ff46d875d0dc4cb2e0
-    new: 9699392d4bc8fd5d8c5899914711f92d9600ea8a
+  - ref: refs/heads/for-next
+    old: 8dfb65edad4d8d313db18b691a3bf47071a82ad0
+    new: 9b68e135e9ee73558205dd1d33160a0f3a7d60ed
+  - ref: refs/tags/for-linus
+    old: a029e3f303982e2a50e0a0366f6fd9383fd47aa7
+    new: 60e05b889be40a1513c7004baaa9b465cdd4941f
