@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Tue, 22 Sep 2015 16:04:24 -0000
-Message-Id: <160433307152.22617.13868917143914113733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 22 Sep 2015 16:10:05 -0000
+Message-Id: <160433307163.22617.10631828345753985015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/edac-debugfs
-    old: 0000000000000000000000000000000000000000
-    new: 31ec3c82812a1092a8b61b0fe22275082f4dda42
+  - ref: refs/heads/tty-linus
+    old: 1f93e4a96c9109378204c147b3eec0d0e8100fde
+    new: f7a7651fcd40a2bf29357ffeaee176fb159bcddb
