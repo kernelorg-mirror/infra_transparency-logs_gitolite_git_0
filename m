@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Tue, 22 Sep 2015 00:22:52 -0000
-Message-Id: <160433306510.22617.12225170133291771075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Tue, 22 Sep 2015 00:36:59 -0000
+Message-Id: <160433306521.22617.1255358310274423059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/linux-3.18.y-queue-tmp
-    old: 02523cd37eb373d5d553eabe286c6e5b739fbca8
-    new: a6831933f425a62c288fecb1d31f7988367f794b
+  - ref: refs/heads/richacl-wip
+    old: ef754d337651c7e8279a859d86819ddbe03644d8
+    new: aa132ddfce8df696b2960923746402665f8b19f7
