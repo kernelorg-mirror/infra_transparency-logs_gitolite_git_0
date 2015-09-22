@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 22 Sep 2015 13:28:54 -0000
-Message-Id: <160433306910.22617.13564219431342528967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 22 Sep 2015 13:35:30 -0000
+Message-Id: <160433306918.22617.2579930027747951083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: ab5c0d404030d8d9e341f56550e18dc58863c1c6
-    new: a6a65896fbe89ac302fbbb7f467533c0141dfc52
+  - ref: refs/heads/pci
+    old: 92150f0c8add61bda16509fe32b0d8c669791c14
+    new: 9a0aefbf9ad7b6b53e4ef01c3c1c0a3e49e1b5b6
