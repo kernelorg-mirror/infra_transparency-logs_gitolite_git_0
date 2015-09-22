@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 22 Sep 2015 14:24:31 -0000
-Message-Id: <160433307001.22617.5812355800311216561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 22 Sep 2015 14:38:07 -0000
+Message-Id: <160433307009.22617.9830359222323616862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/locking/core
-    old: 93edc8bd7750ff3cae088bfca453ea73dc9004a4
-    new: ac742d37180bee83bc433be087b66a17af2883b9
+  - ref: refs/heads/testing/next
+    old: e2efebbc062754058fd9e393260d68040bd19559
+    new: 7bef36b8e4f792cb5a5c3e59db5ac1ea3ab2436e
