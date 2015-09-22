@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 22 Sep 2015 13:35:30 -0000
-Message-Id: <160433306918.22617.2579930027747951083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 22 Sep 2015 13:44:06 -0000
+Message-Id: <160433306925.22617.15733946663367330214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/pci
-    old: 92150f0c8add61bda16509fe32b0d8c669791c14
-    new: 9a0aefbf9ad7b6b53e4ef01c3c1c0a3e49e1b5b6
+  - ref: refs/heads/timers/core
+    old: 922ba733b7fbe6dfb300feaf16d4fa25382c2823
+    new: 3ed769bdb2a2484fd7f9f7f3047413053aacbe21
