@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
-Date: Tue, 22 Sep 2015 12:51:59 -0000
-Message-Id: <160433306842.22617.4976449160994539442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Tue, 22 Sep 2015 13:04:49 -0000
+Message-Id: <160433306849.22617.12850733156336489202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/xattr-wip
-    old: 0000000000000000000000000000000000000000
-    new: 47fed3028ad5643b3ecb3ce818753a1f8ce4ec22
+  - ref: refs/heads/master
+    old: d770e558e21961ad6cfdf0ff7df0eb5d7d4f0754
+    new: 1f93e4a96c9109378204c147b3eec0d0e8100fde
