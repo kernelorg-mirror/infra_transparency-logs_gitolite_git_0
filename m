@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
-Date: Tue, 22 Sep 2015 15:29:32 -0000
-Message-Id: <160433307105.22617.11696181435955240727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 22 Sep 2015 15:56:44 -0000
+Message-Id: <160433307117.22617.4487186717628097555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vapier
-repo: pub/scm/linux/kernel/git/vapier/blackfin
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/v4.3-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 8a49eff98fd60628619a11f5da0fbf21b9bbd7ac
-  - ref: refs/tags/v4.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 027ad56d85e0d79cea005497b445c11ef644d46f
+  - ref: refs/heads/char-misc-linus
+    old: ca1c4b745779e20711322b3338f3a942a3c1224a
+    new: 50314035d6b1e9e07753162dd3be8df81b998086
