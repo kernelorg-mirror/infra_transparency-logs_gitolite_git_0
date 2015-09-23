@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Wed, 23 Sep 2015 02:54:13 -0000
-Message-Id: <160433307759.22617.9641428239378196754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Wed, 23 Sep 2015 02:54:55 -0000
+Message-Id: <160433307771.22617.737068798119808301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/master
-    old: ed731fec7c4a5528a0e7afa03ce188d7e34192c7
-    new: f0c4b462d20c2248a0a6b7a5f33ed5d5fd85fac4
+  - ref: refs/heads/for-pci-v4.2-busn_alloc_resource_alloc
+    old: 0000000000000000000000000000000000000000
+    new: 9eb7650787c5801aa05642561c61c7fab532c1b4
