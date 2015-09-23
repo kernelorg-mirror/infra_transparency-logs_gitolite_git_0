@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
-Date: Wed, 23 Sep 2015 16:10:28 -0000
-Message-Id: <160433308710.22617.1692861200856766379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Wed, 23 Sep 2015 16:21:08 -0000
+Message-Id: <160433308718.22617.32499483381611688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/xen
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
-  - ref: refs/heads/stable/for-jens-4.3
-    old: 0000000000000000000000000000000000000000
-    new: f929d42ceb18a8acfd47e0e7b7d90b5d49bd9258
+  - ref: refs/heads/master
+    old: a909f3b88475871d0d5e8bb78f7df913619dfb56
+    new: 31453360cbdba1152ffc66c59ebd67c6efa9c6cd
