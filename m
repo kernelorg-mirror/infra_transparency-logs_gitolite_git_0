@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 23 Sep 2015 14:12:21 -0000
-Message-Id: <160433308441.22617.17227405825493728487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Wed, 23 Sep 2015 14:23:37 -0000
+Message-Id: <160433308448.22617.6715104307347488659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/rawhide
-    old: 07817813853a020c4274e5a54d3a58c45f423090
-    new: 31c44fd2e2209bf683a873d53173f95b7e1375b6
-  - ref: refs/tags/kernel-4.3.0-0.rc2.git1.1.fc24
+  - ref: refs/heads/at91-4.4-defconfig
     old: 0000000000000000000000000000000000000000
-    new: 31c44fd2e2209bf683a873d53173f95b7e1375b6
+    new: a9f56bd90d352a67f916f05cc7b3a5a37475e31b
