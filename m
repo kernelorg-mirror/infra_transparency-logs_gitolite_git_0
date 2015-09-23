@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 23 Sep 2015 17:50:05 -0000
-Message-Id: <160433308762.22617.10777651942495144275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 23 Sep 2015 18:00:36 -0000
+Message-Id: <160433308773.22617.11759973009990909176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 3cb73014ad0656464c433ab9f8a931a1b4cfa2eb
-    new: bcee19f424a0d8c26ecf2607b73c690802658b29
-  - ref: refs/heads/for-4.4/core
-    old: 0000000000000000000000000000000000000000
-    new: 53cbf3b157a0428d40989ab1c7df9228a1976fc2
-  - ref: refs/heads/for-4.4/drivers
-    old: 0000000000000000000000000000000000000000
-    new: bc07c10a3603a5ab3ef01ba42b3d41f9ac63d1b6
+  - ref: refs/heads/fix/rt5645
+    old: df5c79e982b38eec1d184668d66f9ce0c426e2a1
+    new: fce97b4d70ad632dd9c6058622492501377bbaaa
+  - ref: refs/heads/topic/rt5645
+    old: 917536aeb88d34e06c1353b0dd144f0987bb66bd
+    new: de3f8fdf7393e4259b68ae8cea806c39d602769e
