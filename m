@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
-Date: Wed, 23 Sep 2015 00:25:40 -0000
-Message-Id: <160433307635.22617.462827961697665486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 23 Sep 2015 00:32:44 -0000
+Message-Id: <160433307646.22617.16118632511855983592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: ba378ca9c04a5fc1b2cf0f0274a9d02eb3d1bad9
-    new: ad5001cc7cdf9aaee5eb213fdee657e4a3c94776
+  - ref: refs/heads/for-mfd-next
+    old: ea1d38d77b4308dc3a4893395803981ca07e8be9
+    new: 760212e1ca76428afb8e70ab9c9e03d22f015c6a
