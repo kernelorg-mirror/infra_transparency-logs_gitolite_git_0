@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 23 Sep 2015 14:59:59 -0000
-Message-Id: <160433308591.22617.4965241133692138465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Wed, 23 Sep 2015 15:00:49 -0000
+Message-Id: <160433308600.22617.14114849891222239249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/f22
-    old: 4022ea0fcf1fc304bb8206a2aa4cd295fd43654f
-    new: 891ab74545e6ddc0894c90d3de597248f668cb48
-  - ref: refs/tags/kernel-4.1.7-200.fc22
+  - ref: refs/heads/for-next
+    old: 292c24a073ee34c629966eec8b48d54b0a206667
+    new: 5a928541585b40a91e6cc06017b6079d1b0fb9e9
+  - ref: refs/heads/master
+    old: ae982073095a44f004d7ffb9f271077abef9dbcf
+    new: bcee19f424a0d8c26ecf2607b73c690802658b29
+  - ref: refs/heads/for-4.4
     old: 0000000000000000000000000000000000000000
-    new: 891ab74545e6ddc0894c90d3de597248f668cb48
+    new: 5a928541585b40a91e6cc06017b6079d1b0fb9e9
