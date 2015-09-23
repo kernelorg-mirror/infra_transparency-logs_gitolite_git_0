@@ -1,22 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 23 Sep 2015 08:38:10 -0000
-Message-Id: <160433308002.22617.3876024343981595563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 23 Sep 2015 08:40:15 -0000
+Message-Id: <160433308011.22617.16793220231754111999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 00cc1633816de8c95f337608a1ea64e228faf771
-    new: 5b6a7175bfe570857a85b5570857e7555eff2c3a
-  - ref: refs/heads/next
-    old: 00cc1633816de8c95f337608a1ea64e228faf771
-    new: 5b6a7175bfe570857a85b5570857e7555eff2c3a
-  - ref: refs/heads/queue
-    old: ed393e4134de0dd02d8ba98ca8ce3ae65d1eb567
-    new: db16258e6165df69d4ab9e048d949c48bb45f298
+  - ref: refs/heads/locking/core
+    old: ac742d37180bee83bc433be087b66a17af2883b9
+    new: e3e72ab80a3fac0b88e07d358a2c75724ccd66b4
+  - ref: refs/heads/locking/urgent
+    old: 1975dbc276c6ab62230cf4f9df5ddc9ff0e0e473
+    new: 21199f27b430576552b26210b3194a363d7f05cd
+  - ref: refs/heads/perf/core
+    old: 96f3eda67fcf2598e9d2794398e0e7ab35138ea6
+    new: 968d712a2565121b269e1037a1517916a9769423
+  - ref: refs/heads/perf/urgent
+    old: f73e22ab450140830005581c2c7ec389791a1b8d
+    new: d0d0313c2ae4bc220c4ed96ce340860a4e74a2e9
+  - ref: refs/heads/sched/core
+    old: 79a89f92cbe31ba6bc50caf211a7ac4d97d0f35f
+    new: c6e1e7b5b7f031910850ddaf7bfa65ba3b4843ea
+  - ref: refs/heads/x86/urgent
+    old: 83c133cf11fb0e68a51681447e372489f052d40e
+    new: a7adb91b13c104e5ad950fbe1795aa2722f2ea0a
