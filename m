@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Wed, 23 Sep 2015 15:02:21 -0000
-Message-Id: <160433308630.22617.2392206474529927176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 23 Sep 2015 15:03:11 -0000
+Message-Id: <160433308640.22617.10762681262946885422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/perf/ebpf
-    old: 0000000000000000000000000000000000000000
-    new: 1465cf7b201b8b21c61fa54ffe15094f66e73ab0
+  - ref: refs/heads/testing/next
+    old: 7bef36b8e4f792cb5a5c3e59db5ac1ea3ab2436e
+    new: daefacf773837c113717ba86cf4bd7040079b115
