@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 22 Sep 2015 23:54:50 -0000
-Message-Id: <160433307601.22617.1184548994395297960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dacohen/intel-mid
+Date: Wed, 23 Sep 2015 00:05:28 -0000
+Message-Id: <160433307609.22617.7210898600628584324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: dacohen
+repo: pub/scm/linux/kernel/git/dacohen/intel-mid
 changes:
-  - ref: refs/heads/master
-    old: 99cb99aa055a72d3880d8a95a71034c4d64bcf9a
-    new: 25b1029789f98f945a03a2d04662a94b357aacb9
+  - ref: refs/heads/v4.3-edison
+    old: 0000000000000000000000000000000000000000
+    new: 32af5b47df20e3508f8ed9e7ec2f1cd01662a7cb
