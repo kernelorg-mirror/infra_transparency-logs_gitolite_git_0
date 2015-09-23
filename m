@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Wed, 23 Sep 2015 15:09:39 -0000
-Message-Id: <160433308651.22617.9300042354082188502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Wed, 23 Sep 2015 15:09:53 -0000
+Message-Id: <160433308662.22617.1694183864492871678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/tags/perf-ebpf-for-acme-20150923
-    old: 0000000000000000000000000000000000000000
-    new: 8706e0da046c403ee2032cda4392b87f20ca32ec
+  - ref: refs/heads/next
+    old: 95b8aff2a6e5616639db06dd37efb36fba188590
+    new: c570903290d7cb542c06b8985b7326a8dd4cdf86
