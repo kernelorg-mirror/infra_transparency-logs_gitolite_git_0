@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 24 Sep 2015 04:59:45 -0000
-Message-Id: <160433309213.22617.7421542886665888041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 24 Sep 2015 05:21:20 -0000
+Message-Id: <160433309221.22617.5025170195975677264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/dev-queue
-    old: 6e910009294abcfaa27424acbde9907b4048cac5
-    new: 9e6bd7ca92c20db5dc60c4514b953f8f2460094b
+  - ref: refs/tags/renesas-clk-for-v4.4
+    old: 0000000000000000000000000000000000000000
+    new: 93496e62c5290ebbcca62284b03760e4b1d350f5
