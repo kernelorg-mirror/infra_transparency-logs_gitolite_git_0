@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Fri, 25 Sep 2015 17:28:13 -0000
-Message-Id: <160433311330.22617.866586415644385659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 25 Sep 2015 17:28:26 -0000
+Message-Id: <160433311341.22617.12803614687716288247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/devel
-    old: f6c804b08ca5e04f309e88b7e8823ef8b9d054e5
-    new: b4b05b9af35e4ba8aee4fc8fcfc4175c7feb3544
+  - ref: refs/heads/next
+    old: ef748917b529847277f07c98c55e1c0ce416449f
+    new: 1f93e4a96c9109378204c147b3eec0d0e8100fde
