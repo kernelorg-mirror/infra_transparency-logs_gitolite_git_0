@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 25 Sep 2015 17:28:26 -0000
-Message-Id: <160433311341.22617.12803614687716288247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Fri, 25 Sep 2015 17:31:22 -0000
+Message-Id: <160433311351.22617.3769718876110682704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/next
-    old: ef748917b529847277f07c98c55e1c0ce416449f
-    new: 1f93e4a96c9109378204c147b3eec0d0e8100fde
+  - ref: refs/heads/for-testing
+    old: eabf032943a9c3147fe1ecf66e1286568e529776
+    new: 36979551f2345d4e20714c1fc53d6a15c87f8b64
