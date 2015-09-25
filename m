@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 25 Sep 2015 11:11:19 -0000
-Message-Id: <160433310979.22617.14931760607492663270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Fri, 25 Sep 2015 11:23:43 -0000
+Message-Id: <160433310989.22617.15900214722052843910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/vtd-pi
+  - ref: refs/heads/master
+    old: b787f68c36d49bb1d9236f403813641efa74a031
+    new: ced255c0c5fb9ab52c9465982f23b1c14005ef8b
+  - ref: refs/heads/might-rebase/warchdog-allcpu
     old: 0000000000000000000000000000000000000000
-    new: 7690a83389ca993040950b6ed7b4b5efbd50a782
+    new: d1a7548146fda7d1966e4ed312c71915b7bd6fe8
