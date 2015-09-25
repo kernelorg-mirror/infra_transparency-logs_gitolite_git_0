@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Fri, 25 Sep 2015 12:00:05 -0000
-Message-Id: <160433311040.22617.11449808030670983956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 25 Sep 2015 12:19:20 -0000
+Message-Id: <160433311050.22617.11995070698363920550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: d46fb95b0ec158dae5f77576921fb37513f1c340
-    new: 345e89741cdb4db1f245b77a3294b25222bb4b19
+  - ref: refs/heads/perf/urgent
+    old: d0d0313c2ae4bc220c4ed96ce340860a4e74a2e9
+    new: 7e5560a5648ab2bce7199c73b9c2a51b846f5541
+  - ref: refs/heads/x86/asm
+    old: 93f13a9f96771a064c716364aebc6e283b186eb8
+    new: 0b101e62afe626ecae60173f92f1e0ec72151653
