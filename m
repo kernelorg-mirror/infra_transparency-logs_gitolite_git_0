@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Fri, 25 Sep 2015 15:27:56 -0000
-Message-Id: <160433311156.22617.11687233854394735296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Fri, 25 Sep 2015 15:33:50 -0000
+Message-Id: <160433311164.22617.13775506925333458227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/y2038-lustre
-    old: a1a5254d9ecbca11561e643c731f65a6df8a1f8a
-    new: a5524d93622fa9323cd513fdf5cd068bca12a19c
+  - ref: refs/heads/richacl-wip
+    old: aa132ddfce8df696b2960923746402665f8b19f7
+    new: 4789fc9698fe9e14e36fd6122ca7f7a159f91d80
