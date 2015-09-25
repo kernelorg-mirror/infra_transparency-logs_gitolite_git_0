@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 25 Sep 2015 01:56:59 -0000
-Message-Id: <160433310787.22617.3141367321900668641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Fri, 25 Sep 2015 02:25:23 -0000
+Message-Id: <160433310794.22617.5639666538809498568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/tags/omap-for-v4.3/fixes-rc2
-    old: 0000000000000000000000000000000000000000
-    new: e29288868ef3534b52aba6b0af0910591980b14a
+  - ref: refs/heads/fixes
+    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
+    new: 0b23a1ece9be2c3e04c3b8d3594a1ada1fa1ae50
+  - ref: refs/heads/for-linus
+    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
+    new: 240eb916076c8deb206c7e66d1ee9eb37d6a499a
+  - ref: refs/heads/next
+    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
+    new: 80b7525c371345cc9ac13ecf757354755a30b465
