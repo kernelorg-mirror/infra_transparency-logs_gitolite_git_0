@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
-Date: Fri, 25 Sep 2015 01:08:44 -0000
-Message-Id: <160433310731.22617.2754861658542287039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 25 Sep 2015 01:17:54 -0000
+Message-Id: <160433310743.22617.7640349651885991758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/richacl-wip
+  - ref: refs/heads/topic/r8a7795-sound-v3.update
     old: 0000000000000000000000000000000000000000
-    new: 66450df7e12c6ab3af3f484017cf1ea942b50c2d
+    new: c0331930e5a7ad73a168a468cda6e48dffa1c42e
