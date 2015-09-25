@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Fri, 25 Sep 2015 06:44:03 -0000
-Message-Id: <160433310888.22617.11346034546083062573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 25 Sep 2015 07:09:59 -0000
+Message-Id: <160433310896.22617.14061851974601151222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/pci
-    old: eb7e7df84a3793545461e1087fb8343344c2ed7c
-    new: c17d4b1c7cdb528a4982e66c9707ad9202b48be9
+  - ref: refs/heads/master
+    old: 17a10c9215b39a5ea8faeb241759c1aee6553919
+    new: b626ef0128d254d33ee43c51d68f577bbec370ac
