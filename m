@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Fri, 25 Sep 2015 08:01:07 -0000
-Message-Id: <160433310916.22617.4411192843149521058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 25 Sep 2015 08:05:57 -0000
+Message-Id: <160433310927.22617.9092962974464884046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/extcon-next
-    old: c02423f18c768e71771fccd3760424b0e05863d2
-    new: 776da81b0f3159e484825bd2eeca7a127b0251af
+  - ref: refs/heads/topic/drm-sync-audio-rate
+    old: a2e74a5a5ddf3c71607795c48df66265c7b7babb
+    new: 7e8275c2f2bbb384e18af37066b8b2f32b7d092f
