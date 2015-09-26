@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Sat, 26 Sep 2015 13:50:46 -0000
-Message-Id: <160433311987.22617.17618768028876246960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Sat, 26 Sep 2015 14:21:33 -0000
+Message-Id: <160433311995.22617.6354188600579587677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/turbostat
-    old: a2b7b74945dbfe5d734eafe8aa52f9f1f8bc6931
-    new: af71b980c0d20586cc331b617c47094a8ec7e1db
+  - ref: refs/heads/integration-4.3
+    old: 09fd0d55276d65107337b4af9d6850a8a4c05c77
+    new: 08ad18a528c40ce921600171a8cc87ebe88134fd
