@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Sat, 26 Sep 2015 12:08:34 -0000
-Message-Id: <160433311980.22617.6707516691403661389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Sat, 26 Sep 2015 13:50:46 -0000
+Message-Id: <160433311987.22617.17618768028876246960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/master
-    old: ab7076e6eeb2971bbdea54159e1a0eab8046a5c0
-    new: a41ca0fab1547c2dc532ee3e745489cea3e8f521
+  - ref: refs/heads/turbostat
+    old: a2b7b74945dbfe5d734eafe8aa52f9f1f8bc6931
+    new: af71b980c0d20586cc331b617c47094a8ec7e1db
