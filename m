@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 27 Sep 2015 11:25:17 -0000
-Message-Id: <160433312524.22617.11867047032419449872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 27 Sep 2015 11:43:09 -0000
+Message-Id: <160433312532.22617.7857365713705976629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/acpi/device-probing-v3
-    old: 1db91fd85421e1f17ef4bd9c4fe0c410c74aa3a9
-    new: 1299ffb4d0d4554c6a5a6fbf97c52254fa1fdb03
+  - ref: refs/heads/locking-urgent-for-linus
+    old: 1975dbc276c6ab62230cf4f9df5ddc9ff0e0e473
+    new: 21199f27b430576552b26210b3194a363d7f05cd
