@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Sun, 27 Sep 2015 15:55:12 -0000
-Message-Id: <160433312644.22617.11379045908252815644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Sun, 27 Sep 2015 16:16:54 -0000
+Message-Id: <160433312651.22617.10171452406055067914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/dwc3-start-transfer-on-complete
-    old: b83e9e8cfe7d03d6e3ec6b1b5aba7178b2dea6ae
-    new: 1d231a4b721cb28fc006751a462888d4c86dd720
+  - ref: refs/heads/master
+    old: edc2029d2cefd12998fe0fc2e80f73ce13a1b9d4
+    new: 6288e07c88858bd19294fb889d546043b8869214
