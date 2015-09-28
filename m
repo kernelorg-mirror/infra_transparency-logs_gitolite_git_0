@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 28 Sep 2015 16:24:38 -0000
-Message-Id: <160433313255.22617.16954235733526787592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 28 Sep 2015 16:30:01 -0000
+Message-Id: <160433313266.22617.18276491656043070684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/testing/next
-    old: 9caeb06ebd4687bc40a67d94facabb2d31c702ce
-    new: 9903b6bedd389a033a3da0308f220571c7f68e7a
+  - ref: refs/heads/next
+    old: 2202e1fc5a29eab13fab31d287dd2019dc9edaa6
+    new: 2edd69a81dd4e8068bb512ffcc3959c77fc182ea
