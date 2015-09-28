@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-pkeys
-Date: Mon, 28 Sep 2015 19:03:50 -0000
-Message-Id: <160433313446.22617.442280116424711724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 28 Sep 2015 19:12:49 -0000
+Message-Id: <160433313456.22617.17861388983191323157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-pkeys
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/pkeys-v006.5
-    old: 0000000000000000000000000000000000000000
-    new: 582ced762c961a61a94565224e7c8878a7ae5d55
+  - ref: refs/heads/sched/core
+    old: c6e1e7b5b7f031910850ddaf7bfa65ba3b4843ea
+    new: da63537c7019b50313b146163eca09fdcc559c95
