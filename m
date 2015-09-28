@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 28 Sep 2015 14:38:21 -0000
-Message-Id: <160433313152.22617.17413682522144858091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Mon, 28 Sep 2015 14:48:20 -0000
+Message-Id: <160433313164.22617.9570708115836859377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/for-next
-    old: eb6c18d26ebc082272218fa880b2144e205ea42e
-    new: 4bd57fad4c2b1e5b34129a1a56fdecfe49356966
+  - ref: refs/heads/dataplane
+    old: 6b12bb6cb266a1e22957ee21de0d15aef6a7118f
+    new: 7822a1440d50bd8260bebdb4d65d828a9a7950b1
