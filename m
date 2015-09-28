@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
 Date: Mon, 28 Sep 2015 22:09:10 -0000
-Message-Id: <160433313603.22617.7299618373590891637@gitolite.kernel.org>
+Message-Id: <160433313611.22617.6797371660388317644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/dev-queue
-    old: d3bffdd2609d2351ed24f784e6a317c075085a0e
-    new: 9d7c4f4473721b2a2a93a29478a661309c854303
+  - ref: refs/heads/2015-09-28/cgroupns
+    old: 0000000000000000000000000000000000000000
+    new: 8f86888189426ef9c85f9e202b7d955acbbaf1b0
