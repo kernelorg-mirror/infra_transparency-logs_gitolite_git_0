@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 28 Sep 2015 16:24:15 -0000
-Message-Id: <160433313244.22617.18105298232111319861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 28 Sep 2015 16:24:38 -0000
+Message-Id: <160433313255.22617.16954235733526787592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/watchdog-timer
-    old: 319dcfde72a057aebc6ea03f15f567b5272ca2f9
-    new: b89503a142d69da8e57d8960981ee61e573eff10
+  - ref: refs/heads/testing/next
+    old: 9caeb06ebd4687bc40a67d94facabb2d31c702ce
+    new: 9903b6bedd389a033a3da0308f220571c7f68e7a
