@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Mon, 28 Sep 2015 12:32:03 -0000
-Message-Id: <160433313051.22617.9186313159749764695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 28 Sep 2015 13:07:34 -0000
+Message-Id: <160433313058.22617.733396010135867352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
   - ref: refs/heads/master
-    old: 2d239afb51b7e622094b4bda0ccba214dbbd8d7c
-    new: 8b333b2651d04db046a693eac25b609bf175d720
+    old: bcd9af733b7a90da31156751a835d9edadcac393
+    new: f222a9bdd0792696d2aa46512464c46da2795ea3
