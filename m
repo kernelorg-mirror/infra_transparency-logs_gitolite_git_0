@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 29 Sep 2015 20:44:31 -0000
-Message-Id: <160433315249.22617.3233085876085980740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 29 Sep 2015 20:49:47 -0000
+Message-Id: <160433315259.22617.10758675715222556210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/am437x-add-arm-timers
-    old: 4e89f5242af32e0482ecd490368252dc58bcff8e
-    new: ba1971c56fc2e3cf289aa41977cfd3e244f9baf5
+  - ref: refs/heads/master
+    old: 2103d6b818fcdae15ffa04cf385f770e6c3892c3
+    new: 3504bb639ec793c181de6e33a205fc8ca6cf32bf
