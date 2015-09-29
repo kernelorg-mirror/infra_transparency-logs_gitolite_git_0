@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 29 Sep 2015 09:10:11 -0000
-Message-Id: <160433314411.22617.10309304776007987124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 29 Sep 2015 09:16:30 -0000
+Message-Id: <160433314421.22617.9097592291953609953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/extcon-next
-    old: 363b389106e6762bc855d3da794461be18597d52
-    new: 37e57066d58e6c78cb8e8b22b46c3633630ad411
+  - ref: refs/heads/master
+    old: 863f11d772195f1cba5c7aadab808c4b2db3e615
+    new: 93c48fe5fc3d461b63b3aecb8bd4769acaf9c7ca
+  - ref: refs/tags/renesas-drivers-2015-09-29-v4.3-rc3
+    old: 863f11d772195f1cba5c7aadab808c4b2db3e615
+    new: 93c48fe5fc3d461b63b3aecb8bd4769acaf9c7ca
