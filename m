@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 29 Sep 2015 05:19:52 -0000
-Message-Id: <160433314129.22617.12877865793371958495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 29 Sep 2015 05:22:28 -0000
+Message-Id: <160433314137.22617.6264892446656150200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 3b8ce673eafaf73da0c99643c8ac9f99e39915d8
-    new: ec0db8e580215940d8c7eddd11e4f4f124c139e1
+    old: eae93fe4ff88ec0979a00c440a1aa63f92c8f367
+    new: 366f02d873575ccbcdc5f6d90698dbbe4f80f134
