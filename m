@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 30 Sep 2015 02:18:17 -0000
-Message-Id: <160433315480.22617.2476437613372885998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 30 Sep 2015 02:58:36 -0000
+Message-Id: <160433315488.22617.11960261185357210490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/perf/threaded-v5
-    old: 8a353090b27b8ab40a0fb00e191aafd94ddc62b5
-    new: a3b2d8051acaec12f0dbd1adb74760cd167f0815
+  - ref: refs/heads/staging-testing
+    old: 2866914ce1f84ffbd8fae66552058e586c84d851
+    new: ffda203c0cf3b5b4648ba24c7d1ca34b9dcd4a3e
