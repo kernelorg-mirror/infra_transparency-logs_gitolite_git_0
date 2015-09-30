@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 30 Sep 2015 06:15:06 -0000
-Message-Id: <160433315874.22617.4536876957564717975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Wed, 30 Sep 2015 06:17:42 -0000
+Message-Id: <160433315882.22617.13494774545372620447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/imx/dt
-    old: 93bf400d5060099f174c64195b6b505397044193
-    new: a232fb3213a4c36e42d7ff9bd0822128742b6076
+  - ref: refs/heads/master
+    old: 57781c1ceead5a3c1cd3ae11834226ef1de21cb5
+    new: 1fed0d048b4da834d1d628fc2322182f2ec73455
