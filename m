@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Wed, 30 Sep 2015 03:17:53 -0000
-Message-Id: <160433315566.22617.14420241661632395562@gitolite.kernel.org>
+Date: Wed, 30 Sep 2015 03:28:03 -0000
+Message-Id: <160433315577.22617.7043602282306974225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: dwg
 repo: pub/scm/utils/dtc/dtc
 changes:
   - ref: refs/heads/master
-    old: 554fde2c77bd73de3f5093df3b643ce1553e1f96
-    new: 4d9158a07a61e004ae1730192ae4b3f2135d332c
+    old: 4d9158a07a61e004ae1730192ae4b3f2135d332c
+    new: 604e61e081e3c6c8fa1a8189c71cb3908a5bbc1e
