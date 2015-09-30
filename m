@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Wed, 30 Sep 2015 17:23:36 -0000
-Message-Id: <160433316624.22617.3695481204316557634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Wed, 30 Sep 2015 17:26:50 -0000
+Message-Id: <160433316635.22617.6064242668357799691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
-  - ref: refs/heads/testing
-    old: 9a8e5e23842e409ac91742ac177eda2a2584ea06
-    new: c05dc2cce7422a5c05db470572b22fcd855f8cd7
+  - ref: refs/tags/master-2015-09-30
+    old: 0000000000000000000000000000000000000000
+    new: f058925565f67267a2e3b6144c71c5e83a5dcc3a
