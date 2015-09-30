@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 30 Sep 2015 09:46:30 -0000
-Message-Id: <160433316075.22617.7084455135891671386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 30 Sep 2015 09:45:04 -0000
+Message-Id: <160433316083.22617.8231470013017831706@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/for-next
-    old: 7b554088d56e9df3ee5dff8989b44903965bad95
-    new: 6a5e3bd0c8bc1025bb5092f54d5aea38216c665e
+  - ref: refs/heads/master
+    old: e69948a0a5309f3ef5715cb4ca7a9bd77d64e2cf
+    new: c386578f1cdb4dac230395a951f88027f64346e3
