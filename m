@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Wed, 30 Sep 2015 06:49:24 -0000
-Message-Id: <160433315911.22617.8391089395228111589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Wed, 30 Sep 2015 06:49:44 -0000
+Message-Id: <160433315922.22617.15833278268177248924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6d205db6e7062713766974da22069b29a75ecf11
-    new: 7d6bff8e4b1ea0dc1bb05f6fd3addcdefd712ae9
-  - ref: refs/heads/v4.3-samsung-fixes
-    old: 1605b60ad064c7019db8ade07f0b7bdc8c197b93
-    new: 4776dbb3583d10969f991cc89da781884c15979d
+  - ref: refs/heads/imx/clk
+    old: 1b9af68f325cb91ac9fc691f52d69dfb0826afd7
+    new: d9388c8432379e8c99b2315bff207f0773554462
+  - ref: refs/heads/imx/fixes
+    old: 0af822110871400908d5b6f83a8908c45f881d8f
+    new: 178b2d09afc05a46f68b190c6594f3a429bc2385
