@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 01 Oct 2015 06:45:59 -0000
-Message-Id: <160433317963.22617.14954011855187136868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 01 Oct 2015 06:47:15 -0000
+Message-Id: <160433317973.22617.14837480776145030285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/fixes
-    old: 4fa9a3f6b616fd9f2555d9d0c04513a942750986
-    new: 5f81b95fe2a2de4ec51d46ffd04fa40dfc0cb26a
+  - ref: refs/tags/next-20150701
+    old: 85b02753ffc0b5d4a8de3c55fcc59319a8d21f8a
+    new: 0000000000000000000000000000000000000000
