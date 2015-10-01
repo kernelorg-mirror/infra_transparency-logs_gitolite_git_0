@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 01 Oct 2015 14:11:41 -0000
-Message-Id: <160433318665.22617.2284410089028045166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 01 Oct 2015 14:15:42 -0000
+Message-Id: <160433318675.22617.1282742777616963827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 98047ccd8e1413aa6cf937bffbffbc24b7b3972b
-    new: c33b55ea3d2a24918b64027d20451cabddd0b8b2
+  - ref: refs/heads/irq/core
+    old: 26c21dd9885a2d8a4f4d539917c4877ffd399286
+    new: bebcb8dab6bac53b6a61a896db03781d1992cadb
