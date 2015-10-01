@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 01 Oct 2015 09:10:09 -0000
-Message-Id: <160433318132.22617.6890540432571322134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 01 Oct 2015 09:16:54 -0000
+Message-Id: <160433318139.22617.30656371289883384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/x86/apic
-    old: 09907ca630047bbeaa96de0102df7a6cc3a966cd
-    new: a7e705af524d165fe7bc303aee82225c66734885
+  - ref: refs/heads/irq/msi-parent-v2
+    old: 0d537e9ee95ada0563c90e6fb310e256eaa34db3
+    new: d83071f98b6b0032b74a651a2ccc4241612a4689
