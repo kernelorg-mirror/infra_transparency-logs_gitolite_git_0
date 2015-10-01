@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 01 Oct 2015 10:23:52 -0000
-Message-Id: <160433318359.22617.10253365147483036847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
+Date: Thu, 01 Oct 2015 10:50:03 -0000
+Message-Id: <160433318367.22617.3741039662809114184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/sti
 changes:
-  - ref: refs/heads/topic/rt5645
-    old: de3f8fdf7393e4259b68ae8cea806c39d602769e
-    new: e29fd55d8d23ea7afcadd15a87700583e7da5035
-  - ref: refs/heads/fix/rt5645
-    old: 0000000000000000000000000000000000000000
-    new: 8c1a9d6323abf0fb1e5dad96cf3f1c783505ea5a
-  - ref: refs/heads/fix/tlv320aic3x
-    old: 0000000000000000000000000000000000000000
-    new: 2d1180e36905bf92892e265c662e5e597be01505
+  - ref: refs/heads/sti-dt-for-v4.4
+    old: 82c05810b2ef6149368b0b2db205c24a832547ad
+    new: cae010a1b663a779fdbfbf625839bc07dad16428
