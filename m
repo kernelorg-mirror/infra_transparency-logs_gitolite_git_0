@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 01 Oct 2015 11:01:13 -0000
-Message-Id: <160433318386.22617.1849011246115752971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 01 Oct 2015 11:19:14 -0000
+Message-Id: <160433318395.22617.2482619495158242022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/pending
-    old: 250e3cead2b0712dde808aa962c089765cfb16e3
-    new: 49cd5626e0ec3d836ccb4565ab8fd11473f94e06
+  - ref: refs/heads/for-linus
+    old: c82c4ea203799aa76fc2e75b3645cf25325c5dcf
+    new: 74b3beeb4eac742ee6165495bcce3b817c409797
+  - ref: refs/heads/for-next
+    old: 226c7b6d05f2e8c5a8e9864b367fa8e9d6700437
+    new: f03a501d76d04134f3e8da641d287a67928a2800
