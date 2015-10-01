@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-stable
-Date: Thu, 01 Oct 2015 09:45:28 -0000
-Message-Id: <160433318210.22617.18192169837403609050@gitolite.kernel.org>
+Date: Thu, 01 Oct 2015 09:45:29 -0000
+Message-Id: <160433318217.22617.10442153010790954978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux-stable
 changes:
   - ref: refs/heads/linux-4.1.y-queue
-    old: d53ad217c5b52edeeee1be919438f1727511b5a4
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 7cd0c40524e6474df03c1e23ab7ede90c1af7bd6
