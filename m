@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 01 Oct 2015 18:11:29 -0000
-Message-Id: <160433318903.22617.14648016132736505386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Thu, 01 Oct 2015 18:32:45 -0000
+Message-Id: <160433318913.22617.12084856744688000001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/tags/for-linus
-    old: 1adbc9d842307c99edfd92e54249c6f6a906a44f
-    new: 5d73aca4122fe517288c0bd27bd5279f5bf63bdd
+  - ref: refs/heads/master
+    old: d19470d72f163ccc14e078b3af5837d35c2573c4
+    new: 9a62131a5a714666df521fd82b12065cc9fd9376
