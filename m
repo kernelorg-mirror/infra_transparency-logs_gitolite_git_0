@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 01 Oct 2015 12:25:15 -0000
-Message-Id: <160433318492.22617.24630239019284325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Thu, 01 Oct 2015 12:29:45 -0000
+Message-Id: <160433318504.22617.16759988102716675720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/tags/forelmarco
-    old: 0000000000000000000000000000000000000000
-    new: e6e8af578c69d3fce2229fd5cef88eb0bd522975
+  - ref: refs/tags/at91-dt
+    old: 85fead23d9aac98b5868a78fcd524969df84de66
+    new: 315751ef5c6c2c1e7873bcde92bc89b8ad12db0c
