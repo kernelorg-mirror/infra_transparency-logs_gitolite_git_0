@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Thu, 01 Oct 2015 09:39:40 -0000
-Message-Id: <160433318203.22617.8822414230317241788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-stable
+Date: Thu, 01 Oct 2015 09:45:28 -0000
+Message-Id: <160433318210.22617.18192169837403609050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-stable
 changes:
-  - ref: refs/tags/v3.14.54
-    old: 0000000000000000000000000000000000000000
-    new: fea5d7ae0589ee87babcbc91621273d76b9bc6d1
+  - ref: refs/heads/linux-4.1.y-queue
+    old: d53ad217c5b52edeeee1be919438f1727511b5a4
+    new: 0000000000000000000000000000000000000000
