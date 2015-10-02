@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 02 Oct 2015 13:25:20 -0000
-Message-Id: <160433319939.22617.9812761088195240154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Fri, 02 Oct 2015 13:41:40 -0000
+Message-Id: <160433319947.22617.4718436753507766282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: ab821cd20a58cb966779c8b6e755cad0e9b3acb3
-    new: 00036a8581c3aedf265772e83ea3e64366faf418
-  - ref: refs/heads/master
-    old: eb6d1c287ae1f7221248d5be26a5b1560073c09e
-    new: 1bca1000fa71a1092947b4a51928abe80a3316d2
+  - ref: refs/heads/pci
+    old: 0db488683ce1bb8320ae08101054c03c6572b1b8
+    new: 0ac13b4a3358c1f32217dd1e8bbdfda6e3a750b2
+  - ref: refs/tags/for_autotest
+    old: 5dca96f5c6a941b26dfb39b6fc01e9bfd93624b5
+    new: 4c4e8e6e7141f6613a7841f5b9235144a0356df1
+  - ref: refs/tags/for_autotest_next
+    old: 5dca96f5c6a941b26dfb39b6fc01e9bfd93624b5
+    new: 4c4e8e6e7141f6613a7841f5b9235144a0356df1
+  - ref: refs/tags/for_upstream
+    old: 5dca96f5c6a941b26dfb39b6fc01e9bfd93624b5
+    new: 4c4e8e6e7141f6613a7841f5b9235144a0356df1
