@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 02 Oct 2015 16:07:41 -0000
-Message-Id: <160433320122.22617.11245650870523916470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+Date: Fri, 02 Oct 2015 16:32:12 -0000
+Message-Id: <160433320129.22617.3034159327858584586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: acme
+repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
 changes:
-  - ref: refs/heads/for-next
-    old: 2a708cff93f1845b9239bc7d6310aef54e716c6a
-    new: e817ef9b89e5bbfdb2a67ca9896909f414b2af91
+  - ref: refs/heads/master
+    old: 9840993b844b7f63f54a91e14c51d8ae2ba26c90
+    new: 7c557369dab9802084eac4f1fa50bfe9c268a037
