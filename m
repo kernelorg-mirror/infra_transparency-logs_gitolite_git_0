@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 02 Oct 2015 18:11:08 -0000
-Message-Id: <160433320276.22617.14259191541705845654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+Date: Fri, 02 Oct 2015 18:14:08 -0000
+Message-Id: <160433320286.22617.6471604533365045857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: acme
+repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
 changes:
-  - ref: refs/heads/testing/next
-    old: 5ee2a003e8622d51e865ffa5547a5708e592a1a5
-    new: ec1f9d9f01384fe656a6f92b90de274146fe35a1
+  - ref: refs/heads/master
+    old: b517ee3008f64583762da957e57e277e6d32087d
+    new: e60073b8a8f736c935706ee2227ef1fc6945c9d1
