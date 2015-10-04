@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Sun, 04 Oct 2015 17:15:40 -0000
-Message-Id: <160433321675.22617.14293268879198929449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
+Date: Sun, 04 Oct 2015 17:21:31 -0000
+Message-Id: <160433321683.22617.18217337891388872459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 0a2e144cdee6e90360111af6d68cac9b603df4f0
-    new: ece9631d8f95a19dc94c53fe02f3e883498a39e4
+  - ref: refs/heads/xattr-wip
+    old: 80c591b05770ce73983010bbff6e1b907d1bab89
+    new: 2c107a599fd9af75e88851635c3e4e9076fa9b53
