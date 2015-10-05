@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Mon, 05 Oct 2015 17:45:05 -0000
-Message-Id: <160433323155.22617.14100483228660027050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Mon, 05 Oct 2015 18:14:23 -0000
+Message-Id: <160433323162.22617.6644066044312733951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/net/rds/4.3-v3
-    old: 0000000000000000000000000000000000000000
-    new: 7b75d482e65a833c21e336bbeb8c4c801f34aa18
+  - ref: refs/heads/master
+    old: c8420400bfbc4b6bb8897687682677630118bfac
+    new: dbf73d4a8bb8f4e1d1f3edd3be825692279e2ef3
