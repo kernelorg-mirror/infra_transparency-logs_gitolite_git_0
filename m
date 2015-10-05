@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 05 Oct 2015 18:25:11 -0000
-Message-Id: <160433323212.22617.14088137028322887844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Mon, 05 Oct 2015 18:26:10 -0000
+Message-Id: <160433323221.22617.13179139434238310726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/x86/entry_compat
-    old: 782a06d7f32ed944a8919c2a4dc54904d1168154
-    new: d7c68bf74958c3bcf21317869760643759a12a6a
+  - ref: refs/heads/devel/v0.95-devel
+    old: 4a558f2e6102b28b1f8b9ba4add71ebad61a57ee
+    new: 4d8f804d4308312eb38900df5f9973d8a7a5d4da
