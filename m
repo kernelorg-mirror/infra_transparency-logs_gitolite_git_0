@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Mon, 05 Oct 2015 22:54:16 -0000
-Message-Id: <160433323422.22617.2248293724930572170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 05 Oct 2015 22:59:20 -0000
+Message-Id: <160433323429.22617.9071954943304940967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/samsung-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 272d773fe129029f197a48bc7a81b0432ce12f46
+  - ref: refs/heads/pu
+    old: 1fc18b8ec60b2732eb5ad19d002effb44d137b1c
+    new: c91956b1fc157f4863a8257383cb39d0082ba9dc
