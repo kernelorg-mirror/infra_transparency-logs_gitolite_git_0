@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 05 Oct 2015 18:38:42 -0000
-Message-Id: <160433323256.22617.485994329703272204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Mon, 05 Oct 2015 18:47:25 -0000
+Message-Id: <160433323266.22617.12319661330911271478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/for-4.3/upstream-fixes
-    old: b6ad9a26e7c6fae74062baa9b8a7f583a803e092
-    new: e8e88438008375b17561dcc6a22abc24decf04ac
-  - ref: refs/heads/for-next
-    old: c09fa6ef10dcd13bb45898601a720e8fc7e12e62
-    new: 369032a61d65784ddbf9238e3c1f8bffbed98e63
+  - ref: refs/heads/richacl-2015-10-05
+    old: 0000000000000000000000000000000000000000
+    new: eecb122499ae9b7ade3db86f16a001c7fcf45b7a
