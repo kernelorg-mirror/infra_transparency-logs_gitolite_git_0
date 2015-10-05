@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Mon, 05 Oct 2015 11:48:51 -0000
-Message-Id: <160433322576.22617.11934266339566926933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 05 Oct 2015 11:56:34 -0000
+Message-Id: <160433322583.22617.7695572285586157310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/linux-arm-xen
-    old: 64972ceb0b0cafc91a09764bc731e1b7f0503b5c
-    new: 9550fff2bd1f88405dd61d86e90807046a580d6c
+  - ref: refs/heads/master
+    old: 22db3cbcf9f91eef848db0986869822b4bf27193
+    new: 8af9da1ab7849ac32db1c7174c929d9206569895
