@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Tue, 06 Oct 2015 06:00:01 -0000
-Message-Id: <160433323613.22617.16884123030785352405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 06 Oct 2015 06:15:23 -0000
+Message-Id: <160433323621.22617.7334291856263195291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/devel/v0.95-devel-bionic
-    old: f95672b45c7590b5d304f64051efbb9d038aeb23
-    new: 64c855bf53c497f5b3f9970e4ef0f9f983bdccec
+  - ref: refs/heads/master
+    old: 83ffe99f52b8f269b31b21524adcd13b165f7703
+    new: 855591d2f7d1ff7eb18b60ce2be494e3bfe27fb8
