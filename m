@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 06 Oct 2015 11:50:24 -0000
-Message-Id: <160433324085.22617.18432206488468030158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 06 Oct 2015 12:13:43 -0000
+Message-Id: <160433324095.22617.9569649628462101789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/irq/gsi-irq-domain-v5
-    old: 88aa5c0fb87aff3e1e809a0facc34c6cda7e4ebd
-    new: 0441a117a8576a296787c743657c79f67b2f4e24
+  - ref: refs/heads/sched/core
+    old: c6e1e7b5b7f031910850ddaf7bfa65ba3b4843ea
+    new: 14acf69ae81735afa9030374339a3eec5a78f41b
