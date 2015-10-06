@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 06 Oct 2015 08:59:55 -0000
-Message-Id: <160433323763.22617.8196049072707074540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Tue, 06 Oct 2015 09:01:00 -0000
+Message-Id: <160433323774.22617.11677326559553931351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/topic/reef
-    old: 5265f364d4cd091982176daa2139d51efa929b0c
-    new: f24057e2878901466963cb107a1cbcbd062901fb
+  - ref: refs/heads/devel/v0.95-devel
+    old: c9950551308f01768570eb4a04a2d0b221ff7818
+    new: 40cdf63148c9225f7acf6de13f871fdd5442ac1f
