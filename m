@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/net-next
-Date: Tue, 06 Oct 2015 03:20:35 -0000
-Message-Id: <160433323545.22617.369398697390572678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 06 Oct 2015 05:20:20 -0000
+Message-Id: <160433323552.22617.16296092004746538176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/net-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/master
-    old: b1842ffddf8941aee4fcd95594bf62d3dc2867cc
-    new: 2878937f77e9d88a61c83fcdf9029d91f3624261
+  - ref: refs/heads/char-misc-testing
+    old: e93762bbf68143594223024532fdeef71f5e8f75
+    new: 2c7f4f944c8d1de80dfe8f6b267a0230e36547eb
