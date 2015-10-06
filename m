@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 06 Oct 2015 17:14:20 -0000
-Message-Id: <160433324854.22617.3785879268700997959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Tue, 06 Oct 2015 17:38:27 -0000
+Message-Id: <160433324863.22617.4231080852637318905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/irq/irq-domain-fwnode-v1
-    old: 0000000000000000000000000000000000000000
-    new: bfe212772e3431fd1228444534f2c94e086d9459
+  - ref: refs/heads/fixes/core
+    old: abffa6f3b1578d5991545f6998ca7ee70b830e94
+    new: 4ca3bc86bea23f38596ce7508f75e072839bde44
