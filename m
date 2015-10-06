@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 06 Oct 2015 15:56:42 -0000
-Message-Id: <160433324686.22617.2100735117576346423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 06 Oct 2015 16:09:45 -0000
+Message-Id: <160433324694.22617.11566783824180006042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v4.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 027ad56d85e0d79cea005497b445c11ef644d46f
-  - ref: refs/tags/v4.3-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 89c6defeed8f0b0d61f45d081038f7e1e5023ffb
-  - ref: refs/tags/v4.3-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e4ceda2f73b1f6777b283caef4156c4f42a73831
+  - ref: refs/heads/locking/core
+    old: e3e72ab80a3fac0b88e07d358a2c75724ccd66b4
+    new: 00eb4bab69db349c3bdc7e0b0f7e9070dafea58c
+  - ref: refs/heads/perf/core
+    old: 1c748dc2cbbe45d48572e395e11be677fbf7a28c
+    new: 712df65ccb63da08a484bf57c40b250dfd4103a7
+  - ref: refs/heads/sched/core
+    old: c6e1e7b5b7f031910850ddaf7bfa65ba3b4843ea
+    new: 5a4fd0368517bc5b5399ef958f6d30cbff492918
+  - ref: refs/heads/sched/urgent
+    old: de9b8f5dcbd94bfb1d249907a635f1fb1968e19c
+    new: 95913d97914f44db2b81271c2e2ebd4d2ac2df83
