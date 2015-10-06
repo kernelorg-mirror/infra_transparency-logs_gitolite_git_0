@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 06 Oct 2015 13:27:21 -0000
-Message-Id: <160433324268.22617.15595487022642098058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 06 Oct 2015 13:30:37 -0000
+Message-Id: <160433324277.22617.9977466503429135057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/ath-qca
-    old: 9cc29e0bdd248672103b1a58bd96a8e1e53b32a4
-    new: c4787e275f675d0dd165f1dcb177637a34333a5d
+  - ref: refs/heads/perf/core
+    old: 27bf90bf0690f55c3679bcc4c325823cf1cfd19d
+    new: 1c748dc2cbbe45d48572e395e11be677fbf7a28c
