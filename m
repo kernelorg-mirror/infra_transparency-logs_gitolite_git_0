@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Tue, 06 Oct 2015 11:30:12 -0000
-Message-Id: <160433324067.22617.16151881804227895052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 06 Oct 2015 11:40:38 -0000
+Message-Id: <160433324078.22617.14513555220214505506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/devel
-    old: 1334624c22e2397fdbf7287779221772f236fe80
-    new: 549c112624d05b034853a5fcd5182c6d48330019
-  - ref: refs/heads/master
-    old: 1f93e4a96c9109378204c147b3eec0d0e8100fde
-    new: 049e6dde7e57f0054fdc49102e7ef4830c698b46
-  - ref: refs/heads/next_master
-    old: caf2c1caaba179d0943d0358f95ac53b19a803b3
-    new: 53e06f2de559bde769638c9608dcb8654a535654
+  - ref: refs/heads/irq/gsi-irq-domain-v5
+    old: 3d3e17e75176df073407aa467271d53aa0f6bfbd
+    new: 88aa5c0fb87aff3e1e809a0facc34c6cda7e4ebd
