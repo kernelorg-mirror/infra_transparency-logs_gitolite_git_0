@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Tue, 06 Oct 2015 14:07:15 -0000
-Message-Id: <160433324357.22617.16290841085366450492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Tue, 06 Oct 2015 14:08:07 -0000
+Message-Id: <160433324366.22617.11289396586578052170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: e218b83b38efd883f9c20a0c53b8b46878885919
-    new: c575802491884b566daf2130edd329b91780901b
+  - ref: refs/heads/for-next
+    old: 59707a3c1042418774cb021cc7a1ff7e3e12fb80
+    new: 7e3b7dc76c41f9042a7079eb07d071f744bbd87a
