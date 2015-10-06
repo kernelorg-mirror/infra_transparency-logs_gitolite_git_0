@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 06 Oct 2015 13:26:43 -0000
-Message-Id: <160433324261.22617.18427498211266588929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 06 Oct 2015 13:27:21 -0000
+Message-Id: <160433324268.22617.15595487022642098058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/for-linus-4.3b-rc4-tag
-    old: 0000000000000000000000000000000000000000
-    new: 27f7530e07e468243a97e4939200eb39a8d13f5e
+  - ref: refs/heads/ath-qca
+    old: 9cc29e0bdd248672103b1a58bd96a8e1e53b32a4
+    new: c4787e275f675d0dd165f1dcb177637a34333a5d
