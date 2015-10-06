@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 06 Oct 2015 18:25:42 -0000
-Message-Id: <160433324891.22617.6290708186781461147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 06 Oct 2015 18:26:29 -0000
+Message-Id: <160433324901.22617.3459986142799015190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 78b9669536cd01d034b9f61fbd794e8f07679cdd
-    new: 4ab1e91677c8889c7b5453cb579a9284ed2fe7c4
+  - ref: refs/heads/next
+    old: 21795c826a4525bd6b111acfe0db079545083c40
+    new: ec1f9d9f01384fe656a6f92b90de274146fe35a1
