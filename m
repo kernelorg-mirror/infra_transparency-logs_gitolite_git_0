@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
-Date: Tue, 06 Oct 2015 09:29:37 -0000
-Message-Id: <160433323814.22617.15387523550338298196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 06 Oct 2015 09:34:21 -0000
+Message-Id: <160433323821.22617.1736146222426142626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/kgraft
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/kgraft
-    old: 733c182e5373a0934095ffb1d3aab35ecbc2b4b7
-    new: d6bc1517b3d29ac102d5ed6f5d019a833a9e5ac8
+  - ref: refs/heads/next
+    old: 07f081fb5057b2ea98baeca3a47bf0eb33e94aa1
+    new: 049e6dde7e57f0054fdc49102e7ef4830c698b46
