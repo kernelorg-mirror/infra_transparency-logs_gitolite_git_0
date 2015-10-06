@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Tue, 06 Oct 2015 09:01:00 -0000
-Message-Id: <160433323774.22617.11677326559553931351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 06 Oct 2015 09:06:59 -0000
+Message-Id: <160433323784.22617.12212420494530678384@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/devel/v0.95-devel
-    old: c9950551308f01768570eb4a04a2d0b221ff7818
-    new: 40cdf63148c9225f7acf6de13f871fdd5442ac1f
+  - ref: refs/heads/master
+    old: 9baf46ea54542e88c498265a299e426532fbcc05
+    new: 64b5e362a98a7620116a83eda69bccda1e46f134
