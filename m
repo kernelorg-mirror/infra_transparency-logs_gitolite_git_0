@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Tue, 06 Oct 2015 19:51:03 -0000
-Message-Id: <160433324982.22617.199672837832209184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 06 Oct 2015 19:54:58 -0000
+Message-Id: <160433324992.22617.16473849816079420086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/dataplane
-    old: 34a534abe615faeb26d8f2892d12f378aa755d0a
-    new: a1acfcaf2fdf0db6b4c9047aba426e2b4f9b6da9
+  - ref: refs/heads/perf/stat_script
+    old: 3600a56659926d4f6dcab190f24d368035f6347d
+    new: 0000000000000000000000000000000000000000
