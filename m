@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 06 Oct 2015 07:09:02 -0000
-Message-Id: <160433323650.22617.12577000967103614879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Tue, 06 Oct 2015 07:10:18 -0000
+Message-Id: <160433323657.22617.6735412454561631839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/perf/core
-    old: e3b0ac1b7a8a590440a2030e7d10d48c59ab8a2a
-    new: 1c748dc2cbbe45d48572e395e11be677fbf7a28c
+  - ref: refs/heads/devel/v0.95-devel
+    old: 4790d37857d3064a39a7ade37b2e17760f364a58
+    new: c9950551308f01768570eb4a04a2d0b221ff7818
