@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 06 Oct 2015 23:52:14 -0000
-Message-Id: <160433325147.22617.17370050111448591594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 07 Oct 2015 00:27:02 -0000
+Message-Id: <160433325156.22617.1970436425229018275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/dev-test
-    old: 464c2b76e1a21542112c95694de38316e5f5ef67
-    new: 70e25b9b47886e38f9371845f9c7bc9ae4308eba
+  - ref: refs/heads/rawhide
+    old: 9d851234189ac60f7b16cd20d483d5d7dc5fe862
+    new: eefc76aa6a2cc569449ca49d089e18392af0cb32
+  - ref: refs/tags/kernel-4.3.0-0.rc4.git1.1.fc24
+    old: 0000000000000000000000000000000000000000
+    new: eefc76aa6a2cc569449ca49d089e18392af0cb32
