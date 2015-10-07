@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Wed, 07 Oct 2015 07:25:09 -0000
-Message-Id: <160433325281.22617.12698613802700042445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Wed, 07 Oct 2015 07:25:47 -0000
+Message-Id: <160433325289.22617.598314820906759587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 7d6e193d7276ba1750f8c4732adfdb093f7a87e3
-    new: 8638bf1f07b3f4f3095b721cd4b863d13fec082e
+  - ref: refs/heads/for-next
+    old: 18ce230f96e1fed7215927b7695fa6e8c703fcc1
+    new: 654cf406e9a16a8d791f3095d5c44bd16982d0f8
