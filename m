@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 07 Oct 2015 08:28:31 -0000
-Message-Id: <160433325361.22617.16832160647086569997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 07 Oct 2015 08:36:35 -0000
+Message-Id: <160433325372.22617.5117404241009166861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/v4.4-rockchip-drivers1
-    old: 0000000000000000000000000000000000000000
-    new: cb97d5550e7b3497b4f9424653233f349c27c8e8
+  - ref: refs/heads/queue
+    old: 1f93e4a96c9109378204c147b3eec0d0e8100fde
+    new: d851cc0242f04e4dcc6b2fa974c2b45af825831f
