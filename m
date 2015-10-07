@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Wed, 07 Oct 2015 22:36:11 -0000
-Message-Id: <160433326538.22617.17670565700349079904@gitolite.kernel.org>
+Date: Wed, 07 Oct 2015 22:40:29 -0000
+Message-Id: <160433326547.22617.12954605477775153216@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
   - ref: refs/heads/for-next
-    old: b4fbea9ddb5d4eb66aa323d5ee5d29c08d54e7fd
-    new: f958b934f7d959cc1b475d8056e237f68c9800d1
+    old: f958b934f7d959cc1b475d8056e237f68c9800d1
+    new: 54565c4e1bbbfce7da9890b9871890d24b80339d
   - ref: refs/heads/v4.4-next/dt-samsung
-    old: 6252eb0a17132b87d42a1c8f15a967bc9143ae60
-    new: 27e6699c35be9a849e35d58f381efc199a1e1ede
+    old: 27e6699c35be9a849e35d58f381efc199a1e1ede
+    new: df829b06f0079165d9dc7719af8f8a7da852fe51
