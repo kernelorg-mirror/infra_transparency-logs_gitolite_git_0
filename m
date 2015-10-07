@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/olof/chrome-platform
-Date: Wed, 07 Oct 2015 22:06:03 -0000
-Message-Id: <160433326501.22617.18342799695875874357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 07 Oct 2015 22:08:38 -0000
+Message-Id: <160433326509.22617.982665441179330809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/olof/chrome-platform
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: 01e7e432df747e55d89b09730172e51341eda5a9
-    new: 18800fc7a04e7df8a345e7ef4fc3064368276f83
+  - ref: refs/heads/master
+    old: 99fda38355e94f7be50c3a2652b5e4c9bd8c9755
+    new: 57133737a1238d26e6fce482e73800f1da4139a2
