@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Wed, 07 Oct 2015 04:43:56 -0000
-Message-Id: <160433325232.22617.18102857319481326786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Wed, 07 Oct 2015 04:47:24 -0000
+Message-Id: <160433325242.22617.7029188739904186318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/master
-    old: 8af9da1ab7849ac32db1c7174c929d9206569895
-    new: 9bc63ca0904da3f163c01087e27952dd962d548d
+  - ref: refs/heads/for-pci-v4.4-next
+    old: 2cd6da153f0236fa0c5b8bc492c20838d9d2364f
+    new: aaec42f02dd4d61451ad67cfe7bd7fa7bb156c93
