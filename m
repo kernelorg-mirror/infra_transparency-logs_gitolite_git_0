@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 07 Oct 2015 22:43:52 -0000
-Message-Id: <160433326566.22617.9122886378431756804@gitolite.kernel.org>
+Date: Wed, 07 Oct 2015 22:44:16 -0000
+Message-Id: <160433326575.22617.15411627953571720527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: acme
 repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/perf/core
-    old: 0ca7bf4763ebd31bf5cfeba05a707b07af00004b
-    new: ae938802443732e77d01f8d5b52b900b9327ff30
+  - ref: refs/tags/perf-core-for-mingo
+    old: edf43a6ab3d16745c21c83100d803f6b8abde951
+    new: 021f053f2519bba5780e7e83fc32681132db67b7
