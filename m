@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 07 Oct 2015 09:51:25 -0000
-Message-Id: <160433325450.22617.2267302711961212822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Wed, 07 Oct 2015 09:57:02 -0000
+Message-Id: <160433325460.22617.8227279407769350625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: df4c827504ccb89bf0c784982337ebef2adc5e76
-    new: 16d22eae97140078673afbe6dcc1d1aea1c69db0
-  - ref: refs/heads/for-next
-    old: 31d3483d81c200193db52b58f4c2b6560fbec347
-    new: 8fffddacbe35aa9ac9e993c62f57e1b2b0d3d0e6
+  - ref: refs/heads/sunxi/dt-for-4.4
+    old: b5cf0022450d2068e56b60cbbd0b5ff1430b7656
+    new: b2ec7029c9347879ec21dbe003ef80dd1343b3b4
+  - ref: refs/heads/sunxi/drivers-for-4.4
+    old: 0000000000000000000000000000000000000000
+    new: 1071fd12182f877d7809e49545e4c50b2e406afb
