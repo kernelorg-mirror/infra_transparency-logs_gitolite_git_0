@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Thu, 08 Oct 2015 22:48:21 -0000
-Message-Id: <160433328213.22617.2811976509091749681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Thu, 08 Oct 2015 22:48:50 -0000
+Message-Id: <160433328224.22617.4811860909973141304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/master
-    old: 1d605253fdb1c91fdd25c317c77c7541d6192be1
-    new: 2151a727fb6c6bd7bd9ef635fc606036b671f658
+  - ref: refs/heads/clk-next
+    old: 7866ca1a4ad9ef7604b427536fbce400cb3ea6fb
+    new: e56ceacee29c7ca0443369af603219811fcddc96
