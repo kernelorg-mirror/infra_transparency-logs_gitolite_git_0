@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 08 Oct 2015 20:56:33 -0000
-Message-Id: <160433328121.22617.13998743426685730761@gitolite.kernel.org>
+Date: Thu, 08 Oct 2015 21:00:19 -0000
+Message-Id: <160433328131.22617.18180126468722559814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,14 +12,14 @@ user: mst
 repo: pub/scm/virt/kvm/mst/qemu
 changes:
   - ref: refs/heads/pci
-    old: ff3f33cecc1c7ad702d62c1e7569d6b9fe3b4ad3
-    new: 97c8fa09afbfbc3b416857b9e9730f4cb2fe312b
+    old: 97c8fa09afbfbc3b416857b9e9730f4cb2fe312b
+    new: 530ec3c089f7544428e0be68c24b527073192cf1
   - ref: refs/tags/for_autotest
-    old: 1daec9b197a36f68ab8a31e25dfedc4868fbf5c1
-    new: e79baea5a5a01b6b3d4f0dd99347453b632a1149
+    old: e79baea5a5a01b6b3d4f0dd99347453b632a1149
+    new: ce812251f41345444f3b0e2207bd98980f6592fc
   - ref: refs/tags/for_autotest_next
-    old: 1daec9b197a36f68ab8a31e25dfedc4868fbf5c1
-    new: e79baea5a5a01b6b3d4f0dd99347453b632a1149
+    old: e79baea5a5a01b6b3d4f0dd99347453b632a1149
+    new: ce812251f41345444f3b0e2207bd98980f6592fc
   - ref: refs/tags/for_upstream
-    old: 1daec9b197a36f68ab8a31e25dfedc4868fbf5c1
-    new: e79baea5a5a01b6b3d4f0dd99347453b632a1149
+    old: e79baea5a5a01b6b3d4f0dd99347453b632a1149
+    new: ce812251f41345444f3b0e2207bd98980f6592fc
