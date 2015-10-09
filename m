@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 09 Oct 2015 09:57:53 -0000
-Message-Id: <160433328676.22617.18428573265687095521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Fri, 09 Oct 2015 10:16:49 -0000
+Message-Id: <160433328685.22617.1568750983374536416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/usb-next
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 049e6dde7e57f0054fdc49102e7ef4830c698b46
+  - ref: refs/heads/for-next
+    old: 073cd1d28ab791225c49499d9fefb49f83665783
+    new: f51ef7763c0af1560295e162ad05dd757a47a65e
