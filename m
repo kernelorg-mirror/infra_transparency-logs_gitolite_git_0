@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 09 Oct 2015 09:07:19 -0000
-Message-Id: <160433328607.22617.4698747756852095702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 09 Oct 2015 09:13:05 -0000
+Message-Id: <160433328617.22617.15535124411007440704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/irq/multi-v2m
-    old: 0000000000000000000000000000000000000000
-    new: 45e35adb60087792626570ff21bb23ab0f67a6ac
+  - ref: refs/heads/integration-4.3
+    old: 39baa381fcb2e283348f7bfa0f522a4ec661ec27
+    new: 2392d298ab6cbe01da3bf08ba7375aad776a7ef0
