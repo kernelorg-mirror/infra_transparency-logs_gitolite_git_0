@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 09 Oct 2015 14:32:35 -0000
-Message-Id: <160433329406.22617.9026000458995346499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 09 Oct 2015 14:33:40 -0000
+Message-Id: <160433329413.22617.3703857317418998232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 85121d6ee6973f98789bf7343f7f636c01e2de19
-    new: ca7beb1fa776412ff80708ae98a8467fe4c52737
+  - ref: refs/heads/irq/gic-for-tglx
+    old: 77296ceac9394cb9b44960af3569a2936918def1
+    new: 4ebcb6e6cc6a0bb6fe2d6f20c2228b9244fc55ab
