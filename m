@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Fri, 09 Oct 2015 03:01:59 -0000
-Message-Id: <160433328429.22617.17432960757081714182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Fri, 09 Oct 2015 05:57:46 -0000
+Message-Id: <160433328441.22617.5138288141609130559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/network/ethtool/ethtool
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/master
-    old: 5af504b78cd93c24eb939880d3b9eaf2fbfa170a
-    new: 89a949e67102cf5ea8e906b24850816cae946397
+  - ref: refs/heads/perf/top-threaded-v1
+    old: 0000000000000000000000000000000000000000
+    new: 6be33541b56b59d219188ef7752ac928060bcd14
