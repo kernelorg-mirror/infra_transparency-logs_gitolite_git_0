@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 09 Oct 2015 13:37:14 -0000
-Message-Id: <160433328873.22617.7399781805377425857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 09 Oct 2015 13:41:52 -0000
+Message-Id: <160433328882.22617.6987417626947472940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/juno-scpi-for-v4.4
-    old: 0000000000000000000000000000000000000000
-    new: f18b637e08877a8109cc93122f6f180fcd3ddadb
+  - ref: refs/heads/for-curr
+    old: 1fed49c1f70198f9f0d69645eae2e198a7a26300
+    new: 049e6dde7e57f0054fdc49102e7ef4830c698b46
