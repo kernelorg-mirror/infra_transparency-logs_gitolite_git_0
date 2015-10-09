@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 09 Oct 2015 06:22:11 -0000
-Message-Id: <160433328482.22617.14517374686248246527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Fri, 09 Oct 2015 07:12:59 -0000
+Message-Id: <160433328490.22617.13591644890612648998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 312456d0533dbc53f3b6644eeb660a4d9d685f62
-    new: 565e6168f262bb2c6af89f9f8147b63d6f73e3cd
-  - ref: refs/tags/next-20151009
-    old: 0000000000000000000000000000000000000000
-    new: 48fcaa761ef5b254e410adeb6f31e4e200e54e0c
+  - ref: refs/heads/pci
+    old: 530ec3c089f7544428e0be68c24b527073192cf1
+    new: 7b52aa7b616f291fd5d2433e0a9293f7c902a363
+  - ref: refs/tags/for_autotest
+    old: ce812251f41345444f3b0e2207bd98980f6592fc
+    new: c3c827fbabc08cddcd61b8035e59c6168230e28d
+  - ref: refs/tags/for_autotest_next
+    old: ce812251f41345444f3b0e2207bd98980f6592fc
+    new: c3c827fbabc08cddcd61b8035e59c6168230e28d
+  - ref: refs/tags/for_upstream
+    old: ce812251f41345444f3b0e2207bd98980f6592fc
+    new: c3c827fbabc08cddcd61b8035e59c6168230e28d
