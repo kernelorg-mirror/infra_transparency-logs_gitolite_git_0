@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Fri, 09 Oct 2015 13:59:53 -0000
-Message-Id: <160433329354.22617.18132919269973610930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 09 Oct 2015 14:07:42 -0000
+Message-Id: <160433329364.22617.13336404786567371292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/chromeos-3.18
-    old: 1ca2ab9095fa260e257163de444070c8c02e2adc
-    new: 1d7dec9ce8f4b8e8cdc7470ae5cb2ad0826cf5de
+  - ref: refs/heads/master
+    old: df718423250c000ca4323a767cedc2f3219b685c
+    new: 1c43f75ad436bbcb4a2526551005f62985dca3ca
