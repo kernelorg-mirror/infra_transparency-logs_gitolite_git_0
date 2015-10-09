@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 09 Oct 2015 15:08:43 -0000
-Message-Id: <160433329500.22617.6300761893116356726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Fri, 09 Oct 2015 15:09:34 -0000
+Message-Id: <160433329507.22617.12272301297119369628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
   - ref: refs/heads/master
-    old: 8cec75bd85cc26f81e85eb20e863cc564d354113
-    new: d49ae37c613f7cc1f4c1fd6ef073d60c32e000dd
+    old: cdce942c1a3a04635065a7972ca4e21386664756
+    new: 3695adeb227813d96d9c41850703fb53a23845eb
