@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Sat, 10 Oct 2015 21:07:04 -0000
-Message-Id: <160433330586.22617.18350843148989680112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Sat, 10 Oct 2015 22:57:06 -0000
+Message-Id: <160433330593.22617.16379990747059681922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/richacl-wip
-    old: d00cab4ccfde155e22051f9fce28c6ae22a6df4c
-    new: b20c981c07e024d57f680b2e2f2d33a9f1578261
+  - ref: refs/heads/rcu/dev
+    old: cc1f622d8339dee57d83bc38f150b1ade3c5479d
+    new: 771928b13085f47fc9b696a51f0427d55f3cc308
