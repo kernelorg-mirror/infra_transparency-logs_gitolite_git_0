@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 11 Oct 2015 09:59:36 -0000
-Message-Id: <160433330734.22617.14791523709561135630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Sun, 11 Oct 2015 10:05:24 -0000
+Message-Id: <160433330745.22617.10009100288973086988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-next
-    old: ef21bbafc1dc196be0c48b32658f8aabdf0ac59a
-    new: 6d8f20eaef9815b1a087a0ab46d614132b1ac230
-  - ref: refs/heads/v4.4-armsoc/drivers
-    old: 7c696693a4f54d12714738b45aee3e4302884ade
-    new: 0cc598915fc787193ddb7401a11f80c17ccbabe4
+  - ref: refs/heads/pci
+    old: ef8162fd2bcafeba28b7a75db8a9158611bac6c2
+    new: 05541e184cd91310d67b2cee5726ff2b9c5b51e8
+  - ref: refs/tags/for_autotest
+    old: 2f5c759e2c494d556ca9b3629db0442b60d29718
+    new: 3ab262de06fd35e3b0554f8925bcdebea825ec60
+  - ref: refs/tags/for_autotest_next
+    old: 2f5c759e2c494d556ca9b3629db0442b60d29718
+    new: 3ab262de06fd35e3b0554f8925bcdebea825ec60
+  - ref: refs/tags/for_upstream
+    old: 2f5c759e2c494d556ca9b3629db0442b60d29718
+    new: 3ab262de06fd35e3b0554f8925bcdebea825ec60
