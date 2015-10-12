@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 12 Oct 2015 15:43:13 -0000
-Message-Id: <160433331888.22617.12886553204434057256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 12 Oct 2015 15:54:56 -0000
+Message-Id: <160433331899.22617.1156548179517391610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/dev/balance-filters
-    old: 0000000000000000000000000000000000000000
-    new: 663459709cf47c85b060b681cee93e91b6eb08b4
+  - ref: refs/heads/topic/sh
+    old: 1ff68f55901ffd25b40f23bc6296657beca8377f
+    new: d795eb3f5c10d36ed51ca7cd5ce411677f6f7aab
