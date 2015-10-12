@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Mon, 12 Oct 2015 15:21:33 -0000
-Message-Id: <160433331849.22617.4096091962411868793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 12 Oct 2015 15:22:30 -0000
+Message-Id: <160433331858.22617.12006676066946266305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/overlayfs-linus
-    old: 1c8a47df36d72ace8cf78eb6c228aa0f8027d3c2
-    new: 5ffdbe8bf1e485026e1c7e4714d2841553cf0b40
+  - ref: refs/heads/dave-drm-fixes
+    old: fd03420b5624617a708fb9b13634b41b37c22cfa
+    new: 7b98040a7718663903bb25c06c7aed9801abbd9d
