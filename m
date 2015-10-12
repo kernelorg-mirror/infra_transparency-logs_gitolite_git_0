@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
-Date: Mon, 12 Oct 2015 12:20:27 -0000
-Message-Id: <160433331549.22617.11729498651471330885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 12 Oct 2015 12:20:40 -0000
+Message-Id: <160433331556.22617.7984020149882671109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/alsa-driver-build
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/build
-    old: 3cd4739caaa9c0fd1ceeff4262e5679c95ea7a07
-    new: 9a14aa493654cf5fbbee4c824a67089d17f809fb
+  - ref: refs/heads/master
+    old: e97048dd321d74807a254ee5e697bf89b877f41d
+    new: 7bbf0796b5eb28e013077b8e013d3fe27761c541
+  - ref: refs/merge-requests/1/head
+    old: 0000000000000000000000000000000000000000
+    new: 5e9c27118ec6c5ca836f98826625c833c8b484d1
+  - ref: refs/tmp/70e7abe55a843817679a5ff7bf899971/head
+    old: 0000000000000000000000000000000000000000
+    new: 5e9c27118ec6c5ca836f98826625c833c8b484d1
