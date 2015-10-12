@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Mon, 12 Oct 2015 16:45:23 -0000
-Message-Id: <160433332016.22617.11112995541783258186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Mon, 12 Oct 2015 16:45:42 -0000
+Message-Id: <160433332024.22617.18338017226361844831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/net-next
-    old: faa8a463002fb9a365054dd333556e0aaa022759
-    new: 343dc90854978170842351683a1086e8ec9f53ed
+  - ref: refs/heads/for-next/core
+    old: e8f3010f7326c00368dbc057bd052bec80dfc072
+    new: 305d454aaa292be3a09a9d674e6c35f5b4249a13
