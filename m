@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Mon, 12 Oct 2015 08:37:37 -0000
-Message-Id: <160433331407.22617.18132943628076314185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 12 Oct 2015 09:00:48 -0000
+Message-Id: <160433331417.22617.959506996004080530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/next
-    old: 0a11adc5cbafa1f4302a27b3fdeb18e67d3f13e1
-    new: a72208e5a082812b14525368d2e237bdb092ee59
+  - ref: refs/heads/master
+    old: c6fa8e6de3dc420cba092bf155b2ed25bcd537f7
+    new: 25cb62b76430a91cc6195f902e61c2cb84ade622
