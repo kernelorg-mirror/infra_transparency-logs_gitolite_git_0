@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 12 Oct 2015 23:53:19 -0000
-Message-Id: <160433332743.22617.928501101258109354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Mon, 12 Oct 2015 23:55:01 -0000
+Message-Id: <160433332751.22617.18297220905777055119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/staging-testing
-    old: 9b22abe7b3ca3885e488ad36e5857d15f8158141
-    new: f9459c0aa4d924fb12e2f490bcbe790fa77ceb1e
+  - ref: refs/heads/richacl-wip
+    old: b50d8a9b50642c4126e8dbf02675c9d6a108c492
+    new: 7c640731326c93eab5431b73b6b701b2fbce6b1f
