@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Mon, 12 Oct 2015 20:10:09 -0000
-Message-Id: <160433332568.22617.1509149244344182119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 12 Oct 2015 20:42:50 -0000
+Message-Id: <160433332579.22617.13038134716860193001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kgene
-repo: pub/scm/linux/kernel/git/kgene/linux-samsung
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: d60d726aeb7c9ef289a4fe4dc41f070de9f06dd5
-    new: bf75c3826aa49d5c98aef15caa708c6da5c7d563
-  - ref: refs/heads/v4.4-next/mach-samsung
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 4dddfb882373b542d33a98576975237a23c0110c
-  - ref: refs/heads/v4.4-samsung-defconfig
-    old: 0000000000000000000000000000000000000000
-    new: a3a606a40add424a6e117c91e52486780def3364
+  - ref: refs/heads/bleeding-edge
+    old: 4be9d6c9fe5e90e14401652416c354a5c2c45fa7
+    new: 41888b3129501a8f6389b97153fc7e8b9e9829c4
