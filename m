@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Mon, 12 Oct 2015 15:21:26 -0000
-Message-Id: <160433331840.22617.5085060844982640642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 12 Oct 2015 15:21:33 -0000
+Message-Id: <160433331849.22617.4096091962411868793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: 6ece90f9a13e2592cbd6634f74bcb306169b5ab6
-    new: cc4998febd567d1c671684abce5595344bd4e8b2
+  - ref: refs/heads/overlayfs-linus
+    old: 1c8a47df36d72ace8cf78eb6c228aa0f8027d3c2
+    new: 5ffdbe8bf1e485026e1c7e4714d2841553cf0b40
