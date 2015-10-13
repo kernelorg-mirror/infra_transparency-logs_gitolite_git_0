@@ -1,16 +1,58 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Tue, 13 Oct 2015 10:04:37 -0000
-Message-Id: <160433333309.22617.10522015746979166764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Tue, 13 Oct 2015 10:07:41 -0000
+Message-Id: <160433333317.22617.5316709482413698650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/test
-    old: 2adc48a691866fbb3134dd3abd77647a8b5a9307
-    new: 8334d508c421a0e78368183aa7d6ee1b39bbecf8
+  - ref: refs/tags/iommu-fixes-v4.3-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 03b1453e39d8f9d519dda6601abe323d8f4882bc
+  - ref: refs/tags/kvm-3.20-1
+    old: 0000000000000000000000000000000000000000
+    new: 1b2cb1eeb6ec92fc00fbd50b9f57acf3048af8cd
+  - ref: refs/tags/kvm-4.1-1
+    old: 0000000000000000000000000000000000000000
+    new: 163a003163be68497b564906fe2000388cf92740
+  - ref: refs/tags/kvm-4.1-2
+    old: 0000000000000000000000000000000000000000
+    new: 61b6d507f5c25a6421e872c4ab9be23d7580999a
+  - ref: refs/tags/kvm-4.2-1
+    old: 0000000000000000000000000000000000000000
+    new: 81aa8297401d897e4546df35655d15fe074e6473
+  - ref: refs/tags/kvm-4.2-2
+    old: 0000000000000000000000000000000000000000
+    new: 91191ff74e9f4cb592e7270bf03e5f4d7ef4a966
+  - ref: refs/tags/staging-3.20-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 71a1b7d30cdf81387c09ce280ee167422797af8d
+  - ref: refs/tags/staging-4.0-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 159b00ffcc0f024b7d96a0432c17033c26ff7534
+  - ref: refs/tags/staging-4.0-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 7faafe04cb8e9c73e494e99199c9cc2460225ad1
+  - ref: refs/tags/v4.2
+    old: 0000000000000000000000000000000000000000
+    new: ac9d1de8ac6a4eeed646f2bfc7791b0b3f532e38
+  - ref: refs/tags/v4.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 8a49eff98fd60628619a11f5da0fbf21b9bbd7ac
+  - ref: refs/tags/v4.3-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 027ad56d85e0d79cea005497b445c11ef644d46f
+  - ref: refs/tags/v4.3-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 89c6defeed8f0b0d61f45d081038f7e1e5023ffb
+  - ref: refs/tags/v4.3-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e4ceda2f73b1f6777b283caef4156c4f42a73831
+  - ref: refs/tags/v4.3-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1590f2edcb51267c9a421eb1b124c669d6e2d1f7
