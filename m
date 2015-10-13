@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Tue, 13 Oct 2015 16:02:17 -0000
-Message-Id: <160433333866.22617.11273592256366096955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 13 Oct 2015 16:19:56 -0000
+Message-Id: <160433333877.22617.9156720961555924423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/linux-can-next-for-4.4-20151013
+  - ref: refs/heads/perf/stat_script_17
     old: 0000000000000000000000000000000000000000
-    new: 36b3ab1ba0e8c02c673cc1aafb84e722fe20249b
+    new: d86d6b5d5c48e1fc81d0b0c34b1cf85686c48243
