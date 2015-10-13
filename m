@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Tue, 13 Oct 2015 20:53:42 -0000
-Message-Id: <160433334272.22617.3015002979908397549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Tue, 13 Oct 2015 20:58:29 -0000
+Message-Id: <160433334282.22617.17136795846633839381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/for_4.4/drivers-soc-v2
-    old: 0000000000000000000000000000000000000000
-    new: 045016902bf7abeeb2a86fc9284c30dce228f055
-  - ref: refs/tags/keystone-driver-soc_v2
-    old: 0000000000000000000000000000000000000000
-    new: df81410ae8663a6feb86707b943002de6b6d8ddf
+  - ref: refs/heads/master
+    old: 6c59043f46ac8d65945888b57866dda1bb561a7b
+    new: 12c383da8fb8802395b0cb06b19f45ddc7b29947
