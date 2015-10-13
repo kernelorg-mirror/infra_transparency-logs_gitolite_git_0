@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 13 Oct 2015 21:34:19 -0000
-Message-Id: <160433334347.22617.14910740687649894507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 13 Oct 2015 21:35:26 -0000
+Message-Id: <160433334358.22617.16723925971770489643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/socfpga-4.2
-    old: 913bfbe2e37c7824f555047c207715e09bd5ef4b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/staging-testing
+    old: 8c6c463ee96a8c357c43f66d391925e0aae1babb
+    new: 1a86f2a1b792ea6b8f21dd3448624f053ef1d6f6
