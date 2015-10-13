@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Tue, 13 Oct 2015 20:58:29 -0000
-Message-Id: <160433334282.22617.17136795846633839381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 13 Oct 2015 21:08:21 -0000
+Message-Id: <160433334293.22617.10918709556123155503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: 6c59043f46ac8d65945888b57866dda1bb561a7b
-    new: 12c383da8fb8802395b0cb06b19f45ddc7b29947
+  - ref: refs/heads/next
+    old: afef8d3343d1895583a13c1810abe591b9366f27
+    new: 6818a20cf8234af1e791e99adff96e36e83b8169
