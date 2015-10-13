@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 13 Oct 2015 16:19:56 -0000
-Message-Id: <160433333877.22617.9156720961555924423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 13 Oct 2015 16:21:40 -0000
+Message-Id: <160433333888.22617.7104983069825609961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/perf/stat_script_17
-    old: 0000000000000000000000000000000000000000
-    new: d86d6b5d5c48e1fc81d0b0c34b1cf85686c48243
+  - ref: refs/heads/dm-4.3
+    old: b0d3cc011e532d8c9db76cf717bcafa53c135595
+    new: ba30670f4d5292c4e7f7980bbd5071f7c4794cdd
