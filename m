@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Tue, 13 Oct 2015 15:40:20 -0000
-Message-Id: <160433333800.22617.7595951185188016072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Tue, 13 Oct 2015 15:53:11 -0000
+Message-Id: <160433333811.22617.5747649973381844681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/rtl8723au-mac80211
-    old: dd022335f8542e2ac3c9836b400bfc24219b0fdc
-    new: ae6f5e9b02af7935c09ba15f96649028d510a845
+  - ref: refs/heads/linux-3.2.y
+    old: d07c3d992f7b4cafa50490751725db83276554e2
+    new: 0149138c4142da287d23f9d5c6038f7fb5e30ac2
