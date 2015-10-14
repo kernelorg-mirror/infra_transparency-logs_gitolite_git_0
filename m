@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 14 Oct 2015 09:52:58 -0000
-Message-Id: <160433334956.22617.18178683054907256169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Wed, 14 Oct 2015 10:21:42 -0000
+Message-Id: <160433334966.22617.9007397508411650954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/juno_scpi
-    old: 0000000000000000000000000000000000000000
-    new: f6689bf00f2094102d8641553dcc66b13799e7e1
+  - ref: refs/heads/perf/stat_script
+    old: 27ce2a43431320ee70727a4cbfafd0a4f14183b7
+    new: 0000000000000000000000000000000000000000
