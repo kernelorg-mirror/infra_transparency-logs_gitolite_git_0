@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Wed, 14 Oct 2015 11:26:57 -0000
-Message-Id: <160433335097.22617.15991940021966880676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
+Date: Wed, 14 Oct 2015 11:52:10 -0000
+Message-Id: <160433335105.22617.13852264685977206728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: pi3orama
+repo: pub/scm/linux/kernel/git/pi3orama/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d9cb7d74c479f78b2d682667ab3bc84b2279c453
-    new: e74eba049356fdad6713ab66322d9aeb0e85608b
+  - ref: refs/tags/perf-ebpf-for-acme-20151014
+    old: 0000000000000000000000000000000000000000
+    new: e894969815e2e734e11114dea7271ddce4c5b2dc
