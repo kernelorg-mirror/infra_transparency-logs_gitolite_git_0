@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Wed, 14 Oct 2015 14:52:07 -0000
-Message-Id: <160433335399.22617.293207643792072386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 14 Oct 2015 15:00:14 -0000
+Message-Id: <160433335410.22617.9499431145693225864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/rtl8723au-mac80211
-    old: 1bad9ee0d75089f98e7da8c53689a9934fac510f
-    new: fdc39c8f57ff248a8b5f22e08a3091965fe11339
+  - ref: refs/heads/hwmon
+    old: 049e6dde7e57f0054fdc49102e7ef4830c698b46
+    new: 25cb62b76430a91cc6195f902e61c2cb84ade622
+  - ref: refs/heads/hwmon-next
+    old: e4076f35d7430220498f118fa1327838399968bf
+    new: cc904f9cf26dc455cffbdf6e7eb86717e047d8ff
+  - ref: refs/heads/hwmon-staging
+    old: 127650583c90de94b0fec5057264d839b8ea28a6
+    new: d84c8da0763534ab7cae153162934cf0a724d404
