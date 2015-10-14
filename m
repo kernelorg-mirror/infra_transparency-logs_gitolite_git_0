@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 14 Oct 2015 12:50:52 -0000
-Message-Id: <160433335173.22617.10628931098988741961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Wed, 14 Oct 2015 12:51:20 -0000
+Message-Id: <160433335184.22617.8118897402531531912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/master
-    old: e332bc67cf5e5e5b71a1aec9750d0791aac65183
-    new: 0f8b8e28fb3241f9fd82ce13bac2b40c35e987e0
+  - ref: refs/heads/devel/v0.96
+    old: b921fb3d1f13e18459c414032a003502883e1a56
+    new: afc0f753c3f626368afcee3cc2d7193d32ac04e1
