@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 14 Oct 2015 09:15:08 -0000
-Message-Id: <160433334945.22617.9807155096154801633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 14 Oct 2015 09:52:58 -0000
+Message-Id: <160433334956.22617.18178683054907256169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6d8f20eaef9815b1a087a0ab46d614132b1ac230
-    new: e48710e700ef5a715c36e843610a45b44e6fb9af
-  - ref: refs/heads/master
-    old: 9ffecb10283508260936b96022d4ee43a7798b4c
-    new: 25cb62b76430a91cc6195f902e61c2cb84ade622
+  - ref: refs/heads/juno_scpi
+    old: 0000000000000000000000000000000000000000
+    new: f6689bf00f2094102d8641553dcc66b13799e7e1
