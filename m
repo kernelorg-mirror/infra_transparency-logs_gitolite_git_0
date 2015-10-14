@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 14 Oct 2015 03:07:24 -0000
-Message-Id: <160433334774.22617.7170313778629667788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Wed, 14 Oct 2015 05:38:51 -0000
+Message-Id: <160433334784.22617.15545932842970376710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: dgc
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/experimental
-    old: d5f0e318f27f9e952cf72f5d9dabf729864a226a
-    new: c9ae52985c90a1ec5959e2601b0945038498901f
+  - ref: refs/heads/master
+    old: f0c4b462d20c2248a0a6b7a5f33ed5d5fd85fac4
+    new: 0e6ead559169260d0a2621ec22edcd0e63b84a88
