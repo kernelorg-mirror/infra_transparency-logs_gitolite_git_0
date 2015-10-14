@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 14 Oct 2015 22:18:21 -0000
-Message-Id: <160433335835.22617.6479497147418788250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Wed, 14 Oct 2015 22:21:34 -0000
+Message-Id: <160433335843.22617.4053140700913881677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/rawhide
-    old: e441336f70fd165335db982a3196009848a6a378
-    new: e7a958d44b6651d3d1248547b45dc0f39e9b7477
-  - ref: refs/tags/kernel-4.3.0-0.rc5.git1.1.fc24
-    old: 0000000000000000000000000000000000000000
-    new: e7a958d44b6651d3d1248547b45dc0f39e9b7477
+  - ref: refs/heads/asm-generic
+    old: 9fe5cf2f2b493fbd47541d1c073b67680a2f9dfe
+    new: d975440bf80cfe4afa628141760a4a4151e58dc4
+  - ref: refs/heads/master
+    old: 9fe5cf2f2b493fbd47541d1c073b67680a2f9dfe
+    new: d975440bf80cfe4afa628141760a4a4151e58dc4
