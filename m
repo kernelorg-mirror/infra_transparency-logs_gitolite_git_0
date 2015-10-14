@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 14 Oct 2015 14:26:52 -0000
-Message-Id: <160433335293.22617.2701054918167731407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 14 Oct 2015 14:29:43 -0000
+Message-Id: <160433335301.22617.5520032816980814655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/topic/edma
-    old: 0000000000000000000000000000000000000000
-    new: e4e886c6b1e2a1ef9654d26dad1c3baca8139b3c
+  - ref: refs/heads/master
+    old: 9ad92bdff7062d9925754607f5a92b4f651fc7d3
+    new: 62f57d05e287e950c6e1246b1dba08e12985195a
