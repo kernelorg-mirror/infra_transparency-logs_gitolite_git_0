@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 15 Oct 2015 00:31:21 -0000
-Message-Id: <160433335944.22617.2707248420114698422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Thu, 15 Oct 2015 00:54:04 -0000
+Message-Id: <160433335952.22617.3621937651425034679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/tags/renesas-defconfig2-for-v4.4
-    old: 0000000000000000000000000000000000000000
-    new: 561ce4a4994d90c6a7bb812337d11b817f87e373
+  - ref: refs/heads/master
+    old: 47ec6e5a5f57f96d7d382e2d9f8dc5a5bdb45259
+    new: 49c7ce62aece1f95e5244dda0e57600b89e085dd
+  - ref: refs/heads/next
+    old: 47ec6e5a5f57f96d7d382e2d9f8dc5a5bdb45259
+    new: 49c7ce62aece1f95e5244dda0e57600b89e085dd
