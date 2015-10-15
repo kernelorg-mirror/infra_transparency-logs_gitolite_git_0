@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Thu, 15 Oct 2015 19:47:13 -0000
-Message-Id: <160433337079.22617.15443603070962815482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 15 Oct 2015 19:50:02 -0000
+Message-Id: <160433337089.22617.663334782853971914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-4.4/blk-integrity
-    old: b70164d95c52c1cfa4e03cedb91c65c094d0be6b
-    new: 495dd99fdebc585328e1e6b7b5d1b371bb97fd83
+  - ref: refs/heads/for-linus
+    old: b02176f30cd30acccd3b633ab7d9aed8b5da52ff
+    new: 0dfc70c33409afc232ef0b9ec210535dfbf9bc61
