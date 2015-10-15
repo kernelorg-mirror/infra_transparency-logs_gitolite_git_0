@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 15 Oct 2015 09:24:44 -0000
-Message-Id: <160433336370.22617.11493723330873286084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 15 Oct 2015 09:40:33 -0000
+Message-Id: <160433336381.22617.4355553308848690202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/timers/core
-    old: 6035519fcf5aa17084b41790cdc584d881d82c03
-    new: c8d75aa47dd585c9538a8205e9bb9847e12cfb84
+  - ref: refs/heads/master
+    old: f6bba8945e7cff591127be1f6992c3e466cfff4c
+    new: a85ce532f28efabda030d9065a0c2023a2003f36
