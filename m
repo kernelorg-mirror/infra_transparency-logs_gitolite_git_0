@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Thu, 15 Oct 2015 11:06:46 -0000
-Message-Id: <160433336474.22617.12777597842372791303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 15 Oct 2015 11:31:12 -0000
+Message-Id: <160433336482.22617.9287818826243975505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: 7111c6c672fc8714c5092952a24df6694d46d71f
-    new: dc881123aa1aeff02ce2dc94c2b810d37173aa90
+  - ref: refs/heads/locking/urgent
+    old: 1e6f85cb6771d54c9346270d7b0667500d9f3eab
+    new: 5b5f1455272e23f4e7889cec37228802d8d01adf
