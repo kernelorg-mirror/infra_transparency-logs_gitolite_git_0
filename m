@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 15 Oct 2015 15:58:57 -0000
-Message-Id: <160433336909.22617.9652055555452680875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
+Date: Thu, 15 Oct 2015 16:00:29 -0000
+Message-Id: <160433336917.22617.4381923265954038196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/sti
 changes:
-  - ref: refs/heads/fixes
-    old: a787f40a9a29674d1b9146b7a35e491e7a571152
-    new: 4f1d841475e1f6e9e32496dda11215db56f4ea73
+  - ref: refs/tags/sti-dt-for-v4.4-2
+    old: 0000000000000000000000000000000000000000
+    new: a69e114226b2492b86c6ee7020cee6f85e6bda4d
