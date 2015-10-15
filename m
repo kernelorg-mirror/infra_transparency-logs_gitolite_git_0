@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Thu, 15 Oct 2015 01:33:39 -0000
-Message-Id: <160433335996.22617.17165359577815030514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 15 Oct 2015 01:44:03 -0000
+Message-Id: <160433336007.22617.14147581780616313874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/review-zombies
-    old: 95955da59fd73a7bc80c2697687a78a90de9c187
-    new: 088ed4d686ae2fbe1f19786b2d00643e5814105c
+  - ref: refs/heads/master
+    old: 4568637f7a20bbb1dcbf8ada56de08f6c940bcbd
+    new: 7f0abb1f0f2b110ec38ade73c241fcba30f9112a
