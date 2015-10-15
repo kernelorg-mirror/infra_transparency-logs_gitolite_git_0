@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 15 Oct 2015 07:41:11 -0000
-Message-Id: <160433336179.22617.2319321150373159970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 15 Oct 2015 07:48:57 -0000
+Message-Id: <160433336186.22617.994426869750752183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-next
-    old: c65be716beb6719b092e4785c56292780d482aff
-    new: 499fea55b4e8a2e0b10e4b54fb66d66302cc282b
+  - ref: refs/tags/next-20150714
+    old: 46cdffc0d2dd0ed9ca19c16f8abf5f990d596fbf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20150715
+    old: 52fd9f62c692ee431991e06d1f380759d2b25941
+    new: 0000000000000000000000000000000000000000
