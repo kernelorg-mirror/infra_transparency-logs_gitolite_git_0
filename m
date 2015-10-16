@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 16 Oct 2015 17:19:32 -0000
-Message-Id: <160433338567.22617.5460183404908452730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Fri, 16 Oct 2015 17:25:12 -0000
+Message-Id: <160433338575.22617.11605072599848869902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/for-linus
-    old: 77619fe12d0b306bb606c6281b11660982b75c87
-    new: 3820e97ea862541d26a048d9ecb046cfcbf11dcc
-  - ref: refs/heads/for-next
-    old: 883c72a246eba341b6ff931901d81b4a2988c74e
-    new: 867461c0d721373751589dd9f67e442198cdf52f
+  - ref: refs/heads/for-linus-4.3
+    old: 7d35199e15b82a4d1a20049153b03e6258ce79f7
+    new: dc6c5fb3b514221f2e9d21ee626a9d95d3418dff
