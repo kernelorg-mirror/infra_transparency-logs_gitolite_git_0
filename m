@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Fri, 16 Oct 2015 00:18:29 -0000
-Message-Id: <160433337501.22617.7971083529970987844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
+Date: Fri, 16 Oct 2015 00:18:47 -0000
+Message-Id: <160433337512.22617.10208889579367781640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: lizf
+repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: 049e6dde7e57f0054fdc49102e7ef4830c698b46
-    new: 25cb62b76430a91cc6195f902e61c2cb84ade622
+  - ref: refs/heads/master
+    old: 067a47f100a0cfb782b4efa9a16dcda78e1946dc
+    new: 30370a66fcc80d3686e85b658147e80a70b216dc
