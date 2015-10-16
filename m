@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Fri, 16 Oct 2015 08:47:24 -0000
-Message-Id: <160433337816.22617.14413464493822436216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 16 Oct 2015 09:31:59 -0000
+Message-Id: <160433337824.22617.9094136621150958775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/for_autotest
-    old: 3ab262de06fd35e3b0554f8925bcdebea825ec60
-    new: 695ec410ea469b78edd2a5af7029ee6ad4772f2e
-  - ref: refs/tags/for_autotest_next
-    old: 3ab262de06fd35e3b0554f8925bcdebea825ec60
-    new: 695ec410ea469b78edd2a5af7029ee6ad4772f2e
-  - ref: refs/tags/for_upstream
-    old: 3ab262de06fd35e3b0554f8925bcdebea825ec60
-    new: 695ec410ea469b78edd2a5af7029ee6ad4772f2e
+  - ref: refs/heads/master
+    old: 1bb02a2da9f1bf7d80b352d540b29371099ab570
+    new: 345208a5abb876deb451c481a5bab94b009eafe8
