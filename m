@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 16 Oct 2015 12:13:48 -0000
-Message-Id: <160433338056.22617.12618298935531404465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Fri, 16 Oct 2015 12:14:55 -0000
+Message-Id: <160433338067.22617.332540731907403089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/imx/dt
-    old: b46ac20024e3391014fac89b63e494be30eef192
-    new: 6ef7fd3572c64b727b4b9a491cf2403fbd2ef795
+  - ref: refs/heads/next
+    old: 8e5cfb74bc9c8c12cf91d253b3d27753d54b0d86
+    new: 0f4998cbb25855afb47f500e96483d8c38ba1524
