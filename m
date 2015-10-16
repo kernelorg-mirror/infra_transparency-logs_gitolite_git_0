@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Fri, 16 Oct 2015 03:46:14 -0000
-Message-Id: <160433337623.22617.1915257849566044831@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 16 Oct 2015 06:33:45 -0000
+Message-Id: <160433337634.22617.2333617148692178347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/socfpga_defconfig_for_v4.4
-    old: 0000000000000000000000000000000000000000
-    new: e52dc792f43895b8ad947fef58806c67dca682c4
+  - ref: refs/heads/regulatory
+    old: 742b1bc87b016172f87c1544b931ba73e4e2cdf4
+    new: af6fdc73db49900fab7491197b42cd2bad351ee6
