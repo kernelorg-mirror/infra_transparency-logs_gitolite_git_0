@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 16 Oct 2015 18:44:17 -0000
-Message-Id: <160433338669.22617.13013514495605118639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Fri, 16 Oct 2015 18:56:59 -0000
+Message-Id: <160433338678.22617.7278553533875896460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/heads/x86/entry_compat
-    old: 77cd276633c4586e64e85c0bee3d6ceb32d2f69c
-    new: c787110aba4d2b6fd45650fb78eb4f6053ecb677
+  - ref: refs/heads/master
+    old: 6f11b1102fbb5b336e536dfb5bd99f70b48bfe07
+    new: 4014908055e1bc119c05a1486a90675251c037e6
