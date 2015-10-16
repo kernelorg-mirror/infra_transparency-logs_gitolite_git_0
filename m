@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Fri, 16 Oct 2015 19:42:55 -0000
-Message-Id: <160433338702.22617.451360224701602901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 16 Oct 2015 19:43:50 -0000
+Message-Id: <160433338710.22617.13488877650490202336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 4014908055e1bc119c05a1486a90675251c037e6
-    new: d4777bd5eae003bde7dc66c09ef07ed8fa0d0bca
+  - ref: refs/heads/testing/next
+    old: 897ee0e85e5fad3109264af5b517a1ebb82912c3
+    new: a566e899a23c239cc492ed2b969a16d86a6c1437
