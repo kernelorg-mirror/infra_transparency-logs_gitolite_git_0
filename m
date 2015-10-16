@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mturquette/linux
-Date: Fri, 16 Oct 2015 10:15:22 -0000
-Message-Id: <160433337918.22617.9001224531315646973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Fri, 16 Oct 2015 10:32:10 -0000
+Message-Id: <160433337931.22617.2397476880832251879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mturquette
-repo: pub/scm/linux/kernel/git/mturquette/linux
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/idleforce
-    old: 0000000000000000000000000000000000000000
-    new: caebe33537406d740c8ff109be4b152102c322c1
+  - ref: refs/heads/richacl-wip
+    old: ac2efef0370c7bec3c00c6da10265c804510c4b7
+    new: 587de5ee0589e98004220c0256b5bff3063e818d
