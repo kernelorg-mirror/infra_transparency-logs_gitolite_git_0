@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Fri, 16 Oct 2015 01:54:25 -0000
-Message-Id: <160433337547.22617.14350299032826340487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 16 Oct 2015 02:01:46 -0000
+Message-Id: <160433337555.22617.10855742011926657611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 0974c43a18ca7be83694bd6cb92bb60515a1f828
-    new: faef3d02bb0d365a3975c3bca7c948217db36227
+  - ref: refs/heads/next
+    old: c002f87d5798a8c61ce2a7694a34c9e801a549c4
+    new: 1f78dda2cf5e4eeb00aee2a01c9515e2e704b4c0
