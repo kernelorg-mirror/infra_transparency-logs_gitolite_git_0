@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 16 Oct 2015 15:02:58 -0000
-Message-Id: <160433338377.22617.17243467780127217844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Fri, 16 Oct 2015 15:16:11 -0000
+Message-Id: <160433338385.22617.5512461834644918774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/tags/imx-clk-4.4
-    old: 0000000000000000000000000000000000000000
-    new: 2bbe9c249c1e10b95e98b8f62dc3a0c39e6fdd77
+  - ref: refs/heads/for-linus
+    old: 335c25858218e76ef47f92ecb9d22e919d36140d
+    new: e30b7577bf1d338ca8a273bd2f881de5a41572b7
