@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Sat, 17 Oct 2015 02:12:44 -0000
-Message-Id: <160433338977.22617.9384284750959949054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Sat, 17 Oct 2015 04:13:51 -0000
+Message-Id: <160433338985.22617.8951942807085886601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/phy-for-4.4
-    old: 0000000000000000000000000000000000000000
-    new: 9de2e52982b2da30de21d3fbf4576e4e1e32a35c
+  - ref: refs/heads/char-misc-next
+    old: 4970c0cb6aa8996e39b1626887f5fb67a49f5ad1
+    new: f8d960042549eb57cbcfbcdea03459292d9a0171
