@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sat, 17 Oct 2015 14:20:46 -0000
-Message-Id: <160433339708.22617.3841154006348242556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Sat, 17 Oct 2015 14:20:41 -0000
+Message-Id: <160433339719.22617.10072488776789903241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/tags/v4.4-rockchip-drivers2
+  - ref: refs/heads/devel
     old: 0000000000000000000000000000000000000000
-    new: 253fbdd5e083015c7224c266dfcc5e261aaf3936
+    new: 785c6d3dbd98ccbd91e95e556d80cac703f21da6
