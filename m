@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/scottwood/linux
-Date: Sat, 17 Oct 2015 17:55:22 -0000
-Message-Id: <160433339829.22617.14994307008729729872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sat, 17 Oct 2015 18:40:35 -0000
+Message-Id: <160433339836.22617.16488298081513510057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: scottwood
-repo: pub/scm/linux/kernel/git/scottwood/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/next
-    old: d190d5e5a2b96f2554af32bd49c67810289f2adf
-    new: 20d09927e669b7e92795c804a3cf82d6c4f3c909
+  - ref: refs/heads/for-linus
+    old: a487c03fa28286d0de42558da1aa57d82d54fc4d
+    new: 324700604b04954510ddd4c6841a88a06938a28c
