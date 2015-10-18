@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sun, 18 Oct 2015 16:04:27 -0000
-Message-Id: <160433340913.22617.10693905284961355912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Sun, 18 Oct 2015 16:07:28 -0000
+Message-Id: <160433340924.22617.3797282756047781767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 73061da07d28ac6724bcd9ce4b51cf51a8b6b40e
-    new: d0eaa0c2fe9c1667a7ba8405c455d9627eac9540
+  - ref: refs/heads/pci
+    old: 7f31381190755a1aa22c5cd486723b674ab83369
+    new: e20cff85470be71e2f6553a78d3ccdced610fb20
