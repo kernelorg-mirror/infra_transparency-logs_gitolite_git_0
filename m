@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/virtio-text
-Date: Sun, 18 Oct 2015 19:44:57 -0000
-Message-Id: <160433341072.22617.8990631026149742228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sun, 18 Oct 2015 20:00:48 -0000
+Message-Id: <160433341080.22617.16538929544878405721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/virtio-text
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 57ab3cee6d90679137e7d60eafda3a6888626cbe
-    new: 87b53c42fc247805e839f14a9afbfab4ad08f894
+    old: c1a0ee03e8f2e04bc690838c22dce615c4f7cb4b
+    new: a11313666371fb395d64c093efc63525323b706e
