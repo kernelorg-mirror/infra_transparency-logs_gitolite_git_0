@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Sun, 18 Oct 2015 14:01:20 -0000
-Message-Id: <160433340885.22617.6877493947200659714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Sun, 18 Oct 2015 15:54:48 -0000
+Message-Id: <160433340896.22617.15828856622749590393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: d82d3c1e5eddb811a38513a7e5b33202773f0fff
-    new: 162cbfdf9b76829da68e9e7573618a65e4548632
+  - ref: refs/tags/for_thibaut
+    old: 7ee25dd7f4f8f9be0fc26d2f93b0a8fd92c0c569
+    new: e20cff85470be71e2f6553a78d3ccdced610fb20
