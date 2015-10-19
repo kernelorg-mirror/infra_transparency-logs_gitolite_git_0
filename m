@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 19 Oct 2015 14:34:44 -0000
-Message-Id: <160433341920.22617.14118700824038345120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Mon, 19 Oct 2015 14:40:53 -0000
+Message-Id: <160433341928.22617.8838561488512729261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/imx-soc-4.4
-    old: 0000000000000000000000000000000000000000
-    new: e573f959a2d9af8b93c473b166cd6ad411200b6b
+  - ref: refs/heads/master
+    old: 88601c473316f0cfaf450d0f6e48eabb8a5ca52f
+    new: 989f9b26e29009ebd29b2151378276fb100b5b8b
