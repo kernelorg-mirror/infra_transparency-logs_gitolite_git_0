@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Mon, 19 Oct 2015 18:10:31 -0000
-Message-Id: <160433342170.22617.5373406421603247150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 19 Oct 2015 19:11:43 -0000
+Message-Id: <160433342177.22617.11883154910301204886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/next
-    old: 6818a20cf8234af1e791e99adff96e36e83b8169
-    new: 99d59777c0896a4b34cd4d10fc88a1c538fc0301
-  - ref: refs/heads/for_4.4-rcx/drivers-soc
-    old: 0000000000000000000000000000000000000000
-    new: 781bd2367c85abfa736ab5f10ad8864e9984a749
+  - ref: refs/heads/auto-latest
+    old: 3b24e16737f508b6c0d73cf68c162515eab72b87
+    new: d3f683641ad30eecfca7599abfd2baefe763c72f
+  - ref: refs/heads/master
+    old: cde4919bb44f472e708c10fde7bc4f2639233151
+    new: 65949420a40369b45e8484e2ce0f83d819deac7d
