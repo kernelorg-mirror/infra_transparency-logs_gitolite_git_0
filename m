@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
-Date: Mon, 19 Oct 2015 13:43:33 -0000
-Message-Id: <160433341844.22617.17369213254104226052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
+Date: Mon, 19 Oct 2015 13:44:28 -0000
+Message-Id: <160433341851.22617.12884419066420969925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/linux/kernel/git/linville/wireless-testing
+user: lizf
+repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y-queue
 changes:
   - ref: refs/heads/master
-    old: d5349dc67c283b94a01721f6d531f8d3dd5685d8
-    new: 39b9d7c86bb41e60d803187efe43b26a51b9c6f9
+    old: 2302478aeae795bb1a892c0c9c3b5d39d7e6bbd1
+    new: 64c646b6c0d07f6d4a0e4c4e1f01721d55e2827c
