@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Mon, 19 Oct 2015 07:31:51 -0000
-Message-Id: <160433341389.22617.16455290355481814095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 19 Oct 2015 07:49:18 -0000
+Message-Id: <160433341398.22617.486870425384618005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/maint
-    old: 3c3d3f629a6176b401ebec455c5dd59ed1b5f910
-    new: 1b5ffa36cb02103057e5de8de8bf86419bc5502f
-  - ref: refs/heads/master
-    old: 0c4dd78434c2c276ea88498383289aebe8f133a0
-    new: 614a2aced1ba739dfe5bf17a85f9d376efb235b1
-  - ref: refs/heads/next
-    old: 8de42a26d678dfbb9f8e4cb022f6f31425fa48a4
-    new: 4688abffc19bfe433e802ce56f31d4a362291a2d
-  - ref: refs/heads/pu
-    old: af3df725bb1d2a8963854646cf6902033a87ba5b
-    new: 48a047ae87a7cd7bdea01951080597fb3209f0d3
+  - ref: refs/heads/for-HS-upstream
+    old: b40e926fb988fbb83479f52822c60c083fe39899
+    new: 503d03c3f29568b50823a6bbb1fc2962e31afcea
