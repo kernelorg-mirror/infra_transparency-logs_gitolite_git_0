@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
-Date: Mon, 19 Oct 2015 20:56:18 -0000
-Message-Id: <160433342413.22617.15616360315351727962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 19 Oct 2015 21:11:57 -0000
+Message-Id: <160433342420.22617.16843889585001551329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/uml
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-linus-4.3-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 56b88a3bf97a39d3f4f010509917b76a865a6dc8
+  - ref: refs/tags/for_thibaut
+    old: 39bbd68d587ef679dc04137aaf1ae79e90967f5b
+    new: bf6830e2416f67571ee2e7196f3625725adec170
