@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
-Date: Tue, 20 Oct 2015 11:10:15 -0000
-Message-Id: <160433343150.22617.16738807800668988693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 20 Oct 2015 11:23:47 -0000
+Message-Id: <160433343159.22617.10944276560570504661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/misc
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/ubi-healthd-WIP
-    old: 81362b3ef880795825e04306f27cf99e6138ec8d
-    new: 4c07290d782126773613d84b4e14e66fee5bb072
+  - ref: refs/heads/master
+    old: 449bb25519158a87f9f547841c87fbd1cdb69dc1
+    new: d75eb5ca13413ca07aee08c17d9f1a33fbc7262a
