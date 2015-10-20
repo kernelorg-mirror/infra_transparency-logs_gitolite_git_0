@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 20 Oct 2015 20:07:44 -0000
-Message-Id: <160433343777.22617.10573336519591797845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 20 Oct 2015 20:22:45 -0000
+Message-Id: <160433343788.22617.15471006752397934798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: c6655ce871d4c963c11cab5408fab74e12bfc008
-    new: e97975afd1e051d77acd870b4f0736b7aac5f60d
+  - ref: refs/tags/perf-core-for-mingo
+    old: c8f8734a686ce8963d1638fd49f33b5ac8c2b6b8
+    new: 834e103fad1863ff0dc8f67461a9287f98251f62
