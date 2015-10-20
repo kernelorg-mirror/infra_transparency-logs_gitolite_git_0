@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 20 Oct 2015 02:32:31 -0000
-Message-Id: <160433342730.22617.7387090907608140417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 20 Oct 2015 02:39:32 -0000
+Message-Id: <160433342737.22617.3058961700917188390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/enospc
-    old: 0000000000000000000000000000000000000000
-    new: 53b4466ed6a9f956d9b0f1530aa87a6d4d20c44c
+  - ref: refs/heads/for-linus
+    old: 0266715155379820c5c626e2cd4b8c91751036bc
+    new: adf5d84265f8964578becf39f83ed1b92b9aecc6
