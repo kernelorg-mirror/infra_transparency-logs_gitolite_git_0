@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 20 Oct 2015 18:39:09 -0000
-Message-Id: <160433343629.22617.11163143105905909962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 20 Oct 2015 18:41:06 -0000
+Message-Id: <160433343639.22617.16128778376326790813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/clk-shmobile-for-v4.4
-    old: e26e4ce7dba3f4ee9f224b1c5e989008e47eaaeb
-    new: 9d0c3c682033d3f10ac1ad8e72ca0c1b48063409
+  - ref: refs/tags/usb-for-v4.4
+    old: 0000000000000000000000000000000000000000
+    new: ccef4e703ae110e9c6e5a9b10bf373a305919836
