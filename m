@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 20 Oct 2015 18:33:34 -0000
-Message-Id: <160433343622.22617.1584620120389445557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 20 Oct 2015 18:39:09 -0000
+Message-Id: <160433343629.22617.11163143105905909962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/dev-test
-    old: a5feb0355afd76367f7fcf54899860b7d78bbe05
-    new: 67f8cf3cee6f398d05de8333c04fea2ddb59c805
+  - ref: refs/heads/clk-shmobile-for-v4.4
+    old: e26e4ce7dba3f4ee9f224b1c5e989008e47eaaeb
+    new: 9d0c3c682033d3f10ac1ad8e72ca0c1b48063409
