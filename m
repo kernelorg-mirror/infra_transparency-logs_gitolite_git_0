@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 21 Oct 2015 21:50:02 -0000
-Message-Id: <160433345165.22617.12376460711690849613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Wed, 21 Oct 2015 22:00:02 -0000
+Message-Id: <160433345173.22617.6318968140252691717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/for-4.4/core
-    old: 3380f4589f6d9725e275525fd0580c8ee2b5cbbc
-    new: cfd0c552a8272d691691f40073654d775836e23a
-  - ref: refs/heads/for-next
-    old: 7b6fc3549a08b8b63ae606aac45d37e94b4a7db4
-    new: 53b8234d77220a11a6fb19ca7da39683a6c5c421
-  - ref: refs/heads/master
-    old: 1099f86044111e9a7807f09523e42d4c9d0fb781
-    new: ce1fad2740c648a4340f6f6c391a8a83769d2e8c
+  - ref: refs/heads/arm/smmu
+    old: 25cb62b76430a91cc6195f902e61c2cb84ade622
+    new: 166bdbd23161160f2abcea70621adba179050bee
+  - ref: refs/heads/iommu/fixes
+    old: d14f6fced5f9360edca5a1325ddb7077aab1203b
+    new: cbf3ccd09d683abf1cacd36e3640872ee912d99b
+  - ref: refs/heads/next
+    old: d1ddb31d74ac5d5e7bbf57b743b87096cfc85304
+    new: a7fdfb36451fa3805cf84fdb1a3203e3fb64ccca
+  - ref: refs/heads/x86/amd
+    old: a591989a7c162587f24305c3fe3bd8f055ed3329
+    new: 393c092a4d3ace7b8cef633ede2171104dd504d7
