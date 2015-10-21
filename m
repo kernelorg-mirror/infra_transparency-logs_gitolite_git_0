@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 21 Oct 2015 23:18:20 -0000
-Message-Id: <160433345270.22617.5380225939419145149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Wed, 21 Oct 2015 23:20:49 -0000
+Message-Id: <160433345278.22617.16571362625618063868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/heads/clk-next
-    old: 63243a4da7d0dfa19dcacd0a529782eeb2f86f92
-    new: 489e5d4152c7bdcff8b0bbf73e90d1d59bbec863
+  - ref: refs/heads/master
+    old: adcb405c306ab84d9e62e8cf87fbe7166836d531
+    new: 8b83cd97e731ed7d376fe3341afd5269fcfe82be
