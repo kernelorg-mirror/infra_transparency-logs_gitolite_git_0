@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 21 Oct 2015 12:27:03 -0000
-Message-Id: <160433344610.22617.4664152718436330528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/iw
+Date: Wed, 21 Oct 2015 12:29:16 -0000
+Message-Id: <160433344617.22617.14647981331499679843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/iw
 changes:
-  - ref: refs/heads/topic/hw-constraint-single
-    old: 56ad30b0092bb09fe7d6834c918289f2a69db57d
-    new: a5be88f63eaff1c03774aecd7388015cb87f6b2c
+  - ref: refs/heads/master
+    old: 7082f96ff89fb8a1d05d9fd94fb67ba41a536302
+    new: 33cbe6cdd261146a1ac69839aca295c547b95d38
