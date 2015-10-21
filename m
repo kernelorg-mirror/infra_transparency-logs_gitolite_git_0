@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
 Date: Wed, 21 Oct 2015 08:59:53 -0000
-Message-Id: <160433344383.22617.15195070456418867055@gitolite.kernel.org>
+Message-Id: <160433344395.22617.17115001481426465711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/usb-serial-4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 00206e811e766ff24556b90717aa7a8c3bfb7f37
+  - ref: refs/heads/pending
+    old: 59dd1e04f1b447fe95038b917bc2567b1c4af505
+    new: 4fef25bcee23276945f054945ebdf1c1195f6d1b
