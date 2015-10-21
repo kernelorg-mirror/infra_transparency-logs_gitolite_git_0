@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 21 Oct 2015 10:25:17 -0000
-Message-Id: <160433344519.22617.12563964759104862287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 21 Oct 2015 11:11:27 -0000
+Message-Id: <160433344529.22617.1780875248122650961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/pci
-    old: bf6830e2416f67571ee2e7196f3625725adec170
-    new: 4f53cd7788185f437a4275df6456eb60b90d4837
-  - ref: refs/tags/for_autotest
-    old: 695ec410ea469b78edd2a5af7029ee6ad4772f2e
-    new: 4050cc2f8efb9f78325cc495d10db4961aae31b9
-  - ref: refs/tags/for_autotest_next
-    old: 695ec410ea469b78edd2a5af7029ee6ad4772f2e
-    new: 4050cc2f8efb9f78325cc495d10db4961aae31b9
-  - ref: refs/tags/for_upstream
-    old: 695ec410ea469b78edd2a5af7029ee6ad4772f2e
-    new: 4050cc2f8efb9f78325cc495d10db4961aae31b9
+  - ref: refs/heads/for-4.3/upstream-fixes
+    old: e8e88438008375b17561dcc6a22abc24decf04ac
+    new: 07fda835a2ca5e663c7c1bfae25fa25058809e7c
+  - ref: refs/heads/for-next
+    old: 4f7ff317ee16b7b46d20f438a9485a36b918f2b3
+    new: 050e177f96d94dff286c9ada501aacb1a384d913
