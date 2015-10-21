@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 21 Oct 2015 15:07:39 -0000
-Message-Id: <160433344870.22617.7885252608278018703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 21 Oct 2015 15:11:41 -0000
+Message-Id: <160433344881.22617.6368544188681586083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: f3c9f95056acab715328ee63a80ddf5fd32c0a28
-    new: 50010c20597d14667eff0fdb628309986f195230
+  - ref: refs/tags/keys-trust-20151021
+    old: 0000000000000000000000000000000000000000
+    new: 2037680cf2fd0d5126f354417c5f11a127a33cfc
