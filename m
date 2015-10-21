@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 21 Oct 2015 13:04:38 -0000
-Message-Id: <160433344667.22617.1477378561156315919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Wed, 21 Oct 2015 13:08:58 -0000
+Message-Id: <160433344675.22617.16301739857182407406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/kvm/wsinc
-    old: 90341acf79cdbd23dbe9f51d852b4c87fc40200f
-    new: 9708c5ec6372afbfd748f388ad837b23060f20c0
+  - ref: refs/heads/devel/v0.96-spikes
+    old: 0000000000000000000000000000000000000000
+    new: 96b5aca222e7b4ea8159c16ba1b9f6a7661f224b
