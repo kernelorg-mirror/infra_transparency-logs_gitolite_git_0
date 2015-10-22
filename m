@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
-Date: Thu, 22 Oct 2015 19:44:47 -0000
-Message-Id: <160433346626.22617.1113812050631736856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 22 Oct 2015 19:45:31 -0000
+Message-Id: <160433346633.22617.12128302268992385097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kasatkin
-repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: bcee19f424a0d8c26ecf2607b73c690802658b29
-    new: 8a70dd2669200ce83255ed8c5ebef7e59f9e8707
+  - ref: refs/heads/ftrace/core
+    old: ddd70280bf0e92ad81a9526971409603fba21679
+    new: 883a1e867e0fe7c2dc2e5844ef692f80177631d5
