@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 22 Oct 2015 23:13:42 -0000
-Message-Id: <160433346926.22617.4593007036939952316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Thu, 22 Oct 2015 23:19:39 -0000
+Message-Id: <160433346938.22617.11748927780700034052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/fix/qcom-smd
-    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 6ebada9213363bd7c0ad5d30112e79ab88fbbedd
+    new: 04e7abe1386d32027d557c6c40b57b48b5cb0582
