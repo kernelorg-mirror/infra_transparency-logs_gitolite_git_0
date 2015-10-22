@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 22 Oct 2015 08:41:16 -0000
-Message-Id: <160433345727.22617.75799060442599618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Thu, 22 Oct 2015 08:50:22 -0000
+Message-Id: <160433345735.22617.15835763732492838915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/test/hda-i915
-    old: df759843d740f6ef3ffd4df7770cb42775548e12
-    new: c185b633b5d1f5bb9bfcbca570f40633532d9cab
+  - ref: refs/heads/integration-4.4
+    old: ce20b067d061c98407129d032bc0cbcf293fb594
+    new: 2b4937c3fda199be3e82d95ba4bd3b0d5b48cce8
