@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Thu, 22 Oct 2015 15:34:24 -0000
-Message-Id: <160433346240.22617.2219015177355210980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 22 Oct 2015 15:36:12 -0000
+Message-Id: <160433346248.22617.10187258466676951621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/devel/v0.97
-    old: 24f8c0175e04bab78e7555698e34d7002b01c87f
-    new: 07371fae4842d85587b2c4f9085d301c30481ecc
+  - ref: refs/tags/fixes-for-linus
+    old: 4b536d2276e36fd9c36ea2f1e37769c92edf76be
+    new: 119a36cc78739d1e6b063004006ba941885d45ee
