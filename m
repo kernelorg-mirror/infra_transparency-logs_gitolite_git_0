@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 22 Oct 2015 12:42:42 -0000
-Message-Id: <160433345997.22617.13361409825670456433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 22 Oct 2015 13:08:31 -0000
+Message-Id: <160433346006.22617.2143406761679107596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/irq/for-arm
-    old: f1e0bb0ad473a32d1b7e6d285ae9f7e47710bb5e
-    new: 58c9c87ca9dca99f269267f5aadcd051fef1637b
+  - ref: refs/heads/chanan/subpage-blocksize-prep
+    old: 5244f5671ca92ef49926d80c44bc65235bcbf8ce
+    new: 0000000000000000000000000000000000000000
