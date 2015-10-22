@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 22 Oct 2015 16:05:35 -0000
-Message-Id: <160433346323.22617.2719807467557398020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 22 Oct 2015 16:09:47 -0000
+Message-Id: <160433346331.22617.12018685941247958700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/rxrpc-experimental
-    old: ff8ab9aeef01f3786860e3aa5668517b713406f1
-    new: d6acee1db4a25bb5a5dd8ba30b3bb1664a8b9a9c
+  - ref: refs/heads/perf/ebpf
+    old: 8b0ca6287a507d794c79f468f53cf851b962eacd
+    new: bd3c477e57233819580f5824dea3a6922a860a24
