@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 22 Oct 2015 10:50:18 -0000
-Message-Id: <160433345935.22617.6052915957846741151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
+Date: Thu, 22 Oct 2015 10:55:53 -0000
+Message-Id: <160433345946.22617.517040107566743714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: jkacur
+repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/keys-devel
-    old: 41ac4583c6206da33f93b3c51ed4096c6e2df749
-    new: d1664ecc87db8ffe5162a6c81c6a6aab6795f700
+  - ref: refs/heads/devel/v0.97
+    old: 0000000000000000000000000000000000000000
+    new: 24f8c0175e04bab78e7555698e34d7002b01c87f
