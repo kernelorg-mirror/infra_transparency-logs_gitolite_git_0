@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Thu, 22 Oct 2015 11:30:20 -0000
-Message-Id: <160433345970.22617.10976327646638596396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 22 Oct 2015 11:37:42 -0000
+Message-Id: <160433345979.22617.15285415551668657837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 3a6a72803cf70eef4e051b865516b3ad4c58ac77
-    new: 717de3cd0bfb1993b8d74777f2452c3fb7ec9d00
+  - ref: refs/heads/pci
+    old: 4f53cd7788185f437a4275df6456eb60b90d4837
+    new: 14456ed30e46a6a87643b209ed4ad66524d9fe57
+  - ref: refs/tags/for_autotest
+    old: 4050cc2f8efb9f78325cc495d10db4961aae31b9
+    new: b709ccb9b98ca252e6c6eb346aa8c9f9a5beecf0
+  - ref: refs/tags/for_autotest_next
+    old: 4050cc2f8efb9f78325cc495d10db4961aae31b9
+    new: b709ccb9b98ca252e6c6eb346aa8c9f9a5beecf0
+  - ref: refs/tags/for_upstream
+    old: 4050cc2f8efb9f78325cc495d10db4961aae31b9
+    new: b709ccb9b98ca252e6c6eb346aa8c9f9a5beecf0
