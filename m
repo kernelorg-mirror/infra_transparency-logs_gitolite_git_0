@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 23 Oct 2015 12:29:15 -0000
-Message-Id: <160433347702.22617.8719662601567839507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 23 Oct 2015 12:34:21 -0000
+Message-Id: <160433347709.22617.16369775927332814006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-linus-4.3
-    old: dc6c5fb3b514221f2e9d21ee626a9d95d3418dff
-    new: 0f89abf56abbd0e1c6e3cef9813e6d9f05383c1e
+  - ref: refs/heads/for-next
+    old: ddd70280bf0e92ad81a9526971409603fba21679
+    new: 883a1e867e0fe7c2dc2e5844ef692f80177631d5
