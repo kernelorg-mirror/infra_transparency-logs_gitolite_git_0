@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 23 Oct 2015 15:17:00 -0000
-Message-Id: <160433347877.22617.14430642725405787168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Fri, 23 Oct 2015 15:36:17 -0000
+Message-Id: <160433347885.22617.4942794460805433986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/rawhide
-    old: ed4f46eac6d1f6168f3d57f9d6ddbe6c151fa96f
-    new: 1a5b2bc853113fbe7ae66b3804f4c9afe270f9cd
-  - ref: refs/tags/kernel-4.3.0-0.rc6.git2.1.fc24
-    old: 0000000000000000000000000000000000000000
-    new: 1a5b2bc853113fbe7ae66b3804f4c9afe270f9cd
+  - ref: refs/heads/for-linus
+    old: e30b7577bf1d338ca8a273bd2f881de5a41572b7
+    new: 6d69bb536bac0d403d83db1ca841444981b280cd
