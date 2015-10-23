@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Fri, 23 Oct 2015 18:07:42 -0000
-Message-Id: <160433348162.22617.3659825282131781411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Fri, 23 Oct 2015 18:07:39 -0000
+Message-Id: <160433348169.22617.13212439721415053235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 914b4047f692140f72084bca4a45c6e5fcc0ae45
-    new: 7022e5f742466873914257295f5b358c7a5668ae
+  - ref: refs/heads/richacl-wip
+    old: c12111f00c7d9bde5111a39327f612cb8ebd8d35
+    new: ea31bfaa5d5da09e3b4ece2b2061e314fa8eef1b
+  - ref: refs/heads/richacl-2015-10-23
+    old: 0000000000000000000000000000000000000000
+    new: ea31bfaa5d5da09e3b4ece2b2061e314fa8eef1b
