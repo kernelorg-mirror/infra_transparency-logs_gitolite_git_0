@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 23 Oct 2015 01:27:29 -0000
-Message-Id: <160433347189.22617.399685063946643325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Fri, 23 Oct 2015 01:28:10 -0000
+Message-Id: <160433347200.22617.7557710794780480132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/usb-testing
-    old: a4d8e93c3182a54d8d21a4d1cec6538ae1be9e16
-    new: f504ab1888026d15b5be8f9c262bf4ae9cacd177
+  - ref: refs/heads/next
+    old: a47c7a6c8aff0563c0ef4adf299268f3c27af0f6
+    new: ba94c3ff20c9c179f2a80f0e4c71e1571ebbf5c7
