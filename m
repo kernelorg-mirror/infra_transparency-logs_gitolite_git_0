@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Sun, 25 Oct 2015 15:58:26 -0000
-Message-Id: <160433349509.22617.15706872907250581936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sun, 25 Oct 2015 19:05:20 -0000
+Message-Id: <160433349517.22617.13590191449742980643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: f7f28510244e22c3676cea40f55dbed6338005f3
-    new: 2b2a503e4ff02b385ff6de9741a6b6afae910f11
+  - ref: refs/heads/usb-testing
+    old: aa5b477db5826e9922c4fe78ccf53fb2df039367
+    new: ae416ba4e94a30486ba2af0afe052579e7114ab8
