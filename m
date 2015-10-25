@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Sun, 25 Oct 2015 01:10:11 -0000
-Message-Id: <160433349105.22617.12480476188501688037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 25 Oct 2015 01:48:40 -0000
+Message-Id: <160433349113.22617.13802443954404666007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/arm/renesas
-    old: bb590c9011a7c4e195af486438ead666023f96bd
-    new: bad78b13e3057b4bbfe769e21c213dca7c4d51de
-  - ref: refs/heads/core
-    old: 876945dbf6497c7539ef958fee7ade970fbbe17a
-    new: 1228236de5f978970fb814cc27138cdb00cbb48d
-  - ref: refs/heads/next
-    old: a7fdfb36451fa3805cf84fdb1a3203e3fb64ccca
-    new: 4e2d103e5a6fcbc0adc6a583c1780fe56bbea918
-  - ref: refs/heads/x86/vt-d
-    old: 344cb4e0b6f3a0dbef0643eacb4946338eb228c0
-    new: 66ef950d1841487c852d68d00977726f1cd9f053
+  - ref: refs/heads/master
+    old: 018155365dccecd9ea9f26e1b26fb0f960c1ee32
+    new: 32b88194f71d6ae7768a29f87fbba454728273ee
