@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Sun, 25 Oct 2015 10:54:21 -0000
-Message-Id: <160433349352.22617.12878917094205753585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Sun, 25 Oct 2015 10:58:32 -0000
+Message-Id: <160433349359.22617.13284769684439437493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
   - ref: refs/heads/master
-    old: e71909ea9eace1bb86e1bee5498e975e5e0439d8
-    new: 0c6d054dcd02837a3398f9beca14ecf205469283
+    old: 07225aa3ef4c6876d3dd4e8a89a7257372f19a70
+    new: fa69ec46a241a2488c2948752bbf1ca6154420cd
