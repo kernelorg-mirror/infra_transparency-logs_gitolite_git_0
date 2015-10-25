@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 25 Oct 2015 19:13:24 -0000
-Message-Id: <160433349532.22617.7000614855490987457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Sun, 25 Oct 2015 19:27:13 -0000
+Message-Id: <160433349539.22617.8839289495092469666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/staging-testing
-    old: 5e16d07501becacdc766132facaceba47db839a6
-    new: 047e6646579c2853afba0111f573796daf4fd485
+  - ref: refs/heads/master
+    old: ea8fd1a54ee0aee7dc56cf8c6edf25785cf79567
+    new: d379f765012cbae570f6f9b503e9c04adc745172
