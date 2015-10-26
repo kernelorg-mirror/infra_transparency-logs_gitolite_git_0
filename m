@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Mon, 26 Oct 2015 10:34:28 -0000
-Message-Id: <160433350469.22617.5281314636120056457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Mon, 26 Oct 2015 10:57:44 -0000
+Message-Id: <160433350481.22617.16219365222231428729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/ref/heads/linus
-    old: 3fc89adb9fa4beff31374a4bf50b3d099d88ae83
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/flexcan-next
+    old: c0b5b520dab542ca70a31193a729cbd6655eb68a
+    new: 852cd5f6a7bca0699345cf502b26f5d4080a6302
