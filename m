@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 26 Oct 2015 08:09:15 -0000
-Message-Id: <160433350272.22617.15410676803921810448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Mon, 26 Oct 2015 08:16:48 -0000
+Message-Id: <160433350280.22617.14236908455128239573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/integration-4.4
-    old: a927f4d79f59caad684351e22fbd09ad7bf804fc
-    new: 96ac16083e64e02afd3e9f2ad463fb6e0ca4ad21
+  - ref: refs/tags/iommu-fixes-v4.3-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 701339d735e7dd68cba597532651458c2714e254
+  - ref: refs/tags/staging-4.3-rc3
+    old: 0000000000000000000000000000000000000000
+    new: f368423cd903022deab431d187711473e90a9598
+  - ref: refs/tags/v4.3-rc6
+    old: 0000000000000000000000000000000000000000
+    new: f00790324dc5ed1c74c6308c9e00864b6e162df8
