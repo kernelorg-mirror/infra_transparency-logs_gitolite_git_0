@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 27 Oct 2015 01:25:14 -0000
-Message-Id: <160433351137.22617.15824464250258007440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 27 Oct 2015 01:29:46 -0000
+Message-Id: <160433351145.22617.6527952589367569474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/topic/edma
-    old: e4e886c6b1e2a1ef9654d26dad1c3baca8139b3c
-    new: e3faf2b8826b8ac58cdaad7f801e59e389320f0e
+  - ref: refs/heads/master
+    old: 34fc1322e7aaaa74f3f9e5194a2e85bae522d3c2
+    new: 86f77bf98fdd07cd7e9b65014c5f8d8d233b3449
+  - ref: refs/heads/next
+    old: 34fc1322e7aaaa74f3f9e5194a2e85bae522d3c2
+    new: 86f77bf98fdd07cd7e9b65014c5f8d8d233b3449
