@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Tue, 27 Oct 2015 02:46:09 -0000
-Message-Id: <160433351299.22617.3989300925325007127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Tue, 27 Oct 2015 03:29:56 -0000
+Message-Id: <160433351307.22617.12872269985428696646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/linux-3.18.y-queue-tmp
-    old: d8f6849de3b77ae60b37f5c2340806f3ecf9d33e
-    new: 480e2136768ab1434df4353d12dfe8e586db1f24
+  - ref: refs/heads/master
+    old: c712d5a9b9081739b2b5d110c02474efc35fb57b
+    new: d8e018c0b3211902af1bfb5d5b280f955a4633b7
