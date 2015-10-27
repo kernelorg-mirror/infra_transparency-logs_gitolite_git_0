@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 27 Oct 2015 17:33:46 -0000
-Message-Id: <160433352237.22617.17065986951239910215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Tue, 27 Oct 2015 17:42:00 -0000
+Message-Id: <160433352244.22617.4498489999699558252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
   - ref: refs/heads/master
-    old: 8b3c8e643ad8172f7649129c666f3c1b5bb1884e
-    new: ea337ce6a5a1db3d4d7a07c088f974aad6781925
+    old: 3695adeb227813d96d9c41850703fb53a23845eb
+    new: 30867c55012f05f3ad28322bcf86dcfb83b9f21b
