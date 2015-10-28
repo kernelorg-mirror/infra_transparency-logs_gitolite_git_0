@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 28 Oct 2015 08:28:14 -0000
-Message-Id: <160433353413.22617.4076896680165988257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 28 Oct 2015 08:28:18 -0000
+Message-Id: <160433353424.22617.1990462230712243061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/master
-    old: 801491b25b0abdafb65da60f7f4422cb914b4b0f
-    new: b87f4e2a0dbd326402c5d0393590f36de2aedb40
+  - ref: refs/tags/powerpc-4.3-6
+    old: 0000000000000000000000000000000000000000
+    new: c271afabed60a530431b634491f5d13d842ae1dc
+  - ref: refs/tags/v4.3-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a5e28a33ce5244958f8a0f9e408b7191ed4a3fc1
