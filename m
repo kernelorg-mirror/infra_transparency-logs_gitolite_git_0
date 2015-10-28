@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 28 Oct 2015 00:52:16 -0000
-Message-Id: <160433352775.22617.6389260603237154351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 28 Oct 2015 00:53:24 -0000
+Message-Id: <160433352786.22617.13913591375237729383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/fix/core
-    old: 0000000000000000000000000000000000000000
-    new: abeedb0159eec42c52a28fc44457164f71aa12a9
+  - ref: refs/heads/dev-queue
+    old: eefec150ecaad63e398814ba3ae62dd693a41c90
+    new: 4ab99a155aaeb679f69f3ba2a6c524c291efc040
