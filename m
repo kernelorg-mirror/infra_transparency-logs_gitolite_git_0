@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Wed, 28 Oct 2015 03:45:44 -0000
-Message-Id: <160433353137.22617.14479761464419510540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 28 Oct 2015 04:28:52 -0000
+Message-Id: <160433353147.22617.13906584437843391269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/turbostat
-    old: af71b980c0d20586cc331b617c47094a8ec7e1db
-    new: 759d2a932b82009a7039ef5567e7dcba153ce123
+  - ref: refs/tags/kvm-s390-next-20151028
+    old: 6981ba3ddce33fd4a37a4f41d8c96b3490425fd2
+    new: 68b9e56c21e36b37e95e7f88b722317522df3f9b
