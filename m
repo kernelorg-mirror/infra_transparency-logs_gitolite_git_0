@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 28 Oct 2015 07:53:07 -0000
-Message-Id: <160433353402.22617.15853213354394233510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 28 Oct 2015 08:28:14 -0000
+Message-Id: <160433353413.22617.4076896680165988257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: ee5e79ad3c83aaf25c62bd9203f300dec8033d93
-    new: 3ed32b3d1d9015c3e204430712fe603e625c25b3
+  - ref: refs/heads/master
+    old: 801491b25b0abdafb65da60f7f4422cb914b4b0f
+    new: b87f4e2a0dbd326402c5d0393590f36de2aedb40
