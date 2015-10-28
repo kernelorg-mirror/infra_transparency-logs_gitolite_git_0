@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 28 Oct 2015 23:03:24 -0000
-Message-Id: <160433354176.22617.12043917954969118942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 28 Oct 2015 23:04:28 -0000
+Message-Id: <160433354187.22617.13523550493118193764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/topic/r8a7795-gpio-v3
-    old: 0000000000000000000000000000000000000000
-    new: ead6ac78d67b42e5912a9742c50d6466a69ef813
+  - ref: refs/heads/staging-testing
+    old: 657ff36ff5cbf53040bf87952f3b10a999a74ddc
+    new: 6f0d15ec953302bfc1a386dbcb5c6218a1457785
