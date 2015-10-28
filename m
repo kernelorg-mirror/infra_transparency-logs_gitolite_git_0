@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 28 Oct 2015 16:35:11 -0000
-Message-Id: <160433353835.22617.16755706310631861097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rw/misc
+Date: Wed, 28 Oct 2015 16:49:43 -0000
+Message-Id: <160433353843.22617.11075018536042744142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: rw
+repo: pub/scm/linux/kernel/git/rw/misc
 changes:
-  - ref: refs/heads/pci
-    old: 04040096b0e2d97405557e09a8259d236f52c401
-    new: 557a0d08f59270d4c67d494f81c268bce7f203bb
+  - ref: refs/heads/ubi-healthd-WIP
+    old: 23ac4095397b40b674b11f72e8489508b176cf08
+    new: 3f4b79deca73305604d227118a63a1cd4a9d9733
