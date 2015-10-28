@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 28 Oct 2015 09:26:07 -0000
-Message-Id: <160433353472.22617.16683466674193444258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 28 Oct 2015 10:06:01 -0000
+Message-Id: <160433353479.22617.9991464577534469467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/kvm-arm64/vhe-wsinc
-    old: de3f90e8d3e0751d8bfb2ed946eb4fdbf880d549
-    new: 3fdeb5d7b0aacb558ea83b252669d0b538d5d5b4
+  - ref: refs/heads/exynos-drm-next
+    old: 01bdaac3d7febed08e1b257a9cbb07e04ba8ce4c
+    new: f79df50d39575e1983f0c4d1f8431d4a4f263916
