@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 28 Oct 2015 20:09:35 -0000
-Message-Id: <160433354005.22617.9675787568433982963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 28 Oct 2015 20:22:10 -0000
+Message-Id: <160433354016.22617.15765299375656867648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/pending
-    old: 4fef25bcee23276945f054945ebdf1c1195f6d1b
-    new: f578386b86af633b22f612ce190b55ac0d9dd0be
+  - ref: refs/heads/dm-4.4
+    old: 6f4961febdb51092c7352724aec119fef2a6832c
+    new: eda81fe3dc7ca98357601621f95f70f8088a171b
