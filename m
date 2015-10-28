@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Wed, 28 Oct 2015 11:15:14 -0000
-Message-Id: <160433353546.22617.4142074919430721817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 28 Oct 2015 11:29:24 -0000
+Message-Id: <160433353553.22617.6657714558652565273@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 8a28d67457b613258aa0578ccece206d166f2b9f
-    new: 32b88194f71d6ae7768a29f87fbba454728273ee
+  - ref: refs/heads/kvm-arm64/vhe-wsinc
+    old: 3fdeb5d7b0aacb558ea83b252669d0b538d5d5b4
+    new: a2f6339fd6f9d5962cb56ae3f84caa52eda16a61
