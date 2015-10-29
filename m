@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Thu, 29 Oct 2015 22:36:33 -0000
-Message-Id: <160433355244.22617.521965735750659183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Thu, 29 Oct 2015 22:37:19 -0000
+Message-Id: <160433355253.22617.8751614335211951953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
-  - ref: refs/tags/v3.18.23
-    old: 0000000000000000000000000000000000000000
-    new: 45b58dc02c0fdc4f157d5a8d4b4598f34f725f0a
+  - ref: refs/heads/master
+    old: 88f7df5207d38f5cd94d3fb0b5068c81e2876d83
+    new: 56d3c267ea22d0a182d02d120dc331e5bea9e75c
