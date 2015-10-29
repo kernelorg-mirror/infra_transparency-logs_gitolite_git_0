@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 29 Oct 2015 10:46:46 -0000
-Message-Id: <160433354613.22617.12156601233156198195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 29 Oct 2015 11:03:19 -0000
+Message-Id: <160433354623.22617.3764388023257399401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/for-next
-    old: 2fc7595e64e9fd783f32d1ae90fc66aaf64a95d1
-    new: 5bd8dba63b8dad8058652b964fb2322bce5f6180
+  - ref: refs/heads/topic/cpg-mssr-v5
+    old: 0000000000000000000000000000000000000000
+    new: cc8b830fe4a3afa82c5c47cf2dd54b1a8d552a3c
+  - ref: refs/heads/topic/r8a7795-drivers-sh-v1
+    old: 0000000000000000000000000000000000000000
+    new: cbd676c92a6356619bfdeef335aa491c0816b98f
