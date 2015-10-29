@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Thu, 29 Oct 2015 22:37:19 -0000
-Message-Id: <160433355253.22617.8751614335211951953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 29 Oct 2015 22:49:19 -0000
+Message-Id: <160433355262.22617.10035100510269676809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 88f7df5207d38f5cd94d3fb0b5068c81e2876d83
-    new: 56d3c267ea22d0a182d02d120dc331e5bea9e75c
+  - ref: refs/heads/pu
+    old: 6bea9a9e95caa4389ec649cf0a5766f98e8b1cfa
+    new: ca790d44fba6c314b20eb7948a0584a695fb6f1f
