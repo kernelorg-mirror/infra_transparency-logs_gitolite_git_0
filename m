@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Thu, 29 Oct 2015 15:41:55 -0000
-Message-Id: <160433354836.22617.11389434384159778894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
+Date: Thu, 29 Oct 2015 15:48:00 -0000
+Message-Id: <160433354845.22617.16594695577041571924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: dledford
+repo: pub/scm/linux/kernel/git/dledford/rdma
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: ac6d8ef9174fc00b7ea3ff2474fc57f531d312c2
-    new: 8341455f7f2b36212f8cdded7725e93b17f5a8fc
-  - ref: refs/heads/linux-3.18.y-queue
-    old: 4f1a98a2e0cabac1ddcd9aa83cec37526a545bac
-    new: 8341455f7f2b36212f8cdded7725e93b17f5a8fc
-  - ref: refs/tags/v3.18.23
-    old: 0000000000000000000000000000000000000000
-    new: 45b58dc02c0fdc4f157d5a8d4b4598f34f725f0a
+  - ref: refs/heads/k.o/for-4.4
+    old: 13d3e895faf68ab5f1981298198897a20b35827a
+    new: 39bfc271bd687be2c8e396e976c0fb9a97963400
+  - ref: refs/tags/for-next
+    old: cc65b3dec156a474656446b8aa489876ae0a9da9
+    new: f24c947d878034f86cef40cc58a3c18965ecc4d5
