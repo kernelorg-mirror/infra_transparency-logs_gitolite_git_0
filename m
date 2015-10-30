@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 30 Oct 2015 11:52:51 -0000
-Message-Id: <160433355902.22617.15161835225780767926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Fri, 30 Oct 2015 12:40:53 -0000
+Message-Id: <160433355914.22617.7922334002114049291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/master
-    old: a493bcf8d6caf28f062c5f8f2ba486fdbf1ae899
-    new: e7b63ff115f21ea6c609cbb08f3d489af627af6e
+  - ref: refs/heads/might-rebase/get-rid-of-kthread-freezer
+    old: bf72d525cfcaadd16135a85fbb9db9427f18ee44
+    new: 3106479d0ae0bd103f4b1796c7867fa8d0c0c0a6
