@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Fri, 30 Oct 2015 18:43:37 -0000
-Message-Id: <160433356314.22617.8816026407621602490@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Fri, 30 Oct 2015 18:48:17 -0000
+Message-Id: <160433356328.22617.3688467531148149174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/next
-    old: 84866ee5818e95f6e97194656777c10ac24cb9d3
-    new: 8fb2b9ac2aadd6d87f89071c2c85f8c12b41c943
+  - ref: refs/heads/for-linus
+    old: 6d69bb536bac0d403d83db1ca841444981b280cd
+    new: bae818ee1577c27356093901a0ea48f672eda514
