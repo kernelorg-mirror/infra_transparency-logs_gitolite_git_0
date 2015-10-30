@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Fri, 30 Oct 2015 15:21:22 -0000
-Message-Id: <160433356059.22617.1669207129427222778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 30 Oct 2015 16:47:52 -0000
+Message-Id: <160433356073.22617.16587419132713457224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d2c85ac24ed7636934f469fac8836b87c7e6cb40
-    new: 16bd5865cdb3b190105db21bd22a0ca0501e7b20
+  - ref: refs/heads/ti/wb
+    old: dacfba7b82bc99ab413616641d6bb4257dda70a3
+    new: 706fe983e88a03d7e8313ccd9cbac907bfaee9f6
