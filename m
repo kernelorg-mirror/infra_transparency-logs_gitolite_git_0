@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Fri, 30 Oct 2015 13:23:10 -0000
-Message-Id: <160433355928.22617.16894809949084306679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 30 Oct 2015 13:23:45 -0000
+Message-Id: <160433355944.22617.4843908332346926069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/might-rebase/get-rid-of-kthread-freezer
-    old: 3106479d0ae0bd103f4b1796c7867fa8d0c0c0a6
-    new: ddfbcf6f473255345e80ade1991c0e26ad525eab
+  - ref: refs/heads/pci/host-rcar
+    old: 9ac724f207745f44db21b30121c3790b0834fd10
+    new: 8c53e8ed009c68e9a1fdeaf3d36e094db7a262a6
