@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Fri, 30 Oct 2015 13:34:00 -0000
-Message-Id: <160433355990.22617.3343252300341238221@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Fri, 30 Oct 2015 13:34:41 -0000
+Message-Id: <160433356004.22617.514364851812113267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/might-rebase/get-rid-of-kthread-freezer
-    old: ddfbcf6f473255345e80ade1991c0e26ad525eab
-    new: ceaf6399ae5d81e880b508734deec078837effcc
+  - ref: refs/heads/master
+    old: dde4b5ae65de659b9ec64bafdde0430459fcb495
+    new: 89bc7848a91bc99532f5c21b2885472ba710f249
