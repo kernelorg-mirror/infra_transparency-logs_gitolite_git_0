@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Fri, 30 Oct 2015 13:45:14 -0000
-Message-Id: <160433356045.22617.12848554243811838197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Fri, 30 Oct 2015 15:21:22 -0000
+Message-Id: <160433356059.22617.1669207129427222778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/might-rebase/kthread-fixes-before-its-nuked
-    old: 33649a8c43c4be2ea3b44d918fe97ba3203b6998
-    new: f900f2e7a30d617e9fc045ca18170c15e64f8060
+  - ref: refs/heads/for-next
+    old: d2c85ac24ed7636934f469fac8836b87c7e6cb40
+    new: 16bd5865cdb3b190105db21bd22a0ca0501e7b20
