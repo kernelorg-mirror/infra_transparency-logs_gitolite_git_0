@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 30 Oct 2015 13:35:23 -0000
-Message-Id: <160433356018.22617.11796387489705292477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Fri, 30 Oct 2015 13:44:51 -0000
+Message-Id: <160433356031.22617.18356382204893626676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/perf/core
-    old: 7ed4915ad60788d6b846e2cd034f49ee15698143
-    new: bebd23a2ed31d47e7dd746d3b125068aa2c42d85
+  - ref: refs/heads/might-rebase/kthread-fixes-before-its-nuked
+    old: 0000000000000000000000000000000000000000
+    new: 33649a8c43c4be2ea3b44d918fe97ba3203b6998
