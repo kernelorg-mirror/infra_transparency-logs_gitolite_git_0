@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sat, 31 Oct 2015 02:04:31 -0000
-Message-Id: <160433356606.22617.5455392631462460019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Sat, 31 Oct 2015 02:11:09 -0000
+Message-Id: <160433356619.22617.10952283649586446243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/fixes
-    old: 4db7062c9a8bff92137bb2f381d81dd1bb5b7872
-    new: 53dd186b3fb7254ae0cb4d6648abb5589aaa8c2d
-  - ref: refs/heads/for-next
-    old: 6e62f388ff51c6d4b6a2e756f5195d8045d47cd4
-    new: cd676572bf186ec7632c500d34c1dc5744c211df
-  - ref: refs/heads/next/defconfig
-    old: 3af37f0228232d1ad1963c559aaa86dc48a8cfc2
-    new: 7c9730c5684d8ffd69ee0b9e1739484cc6a35b23
-  - ref: refs/heads/next/drivers
-    old: 2bf8bda933a04b5b9cdeb9a6b412fd8bd1ea7500
-    new: d13a5c8c4c3dbe299659bcff805f79a2c83e2bbc
-  - ref: refs/heads/next/dt
-    old: 7c62f299bafef82c83169ac0c4cf77874446fc83
-    new: 1b38b0e3349d733679e91b029a7f0dfd9e16a169
+  - ref: refs/heads/for-linus
+    old: 67d25f0d4e24775418aae403610cae99e27cdc3c
+    new: 926a3ffe346a2e47fe35ace004cbea52587688eb
+  - ref: refs/heads/next
+    old: 55dcb786c19f1ef869f56010848272d9c62779c2
+    new: 6782af4b40713cde1a95c069d496ddc768a371a8
+  - ref: refs/heads/topic/dw
+    old: 49dfebebfb6811693a9e883423585f079b5941fa
+    new: df5c7386f62d2db95ca48005087195e9a15e2b1f
