@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jesper/cris
-Date: Mon, 02 Nov 2015 19:08:33 -0000
-Message-Id: <160433358820.22617.6514733686341422147@gitolite.kernel.org>
+Date: Mon, 02 Nov 2015 19:18:19 -0000
+Message-Id: <160433358829.22617.5973318292952701794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jesper
 repo: pub/scm/linux/kernel/git/jesper/cris
 changes:
-  - ref: refs/heads/for-linus
-    old: 254a0f4135482dc02701562a38e10675a48c8ddf
-    new: 4247896f4b8bdbe2c9a03c2f713b636e94eab210
+  - ref: refs/tags/cris-for-4.4
+    old: 0000000000000000000000000000000000000000
+    new: 7f26ad98681c4d88f878b22e7289a4f715d2e3d5
