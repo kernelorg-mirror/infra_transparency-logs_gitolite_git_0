@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 02 Nov 2015 12:17:04 -0000
-Message-Id: <160433358535.22617.16994895602430806958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 02 Nov 2015 12:31:52 -0000
+Message-Id: <160433358543.22617.12064184839197398390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/integration-4.4
-    old: b06c4bf5c874a57254b197f53ddf588e7a24a2bf
-    new: 023a40d1e71a1a4e28e4cb564ecd1fb871fc1097
+  - ref: refs/heads/master
+    old: 6ada5d5b03acc383ae33e773782d8c725c5df78d
+    new: 46fe6aeabaa78409e2f3cbb5cd0a62486d40aa26
