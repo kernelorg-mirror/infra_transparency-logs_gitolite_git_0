@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 03 Nov 2015 13:42:35 -0000
-Message-Id: <160433360398.22617.12526280624772188393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Tue, 03 Nov 2015 13:43:34 -0000
+Message-Id: <160433360405.22617.15604148198340994604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/for-linus
-    old: 5b5f1455272e23f4e7889cec37228802d8d01adf
-    new: b38feccd663b55ab07116208b68e1ffc7c3c7e78
+  - ref: refs/heads/master
+    old: b81879b72804251598c8283c7af940d7f198fae3
+    new: 01bb7ecce07be390ccd538e904b1909465ec1d23
