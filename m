@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 03 Nov 2015 11:09:31 -0000
-Message-Id: <160433359962.22617.16718212501452992405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/borntraeger/linux
+Date: Tue, 03 Nov 2015 11:12:02 -0000
+Message-Id: <160433359971.22617.471648197417931857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: borntraeger
+repo: pub/scm/linux/kernel/git/borntraeger/linux
 changes:
-  - ref: refs/heads/x86-headers-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 0e2815de552a638295cfdaf0865e575573bf263e
+  - ref: refs/heads/master
+    old: 43239cbe79fc369f5d2160bd7f69e28b5c50a58c
+    new: 8dde059e9e77f6d23b2812ac51f3cd0eacab47d6
