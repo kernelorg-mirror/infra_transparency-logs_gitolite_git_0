@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 02 Nov 2015 23:51:10 -0000
-Message-Id: <160433359444.22617.9008684770456089984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Tue, 03 Nov 2015 00:12:09 -0000
+Message-Id: <160433359451.22617.3837241667683308433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/heads/rtc-next
-    old: 2f370c4a1a44372af6859be68b4bccb31f72b10e
-    new: a8b9968e603c955b073a7ad725c3713adbd7614e
+  - ref: refs/heads/base
+    old: faef3d02bb0d365a3975c3bca7c948217db36227
+    new: 3c21acd0fbddedf7b31c5cfddee690b23ee5a83f
