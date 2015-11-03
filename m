@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 03 Nov 2015 11:12:53 -0000
-Message-Id: <160433359979.22617.11202917955991431283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Tue, 03 Nov 2015 11:13:44 -0000
+Message-Id: <160433359987.22617.15047331341717334045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/heads/x86-mm-for-linus
-    old: 2baa891e42d84159b693eadd44f6fe1486285bdc
-    new: e1a58320a38dfa72be48a0f1a3a92273663ba6db
+  - ref: refs/heads/upstream
+    old: 8a70dd2669200ce83255ed8c5ebef7e59f9e8707
+    new: 5062ecdb662bf3aed6dc975019c53ffcd3b01d1c
+  - ref: refs/tags/media/v4.4-1
+    old: 0000000000000000000000000000000000000000
+    new: 26ae584c93a45f424118cd0b45a7ada3ae5127d2
