@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 03 Nov 2015 13:32:09 -0000
-Message-Id: <160433360374.22617.12134843410535465614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 03 Nov 2015 13:38:15 -0000
+Message-Id: <160433360382.22617.989150880356702326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/topic/gen3-latest
-    old: 3f5a88be9feaa79b7f360bd7ccd25b6e288ba048
-    new: 2376fb59a442e7bf8f00411371441fe6ceb42ae6
+  - ref: refs/heads/for-4.4/wacom
+    old: 7adb91bd78a5e00209c56068dc0ad53d4cf4348f
+    new: 8253d42be8ae8c81cabcf678448c09a69d4f3b8c
+  - ref: refs/heads/for-next
+    old: c5820f91271e4307d250ea2c7e7bf143dee51c3e
+    new: a88707048ff59fa31d2cd2bba23b5ad9aa5942ac
