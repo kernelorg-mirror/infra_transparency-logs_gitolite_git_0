@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 04 Nov 2015 17:01:55 -0000
-Message-Id: <160433361821.22617.10615276354396934222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 04 Nov 2015 17:12:46 -0000
+Message-Id: <160433361829.22617.8573777519483138186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/topic/edma_fix
-    old: 3eb61d842432196c49160e3b206f5cbf65188dad
-    new: 34635b1accb99b3c3ad3b35a210be198701aac7e
+  - ref: refs/heads/kvm-arm64/vhe-wsinc
+    old: 3eaf821213b595632dbabdd35fe5a7585bfe31a2
+    new: 83ee5c1f717775813fe3a642c9552b824a17f5d9
+  - ref: refs/heads/kvm/wsinc
+    old: 51b22b9f7a17298a7971f55b3dc10b54d78a8541
+    new: 82f5087676391c511a54aa790094c0f551baf23f
