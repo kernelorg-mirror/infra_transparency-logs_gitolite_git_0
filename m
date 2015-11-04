@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 04 Nov 2015 11:11:13 -0000
-Message-Id: <160433361511.22617.7862831240104621814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 04 Nov 2015 11:15:04 -0000
+Message-Id: <160433361518.22617.8282663411676030997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/v4.x/exynos-bus-v2
-    old: 8ec82a4e221d3b81b096938ccd3980f62f79dd0a
-    new: 1e0b775bbc6b20943c4b61f8055205f58427b4b5
+  - ref: refs/tags/spi-v4.4
+    old: 0000000000000000000000000000000000000000
+    new: 272f07fdcfa2c7e47b61c7a113666e9b899c546f
