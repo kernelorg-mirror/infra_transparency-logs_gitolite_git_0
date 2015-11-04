@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 04 Nov 2015 09:30:02 -0000
-Message-Id: <160433361361.22617.16983473901047589234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 04 Nov 2015 09:32:27 -0000
+Message-Id: <160433361372.22617.5716301501372656324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/urgent
-    old: f5f3497cad8c8416a74b9aaceb127908755d020a
-    new: 5965d1bbeba70fe3626e4537f4729283cb0e75f7
+  - ref: refs/heads/master
+    old: 16c8b9cb246474ba4522182fc0d24caddcbba0dd
+    new: 5062ecdb662bf3aed6dc975019c53ffcd3b01d1c
+  - ref: refs/heads/parent
+    old: 0000000000000000000000000000000000000000
+    new: 3e71918b2a82694d54419df57097e03e949478a6
