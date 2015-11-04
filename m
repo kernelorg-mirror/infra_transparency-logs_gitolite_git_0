@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 04 Nov 2015 11:33:24 -0000
-Message-Id: <160433361537.22617.10638394194710029911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Wed, 04 Nov 2015 11:36:53 -0000
+Message-Id: <160433361548.22617.16318494885820479267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/for-next
-    old: 6a13feb9c82803e2b815eca72fa7a9f5561d7861
-    new: 62e544b983a0a8ec36a33017e1d7eb60eb7ffb5e
-  - ref: refs/tags/regulator-v4.4
+  - ref: refs/heads/multiplatform-4.4-next
     old: 0000000000000000000000000000000000000000
-    new: 85973825333c1843f20d7d61f6189e7227512f64
+    new: bb38dd24d4d62f812d7c4dfcc32c50972f990fc6
