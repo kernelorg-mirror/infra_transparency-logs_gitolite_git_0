@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Wed, 04 Nov 2015 22:09:10 -0000
-Message-Id: <160433362466.22617.593888054740766133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Wed, 04 Nov 2015 22:13:53 -0000
+Message-Id: <160433362476.22617.14366546470087997725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/master
-    old: d2cebf83d4a5e5c981e75a9c26734e35ecba5ef6
-    new: d80b019cb5fd2f1118f0a9dfd77edd53138ff9e8
+  - ref: refs/heads/richacl-wip
+    old: a837a5c706f058a06361f9613f096a32de5c133c
+    new: 59d92ae6c41dd23cf00713a50e3a4e08a8c06daa
