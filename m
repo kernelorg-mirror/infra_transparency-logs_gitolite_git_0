@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 05 Nov 2015 18:27:59 -0000
-Message-Id: <160433363811.22617.9517344688567568078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 05 Nov 2015 18:32:57 -0000
+Message-Id: <160433363819.22617.1426603419286952213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/dev-test
-    old: beaa57dd986d4f398728c060692fc2452895cfd8
-    new: a4b4b343fb1433d54f515edb9f2acb6b6dadb02a
+  - ref: refs/heads/for-next-4.5
+    old: 1706491ae37272c2ca04c7a755cc036603e7cf95
+    new: 9b608bfe2d6c2d44a4da5be55be4718168287cef
