@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 05 Nov 2015 22:20:15 -0000
-Message-Id: <160433364125.22617.9552140155409138022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/klibc/klibc
+Date: Thu, 05 Nov 2015 22:22:24 -0000
+Message-Id: <160433364133.22617.16626155895434398278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: hpa
+repo: pub/scm/libs/klibc/klibc
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: feac003f525333935f420895e0e79f2e04ee67df
-    new: e29a81ef381645c1096f622ff7d4c8cb6e6512f8
+  - ref: refs/heads/master
+    old: 3438d861da2e6939a6b0d454ffe247c19ead5993
+    new: bc18ea796db39b8d3575948b3d0de28daee38261
