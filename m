@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 05 Nov 2015 03:12:34 -0000
-Message-Id: <160433362828.22617.9712053994703664992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 05 Nov 2015 03:14:33 -0000
+Message-Id: <160433362839.22617.8767812584584027029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: 08834f9c2f5ecee4044a76d4e2374662d7c40e74
-    new: fe48fac76478e264ed9e5d4a142a9636ff9ad216
+  - ref: refs/heads/ftrace/core
+    old: 43ed384339ae67a74a8ba4851268b23216ef7a44
+    new: d227c3ae4e94e5eb11dd780a811f59e1a7b74ccd
