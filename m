@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 05 Nov 2015 23:18:38 -0000
-Message-Id: <160433364187.22617.12752101367626978789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Thu, 05 Nov 2015 23:25:41 -0000
+Message-Id: <160433364195.22617.8506265221353890397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/master
-    old: 75f5db39ff14ed95056f2cca3ad98c3cae97170c
-    new: 69234acee54407962a20bedf90ef9c96326994b5
+  - ref: refs/heads/mm/madv_free-v4.3-rc7-v3
+    old: bcaea563bb95f74b9642949968ffcc383ce111a0
+    new: 0000000000000000000000000000000000000000
