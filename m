@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Thu, 05 Nov 2015 17:21:35 -0000
-Message-Id: <160433363659.22617.14549116051560564805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 05 Nov 2015 17:22:30 -0000
+Message-Id: <160433363668.22617.11914174416055303710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/linus
-    old: 7e38a5b1daa12cbaace3c76402999a84460df3e2
-    new: e35dbb4d4b4499e8a013564f0753dabc1c49e9d9
+  - ref: refs/heads/master
+    old: 0032cbf4a5820768dba834939992322a6dae4e26
+    new: 80e40277ce23797802b273bc4caf7f7ae4010344
