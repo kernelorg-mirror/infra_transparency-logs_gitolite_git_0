@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 05 Nov 2015 04:28:09 -0000
-Message-Id: <160433362918.22617.8597982165902174157@gitolite.kernel.org>
+Date: Thu, 05 Nov 2015 04:36:46 -0000
+Message-Id: <160433362925.22617.18376875852783314117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: chanwoo
 repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 049e6dde7e57f0054fdc49102e7ef4830c698b46
-    new: 0d51ce9ca1116e8f4dc87cb51db8dd250327e9bb
+  - ref: refs/heads/v4.x/exynos-bus-v2
+    old: 1e0b775bbc6b20943c4b61f8055205f58427b4b5
+    new: f31cccf136764fee1dc8ef2b0bd0ccb196762b7c
