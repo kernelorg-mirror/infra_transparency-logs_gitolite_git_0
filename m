@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/btrfs-progs
-Date: Fri, 06 Nov 2015 13:52:43 -0000
-Message-Id: <160433365053.22617.11657392325210617474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Fri, 06 Nov 2015 13:53:14 -0000
+Message-Id: <160433365062.22617.13988160329671882084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/btrfs-progs
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: b6d0db75cd824ab9bd451f93ccab5b27e132bd8d
-    new: d64a9ff88ec3387d67017a3e03953882048ddefd
+  - ref: refs/heads/for-next
+    old: f080be27d7d9333e4815655a2cedab91c3aa7acc
+    new: ccab89eecdf51528bbbc5262a7ef7b9c872b6174
