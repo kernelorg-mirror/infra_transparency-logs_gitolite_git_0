@@ -1,118 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 06 Nov 2015 09:51:38 -0000
-Message-Id: <160433364910.22617.16717056023092029475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Fri, 06 Nov 2015 10:12:36 -0000
+Message-Id: <160433364918.22617.4613646326914593933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/fix/atmel
-    old: 06515f83908d038d9e12ffa3dcca27a1b67f2de0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/core
-    old: abeedb0159eec42c52a28fc44457164f71aa12a9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/imx
-    old: 1476253cef9dbfc1f7f6a1bd19252ca528cd63bd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/omap2-mcspi
-    old: 468a32082b04c7febccfcd55b06ecbc438fcddcc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/ti-qspi
-    old: bc27a53928981662079aa243915b443370294a03
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/xilinx
-    old: eca37c7c117460e2fbe4e32c991bff32a961f688
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ath97
-    old: b7a2a1c0b67283442a06fcc679cba0683914f794
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: e8646580cc9a6ae24ab3d05f90e71334f50cdedf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/au1550
-    old: 0beb0a6da8896da14287b1caa77596057690901a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm2835
-    old: ddf0e1c20d8b72c409e4c954002069445babc762
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm2835aux
-    old: 07bce09e11f5007635d7f9e6bc55679dd6ed18bd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm53xx
-    old: 6774eea6d7a61616384743b218cf77f322e060d9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm63xx
-    old: 44d8fb30941d85800fbde0a1e3454b1fb23c5ecd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bfin-sport
-    old: 57b48ab49b7a9ac5ff94402ade2ccb5d63579816
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bfin5xx
-    old: 95a8fde23ef426aeee579bc99f35dc854e711225
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bitbang
-    old: 0037686596832572bbca05ab168d9884d7d704c1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/coldfire
-    old: f9b841af4c1c3c3b7ce3552ab5ee5d9c430e9c29
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 243f07be2423efe0b17e8ffafc9a36dad50406d3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/davinci
-    old: 8cae0424787ba02987a6f3a6117f31f6a77260dc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/doc
-    old: 97d56dc6826896852dae1a2bdab7a42ecde32c6f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw
-    old: d7ef54ca1219ddf99d56a0f7cf40912ab4c4bb0b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: 5a60adafb95263d63dfaaf7168680c4b7e50b370
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/mpc512x
-    old: 85c1912d44081173b9cd796955959a8201aa7a4e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/mtk
-    old: 37457607ecaffe56718a0e423548edeb3d4a11b7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/oc-tiny
-    old: 45a3e771085d16c95eb54f8009d795941b21fb28
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/octeon
-    old: 8cf3af32902d14f6a0fbc4ad9a3025d9e7d4701b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap-100k
-    old: 76f67ea9bf27b045eacf8f1e148fd13149f51823
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap-uwire
-    old: 160f8d0691659b65a97494c151c95b1287c377ae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/owner
-    old: 3821a065f5672c430a088ae68b4da2a2d2b34106
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa
-    old: 54bf4505bd64bdb61e343fc007f2f21899172931
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: 0db642151ad80967e9e1c2abf3e19bd7902ecdc9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: 88d4a7440e51754bd44f58fe1f8c6e6fe050e929
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/stats
-    old: 6b7bc0618ff1a333d2265131b124e966335d5dee
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ti-qspi
-    old: e6b5140b706689a38aaeabd9de8fb3e1531cf9cb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/txx9
-    old: fc306de9b54e94a2949fee452741c00259d7dd4a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 07d42d41dfc438dc21e24e60e3f1092ff4ab2d0e
+    new: a42a260806c46d7b42b40f97d183560596103da9
+  - ref: refs/heads/for-4.4/upstream
+    old: 0000000000000000000000000000000000000000
+    new: e2391a2dcaca41c6de0fbc25329969fc7142f20d
