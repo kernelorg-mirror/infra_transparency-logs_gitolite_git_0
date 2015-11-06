@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 06 Nov 2015 20:57:56 -0000
-Message-Id: <160433365517.22617.6100133196020803259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
+Date: Fri, 06 Nov 2015 20:58:36 -0000
+Message-Id: <160433365524.22617.16031906531054019660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux
 changes:
-  - ref: refs/heads/perf/stat
-    old: 0a62be92b411015787bd70fbe8fa4b668dc955ce
-    new: bf604387dc8585683d51df4cbb64b73ba2fa18de
+  - ref: refs/heads/liblockdep-fixes
+    old: 2480257fb17ba0fdaf62bc8c2406bd08d5e7f8f1
+    new: 50013091eed2c5b3a0191d87d5686627001d77d1
