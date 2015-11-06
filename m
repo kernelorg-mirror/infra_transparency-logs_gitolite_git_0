@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 06 Nov 2015 20:07:34 -0000
-Message-Id: <160433365371.22617.10742705476260238231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Fri, 06 Nov 2015 20:19:18 -0000
+Message-Id: <160433365379.22617.2042551758077090310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 5bc23a0cdee4a6757fcc2919eb26827fe11e3bee
-    new: 3e069adabc9487b5e28065a17e6a228da3412dfd
+  - ref: refs/heads/for-4.4/logitech
+    old: 90cdd986335eddb7cac6e456f7c48c1ce76fd095
+    new: 29fae1c85166ef525b8b6518e749295e0c9d1e20
+  - ref: refs/heads/for-next
+    old: 0ca16cfb3a7d5948002733b7e095c2a1c7abce9b
+    new: 5c2fd5049bac3dd2c4ed48fa42b7ce0ba3bef6a1
