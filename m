@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 06 Nov 2015 20:47:04 -0000
-Message-Id: <160433365454.22617.15870053782587153597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Fri, 06 Nov 2015 20:47:26 -0000
+Message-Id: <160433365463.22617.7449793979522532997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/tags/perf-core-for-mingo-2
-    old: dd607dc9637854bfac0ef76a1e1da341d6db33f2
-    new: 8c8a93d976c6505e55bc192bda1501b51db87175
+  - ref: refs/heads/for-linus
+    old: e5f6450c3f40668de0b9c4cbc53bb345242df78f
+    new: 8d090f47315507c3064ca4eefa9a1da52390b52e
