@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Fri, 06 Nov 2015 17:31:43 -0000
-Message-Id: <160433365232.22617.11507682752031344362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 06 Nov 2015 17:41:07 -0000
+Message-Id: <160433365242.22617.2576908758772279812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: d1611c3aba11ffa281bdd027aace52f5a370b8c5
-    new: 1b1050cdc5cdde43177b375b5f22dc070d45d8f8
+    old: 847cc4c84d989b6f4b23d93c46415ca9a8752111
+    new: a720fa8120fad1765e3658ba4d9de42b1cf18fe9
