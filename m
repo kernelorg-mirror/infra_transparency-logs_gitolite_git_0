@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Fri, 06 Nov 2015 14:06:18 -0000
-Message-Id: <160433365071.22617.10775152906771446654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 06 Nov 2015 14:08:06 -0000
+Message-Id: <160433365079.22617.6409449229580471808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-next
-    old: 0c6cac7ab44435d8837931a561cc4d58530cc032
-    new: 8d090f47315507c3064ca4eefa9a1da52390b52e
+  - ref: refs/tags/trace-v4.4
+    old: 0000000000000000000000000000000000000000
+    new: cffaf0f2f6b471dc6a15d8ff5370fb50c5a4b9c7
