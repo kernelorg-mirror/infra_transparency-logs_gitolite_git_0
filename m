@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 06 Nov 2015 03:18:27 -0000
-Message-Id: <160433364478.22617.275940034413108861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 06 Nov 2015 03:30:27 -0000
+Message-Id: <160433364488.22617.17489154105946911157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: abac5a3f5c17cfbbd674a14d4c4977964ff09a3f
-    new: c57d6283dcc304ea180d3d00dd8cd5f00aefff18
-  - ref: refs/tags/next-20151106
-    old: 0000000000000000000000000000000000000000
-    new: 06c020b5dab294de0bdff28f1b5afbabb10afa0b
+    old: 25e99e363174602f971bac5b19d864a86c8750a1
+    new: 04dacde21879c1d1cb2f39b2414d216c7d802a67
