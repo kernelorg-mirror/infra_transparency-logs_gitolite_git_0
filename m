@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 06 Nov 2015 06:59:15 -0000
-Message-Id: <160433364774.22617.5001701341593249464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 06 Nov 2015 07:00:43 -0000
+Message-Id: <160433364785.22617.8265114171532441709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 71c5d6985d70ec8197c8d72f003823c81b7dcf99
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dev-queue
+    old: 6133121b568bb8c260207d6ec87b44dae6aa4cea
+    new: 9e6e0fafef13524dd1419987bae21e7dad419b81
