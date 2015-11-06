@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 06 Nov 2015 20:23:37 -0000
-Message-Id: <160433365402.22617.18256980706002739531@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 06 Nov 2015 20:24:45 -0000
+Message-Id: <160433365409.22617.14063526702569102763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/for-v4.4-important-fix
-    old: 0000000000000000000000000000000000000000
-    new: 5614d2d39d6c151c058298b552a60c5033cf3e8c
+  - ref: refs/heads/perf/core
+    old: e0547311133159bf95f7998726e4e4932d78d8ce
+    new: caa4b9de2bd426012cc4dbb88f082af307ca9af2
