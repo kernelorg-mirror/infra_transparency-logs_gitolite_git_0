@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Sun, 08 Nov 2015 22:54:10 -0000
-Message-Id: <160433366597.22617.6120466546699850165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 08 Nov 2015 23:08:36 -0000
+Message-Id: <160433366604.22617.11974158778923427123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
   - ref: refs/heads/master
-    old: 212cd0895330b775f2db49451f046a5ca4e5704b
-    new: e75cb467df29a428612c162e6f1451c5c0717091
+    old: 25cb62b76430a91cc6195f902e61c2cb84ade622
+    new: ce5c2d2c256a4c8b523036537cd6be2d6af8f69d
