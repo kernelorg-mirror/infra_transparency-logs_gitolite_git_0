@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Sun, 08 Nov 2015 19:33:53 -0000
-Message-Id: <160433366550.22617.13366327542137637317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Sun, 08 Nov 2015 19:36:12 -0000
+Message-Id: <160433366558.22617.17495276304762828411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
   - ref: refs/heads/master
-    old: 2edb7a3372c76c9379d0fc00e4274ea8f018248a
-    new: e880e87488d5bbf630dd716e6de8a53585614568
+    old: 35069d255591dad72c2197ccc8c536fc5a9f294f
+    new: 32c9c9584aeae49307725a17f6e70b13828401a9
