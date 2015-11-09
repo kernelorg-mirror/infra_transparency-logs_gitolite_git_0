@@ -1,16 +1,67 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 09 Nov 2015 16:00:31 -0000
-Message-Id: <160433367423.22617.18331208120046526359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Mon, 09 Nov 2015 16:07:37 -0000
+Message-Id: <160433367435.22617.17806635566952023316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/perf/c2c_7
+  - ref: refs/tags/gfs2-merge-window
+    old: a3f0600e7379fab973710b1da118e5932d278b67
+    new: 84cf15b500779c5a11e23009bf666bdb4cc8272c
+  - ref: refs/tags/next-20150914
     old: 0000000000000000000000000000000000000000
-    new: 53140d3918f45d090ec2f51c34d7281514be6376
+    new: 103d383a80142e6afee4c00897688458ecd3abf2
+  - ref: refs/tags/next-20150922
+    old: 0000000000000000000000000000000000000000
+    new: 1bad7907d57f25f8c9d91f89f6625f3c1e39ee83
+  - ref: refs/tags/next-20150930
+    old: 0000000000000000000000000000000000000000
+    new: 16bd80fee77905c7f625720a0c8bbb0dd7219f27
+  - ref: refs/tags/next-20151006
+    old: 0000000000000000000000000000000000000000
+    new: e287a5e0ccdcd3a5a29a2ca55cb9f30d62064b8c
+  - ref: refs/tags/next-20151022
+    old: 0000000000000000000000000000000000000000
+    new: 2da3a6395aa239bbc4de2c2df4d49ae4ae0c643e
+  - ref: refs/tags/next-20151103
+    old: 0000000000000000000000000000000000000000
+    new: 85f34d5c107a7aa3f072b003e5b5cf952d930b0b
+  - ref: refs/tags/next-20151104
+    old: 0000000000000000000000000000000000000000
+    new: ebc2b54c6db37b671cd28fe3a5ae2c62c76dd250
+  - ref: refs/tags/next-20151105
+    old: 0000000000000000000000000000000000000000
+    new: de5ea7cca0d16e62321d49419d72b7b8fd8ded8e
+  - ref: refs/tags/next-20151109
+    old: 0000000000000000000000000000000000000000
+    new: a2a052eec5d17655bb02629dfbb998db46ee6322
+  - ref: refs/tags/v4.3
+    old: 0000000000000000000000000000000000000000
+    new: d74151c670f51a5d1c7a5aa72dc1f3c0d90fba48
+  - ref: refs/tags/v4.3-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 8a49eff98fd60628619a11f5da0fbf21b9bbd7ac
+  - ref: refs/tags/v4.3-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 027ad56d85e0d79cea005497b445c11ef644d46f
+  - ref: refs/tags/v4.3-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 89c6defeed8f0b0d61f45d081038f7e1e5023ffb
+  - ref: refs/tags/v4.3-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e4ceda2f73b1f6777b283caef4156c4f42a73831
+  - ref: refs/tags/v4.3-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1590f2edcb51267c9a421eb1b124c669d6e2d1f7
+  - ref: refs/tags/v4.3-rc6
+    old: 0000000000000000000000000000000000000000
+    new: f00790324dc5ed1c74c6308c9e00864b6e162df8
+  - ref: refs/tags/v4.3-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a5e28a33ce5244958f8a0f9e408b7191ed4a3fc1
