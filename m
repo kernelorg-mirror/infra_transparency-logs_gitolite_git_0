@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 09 Nov 2015 10:41:07 -0000
-Message-Id: <160433367104.22617.11551550732723929558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 09 Nov 2015 11:02:47 -0000
+Message-Id: <160433367112.22617.18234637814849462626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/fix/lofft-overflows
-    old: 7818496fc1f3a3302be4b146f78022b59784b410
-    new: e3c77bb75a3771c17534794dcdfa4a17517d4b65
+  - ref: refs/heads/stable-3.12-queue
+    old: 7398d033771a860cd8664d5b758099bf70198ac6
+    new: 1cff2ae72d6c4fe79852d0722168d683e8e93d26
