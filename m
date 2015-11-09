@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Mon, 09 Nov 2015 01:43:39 -0000
-Message-Id: <160433366747.22617.15013908536386194066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 09 Nov 2015 01:46:51 -0000
+Message-Id: <160433366755.22617.12325939621265392759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 3c21acd0fbddedf7b31c5cfddee690b23ee5a83f
-    new: bf578675a19b3db9f39ceae6eaa0f56fdcbdab00
-  - ref: refs/tags/v2.0.11
-    old: 0000000000000000000000000000000000000000
-    new: 0288d0c30c854bccbcb72b651af83486b50d9c1f
+    old: 3694bfbdb3bd5cf6632140c7f7fdf6f31d43ee66
+    new: d0b891415f5e6e3d478cf069e573c70f9d9c0217
