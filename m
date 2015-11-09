@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Mon, 09 Nov 2015 14:42:58 -0000
-Message-Id: <160433367213.22617.13333946926496770401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 09 Nov 2015 15:14:28 -0000
+Message-Id: <160433367220.22617.12104939363835392929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/2015-11-09/cgroupns
-    old: 0000000000000000000000000000000000000000
-    new: 17f950075758d56395fb1b1e072ff6a19bbf0422
+  - ref: refs/heads/pci/host-hisi
+    old: 500a1d9a43e0a16e3cfc48f4b192ad421d4de376
+    new: 0000000000000000000000000000000000000000
