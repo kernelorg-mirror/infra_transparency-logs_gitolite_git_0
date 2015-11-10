@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 10 Nov 2015 01:26:58 -0000
-Message-Id: <160433368075.22617.8522119727549371628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Tue, 10 Nov 2015 01:35:49 -0000
+Message-Id: <160433368083.22617.12530201717497038356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/tags/v3.10.93
-    old: 0000000000000000000000000000000000000000
-    new: 5e6de976832e5da634d77f9f69c5a9385add3b0d
-  - ref: refs/tags/v3.14.57
-    old: 0000000000000000000000000000000000000000
-    new: 14baa76aa3944dc909dcce5dbfeb7f52aab02578
-  - ref: refs/tags/v4.1.13
-    old: 0000000000000000000000000000000000000000
-    new: c0d4559c71c9d52df5cd447145bb639c5832761c
-  - ref: refs/tags/v4.2.6
-    old: 0000000000000000000000000000000000000000
-    new: 65d9a8f0fc74943a8ec1e377974e7d9798090ec5
+  - ref: refs/heads/misc
+    old: 3f94671782e000c1bde03740c8e692b442133217
+    new: 671dadfecda1d8819ef6426fdd481d11808dd6c6
