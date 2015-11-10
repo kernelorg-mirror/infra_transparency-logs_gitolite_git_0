@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 10 Nov 2015 11:24:18 -0000
-Message-Id: <160433368559.22617.8584691708166837008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 10 Nov 2015 11:29:00 -0000
+Message-Id: <160433368569.22617.734943629706740962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/queue
-    old: a3eaa8649e4c6a6afdafaa04b9114fb230617bb1
-    new: a96036b8ef7df9f10cd575c0d78359bd33188e8e
+  - ref: refs/tags/fbdev-4.4
+    old: 0000000000000000000000000000000000000000
+    new: fd8bb52a8c656d86b4bc5924af7958da8e96c3b0
