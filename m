@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 10 Nov 2015 01:46:45 -0000
-Message-Id: <160433368122.22617.12017758520012750265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 10 Nov 2015 01:58:56 -0000
+Message-Id: <160433368133.22617.18164872991476759825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: 671dadfecda1d8819ef6426fdd481d11808dd6c6
-    new: 43fcd1ac82023ff09621b9379939923771304cab
+  - ref: refs/heads/topic/r8a7795-pcie.runtime
+    old: 0000000000000000000000000000000000000000
+    new: aebe075c2ce680ccdc34e3b1d6acdd6d5a2944bf
+  - ref: refs/heads/topic/r8a7795-pcie
+    old: 0000000000000000000000000000000000000000
+    new: 7ca2989defd338d59546f1fab9efb5f6ea7e2b9f
