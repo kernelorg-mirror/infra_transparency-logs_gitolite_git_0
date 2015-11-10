@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/olof/chrome-platform
-Date: Tue, 10 Nov 2015 03:48:26 -0000
-Message-Id: <160433368280.22617.921828066097119569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Tue, 10 Nov 2015 03:48:55 -0000
+Message-Id: <160433368290.22617.13173839677701579363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/olof/chrome-platform
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/tags/chrome-platform-4.4
-    old: 0000000000000000000000000000000000000000
-    new: 9114e2da90f60d12dfbdc0420423868ccb8db592
+  - ref: refs/heads/next
+    old: 829a7da03fd5f94c3a3ee1f8e22371e81cf73c79
+    new: 0fe69b960ae208e7f3c824226fa21712942f3f2f
