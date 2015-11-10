@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 10 Nov 2015 01:58:56 -0000
-Message-Id: <160433368133.22617.18164872991476759825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 10 Nov 2015 02:09:10 -0000
+Message-Id: <160433368142.22617.5915756784268006327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/topic/r8a7795-pcie.runtime
-    old: 0000000000000000000000000000000000000000
-    new: aebe075c2ce680ccdc34e3b1d6acdd6d5a2944bf
-  - ref: refs/heads/topic/r8a7795-pcie
-    old: 0000000000000000000000000000000000000000
-    new: 7ca2989defd338d59546f1fab9efb5f6ea7e2b9f
+  - ref: refs/tags/next-20150810
+    old: eedab5db89e849006094a0ab9718cccb4c744973
+    new: 0000000000000000000000000000000000000000
