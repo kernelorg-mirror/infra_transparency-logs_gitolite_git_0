@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 11 Nov 2015 01:16:35 -0000
-Message-Id: <160433369480.22617.11419284713392859435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Wed, 11 Nov 2015 02:04:44 -0000
+Message-Id: <160433369487.22617.8078535842344984147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
   - ref: refs/heads/master
-    old: 0127c57b82cfef26149c04b1d785897a68a6dffa
-    new: ced5db250347606cbd966d28cd193cc9f0880dff
+    old: 95741713e790fa6bde7780bbfb772ad88e81a744
+    new: bc1d49d51dd1ce10712b5c4f6d237a8c6771c950
