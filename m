@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 10 Nov 2015 23:51:01 -0000
-Message-Id: <160433369464.22617.4624659411949443082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Wed, 11 Nov 2015 00:12:07 -0000
+Message-Id: <160433369472.22617.10647929641907335850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/tags/devicetree-fixes-for-4.4
+  - ref: refs/heads/wilc1000
     old: 0000000000000000000000000000000000000000
-    new: de5101cdd274fd7853d0cb33a30d14096354fc43
+    new: 00d5ea0f3854f6d0ecd1e3aedf188fc88e06ba33
