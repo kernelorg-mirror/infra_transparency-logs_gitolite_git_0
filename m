@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 11 Nov 2015 06:43:36 -0000
-Message-Id: <160433369756.22617.9710971783170588921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 11 Nov 2015 06:56:36 -0000
+Message-Id: <160433369769.22617.12239027879865228945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/master
-    old: 3934bbc0446e4cae977a6efe82ce993d37434e53
-    new: 2df4ee78d042ee3d17cbebd51e31b300286549dc
+  - ref: refs/heads/linus
+    old: 0000000000000000000000000000000000000000
+    new: 4afa5f9617927453ac04b24b584f6c718dfb4f45
