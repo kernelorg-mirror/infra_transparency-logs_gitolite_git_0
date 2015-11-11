@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 11 Nov 2015 17:21:40 -0000
-Message-Id: <160433370409.22617.12485123417125990455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 11 Nov 2015 17:23:56 -0000
+Message-Id: <160433370417.22617.9429052906110585371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/kvm-arm64/vhe-wsinc
-    old: 0bd708a0aea856302d209013ca9467110b788931
-    new: 9af84a71097ed8a7abf5337cbe85878225cda248
+  - ref: refs/heads/master
+    old: c5a37883f42be712a989e54d5d6c0159b0e56599
+    new: 65d57b3050eed3d848e51761904668b5d156743c
