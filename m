@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 12 Nov 2015 21:54:50 -0000
-Message-Id: <160433371836.22617.372179031365568622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 12 Nov 2015 22:00:35 -0000
+Message-Id: <160433371843.22617.100679509092959845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/hwflags-elide
-    old: 35797e032dc5bbaa76252784a9f6c0256bfe0ba8
-    new: 952d6b84242cf1d073d1e224c5b6d207458b52af
+  - ref: refs/heads/for-next
+    old: b6f3dc41232d0fcebb40ab21c8d4af474c0cbd9a
+    new: 62212c08e1f0b82076aa0b4193f6e91028458a6d
