@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Thu, 12 Nov 2015 15:57:50 -0000
-Message-Id: <160433371386.22617.16788116701531226187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 12 Nov 2015 16:21:33 -0000
+Message-Id: <160433371394.22617.11405166954793710808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 5ebe6afaf0057ac3eaeb98defd5456894b446d22
-    new: 5d50ac70fe98518dbf620bfba8184254663125eb
+  - ref: refs/heads/test/hdmi-jack
+    old: 0000000000000000000000000000000000000000
+    new: 1754abbfc0b22c54fe81030d000e035b02886400
