@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/linux
-Date: Thu, 12 Nov 2015 02:19:06 -0000
-Message-Id: <160433370744.22617.17650014762482452329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Thu, 12 Nov 2015 04:21:24 -0000
+Message-Id: <160433370754.22617.12455183187362874217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/linux
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/tags/4.4-scsi-mkp
+  - ref: refs/heads/mm/madv_free-v4.3-rc7-v3-lazyfreelru
     old: 0000000000000000000000000000000000000000
-    new: 8b966ed1455dc374b2978bf92fbe69747206c8ef
+    new: c09868e5cbb246489596df4e5be5e388ffb64949
