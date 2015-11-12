@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 12 Nov 2015 10:36:40 -0000
-Message-Id: <160433370947.22617.4136107736412083649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 12 Nov 2015 10:43:25 -0000
+Message-Id: <160433370955.22617.9392818522451113953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 69cebff7483b7f08d8dcf01e814a610c757be170
-    new: 9c35b133ed1548ef8dcfe4ab1b341ec11c570582
+  - ref: refs/heads/v4.x/exynos-bus-v2
+    old: 4b82fd8161e327ce22668a1e453c1ff1685d4274
+    new: 183d5c6aac867140339fa50f480aea9f24656ac6
