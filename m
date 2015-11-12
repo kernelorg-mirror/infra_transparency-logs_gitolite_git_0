@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 12 Nov 2015 13:51:45 -0000
-Message-Id: <160433371095.22617.5098053736737856667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Thu, 12 Nov 2015 14:10:56 -0000
+Message-Id: <160433371105.22617.14244749999192715944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/pci
-    old: 6f96a31a06c2a1bbe99be7573be64f4ba297e82d
-    new: e176fe53815fa1047e14d034fe2c6aa0d896cd6d
-  - ref: refs/tags/for_autotest
-    old: 516b685078da49c4e9a5028882e5291b0a8c0b06
-    new: 3632ec29f0da1fc0fb787b82a4b207695a8ae590
-  - ref: refs/tags/for_autotest_next
-    old: 516b685078da49c4e9a5028882e5291b0a8c0b06
-    new: 3632ec29f0da1fc0fb787b82a4b207695a8ae590
-  - ref: refs/tags/for_upstream
-    old: 516b685078da49c4e9a5028882e5291b0a8c0b06
-    new: 3632ec29f0da1fc0fb787b82a4b207695a8ae590
+  - ref: refs/heads/next
+    old: 4873d0b1824cab4f1e9b35e7a7ae9aeb9988dc48
+    new: 0b8d6b8ce6442ceaa8beba9be77385056f49e85b
