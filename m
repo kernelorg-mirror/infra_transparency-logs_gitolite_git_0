@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 12 Nov 2015 12:09:16 -0000
-Message-Id: <160433370989.22617.18376785633612057007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 12 Nov 2015 12:09:43 -0000
+Message-Id: <160433371000.22617.16948411711144205404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/features
-    old: a262ec8adb416f28eeb4350022f0f4f79e6217f9
-    new: 8509e2d6612d18ff91593772b1598424209c25a8
+  - ref: refs/heads/misc
+    old: 43fcd1ac82023ff09621b9379939923771304cab
+    new: febdfbd2137a5727f70dfbf920105c07e6c2a21e
