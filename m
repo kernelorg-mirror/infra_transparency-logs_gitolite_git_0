@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 12 Nov 2015 14:44:40 -0000
-Message-Id: <160433371181.22617.7476235494671877126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 12 Nov 2015 14:46:15 -0000
+Message-Id: <160433371192.22617.12823943684819808145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/v3.18-rt
-    old: 21eff94c39d37c3b292d31f6608fb2188568f414
-    new: b190b7282cda249579b3f8c0fb8c7d3084944efd
+  - ref: refs/heads/rawhide
+    old: 9c853b1f951d29d165615a4e0edd1774af68b663
+    new: a35c54e3d7f8fba88083810155c0a36c49997210
+  - ref: refs/tags/kernel-4.4.0-0.rc0.git7.2.fc24
+    old: 0000000000000000000000000000000000000000
+    new: a35c54e3d7f8fba88083810155c0a36c49997210
