@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 12 Nov 2015 09:08:56 -0000
-Message-Id: <160433370864.22617.15152858889613272437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 12 Nov 2015 09:11:00 -0000
+Message-Id: <160433370875.22617.9861789118384758875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/for-linus
-    old: 0837b572fb7f5109df85073dbb3fe2ea95034983
-    new: 13c3ac1861ca0e715d614614a0aac602b299a240
-  - ref: refs/tags/kvm-4.4-2
-    old: 0837b572fb7f5109df85073dbb3fe2ea95034983
-    new: 13c3ac1861ca0e715d614614a0aac602b299a240
+  - ref: refs/heads/ti/wb
+    old: a8f921485721ec53c0e1270c09645bd4a58bbe55
+    new: de8207e9313d776c29548edfad4026961197fbaf
