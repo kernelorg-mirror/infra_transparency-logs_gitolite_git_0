@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 13 Nov 2015 03:09:51 -0000
-Message-Id: <160433372030.22617.8518766984438486145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Fri, 13 Nov 2015 03:59:00 -0000
+Message-Id: <160433372037.22617.2921425843414733861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/ftrace/event-pid-filter
-    old: fb662288284e8f2ec26f13d50a6b0d5781771648
-    new: 970169bec6ced336a6777c9513acaf403561da34
+  - ref: refs/heads/master
+    old: 5d50ac70fe98518dbf620bfba8184254663125eb
+    new: f6d07dfcb15aad199d7351d3122eabd506968daf
