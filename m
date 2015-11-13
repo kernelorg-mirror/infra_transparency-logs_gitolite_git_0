@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 13 Nov 2015 20:54:46 -0000
-Message-Id: <160433372664.22617.12898082390695008768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Fri, 13 Nov 2015 21:03:00 -0000
+Message-Id: <160433372670.22617.11057406970404116338@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo
-    old: 51621283f54bcfd9e0e46c6c55ffdca853f1f525
-    new: 11182cfb8bc06db4548eecc1fe410c360690ee8a
+  - ref: refs/heads/2015-11-13/cgroupns
+    old: cbbd970afc751292a6dc5a1ab79907bf863d440c
+    new: 08b7af9f051521be5b5d2478625ddd0af401f194
