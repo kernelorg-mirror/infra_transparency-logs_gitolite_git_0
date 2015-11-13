@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 13 Nov 2015 11:50:09 -0000
-Message-Id: <160433372275.22617.17812105312478804561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 13 Nov 2015 12:03:20 -0000
+Message-Id: <160433372285.22617.18385972393970380154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/test/hdmi-jack
-    old: 17699ecaeeb9657a7b3a070b41be0f53b60a0517
-    new: 691f17abb151abcad5bd5ab1649a32013d04710a
+  - ref: refs/heads/master
+    old: 0e354efc1198789500a0348a3d7a517d11c4046c
+    new: 7ed0fd653d6928e53418f98a5a58dd0b3b9e64e5
