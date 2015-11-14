@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 14 Nov 2015 19:05:42 -0000
-Message-Id: <160433373130.22617.8677928062589573547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Sat, 14 Nov 2015 20:08:46 -0000
+Message-Id: <160433373141.22617.14606287049032657714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/testing
-    old: 72a868b38bdd60cbc4084a91fd7b8df3e2bb96ba
-    new: 34dc578d99449a83dcb0f5ef4444215590183af4
+  - ref: refs/heads/next
+    old: 278a4c3c13f6b24f4e18aeabe4135fff7fc703d2
+    new: 32039a84e6c1408018b90bb032566ba3ae58b09c
