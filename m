@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 14 Nov 2015 00:03:50 -0000
-Message-Id: <160433372761.22617.9882521282497083822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 14 Nov 2015 00:20:26 -0000
+Message-Id: <160433372770.22617.7919332019529226522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/scsi-misc
-    old: f1ee4f46fc67f52aef0485e97641bedff1ec0522
-    new: 66cae77ad5ed232fef2d394192abbc1102ebb11f
+  - ref: refs/heads/bleeding-edge
+    old: 08d87cadd6043502ff5fd6eeb0a1cdf66bdf15b2
+    new: ba228ad2b60d8de3ac826ab9582b17c5e78c501b
+  - ref: refs/heads/linux-next
+    old: 381076e8cb2061d381d7fd68416874b26c30af66
+    new: ba228ad2b60d8de3ac826ab9582b17c5e78c501b
