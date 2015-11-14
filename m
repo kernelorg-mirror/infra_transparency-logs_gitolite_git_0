@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sat, 14 Nov 2015 22:29:09 -0000
-Message-Id: <160433373249.22617.6186011373597705898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 14 Nov 2015 22:35:21 -0000
+Message-Id: <160433373256.22617.7698921781638487897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/queue-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 9f324b537672f649ec60becd263fc1acb59821cc
+  - ref: refs/heads/master
+    old: ca4ba96e02e932a0c9997a40fd51253b5b2d0f9d
+    new: 12b76f3bf336388916ddf8047156f9e9993ff4e9
