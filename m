@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sat, 14 Nov 2015 23:30:43 -0000
-Message-Id: <160433373297.22617.7675658729649864794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 15 Nov 2015 00:21:28 -0000
+Message-Id: <160433373304.22617.3436015444128255274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/queue-next
-    old: 25ca46858b9d9ea233cbebcbcf72274e1b6a6ecd
-    new: 5fa41842c9e182ece9db819a49855f974df875e9
+  - ref: refs/heads/master
+    old: 131b8ab06b63608c6fe74f7683efddd77e143bd2
+    new: a0bb242fa393232ab0ccf5697632764e42554788
