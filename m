@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sun, 15 Nov 2015 17:55:27 -0000
-Message-Id: <160433373615.22617.11756866712940022795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
+Date: Sun, 15 Nov 2015 18:06:24 -0000
+Message-Id: <160433373626.22617.8784319566880430974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+repo: pub/scm/linux/kernel/git/vfs/vfs
 changes:
-  - ref: refs/heads/linux-3.18.y-queue-tmp
-    old: df2a4b7c587a627fcb1effc34fcec352046142cb
-    new: b1e06008b17ecd099ab14e005a2909b40c8b6faa
+  - ref: refs/heads/core/copy_file_range
+    old: 0000000000000000000000000000000000000000
+    new: 1f456cdd6cfab9f876305bd6595fc25d7d65fbfa
