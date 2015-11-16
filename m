@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Mon, 16 Nov 2015 12:45:30 -0000
-Message-Id: <160433375011.22617.12982830010854015970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 16 Nov 2015 13:01:07 -0000
+Message-Id: <160433375020.22617.175267183290873279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: 604e61e081e3c6c8fa1a8189c71cb3908a5bbc1e
-    new: af9f26d1e5f05f524675bb3e9cbb7e36142b6615
+  - ref: refs/heads/usb-linus
+    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+    new: 9d5b5ed796d7afd7e8d2ac4b4fb77c6a49463f4b
