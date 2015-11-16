@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
-Date: Mon, 16 Nov 2015 19:07:08 -0000
-Message-Id: <160433375973.22617.16683811282277560156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 16 Nov 2015 19:14:33 -0000
+Message-Id: <160433375983.22617.11927547204015482913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/kexec-tools
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 648a9682679af37b4347f614a0a1cf6d0cb89849
-    new: 41e52e29a732528adad5dcb7a06c1636065eeb09
+  - ref: refs/heads/irq/gic-active-clear
+    old: c6496db36f82967d82ab244b6da5ec4557269421
+    new: 08ba30cab55a84ae528a74ac98ddef0d571ee091
