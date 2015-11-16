@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Mon, 16 Nov 2015 19:05:13 -0000
-Message-Id: <160433375965.22617.9772811687809042042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Mon, 16 Nov 2015 19:07:08 -0000
+Message-Id: <160433375973.22617.16683811282277560156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/heads/for-next
-    old: 548049495cb46348866aec1cb7721e9d00b4eb83
-    new: 555fa0fa618b846c5b38406347b7d53ace320ac6
+  - ref: refs/heads/master
+    old: 648a9682679af37b4347f614a0a1cf6d0cb89849
+    new: 41e52e29a732528adad5dcb7a06c1636065eeb09
