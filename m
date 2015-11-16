@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Mon, 16 Nov 2015 11:13:05 -0000
-Message-Id: <160433374908.22617.5334448190835518559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 16 Nov 2015 11:21:44 -0000
+Message-Id: <160433374919.22617.17312924595656779394@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 2aa76b2616bcace1d668a879d834679dfa00dc8c
-    new: fbddb64505744b4f78c32910086c14e0305da905
+  - ref: refs/heads/pci
+    old: 8b4c030bd5715006570909df14336518da3bbd70
+    new: 78f303f556953c972d5c311ab0ed7df9e6fd0b52
