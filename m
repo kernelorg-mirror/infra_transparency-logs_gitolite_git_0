@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 16 Nov 2015 12:36:10 -0000
-Message-Id: <160433374991.22617.2525505059887478145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 16 Nov 2015 12:42:58 -0000
+Message-Id: <160433375002.22617.2841433331664571304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/pci
-    old: 852c2c0420186a90670ac27e61c6b3ad46b6c35f
-    new: 0760f36fdb22f013884cf1d5ac372067ad346d6f
+  - ref: refs/heads/kvm/wsinc
+    old: 4b83892f2ffe393e00e1ab78a77bb0c569584465
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/kvm-arm64/wsinc
+    old: 0000000000000000000000000000000000000000
+    new: ad423da6f451620a4c9c588126855ca4cc7c2a22
