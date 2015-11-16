@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Mon, 16 Nov 2015 13:32:37 -0000
-Message-Id: <160433375102.22617.13167717208155942072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 16 Nov 2015 13:34:24 -0000
+Message-Id: <160433375113.22617.10694755498376290570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: d64a9ff88ec3387d67017a3e03953882048ddefd
-    new: 7c3394ed9ef2063a7256d4bc078a485b6f826bc5
+  - ref: refs/heads/rawhide
+    old: 387a2813d1c1f756400bc0ee60f5ddfe2d01c72b
+    new: be17c1288dff6eb2e6093e0d7b5b1625ab831e69
+  - ref: refs/tags/kernel-4.4.0-0.rc0.git9.1.fc24
+    old: 0000000000000000000000000000000000000000
+    new: be17c1288dff6eb2e6093e0d7b5b1625ab831e69
