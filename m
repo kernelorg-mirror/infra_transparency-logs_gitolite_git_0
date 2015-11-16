@@ -1,37 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 16 Nov 2015 15:32:01 -0000
-Message-Id: <160433375402.22617.10242468792803488107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Mon, 16 Nov 2015 15:35:46 -0000
+Message-Id: <160433375412.22617.13545057159818443954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/tags/v4.3
-    old: 0000000000000000000000000000000000000000
-    new: d74151c670f51a5d1c7a5aa72dc1f3c0d90fba48
-  - ref: refs/tags/v4.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 027ad56d85e0d79cea005497b445c11ef644d46f
-  - ref: refs/tags/v4.3-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 89c6defeed8f0b0d61f45d081038f7e1e5023ffb
-  - ref: refs/tags/v4.3-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e4ceda2f73b1f6777b283caef4156c4f42a73831
-  - ref: refs/tags/v4.3-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 1590f2edcb51267c9a421eb1b124c669d6e2d1f7
-  - ref: refs/tags/v4.3-rc6
-    old: 0000000000000000000000000000000000000000
-    new: f00790324dc5ed1c74c6308c9e00864b6e162df8
-  - ref: refs/tags/v4.3-rc7
-    old: 0000000000000000000000000000000000000000
-    new: a5e28a33ce5244958f8a0f9e408b7191ed4a3fc1
-  - ref: refs/tags/v4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
+  - ref: refs/heads/for-4.5/soc
+    old: d797506431a31bad76118d690858063f22f7a925
+    new: 7ee425d77e8cf2db7e7aa4a852a58f0aa90f7322
+  - ref: refs/heads/for-next
+    old: 339311515706e66b68c064e5cb501ebff09fbb03
+    new: cd48d86d7f3c9402996004003bd21b11993f9d4b
