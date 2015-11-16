@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Mon, 16 Nov 2015 05:55:29 -0000
-Message-Id: <160433374384.22617.15040795890314116118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 16 Nov 2015 06:31:32 -0000
+Message-Id: <160433374396.22617.323746364388897689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/for-next-merge
-    old: 8edb1554f7c2eb73cf70c9856aec01e786b9bcf9
-    new: bc0195aad0daa2ad5b0d76cce22b167bc3435590
+  - ref: refs/heads/for-next
+    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+    new: 61a163481845ec917914d33bdd60b531dacfcf07
