@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Mon, 16 Nov 2015 11:06:11 -0000
-Message-Id: <160433374899.22617.16173599217778077066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Mon, 16 Nov 2015 11:13:05 -0000
+Message-Id: <160433374908.22617.5334448190835518559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/tags/v4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
+  - ref: refs/heads/master
+    old: 2aa76b2616bcace1d668a879d834679dfa00dc8c
+    new: fbddb64505744b4f78c32910086c14e0305da905
