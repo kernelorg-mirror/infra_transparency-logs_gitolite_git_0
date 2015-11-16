@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Mon, 16 Nov 2015 16:52:37 -0000
-Message-Id: <160433375702.22617.6443658338677041543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 16 Nov 2015 16:57:15 -0000
+Message-Id: <160433375709.22617.56179734132844725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v4.3-rc6
-    old: 0000000000000000000000000000000000000000
-    new: f00790324dc5ed1c74c6308c9e00864b6e162df8
-  - ref: refs/tags/v4.3-rc7
-    old: 0000000000000000000000000000000000000000
-    new: a5e28a33ce5244958f8a0f9e408b7191ed4a3fc1
-  - ref: refs/tags/v4.3
-    old: 0000000000000000000000000000000000000000
-    new: d74151c670f51a5d1c7a5aa72dc1f3c0d90fba48
-  - ref: refs/tags/v4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
+  - ref: refs/heads/irq/core
+    old: d9e4ad5badf4ccbfddee208c898fb8fd0c8836b1
+    new: a946e8c717f9355d1abd5408ed0adc0002d1aed1
