@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Mon, 16 Nov 2015 19:37:00 -0000
-Message-Id: <160433375999.22617.15644058778995460050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 16 Nov 2015 19:43:12 -0000
+Message-Id: <160433376008.22617.10995275257900279672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/cgroupns.v4
+  - ref: refs/tags/v4.4-rc1
     old: 0000000000000000000000000000000000000000
-    new: 2c101c5548e80d9e242693353b358f5268660820
+    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
