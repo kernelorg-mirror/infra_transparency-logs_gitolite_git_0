@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kgene/linux-samsung
-Date: Mon, 16 Nov 2015 06:51:39 -0000
-Message-Id: <160433374421.22617.13426312524239431323@gitolite.kernel.org>
+Date: Mon, 16 Nov 2015 06:53:50 -0000
+Message-Id: <160433374433.22617.1378944687325204701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,39 +11,33 @@ service: git-receive-pack
 user: kgene
 repo: pub/scm/linux/kernel/git/kgene/linux-samsung
 changes:
-  - ref: refs/tags/samsung-defconfig
-    old: 9a8c21a57437c38983e556b07d4418ab3b602e60
+  - ref: refs/heads/for-next
+    old: 4ccfae394061c9ee54c9bb1c3d8bf229ac645643
+    new: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+  - ref: refs/heads/master
+    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
+    new: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+  - ref: refs/heads/v4.3-samsung-fixes
+    old: 4776dbb3583d10969f991cc89da781884c15979d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/samsung-driver
-    old: 91dc4dce2a6ebf1b48c45d661be84ba29094e2a4
+  - ref: refs/heads/v4.3-samsung-fixes-2
+    old: b28fec1324bf8f5010d2c3c5d57db4115bda66d4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/samsung-dt-1
-    old: 280521496320f1e40d48b3207c1be3d59488ae7a
+  - ref: refs/heads/v4.4-next/driver-samsung
+    old: c612d5a7785b307df96938d590c3a1edfb624ccf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/samsung-dt-2
-    old: dfb6418ff4d7e8c46d8f266a668c08ec194fa242
+  - ref: refs/heads/v4.4-next/dt-samsung
+    old: d6b9aea67f40e138e972b17c7c658bc3c8ac2459
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/samsung-dt64
-    old: 9b2eb7dfa36be6cc03d5b6a5599831ff96f83919
+  - ref: refs/heads/v4.4-next/dt64-samsung
+    old: c60ce7fe82c46d9480b85858828e3042dfe6c9bf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/samsung-fixes
-    old: 272d773fe129029f197a48bc7a81b0432ce12f46
+  - ref: refs/heads/v4.4-next/soc-samsung
+    old: 97d5c7a77e39ab96a2a6137de0e35dd6e3f38325
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/samsung-fixes-2
-    old: 7a930ebe1ef64963da674a0ce215a8046bdf4a48
+  - ref: refs/heads/v4.4-samsung-defconfig
+    old: f0864f843f0249f3e16e1a9af7152d7aa8070b10
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/samsung-soc
-    old: 8be0b3c0779e9a72870e8d67d9f39234a5bec95a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.3
+  - ref: refs/heads/v4.4-drop/driver-samsung
     old: 0000000000000000000000000000000000000000
-    new: d74151c670f51a5d1c7a5aa72dc1f3c0d90fba48
-  - ref: refs/tags/v4.3-rc6
-    old: 0000000000000000000000000000000000000000
-    new: f00790324dc5ed1c74c6308c9e00864b6e162df8
-  - ref: refs/tags/v4.3-rc7
-    old: 0000000000000000000000000000000000000000
-    new: a5e28a33ce5244958f8a0f9e408b7191ed4a3fc1
-  - ref: refs/tags/v4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
+    new: c612d5a7785b307df96938d590c3a1edfb624ccf
