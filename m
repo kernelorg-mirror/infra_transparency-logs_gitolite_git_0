@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Tue, 17 Nov 2015 04:23:14 -0000
-Message-Id: <160433376528.22617.2903220398315284742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 17 Nov 2015 04:23:10 -0000
+Message-Id: <160433376539.22617.5175169053729283685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/next
-    old: 84f0e490bee0684bd00c8ee02b15487d58bcea9f
-    new: f00b6e0caa715c42ef9e8de0f1183cb25c27dc7e
+  - ref: refs/heads/for-v4.5/drivers-soc-pmu
+    old: 3fbbc164c0dce6d5182c519becf6bd5b45ed2c8c
+    new: cd72601214368b88963801dc32e093dd41166fd0
