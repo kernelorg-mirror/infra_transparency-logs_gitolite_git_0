@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Tue, 17 Nov 2015 17:07:19 -0000
-Message-Id: <160433377308.22617.11945825937980581487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Tue, 17 Nov 2015 17:20:25 -0000
+Message-Id: <160433377317.22617.16974511268537719653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/master
-    old: 64291f7db5bd8150a74ad2036f1037e6a0428df2
-    new: 8fb9cd14b142163fda02cd29303b0fd165b3402d
+  - ref: refs/heads/review-xt_cgroup2
+    old: 0000000000000000000000000000000000000000
+    new: a2ea5b8e460c458101f96739c6a579b4d8ec325a
