@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Tue, 17 Nov 2015 11:18:30 -0000
-Message-Id: <160433376958.22617.12443229992190877134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Tue, 17 Nov 2015 11:39:32 -0000
+Message-Id: <160433376969.22617.14715435992953353075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/at91-next
-    old: c544ee640869d6b9a5c6a59a5f6f38db84b99763
-    new: f05d836b87701d8c71f1a2a5ac01e22927dc790d
+  - ref: refs/heads/master
+    old: a493bcf8d6caf28f062c5f8f2ba486fdbf1ae899
+    new: 29e7e38df05f5bf236060389cc31fa266847cb4a
