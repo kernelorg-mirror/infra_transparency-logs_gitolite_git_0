@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 17 Nov 2015 00:02:15 -0000
-Message-Id: <160433376221.22617.7985597006705624753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
+Date: Tue, 17 Nov 2015 00:45:06 -0000
+Message-Id: <160433376231.22617.11060721025835930527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/vfs/vfs
 changes:
-  - ref: refs/heads/perf/ebpf
-    old: d72abedc1cace655e0d1f86ba13aa7484584e150
-    new: 498ebfba2107984a033be5317b8f95b5fb83bad0
+  - ref: refs/heads/for-next
+    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+    new: 54867484096f65e2690553343224fd7314483bf1
