@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Tue, 17 Nov 2015 15:22:14 -0000
-Message-Id: <160433377221.22617.7665276768537700230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 17 Nov 2015 15:29:53 -0000
+Message-Id: <160433377230.22617.4136571422454467100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: ce669bd3216eadf772bf32d8e11a34e877f25687
-    new: 287121e3b68a36025b5c549c008d5d5c7a7082f5
+  - ref: refs/tags/perf-ebpf-for-mingo
+    old: 39db2a30c1c9ceb156f9fb0e5acda0bbf0b8cccf
+    new: c718fc47d5476489737c6c0f07e9045264b0ea26
