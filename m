@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 17 Nov 2015 17:39:08 -0000
-Message-Id: <160433377381.22617.4739897980278001340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Tue, 17 Nov 2015 17:48:43 -0000
+Message-Id: <160433377392.22617.8424722932653501095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/tags/fixes-for-v4.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 394e9016ae85e11c1aa5fc5bc12c741ea6abe424
+  - ref: refs/heads/libnvdimm-pending
+    old: 152d7bd80dca5ce77ec2d7313149a2ab990e808e
+    new: 758d370246c86c64f33edc9c45734fc80ad24982
