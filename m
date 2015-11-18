@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pjw/omap-pending
-Date: Wed, 18 Nov 2015 07:27:26 -0000
-Message-Id: <160433378165.22617.16891938447702958395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Wed, 18 Nov 2015 07:34:06 -0000
+Message-Id: <160433378176.22617.2525747256541651269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pjw
-repo: pub/scm/linux/kernel/git/pjw/omap-pending
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/test_rt_v4.1.12-rt13_debian
-    old: 24926d0bd3940e75595c85ea15c83f323ae9125d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ci-for-usb-stable
+    old: f256896afdb62b3b420e0f8f685d7ce3e7236556
+    new: 6f51bc340d2a1c71a2409f80f3e60fe2c44e35ae
