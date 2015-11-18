@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Wed, 18 Nov 2015 07:43:54 -0000
-Message-Id: <160433378187.22617.9380503017141583855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+Date: Wed, 18 Nov 2015 07:43:02 -0000
+Message-Id: <160433378198.22617.3373203834549962302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/tags/usb-ci-v4.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 875ee90d1d04099a3e36d6bd70a9a33829e98b6d
+  - ref: refs/heads/master
+    old: ef8ee9a0f3583d22e6b5807fcd83ffbaf3f7476d
+    new: 96b820788452d576a21caa241cde13b7022f9cec
