@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 18 Nov 2015 13:48:22 -0000
-Message-Id: <160433378513.22617.17561333742555210067@gitolite.kernel.org>
+Date: Wed, 18 Nov 2015 13:48:49 -0000
+Message-Id: <160433378520.22617.12782493171929253234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: krzk
 repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/next/dt64
-    old: 4fe5dc4873663fc4cfbdae7a45a1b4378a2d7993
-    new: fb026cb6524744c8bd0f133f4b0d8e2595d04e15
+  - ref: refs/heads/for-next
+    old: 4d3c72f1abfff88e62b6fd843171746f24dd940c
+    new: a0692db2f564e1ee4a92753f510e44ecce099e8b
