@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 18 Nov 2015 13:17:33 -0000
-Message-Id: <160433378482.22617.7518909514323493334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Wed, 18 Nov 2015 13:27:02 -0000
+Message-Id: <160433378492.22617.6852019109170118659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/tags/samsung-clk-exynos4-4.5
-    old: 0000000000000000000000000000000000000000
-    new: 7bd277ecc096514b4ca4f682cfb37dcd070c497e
+  - ref: refs/heads/wd-reorg
+    old: 4e517ed45bdda7df8cd921835f60dbf2c159eea9
+    new: 6d808eba602b00f77f26191f45328774ff057cc0
