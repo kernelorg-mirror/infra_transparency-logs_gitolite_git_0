@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 19 Nov 2015 12:54:06 -0000
-Message-Id: <160433379675.22617.1352346890135260062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 19 Nov 2015 13:15:24 -0000
+Message-Id: <160433379689.22617.12753974415258843196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: 54a26daca44206cba2b1764dad05714187aa2855
-    new: c7d82031bbd7591a8f9b2f7364683025f03fc197
+  - ref: refs/heads/dev/delayed-iput
+    old: 0000000000000000000000000000000000000000
+    new: 090089f4e8f9a874102bc44b947502ac09393c85
