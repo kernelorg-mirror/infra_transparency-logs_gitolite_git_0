@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 19 Nov 2015 00:15:13 -0000
-Message-Id: <160433379151.22617.17430082370548386522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Thu, 19 Nov 2015 00:59:46 -0000
+Message-Id: <160433379161.22617.3399049793659489597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/rawhide
-    old: 9d651a62e648537b80fab9020776bc55224b515e
-    new: 4ace5dfde9460bbf37f375a933156966af10000d
-  - ref: refs/tags/kernel-4.4.0-0.rc1.git1.1.fc24
-    old: 0000000000000000000000000000000000000000
-    new: 4ace5dfde9460bbf37f375a933156966af10000d
+  - ref: refs/heads/libnvdimm-pending
+    old: 758d370246c86c64f33edc9c45734fc80ad24982
+    new: c6a3379636a41614a5bd8ef1993cc1bad19ce933
