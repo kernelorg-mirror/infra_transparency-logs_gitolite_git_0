@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Thu, 19 Nov 2015 13:51:19 -0000
-Message-Id: <160433379789.22617.4541662331082273448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 19 Nov 2015 14:26:54 -0000
+Message-Id: <160433379800.22617.2465391411340867779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-next
-    old: e736c1fd87a41bec29d90ae97d4dd7c6242cb7ef
-    new: acbf2d37bf204a57e2f51d2f28142b96527059b1
+  - ref: refs/heads/master
+    old: 15adb43ed4fc26a8309502288b7d6d159f64270f
+    new: d2b567598eca2ad8a210425caca527b9e8c93d4f
