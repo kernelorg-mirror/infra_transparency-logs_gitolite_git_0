@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Thu, 19 Nov 2015 13:14:48 -0000
-Message-Id: <160433379700.22617.14303060078776135188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Thu, 19 Nov 2015 13:18:07 -0000
+Message-Id: <160433379711.22617.4467296431331254940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/multiplatform-4.4-next
-    old: bb38dd24d4d62f812d7c4dfcc32c50972f990fc6
-    new: f0087019a805d3b20cd00660ff953f5b2d438c18
+  - ref: refs/heads/master
+    old: 9d355f99b49c6b7aaaf34fe5a5319371b19c0d1b
+    new: 62ebd2192636e97152207740d03ac4e081cfd732
