@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 19 Nov 2015 13:26:49 -0000
-Message-Id: <160433379741.22617.9303125508700052438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 19 Nov 2015 13:28:00 -0000
+Message-Id: <160433379752.22617.3523801810534281773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 224be48245b3367a780bef81ae6c6378d5195ba6
-    new: 6d7fb5b67364bffd529e83af988a4996eeb69e71
+  - ref: refs/heads/pci
+    old: fb2cfb51b5962b0f8fd04e4d8b3d91b733872667
+    new: 1c7ba94a184df1eddd589d5400d879568d3e5d08
+  - ref: refs/tags/for_autotest
+    old: ad4bbe84e6a0c4d048c3b3488c8a819415c6442b
+    new: 0aa2bdd795d8c6ab8639ad2ad0f69670463d89cc
+  - ref: refs/tags/for_autotest_next
+    old: ad4bbe84e6a0c4d048c3b3488c8a819415c6442b
+    new: 0aa2bdd795d8c6ab8639ad2ad0f69670463d89cc
+  - ref: refs/tags/for_upstream
+    old: ad4bbe84e6a0c4d048c3b3488c8a819415c6442b
+    new: 0aa2bdd795d8c6ab8639ad2ad0f69670463d89cc
