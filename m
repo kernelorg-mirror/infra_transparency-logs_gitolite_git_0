@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 19 Nov 2015 15:39:53 -0000
-Message-Id: <160433379863.22617.16009215335548538334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Thu, 19 Nov 2015 15:43:19 -0000
+Message-Id: <160433379874.22617.99133121160594916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/for-next
-    old: 81581540b82a95b8f1380e646cc15cee5f99ca2f
-    new: 658a972dc24ae7e3017477cbaff6206bcd667f08
-  - ref: refs/heads/for-4.5/i2c-hid
+  - ref: refs/heads/cputime/fixes
     old: 0000000000000000000000000000000000000000
-    new: 6cf2e31bea1445ae50644d4d359786f43eb10afc
+    new: e4b430e6598cf6e069b08d7a81ee2ca75fe385f2
