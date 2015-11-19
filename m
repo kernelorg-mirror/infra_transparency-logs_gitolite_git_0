@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Thu, 19 Nov 2015 12:32:41 -0000
-Message-Id: <160433379645.22617.5857108463673894855@gitolite.kernel.org>
+Date: Thu, 19 Nov 2015 12:33:02 -0000
+Message-Id: <160433379653.22617.15157028234552898537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mhocko
 repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/tags/mmotm-2015-11-18-15-38
-    old: 0000000000000000000000000000000000000000
-    new: 50be1a61cd7690de0b6ff5798a7830a5f7cd3ad4
+  - ref: refs/heads/since-4.3
+    old: 76c3ea450a1bc4c65dc66cc82659f3cfb921fd3f
+    new: aeb4a1be9a6ac7229bbb56d3b5f0d5fa3f796d7d
