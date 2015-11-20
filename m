@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 20 Nov 2015 11:33:41 -0000
-Message-Id: <160433381675.22617.15589500631375871789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 20 Nov 2015 11:56:20 -0000
+Message-Id: <160433381686.22617.8282286039111053415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/xstat
-    old: a359b8c0d56268e69559e689497e8fc97d1f2d87
-    new: 38856f97126577459c94e304c982851512f83450
+  - ref: refs/tags/powerpc-4.4-2
+    old: 0000000000000000000000000000000000000000
+    new: 39c7e2b1b9706d765b0ba6b0898f68eb4a8f0af0
