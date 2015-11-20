@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 20 Nov 2015 00:24:55 -0000
-Message-Id: <160433380817.22617.7442634940501189837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Fri, 20 Nov 2015 00:31:33 -0000
+Message-Id: <160433380830.22617.14348563714102809736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 523790d0912e496f5df14eaa6e20010d789f47d5
-    new: 4b39eefc216120a16e382e4cc89a011b969166ff
-  - ref: refs/heads/linux-next
-    old: 523790d0912e496f5df14eaa6e20010d789f47d5
-    new: 4b39eefc216120a16e382e4cc89a011b969166ff
+  - ref: refs/heads/for-v4.5/dt-syscon-restart
+    old: 0000000000000000000000000000000000000000
+    new: ebfa921bb8135c66ea07ad2cc81a5f129dd4e935
