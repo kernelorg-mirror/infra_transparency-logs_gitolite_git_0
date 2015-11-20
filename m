@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 20 Nov 2015 19:07:10 -0000
-Message-Id: <160433382312.22617.6150173648277685713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 20 Nov 2015 19:08:44 -0000
+Message-Id: <160433382322.22617.17767679040530456615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/irq/wire-msi-bridge
-    old: fcbe10170ceadf675fe6cf59ea3b042d371b26df
-    new: 5c6821b8394d6e9daf462f7c25cf479a9d335b02
+  - ref: refs/heads/master
+    old: 12ded5cae60f62eddaed7cc8f38f7a830571fc3d
+    new: 6b99c6d558bbfaba0292db1996199325a74c7d02
