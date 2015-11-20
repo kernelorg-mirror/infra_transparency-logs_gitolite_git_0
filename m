@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 20 Nov 2015 09:09:25 -0000
-Message-Id: <160433381491.22617.15561126309638457970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Fri, 20 Nov 2015 09:17:40 -0000
+Message-Id: <160433381501.22617.7090458841138767345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: 465112edff0db8c500d20914eb3605a306f3bf8f
-    new: f64f455b3f89795003b1ad3a010fdb8e0e059bb6
+  - ref: refs/heads/for-4.5/core
+    old: 54f32fd5dff96a903f838de1efcdfb9831c5b207
+    new: 406df15344cc54be9f6852917b19394c375c7b59
+  - ref: refs/heads/for-next
+    old: 7e5c791e82388154e96dd4127f0fbf48de6644d2
+    new: 9c8936a58d1cd84bbc7df97cb4aa73bec9769fe9
