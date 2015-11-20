@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Fri, 20 Nov 2015 02:07:10 -0000
-Message-Id: <160433381251.22617.10080576379942738761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
+Date: Fri, 20 Nov 2015 02:13:37 -0000
+Message-Id: <160433381262.22617.7365654815894632980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/vm-scalability
 changes:
-  - ref: refs/heads/mm/madv_free-v4.3-rc7-v4rc2
+  - ref: refs/heads/master
     old: 0000000000000000000000000000000000000000
-    new: 27bbad5214c21e67296afce2ed2e6bb9f5f68e3a
+    new: abd3ee86c0b6f74fe198e0db9b283d2618dc9280
