@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Fri, 20 Nov 2015 10:22:59 -0000
-Message-Id: <160433381560.22617.2542756720719645805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Fri, 20 Nov 2015 10:29:07 -0000
+Message-Id: <160433381569.22617.7653663600732053479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/tags/wireless-drivers-for-davem-2015-11-20
+  - ref: refs/heads/sunxi/dt-for-4.5
     old: 0000000000000000000000000000000000000000
-    new: 35fb23d10a5da3f43d2b3a33ef0c25d56e5e82ed
+    new: fef5218430dc52e3d7494986dfff2ff93a6e409a
+  - ref: refs/heads/sunxi/fixes-for-4.4
+    old: 0000000000000000000000000000000000000000
+    new: 43675ffafd3c3373f82691f539df3dc7403877fe
