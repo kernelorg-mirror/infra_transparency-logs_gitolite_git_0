@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Fri, 20 Nov 2015 11:07:19 -0000
-Message-Id: <160433381629.22617.9079595479296026973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 20 Nov 2015 11:12:33 -0000
+Message-Id: <160433381641.22617.15897793480787595845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 3ae85fc36389619df32702b13eba6f44807eb1e8
+  - ref: refs/heads/for-usb-next
+    old: b35bff74f9d265811b0ee302ea8ce5304f2e4e9b
+    new: b51d27948d04563bb0abcfba3bb2102785eca3df
