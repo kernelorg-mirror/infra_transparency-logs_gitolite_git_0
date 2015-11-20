@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 20 Nov 2015 13:27:17 -0000
-Message-Id: <160433381774.22617.9499944054380241048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 20 Nov 2015 13:31:50 -0000
+Message-Id: <160433381782.22617.1961598043109192963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: b6f517c90e044283093f2f88d39b2ed7dc504704
-    new: 38fa92ce2715796e67a85208f5be30d419bd88cb
+  - ref: refs/heads/rawhide
+    old: 4ace5dfde9460bbf37f375a933156966af10000d
+    new: 73ec12411bb82f94fd55290e141d3c60863120d3
+  - ref: refs/tags/kernel-4.4.0-0.rc1.git2.1.fc24
+    old: 0000000000000000000000000000000000000000
+    new: 73ec12411bb82f94fd55290e141d3c60863120d3
