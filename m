@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 21 Nov 2015 12:07:46 -0000
-Message-Id: <160433382791.22617.1270700068394416938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sat, 21 Nov 2015 13:09:27 -0000
+Message-Id: <160433382802.22617.2897797891979960378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/kvm-arm64/vhe-wsinc
-    old: b7015486efb546fc3e00b8e2a49dcf27e65c2657
-    new: ee86f3166f956f7902ac00c3b8a8d87571fb25ca
+  - ref: refs/heads/rawhide
+    old: 73ec12411bb82f94fd55290e141d3c60863120d3
+    new: 2a89c1bab90542c3dd0dd6c28ee196c4f65bd510
+  - ref: refs/tags/kernel-4.4.0-0.rc1.git3.1.fc24
+    old: 0000000000000000000000000000000000000000
+    new: 2a89c1bab90542c3dd0dd6c28ee196c4f65bd510
