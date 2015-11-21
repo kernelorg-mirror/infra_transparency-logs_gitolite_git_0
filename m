@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 21 Nov 2015 16:34:32 -0000
-Message-Id: <160433382897.22617.4066179598167521543@gitolite.kernel.org>
+Date: Sat, 21 Nov 2015 16:35:17 -0000
+Message-Id: <160433382905.22617.17562154707765916633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/irq-urgent-for-linus
-    old: 4717f133736dec10605da9e29e707144c8d486df
-    new: 1c7d4dd46ee048afe19e1294634df6fa66862519
+  - ref: refs/heads/timers-urgent-for-linus
+    old: 22b886dd1018093920c4250dee2a9a3cb7cff7b8
+    new: 3da6d49e847128378c30292848125cc3e207e5f7
