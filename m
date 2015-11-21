@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 21 Nov 2015 16:35:17 -0000
-Message-Id: <160433382905.22617.17562154707765916633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 21 Nov 2015 16:40:18 -0000
+Message-Id: <160433382915.22617.1666348354606341849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/timers-urgent-for-linus
-    old: 22b886dd1018093920c4250dee2a9a3cb7cff7b8
-    new: 3da6d49e847128378c30292848125cc3e207e5f7
+  - ref: refs/heads/v4.5-armsoc/dts64
+    old: ff08868ef0154cef01d3a50ae1f19dc968fc95f3
+    new: 10a37de377e8c481f5bd0e89ae1c35fc2acdc4b4
