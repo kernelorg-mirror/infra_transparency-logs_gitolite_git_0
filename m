@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 23 Nov 2015 12:10:02 -0000
-Message-Id: <160433384409.22617.10375373422859239312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Mon, 23 Nov 2015 12:30:19 -0000
+Message-Id: <160433384420.22617.12303660869001288478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/tags/v4.4-rockchip-dts32-fixes1
-    old: 0000000000000000000000000000000000000000
-    new: 138991be049e4abd5143149374613b0a857762b9
+  - ref: refs/heads/richacl-wip
+    old: 0b1bcdce9c53e163bb52a2a7a712668905c5a085
+    new: a0e5f8a7f8811cbb612216349509fd4234c5420d
