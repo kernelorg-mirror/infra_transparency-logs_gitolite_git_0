@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 23 Nov 2015 11:08:01 -0000
-Message-Id: <160433384301.22617.3714247798645980256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Mon, 23 Nov 2015 11:10:04 -0000
+Message-Id: <160433384312.22617.14262835693068357045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/ib-mfd-regulator-rtc-4.5
-    old: 0000000000000000000000000000000000000000
-    new: a65e5efa7c5faa8c320fe56cc351d47fcd006749
+  - ref: refs/heads/for-next-base
+    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+    new: 7f151f1d8abb7d5930b49d4796b463dca1673cb7
