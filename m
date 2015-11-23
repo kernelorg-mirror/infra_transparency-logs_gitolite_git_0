@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 23 Nov 2015 14:18:51 -0000
-Message-Id: <160433384559.22617.798507446796099610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Mon, 23 Nov 2015 14:20:12 -0000
+Message-Id: <160433384567.22617.14454128381870688751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/perf/core
-    old: da4ffea0f569cc5dc07037640c2309ad55c4bfa2
-    new: aa4fe1a56ce3f584e69ab4137ea4c096066d1108
+  - ref: refs/remotes/krzk-korg/for-next
+    old: 0000000000000000000000000000000000000000
+    new: 3835a574c9e7427829997f867c38041b4d430fff
