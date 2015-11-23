@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Mon, 23 Nov 2015 04:36:37 -0000
-Message-Id: <160433383850.22617.2025726616196535764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Mon, 23 Nov 2015 04:43:50 -0000
+Message-Id: <160433383858.22617.10316796106499775687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-next
-    old: af37ed4a33e0fd11bbe690093710dd57cde0f0cd
-    new: 2c909e1171c3c2025f841e223f3613d591608d40
-  - ref: refs/heads/master
-    old: af37ed4a33e0fd11bbe690093710dd57cde0f0cd
-    new: 2c909e1171c3c2025f841e223f3613d591608d40
-  - ref: refs/tags/v4.3.0
-    old: 0000000000000000000000000000000000000000
-    new: c112e20c6dd07dc3d6299f0f132db26bc1c59d2a
+  - ref: refs/tags/next-20150820
+    old: 31ce24aeb2e8a45c5a9938907d7a4ed2e0a7ecc2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20150821
+    old: 2cf2df9827c5fb5aefb12682af56193c1b2e1183
+    new: 0000000000000000000000000000000000000000
