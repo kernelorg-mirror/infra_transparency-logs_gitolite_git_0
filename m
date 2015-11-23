@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 23 Nov 2015 08:41:14 -0000
-Message-Id: <160433383986.22617.6874763838287890426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 23 Nov 2015 08:42:10 -0000
+Message-Id: <160433383993.22617.14369808306058840329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: 698c8066ccb5414e85798793cb754ffb41054cd6
-    new: d6fbf3d4fbb0495d1dae56fcfcda6ab192563561
+  - ref: refs/heads/testing
+    old: 89d758fb5dab3c616334319157a400a1e9c46cad
+    new: a2ec19f888f1fb06e2424486423a16f86ad1fcc4
