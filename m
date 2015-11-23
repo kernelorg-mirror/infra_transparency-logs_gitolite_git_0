@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mlin/linux
-Date: Mon, 23 Nov 2015 05:27:54 -0000
-Message-Id: <160433383880.22617.16519676125763757551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Mon, 23 Nov 2015 06:33:04 -0000
+Message-Id: <160433383886.22617.13089076119219490402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mlin
-repo: pub/scm/linux/kernel/git/mlin/linux
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/dio-wip
-    old: 0000000000000000000000000000000000000000
-    new: 876110586b68ded4db5ed45cd5a29d8c491a9404
+  - ref: refs/heads/for-rafael
+    old: 07fe333d04698da1ecc7aad05f3da5c159cd1006
+    new: 91808a77fa01efcf5116ffd2f0f15bbd031be78b
