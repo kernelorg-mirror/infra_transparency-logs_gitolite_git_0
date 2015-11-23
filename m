@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Mon, 23 Nov 2015 10:58:16 -0000
-Message-Id: <160433384292.22617.15562929668476116277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 23 Nov 2015 11:08:01 -0000
+Message-Id: <160433384301.22617.3714247798645980256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/xen/tip
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/linux-next
-    old: abed7d0710e8f892c267932a9492ccf447674fb8
-    new: 009d042c86d49f0988eb1d3d2307e1276e19f400
+  - ref: refs/heads/ib-mfd-regulator-rtc-4.5
+    old: 0000000000000000000000000000000000000000
+    new: a65e5efa7c5faa8c320fe56cc351d47fcd006749
