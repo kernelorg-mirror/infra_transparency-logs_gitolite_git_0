@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 24 Nov 2015 10:19:28 -0000
-Message-Id: <160433385958.22617.13111808054763640753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 24 Nov 2015 10:23:30 -0000
+Message-Id: <160433385965.22617.9412641903729695982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/pending
-    old: 0000000000000000000000000000000000000000
-    new: 6827e2958019b69448f4ce026e9b1769695bbfa7
+  - ref: refs/heads/master
+    old: f53e38afdc3a395722775c28ceb0e06c36a17ac3
+    new: d62112f27e4b734014ac129ad8e2d58443d2e98a
