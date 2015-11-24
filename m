@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 24 Nov 2015 15:16:48 -0000
-Message-Id: <160433386183.22617.1320502666754788174@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 24 Nov 2015 15:29:51 -0000
+Message-Id: <160433386190.22617.6476728059945949478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/ti/dss6
-    old: fdd40c763ea47fb59e9c683bb4f2a77ef33b0626
-    new: a49c24fb62089ba39aec61e255791c13d1f3849f
+  - ref: refs/heads/imx/fixes
+    old: 178b2d09afc05a46f68b190c6594f3a429bc2385
+    new: 897ed0ca5979f103b8de3c09bcca2ae4860eb5a5
