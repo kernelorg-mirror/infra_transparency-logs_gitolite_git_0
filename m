@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
-Date: Tue, 24 Nov 2015 12:21:50 -0000
-Message-Id: <160433386055.22617.4166133742480124625@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 24 Nov 2015 13:26:06 -0000
+Message-Id: <160433386062.22617.12021026785188984079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/wagi/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/tip-sched-core-swait-v4
-    old: 3dc08b73007c742f7fce8d81986943092739908b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hwmon
+    old: cef03d7e66bd70c4baf61dd2431cf8de250834de
+    new: 1ec218373b8ebda821aec00bb156a9c94fad9cd4
