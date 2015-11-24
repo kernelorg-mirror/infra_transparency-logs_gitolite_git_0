@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 24 Nov 2015 00:21:30 -0000
-Message-Id: <160433385611.22617.13185633484922748683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Tue, 24 Nov 2015 00:22:03 -0000
+Message-Id: <160433385618.22617.11910880653599485777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/extcon-test
-    old: 67dffb4bb6be07dcd1947f2dd2dc45566372ce47
-    new: 524f0a891a1592880b28210ca3b9dc2edb4fb7df
+  - ref: refs/heads/net-next
+    old: 32e93fb7f66d55d597b52ec3b10fd44a47784114
+    new: 6581df5ef361bdce6b0b0128e83517a84217965d
