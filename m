@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Tue, 24 Nov 2015 21:31:22 -0000
-Message-Id: <160433386971.22617.5042844156668495834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Tue, 24 Nov 2015 21:32:50 -0000
+Message-Id: <160433386979.22617.755045568019755931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/tags/qcom-arm64-for-4.3-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 43ba7317bf638a27e44f76aa822a730b60d96db1
+  - ref: refs/heads/base
+    old: 6a13feb9c82803e2b815eca72fa7a9f5561d7861
+    new: 28e2369c64672dea3aa687008ad30e7fffbe3e6d
