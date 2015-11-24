@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 24 Nov 2015 06:53:57 -0000
-Message-Id: <160433385864.22617.16575668591496521661@gitolite.kernel.org>
+Date: Tue, 24 Nov 2015 06:54:36 -0000
+Message-Id: <160433385874.22617.17421914947855125207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,39 +11,126 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/me/r8a7795-ravb-driver-and-integration-v2.runtime
-    old: 28f83a57d199a9b93395f083af2d6e3b7b465de9
+  - ref: refs/heads/topic/arm64-rcar-gen3-local-v4
+    old: 909a324c49280a0ad8c3820911a114aab5d1d134
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-driver-and-integration-v3.runtime
-    old: fd1edd052d87bf177d14ad00934f829ece2483ff
+  - ref: refs/heads/topic/arm64-rcar-gen3-local-v5
+    old: 7e7fc58748fbd18c6f56cbd39bdf759b18b78eec
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-driver-and-integration-v4.runtime
-    old: 19cf82dfdc9b71ed3386621db848e45f133587b6
+  - ref: refs/heads/topic/arm64-rcar-gen3-local-v6
+    old: ba55ea457bc70c41a8e74a29292da9d0e9953e1c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-driver-and-integration-v5.runtime
-    old: 89202b8228c261a2a6782eb14a5a0d761399e0eb
+  - ref: refs/heads/topic/arm64-rcar-gen3-local-v7
+    old: 43cb4eed94906cb18d4ad7651e67a77748eec5cc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-driver-v2
-    old: 9e8705d51b034af7e5ff3db5bc095530f10a70b2
+  - ref: refs/heads/topic/arm64-rcar-gen3-v10
+    old: f7d33fe3512af7d6b2f9e78477e4f33641d0139f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-driver-v3
-    old: c2683dac104d112f2092f963566d376d3459917f
+  - ref: refs/heads/topic/arm64-rcar-gen3-v10.1
+    old: 514b36e6cb73451cb386ef0ad6502715718cfaf7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-driver-v4
-    old: 02cc3911afd60935115a931f363231d070c1367f
+  - ref: refs/heads/topic/arm64-rcar-gen3-v11
+    old: abeec3199936f08e33cd5d7a3abb0ff7e865faf1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-integration-v2
-    old: 9626c84bc79cd841aded18304bfabd9eceb50886
+  - ref: refs/heads/topic/arm64-rcar-gen3-v12
+    old: c63d59ad66d0673e58aa7788673834ca282d106c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-integration-v3
-    old: 3dfead38468bd86aefb76bb509ead8d323657c30
+  - ref: refs/heads/topic/arm64-rcar-gen3-v12.runtime
+    old: 7e10cf6c6835c3cf9972420b181dfcbbddc17067
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-integration-v4
-    old: 64c0f45f5cca9b3e011bdcc5a2fd2a6df4c5bc59
+  - ref: refs/heads/topic/arm64-rcar-gen3-v13
+    old: ad0993be91a81955b37b60f4f9405233fffed444
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-integration-v5
-    old: 8b709f833a0ff82cfd7119d8bf5023d171b83246
+  - ref: refs/heads/topic/arm64-rcar-gen3-v13.runtime
+    old: eb9458775353d34b02feab86d1fb0a4535dfeeab
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/me/r8a7795-ravb-pfc-v2
-    old: e8afbdd6313e7b67c9ef9c95b4f726646b016151
+  - ref: refs/heads/topic/arm64-rcar-gen3-v3
+    old: e49dab45a1a0266a37950ed2c2074c832d83b5de
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arm64-rcar-gen3-v4
+    old: c10bee93b0b1ee4d92daf756e28d5ef2ab3d1304
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arm64-rcar-gen3-v5
+    old: c7d940e03978f8fec0a76eeb3303c6310328f364
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arm64-rcar-gen3-v6
+    old: 492acb1876e81e2ee32f6c8a76c0fff405f5c57d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arm64-rcar-gen3-v7
+    old: 286249649bfa08b32826ecfe9c6bd08533e799fc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arm64-rcar-gen3-v8
+    old: 9f9780ba74b8eb768623bdc3e09f81f2bf3ff322
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arm64-rcar-gen3-v9
+    old: dec8f858c6d1d80ac78dd7f8f5a6ea217c3424b2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/arm64-rcar-gen3-v9.plus
+    old: f74d02943db68866b822d10829bebd8c28a858aa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-gpio-v1
+    old: 09bcb394478cace72373bda3b9cca348d2100ce2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-gpio-v1.rebase
+    old: cc613fba0407b9bacd88eca53eaba93e57af50d2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-gpio-v1.rebase2
+    old: 17cafb136aa9d0797f03e190e37b278c70daacb5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-gpio-v1.rebase3
+    old: 339f9235b7f912104bed5298ba3f0dfb65778059
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-gpio-v2
+    old: 2a2e0617b45d43a14ebe13128514a65f7da247d3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-gpio-v3
+    old: ead6ac78d67b42e5912a9742c50d6466a69ef813
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-gpio-v3.runtime
+    old: 5cbaa381f9ce78b934d110197f7cec5485ab2b58
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-i2c-v3
+    old: 60ab07caf71b580b619a982242461d05c5048ea8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-i2c-v3.rebase
+    old: b7f0e1a7897195041dd2677a1a2a9965e614d0a6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-i2c-v3.rebase2
+    old: a297c7d0c6c3788e16300fd62222aaaca3eb51ee
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-i2c-v4
+    old: 2c149f5e8667a4984661f6df56c821a4a8c2c2fa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-i2c-v4.runtime
+    old: 2ae356419979554717c69d54d09dbb0fe8fa4696
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-pcie
+    old: 7ca2989defd338d59546f1fab9efb5f6ea7e2b9f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-pcie.runtime
+    old: aebe075c2ce680ccdc34e3b1d6acdd6d5a2944bf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-ravb-v6
+    old: 58cfea48cc648e421c3613e2feb79a73a5cb7492
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-ravb-v6.runtime
+    old: 4fbf2bc5a26c834f6565969c6eb72a5e827fe65d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-sound-v3
+    old: 5454996f272981b3277b12d962ae99e1cd458641
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-sound-v3.update
+    old: c0331930e5a7ad73a168a468cda6e48dffa1c42e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-sound-v3.update.rebase
+    old: bf391a486fe44d5fe7c23e50927a6fc2481e90c8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-sound-v3.update.rebase2
+    old: e762a0f519d686f02f7a6247505b0ebc95336670
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-sound-v5
+    old: 878b9e84a4cabd7f5f8f76132b5bd429e814f7d7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/r8a7795-sound-v5.runtime
+    old: e0bf5e2351767927de6170dd71c6f1d4d930f952
     new: 0000000000000000000000000000000000000000
