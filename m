@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 25 Nov 2015 16:00:19 -0000
-Message-Id: <160433387955.22617.7662255477676769205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Wed, 25 Nov 2015 16:03:25 -0000
+Message-Id: <160433387965.22617.5439702708895978922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: 1fd2af76a71fcce960080298d72846bbe94fc722
-    new: ee6f4cf19f346839c6fa29618879286e0caff5af
+  - ref: refs/heads/master
+    old: df6d04308666c887a42f85f27b1d1c38102ca4a1
+    new: 5576a09b61910428ab911de0cf73d851a69b13ea
