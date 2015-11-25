@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Wed, 25 Nov 2015 21:05:52 -0000
-Message-Id: <160433388705.22617.568118402100915860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Wed, 25 Nov 2015 21:28:00 -0000
+Message-Id: <160433388716.22617.16759879255392347048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/ftrace/core
-    old: ffaea3b8472da0f0e5a2b4fc9ccefb1ff460e824
-    new: 39daa7b9e89512f234b7fb5d55812a78318251fc
+  - ref: refs/heads/perf/callchain-hide-v1
+    old: 0000000000000000000000000000000000000000
+    new: bc904e228f4398ac3076503f48694bb0db2d0fce
