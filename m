@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 25 Nov 2015 11:12:44 -0000
-Message-Id: <160433387639.22617.16917957530594209885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Wed, 25 Nov 2015 11:15:50 -0000
+Message-Id: <160433387647.22617.3450360576492968801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/devfreq-next
-    old: c719dec79d036e282a5cd566f5ab57089168865a
-    new: 2e2d13ee2a17788b03dcf27d20807ae18e51fe6f
+  - ref: refs/heads/rtc-fixes
+    old: 1ec218373b8ebda821aec00bb156a9c94fad9cd4
+    new: 51c4cfef568fe8ebac06761ed7c754fac1f9b5a8
