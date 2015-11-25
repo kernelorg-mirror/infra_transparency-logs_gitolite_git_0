@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 25 Nov 2015 14:03:28 -0000
-Message-Id: <160433387865.22617.11085747111126041559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 25 Nov 2015 14:17:47 -0000
+Message-Id: <160433387873.22617.9887006224481067213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/pci
-    old: 1c7ba94a184df1eddd589d5400d879568d3e5d08
-    new: a9df9c013b0f4148d1c32fbe303dee02deadd9c8
-  - ref: refs/tags/for_autotest
-    old: 0aa2bdd795d8c6ab8639ad2ad0f69670463d89cc
-    new: 3f77c22c581191aebaf7ca8e60b7f92e0e4ca6e6
-  - ref: refs/tags/for_autotest_next
-    old: 0aa2bdd795d8c6ab8639ad2ad0f69670463d89cc
-    new: 3f77c22c581191aebaf7ca8e60b7f92e0e4ca6e6
-  - ref: refs/tags/for_upstream
-    old: 0aa2bdd795d8c6ab8639ad2ad0f69670463d89cc
-    new: 3f77c22c581191aebaf7ca8e60b7f92e0e4ca6e6
+  - ref: refs/heads/master
+    old: 537c69f76e34d2aa168062098a1125449b3b262b
+    new: cd64eb533abea0e2a25d0f74dc66a9ab26c32da7
