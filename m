@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 25 Nov 2015 15:15:44 -0000
-Message-Id: <160433387944.22617.4493832683357078777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 25 Nov 2015 16:00:19 -0000
+Message-Id: <160433387955.22617.7662255477676769205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/tags/v4.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 28e2369c64672dea3aa687008ad30e7fffbe3e6d
+  - ref: refs/heads/exynos-busfreq
+    old: 1fd2af76a71fcce960080298d72846bbe94fc722
+    new: ee6f4cf19f346839c6fa29618879286e0caff5af
