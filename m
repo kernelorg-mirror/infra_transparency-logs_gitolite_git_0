@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 25 Nov 2015 22:19:06 -0000
-Message-Id: <160433388805.22617.14628152067107240655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 25 Nov 2015 22:22:21 -0000
+Message-Id: <160433388813.22617.9720915196839137048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/x86/urgent
-    old: f10750536fa783cafb2653f6fa349d6e62337e42
-    new: 656279a1f3b210cf48ccc572fd7c6b8e2250be77
+  - ref: refs/heads/bleeding-edge
+    old: 200583c0591466552d9245754ecc441f2ad5d98f
+    new: 8fc6cc2e72715943aa9bb81058cf7ff16846a5ad
+  - ref: refs/heads/linux-next
+    old: d2f236be22a8ad401994c8cb26cc41ab38c8ec3b
+    new: 8fc6cc2e72715943aa9bb81058cf7ff16846a5ad
