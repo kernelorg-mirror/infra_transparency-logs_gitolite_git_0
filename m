@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 25 Nov 2015 21:28:00 -0000
-Message-Id: <160433388716.22617.16759879255392347048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 25 Nov 2015 21:29:44 -0000
+Message-Id: <160433388728.22617.16456486697379014678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/perf/callchain-hide-v1
-    old: 0000000000000000000000000000000000000000
-    new: bc904e228f4398ac3076503f48694bb0db2d0fce
+  - ref: refs/heads/timers/core
+    old: 03f136a2074b2b8890da4a24df7104558ad0da48
+    new: 09a9982016499daeb3fbee5ac8d87797310a565a
