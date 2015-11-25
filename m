@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 25 Nov 2015 22:50:20 -0000
-Message-Id: <160433388885.22617.10210572015009116105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 25 Nov 2015 23:03:39 -0000
+Message-Id: <160433388893.22617.12645863512559181068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/fixes
-    old: 627b655336fb20c7fdbefa7125b4c4aeead9b5fb
-    new: 5597afad8d0d36d945ada45bbc8fed415f939a04
   - ref: refs/heads/for-next
-    old: 627b655336fb20c7fdbefa7125b4c4aeead9b5fb
-    new: 479d6f525f8ac0be4f742ec227c4ff1a8d86dd04
+    old: e7c70909413091bac9d3938f1d2c752343f8679a
+    new: ac14a4c47cf018d5e5f2462673f8cdbcff5a9d1e
+  - ref: refs/heads/work.symlinks
+    old: 3cbef5856499b41033e448824901b3e5ed1cc708
+    new: 6fee109737970bfbcdb5d9975780f84cf1002bc6
+  - ref: refs/heads/work.misc
+    old: 0000000000000000000000000000000000000000
+    new: e4e0224cc34d5c327570cf43616f3c5145ca6143
+  - ref: refs/heads/work.copy_file_range
+    old: 0000000000000000000000000000000000000000
+    new: c2dd90f18a10e5b858181e3ca017b15bcf148217
+  - ref: refs/heads/work.sendmsg
+    old: 0000000000000000000000000000000000000000
+    new: 76f58a8e41b57dfb30a74a2a760f62206b188968
