@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 26 Nov 2015 08:49:33 -0000
-Message-Id: <160433389175.22617.17641768927670809087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
+Date: Thu, 26 Nov 2015 09:44:36 -0000
+Message-Id: <160433389183.22617.18035707432525727318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: ohad
+repo: pub/scm/linux/kernel/git/ohad/remoteproc
 changes:
-  - ref: refs/heads/ti/lcdc-fixing-4.1
-    old: 836dce64a80a7192764599c3ada733290598ac6e
-    new: 0eb8a8dda766dbee38e89ce0d02a3f9ab65f5b31
+  - ref: refs/heads/for-next
+    old: 8de3dbd0895bebe52d069a82feae8e3fb51c1bdf
+    new: 7a6271a80cae8f464d38b326fce0266f0448d77e
