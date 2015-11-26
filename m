@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Thu, 26 Nov 2015 11:56:12 -0000
-Message-Id: <160433389265.22617.4341065329446660586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Thu, 26 Nov 2015 12:06:17 -0000
+Message-Id: <160433389273.22617.14550757703841274487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: c10a5a6b6cda7dca5297e1cd9bad474325cf733d
-    new: ba8ce91893e8fa8cdb81aa6bf504d06d1051f8ed
+  - ref: refs/tags/powerpc-4.4-3
+    old: 0000000000000000000000000000000000000000
+    new: e5e4bab7258be9b9f2455f18a9505bc02c7eb032
