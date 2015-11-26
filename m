@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Thu, 26 Nov 2015 03:41:41 -0000
-Message-Id: <160433389014.22617.10419548836467798126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 26 Nov 2015 03:48:37 -0000
+Message-Id: <160433389022.22617.12474924449135655530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-linus2
-    old: 3dbbbe0eb6e949409d215f660cfad782aa541a4b
-    new: 6e37592900f1e75c2031ec10886f4858a260aeec
+  - ref: refs/heads/cleanup-for-v4.6
+    old: a917b7e6878bb031e1c64c93c42b6951496df15a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/soc-for-v4.5
+    old: 0000000000000000000000000000000000000000
+    new: a917b7e6878bb031e1c64c93c42b6951496df15a
