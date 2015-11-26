@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ohad/remoteproc
-Date: Thu, 26 Nov 2015 09:46:51 -0000
-Message-Id: <160433389191.22617.15485840573906407858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 26 Nov 2015 09:54:55 -0000
+Message-Id: <160433389202.22617.9230914867316265421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ohad
-repo: pub/scm/linux/kernel/git/ohad/remoteproc
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/fixes
-    old: 95cee62cb4776a65229a6b6d5969be56589d95c1
-    new: 92792e48e2ae6051af30468a87994b5432da2f06
+  - ref: refs/heads/for-next
+    old: 9559f375dba26a74e2ba0a4abb58fbb33bba7fa6
+    new: b3d7c066435bddf93a82bbc4c2a6f87dab376650
