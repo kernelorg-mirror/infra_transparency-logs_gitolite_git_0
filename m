@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Thu, 26 Nov 2015 04:02:08 -0000
-Message-Id: <160433389036.22617.13380459659204887426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Thu, 26 Nov 2015 04:11:42 -0000
+Message-Id: <160433389043.22617.14179514924289441337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/4.5/scsi-queue
-    old: d282e2b383e3f41a7758e8cbf3076091ef9d9447
-    new: fe0798c5e150be8f06959250076d3864477e74c2
+  - ref: refs/heads/master
+    old: 5d50ac70fe98518dbf620bfba8184254663125eb
+    new: 78c4a49a69e910a162b05e4e8727b9bdbf948f13
+  - ref: refs/heads/modules-next
+    old: d1189c63ea5e3272dc390a83e1235f142b739eb4
+    new: a73b0b00c550d0381e5362acb9b9e968ac612a26
+  - ref: refs/heads/pending-rebases
+    old: 054e602513ad0f2672f7bd3550fe120f15bd3502
+    new: a73b0b00c550d0381e5362acb9b9e968ac612a26
