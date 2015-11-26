@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 26 Nov 2015 03:48:37 -0000
-Message-Id: <160433389022.22617.12474924449135655530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Thu, 26 Nov 2015 04:01:32 -0000
+Message-Id: <160433389029.22617.16794890397311524601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/cleanup-for-v4.6
-    old: a917b7e6878bb031e1c64c93c42b6951496df15a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/soc-for-v4.5
-    old: 0000000000000000000000000000000000000000
-    new: a917b7e6878bb031e1c64c93c42b6951496df15a
+  - ref: refs/heads/4.4/scsi-queue
+    old: 653cfb85fbe73be44fda14bb67f1b95818bfc37f
+    new: ca369d51b3e1649be4a72addd6d6a168cfb3f537
