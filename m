@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 27 Nov 2015 12:33:37 -0000
-Message-Id: <160433389972.22617.2804889889084048953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 27 Nov 2015 12:36:58 -0000
+Message-Id: <160433389979.22617.16163321610382352127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/asoc-fix-v4.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 60b358c1e8027aa8e870a1096c98daf120be587b
+  - ref: refs/heads/for-HS-upstream
+    old: 6b0a695482ba9e837ed8c4f7440ff9b16828f17d
+    new: e9bb39010d930599757aa8f22f2ae6f2673fa1c2
