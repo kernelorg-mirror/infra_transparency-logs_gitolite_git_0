@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 27 Nov 2015 15:27:13 -0000
-Message-Id: <160433390134.22617.8080668117700848175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Fri, 27 Nov 2015 15:31:53 -0000
+Message-Id: <160433390145.22617.6391863897177538531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/acpi-pci
-    old: 3ad90629b25ca15cf118d63363575c3295894049
-    new: 768acd64d68b232e0d2b9623d9846457355f0c27
   - ref: refs/heads/master
-    old: ddf51e22f16ae10e3ac20fda257feea531cb642c
-    new: f28a1b0df7adcc981e5ce5a5daf3d638dd019c0e
-  - ref: refs/tags/pm+acpi-4.4-rc3
-    old: 42a2f79a45882f70e548d75bd5784a3de3ca2079
-    new: 3608e039708877fd5db6302d0f68f413f0d41757
+    old: de731dc36f3abdc5b20f089c318065ecf3d8837c
+    new: c56936c21d47bae018db52c8dbb149dfa4a70b16
