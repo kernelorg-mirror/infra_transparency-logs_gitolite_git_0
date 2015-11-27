@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Fri, 27 Nov 2015 13:17:10 -0000
-Message-Id: <160433390073.22617.15165659868353771695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Fri, 27 Nov 2015 13:28:04 -0000
+Message-Id: <160433390081.22617.2385709776285319178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/richacl-wip
-    old: a0e5f8a7f8811cbb612216349509fd4234c5420d
-    new: 60e13821ffcfbd7161aedb6d1792054e63d5651a
+  - ref: refs/heads/integration-4.4
+    old: d5f2e33b92b10b8007be50b570a27e9bacfb4c3a
+    new: dba72cb30b6a4811038128c8a98b268d18ca60fe
