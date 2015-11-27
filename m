@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Fri, 27 Nov 2015 02:11:22 -0000
-Message-Id: <160433389736.22617.5783135107703087372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 27 Nov 2015 02:47:17 -0000
+Message-Id: <160433389745.22617.8492562080620983899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/modules-next
-    old: a73b0b00c550d0381e5362acb9b9e968ac612a26
-    new: 15a21ae15d755eb3b28d213f6560be7d12c1cd72
+  - ref: refs/heads/extcon-next
+    old: 7a7ef0f2a4b359d0206772bf291781157d07f7dc
+    new: 5f01e6bc3336c27b9553494214f05ac439dbeb37
