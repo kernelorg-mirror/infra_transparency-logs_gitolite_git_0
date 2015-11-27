@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y
-Date: Fri, 27 Nov 2015 12:50:36 -0000
-Message-Id: <160433390008.22617.7097312670156389217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 27 Nov 2015 12:55:38 -0000
+Message-Id: <160433390016.22617.9048988238637778634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/linux-3.2.y
-    old: ef0d3d064edcce08a3d3609ecf7129e17ee130e7
-    new: 95afdc9fef289a42958570d5a4bcc9c939a5b5b8
-  - ref: refs/heads/master
-    old: ef0d3d064edcce08a3d3609ecf7129e17ee130e7
-    new: 95afdc9fef289a42958570d5a4bcc9c939a5b5b8
-  - ref: refs/tags/v3.2.74
+  - ref: refs/heads/topic/rcar
+    old: c51eb1c66e55bf23af4a10dd6e71c5a82c0e6d81
+    new: 5342dff23263933060d0485cece864f36c0b5d32
+  - ref: refs/heads/topic/adsp
     old: 0000000000000000000000000000000000000000
-    new: ab032b31042185c992fed5430a30b97316288aff
+    new: 04d1300fd3f5c070a9abe391860d29dfcda89c87
