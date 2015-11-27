@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Fri, 27 Nov 2015 11:50:13 -0000
-Message-Id: <160433389943.22617.8108215088163097511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 27 Nov 2015 12:11:50 -0000
+Message-Id: <160433389950.22617.16223952411104015399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/for-next
-    old: 3793c553e6ad47e8fc0f3700b18910fdac5a500f
-    new: 51747889cc997ec421a6ea5e36034aefec405298
+  - ref: refs/tags/arc-4.4-rc3-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 99a93e78704a7da73d7e56eaae4fe8149d39758c
