@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sun, 29 Nov 2015 22:51:16 -0000
-Message-Id: <160433391569.22617.1750354981489701337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Sun, 29 Nov 2015 23:36:53 -0000
+Message-Id: <160433391579.22617.3091449333528360605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for-next
-    old: 70fc0c27dc1afaa5437b5a2771bf81ed36347033
-    new: c8ac1c36a82d181dd5801bf09656a572cdecbaa0
+  - ref: refs/heads/master
+    old: 06480bdf536cfb8f64a76155559893cadcfaf276
+    new: 4717227603a1bf57e8bee52ac87efc7ec59a59b9
