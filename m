@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 30 Nov 2015 10:35:30 -0000
-Message-Id: <160433391878.22617.8930157350421830660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 30 Nov 2015 10:38:17 -0000
+Message-Id: <160433391887.22617.4347810313162027374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/tmp.hotplug
-    old: 0000000000000000000000000000000000000000
-    new: 97d19d3c5f88b356aa6a35b2f22f0609286bb9c9
+  - ref: refs/heads/master
+    old: f83e1a2b7be7f47ec4fa29f23420087331d0a129
+    new: 50864aaf6568532463a1cb82833a1ee387f1033d
