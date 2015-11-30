@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 30 Nov 2015 11:08:01 -0000
-Message-Id: <160433391974.22617.14967489520205004057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 30 Nov 2015 11:09:38 -0000
+Message-Id: <160433391985.22617.9320020443780367308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: 0f6b76d5da703bda5da6952c11bf799b727416d3
-    new: ce584d6671042669930b7c540f3fd616ecad662c
+  - ref: refs/heads/kvm-arm64/vgic-nuke
+    old: a83956f9848498af23dc1f490ce0743acc554b0a
+    new: 881592f1abab8fab812e6d3deb672341b8e6c6aa
