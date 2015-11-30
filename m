@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Mon, 30 Nov 2015 23:21:40 -0000
-Message-Id: <160433393384.22617.12472759898109967102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Mon, 30 Nov 2015 23:31:07 -0000
+Message-Id: <160433393397.22617.8994550221945475561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/linux-3.4.y
-    old: 6d70b3a131a4103ad3e9cf251a906d8608f0a23d
-    new: 73364cea92960e18ac2a74ec46aa7c14a54fa2c9
+  - ref: refs/heads/maint
+    old: b9ba837dc1847f76dbbdf7762651aaf6182a8766
+    new: 19961cd0003564c63c33ec14e69dfec6d81a2238
+  - ref: refs/heads/master
+    old: 956b0f18a5ddb6815a9dff4f10a1e3125cdca9ba
+    new: 0f26747167cc9d82df849b0aad387bf824f04544
+  - ref: refs/heads/next
+    old: 79ffbf251e9795c685407b0baabe8a1721ec6909
+    new: 0f26747167cc9d82df849b0aad387bf824f04544
