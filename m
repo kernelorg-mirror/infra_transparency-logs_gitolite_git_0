@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Mon, 30 Nov 2015 16:55:44 -0000
-Message-Id: <160433392510.22617.1384424737123289085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 30 Nov 2015 17:12:02 -0000
+Message-Id: <160433392523.22617.12783579426031363784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/4.5/scsi-queue
-    old: fe0798c5e150be8f06959250076d3864477e74c2
-    new: 09e2b0b14690fb13ccfc04af49f156df3e25b152
+  - ref: refs/heads/master
+    old: 1ec218373b8ebda821aec00bb156a9c94fad9cd4
+    new: 31ade3b83e1821da5fbb2f11b5b3d4ab2ec39db8
