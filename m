@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Tue, 01 Dec 2015 01:55:11 -0000
-Message-Id: <160433393988.22617.3722656661981366614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 01 Dec 2015 02:01:03 -0000
+Message-Id: <160433393994.22617.8675491453604628530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: af9f26d1e5f05f524675bb3e9cbb7e36142b6615
-    new: f58799be130e27cc729cb2d45566daa0bb3b8605
+  - ref: refs/heads/4.4/scsi-queue
+    old: ca369d51b3e1649be4a72addd6d6a168cfb3f537
+    new: b840c3627b6f4f856b333a14a72f8ed86da2f86c
