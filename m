@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 01 Dec 2015 13:02:59 -0000
-Message-Id: <160433394468.22617.2511100559705479282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Tue, 01 Dec 2015 13:06:47 -0000
+Message-Id: <160433394480.22617.1046887475166095194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/for-linus
-    old: 8ae743e82f0b86f3b860c27fc2c8f574cf959fd0
-    new: bcdda2ec28c31fe62d5d85c8b603f202a2c85fac
-  - ref: refs/heads/master
-    old: 63733277dc865a1dcf78275eef34c217710de45b
-    new: 0d3990a3528ac6fe59ac300506fc2c041bbc8f88
-  - ref: refs/heads/test/hdmi-jack
-    old: 1a228107a3962ee3719422ebc3902efa1395cdfe
-    new: 9b83491011794f98e368dfecc76d3c36216e251d
+  - ref: refs/heads/next
+    old: 7ee2f155f474938cfc2fe7a2abd3b45d8f24cc36
+    new: e596de92e5f6d11e796de79b487450a5dac18dc3
