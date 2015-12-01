@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 01 Dec 2015 00:29:35 -0000
-Message-Id: <160433393952.22617.15843755996868714669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 01 Dec 2015 00:46:23 -0000
+Message-Id: <160433393959.22617.15631361697900025172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/clk-fixes
-    old: 279104e3ade92b38198fdaead9e84bd80057693a
-    new: e80cf2e50bfabb14dd3667b2360a393dda3edc3f
+  - ref: refs/heads/4.5/scsi-queue
+    old: 09e2b0b14690fb13ccfc04af49f156df3e25b152
+    new: 15d2639704b828db0506a416eda010178e1fd816
