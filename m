@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 02 Dec 2015 23:10:10 -0000
-Message-Id: <160433397308.22617.12490455403540019720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Wed, 02 Dec 2015 23:18:42 -0000
+Message-Id: <160433397319.22617.525385119856882377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
   - ref: refs/heads/master
-    old: 2da4fd3172ad3b8b71af78fbb131afe57307d3ca
-    new: 9242ecfe9749c3d8b45bc0b354bf5822ae39169d
+    old: 52d69785979bdff481ee3fbd87ff7a964da65f33
+    new: b83ab5bddfc23eeaab28a36a139bb754f82faa15
