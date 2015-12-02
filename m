@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Wed, 02 Dec 2015 21:18:33 -0000
-Message-Id: <160433396979.22617.8352295524867248945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Wed, 02 Dec 2015 21:22:36 -0000
+Message-Id: <160433396992.22617.3178028552512645864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/multiplatform-orion-4.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2753a3180dfa6dfd31e08749abb5fcd6099db7b9
+  - ref: refs/heads/master
+    old: 3dc91fad5c22a3a76139dee1534cad32c6a146cb
+    new: 3ef237667dd067ae2c5baf86466b43b21143f2d4
