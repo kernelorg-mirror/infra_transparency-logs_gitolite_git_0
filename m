@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 02 Dec 2015 11:14:28 -0000
-Message-Id: <160433395906.22617.7406956944733023964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Wed, 02 Dec 2015 11:14:45 -0000
+Message-Id: <160433395917.22617.15341106700328047646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/next
-    old: da06fa0e2c1ea1454edad419427a37355ccd0aed
-    new: 1981c0a59caca474aa377e7f2d38a125fa45092f
+  - ref: refs/tags/at91-fixes
+    old: e457ad9b12840dee7974cbb6e4e2dd9e30e0c589
+    new: 8707c50f7d8801ec0a37157586194e4e65a46d54
