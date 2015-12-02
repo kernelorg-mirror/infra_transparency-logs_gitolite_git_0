@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 02 Dec 2015 08:26:01 -0000
-Message-Id: <160433395659.22617.7700352366512758453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 02 Dec 2015 08:27:34 -0000
+Message-Id: <160433395670.22617.15120884786107822295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/40GbE
-    old: 6cc568340148424e657508d82692ef787d6c4b2c
-    new: 17652c6336fdca0f48906f0a1d9b5ac77b29e5a7
+  - ref: refs/tags/kvm-s390-next-4.5-1
+    old: 020e10a194689e78c506fa72c483cd375f05987a
+    new: 55da17a15b47bd1722721e3b38254314f6946d44
