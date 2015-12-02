@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 02 Dec 2015 02:57:03 -0000
-Message-Id: <160433395541.22617.11794135714402927708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Wed, 02 Dec 2015 03:22:33 -0000
+Message-Id: <160433395548.22617.372288679124845080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/master
-    old: ceb5d58b217098a657f3850b7a2640f995032e62
-    new: fbca9d2d35c6ef1b323fae75cc9545005ba25097
+  - ref: refs/heads/modules-next
+    old: 15a21ae15d755eb3b28d213f6560be7d12c1cd72
+    new: b3212ec77dd1d267d0f2703ced3cef08108dca9f
