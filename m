@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 02 Dec 2015 17:34:28 -0000
-Message-Id: <160433396340.22617.15729613767655706816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/christoph/rdma
+Date: Wed, 02 Dec 2015 17:50:14 -0000
+Message-Id: <160433396354.22617.5382774136089083654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: christoph
+repo: pub/scm/linux/kernel/git/christoph/rdma
 changes:
-  - ref: refs/heads/pci
-    old: e7446ca4b6c76f5919ca40bae0a07a4ee1d01b43
-    new: 11380b36196c483ff5c7f800b0f7af6aa53b5657
+  - ref: refs/heads/cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 532e028f5be5519ad5bb88387d83c09b85f8e7a4
