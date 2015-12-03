@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 03 Dec 2015 09:34:08 -0000
-Message-Id: <160433397969.22617.11513745556657625235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Thu, 03 Dec 2015 09:46:18 -0000
+Message-Id: <160433397977.22617.4750784518123578599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 42c836edf65ba7b3235f2e51965b51dcf45dd030
-    new: be478df8f1c3c0a780d10536a726bbcbf870c488
+  - ref: refs/heads/sunxi/dt-for-4.5
+    old: a87b5ba9dc2d356cf8e121aeef84f5741a662038
+    new: 67e1cbfbc14ab07d0aeffa8d2c92141da32b56e9
