@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Thu, 03 Dec 2015 22:49:33 -0000
-Message-Id: <160433399108.22617.8327972508878986362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 03 Dec 2015 22:49:34 -0000
+Message-Id: <160433399115.22617.16064349505016871006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.5_defconfig
+  - ref: refs/heads/dm-verity-fec
     old: 0000000000000000000000000000000000000000
-    new: 93699220ecace65e5385511f9f7119fd49837adb
+    new: 1af0eb5be4154eaca4c1678256cb6348694dfc63
