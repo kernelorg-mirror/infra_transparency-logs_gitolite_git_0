@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Thu, 03 Dec 2015 17:07:25 -0000
-Message-Id: <160433398521.22617.15003034315027412689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 03 Dec 2015 17:07:53 -0000
+Message-Id: <160433398533.22617.8793328018860180653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 602dd62dfbda3e63a2d6a3cbde953ebe82bf5087
-    new: 4eba7bb1d72d9bde67d810d09bf62dc207b63c5c
+    old: 36f33982f161389a39a6f73bff5c77fbd2106efc
+    new: 414ec4a2b94c1922346ec84d06a3b3d6d2ddfc3d
