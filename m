@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/storage/autofs/autofs
-Date: Thu, 03 Dec 2015 02:44:58 -0000
-Message-Id: <160433397769.22617.1938056116664475614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 03 Dec 2015 03:50:26 -0000
+Message-Id: <160433397777.22617.11149055724480174070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: raven
-repo: pub/scm/linux/storage/autofs/autofs
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master.stgit
-    old: 4d499d16cf94fc3f305ca9339b45a7057f5b9cfe
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/trace-v4.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: a2ad0a8da5f76e9209f709a7f39b80647ee69689
