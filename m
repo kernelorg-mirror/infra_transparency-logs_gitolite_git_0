@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Thu, 03 Dec 2015 01:01:28 -0000
-Message-Id: <160433397728.22617.13115678168626347116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 03 Dec 2015 02:37:57 -0000
+Message-Id: <160433397739.22617.11598474035341677790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 1213f452b98e89320e8d0c98d75dae35a6a44470
-    new: 80e7f39928e4f5b422667523d1bdc5d3372347d9
+  - ref: refs/heads/exynos-busfreq-v2
+    old: 09985fa25d1cb41ed9368c969bf66b3546ac3d67
+    new: 639d9bcb7ba2f802ae4e89df9ac3246a9cab15ee
