@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Thu, 03 Dec 2015 09:46:18 -0000
-Message-Id: <160433397977.22617.4750784518123578599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 03 Dec 2015 10:41:32 -0000
+Message-Id: <160433397985.22617.10983671984868731579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.5
-    old: a87b5ba9dc2d356cf8e121aeef84f5741a662038
-    new: 67e1cbfbc14ab07d0aeffa8d2c92141da32b56e9
+  - ref: refs/heads/for-next
+    old: 7d3b1770f6db1afcaf10c51b51a42d5716fe2180
+    new: bb340ff09048ffe12964b01779ce8c76cbbcb160
