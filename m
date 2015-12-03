@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Thu, 03 Dec 2015 16:34:42 -0000
-Message-Id: <160433398426.22617.11432447532902265647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 03 Dec 2015 16:38:16 -0000
+Message-Id: <160433398437.22617.6553857288393803413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 4fa90d492c02ae8898e63e5188f7d97dea9d0ba2
-    new: af755eb07a5755d4b8dfb1c99263a7152ba70e3f
+    old: 4717227603a1bf57e8bee52ac87efc7ec59a59b9
+    new: be716557418c08e8159814fc87b8587882f34de9
