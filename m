@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 03 Dec 2015 22:56:11 -0000
-Message-Id: <160433399121.22617.12553508690441001668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 03 Dec 2015 23:18:21 -0000
+Message-Id: <160433399129.22617.13297923621505010919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/dm-verity-fec
-    old: 1af0eb5be4154eaca4c1678256cb6348694dfc63
-    new: 7aa352ec88770d3bf934925aa6b3a0b2dbffba2d
+  - ref: refs/heads/dev-test
+    old: 1e5514cfb0ebb617ed57fc6e8cacb2b35d5d5c0c
+    new: 119f4bed1841dadb61e45efd014c55cf8252d10e
