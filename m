@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 04 Dec 2015 14:48:46 -0000
-Message-Id: <160433399661.22617.13728841185849312823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 04 Dec 2015 15:06:55 -0000
+Message-Id: <160433399669.22617.7000333404922868970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
-    old: 83266b6b60b6727af986e84a133dae24d394c3e8
-    new: e90247f9fceeebe5bdaac2d87e301e73bae9bc1f
+  - ref: refs/heads/kvm-arm/fixes-4.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4f3b030aa5bcd932eaabfc63d1635431a96b4f3d
