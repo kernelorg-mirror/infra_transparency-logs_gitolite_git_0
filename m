@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 04 Dec 2015 15:27:55 -0000
-Message-Id: <160433399696.22617.13516758075476695893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 04 Dec 2015 15:36:49 -0000
+Message-Id: <160433399705.22617.1462948776589108728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
-    old: 2567a40b22e5aa09432c8bb6842a81f6275356f7
-    new: 9bc96457b53aedd927fc8f884705068598075b60
+  - ref: refs/heads/kvm-arm/fixes-4.4-rc4
+    old: 4f3b030aa5bcd932eaabfc63d1635431a96b4f3d
+    new: 74a32707524fd3932323ba156838f1b02f9c6081
