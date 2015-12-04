@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 04 Dec 2015 15:18:45 -0000
-Message-Id: <160433399676.22617.10836648441221919662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 04 Dec 2015 15:27:24 -0000
+Message-Id: <160433399686.22617.12482690901135229635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-next
-    old: e90247f9fceeebe5bdaac2d87e301e73bae9bc1f
-    new: 6603249dcdbb6aab0b726bdf372d6f20c0d2d611
-  - ref: refs/heads/test/hdmi-jack
-    old: 2495caf885f1b1ca1a97ecc4e7b08ad175a4cb61
-    new: 51119ddd81ef303ac8306cba982cbcdc08112a51
+  - ref: refs/heads/devel
+    old: 6ddcf9b486f134f1a1544c82b36b0876ef2f33e6
+    new: 6ddbaed3eff9f60d29805413404251670d2e8f0c
+  - ref: refs/heads/set-get-data
+    old: 0000000000000000000000000000000000000000
+    new: e37447ce8ab1286595320b89fafe14d7474f5553
