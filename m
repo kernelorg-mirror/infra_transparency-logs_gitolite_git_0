@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 04 Dec 2015 21:00:51 -0000
-Message-Id: <160433400301.22617.1060000938943151149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 04 Dec 2015 21:02:47 -0000
+Message-Id: <160433400310.22617.10884640959656275421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for-next
-    old: 66acf19a0464fc00f574a56b38c7ffd435d50a0a
-    new: 95ae3ad60fba636c5c9613a099532c1b0ebc3aba
+  - ref: refs/heads/pci/host-imx6
+    old: bd534e691adada9697b47b6c27acbca611c6fad4
+    new: 5c5fb40de8f14391a1238db05cef88754faf9229
