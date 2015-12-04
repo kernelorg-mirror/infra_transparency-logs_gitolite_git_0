@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 04 Dec 2015 17:39:32 -0000
-Message-Id: <160433399933.22617.11086331089900886310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 04 Dec 2015 17:44:41 -0000
+Message-Id: <160433399944.22617.14975169342794253467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-linus
-    old: ae1cb83b926c046b1fbde62fd107dbf8c886199c
-    new: 3845d2953aacf00ad069806ba8d1495675069f23
+  - ref: refs/tags/for-linus
+    old: ffadd359b75cb261c10a169e96d6c498130d9a02
+    new: d9751bdeec4d62c4c990568866f046d001c6d6e3
