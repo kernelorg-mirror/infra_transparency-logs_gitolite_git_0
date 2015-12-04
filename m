@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 03 Dec 2015 23:54:01 -0000
-Message-Id: <160433399172.22617.14644676275545514219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 04 Dec 2015 00:00:10 -0000
+Message-Id: <160433399179.22617.2573723708768507166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 94c4ceb408c9f2ae4cfe666967faa0a35a553cbd
-    new: e31f2c7c3ee480aeec18a5747679cd99736770be
+  - ref: refs/heads/master
+    old: d352c0e1f32e168e20d14d666a73f3712fbdc1f5
+    new: e0361b70175f0cd6199dd9ed6679632de73973d4
+  - ref: refs/heads/next
+    old: d352c0e1f32e168e20d14d666a73f3712fbdc1f5
+    new: e0361b70175f0cd6199dd9ed6679632de73973d4
