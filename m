@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 04 Dec 2015 16:44:11 -0000
-Message-Id: <160433399791.22617.17980735548037607892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 04 Dec 2015 16:44:05 -0000
+Message-Id: <160433399802.22617.11517769330089789565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-next/core
-    old: b9b7aebb42d1b1392f3111de61136bb6cf3aae3f
-    new: 004ab584e028093996cf5b8e220b8bc50c5111cf
+  - ref: refs/heads/test/hdmi-jack
+    old: 51119ddd81ef303ac8306cba982cbcdc08112a51
+    new: bae4331e17afb81bed476e21ab87f736364418e7
