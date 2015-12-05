@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sat, 05 Dec 2015 01:18:38 -0000
-Message-Id: <160433400648.22617.5017994896996850441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Sat, 05 Dec 2015 02:04:04 -0000
+Message-Id: <160433400655.22617.13748952448250300017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/master
-    old: e0361b70175f0cd6199dd9ed6679632de73973d4
-    new: bcf5b3deb0d269a3a28ecf4c73e1c89121ba61d4
-  - ref: refs/heads/next
-    old: e0361b70175f0cd6199dd9ed6679632de73973d4
-    new: bcf5b3deb0d269a3a28ecf4c73e1c89121ba61d4
+  - ref: refs/tags/wt-2015-12-04
+    old: 0000000000000000000000000000000000000000
+    new: 826533dda2cbd7232ef7d38618bfa00c49b451d8
