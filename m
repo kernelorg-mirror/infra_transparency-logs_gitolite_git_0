@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Sat, 05 Dec 2015 08:48:39 -0000
-Message-Id: <160433400672.22617.902847697137191483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 05 Dec 2015 09:36:11 -0000
+Message-Id: <160433400680.22617.1895296758963995185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/fixes
-    old: 31ade3b83e1821da5fbb2f11b5b3d4ab2ec39db8
-    new: ef10b0b24143238c4457e0e60ec230b0fcc342a4
-  - ref: refs/heads/for-linus
-    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
-    new: f0579c8ceaf18adf1eca8b4404f9caac37208655
-  - ref: refs/heads/next
-    old: c280c9275de8cd8af12cf94aaec12a4767b6c540
-    new: dc45342a8926c5fd97ca3936e96e8a9b05d0ca65
-  - ref: refs/heads/topic/async
-    old: bc0e7345168c0f7483d2d1da86285d89136417cd
-    new: b1d6ab1aa8cdc23b89bcd578ea8d5e3c501a13d9
+  - ref: refs/heads/for-next
+    old: 4d634f03eb23622bd6a9319cc217fa14628cbb7b
+    new: 45d2677e67383fd43c020e5ab36395df11006fbf
+  - ref: refs/heads/v4.5-armsoc/dts32
+    old: 0560d7c678ae9f4c67b7480f9a42a72c0655c5c5
+    new: 066111411101f6b020af1a7c752859a12476ba21
