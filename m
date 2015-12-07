@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Mon, 07 Dec 2015 02:20:01 -0000
-Message-Id: <160433401650.22617.15142589273233139371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 07 Dec 2015 02:21:46 -0000
+Message-Id: <160433401657.22617.17264130109256213658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/exynos-drm/for-next
-    old: ae84e18b5154066eddf68ea699e3923bbb9e668f
-    new: dc085392a3a760b5788db368c1b2c116be08b201
+  - ref: refs/tags/v4.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
