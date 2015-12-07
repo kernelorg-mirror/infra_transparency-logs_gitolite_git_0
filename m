@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 07 Dec 2015 19:56:26 -0000
-Message-Id: <160433402784.22617.9949630565426461126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 07 Dec 2015 20:05:34 -0000
+Message-Id: <160433402796.22617.17520425841661640271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/fix/bcm63xx
-    old: 0ba2cf70d23437161199e6b627f6948b47be9db4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/core
-    old: 77e8058810303e5c18b462adb4f761dbb4f3b657
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/doc
-    old: 88c9321d1ddb9c9539f1ef5da86a35604eb153d5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/mediatek
-    old: 98c8dccf2b2771fb622d449b2ec1604fc5d260e5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pl022
-    old: f3d4bb3342630cd3d89882586851498d8dc7c0f2
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/perf-urgent-for-mingo
+    old: 11182cfb8bc06db4548eecc1fe410c360690ee8a
+    new: 365841f40d98268b22ba20ecb6f323da57e1a773
