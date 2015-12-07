@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 07 Dec 2015 19:54:10 -0000
-Message-Id: <160433402762.22617.5748085036272283744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 07 Dec 2015 19:56:08 -0000
+Message-Id: <160433402773.22617.4888458046041863059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,23 +9,65 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/imx
-    old: 9f6aa42bbbb23d2115704c5044da951a7e685cc5
-    new: f8a876176f38e00aab200d308506ca4a4ba57b39
-  - ref: refs/heads/fix/bcm63xx
-    old: 0000000000000000000000000000000000000000
-    new: 0ba2cf70d23437161199e6b627f6948b47be9db4
-  - ref: refs/heads/fix/core
-    old: 0000000000000000000000000000000000000000
-    new: 77e8058810303e5c18b462adb4f761dbb4f3b657
-  - ref: refs/heads/fix/doc
-    old: 0000000000000000000000000000000000000000
-    new: 88c9321d1ddb9c9539f1ef5da86a35604eb153d5
-  - ref: refs/heads/fix/mediatek
-    old: 0000000000000000000000000000000000000000
-    new: 98c8dccf2b2771fb622d449b2ec1604fc5d260e5
-  - ref: refs/heads/fix/pl022
-    old: 0000000000000000000000000000000000000000
-    new: f3d4bb3342630cd3d89882586851498d8dc7c0f2
+  - ref: refs/heads/fix/arizona
+    old: 341604ad839d10314af51669fd454dc0aa2ef288
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/dapm
+    old: 1a7aaa58ec7aaa389cd6b200809908ec472d316b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/davinci
+    old: 0ad7d3a04b2a1a43fa71eb89f754527b082213ad
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/es8328
+    old: 113b0b20fc123bc522ded68ea710d789b0415ebe
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/fsl
+    old: ab07eaedb7ada83cc6341894dff9cd54f1af7f8b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/fsl-sai
+    old: 3cc7780b6fc04318ab08d84f739503989200cf55
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/intel
+    old: 87b5ed8ecb9fe05a696e1c0b53c7a49ea66432c1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/nau8825
+    old: 4454a8378be5809c2b830531bb4c4712b5e46bef
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/ops
+    old: 9a11ef7ff00e08825ac970a6bda56a3ea8ab0321
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rcar
+    old: 7115cb913d9e2d68583cf76578b32568bc8ea83f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rl6231
+    old: 7336dcefac4d8f94fa205a668138a6462841acc4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rockchip
+    old: 18a9d7486ad28d68920128720514f9555a4c1869
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rt5645
+    old: 6b3cecd11539178978e1f54fe1363c39fe0db045
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rt5670
+    old: e71bf05554c9015bef8df3ffc386ccb37b153858
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rt5677
+    old: c22d7666c5c4473cfffe8c40fcf86bd6e16317df
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/st
+    old: 36a65e2072625556191c6c616d65ed4f67f4f0d0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/sun4i-codec
+    old: 474d147ad1ecc98e50a65c9f350fadfcc37a8bb4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/topology
+    old: f4be978b9611c94f20cdc8cee540ef1a52f8875c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/wm8960
+    old: 41a59cae585678136c28cdcbba9cb2faf27685f5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/wm8962
+    old: e9f96bc53c1b959859599cb30ce6fd4fbb4448c2
+    new: 0000000000000000000000000000000000000000
