@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 07 Dec 2015 15:26:09 -0000
-Message-Id: <160433402441.22617.9786325297281452387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Mon, 07 Dec 2015 15:28:51 -0000
+Message-Id: <160433402453.22617.9531536667754239519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/for-4.4-fixes
-    old: d98f1cd0a3b70ea91f1dfda3ac36c3b2e1a4d5e2
-    new: 4f2568f5cb475529aa2894adc7c7912517c83cb0
-  - ref: refs/heads/for-next
-    old: f7242719a17f5f79d52f42002e28c0cef2194b6a
-    new: 6099f4c01fe355ceb719164fc855f4463b99f09c
+  - ref: refs/heads/linux-next
+    old: f258cc4b35e48b560fc021da13523a4d85893d5d
+    new: 2286bbcb6bd3823311279f04a7962941f94f8c58
+  - ref: refs/heads/vhost
+    old: f258cc4b35e48b560fc021da13523a4d85893d5d
+    new: 2286bbcb6bd3823311279f04a7962941f94f8c58
+  - ref: refs/tags/for_linus
+    old: 21bba27455253ae83bbe32372863d7161c342d1e
+    new: b819be1a0edc601b3fc6cf70b1566c945267cf95
