@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 07 Dec 2015 13:57:27 -0000
-Message-Id: <160433402263.22617.18217800893199534560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 07 Dec 2015 14:10:25 -0000
+Message-Id: <160433402274.22617.16460000004054987332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/rawhide
-    old: 144f6c4dbdfc18d676469970f8b8199e30caf3eb
-    new: 0d24897c02ce070554deefcef501ae77794de2a7
-  - ref: refs/tags/kernel-4.4.0-0.rc3.git4.1.fc24
-    old: 0000000000000000000000000000000000000000
-    new: 0d24897c02ce070554deefcef501ae77794de2a7
+  - ref: refs/heads/for-curr
+    old: 2e22502c080f27afeab5e6f11e618fb7bc7aea53
+    new: 6d1a2adef782d26113d4f18a617ccb33c4774d54
