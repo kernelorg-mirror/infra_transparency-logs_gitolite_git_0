@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Mon, 07 Dec 2015 15:28:51 -0000
-Message-Id: <160433402453.22617.9531536667754239519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Mon, 07 Dec 2015 15:29:49 -0000
+Message-Id: <160433402464.22617.2656323739304309362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/linux-next
-    old: f258cc4b35e48b560fc021da13523a4d85893d5d
-    new: 2286bbcb6bd3823311279f04a7962941f94f8c58
-  - ref: refs/heads/vhost
-    old: f258cc4b35e48b560fc021da13523a4d85893d5d
-    new: 2286bbcb6bd3823311279f04a7962941f94f8c58
-  - ref: refs/tags/for_linus
-    old: 21bba27455253ae83bbe32372863d7161c342d1e
-    new: b819be1a0edc601b3fc6cf70b1566c945267cf95
+  - ref: refs/heads/for-4.5
+    old: b53202e6308939d33ba0c78712e850f891b4e76f
+    new: e11362bb25d97ea1cbe9e3b1e5f3d32aa4e75e13
+  - ref: refs/heads/for-next
+    old: 2681a039df0927531e44b3b8594b00b4f664ea5a
+    new: a644f92283d94931d583c98c88055e45c2bd1bc0
