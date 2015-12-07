@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 07 Dec 2015 10:02:00 -0000
-Message-Id: <160433402011.22617.9419124501299445827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 07 Dec 2015 10:06:28 -0000
+Message-Id: <160433402018.22617.1427888625939713288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/kvm-arm64/wsinc
-    old: 1ad14c2c3573872e620890dd261053573ce06565
-    new: 1d6d8405a4bb1c9f46bad79cde8c3a94ace394a6
+  - ref: refs/heads/for-next
+    old: 6603249dcdbb6aab0b726bdf372d6f20c0d2d611
+    new: c10368897e104c008c610915a218f0fe5fa4ec96
+  - ref: refs/heads/master
+    old: 400636463c88433b9b7b10d73eea44d5f7aeeecf
+    new: b272c4734dc96c70f137ee2de18eaa66c8ed859d
+  - ref: refs/heads/test/hdmi-jack
+    old: 79747dc4ccf7b8a81ae787581cd6353775de769b
+    new: 5fbe8a4ceb8b2c3812839471625a264bb15b563b
