@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Mon, 07 Dec 2015 19:25:37 -0000
-Message-Id: <160433402708.22617.16735046602624114991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-testing
+Date: Mon, 07 Dec 2015 19:35:14 -0000
+Message-Id: <160433402716.22617.9815009156157265652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: 17363c2900e8b796c80c920c6fcdcc6747784ef7
-    new: 2cf2cd60d4dcc96fe06b46542bb2af1e15fa82ee
+    old: 1677f62ac696dccdd5713cadd8da5769e4a32b25
+    new: f5feec4244464225c03ccc9ddad615cb43a044cc
