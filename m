@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Tue, 08 Dec 2015 22:22:36 -0000
-Message-Id: <160433404559.22617.15388495396685929376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 08 Dec 2015 22:22:55 -0000
+Message-Id: <160433404571.22617.369230047726068973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/qcom-arm64-for-4.5
-    old: 0000000000000000000000000000000000000000
-    new: 0779fba6a1a33a3833d5cbd461c3e23a0ae66318
+  - ref: refs/heads/perf/stat
+    old: 567313e28484a8580290c0e0a6bf72b044a94c4c
+    new: bac1e44055a181ad27e2e65fb3f4993f4a0aec81
