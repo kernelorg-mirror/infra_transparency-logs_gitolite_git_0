@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Tue, 08 Dec 2015 01:17:33 -0000
-Message-Id: <160433403146.22617.16495114045356218399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Tue, 08 Dec 2015 01:58:33 -0000
+Message-Id: <160433403156.22617.7360581933998067241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: 06af051cdc1325d81100809466603e192cb1fb2c
-    new: ba693d3fd27f9fdfc46a27897299da0164bbf832
+  - ref: refs/heads/devfreq-next
+    old: 2e2d13ee2a17788b03dcf27d20807ae18e51fe6f
+    new: c0aba83e293e9a839143588aae8873c66225e542
