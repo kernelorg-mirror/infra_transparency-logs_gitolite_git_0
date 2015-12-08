@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Tue, 08 Dec 2015 21:59:16 -0000
-Message-Id: <160433404509.22617.9527118360038616173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 08 Dec 2015 22:02:23 -0000
+Message-Id: <160433404517.22617.7766178179287816440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/k.o/for-4.4-rc
-    old: f1a47d37fbc65bc49d32f23ab61c3e09fefeab73
-    new: ab5cdc31630c7596d81ca8fbe7d695f10666f39b
-  - ref: refs/tags/for-linus
-    old: 71fe55d251b3f97c77c93f04c2f43de0330cc5a8
-    new: 5e9e8c44368742ba81162a9aaaac2ba378aba69e
+  - ref: refs/tags/socfpga_dts_for_v4.5
+    old: 0000000000000000000000000000000000000000
+    new: 98736e3717cb07a6b842e1af39cac4dba9eae6a3
