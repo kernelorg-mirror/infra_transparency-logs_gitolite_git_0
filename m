@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 08 Dec 2015 05:44:45 -0000
-Message-Id: <160433403348.22617.4390561771344992327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 08 Dec 2015 06:05:28 -0000
+Message-Id: <160433403359.22617.8779692798810119203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 601359f70d4d2f3ead9ce0a931927895c1af1862
-    new: 5f343fc7f0ce7edfe344e7cc5afdfe145a18f802
-  - ref: refs/heads/rcu/next
-    old: 601359f70d4d2f3ead9ce0a931927895c1af1862
-    new: 5f343fc7f0ce7edfe344e7cc5afdfe145a18f802
-  - ref: refs/heads/dev.2015.12.05a
-    old: 0000000000000000000000000000000000000000
-    new: 601359f70d4d2f3ead9ce0a931927895c1af1862
+  - ref: refs/heads/master
+    old: eff306e8914cfed05f4c29ea502cb46b1408f0ce
+    new: 35cb8a0761a0d6bde49e9ce099bddd8ccf07d74a
