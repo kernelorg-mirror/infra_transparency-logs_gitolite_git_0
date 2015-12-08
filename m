@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Tue, 08 Dec 2015 08:46:48 -0000
-Message-Id: <160433403505.22617.8284127767200810686@gitolite.kernel.org>
+Date: Tue, 08 Dec 2015 08:47:17 -0000
+Message-Id: <160433403512.22617.13931450314830556770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mripard
 repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/sunxi/clocks-for-4.5
-    old: 77d16e2c66c86afc0130822b816ae26790a241fb
-    new: ab6e23a4e388f5f2696b8e92c350f845142da118
+  - ref: refs/heads/sunxi/for-next
+    old: 2eda61e3b9ef0a907cf8112f7236d54974e23c10
+    new: 354c0d0a3faffa88d03f5494a2d4b0d35d6ae528
