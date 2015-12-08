@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 08 Dec 2015 09:26:47 -0000
-Message-Id: <160433403579.22617.4359107896161871826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 08 Dec 2015 09:31:13 -0000
+Message-Id: <160433403590.22617.3847676502642898221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: da6d7fe2e8c165231a0313eda1ff32b5da94a1da
-    new: a3442cfc7f0244dd08295747ae5dbbe5f1e68db6
+  - ref: refs/heads/renesas/i2c-scl-parameters
+    old: cfc55608308d667fb33b4c83c21a3a53bc4c5a74
+    new: e8e0e28f5e5d17eed5305f99f5b72c338a97b96f
