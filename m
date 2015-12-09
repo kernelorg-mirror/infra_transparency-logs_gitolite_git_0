@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 09 Dec 2015 02:30:22 -0000
-Message-Id: <160433404841.22617.546085050832106156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 09 Dec 2015 03:01:27 -0000
+Message-Id: <160433404848.22617.973996033475958146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: 768ed1694081f6cad7515dc4ddc27440e72be220
-    new: ebd9c80552d40ff6adb205d94e88cd6d65d6ac14
+  - ref: refs/heads/master
+    old: e370abd95675cb19f10a1594415cbf71d96a181c
+    new: 8ac2837c89c8c0fcad557e4380aeef80580390f9
