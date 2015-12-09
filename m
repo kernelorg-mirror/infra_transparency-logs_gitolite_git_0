@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 09 Dec 2015 18:50:05 -0000
-Message-Id: <160433405860.22617.13758726813981960274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Wed, 09 Dec 2015 19:04:24 -0000
+Message-Id: <160433405872.22617.9112004778653764023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/for-4.5/nvme
-    old: 7b6c0f8034d78390f9185e2ec2edb0a3e4ad244e
-    new: 8c0b39155048d5a24f25c6c60aa83729927b04cd
-  - ref: refs/heads/for-next
-    old: e1b98c036ed14121f5704ed20c8dc8b3f581b103
-    new: 4c93772e14f0b20f38462c395336a6f5c8c7727d
+  - ref: refs/heads/linux-4.1.y
+    old: 1f2ce4a2e7aea3a2123b17aff62a80553df31e21
+    new: cb371265c2f1a0dd0cee03bd7fff413d671c53f0
