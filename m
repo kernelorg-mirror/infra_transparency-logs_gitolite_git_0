@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 09 Dec 2015 02:25:29 -0000
-Message-Id: <160433404832.22617.12415611153966117464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 09 Dec 2015 02:30:22 -0000
+Message-Id: <160433404841.22617.546085050832106156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 65c4d6ee5684cee94c28ceeb1146123ebff3b47a
-    new: 0cce22ddca095001eb8f98da1fba019be371d3fb
+  - ref: refs/heads/exynos-busfreq
+    old: 768ed1694081f6cad7515dc4ddc27440e72be220
+    new: ebd9c80552d40ff6adb205d94e88cd6d65d6ac14
