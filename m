@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 09 Dec 2015 15:02:38 -0000
-Message-Id: <160433405402.22617.16212552209435744269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 09 Dec 2015 15:11:13 -0000
+Message-Id: <160433405411.22617.9103365823127136105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/for-usb-next
-    old: b51d27948d04563bb0abcfba3bb2102785eca3df
-    new: dc22ab363ee8fee49285ff2b8d7898d4afe1b889
+  - ref: refs/heads/topic/64bit
+    old: afcc00b91f1865f6d0bbdb687dd642ce8a3c3c9e
+    new: 19c04788f0e0ef778df39cdeaf8e9889d3020894
