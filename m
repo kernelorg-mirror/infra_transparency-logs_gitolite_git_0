@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Wed, 09 Dec 2015 19:04:24 -0000
-Message-Id: <160433405872.22617.9112004778653764023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 09 Dec 2015 19:04:29 -0000
+Message-Id: <160433405881.22617.3567928092404822921@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/linux-4.1.y
-    old: 1f2ce4a2e7aea3a2123b17aff62a80553df31e21
-    new: cb371265c2f1a0dd0cee03bd7fff413d671c53f0
+  - ref: refs/heads/x86/entry_compat
+    old: ef7dbc96d144821ea99ba49d9ef7145f835ac3ed
+    new: 61a56b1ebd15470c1a3cc82d983dd288097163eb
