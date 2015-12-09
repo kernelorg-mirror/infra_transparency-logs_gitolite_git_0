@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 09 Dec 2015 03:39:51 -0000
-Message-Id: <160433404895.22617.15463190253829597647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 09 Dec 2015 03:42:08 -0000
+Message-Id: <160433404903.22617.15447525412005269570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: ebd9c80552d40ff6adb205d94e88cd6d65d6ac14
-    new: be5db7442d902480b4ffe754c99ed4c096a88037
+  - ref: refs/heads/work.symlinks
+    old: 26aae3ceca251a44189b502cdbc7494c84352b36
+    new: 0d0def49d05ae988936268b0e57d19aeef8c3ad2
