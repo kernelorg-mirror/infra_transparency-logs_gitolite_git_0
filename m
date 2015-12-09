@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Wed, 09 Dec 2015 05:14:06 -0000
-Message-Id: <160433405023.22617.12229406216243567355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 09 Dec 2015 05:35:08 -0000
+Message-Id: <160433405034.22617.17092898926905159705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/2015-12-08/cgroupns.8
-    old: 0000000000000000000000000000000000000000
-    new: e01d21e4442d712e5c471b34fe571d18d30b8db1
+  - ref: refs/heads/kvm-ppc-fixes
+    old: f74f2e2e26199f695ca3df94f29e9ab7cb707ea4
+    new: 36949e19261af6102fda5e01e310bef2e3bc94e7
+  - ref: refs/heads/kvm-ppc-next
+    old: a3eaa8649e4c6a6afdafaa04b9114fb230617bb1
+    new: edfaff269f94e81b9fbaa130e0ad7776fbb523e2
