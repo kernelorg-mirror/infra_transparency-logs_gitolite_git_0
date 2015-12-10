@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 10 Dec 2015 06:30:29 -0000
-Message-Id: <160433406692.22617.13038742025128997395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Thu, 10 Dec 2015 06:36:41 -0000
+Message-Id: <160433406699.22617.8800884643048467596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/xpad
+  - ref: refs/heads/for-pci-v4.5-next
     old: 0000000000000000000000000000000000000000
-    new: a725acc2496e188a75e5ee24680500e0628ffe7f
+    new: f522c16a32b4fae9aeacb146d38fd33c9a1354be
