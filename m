@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 10 Dec 2015 05:44:54 -0000
-Message-Id: <160433406656.22617.13354580886594234203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 10 Dec 2015 05:45:54 -0000
+Message-Id: <160433406667.22617.15548320022577574442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: cd1bfb776710ceffca2ca09df029f136318c5a10
-    new: 8225f4e85cb03daea14661380745886ce01fd83a
-  - ref: refs/tags/next-20151210
+  - ref: refs/heads/topic/stm32
+    old: b341b4a13ca2c6ea8a426a9befb4dec0d7040860
+    new: aea08a5dfadf387153cdbbff89f775b0e19d32e4
+  - ref: refs/heads/topic/ste
     old: 0000000000000000000000000000000000000000
-    new: 6e3914d11feeeb6644fb74db6a91186fbdcb82af
+    new: aeb8974ac70f07659b7e5b6fca5bf4d5b4495d4d
