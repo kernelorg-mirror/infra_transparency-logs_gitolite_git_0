@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Thu, 10 Dec 2015 00:53:36 -0000
-Message-Id: <160433406495.22617.16899528672494132354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 10 Dec 2015 00:54:59 -0000
+Message-Id: <160433406502.22617.7698100070526571355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/kexec-v12.2
+  - ref: refs/heads/omap-for-v4.5/81xx-fixes
     old: 0000000000000000000000000000000000000000
-    new: cf2598450f1512326b978faaa30e34e3cbfe75ad
+    new: d893656e61040f3ff7b5f72a986052a348f3c94e
