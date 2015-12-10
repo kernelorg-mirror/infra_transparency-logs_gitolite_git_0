@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Thu, 10 Dec 2015 08:10:54 -0000
-Message-Id: <160433406730.22617.4732515162783100635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 10 Dec 2015 08:12:17 -0000
+Message-Id: <160433406736.22617.13074676759271652119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v4.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5da763dbd025698748c4f98be1f39a65f38a329e
-  - ref: refs/tags/v4.4-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
+  - ref: refs/heads/perf/core
+    old: a30c99a0beb3030ba42dab38cad6273cd090805d
+    new: d18929e9fde30c4d57ae57eb9a7f6f10b5808ca1
