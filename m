@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 10 Dec 2015 00:54:59 -0000
-Message-Id: <160433406502.22617.7698100070526571355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Thu, 10 Dec 2015 00:56:36 -0000
+Message-Id: <160433406510.22617.7782915995304498310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/omap-for-v4.5/81xx-fixes
+  - ref: refs/heads/2015-12-09/cgroupns.3
     old: 0000000000000000000000000000000000000000
-    new: d893656e61040f3ff7b5f72a986052a348f3c94e
+    new: e7b979b901aeb051c92ed32bc1c52ef352b4109e
