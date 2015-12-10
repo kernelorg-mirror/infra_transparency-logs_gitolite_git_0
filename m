@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 10 Dec 2015 21:23:15 -0000
-Message-Id: <160433407599.22617.13835927445336761501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 10 Dec 2015 21:25:33 -0000
+Message-Id: <160433407607.22617.17461332066840071369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: f9cafb12834f84aeff4f255e8c9e5c5d6b5e3bf5
-    new: 09400a60042ed1d665ab07c9363ffb1591595ed8
+  - ref: refs/heads/testing/next
+    old: ca4cfbebf3bde20851dc6818543b4972c680c5bc
+    new: ae8fcc9c33ac1839db7c453b781d92d8c4ce9f96
