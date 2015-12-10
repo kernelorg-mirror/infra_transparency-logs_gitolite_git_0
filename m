@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Thu, 10 Dec 2015 13:16:41 -0000
-Message-Id: <160433407000.22617.16549386679314698757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 10 Dec 2015 13:17:50 -0000
+Message-Id: <160433407010.22617.9875450877542345387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/realview-base-armsoc
-    old: 0000000000000000000000000000000000000000
-    new: 017d81d9c126866c07996fb2b174df15bded78e4
-  - ref: refs/tags/realview-defconfig-for-armsoc
-    old: 0000000000000000000000000000000000000000
-    new: 186bd8c577eaa95213c6f2f389784ee3c015ae66
+  - ref: refs/heads/master
+    old: d25517648e6216d0426356161d9078d9721e0553
+    new: 8d4591f8705dfbffe1842d5d0e45161fe613e62d
