@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 10 Dec 2015 15:42:16 -0000
-Message-Id: <160433407158.22617.11285431858889274417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 10 Dec 2015 15:50:44 -0000
+Message-Id: <160433407169.22617.8029504613495008683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
   - ref: refs/heads/for-next
-    old: 3ed3e64760ce7af6a4fd0860040603e69b06a7ec
-    new: 0cc37c2df4fa0aa702f9662edce4b7ce12c86b7a
+    old: 274ecc47cd9c07b2887831e236b3fabbf8365e27
+    new: 1ea5b30117e89d180f0ae7c01c867fde86075034
