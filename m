@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Thu, 10 Dec 2015 02:48:55 -0000
-Message-Id: <160433406592.22617.1761630666358133108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 10 Dec 2015 03:11:26 -0000
+Message-Id: <160433406604.22617.5396134663171819165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/perf/option-dependency-v1
+  - ref: refs/heads/fix/edma
     old: 0000000000000000000000000000000000000000
-    new: 822f8257b53214ebb4f922eb0842cdfe23d666d7
+    new: ae0add740cd06169cd124f9aaa6eceb11e5b3060
