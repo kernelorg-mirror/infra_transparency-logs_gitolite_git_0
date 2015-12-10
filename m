@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 10 Dec 2015 23:37:31 -0000
-Message-Id: <160433407810.22617.11151426762673921963@gitolite.kernel.org>
+Date: Thu, 10 Dec 2015 23:43:38 -0000
+Message-Id: <160433407817.22617.6661902409688265290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next/drivers
-    old: 0000000000000000000000000000000000000000
-    new: 7eccfebf65f0ba2d41dbd053e29a9b6287f406da
-  - ref: refs/heads/next/dt
-    old: 0000000000000000000000000000000000000000
-    new: 6da06083f491fb5c33e23e71d01ba097dfd99f59
+  - ref: refs/heads/fixes
+    old: ddd47fbcf68dd07487fd86f5e3d9f594f8349980
+    new: dde8fdcf663813125590d7c51686bee04a7e2d84
+  - ref: refs/heads/for-next
+    old: 7ac395342830fd256ad34fa47a894ed955036eb1
+    new: 1c66149270008bc768bea3c33655c79cb83c4f0c
