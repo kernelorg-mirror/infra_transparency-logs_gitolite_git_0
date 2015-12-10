@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Thu, 10 Dec 2015 14:47:16 -0000
-Message-Id: <160433407098.22617.17733288802504546279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 10 Dec 2015 15:07:26 -0000
+Message-Id: <160433407108.22617.9061413159606145594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/master
-    old: 161151d79ff4f7ed35d4ebb0eb7727a517c34ef2
-    new: d4b98f20f46454c153201d55c8336f769b7eb195
+  - ref: refs/heads/for-next
+    old: 56fb0cc3b7b6a02b90f2e3457702f014259b1e24
+    new: 274ecc47cd9c07b2887831e236b3fabbf8365e27
