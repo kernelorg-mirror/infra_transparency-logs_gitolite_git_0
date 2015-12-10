@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 10 Dec 2015 23:25:23 -0000
-Message-Id: <160433407773.22617.4357486913057616008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 10 Dec 2015 23:28:26 -0000
+Message-Id: <160433407780.22617.2174569420201076226@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/v4.3.2
-    old: 0000000000000000000000000000000000000000
-    new: 3b01653a573de4bf145b74eaa6a932d0dfb977c4
+  - ref: refs/heads/devel
+    old: 20d7090ffd4a30c66f3e2eb6741bb1e5baa56e8b
+    new: 385d9c02cf8257ac57e820214cf7608d553b0d85
+  - ref: refs/heads/set-get-data
+    old: 039784b8cf240061f6618017357c97af13169220
+    new: a503acefd95da158aba5eccea43d7aa11d508d52
