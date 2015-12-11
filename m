@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 11 Dec 2015 13:56:43 -0000
-Message-Id: <160433408244.22617.14582979026431819640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 11 Dec 2015 14:01:44 -0000
+Message-Id: <160433408251.22617.5165822703999145228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/imx-fixes-4.4-2
-    old: 0000000000000000000000000000000000000000
-    new: c743c2f3e8d6986433ce78ce48a240fa34801432
+  - ref: refs/heads/test/hdmi-jack
+    old: e2dc7d7d8ed3019f72855af1c3dcda3fb456b488
+    new: 8691a56c3d038b4c64ccad6c2ade325d911c95ec
