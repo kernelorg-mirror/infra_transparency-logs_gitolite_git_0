@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 11 Dec 2015 13:11:29 -0000
-Message-Id: <160433408187.22617.3150816822699175340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 11 Dec 2015 13:20:55 -0000
+Message-Id: <160433408199.22617.10354653084067751481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/rawhide
-    old: c9a9f097d4c51409e60a2f5363b0749da7485ec3
-    new: 45eb36b87a034c8d115e24af40e338c0b829cf0c
-  - ref: refs/tags/kernel-4.4.0-0.rc4.git3.1.fc24
+  - ref: refs/tags/mmotm-2015-12-10-18-06
     old: 0000000000000000000000000000000000000000
-    new: 45eb36b87a034c8d115e24af40e338c0b829cf0c
+    new: 3602186236bc956dcb20df516f4c89a2211386ce
