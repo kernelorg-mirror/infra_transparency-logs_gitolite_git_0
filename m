@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Fri, 11 Dec 2015 16:37:07 -0000
-Message-Id: <160433408419.22617.3418605972829362683@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 11 Dec 2015 17:50:02 -0000
+Message-Id: <160433408426.22617.15503885381782329951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-next
-    old: 70e85082308d441d0cf69bf99ab01a47f212531d
-    new: 45538834d1f5a7b4d1e23fc4c797fa5f0b5e405b
-  - ref: refs/heads/kbuild
-    old: a78f70e8d65e88b9f631d073f68cb26dcd746298
-    new: ee11b768cfaf48561684af478d1bf6342133c571
+  - ref: refs/heads/master
+    old: 9a0f76fde9ad2c00c0cf13aaf3dfb9d886dc578c
+    new: 0bd0f1e6d40aa16c4d507b1fff27163a7e7711f5
