@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
-Date: Fri, 11 Dec 2015 19:47:29 -0000
-Message-Id: <160433408549.22617.3441528826873234103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Fri, 11 Dec 2015 19:51:11 -0000
+Message-Id: <160433408560.22617.9296267669845691008@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rkuo
-repo: pub/scm/linux/kernel/git/rkuo/linux-hexagon-kernel
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/8974-updates
-    old: 5b1c307f00c7357bfebd5f8c3c27f32b184c5f58
-    new: 7bf934cc998b6d2845657a074b631e615fcbec54
+  - ref: refs/heads/kexec-v12.3
+    old: 0000000000000000000000000000000000000000
+    new: e4503b60cd72ceee9b587fa1bb55ceee7b9cb6e2
