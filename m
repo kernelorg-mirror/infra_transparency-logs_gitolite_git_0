@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-pkeys
-Date: Fri, 11 Dec 2015 21:19:28 -0000
-Message-Id: <160433408641.22617.14790086527592617514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 11 Dec 2015 21:26:02 -0000
+Message-Id: <160433408649.22617.17573187576445044804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-pkeys
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/pkeys-v015
-    old: 0000000000000000000000000000000000000000
-    new: 368a8ba28adbbd513c623b825de31353b9043d26
+  - ref: refs/heads/for-linus
+    old: 1cf44efa1e4f0adc6998ad3087fa5220b682743c
+    new: b7d21058b40bff47e69a9af7f00c90942ddfbd4f
