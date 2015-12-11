@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Fri, 11 Dec 2015 23:15:33 -0000
-Message-Id: <160433408869.22617.3037897506742810070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 11 Dec 2015 23:19:44 -0000
+Message-Id: <160433408880.22617.13468294866065671213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/rcar-gen2/v1.9.6
-    old: ce23d43ecf3a046c40564102fecf1d6e04ae16fb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rawhide
+    old: 45eb36b87a034c8d115e24af40e338c0b829cf0c
+    new: 9721c8c3050a48f57c8cd33d4e60f0bc0913d1cf
+  - ref: refs/tags/kernel-4.4.0-0.rc4.git4.1.fc24
+    old: 0000000000000000000000000000000000000000
+    new: 9721c8c3050a48f57c8cd33d4e60f0bc0913d1cf
