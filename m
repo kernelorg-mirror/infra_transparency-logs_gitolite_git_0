@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Fri, 11 Dec 2015 21:33:34 -0000
-Message-Id: <160433408676.22617.5821813493991689435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-pkeys
+Date: Fri, 11 Dec 2015 21:33:39 -0000
+Message-Id: <160433408683.22617.13135895425727882258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-pkeys
 changes:
-  - ref: refs/heads/master
-    old: 32ade3bcb995eadb4058b7ead34f94d141450ded
-    new: f68b83735db8c79ccff73f663cdf2632c595c5dd
+  - ref: refs/heads/pkeys-v016
+    old: 0000000000000000000000000000000000000000
+    new: 1f2e6529c60a89fb610ba942c02c2ea9f67ebdc5
