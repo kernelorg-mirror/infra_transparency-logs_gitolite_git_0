@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 11 Dec 2015 14:04:59 -0000
-Message-Id: <160433408265.22617.7990655173051948999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 11 Dec 2015 14:20:18 -0000
+Message-Id: <160433408273.22617.2993876620582299741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 7a9b26006f2978c8c6617b44b20247add92cdd19
-    new: 12cca4c39782df80565fabcab388430964fbbbfb
-  - ref: refs/heads/pending
-    old: eb2d7f8b4790438c2889fc9c218f18f7f3d1e196
-    new: b4b518d092d2c0f495581eb2d36b109c587ec6a8
+  - ref: refs/tags/perf-core-for-mingo
+    old: dd79f8e66e956b07a00efdb28b3781dc41dc28b2
+    new: 5c5fc2251f11d4983c055050d9103c6fdd4487a3
