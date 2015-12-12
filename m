@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sat, 12 Dec 2015 21:06:22 -0000
-Message-Id: <160433409899.22617.12824939901623473457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sat, 12 Dec 2015 21:09:37 -0000
+Message-Id: <160433409906.22617.13915854395597390007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/tags/powerpc-4.4-4
     old: 0000000000000000000000000000000000000000
-    new: 6a13feb9c82803e2b815eca72fa7a9f5561d7861
+    new: f05a491f10765bd1395a07df9e2dcc96d360fb01
