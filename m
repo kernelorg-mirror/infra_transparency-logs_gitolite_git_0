@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Sun, 13 Dec 2015 11:42:10 -0000
-Message-Id: <160433410479.22617.11977689378888386716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 13 Dec 2015 13:23:31 -0000
+Message-Id: <160433410486.22617.1791350494696457221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: ab1ee699ae4f1816ec5935795820376a5fbf9bb3
-    new: bf95e9b3c7f8689bc203158383f090c18cb3ca7b
+  - ref: refs/heads/for-next
+    old: 45d2677e67383fd43c020e5ab36395df11006fbf
+    new: 3fdf7756df4a8db99ee4749a2353f4a9fc93eb7e
