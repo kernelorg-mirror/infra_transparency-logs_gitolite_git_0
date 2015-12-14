@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 14 Dec 2015 09:15:38 -0000
-Message-Id: <160433411151.22617.1268432694632261203@gitolite.kernel.org>
+Date: Mon, 14 Dec 2015 09:15:52 -0000
+Message-Id: <160433411158.22617.3594440788548290067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,15 @@ service: git-receive-pack
 user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: 5328e1ea87fb2b5cf695115df4325c1913209e97
-    new: 12a6116e66695a728bcb9616416c508ce9c051a1
-  - ref: refs/heads/master
-    old: c19a86a603dd6644a23041ec1e18ea0849c34c1d
-    new: c64956bb24f25f6aa156d03c2f3abb9d7dee7121
-  - ref: refs/heads/upstream
-    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
-    new: 9f9499ae8e6415cefc4fe0a96ad0e27864353c89
+  - ref: refs/tags/v4.4-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 28e2369c64672dea3aa687008ad30e7fffbe3e6d
+  - ref: refs/tags/v4.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 5da763dbd025698748c4f98be1f39a65f38a329e
+  - ref: refs/tags/v4.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
+  - ref: refs/tags/v4.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 75ac92eafc98c67b69a06e5e9f7847a2ed7fa0c8
