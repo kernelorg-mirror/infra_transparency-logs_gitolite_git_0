@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 14 Dec 2015 00:46:52 -0000
-Message-Id: <160433410669.22617.15920345799148362127@gitolite.kernel.org>
+Date: Mon, 14 Dec 2015 00:52:08 -0000
+Message-Id: <160433410680.22617.10847103034390308658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: viro
 repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/work.xattr
-    old: 688f20db3eb183610f61ca4bc192d05c764f08fd
-    new: 764a5c6b1fa4306dd7573c1d80914254909cd036
+  - ref: refs/heads/for-next
+    old: ec087f1b421ebcd4674376e837ed2d0d7e10ab1e
+    new: 70561de575c382adbd566b3ed6452aa1357f5f83
