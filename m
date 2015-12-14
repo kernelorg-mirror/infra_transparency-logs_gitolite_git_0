@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Mon, 14 Dec 2015 13:14:49 -0000
-Message-Id: <160433411341.22617.9524661433196174560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 14 Dec 2015 13:16:44 -0000
+Message-Id: <160433411349.22617.12316159873544818790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
   - ref: refs/heads/master
-    old: c72f30a05764136a3d44c4726ad62861f3e8c532
-    new: 6f99d7b1f10cf70c597a2a1b5117f279f2b97a6e
+    old: 800f1ac4791fbb515009844d579d4c7bf4b762f6
+    new: 9f9499ae8e6415cefc4fe0a96ad0e27864353c89
+  - ref: refs/heads/v4.5-armsoc/dts32
+    old: 8818555964eed0010044c4d85f096452b14eb8b5
+    new: 4b0d98ae2d3dabdf63deb62874e631f7de6eb786
