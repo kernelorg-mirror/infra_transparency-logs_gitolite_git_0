@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Mon, 14 Dec 2015 12:51:50 -0000
-Message-Id: <160433411330.22617.17558551577360704860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Mon, 14 Dec 2015 13:14:49 -0000
+Message-Id: <160433411341.22617.9524661433196174560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
-  - ref: refs/tags/sunxi-dt-for-4.5
-    old: 0000000000000000000000000000000000000000
-    new: a233c4c0626208e7db5ab4aa2c07074bea3d01e9
+  - ref: refs/heads/master
+    old: c72f30a05764136a3d44c4726ad62861f3e8c532
+    new: 6f99d7b1f10cf70c597a2a1b5117f279f2b97a6e
