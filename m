@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Mon, 14 Dec 2015 21:38:25 -0000
-Message-Id: <160433411994.22617.14469018350838751841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 14 Dec 2015 21:44:36 -0000
+Message-Id: <160433412001.22617.2052979394917942317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/sync
-    old: aaf5a5c459eb4f7acc45daa8d797ef4d12f8056f
-    new: 41e979620b9cfcfaa50aacc44b55610be969e149
+  - ref: refs/heads/staging-testing
+    old: 93c222c0e126c1c24ac454acf013f2c85e57bd8b
+    new: d3ae4fa40088045b500f4d1ce85eb926b6cd2d3e
