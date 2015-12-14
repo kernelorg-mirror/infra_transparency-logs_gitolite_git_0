@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 14 Dec 2015 19:08:00 -0000
-Message-Id: <160433411793.22617.5154959572911824053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 14 Dec 2015 19:26:57 -0000
+Message-Id: <160433411805.22617.9752470469866414690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/please-pull-mlock2
-    old: 0000000000000000000000000000000000000000
-    new: 2a9e06dfc3937a7f2f2d24101870276d394a08ad
+  - ref: refs/heads/master
+    old: cb4396edd84ed73081635fb933d19c1410fafaf4
+    new: 3fa4cc9c2df37b393b968dcc3bb2ab1e2ff7ea7f
