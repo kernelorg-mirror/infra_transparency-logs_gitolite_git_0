@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Tue, 15 Dec 2015 19:39:34 -0000
-Message-Id: <160433413336.22617.13988683735555772020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 15 Dec 2015 19:48:07 -0000
+Message-Id: <160433413347.22617.16483970575802745283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 9f9499ae8e6415cefc4fe0a96ad0e27864353c89
-    new: 940b68e2c3e4ebf032885203c3970e9649f814af
+  - ref: refs/tags/trace-v4.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4a56e8c7c0562310d74910b17429134d44418cc7
