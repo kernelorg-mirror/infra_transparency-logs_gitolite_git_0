@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 15 Dec 2015 13:52:43 -0000
-Message-Id: <160433412914.22617.4103424659607135919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 15 Dec 2015 14:06:35 -0000
+Message-Id: <160433412921.22617.16818655907475241894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 12a6116e66695a728bcb9616416c508ce9c051a1
-    new: c04017ea81dc1eccae87be7ac7b82b2972f9931f
-  - ref: refs/heads/master
-    old: c64956bb24f25f6aa156d03c2f3abb9d7dee7121
-    new: 615fcb3261e283e7ed41ecd94a4b28fe5a1c63ea
+  - ref: refs/tags/kvm-s390-next-4.5-2
+    old: 0000000000000000000000000000000000000000
+    new: ce6be5740d8cf09abff347faae6143874306768a
