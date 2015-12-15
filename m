@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 15 Dec 2015 16:00:36 -0000
-Message-Id: <160433413035.22617.12029403313388366481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 15 Dec 2015 16:08:02 -0000
+Message-Id: <160433413045.22617.10384065255859176205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: ee65b0e84277884baf32ce32e14b9742b88553ef
-    new: 3fbb1be11596c1ad106598a2c38598429b6a85c3
+  - ref: refs/heads/next
+    old: dfeab0ab160ecee2a11c9b50506695377aca12cf
+    new: 32e6b236d26946eb076d1450bfb8f9978f15d6b9
