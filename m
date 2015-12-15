@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 15 Dec 2015 10:55:04 -0000
-Message-Id: <160433412731.22617.191840770088512402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Tue, 15 Dec 2015 11:25:18 -0000
+Message-Id: <160433412741.22617.10310853249960195217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/next
-    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
-    new: 317c5224795b41a08ba8c08573d74ba95096faa5
+  - ref: refs/tags/davinci-for-v4.5/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 0188842bf9e45de712673db17e70c67a922293b7
