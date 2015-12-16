@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Wed, 16 Dec 2015 08:59:50 -0000
-Message-Id: <160433413904.22617.12648207380661707188@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 16 Dec 2015 09:00:37 -0000
+Message-Id: <160433413911.22617.3669195455569055106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 9ee2f5183a8717e0a32fe75748e84b4afd88e940
-    new: c48c89866ffa61cc209828f8daa06f4f6380028e
+  - ref: refs/heads/topic/hda-mst
+    old: fe8f8a0d11d25961290dd751df9149aebc656bd2
+    new: 54744e5653818af98a4c05ea9678b0cffebfca6e
