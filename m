@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 16 Dec 2015 16:13:32 -0000
-Message-Id: <160433414330.22617.9963684637609307744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 16 Dec 2015 16:27:00 -0000
+Message-Id: <160433414338.22617.17509909982149585453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: 3a324606bbabfc30084ce9d08169910773ba9a92
-    new: c6ff5268293ef98e48a99597e765ffc417e39fa5
+  - ref: refs/heads/for-next
+    old: 5dcd7b42f1d06c62b5589441e69cc77c26c8b725
+    new: 6604c6556db9e41c85f2839f66bd9d617bcf9f87
