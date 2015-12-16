@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 16 Dec 2015 13:30:47 -0000
-Message-Id: <160433414146.22617.14127250968388608413@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 16 Dec 2015 13:35:04 -0000
+Message-Id: <160433414155.22617.10661699620045828456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/f22
-    old: a6b91eb84e6d1fc6537fc036db707ff6d7b502a2
-    new: 21198a811e45ea9bbea4077499fce8c55fdafcfb
-  - ref: refs/tags/kernel-4.2.8-200.fc22
-    old: 0000000000000000000000000000000000000000
-    new: 21198a811e45ea9bbea4077499fce8c55fdafcfb
+  - ref: refs/heads/dev-queue
+    old: fff9f50d6dd1b9f5d8658b744024247fecd10421
+    new: ff838e2808260acd27316f0650b99dea217cbbf1
