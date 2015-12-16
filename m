@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Wed, 16 Dec 2015 17:32:18 -0000
-Message-Id: <160433414400.22617.17730012119872364641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 16 Dec 2015 17:40:05 -0000
+Message-Id: <160433414407.22617.11793164285367735109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for-linus-4.4
-    old: dba72cb30b6a4811038128c8a98b268d18ca60fe
-    new: 1d3a5a82fe724c53c472a18a31fb0bbf33dfaba2
+  - ref: refs/heads/master
+    old: 1f98d96079966518a098c4b12d0ac3f8286b861b
+    new: d9ed2eab19ef01de045d92fcda3726138a1e426f
