@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Wed, 16 Dec 2015 01:30:32 -0000
-Message-Id: <160433413741.22617.1652883944177481565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Wed, 16 Dec 2015 02:02:52 -0000
+Message-Id: <160433413748.22617.13841974872759478505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/tags/v3.18.25
+  - ref: refs/heads/mcsafev3
     old: 0000000000000000000000000000000000000000
-    new: b4eeea6ba290e65f9ac0e82f35d01452ad6acf3a
+    new: 166999071d4af7bdaf8cd00983f33ffd5b9d6960
