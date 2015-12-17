@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 17 Dec 2015 03:22:36 -0000
-Message-Id: <160433414885.22617.1596690403790085017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Thu, 17 Dec 2015 04:13:26 -0000
+Message-Id: <160433414893.22617.9606110487349604265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/ima-keyrings
-    old: d939a8886d1319f8a30fe41ac49d07bfc6ebfbe7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/xpad
+    old: a725acc2496e188a75e5ee24680500e0628ffe7f
+    new: b91503193b4b611d131e6a512fbeb6538dc557ae
