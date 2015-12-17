@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 17 Dec 2015 01:23:43 -0000
-Message-Id: <160433414817.22617.11982173559218295373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 17 Dec 2015 01:30:29 -0000
+Message-Id: <160433414828.22617.13609772371714767786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/renesas-defconfig-for-v4.5
-    old: 0000000000000000000000000000000000000000
-    new: a1f3a5c34e332d6d8ca0889a01969f5a9d64c8a2
+  - ref: refs/heads/bleeding-edge
+    old: 35c67a169eb860c809db08274e59c490335a549a
+    new: 0ea654a35e9a5cd5701f2812fc64ba82f4723617
