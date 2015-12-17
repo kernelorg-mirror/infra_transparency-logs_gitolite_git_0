@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Thu, 17 Dec 2015 21:01:07 -0000
-Message-Id: <160433415850.22617.8362670187572643386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Thu, 17 Dec 2015 21:04:56 -0000
+Message-Id: <160433415857.22617.11587725971874991634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/tags/sunxi-clocks-for-4.5
-    old: 0000000000000000000000000000000000000000
-    new: a5838c1be0f5668a84268de7a99802cab9dab572
+  - ref: refs/heads/fixes
+    old: bb1901792a87bfb3450b2957ab7439d98be05460
+    new: ce0265dd6f8e83d0bf3e7ee85205e4fb6b394ae5
