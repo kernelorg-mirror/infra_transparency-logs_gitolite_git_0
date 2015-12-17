@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Thu, 17 Dec 2015 02:51:21 -0000
-Message-Id: <160433414856.22617.18436914344586378968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 17 Dec 2015 03:19:54 -0000
+Message-Id: <160433414867.22617.11876879838467857794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/next/stuff-late-not-split-per-branch
-    old: 1767ee58066782511277304bab31d6427c754a5c
-    new: 658aa78a5227b1546d63ccb969eed9f8c58ac9a7
+  - ref: refs/heads/next
+    old: 9cf35733f514d6f3ab11a447ef65144e360da1ff
+    new: 92cc916638a48f285736cd5541536e2e1b73ecf8
