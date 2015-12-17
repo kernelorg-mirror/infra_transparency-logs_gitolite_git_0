@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 17 Dec 2015 13:05:42 -0000
-Message-Id: <160433415263.22617.3407644775427173728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 17 Dec 2015 13:07:21 -0000
+Message-Id: <160433415269.22617.5669858661175344297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 43bb2030ab7b9eab437bbcf7f84a4cb10e55895b
-    new: 5023e1507d4e835e2671407d509d9693531075ed
+  - ref: refs/heads/queue
+    old: 99de949c15bdd5b189f9e38e1aa65e12f06e2b6c
+    new: 481d2bcc8454a44811db2bb68ac216fc6c5a23db
