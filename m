@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/softirq-debug
-Date: Thu, 17 Dec 2015 00:34:36 -0000
-Message-Id: <160433414755.22617.10465827466576469483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 17 Dec 2015 00:47:01 -0000
+Message-Id: <160433414763.22617.10726154578399394151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ppwaskie
-repo: pub/scm/linux/kernel/git/ppwaskie/softirq-debug
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: a5e90b1b075f89f084047628d4ef181aded0bbfb
+  - ref: refs/heads/perf/core
+    old: 096d35585b4fce7d3ee9b8b34314f39f49491ab1
+    new: 5c560cfcf1c0f897f78aa5955e3eb05418891f34
