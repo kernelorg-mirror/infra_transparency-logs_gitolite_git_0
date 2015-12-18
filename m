@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 18 Dec 2015 16:57:07 -0000
-Message-Id: <160433417365.22617.16550353329779627452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Fri, 18 Dec 2015 17:11:44 -0000
+Message-Id: <160433417376.22617.5074694649934365688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/tags/for-linus-4.4-rc5-tag
-    old: 0000000000000000000000000000000000000000
-    new: ddc0be2e78d6376d761f090000cded0f295697ad
+  - ref: refs/heads/master
+    old: a7d11180247a45aa80ffc2bc3a00e916c9e1a713
+    new: 01f01d818f9589635dcd90388a6498da9257b203
