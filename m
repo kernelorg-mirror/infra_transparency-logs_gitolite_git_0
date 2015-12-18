@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 18 Dec 2015 12:44:14 -0000
-Message-Id: <160433416932.22617.5781399554506512246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Fri, 18 Dec 2015 13:01:55 -0000
+Message-Id: <160433416943.22617.4620411431219517473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/tags/kvm-arm-for-v4.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: c78fa00b053664e47d3400ceca2e6c3a88353afd
+  - ref: refs/heads/master
+    old: eeec5d0ef7ee54a75e09e861c3cc44177b8752c7
+    new: 01d85b9b2b6bec2b0773cf2afc58699dc4b052f8
