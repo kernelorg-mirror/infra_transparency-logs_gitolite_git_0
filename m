@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 18 Dec 2015 13:13:15 -0000
-Message-Id: <160433416976.22617.440468555294630152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 18 Dec 2015 13:17:21 -0000
+Message-Id: <160433416984.22617.17213952673460409972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/next
-    old: 50a0cb565246f20d59cdb161778531e4b19d35ac
-    new: 43ab956f89584b81272db2fbaac97008eb21bb5c
+  - ref: refs/heads/hrtimer/monotonic-raw
+    old: 3b28cbc0841180537c813d2dc59a59b4d8bada71
+    new: 81b8f9c799a556a8511093bc13bf1a478ea16675
