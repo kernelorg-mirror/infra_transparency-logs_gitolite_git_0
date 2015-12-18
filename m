@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 18 Dec 2015 11:46:59 -0000
-Message-Id: <160433416772.22617.10824065049052781749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 18 Dec 2015 11:54:55 -0000
+Message-Id: <160433416784.22617.10644268017266616665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/wip-luks2
-    old: a2d20f5f376d93f439b1eac70e1ea7f8732e7fe6
-    new: 6a9ebd5e0572b0e0f9bc8ca04d12a53b9415603c
+  - ref: refs/heads/irq/wire-msi-bridge
+    old: 552c494a7666c7fe490f179db1f52239a41fe734
+    new: a6c2f87b8820e956ea0f731dcf0e45949bb37a8b
