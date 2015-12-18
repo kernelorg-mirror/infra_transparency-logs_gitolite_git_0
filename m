@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Fri, 18 Dec 2015 17:30:40 -0000
-Message-Id: <160433417411.22617.9486900784226524825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 18 Dec 2015 17:31:39 -0000
+Message-Id: <160433417419.22617.7281723375008941966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/v4l_for_linus
-    old: 679e77c5e81c59265ee1ee238b3e1bee12147e22
-    new: aa0850e1d56623845b46350ffd971afa9241886d
+  - ref: refs/heads/usb-linus
+    old: fabb1c333e90c8040d4cd887c716133970bec204
+    new: e50293ef9775c5f1cf3fcc093037dd6a8c5684ea
