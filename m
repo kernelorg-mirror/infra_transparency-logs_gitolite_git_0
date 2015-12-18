@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 18 Dec 2015 01:12:09 -0000
-Message-Id: <160433416128.22617.10315042945314633964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 18 Dec 2015 01:13:02 -0000
+Message-Id: <160433416139.22617.14589480146510551259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/goodix
+  - ref: refs/tags/renesas-arm64-dt3-for-v4.5
     old: 0000000000000000000000000000000000000000
-    new: 57c80e8e5d1cddae0651e5314394e6069ebbbe3c
+    new: 450cbfe748961bbcff83520ef6d17169564e97b1
