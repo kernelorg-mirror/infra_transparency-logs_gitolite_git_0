@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sat, 19 Dec 2015 15:46:26 -0000
-Message-Id: <160433418049.22617.6164753109693524113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sat, 19 Dec 2015 16:39:26 -0000
+Message-Id: <160433418055.22617.3407848888616989365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 3fb5ff1ba10584ebfb04ce30116e15da28a80b54
+  - ref: refs/heads/exynos-drm-fixes
+    old: 0664c0bf1bef82bfb4f57d767ce50e8add7a3223
+    new: c4e074074c142bb21b8c3283066d8e6c1fd2baba
