@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sun, 20 Dec 2015 22:59:36 -0000
-Message-Id: <160433418793.22617.997306908940964410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Sun, 20 Dec 2015 23:08:42 -0000
+Message-Id: <160433418804.22617.4242696525380874129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/work.pages
-    old: b38f3a2b9287eeea9c8ab2e0e839035628662270
-    new: c93f43ead5a0828c1a7c1979992ec4a665008042
+  - ref: refs/heads/master
+    old: c6b5df0daf0ecbb986420ea7342a6bd9c71619a9
+    new: a440f1aa74da9cb1a77afcfadb12e1d4a78e7e02
