@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 21 Dec 2015 18:54:54 -0000
-Message-Id: <160433419737.22617.12157901661544639716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 21 Dec 2015 18:57:02 -0000
+Message-Id: <160433419748.22617.9126871783138360414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-next
-    old: 1d9d4495001d3c470e5c902ff35a6aa626924fc1
-    new: cb41f271d01b7c985ab47ea26fdef531a6237561
   - ref: refs/heads/master
-    old: 9537329613c3ab00454d5766e16d5b518362e58c
-    new: b20a6500f703132297386781145ff7bacf5e0444
+    old: 31ade3b83e1821da5fbb2f11b5b3d4ab2ec39db8
+    new: 4ef7675344d687a0ef5b0d7c0cee12da005870c0
