@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound-unstable
-Date: Mon, 21 Dec 2015 20:33:22 -0000
-Message-Id: <160433419985.22617.11711163336704550395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Mon, 21 Dec 2015 20:38:10 -0000
+Message-Id: <160433419995.22617.6024601259339448486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound-unstable
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/sound-4.4-rc6
+  - ref: refs/tags/iwlwifi-next-for-kalle-2015-12-21
     old: 0000000000000000000000000000000000000000
-    new: e7fdf69358c6ef9e904b52e9917d3f4bf7710986
+    new: a9d597bb0938b749d8a0c9bc890988f9b7ee734b
