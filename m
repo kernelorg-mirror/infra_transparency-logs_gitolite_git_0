@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 21 Dec 2015 20:41:08 -0000
-Message-Id: <160433420006.22617.6365758997307072500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 21 Dec 2015 20:50:55 -0000
+Message-Id: <160433420018.22617.7474360340680286753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/iwlwifi-next-for-kalle-2015-12-21
-    old: a9d597bb0938b749d8a0c9bc890988f9b7ee734b
-    new: 3103a11ac75dbd694b0906e77133617def2a63bc
+  - ref: refs/tags/omap-for-v4.4/fixes-rc6
+    old: 0000000000000000000000000000000000000000
+    new: ecb91a13f54d9c4230ad45ee69730bcd7fac168c
