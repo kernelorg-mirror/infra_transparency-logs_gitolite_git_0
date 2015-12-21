@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 21 Dec 2015 14:53:31 -0000
-Message-Id: <160433419513.22617.5647923055388866538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 21 Dec 2015 14:56:46 -0000
+Message-Id: <160433419524.22617.12521190169210001370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 514f593060449f4df16fb7366dea1ed34bfbc115
-    new: 8b7ef916893de143828d2e2670020d955887bb22
+  - ref: refs/heads/kvm-arm64/fixes-4.4-rc6
+    old: 36244094909c6d2e37a38311a3eaf4c863235f8a
+    new: a586475fa4b4190510b49a9a8ee7e119a5f5818f
