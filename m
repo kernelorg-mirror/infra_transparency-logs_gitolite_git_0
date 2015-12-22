@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 22 Dec 2015 23:42:54 -0000
-Message-Id: <160433422079.22617.3244080688194576579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 22 Dec 2015 23:49:48 -0000
+Message-Id: <160433422091.22617.247457082173084547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/fixes
-    old: 741db4a72a06b18069667bd2683485e52a40df74
-    new: 80373d37bee562060ce4d3e5272b708e8db5d1fc
-  - ref: refs/heads/for-next
-    old: ee0275c0f0ce2b62d06a616729e1a179a68a3855
-    new: 7ab0b82fe6bc5913344f367c171aa33d0e98c820
+  - ref: refs/heads/master
+    old: 1d88dab47aaa32d134b9bfe1cda09f1b55528b24
+    new: 554f6e41067b9e3e565b6988a8294fac1cb78f4b
+  - ref: refs/heads/next
+    old: b15f15391526f54861bc7a458d71e9fab7bb29c3
+    new: 788e337b5c2928cb17b22f6a1f9f17993948f788
+  - ref: refs/heads/pu
+    old: 5da9adafa6a6f5f6b2a313eb77f280dfb1852668
+    new: b6392f65539368eb278fbb5036e0274017e7b564
+  - ref: refs/tags/v2.7.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 74d69424d3874d83d9be10445c958879416a62e4
