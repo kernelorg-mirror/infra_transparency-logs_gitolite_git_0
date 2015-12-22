@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 22 Dec 2015 15:37:11 -0000
-Message-Id: <160433421294.22617.18295962889926613097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 22 Dec 2015 15:42:43 -0000
+Message-Id: <160433421308.22617.15835363864491119483@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/at91-4.5-dt2
-    old: 0000000000000000000000000000000000000000
-    new: 5b371715a8f08a5f653cc41c6301d3f40954d9fe
+  - ref: refs/heads/perf/stat_script
+    old: 307f02d9a138e16f3c4be1aa72e5da583a6892c6
+    new: 0000000000000000000000000000000000000000
