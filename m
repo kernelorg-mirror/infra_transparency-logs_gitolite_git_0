@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 22 Dec 2015 18:54:04 -0000
-Message-Id: <160433421704.22617.15026075313381696571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Tue, 22 Dec 2015 18:57:15 -0000
+Message-Id: <160433421717.22617.13511101228228700151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/togreg
-    old: 9b1de75b5deea3e56bfb76d19d71ec599fcc803b
-    new: e8aab48b34d3bd069dfcf4ccb8f13ba8c98f7845
+  - ref: refs/heads/rtc-next
+    old: 1561c1098dee2c68b21e3590736faa16dc19a62b
+    new: fb8a45325f0150d23db6db688a51b6b1844550c2
