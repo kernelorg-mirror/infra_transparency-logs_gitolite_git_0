@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Tue, 22 Dec 2015 16:25:46 -0000
-Message-Id: <160433421453.22617.2461933956374261298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 22 Dec 2015 16:47:34 -0000
+Message-Id: <160433421463.22617.9774151025042841271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 76897bcabe41d67425f5b60655f79e8dd7e7dfca
-    new: e7c8f181d15682705d4590f8103e6b791c42ef23
+  - ref: refs/heads/pci
+    old: 7197fb4058bcb68986bae2bb2c04d6370f3e7218
+    new: 5530427f0ca240b972f25ef0413fb966f96dfb05
+  - ref: refs/tags/for_autotest
+    old: 4aa0b38757825026e4ee607a9b988a816aadf4d0
+    new: 36d57447651bff695047a40aa5dd7013e4d4b337
+  - ref: refs/tags/for_autotest_next
+    old: 4aa0b38757825026e4ee607a9b988a816aadf4d0
+    new: 36d57447651bff695047a40aa5dd7013e4d4b337
+  - ref: refs/tags/for_upstream
+    old: 4aa0b38757825026e4ee607a9b988a816aadf4d0
+    new: 36d57447651bff695047a40aa5dd7013e4d4b337
