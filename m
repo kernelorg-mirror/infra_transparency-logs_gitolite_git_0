@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 22 Dec 2015 16:11:15 -0000
-Message-Id: <160433421368.22617.18219960031753965214@gitolite.kernel.org>
+Date: Tue, 22 Dec 2015 16:11:44 -0000
+Message-Id: <160433421379.22617.12743163481638752373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 8461ce43b42816925efbb65945da9e7dd188f74b
-    new: acff1cea9467925e86c2ba3a6a1056cb5ce6b2f7
-  - ref: refs/tags/renesas-drivers-2015-12-22-v4.4-rc6
+  - ref: refs/heads/topic/scif-earlycon
     old: 0000000000000000000000000000000000000000
-    new: acff1cea9467925e86c2ba3a6a1056cb5ce6b2f7
-  - ref: refs/tags/renesas-devel-20151221-v4.4-rc6
+    new: d845242d3d9d3a9c3594a8372ab7f3a88effd088
+  - ref: refs/heads/topic/ipmmu-multi-arch-v1
     old: 0000000000000000000000000000000000000000
-    new: 50b6b8257bac25e5a3d3499843834a2ce0d7bd16
-  - ref: refs/tags/v4.4-rc6
+    new: 6d53bb9c85b75ee91c76078f4d7e80926178fd51
+  - ref: refs/heads/topic/r8a7795-ipmmu-rfc
     old: 0000000000000000000000000000000000000000
-    new: fac30e915cefbb5cb8aeeebfc614828a90b0293b
+    new: 8d27366be00b3174e151ddb610f6199873c7b826
+  - ref: refs/heads/topic/r8a7795-cpg-mssr-sata
+    old: 0000000000000000000000000000000000000000
+    new: 24f637d2bd7803a68faa5a62ac8f55eedf7533bd
