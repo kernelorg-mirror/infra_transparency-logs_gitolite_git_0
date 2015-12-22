@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 22 Dec 2015 10:00:08 -0000
-Message-Id: <160433420774.22617.3487602056230208754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Tue, 22 Dec 2015 10:00:10 -0000
+Message-Id: <160433420787.22617.7705783578856028499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/for-next
-    old: cb41f271d01b7c985ab47ea26fdef531a6237561
-    new: f67d71ae8bb18137eb1909a588879b33e06cc4c4
   - ref: refs/heads/master
-    old: 826c3f3cf78e94932d0798b74d58cf74aff9d14f
-    new: 0654c623481bc7eed2553983efed2bfadd561868
+    old: 9a83f35a61ef05de892c7a28e3773959366e1172
+    new: aa480c3d1126713f64ada255eeca05cca54291d9
