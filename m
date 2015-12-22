@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Tue, 22 Dec 2015 07:41:50 -0000
-Message-Id: <160433420704.22617.11114479399940535256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Tue, 22 Dec 2015 08:27:21 -0000
+Message-Id: <160433420719.22617.3113582392261545264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/2015-12-21/cgroupns
-    old: 0000000000000000000000000000000000000000
-    new: 2e678a365e8bb32ca53e4ba35ac85d098daea5bb
+  - ref: refs/heads/for-linus
+    old: 2bc53b8046ce9a1543204b6c6da1ab95e4caac76
+    new: 272fa59ccb4fc802af28b1d699c2463db6a71bf7
