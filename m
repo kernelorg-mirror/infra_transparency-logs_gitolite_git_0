@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 22 Dec 2015 14:10:45 -0000
-Message-Id: <160433421116.22617.14415020237413126529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 22 Dec 2015 14:13:22 -0000
+Message-Id: <160433421130.22617.3417321768609811760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6cc4b6e801c725321e9f63ca7c2d00af8df24699
-    new: a93a99838248bdab49db2eaac00236847670bc7f
+  - ref: refs/heads/imx/dt
+    old: 5a24ef8f1dca3b99acd81b8e7ec2e6724e4f659f
+    new: 67fea0f43d151a4688df1fa4c945f72a26dfb545
