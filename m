@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
-Date: Wed, 23 Dec 2015 00:38:59 -0000
-Message-Id: <160433422264.22617.6518174251589591479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 23 Dec 2015 00:41:05 -0000
+Message-Id: <160433422273.22617.15438621972382758280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/kexec-tools
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 41e52e29a732528adad5dcb7a06c1636065eeb09
-    new: 6503cb31965a02e79529d9f9f9401faeb4d4a41f
+  - ref: refs/tags/asoc-v4.5
+    old: 0000000000000000000000000000000000000000
+    new: efa6ad1e8a439f6c8890c628f61a931ce4898b14
