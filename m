@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Wed, 23 Dec 2015 22:29:49 -0000
-Message-Id: <160433423276.22617.2496511265007868985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 23 Dec 2015 22:29:53 -0000
+Message-Id: <160433423282.22617.4839558903468562316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/v4.2-rc2
-    old: 7e67591243ec4ae951e69811b6b155c2c2ca8447
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: b08d144c264bea11743df349c3b5febc2caf1ea3
+    new: 0bf502fc7fbaa1437a1135fadfb8b3d7f4f4bcd2
