@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 23 Dec 2015 17:09:29 -0000
-Message-Id: <160433423067.22617.16026639368767852437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 23 Dec 2015 17:33:28 -0000
+Message-Id: <160433423075.22617.17605895394390960284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for_next
-    old: 331221fac721788615dd9d5b27f710f7c758d60a
-    new: 6c37157874aa2b153b722868bd984002fbcff6bb
-  - ref: refs/heads/for_testing
-    old: 331221fac721788615dd9d5b27f710f7c758d60a
-    new: 6c37157874aa2b153b722868bd984002fbcff6bb
+  - ref: refs/heads/watchdog-next
+    old: 18f8130fb978fff04186b20a1ed240cbad77473e
+    new: 70ca70a6eeebe05b7385f12741d666243e7bcc34
