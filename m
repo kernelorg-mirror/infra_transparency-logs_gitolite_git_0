@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 24 Dec 2015 01:14:19 -0000
-Message-Id: <160433423438.22617.7755354558853420957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 24 Dec 2015 02:15:38 -0000
+Message-Id: <160433423445.22617.7891868804269175448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 046e9246a8065da31d39c6e2b478b956fc41563e
-    new: 8fff2d94bfa8b731db42fc011f1a98e513b903a0
-  - ref: refs/heads/linux-next
-    old: 3ee9a94b914e9825f0f5b38dd10340dcabeb8815
-    new: 8fff2d94bfa8b731db42fc011f1a98e513b903a0
+  - ref: refs/heads/dev-test
+    old: ee29f1321c8fb1b97fb73a21c3443de7e9c62a4c
+    new: 19c7be7ec302e77426afb32c1f4f966672a237de
