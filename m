@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Fri, 25 Dec 2015 00:10:46 -0000
-Message-Id: <160433424187.22617.8847203702098363946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
+Date: Fri, 25 Dec 2015 00:23:23 -0000
+Message-Id: <160433424193.22617.1965873719347785142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: aegl
+repo: pub/scm/linux/kernel/git/ras/ras
 changes:
-  - ref: refs/heads/next-close-gaps
-    old: 9a8d38e074c71f2c9af6dd353270a8e512fb24ed
-    new: 69bc85daa0fadf4c2b1738128b6c1558be03f058
+  - ref: refs/heads/mcsafev4
+    old: a27752f2ac16e47b1a365c5c3cc870bd87ff0366
+    new: 0000000000000000000000000000000000000000
