@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mce-test
-Date: Sat, 26 Dec 2015 03:40:54 -0000
-Message-Id: <160433424471.22617.15053059227617509445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Sat, 26 Dec 2015 05:03:17 -0000
+Message-Id: <160433424483.22617.15241008362449929006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mce-test
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: cbdba2ed80c6f4d460e3879b0bb745d98ffb25c1
-    new: f3df4b7daec9c8535b6407e1328572fd0af3022b
+  - ref: refs/heads/next
+    old: ebd68df3f24b318d391d15c458d6f43f340ba36a
+    new: aa98b942cbf305cf2abe5dc3aff11f579c7d7fdc
