@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Sun, 27 Dec 2015 11:56:28 -0000
-Message-Id: <160433424716.22617.10185668599369424840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Sun, 27 Dec 2015 12:07:14 -0000
+Message-Id: <160433424727.22617.15833272812792903381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/perf/fixes
+  - ref: refs/heads/bcm2048-dev
     old: 0000000000000000000000000000000000000000
-    new: 82389b796091640ceec95aaaf4b247e6fd3de1d7
+    new: e062a8e4e83b4c9f6cfbd336cd80fed82b347ecd
