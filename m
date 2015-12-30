@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Wed, 30 Dec 2015 23:13:41 -0000
-Message-Id: <160433426615.22617.5325783100276507426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 30 Dec 2015 23:18:19 -0000
+Message-Id: <160433426626.22617.3256307212823216970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: 6b577c9d772c45448aec784ec235cea228b4d3ad
-    new: d23a0e707dd69a3c2488bdad775cb5b131207b67
+  - ref: refs/heads/dev-test
+    old: 95aea280080e4257e6e530f6db227ad6b88e22a1
+    new: 732d56489f21c04f7bf60c675f7d152c9239a09c
