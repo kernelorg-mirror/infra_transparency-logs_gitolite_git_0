@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Thu, 31 Dec 2015 03:30:58 -0000
-Message-Id: <160433426713.22617.9680855260375544388@gitolite.kernel.org>
+Date: Thu, 31 Dec 2015 03:31:02 -0000
+Message-Id: <160433426724.22617.900710414689541360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/linux-3.2.y
-    old: 95afdc9fef289a42958570d5a4bcc9c939a5b5b8
-    new: 31b79119914d59febac1bccd19660f98802fece7
+  - ref: refs/tags/v3.2.75
+    old: 0000000000000000000000000000000000000000
+    new: 7d6822fa128046c044ed4dfd79929827c0bc7425
