@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 31 Dec 2015 21:16:24 -0000
-Message-Id: <160433427305.22617.5958353637203815876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 31 Dec 2015 22:18:54 -0000
+Message-Id: <160433427317.22617.5763340973967952356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/pci-v4.4-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: 50b3224768a6d7cb0b0694d85d01b58ce7f03807
+  - ref: refs/heads/topic/mtk
+    old: e38da37fa8f410e61f2a6c03b3d14fec11b00259
+    new: 15bcdefdc71a791ce0308989ed3fc43b4f973c7f
