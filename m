@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 31 Dec 2015 09:41:43 -0000
-Message-Id: <160433426802.22617.4012072683211058185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 31 Dec 2015 10:16:48 -0000
+Message-Id: <160433426813.22617.15455610255402256676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/omapdrm-4.5-resolved
+  - ref: refs/tags/usb-serial-4.4-rc8
     old: 0000000000000000000000000000000000000000
-    new: ecbaa8c5a745e365813c974fa53000d2507f245a
+    new: 3548407c371394d12313937224987c2e263afafe
