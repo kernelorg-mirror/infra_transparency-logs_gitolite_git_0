@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 31 Dec 2015 16:01:11 -0000
-Message-Id: <160433427085.22617.17817497095672626469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 31 Dec 2015 16:06:28 -0000
+Message-Id: <160433427096.22617.17869920771167864508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/broadcom/bcm2835-soc
-    old: 0000000000000000000000000000000000000000
-    new: 5234c34e4cd7695647ccc1cabb50c3e7720dd3fb
+  - ref: refs/heads/WIP.x86/apic
+    old: a12d2e445aa63ce671b29a7164c3d17b7eafa3f1
+    new: b72398b4bf32b3394824e631117e878f5239b26e
