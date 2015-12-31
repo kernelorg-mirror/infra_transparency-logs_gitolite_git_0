@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 31 Dec 2015 13:08:03 -0000
-Message-Id: <160433426883.22617.8095578807665821484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 31 Dec 2015 13:23:59 -0000
+Message-Id: <160433426894.22617.10970364777042772772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next-kernel-read
-    old: 5289ad2795fea92fc996309d984f55ee550e3a76
-    new: c16f1a7892020670e08e1c0890bdd427e4a3caac
+  - ref: refs/heads/for-next
+    old: 7ab0b82fe6bc5913344f367c171aa33d0e98c820
+    new: f82a0e4a68e87a64c6ece2cee226ab3ce580a95d
+  - ref: refs/heads/next/soc
+    old: d6de5b0294d74aefa16f78d050d1bcf6d5af84a7
+    new: cce1ca261875d5ae89f2b29c812799d048966cc9
