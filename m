@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Thu, 31 Dec 2015 23:19:47 -0000
-Message-Id: <160433427394.22617.9301891533402751043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Fri, 01 Jan 2016 00:56:45 -0000
+Message-Id: <160433427932.22617.16869936232651141916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/tags/v4.4-rc7
+  - ref: refs/heads/2015-12-31/cgroupns
     old: 0000000000000000000000000000000000000000
-    new: f5fd7e2626260acc3437bc354279fe55ba26498e
+    new: fc54592077533ff2ff90ed54b72bf03b4378ca9f
