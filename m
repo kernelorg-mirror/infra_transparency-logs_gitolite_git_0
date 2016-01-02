@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 02 Jan 2016 21:25:35 -0000
-Message-Id: <160433428211.22617.13807922740660074329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Sat, 02 Jan 2016 21:46:59 -0000
+Message-Id: <160433428218.22617.17388422799668366818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mturquette
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: b4cd08aa1f53c831e67dc5c6bc9f9acff27abcba
-    new: 74bf8efb5fa6e958d2d7c7917b8bb672085ec0c6
-  - ref: refs/heads/i2c/for-next
-    old: 5e9b06f45e1d6cc5dcb4daa612c6c2faca3c6b36
-    new: fcd0f469776ea6a2bef9c8ee535053a644c3d01a
-  - ref: refs/heads/master
-    old: 31ade3b83e1821da5fbb2f11b5b3d4ab2ec39db8
-    new: 74bf8efb5fa6e958d2d7c7917b8bb672085ec0c6
+  - ref: refs/heads/clk-next
+    old: 82d0f8bc4b5765027fa3eb07cc32916b7b229ee0
+    new: 49dea76aebab80e3500cdafa5c4f4b01ec8c9c08
