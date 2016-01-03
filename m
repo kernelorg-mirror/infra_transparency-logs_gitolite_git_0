@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Sun, 03 Jan 2016 23:15:08 -0000
-Message-Id: <160433428547.22617.12048247935055793876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sun, 03 Jan 2016 23:18:20 -0000
+Message-Id: <160433428558.22617.9979583860115829018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/net-next
-    old: c13b6b097ab38b346271ce5ef802a0372dcbf78d
-    new: 5cd1adba79d33644debd4ba498bb262c5bebcfba
+  - ref: refs/heads/usb-next
+    old: daf273350d96241752b00020940c07dc2cff2e0a
+    new: b40e9dc0b4967b198fefeabab0e2ba673c887ec3
