@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 03 Jan 2016 12:58:23 -0000
-Message-Id: <160433428343.22617.7618565910513224130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Sun, 03 Jan 2016 14:20:49 -0000
+Message-Id: <160433428351.22617.8874414471767699242@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/kvm-arm/wsinc
-    old: 54ee6e99df5295e9a4fd6f411843c14133799195
-    new: 9fc168d0dcab42b630a49b7b9424c0d9988690c8
+  - ref: refs/heads/master
+    old: acf56dd28df9d265a421b0207516134b99237fcc
+    new: 37c9315c504f266c23d51e62e59d32422dbbe9e7
+  - ref: refs/remotes/github/master
+    old: bfd8658f27401837d79d7d3310962f7dc2444d34
+    new: acf56dd28df9d265a421b0207516134b99237fcc
+  - ref: refs/remotes/origin/master
+    old: acf56dd28df9d265a421b0207516134b99237fcc
+    new: 37c9315c504f266c23d51e62e59d32422dbbe9e7
+  - ref: refs/remotes/public/master
+    old: bfd8658f27401837d79d7d3310962f7dc2444d34
+    new: acf56dd28df9d265a421b0207516134b99237fcc
+  - ref: refs/tags/v3.4.1
+    old: 0000000000000000000000000000000000000000
+    new: 553f2751567bcca456ff5023ca3848f63840ca8f
