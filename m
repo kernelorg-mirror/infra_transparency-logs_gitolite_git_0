@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sun, 03 Jan 2016 05:09:23 -0000
-Message-Id: <160433428270.22617.6481778512791742856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Sun, 03 Jan 2016 07:03:16 -0000
+Message-Id: <160433428281.22617.511573929423718475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/for-linus
-    old: 478e5ed1c3f6928ece7fffd712ba728b1f92217d
-    new: dd0d0d4de582a6a61c032332c91f4f4cb2bab569
-  - ref: refs/heads/master
-    old: 8dcb3c7628f19192dd568fbee9094a2d4b14b6af
-    new: fa68e2777cbc410fafb4e45e92222a63f6e60e57
-  - ref: refs/heads/next
-    old: 8dcb3c7628f19192dd568fbee9094a2d4b14b6af
-    new: fa68e2777cbc410fafb4e45e92222a63f6e60e57
+  - ref: refs/heads/2015-12-31/cgroupns
+    old: fc54592077533ff2ff90ed54b72bf03b4378ca9f
+    new: 6e7b669a8b48a6c3468b5f4e1a1059b8621cc4fe
