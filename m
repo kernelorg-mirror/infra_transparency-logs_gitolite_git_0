@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 03 Jan 2016 00:34:43 -0000
-Message-Id: <160433428235.22617.16302270736663214033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 03 Jan 2016 00:41:25 -0000
+Message-Id: <160433428245.22617.9783613297821079460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/kvm-arm/wsinc
-    old: 924b82915891e3fb6510bcec0f0d1dab36a55036
-    new: e91b1d06cd4dca685628357c48c2bd723c67b4d8
+  - ref: refs/heads/bleeding-edge
+    old: 46a21c3221b59ff1a7c33f86043951cbb19ba6ca
+    new: c44926266915372fb09e5394d58523fb2b52f96e
