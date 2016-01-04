@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Mon, 04 Jan 2016 19:10:25 -0000
-Message-Id: <160433429075.22617.1105071646472306954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Mon, 04 Jan 2016 19:13:17 -0000
+Message-Id: <160433429082.22617.6084145496312622881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/cgroupns.v9
-    old: 13141f6686e469cd2f7a54e39af1869cede36e45
-    new: ca859c23b7014ec8d856b839d9045dba5f5705e9
+  - ref: refs/heads/master
+    old: c83713fd96181fc6e486f05732f5b93f8a000e39
+    new: 32252e9c37e97ea5083d90d2cf194bb85a4a0cda
+  - ref: refs/tags/v129
+    old: 0000000000000000000000000000000000000000
+    new: 32252e9c37e97ea5083d90d2cf194bb85a4a0cda
