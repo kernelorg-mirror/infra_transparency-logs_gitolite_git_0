@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Mon, 04 Jan 2016 19:13:17 -0000
-Message-Id: <160433429082.22617.6084145496312622881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Mon, 04 Jan 2016 19:24:33 -0000
+Message-Id: <160433429089.22617.725262216246209016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/master
-    old: c83713fd96181fc6e486f05732f5b93f8a000e39
-    new: 32252e9c37e97ea5083d90d2cf194bb85a4a0cda
-  - ref: refs/tags/v129
-    old: 0000000000000000000000000000000000000000
-    new: 32252e9c37e97ea5083d90d2cf194bb85a4a0cda
+  - ref: refs/heads/dataplane
+    old: 9383a59330f8984df92bd0a5c1d35c231d2fb73f
+    new: 9cb29f1f4803a42594f02229b0363ee350b48d8f
