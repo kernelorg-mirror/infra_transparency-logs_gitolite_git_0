@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Mon, 04 Jan 2016 05:51:53 -0000
-Message-Id: <160433428703.22617.17300011196119209453@gitolite.kernel.org>
+Date: Mon, 04 Jan 2016 06:26:04 -0000
+Message-Id: <160433428712.22617.17910612709467342947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,15 @@ service: git-receive-pack
 user: dgc
 repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/xfs-setxattr-promotion
+  - ref: refs/heads/for-next
+    old: 4e14e49a91e18098fd8ef30743972e0c3cb727c1
+    new: 887a9f293305476865fdd1d5258c0dce3d96104f
+  - ref: refs/heads/xfs-misc-fixes-for-4.5
     old: 0000000000000000000000000000000000000000
-    new: 58f88ca2df7270881de2034c8286233a89efe71c
-  - ref: refs/tags/v4.3
+    new: a841b64df29b4c7e68ce564d752dfb2042db5404
+  - ref: refs/heads/xfs-dax-fixes-for-4.5
     old: 0000000000000000000000000000000000000000
-    new: d74151c670f51a5d1c7a5aa72dc1f3c0d90fba48
-  - ref: refs/tags/v4.3-rc6
+    new: a6d7636e8d0fd94fd1937db91d5b06a91fa85dde
+  - ref: refs/heads/xfs-torn-log-writes
     old: 0000000000000000000000000000000000000000
-    new: f00790324dc5ed1c74c6308c9e00864b6e162df8
-  - ref: refs/tags/v4.3-rc7
-    old: 0000000000000000000000000000000000000000
-    new: a5e28a33ce5244958f8a0f9e408b7191ed4a3fc1
-  - ref: refs/tags/v4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
-  - ref: refs/tags/v4.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 28e2369c64672dea3aa687008ad30e7fffbe3e6d
+    new: 35de070947570e6ce9816163563d83dac8e9b096
