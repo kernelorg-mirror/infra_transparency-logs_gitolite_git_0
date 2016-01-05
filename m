@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Tue, 05 Jan 2016 02:03:03 -0000
-Message-Id: <160433429575.22617.857320376929050849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 05 Jan 2016 02:25:15 -0000
+Message-Id: <160433429583.22617.18119207019331268622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/work.csum
-    old: f17fb3872ec6961260104f101257c27237d957f3
-    new: 429d3aefe1afc591d35a1bcc824aedb16a3abc8e
+  - ref: refs/heads/4.5/scsi-queue
+    old: 32c5844abb302e3fb1637ba6afe3d8132c64e57f
+    new: 9f042a2ff8e35d551b4459672435bbacd2df7d26
