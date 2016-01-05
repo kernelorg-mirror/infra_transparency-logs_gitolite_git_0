@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Tue, 05 Jan 2016 10:54:45 -0000
-Message-Id: <160433429846.22617.4791372482832281879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
+Date: Tue, 05 Jan 2016 10:59:52 -0000
+Message-Id: <160433429857.22617.6772595381676196726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: sumits
+repo: pub/scm/linux/kernel/git/sumits/dma-buf
 changes:
-  - ref: refs/heads/perf/dynamic-sort-v5
-    old: 744a71f378df9387f4b8504fd3dd865c1fc45a3e
-    new: ee7aecb8929df9133fadc98f9e412822d99a7985
+  - ref: refs/heads/for-next
+    old: 86ea07ca846a7c352f39dd0b7d81f15f403c7db8
+    new: 168309855a7d1e16db751e9c647119fe2d2dc878
