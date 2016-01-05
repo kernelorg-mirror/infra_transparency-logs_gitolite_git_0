@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Tue, 05 Jan 2016 13:36:59 -0000
-Message-Id: <160433430043.22617.6877068943291741564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 05 Jan 2016 13:39:16 -0000
+Message-Id: <160433430049.22617.13014701197197987324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/skl
-    old: bbe4917c054eb0a73e250c6363341e3bf6725839
-    new: 177d9f030b4eef981570fc2ef0bf9b0b922d99df
+  - ref: refs/heads/pipe
+    old: a4b17edc92f11e4c724acd4c7943f5ca6a833c1c
+    new: 0000000000000000000000000000000000000000
