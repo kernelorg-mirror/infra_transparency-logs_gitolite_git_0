@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 05 Jan 2016 11:03:35 -0000
-Message-Id: <160433429874.22617.1378768869445547740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 05 Jan 2016 11:21:21 -0000
+Message-Id: <160433429881.22617.4847021914246352132@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
   - ref: refs/heads/master
-    old: 8b7ef916893de143828d2e2670020d955887bb22
-    new: dd62675a87da03cacfc3cff79d60fa63346b91c0
+    old: add51755046d9332db3435e77daf30bf39ae1b43
+    new: f71587f901837c6771b675c7322bbdcebdee3d4d
