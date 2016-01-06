@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 06 Jan 2016 10:36:23 -0000
-Message-Id: <160433431993.22617.5122008496770677682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 06 Jan 2016 10:44:57 -0000
+Message-Id: <160433432003.22617.11522943906077878934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/irq/core
-    old: 1fd9a71076ccbcf731cf02408122600a6f2b5d17
-    new: d3b421cd07e4c0d4d6c0bbd55ca169c054fc081d
+  - ref: refs/heads/pending
+    old: 0d8374074dd01e66337881da2d894203154de499
+    new: c33e2d2d61d10fedb196acc4c64f6ac19396f382
