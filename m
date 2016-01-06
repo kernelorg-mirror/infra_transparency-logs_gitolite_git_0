@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Wed, 06 Jan 2016 16:59:45 -0000
-Message-Id: <160433432278.22617.7374537249593962130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 06 Jan 2016 17:13:06 -0000
+Message-Id: <160433432289.22617.13114728635176556387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/dataplane
-    old: c64cb06e0327118661775013e8235de2d01db592
-    new: 4d98587ca8cd6279092f97cca1dd853eb663c993
+  - ref: refs/tags/asoc-fix-v4.4-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 8a046b055f13f8e5937de29ad81587d5bb6e3f72
