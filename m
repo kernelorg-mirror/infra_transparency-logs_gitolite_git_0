@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Wed, 06 Jan 2016 05:04:51 -0000
-Message-Id: <160433431732.22617.9897797539557089061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 06 Jan 2016 05:43:41 -0000
+Message-Id: <160433431743.22617.6947488356242184678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/utils/rt-tests/rt-tests
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/devel/v0.97
-    old: fd3dde99fdaaed349c4da8879e56fc684edb2ffd
-    new: ebf50072d6f2e88891579b44dcf1debdf093cdaf
+  - ref: refs/heads/master
+    old: be78a690f50f38882220ceecda403478d477122e
+    new: 56b87180cc59136e87a20c596566790cc88544b9
