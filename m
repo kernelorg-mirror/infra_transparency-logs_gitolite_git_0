@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 06 Jan 2016 14:16:30 -0000
-Message-Id: <160433432183.22617.2095269119225094555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Wed, 06 Jan 2016 14:16:34 -0000
+Message-Id: <160433432190.22617.9298710594142203812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/next-kernel-read
-    old: b41d8e3b7a47a8c59087cd6643d22d4625d4be19
-    new: 5bee385f38c4951d43651016077903e72535d900
+  - ref: refs/heads/master
+    old: 5062ecdb662bf3aed6dc975019c53ffcd3b01d1c
+    new: ee9a7d2cb0cf1a1498478bc923d911f3d9c910ac
