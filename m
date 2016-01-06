@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 06 Jan 2016 02:07:26 -0000
-Message-Id: <160433431648.22617.14105524158055341219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Wed, 06 Jan 2016 02:16:05 -0000
+Message-Id: <160433431659.22617.11036047235356764107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/dentry_kill-3
-    old: 60942f2f235ce7b817166cdf355eed729094834d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/cgroupns.v9
+    old: df8da61e7e62cb25ba57003d28618ea2d469c531
+    new: 8ef2bf12e81c7fd490fbd8a9703c4a992c5a8939
