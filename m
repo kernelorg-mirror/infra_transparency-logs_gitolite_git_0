@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 07 Jan 2016 17:58:03 -0000
-Message-Id: <160433433744.22617.18132569528015622896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 07 Jan 2016 18:16:27 -0000
+Message-Id: <160433433754.22617.80863285460839037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/next
-    old: 17d24162cf670416f9309d2f8b99d8b71a572609
-    new: 1d6d167c2efcfe9539d9cffb1a1be9c92e39c2c0
+  - ref: refs/heads/ftrace/urgent
+    old: d2621b2c51a14007cd2ca5ec94fa20a486a31244
+    new: 049fb9bd416077b3622d317a45796be4f2431df3
