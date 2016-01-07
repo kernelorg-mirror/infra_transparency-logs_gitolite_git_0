@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 07 Jan 2016 09:46:22 -0000
-Message-Id: <160433433271.22617.7517892933865514520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 07 Jan 2016 10:17:06 -0000
+Message-Id: <160433433279.22617.10680563423695760511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/master
-    old: 3f5e60bfc9e4aaa4baa5099833ab228629be4082
-    new: e93ff1cf9aac8f97131b3101a5da240ce5f45239
+  - ref: refs/tags/next-20151001
+    old: 0f80b79e9e8c93cffdd3fa4d9f68869e0efd9f03
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20151002
+    old: 4b916b4d70911d4000e0e8122c2c5adddf2a5c8e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20151006
+    old: e287a5e0ccdcd3a5a29a2ca55cb9f30d62064b8c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20151007
+    old: 731dfe2063885753bf82fd8f3c993bbac9d54952
+    new: 0000000000000000000000000000000000000000
