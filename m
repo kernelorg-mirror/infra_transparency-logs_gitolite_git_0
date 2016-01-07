@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Thu, 07 Jan 2016 19:25:04 -0000
-Message-Id: <160433433795.22617.2880554264777131301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/misc-tests
+Date: Thu, 07 Jan 2016 19:34:26 -0000
+Message-Id: <160433433803.22617.17846239188745222552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: luto
+repo: pub/scm/linux/kernel/git/luto/misc-tests
 changes:
-  - ref: refs/tags/iommu-fixes-v4.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: b6062991956c2a61304ad51b2779e3b85555b71e
-  - ref: refs/tags/v4.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: fac30e915cefbb5cb8aeeebfc614828a90b0293b
-  - ref: refs/tags/v4.4-rc7
-    old: 0000000000000000000000000000000000000000
-    new: f5fd7e2626260acc3437bc354279fe55ba26498e
-  - ref: refs/tags/v4.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 4df2717f13a5f6b6e9c21cf3676f4863e4a0530e
+  - ref: refs/heads/master
+    old: 1cc2ec6849376c3d47378f43b5be0427e6aedcfc
+    new: 0fe666686e56d0f6f550111cb6a3303bf4826abf
