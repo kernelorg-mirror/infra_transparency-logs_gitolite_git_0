@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 07 Jan 2016 23:19:46 -0000
-Message-Id: <160433434324.22617.8417583542222140263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 07 Jan 2016 23:53:09 -0000
+Message-Id: <160433434331.22617.5255956261634709498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/perf/c2c_27
-    old: 0000000000000000000000000000000000000000
-    new: f1e77198aa04035590613bd77527f7081b4883b8
+  - ref: refs/heads/misc
+    old: 5a14ebe16f3195b4e5cdae09cc04c5aa7065acf3
+    new: abaee091a18c19ccd86feb1c8374585d82e96777
