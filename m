@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Thu, 07 Jan 2016 15:16:47 -0000
-Message-Id: <160433433574.22617.17936479570655974230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Thu, 07 Jan 2016 15:38:59 -0000
+Message-Id: <160433433583.22617.3415724412308822738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/for-next
-    old: 403c5c0650816375527a6feecfb255d9b494dda3
-    new: 525e1abc6b5a7d8bd9006de1da6e99722305ea2b
+  - ref: refs/heads/topic/reef
+    old: e9accf9f638e05118349156f60e4eaf9cfc4c33d
+    new: 518d19db763b98102d9dadd07ef6a37d60298c87
