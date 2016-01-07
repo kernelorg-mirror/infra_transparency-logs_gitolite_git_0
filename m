@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Thu, 07 Jan 2016 15:38:59 -0000
-Message-Id: <160433433583.22617.3415724412308822738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
+Date: Thu, 07 Jan 2016 16:06:23 -0000
+Message-Id: <160433433593.22617.9755723252061341885@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: tj
+repo: pub/scm/linux/kernel/git/tj/wq
 changes:
-  - ref: refs/heads/topic/reef
-    old: e9accf9f638e05118349156f60e4eaf9cfc4c33d
-    new: 518d19db763b98102d9dadd07ef6a37d60298c87
+  - ref: refs/heads/for-4.5
+    old: 82607adcf9cdf40fb7b5331269780c8f70ec6e35
+    new: 6201171e3b2c02992e62448636631a0dfe4e9d20
+  - ref: refs/heads/for-next
+    old: 82607adcf9cdf40fb7b5331269780c8f70ec6e35
+    new: 6201171e3b2c02992e62448636631a0dfe4e9d20
