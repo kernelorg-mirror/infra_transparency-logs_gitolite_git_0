@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 07 Jan 2016 20:33:48 -0000
-Message-Id: <160433433825.22617.8256890856210535665@gitolite.kernel.org>
+Date: Thu, 07 Jan 2016 20:33:52 -0000
+Message-Id: <160433433833.22617.16040087724213636464@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: ee9a7d2cb0cf1a1498478bc923d911f3d9c910ac
-    new: b06f3a168cdcd80026276898fd1fee443ef25743
+  - ref: refs/heads/arm/atag-stack-protector
+    old: 4e05612af2f2ea7966428ed39c1970dae37aaf86
+    new: 51c1f768281955db92c69654253736b6b9a84d5c
