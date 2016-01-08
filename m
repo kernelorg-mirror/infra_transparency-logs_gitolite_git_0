@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 08 Jan 2016 01:27:22 -0000
-Message-Id: <160433434719.22617.8622822098880008136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 08 Jan 2016 01:34:17 -0000
+Message-Id: <160433434726.22617.6166285392153618455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 7ae6cfe8d24681bea5a4a4b7a04915ac08c09ba5
-    new: 35f8679f577ae5673a778598bcbe7b45cbec8923
-  - ref: refs/heads/next
-    old: 7ae6cfe8d24681bea5a4a4b7a04915ac08c09ba5
-    new: 35f8679f577ae5673a778598bcbe7b45cbec8923
+  - ref: refs/heads/rawhide
+    old: 76bd963611cdc789923acfd12d3ae4595914fe6e
+    new: b6a55385e09a098a920d037beb67dc520287ced8
+  - ref: refs/tags/kernel-4.4.0-0.rc8.git2.1.fc24
+    old: 0000000000000000000000000000000000000000
+    new: b6a55385e09a098a920d037beb67dc520287ced8
