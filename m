@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 08 Jan 2016 00:32:17 -0000
-Message-Id: <160433434485.22617.4550678367582601085@gitolite.kernel.org>
+Date: Fri, 08 Jan 2016 00:32:25 -0000
+Message-Id: <160433434494.22617.16352152074336181690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kspp/lkdtm-atomics
-    old: 409f40e594822fb0bdbd12543b21123213dc9da2
-    new: 1f20e2d3adcf4b2c69abfc1a5d1ad68036c989e7
+  - ref: refs/heads/kspp/postinit-readonly
+    old: fea4eaa8978ca4d285097a4e76668d2af95e3f4a
+    new: c343c1c4c048a07d84c3d8fa233e2fcc5475e443
