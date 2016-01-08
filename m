@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Fri, 08 Jan 2016 01:16:07 -0000
-Message-Id: <160433434704.22617.9398529366217039928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Fri, 08 Jan 2016 01:23:27 -0000
+Message-Id: <160433434712.22617.7563278412014418520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
   - ref: refs/heads/master
-    old: ca262b1d2a56543af934e6b83b3ffef745164f48
-    new: 18db96f3a990402aa99f43adfb442d456d5d80e9
+    old: 2cf2cd60d4dcc96fe06b46542bb2af1e15fa82ee
+    new: 4c51a3dac79036ce783eccf65f4a381fdf914797
