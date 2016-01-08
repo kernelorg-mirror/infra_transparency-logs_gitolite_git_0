@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Fri, 08 Jan 2016 22:23:45 -0000
-Message-Id: <160433435979.22617.15667465958035298620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 08 Jan 2016 22:24:29 -0000
+Message-Id: <160433435986.22617.878979542518170495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/4.5/scsi-queue
-    old: d63c7dd5bcb9441af0526d370c43a65ca2c980d9
-    new: a290dd57926cb0c54eec7ea506885119e296b755
+  - ref: refs/heads/samsung/clk-exynos
+    old: 0000000000000000000000000000000000000000
+    new: 94af7a3c310f5877dc6f756179b92f24f89a9b08
