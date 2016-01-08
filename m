@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Fri, 08 Jan 2016 21:46:53 -0000
-Message-Id: <160433435940.22617.13203386864396675316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesper/cris
+Date: Fri, 08 Jan 2016 21:47:23 -0000
+Message-Id: <160433435946.22617.2352246462677391710@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: jesper
+repo: pub/scm/linux/kernel/git/jesper/cris
 changes:
-  - ref: refs/heads/mcsafev8
-    old: 0000000000000000000000000000000000000000
-    new: 19f6403f2b04d3448ed2ac958e656645d8b6e70c
+  - ref: refs/heads/for-linus
+    old: 4247896f4b8bdbe2c9a03c2f713b636e94eab210
+    new: f9f3f864b5e8c09d7837d8980edba4ad52969819
