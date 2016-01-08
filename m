@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 08 Jan 2016 16:29:54 -0000
-Message-Id: <160433435517.22617.11032642219002647737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Fri, 08 Jan 2016 16:32:59 -0000
+Message-Id: <160433435524.22617.6556451160040342008@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/for-4.5
-    old: 6863caaf15fce962db0387e852b26d9fbf206cfe
-    new: 6ca92dd7aff899777a3081c5948409f4bdef7d38
-  - ref: refs/heads/for-next
-    old: c949ddaef7fd8877be33ca2e00e9b73209c46564
-    new: 53d3e2e961808db3c62e3351a8aaf67ec497eabd
+  - ref: refs/heads/next-kernel-read
+    old: 5bee385f38c4951d43651016077903e72535d900
+    new: 274d621fd48eb8abd49069bcdc3d8f4b9fb1bd63
