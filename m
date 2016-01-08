@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 08 Jan 2016 13:44:53 -0000
-Message-Id: <160433435377.22617.5988538274625217967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Fri, 08 Jan 2016 13:44:39 -0000
+Message-Id: <160433435384.22617.11174675025160937113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/topic/loopback
-    old: 1e8db97f0e5205c0f6fd20c9a4f38cd871bc467f
-    new: 8caad1da223c361e2804b76d68405b1abe7886ff
-  - ref: refs/heads/topic/atmel
-    old: 0000000000000000000000000000000000000000
-    new: 3fe5e14919b7ef2792aed8cacd7d1ae3e30adcd2
-  - ref: refs/heads/topic/sunxi
-    old: 0000000000000000000000000000000000000000
-    new: 218e0b575ffe6de1c93249871b25bbf570fe1cb5
+  - ref: refs/heads/master
+    old: e6ae6168051a0a2895244a657f484b2b1cc586d2
+    new: e597fba3f82997fac352bf93aff803d9b30484ff
