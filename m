@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sat, 09 Jan 2016 05:12:55 -0000
-Message-Id: <160433436269.22617.11755920139719524240@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Sat, 09 Jan 2016 06:46:47 -0000
+Message-Id: <160433436276.22617.10349126228265218769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/tty-next
-    old: ff1cab374ad98f4b9f408525ca9c08992b4ed784
-    new: 041497eb721ddbdc1e690316976dd8ba7bc136a2
+  - ref: refs/heads/skl_us_ww2
+    old: c4b224073a885063bd05f71384ae7107ffba83b8
+    new: e200cfb1a7fe8f20f0dc2c756ec372558d296b5f
