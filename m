@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sat, 09 Jan 2016 16:52:03 -0000
-Message-Id: <160433436407.22617.15817405218820989072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 09 Jan 2016 16:59:38 -0000
+Message-Id: <160433436414.22617.2582622456248315470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 745772dddc683484722436cc3ea0b43019c5f08d
-    new: ec81159be730ed4eff63bf0f256928186aef20bb
+  - ref: refs/heads/testing
+    old: c0559ae2fb91fc558d0eb390c17d32d6c309fb06
+    new: dda02e62d56ae39f13936976590bd56a9a1145c4
