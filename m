@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Mon, 11 Jan 2016 10:45:46 -0000
-Message-Id: <160433437642.22617.4001125629603053206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 11 Jan 2016 10:53:26 -0000
+Message-Id: <160433437649.22617.17858610713328344787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: ee65ad0e2a9e5c1a61f86be9365c17f4fddb3818
-    new: 60d613d6aef4ae49988eeb3ad38af948c561db1e
+  - ref: refs/heads/perf/fixes
+    old: 82cdb22e1ee50dd7f3aad57422cce2ff215d5b5f
+    new: 0000000000000000000000000000000000000000
