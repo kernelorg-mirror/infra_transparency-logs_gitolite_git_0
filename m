@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 11 Jan 2016 13:31:28 -0000
-Message-Id: <160433437911.22617.12905437899385456835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 11 Jan 2016 13:54:08 -0000
+Message-Id: <160433437920.22617.11016466082532148381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/arm/netwinder
-    old: 58139ad5272bceae5b406cd805bc91d62bb1dbcf
-    new: 8250ac2b70bbfbb27a38d3007614db65d833b87a
+  - ref: refs/heads/topic/fsl-ssi
+    old: 9f2d0be4c64f96ac575d164ede47becec1eececf
+    new: f51e3d5372b4bf80006cdc1694a7656aba7c9b58
