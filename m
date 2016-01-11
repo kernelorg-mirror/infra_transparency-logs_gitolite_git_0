@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 11 Jan 2016 12:43:38 -0000
-Message-Id: <160433437810.22617.1009721601373415574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Mon, 11 Jan 2016 12:55:38 -0000
+Message-Id: <160433437818.22617.705269240484316139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/heads/master
-    old: d64b286a9ae59293e43f20f23ca5e63bc7a1638e
-    new: 4c30a11d5fa84ebfdd3a8f05fa4ba1c16c074f43
+  - ref: refs/tags/media/v4.5-1
+    old: ae144224e7c1f5d0efcc10b6ba75d8ed4d0216b5
+    new: fa70140fd262a3e40cb10cc6edfa09037c9f66e9
