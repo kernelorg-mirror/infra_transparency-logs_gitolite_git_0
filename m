@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 11 Jan 2016 23:09:43 -0000
-Message-Id: <160433439191.22617.6264217761495157433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 11 Jan 2016 23:37:14 -0000
+Message-Id: <160433439201.22617.4040216212313333891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/mmap-clear-setid/delayed
-    old: dc16187f53329b6a88e4b3041f1ec9ed054ee220
-    new: 7c2ff9c7c2c22ee2ed9356c983f1321a10cbbed9
+  - ref: refs/heads/master
+    old: ddf1d6238dd13a3bd948e8fcb1109798ef0af49b
+    new: af345201ea948d0976d775958d8aa22fe5e5ba58
