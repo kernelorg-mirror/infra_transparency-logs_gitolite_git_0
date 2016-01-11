@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Mon, 11 Jan 2016 16:03:22 -0000
-Message-Id: <160433438125.22617.17122497633335525655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 11 Jan 2016 16:13:57 -0000
+Message-Id: <160433438134.22617.16992420068958694069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/hdmi/skl_us_ww2
-    old: 0000000000000000000000000000000000000000
-    new: 8e31174e6feac2704d6115e13481094547cdb7c1
+  - ref: refs/heads/for-next
+    old: 0aa267547b9789674bbf437c877393a435b409ae
+    new: fe7008fb35607f6b554b8a68e0310ae557d0a297
