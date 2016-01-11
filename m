@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 11 Jan 2016 13:28:33 -0000
-Message-Id: <160433437903.22617.2524519425260525839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 11 Jan 2016 13:31:28 -0000
+Message-Id: <160433437911.22617.12905437899385456835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/arm64/pagetable-rework
-    old: 533a7bfcc47af5577fb13e6a7d1a276be8ab1306
-    new: 453f1bc3bd4290f076273aeb10013df3c5cebe9e
+  - ref: refs/heads/arm/netwinder
+    old: 58139ad5272bceae5b406cd805bc91d62bb1dbcf
+    new: 8250ac2b70bbfbb27a38d3007614db65d833b87a
