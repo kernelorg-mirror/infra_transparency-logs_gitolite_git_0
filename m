@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 11 Jan 2016 10:43:56 -0000
-Message-Id: <160433437634.22617.1407810930871497279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Mon, 11 Jan 2016 10:45:46 -0000
+Message-Id: <160433437642.22617.4001125629603053206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 526c0ab13672fa2ec0fddb7efa9a7797e11fddea
-    new: 152628e86822893f9618aaf26f4ff3cc33f4fb96
+  - ref: refs/heads/for-backlight-next
+    old: ee65ad0e2a9e5c1a61f86be9365c17f4fddb3818
+    new: 60d613d6aef4ae49988eeb3ad38af948c561db1e
