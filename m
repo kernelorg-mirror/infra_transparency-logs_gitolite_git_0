@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
-Date: Mon, 11 Jan 2016 20:49:03 -0000
-Message-Id: <160433438518.22617.4763679382910285832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 11 Jan 2016 20:54:17 -0000
+Message-Id: <160433438525.22617.7305135920612008865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/uml
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/has_iomem
-    old: 0000000000000000000000000000000000000000
-    new: f14e99a00762fc4ab32a6615c87426ced6b6d817
+  - ref: refs/tags/driver-core-4.4-rc1
+    old: b34cc135bf647f5b785c7de2b31d79e2cdfb15c8
+    new: 0000000000000000000000000000000000000000
