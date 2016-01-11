@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 11 Jan 2016 19:38:56 -0000
-Message-Id: <160433438453.22617.15715883581829863873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 11 Jan 2016 19:52:48 -0000
+Message-Id: <160433438464.22617.14679409072257755652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/rtc-next
-    old: c4c23f58a96dcce177c996511363b85bf114ae8f
-    new: 079062b28fb4c58e30d024fdf974e00de53158fd
+  - ref: refs/tags/dm-4.5-changes
+    old: 0000000000000000000000000000000000000000
+    new: fea16187f077a25f49bd9a3a8f9e8f0d0b73f542
+  - ref: refs/tags/v4.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
