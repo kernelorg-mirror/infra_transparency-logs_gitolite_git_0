@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Mon, 11 Jan 2016 15:57:26 -0000
-Message-Id: <160433438107.22617.4670352816932545171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Mon, 11 Jan 2016 16:02:07 -0000
+Message-Id: <160433438115.22617.7387661285479778720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-v2r11
-    old: 0000000000000000000000000000000000000000
-    new: 981aac48253ab5932265ddfb17531e8664399880
+  - ref: refs/heads/skl_us_ww2
+    old: e200cfb1a7fe8f20f0dc2c756ec372558d296b5f
+    new: 8c1cd5bc8149b7caa3fa69ef094848c3b794fbf9
