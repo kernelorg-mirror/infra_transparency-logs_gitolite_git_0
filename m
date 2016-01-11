@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 11 Jan 2016 20:02:23 -0000
-Message-Id: <160433438481.22617.7712513208885315629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 11 Jan 2016 20:06:31 -0000
+Message-Id: <160433438488.22617.8589859460968222629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/dev-queue
-    old: 15281cc37cd55c71869a585c709282f0fd09af6f
-    new: 9898e14d113bdc5a224274759dfeb290e3339f04
+  - ref: refs/heads/wip-luks2
+    old: 7a347580d0eff630467c4ac4ad473e9d167295ef
+    new: 01c4e122eee658e3c198509db789b487de2c2092
