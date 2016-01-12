@@ -1,85 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 12 Jan 2016 18:19:19 -0000
-Message-Id: <160433440222.22617.16059350036671767771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 12 Jan 2016 18:26:14 -0000
+Message-Id: <160433440232.22617.8526514049975925718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/gfs2-merge-window
-    old: 84cf15b500779c5a11e23009bf666bdb4cc8272c
-    new: e4798d750fb4caf5b6068557a8de980ff49da32d
-  - ref: refs/tags/next-20151110
+  - ref: refs/heads/for-next
+    old: 504d0876a9ca4a9330bb2aac6f6b1b825ad752fe
+    new: 3afc02d0a2986e1933a28158afbeddcf53d39f93
+  - ref: refs/heads/late/tegra
     old: 0000000000000000000000000000000000000000
-    new: 0c2a29cc632d52fbcb733ffc4c29b491d40dc2aa
-  - ref: refs/tags/next-20151111
+    new: 5f4900bd8e2528ff783e329b193bfe8ce5638a98
+  - ref: refs/heads/tegra/dt
     old: 0000000000000000000000000000000000000000
-    new: c85ae444b663c5be5cd86c48235d22ad69ce5954
-  - ref: refs/tags/next-20151116
+    new: 336f79c7b6d7d04f7dad0361b9f4c8995107c062
+  - ref: refs/heads/tegra/soc
     old: 0000000000000000000000000000000000000000
-    new: 0032bd326d3f891513b2e4e847bfabc4b1d3c65b
-  - ref: refs/tags/next-20151117
-    old: 0000000000000000000000000000000000000000
-    new: 9877227d10de47fda95a5fbb72003ab6dc4324c6
-  - ref: refs/tags/next-20151119
-    old: 0000000000000000000000000000000000000000
-    new: 96b8b056850ff9b8df4dff5a96398d14691d9221
-  - ref: refs/tags/next-20151124
-    old: 0000000000000000000000000000000000000000
-    new: c0d21a5189980c02a783a95fd69d80f18e328009
-  - ref: refs/tags/next-20151202
-    old: 0000000000000000000000000000000000000000
-    new: 739d345f3df7dcbaac12f85ff9708750494a0f4b
-  - ref: refs/tags/next-20151209
-    old: 0000000000000000000000000000000000000000
-    new: 194a33675b7dacd957350186461e3e9e0654dde1
-  - ref: refs/tags/next-20151214
-    old: 0000000000000000000000000000000000000000
-    new: 5a86b1a3ad75eaf3fcc356dbe35eea5d49e5d7d6
-  - ref: refs/tags/next-20151216
-    old: 0000000000000000000000000000000000000000
-    new: a2325ee69133d239d36339223c80020c9878b979
-  - ref: refs/tags/next-20151218
-    old: 0000000000000000000000000000000000000000
-    new: d2b5abd8fbd99fad457cd32880d6228e0e3d8080
-  - ref: refs/tags/next-20151222
-    old: 0000000000000000000000000000000000000000
-    new: b928130cea82176a24298c7c353a8a9c5fc8e7e0
-  - ref: refs/tags/next-20160111
-    old: 0000000000000000000000000000000000000000
-    new: 074e5c1c62ea6aa33813c93485e7d9343a548a61
-  - ref: refs/tags/next-20160112
-    old: 0000000000000000000000000000000000000000
-    new: 0ec3a08b4f223cb76fac27377306228090c83dee
-  - ref: refs/tags/v4.4
-    old: 0000000000000000000000000000000000000000
-    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
-  - ref: refs/tags/v4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
-  - ref: refs/tags/v4.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 28e2369c64672dea3aa687008ad30e7fffbe3e6d
-  - ref: refs/tags/v4.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5da763dbd025698748c4f98be1f39a65f38a329e
-  - ref: refs/tags/v4.4-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
-  - ref: refs/tags/v4.4-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 75ac92eafc98c67b69a06e5e9f7847a2ed7fa0c8
-  - ref: refs/tags/v4.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: fac30e915cefbb5cb8aeeebfc614828a90b0293b
-  - ref: refs/tags/v4.4-rc7
-    old: 0000000000000000000000000000000000000000
-    new: f5fd7e2626260acc3437bc354279fe55ba26498e
-  - ref: refs/tags/v4.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 4df2717f13a5f6b6e9c21cf3676f4863e4a0530e
+    new: a262e87ff354f12447bb6268bd63edf7ba1c20e0
