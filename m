@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Tue, 12 Jan 2016 12:48:36 -0000
-Message-Id: <160433439885.22617.2745516809437857588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 12 Jan 2016 13:15:05 -0000
+Message-Id: <160433439892.22617.5153309728359754193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 69d4bf751641520f5b2d8e3f160c63c8966fcd8b
-    new: 932ba2d2f530cc870a6a59b7da27a9cd69a535dc
+  - ref: refs/heads/next
+    old: da3f7ca3e85642627a8db37ba337eb5f424339f1
+    new: 45bdbcfdf241149642fb6c25ab0c209d59c371b7
+  - ref: refs/heads/queue
+    old: ac3e5fcae8ca658e7dcc3fdcd50af7e4779f58c1
+    new: 45bdbcfdf241149642fb6c25ab0c209d59c371b7
