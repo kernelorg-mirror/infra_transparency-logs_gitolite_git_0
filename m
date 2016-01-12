@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 12 Jan 2016 09:51:27 -0000
-Message-Id: <160433439610.22617.9824277118121302247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 12 Jan 2016 09:53:09 -0000
+Message-Id: <160433439620.22617.12332424612319778752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/perf/fixes
+  - ref: refs/tags/regulator-v4.5
     old: 0000000000000000000000000000000000000000
-    new: d4b30126764a4b1f322dfcbb03a39349b642c66f
+    new: a6fb1fc8c5c4a1102c7992fea9675cf0d88b7bdc
