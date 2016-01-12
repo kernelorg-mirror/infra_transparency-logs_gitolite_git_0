@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 12 Jan 2016 17:59:23 -0000
-Message-Id: <160433440182.22617.9780155793984637089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 12 Jan 2016 18:07:24 -0000
+Message-Id: <160433440191.22617.6417834647038304059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 953137c531de7e2cba18535f8ff0fdd3b642af0c
-    new: 511ac2f02daafe2d1a652cdeeacf342a5f01d643
+  - ref: refs/heads/topic/max8973
+    old: 0e3571989d329ea7d356c0e29e267df0567f5165
+    new: 0000000000000000000000000000000000000000
