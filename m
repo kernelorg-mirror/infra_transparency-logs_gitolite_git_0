@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Tue, 12 Jan 2016 00:55:21 -0000
-Message-Id: <160433439309.22617.5929572416807388019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Tue, 12 Jan 2016 01:37:29 -0000
+Message-Id: <160433439318.22617.17639970437598849761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/mcsafev9
-    old: 0000000000000000000000000000000000000000
-    new: 9b7c900937b2b5b276ed3b19c5bd5846ca9dc418
+  - ref: refs/heads/master
+    old: 1379d8165d87f11ee6123d11e39153e0665a010f
+    new: 953137c531de7e2cba18535f8ff0fdd3b642af0c
