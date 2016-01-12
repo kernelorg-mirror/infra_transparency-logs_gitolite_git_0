@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 12 Jan 2016 05:38:59 -0000
-Message-Id: <160433439468.22617.1280279656395158095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 12 Jan 2016 06:19:54 -0000
+Message-Id: <160433439478.22617.17762956291470786587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc
-    new: 2c487121e3c4f87e82cff493872675bde52e47fc
+  - ref: refs/heads/test/hdmi-jack
+    old: 4f3776c683089199954a30d8a187ecd8ac6904e6
+    new: 53121b21ee2a687a89a63d4ac78ecf89ee124167
+  - ref: refs/heads/topic/hda-mst
+    old: 54744e5653818af98a4c05ea9678b0cffebfca6e
+    new: 9aa65e2388b54d79ba38038ac72a73aba3a15852
