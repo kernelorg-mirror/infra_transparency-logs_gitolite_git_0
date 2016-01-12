@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Tue, 12 Jan 2016 13:23:28 -0000
-Message-Id: <160433439899.22617.15007213594601574718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 12 Jan 2016 14:07:05 -0000
+Message-Id: <160433439908.22617.4258709554464503644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: 9f47e11b9e3169ff4cb35b3cdac0e0f7c2fcfe27
-    new: cd7e98414462b9db70067ac29896c58210b13b69
+  - ref: refs/heads/test/l2c-odroid-error-msg
+    old: 354a68fe9aaee20ff95d84b7a122fae9596e8875
+    new: 47801437b0fb49163b49004508a33a264b788c08
