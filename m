@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
-Date: Tue, 12 Jan 2016 20:22:04 -0000
-Message-Id: <160433440359.22617.1511551831467809569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Tue, 12 Jan 2016 20:25:57 -0000
+Message-Id: <160433440369.22617.7366224053992590220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/uml
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/for-linus-4.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3e46b25376321db119bc8507ce8c8841c580e736
+  - ref: refs/heads/master
+    old: 511ac2f02daafe2d1a652cdeeacf342a5f01d643
+    new: 750fecd13b831516a25999719f337c9e94c002f6
