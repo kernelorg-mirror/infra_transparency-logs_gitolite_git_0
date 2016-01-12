@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 12 Jan 2016 14:40:59 -0000
-Message-Id: <160433439942.22617.9704501746941364031@gitolite.kernel.org>
+Date: Tue, 12 Jan 2016 14:41:11 -0000
+Message-Id: <160433439949.22617.1514942513388939319@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,15 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: a5e90b1b075f89f084047628d4ef181aded0bbfb
-    new: 03891f9c853d5c4473224478a1e03ea00d70ff8d
-  - ref: refs/heads/realview-pb11mp
-    old: 8570777e58c2e6ddc2da542f729f5ec7ede03662
-    new: bbd34493df7c568def1c456a655d0c96a48b50d8
-  - ref: refs/heads/versatile-clcd
+  - ref: refs/tags/v4.4
     old: 0000000000000000000000000000000000000000
-    new: 9c0fa47f04e256ab77cc53ae1c187c5e45648433
+    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
+  - ref: refs/tags/v4.4-rc6
+    old: 0000000000000000000000000000000000000000
+    new: fac30e915cefbb5cb8aeeebfc614828a90b0293b
+  - ref: refs/tags/v4.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: f5fd7e2626260acc3437bc354279fe55ba26498e
+  - ref: refs/tags/v4.4-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 4df2717f13a5f6b6e9c21cf3676f4863e4a0530e
