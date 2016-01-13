@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Wed, 13 Jan 2016 11:09:52 -0000
-Message-Id: <160433441107.22617.8938234698900699223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 13 Jan 2016 11:38:30 -0000
+Message-Id: <160433441114.22617.9401930190913854741@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/sync
-    old: c5957dc835bdb4ea54dca93fcea44dd1a7e554df
-    new: 10fac110350d2c35aedca135e5b9dce891ec8443
+  - ref: refs/heads/wip-luks2
+    old: 01c4e122eee658e3c198509db789b487de2c2092
+    new: a6c2d239303a4d375589a4960e2ee8dda37ff1d5
