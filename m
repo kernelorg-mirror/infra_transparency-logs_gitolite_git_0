@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Wed, 13 Jan 2016 20:49:53 -0000
-Message-Id: <160433441649.22617.11819127564501310178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 13 Jan 2016 20:53:42 -0000
+Message-Id: <160433441659.22617.18162749241820000081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/libnvdimm-for-4.5
-    old: 60d1aca565ef5e9781a5600fd8e40b9e75a3021a
-    new: 3c3fa13d2010f7fb886a8565afbded871c15523a
+  - ref: refs/heads/master
+    old: 9d367eddf363553c7668ba92c3b9d187ec4f71f7
+    new: 725da8dee445662beea77d3f42c3f4c79f7a7a0e
