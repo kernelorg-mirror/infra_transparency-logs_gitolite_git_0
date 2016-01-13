@@ -1,130 +1,85 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 12 Jan 2016 23:34:55 -0000
-Message-Id: <160433440644.22617.6846148099445152340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 13 Jan 2016 00:08:36 -0000
+Message-Id: <160433440655.22617.2022913930442613636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/v3.2-rt-rebase
-    old: 990858a55976e7701718911eb94fce5411e8509e
-    new: bce71f5e07ea7967d6bff8985f5aaf49b0b3a9a7
-  - ref: refs/tags/v2.6.32.69
+  - ref: refs/heads/acpi-assorted
+    old: e58d154b60488a67278d4d54853ef04d30b06251
+    new: a84bc8cfb2f2e2bb59f2ebdf531464c547f5026f
+  - ref: refs/heads/acpi-bus
+    old: bcb2b0b2bae2de744223c68521cd51c57feb486c
+    new: 76c599bcab26795b0669694e1e32a78274cb901b
+  - ref: refs/heads/acpi-osl
+    old: 8c01275e0cdf1959aa25c322fd5870c097733195
+    new: 9d128ed17c672b1dffde4a328e9b3ee26d87a8f0
+  - ref: refs/heads/acpi-pci
+    old: 727ae8be30b428082d3519817f4fb98b712d457d
+    new: 45288978859119c019eff93f0cb838a0de100bcc
+  - ref: refs/heads/acpi-pm
+    old: e91a398c31cef2d51786642e372c503cd43fba90
+    new: cd7f84c02825cfca6cc86826395167479bdc1a05
+  - ref: refs/heads/acpi-pnp
+    old: 0294112ee3135fbd15eaa70015af8283642dd970
+    new: 38a234b9f08883bbcb475b798e0a3d6b44bd37d7
+  - ref: refs/heads/acpi-scan
+    old: 6a0d12ef993c5291047d72e88d73d0aa2b967335
+    new: edc345d88462c78cd43d44e38efc9cadae4266f1
+  - ref: refs/heads/acpi-soc
+    old: b00855aecbb166428c67b26e1bfeb675463a0212
+    new: d35818a9153e7f230fd65dc935e001a1b9bc08ff
+  - ref: refs/heads/acpi-video
+    old: 86f98a3abb237d95fddf2ec857df5a3ac6d71752
+    new: aecbd9b1bff6afbe349921b406b99d285b412820
+  - ref: refs/heads/acpica
+    old: 1170419496ae333fff1c2e8ca7dccf9a412e97c1
+    new: e3e9b577b477edbf50e6c1f93beee89f450f2b68
+  - ref: refs/heads/device-properties
+    old: 64031e3e8a5c042840c5123af695eec89f9e6a24
+    new: f6740c1899d2ee2c4c9ec5301d4b712d4e706a79
+  - ref: refs/heads/pm-cpufreq
+    old: a7def561c2ad8572c5d016ac96949e5e9999965f
+    new: a032d2de0b5f17631844b34481c61cb799d0af6b
+  - ref: refs/heads/pm-cpuidle
+    old: 54c0a8a8f5079de866f99d6f0e782c7857511b10
+    new: 84599238ea78d98136fc6f6239a14083128ecf8b
+  - ref: refs/heads/pm-domains
+    old: ffe12855a5f7f195589130197558e6a5c276caa4
+    new: e219aafe50fd546b8686582ddbafd24c3c2eda04
+  - ref: refs/heads/pm-opp
+    old: 0597e818501f595090a49a1779ab6ec377051b11
+    new: 5ff24d601092b222340b28466e263b1c4559407e
+  - ref: refs/heads/pm-pci
+    old: 06bf403de344a8a0811ebd24992d2a08022c5225
+    new: 76fc35ddf8c075aa0e3f52384591d613b906ebb6
+  - ref: refs/heads/pm-sleep
+    old: 6f9b36cd2497660e254c67ed131f0b297ed8bf40
+    new: a1e9ca6967d68209c70e616a224efa89a6b86ca6
+  - ref: refs/heads/pm-tools
+    old: 5369a21e3f26ef9d2bf6ea1b322d6899a4ed08e0
+    new: e98f033f94f385a9cf498d4e9f2ac1e6198b545a
+  - ref: refs/heads/pnp
+    old: fac69a2bc8278e209cd6e2ef3585f751cc034b00
+    new: e0f03e87fc6f27a8af9896f430f2945b3b1664c0
+  - ref: refs/heads/powercap
+    old: 79a21dbfae3cd40d5a801778071a9967b79c2c20
+    new: 600c395bf6c4e44ec831e850d7f93ce53d7373be
+  - ref: refs/heads/acpi-debug
     old: 0000000000000000000000000000000000000000
-    new: 9385380b76cb41c6351d51d1dc1ef2da652cd9c2
-  - ref: refs/tags/v3.10.94
+    new: 59adb3988ebeec012343317ac783d6a7935e0c83
+  - ref: refs/heads/acpi-irq
     old: 0000000000000000000000000000000000000000
-    new: f1b522beb5863885f534dd2056e116978a62b77d
-  - ref: refs/tags/v3.10.94-rt102
+    new: 33ada67da352e138b6dbb372dccad6c3f13b15b2
+  - ref: refs/heads/pm-core
     old: 0000000000000000000000000000000000000000
-    new: 96c89cfc7fd8cc310a7cac9f3d80ab1803ab0faa
-  - ref: refs/tags/v3.10.94-rt102-rebase
+    new: 4295733eee4e69eda432d95765b7762dc6013271
+  - ref: refs/tags/pm+acpi-4.5-rc1-1
     old: 0000000000000000000000000000000000000000
-    new: 360d1efbdc6a246dc172efcc89ef7bf54081aae1
-  - ref: refs/tags/v3.12.51
-    old: 0000000000000000000000000000000000000000
-    new: c4896fd1d155a06ba4ac9ac54d5d85381975cee8
-  - ref: refs/tags/v3.12.51-rt69
-    old: 0000000000000000000000000000000000000000
-    new: b78d1a26b6d7e94bcd1dea696e0307cc212415f1
-  - ref: refs/tags/v3.12.52
-    old: 0000000000000000000000000000000000000000
-    new: 76a782f84addf0e08570c4ce22a40750e6973549
-  - ref: refs/tags/v3.12.52-rt70
-    old: 0000000000000000000000000000000000000000
-    new: 27ada1c26395f48aee8e6fcb7516b636686ff824
-  - ref: refs/tags/v3.12.52-rt70-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 0c30fa0032e2c3e5fc76cf620634b37fa75dbd74
-  - ref: refs/tags/v3.14.58
-    old: 0000000000000000000000000000000000000000
-    new: e9123a60f3a614bb38c4e3f22b4bbb885c01637e
-  - ref: refs/tags/v3.14.58-rt59
-    old: 0000000000000000000000000000000000000000
-    new: 484da1b4a13fe21065101781abe409909f719c28
-  - ref: refs/tags/v3.14.58-rt59-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 0a373d6906a6cfc958114534ec7a782607a0faca
-  - ref: refs/tags/v3.18.25
-    old: 0000000000000000000000000000000000000000
-    new: b4eeea6ba290e65f9ac0e82f35d01452ad6acf3a
-  - ref: refs/tags/v3.18.25-rt23
-    old: 0000000000000000000000000000000000000000
-    new: 61269b0e07b6d38fb9f605d0cc82c96bd0ec3dff
-  - ref: refs/tags/v3.18.25-rt23-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 41606d9837f06dcabdb3b7af4fb2598dab475e2c
-  - ref: refs/tags/v3.2.73
-    old: 0000000000000000000000000000000000000000
-    new: a4e08522d2c6899fc63c49289958354a7c7181fb
-  - ref: refs/tags/v3.2.73-rt106
-    old: 0000000000000000000000000000000000000000
-    new: a63cbcbc75adb8a282df0282392b3b81af6d714f
-  - ref: refs/tags/v3.2.74
-    old: 0000000000000000000000000000000000000000
-    new: ab032b31042185c992fed5430a30b97316288aff
-  - ref: refs/tags/v3.2.74-rt107
-    old: 0000000000000000000000000000000000000000
-    new: a5cd2d4d2c7a9aba2e35a84d586bf39f9edee623
-  - ref: refs/tags/v3.2.75
-    old: 0000000000000000000000000000000000000000
-    new: 7d6822fa128046c044ed4dfd79929827c0bc7425
-  - ref: refs/tags/v3.2.75-rt108
-    old: 0000000000000000000000000000000000000000
-    new: cbafb2add4414ef39b17d55e972957234d3060a5
-  - ref: refs/tags/v3.2.75-rt108-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 298b5e0fff2dd4eb87c77e0e167952d7883fe9bb
-  - ref: refs/tags/v4.1.14
-    old: 0000000000000000000000000000000000000000
-    new: 3857627685fd7c70bc25b74d697d22dfaa201741
-  - ref: refs/tags/v4.1.15
-    old: 0000000000000000000000000000000000000000
-    new: b2e2c3b3f60d1034f74b22d9270855676f3050d6
-  - ref: refs/tags/v4.2.7
-    old: 0000000000000000000000000000000000000000
-    new: 203b3fb9398fc1c84d2885a3475901dbcfb4833a
-  - ref: refs/tags/v4.2.8
-    old: 0000000000000000000000000000000000000000
-    new: 4b2e9376f784d7b12fb78002a88eeb3dfbe9d763
-  - ref: refs/tags/v4.3.1
-    old: 0000000000000000000000000000000000000000
-    new: 0d91fc16ab3105fbdf6ec5ee85c7dac141e038ee
-  - ref: refs/tags/v4.3.2
-    old: 0000000000000000000000000000000000000000
-    new: 8f241e8b72dc85afab22b536abd3e00ceac2d60d
-  - ref: refs/tags/v4.3.3
-    old: 0000000000000000000000000000000000000000
-    new: 09f6b0600c331c69cdc8ba5d9152fe171745d8fd
-  - ref: refs/tags/v4.4
-    old: 0000000000000000000000000000000000000000
-    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
-  - ref: refs/tags/v4.4-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
-  - ref: refs/tags/v4.4-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 28e2369c64672dea3aa687008ad30e7fffbe3e6d
-  - ref: refs/tags/v4.4-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 5da763dbd025698748c4f98be1f39a65f38a329e
-  - ref: refs/tags/v4.4-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
-  - ref: refs/tags/v4.4-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 75ac92eafc98c67b69a06e5e9f7847a2ed7fa0c8
-  - ref: refs/tags/v4.4-rc6
-    old: 0000000000000000000000000000000000000000
-    new: fac30e915cefbb5cb8aeeebfc614828a90b0293b
-  - ref: refs/tags/v4.4-rc7
-    old: 0000000000000000000000000000000000000000
-    new: f5fd7e2626260acc3437bc354279fe55ba26498e
-  - ref: refs/tags/v4.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 4df2717f13a5f6b6e9c21cf3676f4863e4a0530e
+    new: ff5c92491f0ab5709bc27fc7225b304b49c88c00
