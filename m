@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 13 Jan 2016 12:20:52 -0000
-Message-Id: <160433441122.22617.12528012369159782882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Wed, 13 Jan 2016 12:52:39 -0000
+Message-Id: <160433441129.22617.1995930573999863130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/master
-    old: 683ddbd5c4a7c28db878bd5b2387c7cff2504967
-    new: 7ebbb9918edcd0a6ac059e70290c8cc0cd7c747e
+  - ref: refs/heads/hdmi/skl_us_ww2
+    old: 8e31174e6feac2704d6115e13481094547cdb7c1
+    new: 7cd2f2c6405b0b69b7875595db8a28ba4cb64592
