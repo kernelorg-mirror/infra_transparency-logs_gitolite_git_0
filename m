@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 13 Jan 2016 23:01:26 -0000
-Message-Id: <160433441930.22617.15979812347157600421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 13 Jan 2016 23:36:24 -0000
+Message-Id: <160433441937.22617.6612491098895459528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/devicetree-for-4.5
-    old: 0000000000000000000000000000000000000000
-    new: 27aa8f28c4c061a818e0d702041da212dc3ae129
+  - ref: refs/heads/master
+    old: 77a76b04d2be1c45b8fd746b7ef754525029340c
+    new: cbd88cd4c07f9361914ab7fd7e21c9227986fe68
