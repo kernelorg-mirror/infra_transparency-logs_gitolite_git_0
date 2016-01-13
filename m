@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Wed, 13 Jan 2016 10:35:29 -0000
-Message-Id: <160433441099.22617.15330531631354666282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Wed, 13 Jan 2016 11:09:52 -0000
+Message-Id: <160433441107.22617.8938234698900699223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/tags/migration-for-2.6-1
-    old: 0000000000000000000000000000000000000000
-    new: 63aba9a4ed075f3d7d0a25577f9d0553f6cfd5ac
+  - ref: refs/heads/sync
+    old: c5957dc835bdb4ea54dca93fcea44dd1a7e554df
+    new: 10fac110350d2c35aedca135e5b9dce891ec8443
