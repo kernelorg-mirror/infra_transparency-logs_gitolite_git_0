@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Thu, 14 Jan 2016 01:47:52 -0000
-Message-Id: <160433442083.22617.804356466513123024@gitolite.kernel.org>
+Date: Thu, 14 Jan 2016 01:48:26 -0000
+Message-Id: <160433442093.22617.17698857712489041512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pi3orama
 repo: pub/scm/linux/kernel/git/pi3orama/linux
 changes:
-  - ref: refs/heads/perf/build-test
-    old: 0000000000000000000000000000000000000000
-    new: 1736cd04513d2443842ddd0c45fc059d0578f871
+  - ref: refs/heads/perf/ebpf
+    old: 6df036cb7d42a2e0ebf312e127b02425bd57bc55
+    new: 0000000000000000000000000000000000000000
