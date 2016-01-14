@@ -1,16 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Thu, 14 Jan 2016 00:43:42 -0000
-Message-Id: <160433442039.22617.63543471261108570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 14 Jan 2016 00:56:40 -0000
+Message-Id: <160433442049.22617.4476143013381254297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 4f31d774dd5239e563f22ffe1403292414e6f779
-    new: cbd88cd4c07f9361914ab7fd7e21c9227986fe68
+  - ref: refs/tags/v4.4
+    old: 0000000000000000000000000000000000000000
+    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
+  - ref: refs/tags/v4.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 5da763dbd025698748c4f98be1f39a65f38a329e
+  - ref: refs/tags/v4.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
+  - ref: refs/tags/v4.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 75ac92eafc98c67b69a06e5e9f7847a2ed7fa0c8
+  - ref: refs/tags/v4.4-rc6
+    old: 0000000000000000000000000000000000000000
+    new: fac30e915cefbb5cb8aeeebfc614828a90b0293b
+  - ref: refs/tags/v4.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: f5fd7e2626260acc3437bc354279fe55ba26498e
+  - ref: refs/tags/v4.4-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 4df2717f13a5f6b6e9c21cf3676f4863e4a0530e
