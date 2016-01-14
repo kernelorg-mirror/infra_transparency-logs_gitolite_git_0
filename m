@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 14 Jan 2016 20:19:58 -0000
-Message-Id: <160433442926.22617.15432236004232434313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Thu, 14 Jan 2016 21:25:05 -0000
+Message-Id: <160433442938.22617.5105169678396465363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/writecache
-    old: 12af92fadf727803289662954378064ee8c3f400
-    new: 1523365ef58151fb9405d425b3848252c6d09245
+  - ref: refs/heads/kvm-ppc-next
+    old: 696066f875bc86d0a9cdcf9cbc4846d89b1f38db
+    new: b4d7f161feb3015d6306e1d35b565c888ff70c9d
