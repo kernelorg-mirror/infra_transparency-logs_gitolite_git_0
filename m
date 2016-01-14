@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
-Date: Thu, 14 Jan 2016 15:53:52 -0000
-Message-Id: <160433442738.22617.17237529692819327041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 14 Jan 2016 15:59:18 -0000
+Message-Id: <160433442745.22617.7450522116554309773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/kgraft
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/kgraft-4.4
-    old: 973607d6cd156e9fd00b5fa709ab01e3cdb88d56
-    new: 7eb504cdbe6461b8e590896e55812ce66512cc8d
+  - ref: refs/heads/perf/fixes
+    old: d4b30126764a4b1f322dfcbb03a39349b642c66f
+    new: 0000000000000000000000000000000000000000
