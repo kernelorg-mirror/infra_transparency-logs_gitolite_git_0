@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Thu, 14 Jan 2016 00:57:09 -0000
-Message-Id: <160433442060.22617.8960168376515251283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 14 Jan 2016 01:27:44 -0000
+Message-Id: <160433442068.22617.4151837008792492406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-linus
-    old: 0261d5a650c68da1a10742dc8c28f857fa5a7399
-    new: acb2cfdb316ddc3fac8183c0f71edd1680713b10
+  - ref: refs/heads/asm-exports
+    old: 5719a6be97e89c65e2b432b45850100c96c7419a
+    new: 36ad3f85ca0820155e5cec839db77d718909ca38
