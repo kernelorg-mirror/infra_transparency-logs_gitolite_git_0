@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Thu, 14 Jan 2016 08:08:42 -0000
-Message-Id: <160433442271.22617.14808710484669537593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Thu, 14 Jan 2016 08:34:54 -0000
+Message-Id: <160433442281.22617.18100015207215502685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/tags/v4.4-rt2
-    old: 0000000000000000000000000000000000000000
-    new: 9cab6d86008e4d0c0fc8a5b0f2eb8be9d869de44
+  - ref: refs/heads/devel
+    old: dc0ea65a143b3964883688efd4d583af2e521451
+    new: 5481564e78ffc532ca6378c9a466ad745aeb1ce8
