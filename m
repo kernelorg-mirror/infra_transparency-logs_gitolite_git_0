@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 14 Jan 2016 22:30:46 -0000
-Message-Id: <160433443004.22617.13920651328404389486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 14 Jan 2016 23:14:19 -0000
+Message-Id: <160433443012.22617.17688303209391262236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 43576081fbb1dabb86fb177e8842b6bd192b5d94
-    new: bd23c34424f11ebf4d0aa0613ab3f77a316a6dea
-  - ref: refs/heads/linux-next
-    old: 43576081fbb1dabb86fb177e8842b6bd192b5d94
-    new: bd23c34424f11ebf4d0aa0613ab3f77a316a6dea
+  - ref: refs/heads/wip-luks2
+    old: a6c2d239303a4d375589a4960e2ee8dda37ff1d5
+    new: 20b277611c2af498280368effe0fc2b2e6441e72
