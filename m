@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Thu, 14 Jan 2016 15:17:32 -0000
-Message-Id: <160433442692.22617.11729926699813406795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
+Date: Thu, 14 Jan 2016 15:19:43 -0000
+Message-Id: <160433442701.22617.6072234523406137128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/kgraft
 changes:
-  - ref: refs/heads/for-linus
-    old: 8d090f47315507c3064ca4eefa9a1da52390b52e
-    new: bcf4299e6215a475259c3ac329d43e776cfe9c0c
+  - ref: refs/heads/kgraft-4.4
+    old: c758582da09707fe822558b1904eadfcbe3bd8c7
+    new: 973607d6cd156e9fd00b5fa709ab01e3cdb88d56
