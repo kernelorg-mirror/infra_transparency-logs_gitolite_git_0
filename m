@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
-Date: Thu, 14 Jan 2016 14:09:48 -0000
-Message-Id: <160433442621.22617.6124065221605289431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 14 Jan 2016 14:29:38 -0000
+Message-Id: <160433442632.22617.15481440096171742577@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/kgraft
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/kgraft
-    old: 8f542781e2003953c5d96e8abb39a8d792f23d84
-    new: 8f2ef7a5f0ff08aa610bbea3dd44c409f5b9f19f
+  - ref: refs/heads/for-next
+    old: 5156dca34a3e1e1edac2d0dabf43d8632909b7aa
+    new: b7522056ec1a62a5f3246627e12ef48e6274c21c
