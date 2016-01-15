@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Fri, 15 Jan 2016 11:00:42 -0000
-Message-Id: <160433443279.22617.1369140756851384148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 15 Jan 2016 11:10:48 -0000
+Message-Id: <160433443290.22617.18057354033354122347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/integration-4.5
-    old: ddc7b2eebc4e690a9aa414e9d5d45085cdf2d2a2
-    new: 598175d6f9e6e1beefe79d455d9ee80956161f1c
+  - ref: refs/heads/master
+    old: 0598258ef92f8ca21ec12cf7827c50b659963314
+    new: 3a8be8b41dd3d5d905111f697125f41f9db9989c
