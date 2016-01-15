@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 15 Jan 2016 06:06:42 -0000
-Message-Id: <160433443153.22617.9117631222906824169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 15 Jan 2016 07:17:22 -0000
+Message-Id: <160433443164.22617.13712901078798098082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/powerpc-4.5-1
-    old: 975023208f82bbc441ad7bd5b2b8e9ce1f8630d2
-    new: 12b884136e6458b89e95c0eeaf00b779066bdae1
+  - ref: refs/heads/renesas/ip-core-switch-v2-on-4.1-experimental
+    old: 1e607258f6e3eeac76f93c2d677ac1d1445082be
+    new: 0000000000000000000000000000000000000000
