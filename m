@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 15 Jan 2016 18:17:11 -0000
-Message-Id: <160433443493.22617.6073725332601572595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 15 Jan 2016 18:18:47 -0000
+Message-Id: <160433443501.22617.16336876321892949616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,80 +9,26 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/fix/mtk
-    old: de327e4966cdbad2b7053c84a6f591fbdc54f7cb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm63xx
-    old: 4dde99bd32fc3f61f7c2b602a78f1627a118e450
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/butterfly
-    old: 1d3029cc5f17081afdc2d6b7b50f9d0366cdbae1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/cadence
-    old: 9033a5f9ac83538502a2bddc62311b09d966799e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: d1eba93bd0fcd3f699cb8d666bc97788ee85d557
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/davinci
-    old: 21c015b776d4013b656bca8a4f42b953297b8b8c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw
-    old: 6096828e68cc15c0ddc5895036f07c62558b604c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw-mid
-    old: 4fe338c94986df105c3966a39b5a0af608762891
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-espi
-    old: b541eef125fa3ae0df84572459af4e7084cb6343
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: bf9af08cd5151f1915119ea4c6a873d5a4880d74
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/limits
-    old: 4acad4aae10d1fa79a075b38b5c73772c44f576c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/lm70llp
-    old: 22de54a9b929e7c11e445c8f329d33aa7b154495
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/loopback
-    old: 8caad1da223c361e2804b76d68405b1abe7886ff
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/msg-init
-    old: 49ddedf3bfcb59a562c7db0e50aecd1422e9cdc9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/bcm2835
+    old: 7905f08247131ac5d5c0e2f057e0cf19da40e5da
+    new: 517e7a1537ae4663268be5d0c0ec62c563b9fc99
   - ref: refs/heads/topic/mtk
-    old: 15bcdefdc71a791ce0308989ed3fc43b4f973c7f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap2-mcspi
-    old: 2f538c017e1a8620d19553931199c6d6a6d31bb2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/overlay
-    old: bd6c1644a2f6f46cdf89388e81168a70711fce3a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: d599af65fda384b5e91780485f243c9f2d3e757d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: cc023478dc8a3ab07828620dd80303fcd81fb227
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: ec7f9eb4bea26b627cb5f15ebbfb5b06f969511d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev
-    old: edd3899c8cd2a7f11d23686e375359f8ab1f818a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sun4i
-    old: 47284e3e0f3c427c93f8583549b6c938e8a18015
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sunxi
-    old: 218e0b575ffe6de1c93249871b25bbf570fe1cb5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/topcliff-pch
-    old: f05ca854b3df79bf6596de5102eb99ca10d6089f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/zynq
-    old: 9d0c1c3332b49570454bb11e55d3c6c7993163da
-    new: 0000000000000000000000000000000000000000
+    old: c1f2a342846fbfd49ddc06ad7f0684d2c45b419d
+    new: fcde5a7eca1a28d3f7158399809cb01f83bd0114
+  - ref: refs/heads/topic/rt5659
+    old: d3cb2de2479bbbde29391393d68f2e313e1f0504
+    new: c62db3d5abf89ca5502c7fe1f869c2862e48336d
+  - ref: refs/heads/fix/amd
+    old: 0000000000000000000000000000000000000000
+    new: cde6bcd584b1b910d6ee8d6eb968ea5d20815444
+  - ref: refs/heads/fix/fsl
+    old: 0000000000000000000000000000000000000000
+    new: 2935bf43ef12a8d68b96776ec11155cfa120cb0d
+  - ref: refs/heads/fix/mtk
+    old: 0000000000000000000000000000000000000000
+    new: ec3995da27e782cc407ce48101c98c19c9ce738d
+  - ref: refs/heads/fix/rt5659
+    old: 0000000000000000000000000000000000000000
+    new: 1ca2cf8c4167c2016d9716998b4f89c4e79d1f89
