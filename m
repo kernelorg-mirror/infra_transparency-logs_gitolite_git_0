@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Mon, 18 Jan 2016 16:01:45 -0000
-Message-Id: <160433445209.22617.1967243036261737697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 18 Jan 2016 16:35:03 -0000
+Message-Id: <160433445219.22617.9042579971385098771@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/master
-    old: b019952f6df9b1dae54dd097f012e6c05fe6af00
-    new: 2fd8588da51a0e43684852dcdabe327aca684a9f
+  - ref: refs/tags/rtc-4.5
+    old: 0000000000000000000000000000000000000000
+    new: 97151dfae2c43c9af53de3e76d6558144042e626
