@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 18 Jan 2016 22:05:04 -0000
-Message-Id: <160433445425.22617.15455156330580732430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 18 Jan 2016 22:10:06 -0000
+Message-Id: <160433445432.22617.15827986579593096703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-4.6/wacom
-    old: 0000000000000000000000000000000000000000
-    new: 526d6e7b57062c494346149fb2d6aff0be78ed89
+  - ref: refs/heads/in_compat_syscall
+    old: 5807fcaa9bf7dd87241df739161c119cf78a6bc4
+    new: ee30a6c1f42d9ceee87b400e220d3a9188df109d
