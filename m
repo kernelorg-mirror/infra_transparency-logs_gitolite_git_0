@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Tue, 19 Jan 2016 15:41:57 -0000
-Message-Id: <160433446383.22617.14988478723006000663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Tue, 19 Jan 2016 15:56:40 -0000
+Message-Id: <160433446391.22617.1835440655388003955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/bug/efi/srikar
-    old: 0000000000000000000000000000000000000000
-    new: d246bf1b17107ddc35b37ff4c9a9918f433ab385
+  - ref: refs/heads/master
+    old: 8fe5a40ceb7a643ce49582793a69b49601d6f23c
+    new: 00944e1c59c37b88d1100626c3f758ebc02b1260
+  - ref: refs/heads/next
+    old: dabc4de141323884f54cbb579d6b2ba0ed667842
+    new: 32704253dc008dfedead71da016b00d10cd1854f
