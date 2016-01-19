@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 19 Jan 2016 10:13:46 -0000
-Message-Id: <160433445686.22617.12815961056588257271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Tue, 19 Jan 2016 10:35:30 -0000
+Message-Id: <160433445692.22617.1056436442435504293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 6d5cf4da1212111d8276540a16345505b5386fa9
+  - ref: refs/heads/master
+    old: 2fd8588da51a0e43684852dcdabe327aca684a9f
+    new: 24a78b269745b0b16a2bdc03c35015b2cb9d0408
