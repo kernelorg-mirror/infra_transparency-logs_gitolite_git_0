@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 19 Jan 2016 13:54:33 -0000
-Message-Id: <160433446273.22617.62687832000677697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 19 Jan 2016 13:54:45 -0000
+Message-Id: <160433446283.22617.13217153279078109569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/topic-timers-DT-2
+  - ref: refs/heads/fix/read-chunk
     old: 0000000000000000000000000000000000000000
-    new: abfc1a68011d4d5e386e3e735f6a60f60af292d7
+    new: 52b3f93d82dbc400f83f50727eb972aa4a9c7355
