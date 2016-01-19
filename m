@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/olof/misc
-Date: Tue, 19 Jan 2016 23:44:36 -0000
-Message-Id: <160433446908.22617.3340766539392813699@gitolite.kernel.org>
+Date: Tue, 19 Jan 2016 23:44:50 -0000
+Message-Id: <160433446917.22617.368173292021221568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: olof
 repo: pub/scm/linux/kernel/git/olof/misc
 changes:
-  - ref: refs/heads/master
-    old: 049e6dde7e57f0054fdc49102e7ef4830c698b46
-    new: afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc
+  - ref: refs/tags/v4.4
+    old: 0000000000000000000000000000000000000000
+    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
