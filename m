@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 19 Jan 2016 12:56:22 -0000
-Message-Id: <160433446156.22617.11456461973060464973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 19 Jan 2016 13:05:55 -0000
+Message-Id: <160433446168.22617.16491750189705458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/realview-clcd-misc
-    old: 0000000000000000000000000000000000000000
-    new: 8c861392b921000bb2538228850033ec1cee1d62
-  - ref: refs/heads/realview-coresight-stab
-    old: 0000000000000000000000000000000000000000
-    new: 1b8ce34629a20804bb6d4b62d4bdb9d2a5686989
+  - ref: refs/heads/wip-luks2
+    old: 6678a3554a93f7a61c6cc4b424a918ae6a7200d3
+    new: 08d6086dbfb9912fb6978e73992730b4c84a3029
