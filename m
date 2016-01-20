@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 20 Jan 2016 08:59:55 -0000
-Message-Id: <160433447118.22617.7668421445087037129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Wed, 20 Jan 2016 09:04:04 -0000
+Message-Id: <160433447126.22617.1608075716457510102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/for-linus
-    old: c0bcdbdff3ff73a54161fca3cb8b6cdbd0bb8762
-    new: 3568459a51136f418ca8cad48a0db3803010148a
-  - ref: refs/heads/for-next
-    old: c0bcdbdff3ff73a54161fca3cb8b6cdbd0bb8762
-    new: 3568459a51136f418ca8cad48a0db3803010148a
   - ref: refs/heads/master
-    old: 57be9055cdfd85b890f73df068d813d978edcddf
-    new: 41e60e170db98e6c5206af433f3d7cabfc1c7fab
+    old: 8c7188b23474cca017b3ef354c4a58456f68303a
+    new: 5f2f3cad8b878b23f17a11dd5af4f4a2cc41c797
