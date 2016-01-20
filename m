@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Wed, 20 Jan 2016 16:34:00 -0000
-Message-Id: <160433447314.22617.13548029286098773029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Wed, 20 Jan 2016 17:34:55 -0000
+Message-Id: <160433447322.22617.12857666169843377909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-v2r16
-    old: 0000000000000000000000000000000000000000
-    new: e0f1aa242e61f8495c2c285ee74d4ef9ab9a34bb
+  - ref: refs/heads/master
+    old: 32252e9c37e97ea5083d90d2cf194bb85a4a0cda
+    new: 6d23666be905565961d7bac747b1cd7371010571
