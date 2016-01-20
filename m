@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Wed, 20 Jan 2016 04:12:41 -0000
-Message-Id: <160433447028.22617.935200915413991525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 20 Jan 2016 04:35:16 -0000
+Message-Id: <160433447036.22617.3610741221068825214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/ext4_for_linus
-    old: 38f9f3e07fca5b3d667489c4cf2bc7f12c780fc3
-    new: 1a75e09fc96df88df679ec4f9792a72b3aa40263
+  - ref: refs/heads/master
+    old: a200dcb34693084e56496960d855afdeaaf9578f
+    new: 2b4015e9fb335aa6982a68dbe6e4158d6c1b10ee
