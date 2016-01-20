@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Wed, 20 Jan 2016 07:32:20 -0000
-Message-Id: <160433447087.22617.13147953544227182411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 20 Jan 2016 08:42:10 -0000
+Message-Id: <160433447096.22617.10509370967238719575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 2b4015e9fb335aa6982a68dbe6e4158d6c1b10ee
-    new: 59a9213323007a96c1753d200619c6d2011f6afd
+  - ref: refs/heads/RHEL-6
+    old: 89cd64a6350d40e9586637db3f3025bee2fda6fb
+    new: 386875cc9e26b3d0e5f969205bc0c35d86ca6186
