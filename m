@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 20 Jan 2016 22:14:12 -0000
-Message-Id: <160433447469.22617.4406494582880252716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Wed, 20 Jan 2016 22:09:24 -0000
+Message-Id: <160433447480.22617.14402619028014079130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/tags/armsoc-multiplatform
-    old: e56a2a3361d03004cf2576c78a4c15cd5c727b7e
-    new: 9ac4162f0a17e6d2d78c3a98feacb0e7aa309c55
+  - ref: refs/heads/master
+    old: c1e3334fa4b2891752f1367b47a60209353ba2f5
+    new: 5f2f3cad8b878b23f17a11dd5af4f4a2cc41c797
