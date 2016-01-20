@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 20 Jan 2016 17:47:07 -0000
-Message-Id: <160433447339.22617.18416004697401883507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 20 Jan 2016 17:47:25 -0000
+Message-Id: <160433447350.22617.2465284406457738250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/pci/iommu
-    old: 188fe90ea161670cf6b39aac3c84afd3d7977459
-    new: 8b9b963e55a8a8eadf604c0d60b97249c468e706
+  - ref: refs/tags/armsoc-multiplatform
+    old: fc0c410dcb3538cc821dd1875f88c034aaf51564
+    new: e56a2a3361d03004cf2576c78a4c15cd5c727b7e
