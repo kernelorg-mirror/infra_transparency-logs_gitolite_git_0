@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 21 Jan 2016 09:24:58 -0000
-Message-Id: <160433448012.22617.14184185359098432748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 21 Jan 2016 09:33:36 -0000
+Message-Id: <160433448019.22617.11274677344869028997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 9ad859f2f321c2c120c6416535205826a7532083
-    new: e10fc2c7b3aa22d0567ec7b3a0c0aa00f4bdbfd1
+  - ref: refs/heads/master
+    old: a0c89364eb19ee789b33249e5d2c3f28470575e7
+    new: debff459689e3399c5dac834f6a666668b3feb61
