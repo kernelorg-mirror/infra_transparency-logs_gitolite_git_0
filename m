@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 21 Jan 2016 13:15:53 -0000
-Message-Id: <160433448153.22617.3592796085061590213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Thu, 21 Jan 2016 13:37:36 -0000
+Message-Id: <160433448163.22617.6343727628020537146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/ath-next
-    old: 9d5db23eecdb001ac26610d7a87ccdea566feee9
-    new: 42e0ed0d454c6ad7be67f2c18828391ecfdc9a62
-  - ref: refs/heads/pending
-    old: 9d5db23eecdb001ac26610d7a87ccdea566feee9
-    new: 4e44ede448c2648abae21520f9c4cc1a6e9739ba
+  - ref: refs/heads/urgent
+    old: 5965d1bbeba70fe3626e4537f4729283cb0e75f7
+    new: 413995eccd58fa15a98b1364cd66a0786d854e73
