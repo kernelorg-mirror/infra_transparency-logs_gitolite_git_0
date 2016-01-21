@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Thu, 21 Jan 2016 14:09:36 -0000
-Message-Id: <160433448187.22617.3887092538409988464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Thu, 21 Jan 2016 14:10:34 -0000
+Message-Id: <160433448195.22617.12889011439331628454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/tags/efi-urgent
-    old: ace30e515bf0a4281d56e7de3d17531958fb6894
-    new: 14e1352507f5c8a91b64819058abda43d0cf7e0b
+  - ref: refs/heads/for-next
+    old: 074726402b82f14ca377da0b4a4767674c3d1ff8
+    new: ff01c944cfa939f3474c28d88223213494aedf0b
