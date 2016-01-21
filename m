@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Thu, 21 Jan 2016 08:59:25 -0000
-Message-Id: <160433447989.22617.9199171533454476415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesper/cris
+Date: Thu, 21 Jan 2016 09:17:03 -0000
+Message-Id: <160433447997.22617.8730445737020551196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: jesper
+repo: pub/scm/linux/kernel/git/jesper/cris
 changes:
-  - ref: refs/heads/jeeja/hdmi_skl_us_ww4
+  - ref: refs/tags/cris-for-4.5
     old: 0000000000000000000000000000000000000000
-    new: e94d10822bce26bdc926b312c03d2a34a4585ef9
+    new: 70536a76fd5926ce1d11079ac135ab152421064b
