@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 21 Jan 2016 14:11:23 -0000
-Message-Id: <160433448203.22617.6649725675207185516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Thu, 21 Jan 2016 14:56:44 -0000
+Message-Id: <160433448211.22617.17681732308193556622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/tags/pwm/for-4.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 302fb500f7b984a2ba960a910e1d2d3c12efcc3a
+  - ref: refs/heads/for-linus
+    old: 3ca8138f014a913f98e6ef40e939868e1e9ea876
+    new: 0b5da8db145bfd44266ac964a2636a0cf8d7c286
