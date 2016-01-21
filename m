@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 21 Jan 2016 13:14:35 -0000
-Message-Id: <160433448142.22617.5494099943174063180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 21 Jan 2016 13:15:53 -0000
+Message-Id: <160433448153.22617.3592796085061590213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-4.5/upstream-fixes
-    old: 50220dead1650609206efe91f0cc116132d59b3f
-    new: 962b7a0e77015802f0ceefe6f0e3cad3f10fd4f8
-  - ref: refs/heads/for-next
-    old: da0367cc7f1fdfc37f60869041c3d8ca806a306d
-    new: a0ac0e1c8d8cff8d4d29c20be11d6e3885125e5c
+  - ref: refs/heads/ath-next
+    old: 9d5db23eecdb001ac26610d7a87ccdea566feee9
+    new: 42e0ed0d454c6ad7be67f2c18828391ecfdc9a62
+  - ref: refs/heads/pending
+    old: 9d5db23eecdb001ac26610d7a87ccdea566feee9
+    new: 4e44ede448c2648abae21520f9c4cc1a6e9739ba
