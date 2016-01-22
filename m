@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 22 Jan 2016 09:22:39 -0000
-Message-Id: <160433448836.22617.10917151418678721447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 22 Jan 2016 10:29:14 -0000
+Message-Id: <160433448847.22617.4348993036961413546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: 30f05309bde49295e02e45c7e615f73aa4e0ccc2
-    new: 3e1e21c7bfcfa9bf06c07f48a13faca2f62b3339
+  - ref: refs/heads/for-HS-upstream
+    old: e54d42b35ca0932d9dca04bb79250f21e7ce795d
+    new: 1a38e79487f68785e8474b32767bcd29cd155fe7
