@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 22 Jan 2016 00:11:55 -0000
-Message-Id: <160433448631.22617.12611979083928258932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Fri, 22 Jan 2016 00:21:17 -0000
+Message-Id: <160433448640.22617.3347542851721994481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/x86/fpu
-    old: 0000000000000000000000000000000000000000
-    new: 2c4aca301307aa536a13d84aba89e1a389be0124
+  - ref: refs/heads/master
+    old: 5807fcaa9bf7dd87241df739161c119cf78a6bc4
+    new: 1a40b95374f680625318ab61d81958e949e0afe3
