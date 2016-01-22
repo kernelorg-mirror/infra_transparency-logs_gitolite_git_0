@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 22 Jan 2016 10:31:23 -0000
-Message-Id: <160433448861.22617.17768265249411241143@gitolite.kernel.org>
+Date: Fri, 22 Jan 2016 10:32:49 -0000
+Message-Id: <160433448868.22617.14160894337846852027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: vgupta
 repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/topic-timers-DT-3
-    old: 0000000000000000000000000000000000000000
-    new: 6b1fb70030658dc4b879dd74fc73a2a6d94de471
+  - ref: refs/heads/topic-timers-DT-2
+    old: 7227fc8f7a8f945cbcace2ea4c0e42aa3de9bb65
+    new: 0000000000000000000000000000000000000000
