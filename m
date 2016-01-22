@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 22 Jan 2016 11:04:14 -0000
-Message-Id: <160433448882.22617.8636346447404666019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 22 Jan 2016 11:53:14 -0000
+Message-Id: <160433448890.22617.16146341949912773492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/timers/urgent
-    old: 51cbb5242a41700a3f250ecfb48dcfb7e4375ea4
-    new: dd4e17ab704269bce71402285f5e8b9ac24b1eff
+  - ref: refs/heads/topic-ezchip
+    old: 0000000000000000000000000000000000000000
+    new: 9eefabc01418343bf043c6ad909526e38e7c1bb8
