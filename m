@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sat, 23 Jan 2016 13:39:25 -0000
-Message-Id: <160433449784.22617.18013054334541171031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sat, 23 Jan 2016 13:54:05 -0000
+Message-Id: <160433449791.22617.9962122834840119774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/alternatives_padding
-    old: b2a673b81fcce84871f02dea366aeedb2b6b2c86
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/intel_microcode_cleanup_p1
-    old: 91fb1e556f35bf6c139a1870025df864501ad900
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/tip_x86_fpu
-    old: f936b0b90dbbf44ca1ff8b89ba5659c14aed669a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/tip_x86_kernel
-    old: 6acf9b4c8d496f4beb32b37d2c8e3573242702ca
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rawhide
+    old: d907245b0855e09bf87e973ee5fb5ce15c8ef70e
+    new: f35a898fbe6a895fff044d4ca220c9bf85cf879e
+  - ref: refs/tags/kernel-4.5.0-0.rc0.git9.1.fc24
+    old: 0000000000000000000000000000000000000000
+    new: 9384caff03067712e5f9e725953c218ea41d9a65
