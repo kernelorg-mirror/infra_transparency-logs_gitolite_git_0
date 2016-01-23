@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sat, 23 Jan 2016 13:37:43 -0000
-Message-Id: <160433449777.22617.12914627071795972950@gitolite.kernel.org>
+Date: Sat, 23 Jan 2016 13:39:25 -0000
+Message-Id: <160433449784.22617.18013054334541171031@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,18 +11,15 @@ service: git-receive-pack
 user: bp
 repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/alternatives9
-    old: e0bc8d179e39a31bb3a56974374e55374fbf29be
+  - ref: refs/tags/alternatives_padding
+    old: b2a673b81fcce84871f02dea366aeedb2b6b2c86
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/edac-debugfs
-    old: 31ec3c82812a1092a8b61b0fe22275082f4dda42
+  - ref: refs/tags/intel_microcode_cleanup_p1
+    old: 91fb1e556f35bf6c139a1870025df864501ad900
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/edac-for-4.4
-    old: 941fd2e7096495c05d693efcd3141e4e79a51ff6
+  - ref: refs/tags/tip_x86_fpu
+    old: f936b0b90dbbf44ca1ff8b89ba5659c14aed669a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/tip_x86_cacheinfo
-    old: 3b2c2d99b70efc2e82b886a167629d64dcd20eac
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/tip_x86_fpu_2
-    old: 46bf0ffe9235bb1efc5e36ce033ffb180c53b6a8
+  - ref: refs/tags/tip_x86_kernel
+    old: 6acf9b4c8d496f4beb32b37d2c8e3573242702ca
     new: 0000000000000000000000000000000000000000
