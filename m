@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 23 Jan 2016 03:50:02 -0000
-Message-Id: <160433449611.22617.2660904642040481245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Sat, 23 Jan 2016 04:52:58 -0000
+Message-Id: <160433449622.22617.2359907759259817322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/for-linus
-    old: 6126eb2483a8398329e662eaff5f103e832ed5cb
-    new: d0e5fbb01a67e400e82fefe4896ea40c6447ab98
-  - ref: refs/heads/master
-    old: 3e1e21c7bfcfa9bf06c07f48a13faca2f62b3339
-    new: b82dde0230439215b55e545880e90337ee16f51a
+  - ref: refs/tags/v3.10.95
+    old: 0000000000000000000000000000000000000000
+    new: 665eab4326dac738d928b123536bcf5d9623188a
+  - ref: refs/tags/v3.14.59
+    old: 0000000000000000000000000000000000000000
+    new: 2d83feee6e8e48b16f6e23ec96bb06bd96a845ed
