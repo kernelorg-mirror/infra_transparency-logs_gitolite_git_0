@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sat, 23 Jan 2016 00:51:36 -0000
-Message-Id: <160433449489.22617.10836649518974372045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 23 Jan 2016 01:01:23 -0000
+Message-Id: <160433449496.22617.17664724305557259192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/x86/fpu
-    old: 7df35575fbe12e04d9a988b446f6cd85eedcd54c
-    new: e3b2baadcd19bf8abcd3bcd60d19e8e50e75f63a
+  - ref: refs/heads/orangefs-untested
+    old: 3de26e0df2fda10e7b2f7abe6776ba63f1155fd7
+    new: 5c003fd35bf3c97cf20d655b56a66e9ede095466
