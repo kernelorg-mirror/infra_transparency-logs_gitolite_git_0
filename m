@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 24 Jan 2016 21:44:28 -0000
-Message-Id: <160433450397.22617.10355776213208842647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Sun, 24 Jan 2016 21:47:18 -0000
+Message-Id: <160433450407.22617.12718123928569334068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/kvm-arm64/vhe-wsinc
-    old: ac1a8f97a184e8c5250810d7d26d2985b50aff2a
-    new: 1daeec341f31b512f8c727226386812a5811ef96
+  - ref: refs/heads/master
+    old: afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc
+    new: 92e963f50fc74041b5e9e744c330dca48e04f08d
