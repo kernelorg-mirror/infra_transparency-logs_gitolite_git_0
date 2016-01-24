@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Sun, 24 Jan 2016 23:40:50 -0000
-Message-Id: <160433450774.22617.2850548869403972696@gitolite.kernel.org>
+Date: Sun, 24 Jan 2016 23:44:02 -0000
+Message-Id: <160433450786.22617.6172869037867230424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,33 +11,54 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master
-    old: 4469942bbbe5ebf845e04971d8c74e9b6178f9fa
-    new: 8b4414f51d098ca6f9fa3c6b6b31926f3b45d4bc
-  - ref: refs/heads/pl08x-dma
-    old: e08e2d161667f606a91e0c5b8220d910066e8797
-    new: c6628e1d49d9ce981ac2c0abd864a0d296b0a5dd
-  - ref: refs/heads/fixes
+  - ref: refs/tags/v4.2
     old: 0000000000000000000000000000000000000000
-    new: 8c5d08aec08855959be74b955f14170ab558564f
-  - ref: refs/heads/nhk15-clcd
+    new: ac9d1de8ac6a4eeed646f2bfc7791b0b3f532e38
+  - ref: refs/tags/v4.2-rc6
     old: 0000000000000000000000000000000000000000
-    new: c7189f99e32dadf84822bd7cefde2192d309c214
-  - ref: refs/heads/nhk15-smsc
+    new: 52c056f2619406a65358601d23251c0b7fba8e0e
+  - ref: refs/tags/v4.2-rc7
     old: 0000000000000000000000000000000000000000
-    new: 0f7ca3e4af9f71679233878ebd7fb20715f59c7f
-  - ref: refs/heads/nhk15-usb
+    new: abb8a3b0b6fdb4f9ffe6fa90109a0f5ec0a4754d
+  - ref: refs/tags/v4.2-rc8
     old: 0000000000000000000000000000000000000000
-    new: 0d2f14c49eb0c9200573e8e69debf27ff35c60d9
-  - ref: refs/heads/pl08x-dma-old
+    new: 3ea11d4a2e3e1fad39c07dfc1ce8c952cec0a2c4
+  - ref: refs/tags/v4.3
     old: 0000000000000000000000000000000000000000
-    new: e08e2d161667f606a91e0c5b8220d910066e8797
-  - ref: refs/heads/pl180-fixes
+    new: d74151c670f51a5d1c7a5aa72dc1f3c0d90fba48
+  - ref: refs/tags/v4.3-rc1
     old: 0000000000000000000000000000000000000000
-    new: b3774f831090fb39d5a74fcf5e1fce54a5bea847
-  - ref: refs/heads/sensors
+    new: 8a49eff98fd60628619a11f5da0fbf21b9bbd7ac
+  - ref: refs/tags/v4.3-rc2
     old: 0000000000000000000000000000000000000000
-    new: 6e97b826ff0acfcc989c1f64d45968cc2cc8a026
-  - ref: refs/heads/stmpe
+    new: 027ad56d85e0d79cea005497b445c11ef644d46f
+  - ref: refs/tags/v4.3-rc3
     old: 0000000000000000000000000000000000000000
-    new: ba6569faa77d3768ee02bbe6a34cd75c577a6877
+    new: 89c6defeed8f0b0d61f45d081038f7e1e5023ffb
+  - ref: refs/tags/v4.3-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e4ceda2f73b1f6777b283caef4156c4f42a73831
+  - ref: refs/tags/v4.3-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 1590f2edcb51267c9a421eb1b124c669d6e2d1f7
+  - ref: refs/tags/v4.3-rc6
+    old: 0000000000000000000000000000000000000000
+    new: f00790324dc5ed1c74c6308c9e00864b6e162df8
+  - ref: refs/tags/v4.3-rc7
+    old: 0000000000000000000000000000000000000000
+    new: a5e28a33ce5244958f8a0f9e408b7191ed4a3fc1
+  - ref: refs/tags/v4.4-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 02f277aef4de9e9ed5313ff106edc58afc9bef44
+  - ref: refs/tags/v4.4-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 28e2369c64672dea3aa687008ad30e7fffbe3e6d
+  - ref: refs/tags/v4.4-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 5da763dbd025698748c4f98be1f39a65f38a329e
+  - ref: refs/tags/v4.4-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4b74253c4cd4f47aa99e52a0741a9084279fbd1a
+  - ref: refs/tags/v4.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 75ac92eafc98c67b69a06e5e9f7847a2ed7fa0c8
