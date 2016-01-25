@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Mon, 25 Jan 2016 08:16:24 -0000
-Message-Id: <160433451371.22617.10403592068607173897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 25 Jan 2016 08:17:52 -0000
+Message-Id: <160433451381.22617.13593298171875566400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/queue-next
-    old: 22d83db9a43ab1dc3826e17c0ababd7bc5c8f56a
-    new: cba9eb9976dcfce9158f1c175eddd792d5f88e65
+  - ref: refs/heads/v4.6-armsoc/dts32
+    old: 36b7d0faf87ce3ca8cc2e2563e2343c2bc91f907
+    new: 0082180c8dd22c3b813618882ec9629d94172214
