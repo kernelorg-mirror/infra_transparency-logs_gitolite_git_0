@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Mon, 25 Jan 2016 09:51:41 -0000
-Message-Id: <160433451534.22617.15975514815666877668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 25 Jan 2016 10:02:45 -0000
+Message-Id: <160433451544.22617.5602792033645316277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/perf-core-for-acme
+  - ref: refs/heads/revert-freeze-hang
     old: 0000000000000000000000000000000000000000
-    new: c4d9912a39983b96f07bc496e69f64b8264394bc
+    new: 9e9537ec7429ab0e8c9bdbe4d98b1d28c604ea20
