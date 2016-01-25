@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 25 Jan 2016 17:20:11 -0000
-Message-Id: <160433452387.22617.15867143496201619037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 25 Jan 2016 17:37:30 -0000
+Message-Id: <160433452394.22617.17349157012805879970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/v4.4
-    old: 0000000000000000000000000000000000000000
-    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
-  - ref: refs/tags/v4.4-rc7
-    old: 0000000000000000000000000000000000000000
-    new: f5fd7e2626260acc3437bc354279fe55ba26498e
-  - ref: refs/tags/v4.4-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 4df2717f13a5f6b6e9c21cf3676f4863e4a0530e
-  - ref: refs/tags/v4.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b13adfcdf288a00a7e58556f326ecb56fbb53b92
+  - ref: refs/heads/kvm-arm64/vhe
+    old: 103afa35e4c04da2996ef30d2d85c6def5bdbd34
+    new: 9fb905b64900dd1cfa9665e2ed37d9dd12725e07
