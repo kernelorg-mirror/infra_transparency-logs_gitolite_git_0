@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 25 Jan 2016 14:43:57 -0000
-Message-Id: <160433452043.22617.11060172501954390617@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 25 Jan 2016 14:44:02 -0000
+Message-Id: <160433452054.22617.15735831499592599010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 152e9f65d66f0a3891efc3869440becc0e7ff53f
-    new: c2c8ee9b2e3367d180c6f583d9ad1edf5b7a2049
+  - ref: refs/heads/for-linus
+    old: 8b63bb7dec60a1ee17b3e9c5e4f22864e0d61977
+    new: 9949a0a36ec0003fcb328d4b6ae2a8f56027ccd1
+  - ref: refs/heads/for-next
+    old: 8b63bb7dec60a1ee17b3e9c5e4f22864e0d61977
+    new: 99a042ce266af2f0f1547708c60871e43e8f022b
