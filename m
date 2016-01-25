@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
-Date: Mon, 25 Jan 2016 20:36:08 -0000
-Message-Id: <160433453633.22617.16836707374819330773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 25 Jan 2016 20:37:14 -0000
+Message-Id: <160433453644.22617.16977338836272528167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/sched-disable-schedstats-v2r1
-    old: 0000000000000000000000000000000000000000
-    new: ed4ab8ce76b14db0f82f17d6bf20898532f24040
+  - ref: refs/heads/x86/sigcontext
+    old: 8735f8e16a70a355db5d0ed173bad75fb000a0fb
+    new: 1f3fc110f71fe0a95530193c6008b0c115328f34
