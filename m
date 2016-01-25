@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/cachefilesd
-Date: Mon, 25 Jan 2016 14:45:52 -0000
-Message-Id: <160433452075.22617.16148684314146219441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Mon, 25 Jan 2016 14:46:56 -0000
+Message-Id: <160433452086.22617.11178951766756074669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/cachefilesd
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/next-cull
-    old: 44fb27cda48cdb86895684170f344ba57bd344f6
-    new: 31aff1985929b98ee5dbca6c82717ceed09661ca
+  - ref: refs/heads/master
+    old: 48d627648141479c8be8acd110191072e24eba25
+    new: 8d18e34c1fe22418ae0b5475ab0d1956d69ad195
