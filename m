@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/dhowells/cachefilesd
-Date: Mon, 25 Jan 2016 14:45:05 -0000
-Message-Id: <160433452064.22617.2139311625418159442@gitolite.kernel.org>
+Date: Mon, 25 Jan 2016 14:45:52 -0000
+Message-Id: <160433452075.22617.16148684314146219441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: dhowells
 repo: pub/scm/linux/kernel/git/dhowells/cachefilesd
 changes:
-  - ref: refs/heads/next
-    old: 76f679ae13db944fc629d1173ce54d935555a472
-    new: a9b43e9385df3fb60a91bdfe38c6e582ecf92bc9
+  - ref: refs/heads/next-cull
+    old: 44fb27cda48cdb86895684170f344ba57bd344f6
+    new: 31aff1985929b98ee5dbca6c82717ceed09661ca
