@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 25 Jan 2016 17:53:29 -0000
-Message-Id: <160433452436.22617.8929346317455040865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 25 Jan 2016 18:05:43 -0000
+Message-Id: <160433452443.22617.4936867605363893399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/topic/reef
-    old: 96ecce97c0fe8026d6d1982885d8951cfe020d49
-    new: 9a4b16fd62dcd0b1c6d8d3eddcf231b4ac8bf1a5
+  - ref: refs/heads/watchdog-timer
+    old: 03c807c3da1de78799027064e6cb8e3c7227d770
+    new: bfbddd377a482859908ba310af591f029d4dd175
