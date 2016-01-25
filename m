@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 25 Jan 2016 20:02:17 -0000
-Message-Id: <160433452653.22617.6624027072564310972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux-balancenuma
+Date: Mon, 25 Jan 2016 20:16:27 -0000
+Message-Id: <160433452664.22617.10240759261053682675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux-balancenuma
 changes:
-  - ref: refs/heads/devel
-    old: ac1ce32645bd3e7af545ea76d2f0bf8f4728bca3
-    new: bd3d930866af8bdf7d41de3d7653d42b663f688c
+  - ref: refs/heads/mm-autonuma-v28fastr4-mels-rebase
+    old: 1f639d0817916130a7128c34ae82c4b6fbfa2a72
+    new: 0000000000000000000000000000000000000000
