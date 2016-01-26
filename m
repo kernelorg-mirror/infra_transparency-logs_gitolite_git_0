@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
-Date: Tue, 26 Jan 2016 01:26:40 -0000
-Message-Id: <160433454396.22617.4369379871892107100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 26 Jan 2016 01:39:01 -0000
+Message-Id: <160433454407.22617.11898802034810444623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/master
-    old: 8e662164abb4a8fde701a46e1431980f9e325742
-    new: b16c29191dc89bd877af99a7b04ce4866728a3e0
+  - ref: refs/heads/dev-test
+    old: 3abe27fcca36b96ef1498e1f06e93d13200dc196
+    new: 2f247d7935ad7ed72aa8b6211bd409275f673da7
