@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Tue, 26 Jan 2016 14:03:55 -0000
-Message-Id: <160433455025.22617.16787937514385611870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Tue, 26 Jan 2016 14:05:08 -0000
+Message-Id: <160433455033.22617.199571442867409388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 0561d1699013823e9f1d84b4296c9bc91d674385
-    new: 96d948914f534001cc9d4a0929b8248411af3387
+  - ref: refs/tags/iwlwifi-for-kalle-2016-01-26_2
+    old: 0000000000000000000000000000000000000000
+    new: 8ed0d9bfb61c47c0ba83e091d45182eadc8897b1
