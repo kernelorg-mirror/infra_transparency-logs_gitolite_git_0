@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Tue, 26 Jan 2016 17:37:53 -0000
-Message-Id: <160433455439.22617.8874819334659369858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 26 Jan 2016 17:53:36 -0000
+Message-Id: <160433455449.22617.13587370515015969236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/viro-signal-tile
-    old: 1d539cfc085a4f25018268946982911f4521d048
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/xps13
+    old: 80665964dab3cd131521e587068bb47d5e9c05ef
+    new: 3147c38e51f439f3c8911db34c7d4ab22d854915
