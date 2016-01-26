@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Tue, 26 Jan 2016 14:47:51 -0000
-Message-Id: <160433455177.22617.18244174630896724816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 26 Jan 2016 14:52:42 -0000
+Message-Id: <160433455188.22617.6396323827210652380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: 8d18e34c1fe22418ae0b5475ab0d1956d69ad195
-    new: c1e9b3b0eea12899b7749571af21cc60822cf2b6
+  - ref: refs/tags/kvm-s390-master-4.5-1
+    old: 0000000000000000000000000000000000000000
+    new: db0bd60444362ad50bce0ba8fbd6543a8e879cca
