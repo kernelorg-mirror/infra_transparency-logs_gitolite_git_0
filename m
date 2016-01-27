@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 27 Jan 2016 23:14:58 -0000
-Message-Id: <160433457498.22617.12725107080017306314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Wed, 27 Jan 2016 23:40:29 -0000
+Message-Id: <160433457508.22617.6934612703762656630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/tty-testing
-    old: 9de2a7cef983579c725564950384e4ea205a7684
-    new: 4a510969374ab8853451c337e43d28fb864e43fd
+  - ref: refs/heads/master
+    old: 78f259391daef84f1b77564d3f64e7420cc518c7
+    new: 6709d1f4ece514e123277d689073feacf92a7c4b
