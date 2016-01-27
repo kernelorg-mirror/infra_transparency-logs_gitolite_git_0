@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/sbsigntools
-Date: Wed, 27 Jan 2016 20:22:09 -0000
-Message-Id: <160433457200.22617.17526619925953343728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 27 Jan 2016 20:24:25 -0000
+Message-Id: <160433457211.22617.15791962362664514965@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/sbsigntools
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: ed53774c2f6b39ab63b312891ba7e98492f4d7e3
-    new: f37c1858fc83ce1f4cef28f47cd356226b93fa0f
+  - ref: refs/heads/topic/max98926
+    old: 0000000000000000000000000000000000000000
+    new: a2e2876aa0bab5939daf1cb20ef07ebf38744c1f
