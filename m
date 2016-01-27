@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 27 Jan 2016 19:24:03 -0000
-Message-Id: <160433457123.22617.4306349539872633160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 27 Jan 2016 19:24:17 -0000
+Message-Id: <160433457132.22617.13782922214990395789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
-    new: 075356c1cf59e37368f60cd68bdc99a6e2e46d83
+  - ref: refs/heads/integration-4.5
+    old: e7a542bebc06d878618d89724f14da0aac643b04
+    new: 195068c5472f9873ab9076ae0e86ccd749a59046
