@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Wed, 27 Jan 2016 14:14:28 -0000
-Message-Id: <160433456507.22617.13496353345920448492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 27 Jan 2016 14:15:08 -0000
+Message-Id: <160433456514.22617.13382537027461641987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
+  - ref: refs/heads/devel
+    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
+    new: ae6d54fd695d7e1bd7b0bdaf457074ae4b5ad7bb
+  - ref: refs/heads/fixes
+    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
+    new: 3a5242e648a8d009f0e0fd47867592e5265374b6
   - ref: refs/heads/for-next
-    old: e94567ad1cae0af204c4b38cdf12535c169d394c
-    new: 1f6aa48ccf7d17bb6cb1d97537b6145fd2bc5690
-  - ref: refs/heads/for-4.6/arm
-    old: 0000000000000000000000000000000000000000
-    new: fee1d608e48f40f8bb0feac61d69d115e07a8c70
-  - ref: refs/heads/for-4.6/arm64
-    old: 0000000000000000000000000000000000000000
-    new: b26f2796774e6b3f0b0d62cf33a914fbb11316c9
+    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
+    new: 3a5242e648a8d009f0e0fd47867592e5265374b6
