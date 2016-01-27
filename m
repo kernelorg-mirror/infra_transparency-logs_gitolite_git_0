@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 27 Jan 2016 14:21:35 -0000
-Message-Id: <160433456569.22617.9769178047900937975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 27 Jan 2016 14:23:21 -0000
+Message-Id: <160433456580.22617.4203354478552684972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: b29196cb03cdd9d5796a373d94821d949eda5b50
-    new: 874029d33e52bf809d04297c0e782ca1a887e562
+  - ref: refs/heads/integration-4.5
+    old: 80ad623edd2d0ccb47d85357ee31c97e6c684e82
+    new: d32a4e34348869a273a01139112a13fc6870f003
