@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 27 Jan 2016 11:41:30 -0000
-Message-Id: <160433456381.22617.8609903490948723662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 27 Jan 2016 11:44:51 -0000
+Message-Id: <160433456389.22617.7476030911908846776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/timers/core
-    old: 01414888eaf725a677171605cb051b1c6311e6ab
-    new: bbf66d897adf2bb0c310db96c97e8db6369f39e1
+  - ref: refs/heads/ath-next
+    old: 42e0ed0d454c6ad7be67f2c18828391ecfdc9a62
+    new: 466b0f0208508b08eb59907fac0958d6da7fa3e2
