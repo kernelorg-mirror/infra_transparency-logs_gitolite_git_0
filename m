@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vfs/vfs
-Date: Wed, 27 Jan 2016 18:11:40 -0000
-Message-Id: <160433456941.22617.1010346970718535304@gitolite.kernel.org>
+Date: Wed, 27 Jan 2016 18:17:52 -0000
+Message-Id: <160433456949.22617.5370514807227324899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sashal
 repo: pub/scm/linux/kernel/git/vfs/vfs
 changes:
-  - ref: refs/heads/master
-    old: 63f4f7e8df6c504f39c6493799b54775916030d6
-    new: afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc
+  - ref: refs/heads/core/list_batch
+    old: 0000000000000000000000000000000000000000
+    new: 2d72ff34fc4bc99d9d08840e32263f2a884de976
