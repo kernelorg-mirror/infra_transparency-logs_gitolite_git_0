@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Wed, 27 Jan 2016 13:52:13 -0000
-Message-Id: <160433456479.22617.9436916124425727332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-inet_diag/python-inet_diag
+Date: Wed, 27 Jan 2016 14:06:09 -0000
+Message-Id: <160433456490.22617.15912059156413111413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: jkastner
+repo: pub/scm/libs/python/python-inet_diag/python-inet_diag
 changes:
-  - ref: refs/heads/for-4.6/arm32
-    old: 7b1e7b3e6a6769a556a870cbf4c734d3c81b2bb9
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 9182dd5ed6a14ff8e1c6e3b06cf6037c3d4b622a
+    new: 9176fa6dd4853f9539c4d8395f7c4839b993b069
