@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Wed, 27 Jan 2016 18:52:57 -0000
-Message-Id: <160433457063.22617.6016008938193778855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 27 Jan 2016 18:53:06 -0000
+Message-Id: <160433457071.22617.1565957886605059450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/integration-4.5
-    old: d32a4e34348869a273a01139112a13fc6870f003
-    new: e1c0ebad3f77387c6684f8b7e86a4bbaca7577ac
+  - ref: refs/heads/for-linus
+    old: 07905298e4d5777eb58516cdc242f7ac1ca387a2
+    new: 61595dca742a9ba9a4c998b9af1f468adc816275
+  - ref: refs/heads/for-next
+    old: 07905298e4d5777eb58516cdc242f7ac1ca387a2
+    new: 61595dca742a9ba9a4c998b9af1f468adc816275
+  - ref: refs/heads/master
+    old: 82ef9d56dca5365bfb0a33a9b7d06e94ac88be6c
+    new: ee0bda43709aab43687c08fadfaacccc6941a015
