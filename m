@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Thu, 28 Jan 2016 16:50:04 -0000
-Message-Id: <160433458327.22617.11274826856000033488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 28 Jan 2016 17:03:16 -0000
+Message-Id: <160433458339.22617.14205356612090446343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-next
-    old: 525e1abc6b5a7d8bd9006de1da6e99722305ea2b
-    new: 87d99063be016ceee90723a13365a40b21eec0d9
+  - ref: refs/heads/v4.6-clk/next
+    old: e8b63288b37dbb8457b510c9d96f6006da4653f6
+    new: bb07698fc8d13ec74f4f5bd87b04953777ee6982
