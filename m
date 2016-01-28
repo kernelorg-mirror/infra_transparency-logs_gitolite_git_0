@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Thu, 28 Jan 2016 09:01:12 -0000
-Message-Id: <160433457746.22617.8113334159220317919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 28 Jan 2016 09:18:24 -0000
+Message-Id: <160433457753.22617.6873224341132770283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/at91-fixes
-    old: e457ad9b12840dee7974cbb6e4e2dd9e30e0c589
-    new: 287d0eec2415fcb25e93035a28e40470feb822ba
+  - ref: refs/heads/pending
+    old: 0d87c9208a17cb82fed66e29180078ab603086ea
+    new: 1286558e45fd90fd0faf5d41df35f511c51f25e7
