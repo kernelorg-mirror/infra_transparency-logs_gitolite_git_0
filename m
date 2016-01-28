@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 28 Jan 2016 10:59:02 -0000
-Message-Id: <160433457901.22617.5351386140053988845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 28 Jan 2016 11:24:08 -0000
+Message-Id: <160433457911.22617.2285007886894919529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 754cc1678f5c61501299bbde70a73c58d691609b
-    new: fda98dc17386056eb2258aca8b21efca337d9424
+  - ref: refs/heads/devel
+    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
+    new: 5df7fd46b70bcc5517dcfbd433719cea9ebe5eff
+  - ref: refs/heads/for-next
+    old: 73c13c83491142e2ee7850159fc73b5e0967806f
+    new: 1bc7222e555287f2304e361606517ed1f13c6af1
