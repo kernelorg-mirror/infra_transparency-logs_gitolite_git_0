@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Thu, 28 Jan 2016 04:36:32 -0000
-Message-Id: <160433457610.22617.15459294771567006122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 28 Jan 2016 04:52:47 -0000
+Message-Id: <160433457621.22617.12634318907389227987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 8ed745304a4eac1837868de11792052d30c64091
-    new: 680d75be7f9a3cc05b5c8107a87aca676de2eee8
+  - ref: refs/heads/drivers-for-v4.6
+    old: 32178fbeb41efdc8d99ae7ebd5a18866d3f81e92
+    new: 0000000000000000000000000000000000000000
