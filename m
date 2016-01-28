@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/stm32
-Date: Thu, 28 Jan 2016 13:06:35 -0000
-Message-Id: <160433458021.22617.757375177019888534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Thu, 28 Jan 2016 13:30:47 -0000
+Message-Id: <160433458031.22617.7217639246609838037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/stm32
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/next/dt-for-v4.6
-    old: 12242700adfbdd9241133f08fc257859bc01bc98
-    new: c3bedfe468527c30e30db81909e96760c17f6dfd
+  - ref: refs/heads/for-next
+    old: d5396387cdb941a6dde1292ac7be3cbc3dfaeb23
+    new: 3bdf554496009768171b670b7c73c59e65799bcb
+  - ref: refs/heads/for-4.6/logitech
+    old: 0000000000000000000000000000000000000000
+    new: af2e628d6be7a510e2667c3b5358350464d0f5b7
