@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Thu, 28 Jan 2016 14:22:25 -0000
-Message-Id: <160433458185.22617.8576363806914892493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Thu, 28 Jan 2016 14:29:27 -0000
+Message-Id: <160433458192.22617.8102129824495948692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/dep-mac80211-next
-    old: 630f82730e11b0b969988a2fbf2c2e791bca8876
-    new: d5487774df4f9152ab08f4d3905e0a94c42eaedd
+  - ref: refs/heads/stable-3.12-queue
+    old: ef7f7c35210e45b3e37a1574fec0c58e0104663e
+    new: 57531e583aaf7a4a9ea4e9f2d6c7573b49268a90
