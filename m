@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 28 Jan 2016 23:03:31 -0000
-Message-Id: <160433458820.22617.349264245877977923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 28 Jan 2016 23:03:41 -0000
+Message-Id: <160433458827.22617.8599421357847717609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/mmap-clear-setid/mprotect-restart
-    old: c96fb96e4b28b59b6cd9745c3f3255ed5c846368
-    new: b7d37ddb87ea1f5fd0ac007881ad331452f5abcf
+  - ref: refs/heads/x86/entry_compat
+    old: a2eb0d044a4c0d585f40e0fee963c779e12383d0
+    new: a995bf10de7b8912f53ebc3f84469682ceab0c5c
