@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 28 Jan 2016 16:49:33 -0000
-Message-Id: <160433458304.22617.12224653251142622272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Thu, 28 Jan 2016 16:49:50 -0000
+Message-Id: <160433458315.22617.16181297301876010942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
   - ref: refs/heads/master
-    old: 40e9ae84308274b91ac069fba2f1a290fcdc83fc
-    new: 52442afee9907bc32a058f22bb3295d040677c26
+    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+    new: 92e963f50fc74041b5e9e744c330dca48e04f08d
