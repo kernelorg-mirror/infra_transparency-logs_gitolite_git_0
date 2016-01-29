@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 29 Jan 2016 10:04:08 -0000
-Message-Id: <160433459548.22617.17508449566374306170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 29 Jan 2016 10:14:54 -0000
+Message-Id: <160433459556.22617.5261902201999401762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/ftrace/speedup_11
-    old: 0000000000000000000000000000000000000000
-    new: 2fa389ecba3591351105e6d8d20f9ca7beae28f2
+  - ref: refs/heads/i2c/for-current
+    old: 08c6e8cc66282a082484480c1a5641bc27d26c55
+    new: 52795f6fdeb8a2b98373108ac2838c674bb2cbc4
