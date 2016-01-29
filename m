@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 29 Jan 2016 11:57:04 -0000
-Message-Id: <160433459726.22617.15485201156238973706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Fri, 29 Jan 2016 12:16:20 -0000
+Message-Id: <160433459733.22617.9673238190522519835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
-    new: 26cd83670f2f5a3d5b5514a1f7d96567cdb9558b
+  - ref: refs/heads/for-4.5-fixes
+    old: 566d1827df2ef0cbe921d3d6946ac3007b1a6938
+    new: a588afc920bc50e894f6ae2874c4281c795e0979
+  - ref: refs/heads/for-next
+    old: 566d1827df2ef0cbe921d3d6946ac3007b1a6938
+    new: a588afc920bc50e894f6ae2874c4281c795e0979
