@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 29 Jan 2016 12:36:17 -0000
-Message-Id: <160433459771.22617.1356402084300382357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 29 Jan 2016 13:01:03 -0000
+Message-Id: <160433459779.22617.15922446798112899657@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/arm/rockchip
-    old: ec4292defd42fe45dc9807cedd22b00ffa9f09ae
-    new: cd6438c5f8446691afa4829fe1a9d7b656204f11
-  - ref: refs/heads/iommu/fixes
-    old: 164afb1d85b872907cfac048b46c094db596d529
-    new: 0d9bacb6c8265e7aa75ac28ae9b5d7748065942f
+  - ref: refs/heads/for-linus
+    old: 3ec622f40913ae036f218e5e7e92df9c1f1753d9
+    new: 6639484ddaf6707b41082c9fa9ca9af342df6402
   - ref: refs/heads/master
-    old: 00944e1c59c37b88d1100626c3f758ebc02b1260
-    new: d9e50221950a15417a73dc85a78ec77068ebebfa
-  - ref: refs/heads/next
-    old: 32704253dc008dfedead71da016b00d10cd1854f
-    new: fd6b6b40c17ec4192f7f01738bd2f97a05bb2574
+    old: a53619f2f98873890bcfbf824d28a7dc46cbf6fd
+    new: 4ea4f5775f8c2d35e53db7630f532688af337356
