@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
-Date: Fri, 29 Jan 2016 13:37:49 -0000
-Message-Id: <160433459825.22617.8815277898250441469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Fri, 29 Jan 2016 13:54:23 -0000
+Message-Id: <160433459836.22617.10018884383330322183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/wagi/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/tip-swait
-    old: 584bf4ac8a7ea35e5adeac5a73ffbfb453c0bcee
-    new: 5ceb12b042ed519b2483f4006170d5a576434f2e
+  - ref: refs/heads/f2fs-dev
+    old: a76650f9936462e27ee32aa9c501a331b5e67f0e
+    new: 025ae6a9bbf283298ce45591b3fb9687a9f15d7f
