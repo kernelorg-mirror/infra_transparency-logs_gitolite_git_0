@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Fri, 29 Jan 2016 08:53:27 -0000
-Message-Id: <160433459515.22617.7044137669476246017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 29 Jan 2016 09:15:47 -0000
+Message-Id: <160433459522.22617.6425130879270614593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/cgroupns.v10
+  - ref: refs/tags/powerpc-4.5-2
     old: 0000000000000000000000000000000000000000
-    new: b2fd0d36f8e27faa86e184db8c6711d6a741fffb
+    new: a2fe57b7edae6e298c078057d0f5c1ed37563502
