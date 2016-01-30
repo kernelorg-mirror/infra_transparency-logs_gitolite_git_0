@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Sat, 30 Jan 2016 19:52:53 -0000
-Message-Id: <160433460785.22617.13032361898261467798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sat, 30 Jan 2016 21:40:10 -0000
+Message-Id: <160433460793.22617.6749402632706298742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/extent_same_fixes
-    old: 0000000000000000000000000000000000000000
-    new: 30b809be1e150f91c5bbaf74d6a23bc81b37e2d9
+  - ref: refs/heads/libnvdimm-fixes
+    old: eb7d78c9e7f6418932bd5fbee45eb46d5ab05002
+    new: d1a5f2b4d8a125943dcb6b032fc7eaefc2c78296
