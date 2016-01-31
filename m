@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 31 Jan 2016 12:28:32 -0000
-Message-Id: <160433461111.22617.5712437481611528740@gitolite.kernel.org>
+Date: Sun, 31 Jan 2016 12:30:45 -0000
+Message-Id: <160433461118.22617.7856666114886434459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/perf-urgent-for-linus
-    old: c36608843adf4674c462e49f63b64b2987d0ba0b
-    new: 28fb8a5b6e233fc384fb27f9f91f811b40ba9cf8
+  - ref: refs/heads/locking-urgent-for-linus
+    old: b32e1f58c254bd62f8a5852b8b181f6d51df1463
+    new: b4abf91047cf054f203dcfac97e1038388826937
