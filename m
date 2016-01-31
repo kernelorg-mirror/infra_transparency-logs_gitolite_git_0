@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
 Date: Sun, 31 Jan 2016 20:05:41 -0000
-Message-Id: <160433461403.22617.12342272924285646102@gitolite.kernel.org>
+Message-Id: <160433461410.22617.9465394601844659370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,21 @@ service: git-receive-pack
 user: ralf
 repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/linux-2.6.32.70
-    old: 0000000000000000000000000000000000000000
-    new: 558e072693663a6f3a2f63788beee77d75b63b52
-  - ref: refs/tags/linux-3.10.96
-    old: 0000000000000000000000000000000000000000
-    new: cf8cf8515a72c02411190cdb4bbc1fee2077c817
-  - ref: refs/tags/linux-3.14.60
-    old: 0000000000000000000000000000000000000000
-    new: edc9ef63513bcce88cef176c14db8c6f701271ba
-  - ref: refs/tags/linux-4.1.17
-    old: 0000000000000000000000000000000000000000
-    new: 60b9cfdacd8fd90b402fab7b737031efdc48af8e
-  - ref: refs/tags/linux-4.3.5
-    old: 0000000000000000000000000000000000000000
-    new: 82d2536e9f4bdc86e2c795257a2f65fbea9dcb9a
-  - ref: refs/tags/linux-4.4.1
-    old: 0000000000000000000000000000000000000000
-    new: 97a22c5b30e74d54c45a16c803ebc8c88ed467d1
+  - ref: refs/heads/linux-2.6.32-stable
+    old: 81c5ce211a0631b3a4d2f93e32517f76c585201d
+    new: db5db1314351f0ac9e0c3fc7c524cf7c7c6f4176
+  - ref: refs/heads/linux-3.10-stable
+    old: 313e274665a0fa9be266b2c99fae1e0baf12e54a
+    new: 797aed068fbe4bda01db0fe535f7833f27def203
+  - ref: refs/heads/linux-3.14-stable
+    old: 382dfb99e7d7632375d19398db0908f104de63ef
+    new: b287ee6829e4032eb24257260b7b42e319b595d1
+  - ref: refs/heads/linux-4.1-stable
+    old: a20955cadd7126b94cc9f4217b373020bbaa7f20
+    new: fbdfb67fe7461292cc8fd3dd6a2d4ba599938aa7
+  - ref: refs/heads/linux-4.3-stable
+    old: 02feecc258190a3a79773d811fda457f84a05f55
+    new: e47bb7f6d679753726b7f3b66c33b1550e86035e
+  - ref: refs/heads/linux-4.4-stable
+    old: 85b219fb3b4743d5060a04c3a2aa71cd91e71acf
+    new: a7bb73543b62ff11817eff11afee0b51ea91a066
