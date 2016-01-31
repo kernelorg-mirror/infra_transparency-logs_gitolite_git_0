@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Sun, 31 Jan 2016 15:24:05 -0000
-Message-Id: <160433461135.22617.6648443904772142410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sun, 31 Jan 2016 15:48:05 -0000
+Message-Id: <160433461146.22617.7917923245849147957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/rtc-next
-    old: 230b528bb0372aa703ad2599b69f4be7d50e9d0f
-    new: 3afab204714143a94e42a99573c0ef8ef8d7062a
+  - ref: refs/heads/work.asm-exports
+    old: e1b27b33d149cf54144f015318d770e931b09b8c
+    new: 61aa436c383a613f8c04d726b7c0723e35941c24
