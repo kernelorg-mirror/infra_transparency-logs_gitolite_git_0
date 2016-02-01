@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 01 Feb 2016 04:14:27 -0000
-Message-Id: <160433462102.22617.13148368360829101074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Mon, 01 Feb 2016 04:45:52 -0000
+Message-Id: <160433462123.22617.14301774208450044138@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/hwmon
-    old: 60dee3ca27b3613e6519df52d02eadf71f853859
-    new: 783b728cb1dd69e7906eab4c32682f8d6f9d3a41
-  - ref: refs/heads/hwmon-next
-    old: 3e5da370a0510fda7eb5e0fbce10b96c85b4d7d3
-    new: 972d7d17b6bb7908e7da5223cf02d6cdc88a5b1c
-  - ref: refs/heads/hwmon-staging
-    old: fb1af2db5dbcb355c9497517012810055dfe6f77
-    new: b615ef58c88a05f2d98479646bca9d70683571c5
+  - ref: refs/heads/for-next
+    old: ee3804d9f94c5a391c66386b70b9fe5a58775507
+    new: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
+  - ref: refs/heads/master
+    old: 1f93e4a96c9109378204c147b3eec0d0e8100fde
+    new: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
+  - ref: refs/tags/v4.5-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b13adfcdf288a00a7e58556f326ecb56fbb53b92
+  - ref: refs/tags/v4.5-rc2
+    old: 0000000000000000000000000000000000000000
+    new: aa73385a80d39b9db114d164f9b958660d4d0f7a
