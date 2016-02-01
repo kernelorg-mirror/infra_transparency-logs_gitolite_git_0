@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 01 Feb 2016 10:10:59 -0000
-Message-Id: <160433462399.22617.15488197664073201516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 01 Feb 2016 10:11:29 -0000
+Message-Id: <160433462409.22617.15218602689651533071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/kvm-arm64/vhe-wsinc-merge
-    old: 95412efd1464805c3e72a11933b50e67621bb20f
-    new: 65e61ba52359300c29441e4ace3681d5d9a5be76
+  - ref: refs/heads/fix/max77802
+    old: 0000000000000000000000000000000000000000
+    new: e0d9b7c45d987d94674d98ef2b74cbe657e00230
+  - ref: refs/heads/topic/max77802
+    old: 0000000000000000000000000000000000000000
+    new: 92e963f50fc74041b5e9e744c330dca48e04f08d
