@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 01 Feb 2016 14:31:35 -0000
-Message-Id: <160433462793.22617.6948362597359345159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Mon, 01 Feb 2016 14:31:56 -0000
+Message-Id: <160433462804.22617.11496133148110334519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/master
-    old: 6c3453059bb3d2039595befa4db1df8d646a17e1
-    new: 254f636a4c1ed011b89a9a5528a6ed749fda9ada
+  - ref: refs/heads/multiplatform-4.6-next
+    old: 0000000000000000000000000000000000000000
+    new: edf7c0b9bde57bba9f30f1b9f0cdd2c652412089
