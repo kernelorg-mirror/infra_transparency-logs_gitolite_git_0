@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Mon, 01 Feb 2016 22:05:01 -0000
-Message-Id: <160433463582.22617.6751052868379884409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Mon, 01 Feb 2016 22:07:36 -0000
+Message-Id: <160433463593.22617.12856934630964276723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/spi-wip
-    old: 8ec8b82c43195b9914d139313609210e4021fc3c
-    new: 698179c6148035da04bbeb129fd24880827f5d1f
+  - ref: refs/heads/master
+    old: c61b1c0bb5ee7a09bb25250e6c12bcd4d4cafb0c
+    new: 27c7c87a6877a576cce02a667745ed4c12a60e22
