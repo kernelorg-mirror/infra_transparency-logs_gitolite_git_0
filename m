@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Mon, 01 Feb 2016 14:42:07 -0000
-Message-Id: <160433462836.22617.5431754544394842549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 01 Feb 2016 14:44:32 -0000
+Message-Id: <160433462847.22617.1126531759382012114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/iwlwifi-next-for-kalle-2016-01-31_2
-    old: 0000000000000000000000000000000000000000
-    new: 71c05951587b9cd1ff29106b3d85466af75640f5
+  - ref: refs/heads/sched/urgent
+    old: 840d6fe7425ffb6a62d53b2759e01ae6daf90e4e
+    new: c607d5a6d1e35dd8a62112dbf3ab09190ce88f28
