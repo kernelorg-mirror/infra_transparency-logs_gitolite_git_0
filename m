@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Mon, 01 Feb 2016 08:45:32 -0000
-Message-Id: <160433462308.22617.13560275714144615660@gitolite.kernel.org>
+Date: Mon, 01 Feb 2016 08:46:35 -0000
+Message-Id: <160433462318.22617.1594048287471182110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ralf
 repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/linux-4.5-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9aacb17cd2c0e38beebafa2a724a650d391a015c
+  - ref: refs/heads/master
+    old: 8f83c15ffc2c8f073b4502b109b94abb86229dc8
+    new: 75490462d44a2c9d45c4836e51df64a87023d173
