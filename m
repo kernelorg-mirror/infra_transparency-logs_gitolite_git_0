@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 02 Feb 2016 13:57:25 -0000
-Message-Id: <160433464097.22617.7276165433900749903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 02 Feb 2016 13:58:39 -0000
+Message-Id: <160433464104.22617.2866444462516107870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/mmc/sdhi-refactor
-    old: 0000000000000000000000000000000000000000
-    new: c8af01dc429c267a56c4f2b45fedfd966cf19d63
+  - ref: refs/tags/renesas-arm64-dt-for-v4.6
+    old: a5b971db4fe5286ae073e13a7e1b7b8f507f5261
+    new: 0000000000000000000000000000000000000000
