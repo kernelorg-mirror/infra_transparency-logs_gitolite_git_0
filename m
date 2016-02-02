@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 02 Feb 2016 16:16:10 -0000
-Message-Id: <160433464212.22617.15922674513024379175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Tue, 02 Feb 2016 16:24:29 -0000
+Message-Id: <160433464223.22617.12248422114441013075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: f784beb75ce82f4136f8a0960d3ee872f7109e09
-    new: c985b6bea8580d02f0dc1a78df5dadf16179e825
-  - ref: refs/heads/for-next
-    old: 1f5e35636cc2737ccf1f67815cb33b978621f0f6
-    new: 549ab4784bca8c9ad164de6f619a0548d6525024
-  - ref: refs/heads/master
-    old: 2203bcdb24d462a3dba33934d852fbff1bb2fc6c
-    new: 109687da2e315997e1558dd633c757e3fac606b2
-  - ref: refs/heads/topic/core-fixes
-    old: 35078b4c47b1319e92993a73d57b02a3e001e52c
-    new: c985b6bea8580d02f0dc1a78df5dadf16179e825
+  - ref: refs/heads/devel2
+    old: 412bdbcd9d6575cbb56153c0d8f3296d8262c3d9
+    new: 4baec44dfdcce382d4217de4f11847978ec6648e
