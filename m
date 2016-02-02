@@ -1,37 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 02 Feb 2016 15:20:11 -0000
-Message-Id: <160433464185.22617.11402553909292837368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Tue, 02 Feb 2016 15:50:47 -0000
+Message-Id: <160433464193.22617.11585762653177244188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.6
-    old: b70ef4633ee8ce80d5810ebb1c37b00ca62f1492
-    new: 74520948b5df74ab060ccc5cb5f951509ecaa4df
-  - ref: refs/heads/devel
-    old: 0319e29efd838de5a7a4b589b8f07d9c1fd4abf6
-    new: 233a4d13a0688d8dedf5272dbb479ed12cb90702
-  - ref: refs/heads/dt-for-v4.6
-    old: 473910a778ee649c21fdf3426738f7f9bfefe6f0
-    new: d7a11140d0a659e5c1f83627792f95b6713030a2
-  - ref: refs/heads/next
-    old: e6f6aa7daf37e110714d8df02b7946cd94c264b0
-    new: 23598a7eb9c68eb53d7c33a73cb0ec06ce84bf8b
-  - ref: refs/tags/renesas-devel-20160202-v4.5-rc2
-    old: 0000000000000000000000000000000000000000
-    new: c8aaf1c4bc664a806060c317677b96c463371c5d
-  - ref: refs/tags/renesas-next-20160202-v4.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3d54699ee59229b12e7813438bfdaaadce427fa8
-  - ref: refs/heads/cleanup-for-v4.6
-    old: 0000000000000000000000000000000000000000
-    new: 2c7bdcfd8912ce47d8360017265713c5a110b9ed
-  - ref: refs/tags/v4.5-rc2
-    old: 0000000000000000000000000000000000000000
-    new: aa73385a80d39b9db114d164f9b958660d4d0f7a
+  - ref: refs/heads/aarch64/devel
+    old: 970954e363fd0169ac5731140833e359726bbd63
+    new: 12af5de6848239ee264e23dc9952eb0cfe317c81
+  - ref: refs/heads/atomics
+    old: 1b6ab94e10106def458f8b9ec318d2e3db8a0434
+    new: 25b181639b1977d2e338eedbe5317712523fd40a
+  - ref: refs/heads/iommu/devel
+    old: 9bd6d246cedfdab9a4d287e11063c19522d02316
+    new: 0682fd149a1028f815d558e464f185a53be51b6a
+  - ref: refs/heads/irq
+    old: 8c9d89490d4afcfea5c5411a5e2693f40d2094cc
+    new: 53d581788bd2e7a1f11bfa686986ee90ace3f842
+  - ref: refs/heads/master
+    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
+    new: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
+  - ref: refs/heads/misc-patches
+    old: f11a5f713451924255bb497d98ec5a663fd4a212
+    new: 1952f99d1bca0a849a5418a6b922258b66d36a61
+  - ref: refs/heads/perf/fixes
+    old: 8005c49d9aea74d382f474ce11afbbc7d7130bec
+    new: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
