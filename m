@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ras/ras
-Date: Tue, 02 Feb 2016 18:39:03 -0000
-Message-Id: <160433464303.22617.5643325013561182275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Tue, 02 Feb 2016 18:49:24 -0000
+Message-Id: <160433464310.22617.10206412720205896335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/ras/ras
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/mcsafev9
-    old: 0000000000000000000000000000000000000000
-    new: ac4eca4ca3dfe383a07eaea92217625cbda45ca6
+  - ref: refs/heads/master
+    old: a53cea28f0db1c799668476ec7612cf120cddcc0
+    new: 38c9e9f3b3faba3dea7f42c37d565a425867060e
