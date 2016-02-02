@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 02 Feb 2016 14:42:11 -0000
-Message-Id: <160433464144.22617.9341781697522889895@gitolite.kernel.org>
+Date: Tue, 02 Feb 2016 14:47:57 -0000
+Message-Id: <160433464153.22617.8369991293592669560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/irq/core
-    old: d3b421cd07e4c0d4d6c0bbd55ca169c054fc081d
-    new: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
+  - ref: refs/heads/irq/urgent
+    old: c5b635203032462603c503ecce91a7021c1ad44a
+    new: 6235f0ecc4ed799169b80f7317c7f974f7415320
