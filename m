@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Wed, 03 Feb 2016 15:32:08 -0000
-Message-Id: <160433465335.22617.16450084801861489482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 03 Feb 2016 15:47:42 -0000
+Message-Id: <160433465344.22617.2271548082337188473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/linux-3.18.y-queue-tmp
-    old: 7f0991e303e5b79b5b6edc363fe05982d3255990
-    new: b0a328c40f08184947060653c407c8487a901098
+  - ref: refs/heads/for-next
+    old: b9607919eb277922c622f27455b0d03c35beeebe
+    new: 15630d650e2dffab53b6cf6d1e4bcbfb3ea281c7
