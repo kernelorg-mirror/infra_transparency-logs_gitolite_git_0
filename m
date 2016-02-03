@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 03 Feb 2016 09:05:08 -0000
-Message-Id: <160433464924.22617.15595845265443471026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 03 Feb 2016 09:16:04 -0000
+Message-Id: <160433464935.22617.8267564178749644465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/sched-disable-schedstats-v3r1
-    old: 0c9ceffc3460e0dd67dd0996bfe90d97771ff6a6
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pending
+    old: e6a0cd058e1b165e9e17baf8a2d8c517ad7e3745
+    new: f6a8e6b0c5a4472fdbd8d68cef5889400ff6c2cc
