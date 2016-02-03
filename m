@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 03 Feb 2016 20:28:57 -0000
-Message-Id: <160433465812.22617.8664519419888689207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Wed, 03 Feb 2016 20:31:42 -0000
+Message-Id: <160433465823.22617.10927588095970913343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/work.asm-exports
-    old: 0c81e267a090df577d3d17f10e0241cc706db78b
-    new: 5b7b9f8ee67eec909ab923d57ad51c6a8c6f68d8
+  - ref: refs/heads/linux-4.1.y-queue-tmp
+    old: e4ecd390595c013cce416e1a17cefc9af2bb33f2
+    new: e5288da5d689cf79518c2a90b5977e03003ec1fa
