@@ -1,19 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 04 Feb 2016 21:30:56 -0000
-Message-Id: <160433467279.22617.11561456979518801639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 04 Feb 2016 21:33:33 -0000
+Message-Id: <160433467290.22617.13613809605616376080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/fixes
-    old: aa5306a370a9384788d923e4eae15649f1f82671
-    new: 381a65c21aa1fcf4f3fafe70027b79b303bdb71d
-  - ref: refs/heads/for-next
-    old: b7a2500e7bcc75bd82580479ad3dfa9439915ce5
-    new: 35ab31e16bce2c784ade3e389ae67e80cd2268a6
+  - ref: refs/tags/v4.4
+    old: 0000000000000000000000000000000000000000
+    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
+  - ref: refs/tags/v4.4-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 75ac92eafc98c67b69a06e5e9f7847a2ed7fa0c8
+  - ref: refs/tags/v4.4-rc6
+    old: 0000000000000000000000000000000000000000
+    new: fac30e915cefbb5cb8aeeebfc614828a90b0293b
+  - ref: refs/tags/v4.4-rc7
+    old: 0000000000000000000000000000000000000000
+    new: f5fd7e2626260acc3437bc354279fe55ba26498e
+  - ref: refs/tags/v4.4-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 4df2717f13a5f6b6e9c21cf3676f4863e4a0530e
+  - ref: refs/tags/v4.5-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b13adfcdf288a00a7e58556f326ecb56fbb53b92
+  - ref: refs/tags/v4.5-rc2
+    old: 0000000000000000000000000000000000000000
+    new: aa73385a80d39b9db114d164f9b958660d4d0f7a
