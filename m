@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/cachefilesd
-Date: Thu, 04 Feb 2016 11:15:18 -0000
-Message-Id: <160433466656.22617.15643618654097452998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Thu, 04 Feb 2016 11:26:54 -0000
+Message-Id: <160433466664.22617.3385177217019033183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/cachefilesd
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/tags/v0.10.7
-    old: 0000000000000000000000000000000000000000
-    new: d91ac21dc1a0de6b1488bfbe91df3d45c0909bab
+  - ref: refs/heads/cpufreq/governor-kobject
+    old: ee4dee36069a04cebb60120dfa128e215d46e671
+    new: 1e0e1adc0fad7e7f812983abf3e97c8c7d859715
