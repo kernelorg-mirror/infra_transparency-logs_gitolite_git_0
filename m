@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 04 Feb 2016 17:29:39 -0000
-Message-Id: <160433467064.22617.8637195996670991333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 04 Feb 2016 17:31:01 -0000
+Message-Id: <160433467073.22617.11306271069879401037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/thp/cleanup_split
+  - ref: refs/tags/mmotm-2016-02-03-16-36
     old: 0000000000000000000000000000000000000000
-    new: c651fb0695fb34cd7fcebe5964aa18fb8cd6c752
+    new: 3d21bde4dcdb39118b4d00794d211676e383f48b
