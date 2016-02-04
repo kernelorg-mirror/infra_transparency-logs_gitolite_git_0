@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Thu, 04 Feb 2016 22:51:10 -0000
-Message-Id: <160433467370.22617.51000251178647232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Thu, 04 Feb 2016 22:54:19 -0000
+Message-Id: <160433467381.22617.4772293103629670703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/tags/rtc-max77686-4.5
-    old: bf035f42344a3e790c2d37ed3ee9005311f98075
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/modules-next
+    old: b3212ec77dd1d267d0f2703ced3cef08108dca9f
+    new: b37a05c083c85c2657dca9bbe1f5d79dccf756d5
