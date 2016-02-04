@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 04 Feb 2016 14:11:38 -0000
-Message-Id: <160433466777.22617.9761824509071914608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 04 Feb 2016 14:16:42 -0000
+Message-Id: <160433466788.22617.8573169780096426274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/renesas-cleanup-for-v4.6
-    old: 0000000000000000000000000000000000000000
-    new: 977931f3188a5db8f2d72247b36d0f7a6a2b5d49
+  - ref: refs/heads/irq/urgent
+    old: 6235f0ecc4ed799169b80f7317c7f974f7415320
+    new: 1a485f4d2e28efd77075b2952926683d6c245633
