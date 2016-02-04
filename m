@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Thu, 04 Feb 2016 17:47:13 -0000
-Message-Id: <160433467089.22617.17855450670332508132@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 04 Feb 2016 17:49:38 -0000
+Message-Id: <160433467099.22617.10084406630368082085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/tags/tegra-for-4.5-clk-fixes
-    old: 0000000000000000000000000000000000000000
-    new: b234c8f49b1693348ec800fd9de957671c6a3ae7
+  - ref: refs/heads/virtio_dma
+    old: 7ccbb76bd6c29bb277daaae76641c6f1419710aa
+    new: 42dad0adde8a0ed01b5cb8515ea82b6c8ebbb5c5
