@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Thu, 04 Feb 2016 02:49:31 -0000
-Message-Id: <160433466388.22617.18361495486270307975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 04 Feb 2016 03:00:36 -0000
+Message-Id: <160433466400.22617.10064748764149979214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
   - ref: refs/heads/master
-    old: edbf2067e8216dc759d29c863491f4d25b0c1774
-    new: b143340d6d812ab591c8a3c1669cd8f64bc69537
+    old: 7a26019fdecdb45ff784ae4e3b7e0cc9045100ca
+    new: b45efa30a626e915192a6c548cd8642379cd47cc
