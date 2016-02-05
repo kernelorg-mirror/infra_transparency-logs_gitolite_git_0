@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 05 Feb 2016 05:43:08 -0000
-Message-Id: <160433467649.22617.5068339739722154264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Fri, 05 Feb 2016 05:52:27 -0000
+Message-Id: <160433467657.22617.3085819764774625509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/for-next
-    old: cb444fbd01410b21902fcc99616474993cfb6243
-    new: 1440a68359814f496f67df68a6628c0e7130d2ea
+  - ref: refs/heads/linux-3.18.y-queue-tmp
+    old: 95d853196b6369e2b6516cf22017270f963bc910
+    new: 666aef0be6ecb0ceb1c43b764b70e730a66935c4
