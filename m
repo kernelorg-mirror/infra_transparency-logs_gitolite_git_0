@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 05 Feb 2016 13:19:46 -0000
-Message-Id: <160433467937.22617.12468092825571709556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Fri, 05 Feb 2016 13:33:44 -0000
+Message-Id: <160433467946.22617.8891013752989490257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/heads/kvm-arm64/suck-less
-    old: 0000000000000000000000000000000000000000
-    new: e22fb1b12a3c53765069905f780a29d695639d47
+  - ref: refs/heads/for-next
+    old: bcf4299e6215a475259c3ac329d43e776cfe9c0c
+    new: e9bf1d57f0a047a9be31b8ce555f30c4556deb19
