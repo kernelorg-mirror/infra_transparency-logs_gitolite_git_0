@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Fri, 05 Feb 2016 12:48:52 -0000
-Message-Id: <160433467866.22617.15745734964362735432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 05 Feb 2016 12:57:52 -0000
+Message-Id: <160433467874.22617.15485924127332667171@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/perf/hierarchy-v5
-    old: 0000000000000000000000000000000000000000
-    new: 3c02ffa5db66db96994c845c2e62a9963446cbf3
+  - ref: refs/heads/topic/mmio
+    old: 3245d460a1eb55b5c3ca31dde7b5c5ac71546edf
+    new: aacaaa4c8e1cd3b813a3b77c9855e53d96381f40
