@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 05 Feb 2016 16:23:03 -0000
-Message-Id: <160433468161.22617.7064359947354995529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Fri, 05 Feb 2016 17:41:33 -0000
+Message-Id: <160433468169.22617.6350043626628675078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/tags/perf-core-for-mingo
-    old: 6cf8cc09600988bcccf286a89845acf8ac4aaea0
-    new: e4371599b7d43a2bf1d6b00753360b56eed421f8
+  - ref: refs/heads/master
+    old: dd85bf3fa04b995d6c05683af5db3d33acd70179
+    new: 2fc9e1f19ec9334b3d89495c2bd0eb9daabb3011
