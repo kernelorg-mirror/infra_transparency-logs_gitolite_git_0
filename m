@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sun, 07 Feb 2016 22:18:34 -0000
-Message-Id: <160433470207.22617.4751396251230944153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 07 Feb 2016 22:29:32 -0000
+Message-Id: <160433470215.22617.5053176482495592887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: dgc
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: ec0056b5785a84558c0ecd5eb4d9061095dc3a76
-    new: 89ce19d81ba802e8126d577a301029abaaefa512
+  - ref: refs/heads/master
+    old: dfe582dd396f16ddce1909baab7376e00af07792
+    new: d98149c205559950c03d6b1d539e45fd35b5630e
