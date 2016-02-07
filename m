@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sun, 07 Feb 2016 07:46:01 -0000
-Message-Id: <160433469821.22617.14151245369897624785@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Sun, 07 Feb 2016 12:31:57 -0000
+Message-Id: <160433469830.22617.11968028344212466412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/tty-linus
-    old: b4a512b8bf7185787e291cddad3b6457b2367120
-    new: 1f55c718c290616889c04946864a13ef30f64929
+  - ref: refs/heads/for-next
+    old: 4d0cb15fccd1db9dac0c964b2ccf10874e69f5b8
+    new: 3a3aa1f50d8dd176779930b9aa0d0d8cbbd6e0d4
