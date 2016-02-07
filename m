@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Sun, 07 Feb 2016 03:05:38 -0000
-Message-Id: <160433469436.22617.3625869277864410371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 07 Feb 2016 03:42:39 -0000
+Message-Id: <160433469443.22617.592051856796163604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/devel2
-    old: 511eff9907716d6646c27bbe09baa18b521f0ec3
-    new: 436aae267ce9603ee5c46fd16c9a91d70749e55d
+  - ref: refs/heads/master
+    old: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
+    new: 5af9c2e19da6514a1a50b07d97d93b74a7711873
