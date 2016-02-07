@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sun, 07 Feb 2016 06:23:39 -0000
-Message-Id: <160433469590.22617.17777203347803983307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Sun, 07 Feb 2016 06:26:51 -0000
+Message-Id: <160433469599.22617.16341745955849209871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/tty-testing
-    old: b85e5ed5621b3a19f1ca20b30fd64803aa3d5ff8
-    new: 344cee2470ff70801c95c62ab2762da0834c8c6c
+  - ref: refs/heads/queue-next
+    old: cfd527d9db57ceac8a1e211b77c3357259df48cc
+    new: 91307df41d639553926947ee76f492724e0c7992
