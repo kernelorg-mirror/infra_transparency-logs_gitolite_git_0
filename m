@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Mon, 08 Feb 2016 11:30:46 -0000
-Message-Id: <160433471605.22617.9513002918800712479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 08 Feb 2016 11:36:40 -0000
+Message-Id: <160433471614.22617.1451777213584421779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/cpufreq/governor-kobject
-    old: 0b00e473d5cc52a293144625c607e9f80704c48f
-    new: 6758a7bf2d6facc288bef632c5d47e7e2c5ba05b
+  - ref: refs/heads/x86/mm
+    old: 426902b6a139a2eb22ca1e2c8ee8bdcf77cccf86
+    new: 5f7ee246850ba18a6a7bcb3d5eddb6db68354688
