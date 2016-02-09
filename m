@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 09 Feb 2016 19:43:07 -0000
-Message-Id: <160433473367.22617.14407301258677739431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 09 Feb 2016 19:50:02 -0000
+Message-Id: <160433473379.22617.260715537068397297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/topic/pxa2xx
-    old: 7a8d44bc89e5cddcd5c0704a11a90484d36ba6ba
-    new: 30f3a6ab44d8d06bb3d94f6320e4aa76df59d025
-  - ref: refs/heads/topic/flash
+  - ref: refs/heads/for-4.6/core
+    old: 3984aa55204e2c3f423a70b013c44c64261788df
+    new: 868f2f0b72068a097508b6e8870a8950fd8eb7ef
+  - ref: refs/heads/for-linus
+    old: 21d147880e4895e645f890904784b079f1ba76f4
+    new: 39a169b62b415390398291080dafe63aec751e0a
+  - ref: refs/heads/for-next
+    old: f42cf119bcf8c8c9a2748a3c587aa76bc5af7405
+    new: 028a80d2bc0a7ad89d9068f71aaf852e8d1cb121
+  - ref: refs/heads/for-4.6/drivers
     old: 0000000000000000000000000000000000000000
-    new: 556351f14e74db4cd3ddde386457edce7bf0b27f
-  - ref: refs/heads/topic/msg
-    old: 0000000000000000000000000000000000000000
-    new: d9f1212272818420fcde611a940c1ad611a8b785
-  - ref: refs/heads/topic/res
-    old: 0000000000000000000000000000000000000000
-    new: d780c3711d9df9bacd56b71cf23443b895a331ca
-  - ref: refs/heads/topic/ti-qspi
-    old: 0000000000000000000000000000000000000000
-    new: 4dea6c9b0b64fc4cbd543b5a3b6320218be8ca9c
+    new: f4f0f63e6f01055dfbdb7bc5e83935e1bdfa1980
