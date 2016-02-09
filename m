@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 09 Feb 2016 19:50:02 -0000
-Message-Id: <160433473379.22617.260715537068397297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Tue, 09 Feb 2016 20:17:15 -0000
+Message-Id: <160433473390.22617.5555362266299872817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/for-4.6/core
-    old: 3984aa55204e2c3f423a70b013c44c64261788df
-    new: 868f2f0b72068a097508b6e8870a8950fd8eb7ef
-  - ref: refs/heads/for-linus
-    old: 21d147880e4895e645f890904784b079f1ba76f4
-    new: 39a169b62b415390398291080dafe63aec751e0a
-  - ref: refs/heads/for-next
-    old: f42cf119bcf8c8c9a2748a3c587aa76bc5af7405
-    new: 028a80d2bc0a7ad89d9068f71aaf852e8d1cb121
-  - ref: refs/heads/for-4.6/drivers
-    old: 0000000000000000000000000000000000000000
-    new: f4f0f63e6f01055dfbdb7bc5e83935e1bdfa1980
+  - ref: refs/heads/linux-4.1.y-queue-tmp
+    old: 21c0dde411f9f3f16fb12c389fe611a1cac55e1f
+    new: 363061786374c1a619431ef763fec5834324c30f
