@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 09 Feb 2016 16:50:02 -0000
-Message-Id: <160433473090.22617.7178231361737540961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
+Date: Tue, 09 Feb 2016 16:52:36 -0000
+Message-Id: <160433473098.22617.8364721599590696163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/efitools
 changes:
-  - ref: refs/heads/for-linus
-    old: 09954bad448791ef01202351d437abdd9497a804
-    new: d57d611505d911c6f9f81cd9bd6dbd293d66dd9f
+  - ref: refs/heads/master
+    old: 613cf530f09fc1b27701b1be2538730539415db4
+    new: 18bbce759ab9b8f64d05cf6b1987539c746d4bc7
