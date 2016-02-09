@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 09 Feb 2016 12:25:08 -0000
-Message-Id: <160433472860.22617.14951571479091644005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 09 Feb 2016 13:51:21 -0000
+Message-Id: <160433472870.22617.4647693149534220133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/queue
-    old: 10ae7d8f48e1ce1c003e24002b4d76856ce892c3
-    new: 825adcd4808b302ee812a96f7490dc64ec7cdbbb
+  - ref: refs/heads/master
+    old: 42d1c2f0ba790e8a2050d5fcf8b45e0c563776ef
+    new: 8c19cbee79fb00580386083d405bec948c7217f0
