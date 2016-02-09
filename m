@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Tue, 09 Feb 2016 06:46:53 -0000
-Message-Id: <160433472487.22617.10409612055954514241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 09 Feb 2016 07:44:11 -0000
+Message-Id: <160433472494.22617.10165268555237637184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-next
-    old: 4a913107520fb826510574d9cd9b23cc80180221
-    new: 4faac780f4b90696a809330a6afb8cdcc6ff6470
-  - ref: refs/heads/xfs-rt-fixes-4.6
-    old: ca4de5c7e86a4e159efb9497570d63ec536cbbfb
-    new: bf85e0998ae8bafc1e0863d914df3be2b1bc372a
-  - ref: refs/heads/xfs-gut-icdinode-4.6
-    old: 0000000000000000000000000000000000000000
-    new: c19b3b05ae440de50fffe2ac2a9b27392a7448e9
+  - ref: refs/heads/master
+    old: b37a05c083c85c2657dca9bbe1f5d79dccf756d5
+    new: 388f7b1d6e8ca06762e2454d28d6c3c55ad0fe95
+  - ref: refs/heads/v4.6-armsoc/dts32
+    old: cef687d05f9ff8a022a23ded6d5f6ac82d40ddf3
+    new: 29f12bbab4c3997c5c8879ea19cfc47440dedbd8
