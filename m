@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 09 Feb 2016 23:24:32 -0000
-Message-Id: <160433473648.22617.10456984359392438056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 09 Feb 2016 23:43:28 -0000
+Message-Id: <160433473656.22617.3143685380629365685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: 6cf2f87b4ce75bb7bf65e6f439cf37c20c284ea1
-    new: b24b8204ad7db48a7b37c08c2d5f6cb028a99322
-  - ref: refs/heads/v4.6-armsoc/dts64
-    old: 5a72da8d0b696c0e6528d80c268fe7a4247a2beb
-    new: e6f49b118f73a769ec51ed28a085e9dccd67f9a1
+  - ref: refs/heads/for-linus
+    old: d4f1b06d685d11ebdaccf11c0db1cb3c78736862
+    new: ff84dabe3c6ebba517086e1161145d70ff129665
+  - ref: refs/heads/master
+    old: 98ee377144935857d8ad5d7d70cdab1da4ede32e
+    new: 1261d013daead425ee03c977a5b8dbe8016e25a6
+  - ref: refs/heads/next
+    old: 98ee377144935857d8ad5d7d70cdab1da4ede32e
+    new: 1261d013daead425ee03c977a5b8dbe8016e25a6
