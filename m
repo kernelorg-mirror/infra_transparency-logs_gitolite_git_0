@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
-Date: Wed, 10 Feb 2016 00:19:37 -0000
-Message-Id: <160433473683.22617.2225334883272490006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 10 Feb 2016 00:20:01 -0000
+Message-Id: <160433473691.22617.16830758431311625913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rusty
-repo: pub/scm/linux/kernel/git/rusty/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/master
-    old: 34229b277480f46c1e9a19f027f30b074512e68b
-    new: 7cf91adc0d38eb6cc8517ae45126ca7440177e61
-  - ref: refs/heads/pending-rebases
-    old: 505b83f508fb95aaab490aa5f1d6d267dc83dff1
-    new: 524e44e71144202d5af01dcf8689a707e5ae9bff
+  - ref: refs/heads/clk-next
+    old: 66f5ce2538e06dd6d628e37bbd38c79631274c9f
+    new: 4db9a9ba602b38bd1fd80c4b3851dd15740a4fad
