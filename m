@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Wed, 10 Feb 2016 04:07:31 -0000
-Message-Id: <160433473951.22617.13760769933217340664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Wed, 10 Feb 2016 05:38:58 -0000
+Message-Id: <160433473959.22617.13238759483576270399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/linux-3.18.y-queue
-    old: b38d2457bf76d187d47bf681467de1708ea5fa45
-    new: a3e3cd3c1a289f5afba808743f36c1785d52e62d
+  - ref: refs/heads/for-next
+    old: 4faac780f4b90696a809330a6afb8cdcc6ff6470
+    new: 63a1962bea7de84b56777b62b69e5a989095c8bc
+  - ref: refs/heads/xfs-buf-macro-cleanup-4.6
+    old: 0000000000000000000000000000000000000000
+    new: 12877da58429affc988403817b88d901fe01f8c1
