@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 10 Feb 2016 09:30:03 -0000
-Message-Id: <160433474120.22617.4187037672912590121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 10 Feb 2016 09:36:54 -0000
+Message-Id: <160433474128.22617.12891228510968366365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-next
-    old: f6af8e62cd21cf47d967262e94a269849e36bc18
-    new: 45d1df700a55baf19a1fddd85a9fe8e049967a97
+  - ref: refs/tags/v4.6-rockchip-soc64-1
+    old: 0000000000000000000000000000000000000000
+    new: f9d3dfae7946700a4696396118ec961b5b222d7b
