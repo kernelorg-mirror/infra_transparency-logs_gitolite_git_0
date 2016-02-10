@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 10 Feb 2016 11:01:46 -0000
-Message-Id: <160433474183.22617.11521503592719179943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 10 Feb 2016 11:19:52 -0000
+Message-Id: <160433474190.22617.17981710861474365991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/vexpress-for-v4.6/dt-updates
-    old: 0000000000000000000000000000000000000000
-    new: f4408f067cf02598c616db26e4031c15aecd4a59
+  - ref: refs/heads/master
+    old: ef5c0e253d0bde6e11a7f94e58a68c3b354afc6b
+    new: aaa5672052cb0f18a5ab0ab19e9ef71c50e018a8
