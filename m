@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 10 Feb 2016 01:23:43 -0000
-Message-Id: <160433473769.22617.15122174032361771751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 10 Feb 2016 01:24:14 -0000
+Message-Id: <160433473779.22617.16034297688473138388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/next-kernel-read-v3
-    old: 344b8249edcf9e27cf8a6f39b1e545f67e54fc05
-    new: bb833d347eb5c15597ac2238119813f13df11803
+  - ref: refs/heads/tty-testing
+    old: 98cb4ab09e772d791b7150c38574a024b9801b47
+    new: 54573c4a073ff510d028f423ed3074573c7d9437
