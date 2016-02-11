@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lliubbo/linux-xen
-Date: Thu, 11 Feb 2016 11:16:18 -0000
-Message-Id: <160433475178.22617.13480992451599998982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 11 Feb 2016 11:21:36 -0000
+Message-Id: <160433475186.22617.1829541832703027752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lliubbo
-repo: pub/scm/linux/kernel/git/lliubbo/linux-xen
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
   - ref: refs/heads/master
-    old: 619df5d2870b80696fd32521376560e0a4223e44
-    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
+    old: eac478dcfd6ab8f3eb1ed1acbcb872573da02a0f
+    new: 79c101427fcad053c75e59be9d223d83eec70642
