@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 11 Feb 2016 18:30:59 -0000
-Message-Id: <160433475682.22617.4237276350920300814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Thu, 11 Feb 2016 18:57:15 -0000
+Message-Id: <160433475689.22617.6896174921193937892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: kyle
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/kvm-arm64/vhe
-    old: 4edff0131259d58e20cdc66e1e29f23e33594b30
-    new: dd6b299412715bc3858adbe68b24b5bd6cfb3017
+  - ref: refs/heads/master
+    old: 91d5dd136153e0a199d7bf30fd03763d83586b73
+    new: b2deae592adde46eadfc8fe1f7841d0f13f16ee5
