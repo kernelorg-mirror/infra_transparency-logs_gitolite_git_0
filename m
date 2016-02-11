@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Thu, 11 Feb 2016 15:29:31 -0000
-Message-Id: <160433475510.22617.5212658960432376271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 11 Feb 2016 15:33:24 -0000
+Message-Id: <160433475518.22617.8854031509592362479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/thunder/numa-v10
-    old: 0000000000000000000000000000000000000000
-    new: ed708cf9b6a6b0597a27f7c9d6db6fe8a32c04a8
+  - ref: refs/heads/master
+    old: e6515203202a913816abb3fb808e71e3a2a0967e
+    new: 65411adba3bdba1eaa5588c7d78912fbc7194a83
