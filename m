@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 11 Feb 2016 16:32:44 -0000
-Message-Id: <160433475621.22617.12842204814140457318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linker-tables
+Date: Thu, 11 Feb 2016 16:43:51 -0000
+Message-Id: <160433475629.22617.11092897837126892773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linker-tables
 changes:
-  - ref: refs/heads/ib-mfd-regulator-gpio-4.5
+  - ref: refs/heads/master
     old: 0000000000000000000000000000000000000000
-    new: ca801a22f465eae39fadc770e15b5b7e82595f81
+    new: ada95cd7527859574c16f73032e7e538ddfca40b
