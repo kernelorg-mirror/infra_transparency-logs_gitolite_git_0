@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 11 Feb 2016 13:44:25 -0000
-Message-Id: <160433475299.22617.8735721727710922161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 11 Feb 2016 13:52:01 -0000
+Message-Id: <160433475307.22617.8361597109344147029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/hugetmpfs/v2
-    old: bbd46f54ca69e48b49cf37649e9f8333473c8ca4
-    new: dacc135fd697a6d9235a402c137ce39775c869e3
+  - ref: refs/heads/master
+    old: 88cc4cb6cc7d95f2389061d69a9692b7633b54e2
+    new: 0f166ce1879dca04dd9edeac9e753202d57907f9
