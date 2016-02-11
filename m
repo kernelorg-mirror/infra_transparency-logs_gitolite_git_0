@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Thu, 11 Feb 2016 15:38:28 -0000
-Message-Id: <160433475534.22617.16695042282344728910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 11 Feb 2016 15:41:37 -0000
+Message-Id: <160433475544.22617.14401859715287148904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/tags/ib-mfd-input-iio-v4.6
     old: 0000000000000000000000000000000000000000
-    new: 01b96358f594b38813f25d89da850e4bce337318
+    new: ab4191781d5b18819b0d7ae14790928ce824de42
