@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 12 Feb 2016 04:39:39 -0000
-Message-Id: <160433476097.22617.7003914937555351494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 12 Feb 2016 05:18:12 -0000
+Message-Id: <160433476105.22617.11926252389687109163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/devel3
-    old: 8afef646356676dfab202ae15a59b06de7eea4f5
-    new: 65a01b76502dd68e8ca298ee6614c0151b677f4a
+  - ref: refs/tags/next-20151112
+    old: 02ff744e3030a071c9a4d6b59b42708bc2a5f3ea
+    new: 0000000000000000000000000000000000000000
