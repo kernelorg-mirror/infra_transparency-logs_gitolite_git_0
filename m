@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 12 Feb 2016 13:10:22 -0000
-Message-Id: <160433476455.22617.5393093644038635312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Fri, 12 Feb 2016 13:12:35 -0000
+Message-Id: <160433476464.22617.317455861528245585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/chardev-cleanups
-    old: 425bbc4622085c3fae0dff8f247c32fe6fcd3079
-    new: de4c029ae5010048aa488ac99753f982f8493afa
+  - ref: refs/heads/master
+    old: 64fb55726f0f277304c15315e1ea95242c30ebbf
+    new: cdf56a8101224008a71579781bc7fb967abe8484
