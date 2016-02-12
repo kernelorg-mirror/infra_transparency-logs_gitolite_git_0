@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 12 Feb 2016 09:39:30 -0000
-Message-Id: <160433476336.22617.8019566406341828258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Fri, 12 Feb 2016 09:48:27 -0000
+Message-Id: <160433476343.22617.4016871941195383846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: d6c2c8325184302a8ad0f9e6108b19bb91083e8d
-    new: 103d8a7bb8a2d1a71bcc426771019a0c88a22b0d
+  - ref: refs/heads/master
+    old: d76d65fd26951498144029c24852c4d54ee512d9
+    new: fb724ed5c6175a2407b256d506c9e703c6bb62d4
