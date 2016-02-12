@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Fri, 12 Feb 2016 07:58:34 -0000
-Message-Id: <160433476272.22617.545089786087806948@gitolite.kernel.org>
+Date: Fri, 12 Feb 2016 08:05:51 -0000
+Message-Id: <160433476279.22617.11462562112975805861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: jirislaby
 repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
   - ref: refs/heads/stable-3.12-queue
-    old: 15f77da7ed6ec80785dc76d878db8fde93949ee4
-    new: 9f9aab6e97a916f0e0aa6d24897a6ec43c411861
+    old: 9f9aab6e97a916f0e0aa6d24897a6ec43c411861
+    new: 173a4661a78d49aee0f4e28e4075f01af8976c19
