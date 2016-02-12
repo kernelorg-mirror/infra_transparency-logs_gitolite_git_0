@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 12 Feb 2016 14:35:26 -0000
-Message-Id: <160433476577.22617.2365653900549276285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 12 Feb 2016 14:48:51 -0000
+Message-Id: <160433476584.22617.2774610121703128036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-next-20160212
-    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/kernmap
+    old: 0000000000000000000000000000000000000000
+    new: f59ba4eb5629fc1a7afe596ab1e84720b893472b
