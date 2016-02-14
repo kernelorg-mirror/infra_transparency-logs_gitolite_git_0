@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sun, 14 Feb 2016 08:56:10 -0000
-Message-Id: <160433477793.22617.14605669241659363694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 14 Feb 2016 09:13:19 -0000
+Message-Id: <160433477804.22617.6837709859929571716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/imx-fixes-4.5
-    old: 0000000000000000000000000000000000000000
-    new: 76d4e29fc12320ff27a37d5dab7ef687f94db9f5
+  - ref: refs/heads/irq-urgent-for-linus
+    old: c5b635203032462603c503ecce91a7021c1ad44a
+    new: 49b245efab4498575379a36cfab9d7373df3b69a
