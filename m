@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Mon, 15 Feb 2016 08:21:38 -0000
-Message-Id: <160433479114.22617.1222039087897301879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Mon, 15 Feb 2016 08:26:35 -0000
+Message-Id: <160433479124.22617.8617703755756109293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/alua-2.v7
+  - ref: refs/tags/samsung-clk-symbols-4.6
     old: 0000000000000000000000000000000000000000
-    new: 602b4a9b72cfd27902b9597686c1b108b58bd6fc
+    new: c6565b936c6229838e3f079e3ed8996674cd166c
