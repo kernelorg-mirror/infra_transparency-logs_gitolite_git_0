@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
-Date: Mon, 15 Feb 2016 04:11:49 -0000
-Message-Id: <160433478871.22617.12811256590280613100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 15 Feb 2016 04:11:51 -0000
+Message-Id: <160433478882.22617.1531902735528742297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sumits
-repo: pub/scm/linux/kernel/git/sumits/dma-buf
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
   - ref: refs/heads/for-next
-    old: 168309855a7d1e16db751e9c647119fe2d2dc878
-    new: 0cbb0b92689a1c4e0ac55f6188be563a813ac808
+    old: 37eda9df5bd8444263418495632ea6ec750f03f9
+    new: 18558cae0272f8fd9647e69d3fec1565a7949865
