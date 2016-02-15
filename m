@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Mon, 15 Feb 2016 00:18:39 -0000
-Message-Id: <160433478644.22617.1181303499051721329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 15 Feb 2016 00:25:58 -0000
+Message-Id: <160433478651.22617.17449286733194222815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/samsung-defconfig-4.6
-    old: 0000000000000000000000000000000000000000
-    new: cf689c8e089e9ad78cae771033b6580b9d95fcfa
+  - ref: refs/heads/staging-testing
+    old: 2cdb82c7ffd27f3f574e0bb80e97024a4f65c26b
+    new: 61abd03a3dba2f6a73c06930075935683b474fa8
