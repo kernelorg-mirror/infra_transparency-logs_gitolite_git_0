@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Mon, 15 Feb 2016 10:18:30 -0000
-Message-Id: <160433479267.22617.1339624259979688985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Mon, 15 Feb 2016 10:35:26 -0000
+Message-Id: <160433479279.22617.13773126164264164236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/for-next
-    old: e9bf1d57f0a047a9be31b8ce555f30c4556deb19
-    new: d00cd819d7dfb1a24d814457f47ff4d6c7be152c
+  - ref: refs/heads/master
+    old: 765bdb406de4b6132e349c5d4e077866536a9cc0
+    new: 18558cae0272f8fd9647e69d3fec1565a7949865
