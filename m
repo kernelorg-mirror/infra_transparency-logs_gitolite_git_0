@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Mon, 15 Feb 2016 14:48:45 -0000
-Message-Id: <160433479652.22617.9144164434687472670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Mon, 15 Feb 2016 14:55:33 -0000
+Message-Id: <160433479664.22617.16121200359638678381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: ea0c883d2b2c56da5fade764d08a68e31686eb50
-    new: 35628e1b140469cfdaeb9f2773226a1687408d93
+  - ref: refs/heads/NAN
+    old: 731574f0724a063ce439ee0a588d13d9f9f53277
+    new: a79eccca87ae02f5b2b0e65e9e7814746a1ca233
