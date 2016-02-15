@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Mon, 15 Feb 2016 22:29:55 -0000
-Message-Id: <160433480409.22617.6624938277826126605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Mon, 15 Feb 2016 22:57:31 -0000
+Message-Id: <160433480418.22617.13585417370901021840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/rtl8xxxu-nextgen
-    old: 5128d00e57b386d97875a5f5a2ce357226161125
-    new: d4442dda2d5e7ce5c808b5f9879967e58d5a2664
+  - ref: refs/heads/kvm-ppc-next
+    old: b4d7f161feb3015d6306e1d35b565c888ff70c9d
+    new: 765bdb406de4b6132e349c5d4e077866536a9cc0
