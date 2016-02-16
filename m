@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 16 Feb 2016 22:38:21 -0000
-Message-Id: <160433482163.22617.2715873874930607383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 16 Feb 2016 22:40:45 -0000
+Message-Id: <160433482169.22617.3111985996770235988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mturquette
-repo: pub/scm/linux/kernel/git/clk/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/clk-samsung-kconfig
-    old: 0000000000000000000000000000000000000000
-    new: e83cb468452c25597e868d1ed778fa73fdaeca4c
+  - ref: refs/heads/rcu/dev
+    old: c008de2e067d84728f8c7b789a9e0db9249f1e1a
+    new: 96eacec1d0eb219264c5597e8efadd032add9282
