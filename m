@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 16 Feb 2016 16:45:49 -0000
-Message-Id: <160433481735.22617.1037240841971300408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/virtio-text
+Date: Tue, 16 Feb 2016 17:17:17 -0000
+Message-Id: <160433481745.22617.13700751331225588315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/virtio-text
 changes:
-  - ref: refs/heads/socfpga-4.1-ltsi
+  - ref: refs/heads/v1.0
     old: 0000000000000000000000000000000000000000
-    new: 817f199f252a907c7a0a30a336dba0b355fdd23a
+    new: a510be931481d7cf08e9f9a055f815e9fca11a50
