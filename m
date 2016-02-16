@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Tue, 16 Feb 2016 16:01:29 -0000
-Message-Id: <160433481664.22617.3949792238374734781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Tue, 16 Feb 2016 16:01:25 -0000
+Message-Id: <160433481674.22617.8113265465122959829@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: fb724ed5c6175a2407b256d506c9e703c6bb62d4
-    new: c699404db182836498bd9d9a36ef044de2cab4fd
+  - ref: refs/heads/devel
+    old: be2d107f44339def4c2cfb876c7c001e4169e419
+    new: e260d2bbc97e64bdc9e3d36b5828556b0490277b
+  - ref: refs/heads/fixes
+    old: 111f2b87326199a736c3469265763a6be6e5528f
+    new: d9ff0eb9ca4b00ce2fbf9ede1e99681f05c0bc91
