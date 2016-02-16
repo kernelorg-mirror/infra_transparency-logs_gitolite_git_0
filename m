@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 16 Feb 2016 23:43:08 -0000
-Message-Id: <160433482246.22617.18201049033174494423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 16 Feb 2016 23:48:34 -0000
+Message-Id: <160433482255.22617.3582792748088081380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 96eacec1d0eb219264c5597e8efadd032add9282
-    new: 0c2c8d9fd1641809830a7a75f84dcad69936ef56
+  - ref: refs/heads/orangefs-untested
+    old: 3f4b1d48b0658525a4499563097ba9db6d075a29
+    new: 19131bb631ff957c9de6faa6f596aa403a6decad
