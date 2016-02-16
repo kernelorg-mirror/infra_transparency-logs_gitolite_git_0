@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Tue, 16 Feb 2016 19:46:36 -0000
-Message-Id: <160433481851.22617.1681842555354372685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 16 Feb 2016 19:53:02 -0000
+Message-Id: <160433481861.22617.16757989178022372759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/20160216-link-table-v2-poc-fw-builtin-test-01
-    old: 0000000000000000000000000000000000000000
-    new: a971af00bf825c734d9d4435cdb2797735b03df8
+  - ref: refs/heads/kvm-arm64/suck-less
+    old: b61939a47179510a79a44530e9730c5d20b03393
+    new: 19578754a73ad02e077f376ecbbc7238cf58e1be
