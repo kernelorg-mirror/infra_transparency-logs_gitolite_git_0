@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Tue, 16 Feb 2016 15:23:12 -0000
-Message-Id: <160433481579.22617.2780089582202347895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/prtconfs
+Date: Tue, 16 Feb 2016 15:23:42 -0000
+Message-Id: <160433481585.22617.15613282297638272305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/prtconfs
 changes:
-  - ref: refs/heads/attempts/oom_repeaper-4.4-with-down_killable
-    old: 0000000000000000000000000000000000000000
-    new: 1c105a3d2e1ba5e8dbd971a7352ccc055b8e35c1
+  - ref: refs/heads/master
+    old: e5e0187a835c363d926e2d8b088c95fb57eb3a1a
+    new: 97dd4a76862264fde80cba0110deecb3852fc966
