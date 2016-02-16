@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 16 Feb 2016 19:53:02 -0000
-Message-Id: <160433481861.22617.16757989178022372759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 16 Feb 2016 19:56:47 -0000
+Message-Id: <160433481872.22617.8523176359645096504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/kvm-arm64/suck-less
-    old: b61939a47179510a79a44530e9730c5d20b03393
-    new: 19578754a73ad02e077f376ecbbc7238cf58e1be
+  - ref: refs/heads/master
+    old: dba36b382e7a3feb5b04849543dc6ec5d522482e
+    new: bfb3a9df6106b5384773734896bf0034f5790243
