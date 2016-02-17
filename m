@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Wed, 17 Feb 2016 13:28:16 -0000
-Message-Id: <160433482740.22617.14954560134464706666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Wed, 17 Feb 2016 13:30:05 -0000
+Message-Id: <160433482748.22617.15177730089928202039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/for-next
-    old: 59e164b8d2ea6b887c35605e084347ad0165a7b5
-    new: 38a39d18e7b451a6ce4373fabf5cb08b75adca57
+  - ref: refs/heads/v4.5/edma
+    old: f0ad43539af41bc2f8baff9ce3237d368d55654e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/v4.5/fixes
+    old: 5bcd927233d18fbfabed461b31b0118147648525
+    new: 0000000000000000000000000000000000000000
