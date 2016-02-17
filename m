@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Wed, 17 Feb 2016 19:17:24 -0000
-Message-Id: <160433483212.22617.17355842023984080582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 17 Feb 2016 19:18:14 -0000
+Message-Id: <160433483223.22617.3711486595319278808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: c40534e3f12f6d5b12473fe3636197b801232962
-    new: 6ccb1d8f78bd349a8a5b2aa228d3c8b35ee704a8
-  - ref: refs/heads/next
-    old: c40534e3f12f6d5b12473fe3636197b801232962
-    new: 6ccb1d8f78bd349a8a5b2aa228d3c8b35ee704a8
+  - ref: refs/heads/topic/msg
+    old: 721a397db4ed7d531b37362532f5686fe9010ccf
+    new: 08933418d71e52f60859319ef9fb4e6f754297c1
