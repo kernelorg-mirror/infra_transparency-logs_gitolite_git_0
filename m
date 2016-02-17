@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/cachefilesd
-Date: Wed, 17 Feb 2016 15:00:43 -0000
-Message-Id: <160433482851.22617.15705667659467505855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Wed, 17 Feb 2016 15:02:27 -0000
+Message-Id: <160433482863.22617.15495600824582448855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/cachefilesd
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/master
-    old: a31eb130942038c6ab772ac693e0d6affb903946
-    new: 6f118f9c35b0a731c4962715bf907cd9828ab2da
+  - ref: refs/heads/fdinfo
+    old: 65c23c65bee479faceb042a52f5a7278dfa8d972
+    new: 9ecc561fd5b586bf648bb23c929750294e81c6db
