@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 17 Feb 2016 08:34:36 -0000
-Message-Id: <160433482517.22617.9288564908595703802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Wed, 17 Feb 2016 09:24:18 -0000
+Message-Id: <160433482526.22617.2259267330897227012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jberg
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/testing/fixes
-    old: a9b8dd12bbbacf5b617f07157e2cd918ca47789e
-    new: ee89b641a9ddca5f2d1e38d205473c4b0d26c670
-  - ref: refs/heads/testing/next
-    old: 69251616bce71a448b17617d4b07ec9b488ae36e
-    new: f3ab040f802154a4104d927737fb01253636546d
+  - ref: refs/heads/chromeos-3.8
+    old: e327edf72bc59a19590cb39156a8189075178447
+    new: 25929d52b22fb9e3aeca06bef3806ad9f11a1d6d
