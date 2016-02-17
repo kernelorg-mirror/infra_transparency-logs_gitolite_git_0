@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
-Date: Wed, 17 Feb 2016 03:32:55 -0000
-Message-Id: <160433482306.22617.293877901296773657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 17 Feb 2016 03:46:43 -0000
+Message-Id: <160433482316.22617.16128133628776327028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zwisler
-repo: pub/scm/linux/kernel/git/zwisler/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/fsync_bdev_v3
-    old: def3cdec34430e0997f401b0e48357a26ddfeea4
-    new: 01caae8cd2ef2f2a9748317ae35b333129a9eab4
+  - ref: refs/heads/master
+    old: 4952cd3e7b47dfe8f7d6c69973b13eb487eb2bd0
+    new: 547b9ca879eafeb3507c00dc77002953c9c04b0b
