@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Wed, 17 Feb 2016 17:32:34 -0000
-Message-Id: <160433483003.22617.6406630345127876612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 17 Feb 2016 17:40:12 -0000
+Message-Id: <160433483010.22617.3994442174166487643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: dd47b4e0c45fd72b94a9a7d0f0a5046ef9c8d97b
-    new: 229e66cb9689ef20014ff8e5423316b19bfe6a11
+  - ref: refs/heads/irq/gic-4.5-fixes
+    old: 004fa08d7aba2a13974446bf212a48c0b3b0d9fd
+    new: 2eca0d6ceea1f108b2d3ac81fb34698c4fd41006
