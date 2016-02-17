@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 17 Feb 2016 13:54:19 -0000
-Message-Id: <160433482773.22617.2685218664306729103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 17 Feb 2016 13:58:14 -0000
+Message-Id: <160433482784.22617.8689011842876799137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/fixes/core
-    old: a80a0eb70c358f8c7dda4bb62b2278dc6285217b
-    new: 722ec35f7faefcc34d12616eca7976a848870f9d
+  - ref: refs/heads/integration-4.6
+    old: 0000000000000000000000000000000000000000
+    new: dc1e02a4ae766c526fef1084bc3f133d93b4c111
