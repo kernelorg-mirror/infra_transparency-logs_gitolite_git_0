@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 18 Feb 2016 18:45:12 -0000
-Message-Id: <160433485833.22617.11112788359579449291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Thu, 18 Feb 2016 18:48:43 -0000
+Message-Id: <160433485845.22617.602245911956215928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: 5a964f66e3db7593e59c3fa724e76b4042b01a55
-    new: d759509771d89677ac35c9de34b96d4e10ac395e
+  - ref: refs/heads/master
+    old: 540f1cee087bc3ef01d48df7c3cc382ff69da8e4
+    new: 1a16d1f02cf7108de36980733239fbfb6255d379
