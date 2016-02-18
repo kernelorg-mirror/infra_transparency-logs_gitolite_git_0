@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Thu, 18 Feb 2016 14:10:57 -0000
-Message-Id: <160433485326.22617.12331690132632152395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Thu, 18 Feb 2016 14:11:10 -0000
+Message-Id: <160433485333.22617.13452987928301683151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: b06e55c88b9b922ff7e25cd62a4709b65524f0fc
-    new: 2e53f9d2f0a8faab6cec0d78958d52c155f6c6eb
+  - ref: refs/heads/topic/imx
+    old: 5a74e58f9ecf9b3e9162f3c74ccd1f2d855a6299
+    new: 499e49b6d3a4c2ba21c175aa43a7d296724643c3
