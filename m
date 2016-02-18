@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Thu, 18 Feb 2016 10:24:53 -0000
-Message-Id: <160433485008.22617.14044441851225003418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 18 Feb 2016 10:25:11 -0000
+Message-Id: <160433485019.22617.16825600634086472669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/chromeos-3.14__release/LinuxCore13
+  - ref: refs/heads/foreign/josef/space-updates
     old: 0000000000000000000000000000000000000000
-    new: dd52ca8c5d5218867b6f37bab3f000e52a2bdf91
+    new: 7692c2882f55f418c51e10cabeb95cee04a8c0bf
