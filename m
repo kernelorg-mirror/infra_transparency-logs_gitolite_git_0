@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Thu, 18 Feb 2016 17:39:06 -0000
-Message-Id: <160433485736.22617.260987775879409935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Thu, 18 Feb 2016 17:41:43 -0000
+Message-Id: <160433485743.22617.15598510079037648272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
+  - ref: refs/heads/for-4.6
+    old: 3948b6f2b7677165324afe52c3bd0088ca7c776c
+    new: 15d3ce7b63bd7c0b8706d7360aa862d7b027bf8c
   - ref: refs/heads/for-next
-    old: 285ce9de0836dc6b8cc4b11c047c0b9fdacf6e9e
-    new: 3f84575f934a4154e7ea3460cb4f39bbb18c1293
+    old: 2e83c64ef5660b04d23ded1d0e59e8d93fad5cc7
+    new: a043de9900e916d77be018eb00d141aedd49839b
