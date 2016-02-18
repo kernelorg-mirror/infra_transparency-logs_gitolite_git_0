@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Thu, 18 Feb 2016 05:56:46 -0000
-Message-Id: <160433484692.22617.4380690608218157400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 18 Feb 2016 06:48:33 -0000
+Message-Id: <160433484703.22617.4215834600741695912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/testing
-    old: aac8d3c282e024c344c5b86dc1eab7af88bb9716
-    new: 325b71fe0f57b4cf04e1750e0b5b192f0a394af8
+  - ref: refs/heads/testing/next
+    old: 3a0b8f9f738fe5698527a0d74c32197905e81857
+    new: 768e5fa23f6497903d3e7c4bdb3cf48b377e168f
