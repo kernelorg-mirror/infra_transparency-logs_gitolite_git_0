@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 18 Feb 2016 21:33:25 -0000
-Message-Id: <160433486164.22617.1052878467240561291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Thu, 18 Feb 2016 21:44:32 -0000
+Message-Id: <160433486174.22617.1108689309570819609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: hauke
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/devel3
-    old: ff16803b91e51d0bc6e31b537f64061b1f8cbd41
-    new: 7a142b8f8aa68e0b942f67faded398e9abfd114d
+  - ref: refs/heads/linux-4.4.y
+    old: 005b70fd55bf066e13feba6eeacae463480dd5b8
+    new: bec4037a54dd0e1a1aeefe7385faf82bac44d6a0
