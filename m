@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 18 Feb 2016 06:50:21 -0000
-Message-Id: <160433484714.22617.8340340628723036104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 18 Feb 2016 07:28:35 -0000
+Message-Id: <160433484723.22617.9797190312080268645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/am43xx_pmu_support
-    old: 583f5f5432295932ebe2e302c35ee58711ab56b7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/usb-storage-2048-sectors
-    old: 61ceb611cc1dfe173578c5c293815af2333c08e0
+  - ref: refs/tags/next-20151118
+    old: 25d840934cbefab3eb32018685e46ab06254b14b
     new: 0000000000000000000000000000000000000000
