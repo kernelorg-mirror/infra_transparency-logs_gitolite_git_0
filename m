@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Thu, 18 Feb 2016 10:59:24 -0000
-Message-Id: <160433485163.22617.5145149078628441567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Thu, 18 Feb 2016 12:14:35 -0000
+Message-Id: <160433485172.22617.3078184876426439022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/for-next
-    old: ee2e1c2d18a4977a96b97b5be5e0e8cdfb478bde
-    new: 693b49c5c3a3e1621b399adcbf9ba3f0e44b9a88
+  - ref: refs/heads/master
+    old: aac8d3c282e024c344c5b86dc1eab7af88bb9716
+    new: 325b71fe0f57b4cf04e1750e0b5b192f0a394af8
