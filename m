@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Thu, 18 Feb 2016 20:14:26 -0000
-Message-Id: <160433486046.22617.17915187128582936873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 18 Feb 2016 20:19:51 -0000
+Message-Id: <160433486054.22617.11100201557376679431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 9f94e4125fc23d6655ed9b88aeba78c52e2510bf
-    new: 89512e6f23a5011b13f3889be18c404ac8ea1915
+  - ref: refs/heads/topic/max9867
+    old: 805d132dcbbdbdf8339008f4f964490cf6ff3025
+    new: b14614502908beb5d898a665b40cfa91ad237f93
