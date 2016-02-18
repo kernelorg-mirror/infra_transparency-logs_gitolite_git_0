@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Thu, 18 Feb 2016 18:05:56 -0000
-Message-Id: <160433485785.22617.5814305152302883042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 18 Feb 2016 18:10:35 -0000
+Message-Id: <160433485792.22617.10056536059493693207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/fixes
-    old: a53b8394ec3c67255928df6ee9cc99dd1cd452e3
-    new: 2850713576e81e3b887cd92a9965fba0dd1717c0
+  - ref: refs/heads/bleeding-edge
+    old: 02915d7ee9a366097798c00baf0a673652ce74c9
+    new: 4e75a5abbc0e8a716933dac5043594fce58b3655
+  - ref: refs/heads/pm-cpufreq-test
+    old: 9783d25b17d3924c29ab265daa0610a232a3ece4
+    new: db8de450c6ee0c715d02f6306601f96c205ec2a7
