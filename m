@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Thu, 18 Feb 2016 00:42:22 -0000
-Message-Id: <160433484201.22617.9639609803468715835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 18 Feb 2016 00:42:32 -0000
+Message-Id: <160433484212.22617.1802456601925791128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/4.6/scsi-queue
-    old: 01b96358f594b38813f25d89da850e4bce337318
-    new: 3ef81c25820a67ff0077f6a86358a5359e399377
+  - ref: refs/heads/format-security
+    old: 93a0403c0d237811a2f2a0343837ff8e8df6ad49
+    new: 06316f50eb703f0ab60aea9a190fe94eac464b16
