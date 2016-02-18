@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Thu, 18 Feb 2016 00:52:37 -0000
-Message-Id: <160433484231.22617.746047637637789087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Thu, 18 Feb 2016 01:11:00 -0000
+Message-Id: <160433484238.22617.10778988378820060806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/stackid
-    old: a18b969b48273d66d937be0a7d2225907a8d273a
-    new: 23fcbe6c50373be13149dac9f529470fc2495241
+  - ref: refs/heads/for-next
+    old: 1abecdabbc9190db2fa7c3dab15931b7b9ddbb0d
+    new: e37bf53c2e657dafe9cdda05e1f2e0ffd5894412
+  - ref: refs/heads/libxfs-4.6-sync
+    old: 0000000000000000000000000000000000000000
+    new: e37bf53c2e657dafe9cdda05e1f2e0ffd5894412
