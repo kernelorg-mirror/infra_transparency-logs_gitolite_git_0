@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 19 Feb 2016 17:39:06 -0000
-Message-Id: <160433487422.22617.12018817084725768214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 19 Feb 2016 17:47:15 -0000
+Message-Id: <160433487433.22617.6081435646080723858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/ftrace/urgent
-    old: b33c8ff4431a343561e2319f17c14286f2aa52e2
-    new: 6e22c8366416251a3d88ba6c92d13d595089f0ed
+  - ref: refs/heads/omap-for-v4.5/fixes
+    old: cf26f1137333251f3515dea31f95775b99df0fd5
+    new: e327b3f564031a8d0090a6b3e3562a8b59bafe0e
