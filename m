@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Fri, 19 Feb 2016 17:03:00 -0000
-Message-Id: <160433487350.22617.4176247881828725195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 19 Feb 2016 17:04:02 -0000
+Message-Id: <160433487357.22617.17279899510700668821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/dev-queue
-    old: 94cfca684ade664ebfaf26b2d785e7a0e65f1b8d
-    new: 46b71de18c2ececf072c5408059a344d3a342217
+  - ref: refs/heads/kvm-arm64/vhe
+    old: dd6b299412715bc3858adbe68b24b5bd6cfb3017
+    new: 4b51cacd240fd13f721af49c9b3103c06f5116cb
