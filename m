@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 18 Feb 2016 23:16:23 -0000
-Message-Id: <160433486349.22617.14628287319251109859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 19 Feb 2016 00:22:45 -0000
+Message-Id: <160433486356.22617.12582557899754803882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/next-kernel-read
-    old: f4b0ea61736303c9f61588da4071e5db5b480ac2
-    new: 45b0f02407b04f759a905ce478141b53f93e2fb5
+  - ref: refs/heads/orangefs-untested
+    old: 19131bb631ff957c9de6faa6f596aa403a6decad
+    new: 5532296a4299a057a04235ab06967d84e1e59fbc
