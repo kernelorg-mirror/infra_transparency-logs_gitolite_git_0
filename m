@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 19 Feb 2016 08:12:14 -0000
-Message-Id: <160433486785.22617.2660287465093817372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Fri, 19 Feb 2016 08:14:43 -0000
+Message-Id: <160433486792.22617.4622455129420166048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 4564a124b4d860ec498d3c60de1305e988dbc43c
-    new: ca06c4e3a00c9e8489d09658b38b3d356375f5b8
+  - ref: refs/heads/alua-2.v8
+    old: 0000000000000000000000000000000000000000
+    new: 8f689392439bd707709717d640f584de8b4ec6f9
