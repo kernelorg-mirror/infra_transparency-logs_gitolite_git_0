@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Fri, 19 Feb 2016 13:05:45 -0000
-Message-Id: <160433487119.22617.8740772635680512339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Fri, 19 Feb 2016 13:05:56 -0000
+Message-Id: <160433487126.22617.15660452827101615916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/master
-    old: 6a13feb9c82803e2b815eca72fa7a9f5561d7861
-    new: b726a6ccc1f4d80f1dcdb7ec93c466027dc9f6a8
+  - ref: refs/heads/20160219-use-subarch-v1
+    old: 0000000000000000000000000000000000000000
+    new: 4567659ff0ee70040cc1b76f2828da5783dad3b4
