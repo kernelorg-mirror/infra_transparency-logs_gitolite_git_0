@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 20 Feb 2016 08:33:17 -0000
-Message-Id: <160433488238.22617.2450586615160923258@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Sat, 20 Feb 2016 08:56:54 -0000
+Message-Id: <160433488249.22617.12329356234017833282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/for-linus
-    old: e62e560fc8b65ef5debc9041a792d18a8f98b2ca
-    new: 7ae8fd0351f912b075149a1e03a017be8b903b9a
+  - ref: refs/heads/for_4.6/keystone_dts
+    old: 63bcd69496f9ae85032085911cfd4889b3fec84d
+    new: 5f67dae54262adeb0bfd98fa4c7a9b62548c9f25
