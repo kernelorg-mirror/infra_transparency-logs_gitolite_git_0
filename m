@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sat, 20 Feb 2016 10:36:33 -0000
-Message-Id: <160433488270.22617.17462094886021972118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
+Date: Sat, 20 Feb 2016 11:05:27 -0000
+Message-Id: <160433488278.22617.5551637223084446397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
-  - ref: refs/heads/irq/gic-4.6
-    old: 62e044aec3c270a979638ae96027d18d0496cfff
-    new: dc8187088db8b8ff4681c8028e0077992787bdc4
+  - ref: refs/heads/for_4.6/net-next/rds
+    old: 0000000000000000000000000000000000000000
+    new: 7b0024b9aae71149991f9aff25598f9a5ddb400b
