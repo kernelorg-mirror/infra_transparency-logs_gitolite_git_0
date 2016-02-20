@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Sat, 20 Feb 2016 09:00:24 -0000
-Message-Id: <160433488260.22617.5606307411961588522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 20 Feb 2016 10:36:33 -0000
+Message-Id: <160433488270.22617.17462094886021972118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/keystone_dts_for_4.6
-    old: 0000000000000000000000000000000000000000
-    new: 9fae4dfc3b9c69a96e7ef120254872ddb8d4478b
+  - ref: refs/heads/irq/gic-4.6
+    old: 62e044aec3c270a979638ae96027d18d0496cfff
+    new: dc8187088db8b8ff4681c8028e0077992787bdc4
