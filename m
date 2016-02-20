@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Sat, 20 Feb 2016 00:29:34 -0000
-Message-Id: <160433487917.22617.12427110435530805826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 20 Feb 2016 00:54:59 -0000
+Message-Id: <160433487928.22617.5008049891709599467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: c9d9121683b35281239305e15adddfff2b462cf9
-    new: 53bf130b1cdd7f6262eedd5e1b224c18bf7f1498
+  - ref: refs/heads/staging-testing
+    old: 533606073710ad649108689d0eaf4abd8aeb1d15
+    new: 23411f37ca886053cd212f9056af97a3b5c9054e
