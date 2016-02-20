@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 20 Feb 2016 18:10:17 -0000
-Message-Id: <160433488508.22617.16622856734477687710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Sat, 20 Feb 2016 18:10:56 -0000
+Message-Id: <160433488515.22617.5825828481618228375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/adsp
-    old: da2b33589013b4cb3dad163f50fae060896cb8b6
-    new: 4f8ea6d759f6ed5d448472143cef7681e319c958
-  - ref: refs/heads/topic/max9867
-    old: b14614502908beb5d898a665b40cfa91ad237f93
-    new: 250a99e70bf8628397901e10ad99a281dfc489d5
-  - ref: refs/heads/topic/max98926
-    old: cffee535f0b09ab0801cbec01a8ae81595aa99bc
-    new: e354d86e551656668e879c833de9890b5053cc88
-  - ref: refs/heads/fix/wm9713
-    old: 0000000000000000000000000000000000000000
-    new: 92e963f50fc74041b5e9e744c330dca48e04f08d
-  - ref: refs/heads/topic/wm9713
-    old: 0000000000000000000000000000000000000000
-    new: 92e963f50fc74041b5e9e744c330dca48e04f08d
+  - ref: refs/heads/fix/imx
+    old: 390f0ffe92aea878b763c7fd8afd1dff62e0d20b
+    new: ba4a3550e93415f4ff300810b8d0659949fea193
+  - ref: refs/heads/topic/imx
+    old: 499e49b6d3a4c2ba21c175aa43a7d296724643c3
+    new: 4bfe927a11b18db447706507654aef83c9ef15c1
+  - ref: refs/heads/topic/pxa2xx
+    old: 30f3a6ab44d8d06bb3d94f6320e4aa76df59d025
+    new: 7c04b792d30ef8d62259f24065cdeddbfb4afe3d
