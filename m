@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Sat, 20 Feb 2016 19:01:42 -0000
-Message-Id: <160433488556.22617.12144329410021156941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 20 Feb 2016 19:21:54 -0000
+Message-Id: <160433488567.22617.15160810103554610338@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/perf/mem
-    old: 0000000000000000000000000000000000000000
-    new: 9387ba2f8f87a21fb458b250e91ca313ac835be5
+  - ref: refs/heads/staging-next
+    old: 533606073710ad649108689d0eaf4abd8aeb1d15
+    new: 837f9989c6515b187d25a8204ec368e2de06edf9
