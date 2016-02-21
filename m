@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Sun, 21 Feb 2016 20:42:11 -0000
-Message-Id: <160433489494.22617.11499849799775800433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Sun, 21 Feb 2016 21:01:14 -0000
+Message-Id: <160433489504.22617.1210589824857634376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/rawhide
-    old: ec0e40291a4ca22a5d02aecce1579893a03d08b2
-    new: ad262eb7b0dd3263297786b9d9091972f736b0bd
-  - ref: refs/tags/kernel-4.5.0-0.rc4.git3.1.fc24
-    old: 0000000000000000000000000000000000000000
-    new: ad262eb7b0dd3263297786b9d9091972f736b0bd
+  - ref: refs/heads/fixes
+    old: 94e06392a06b3a947e29e35719926782d73eb522
+    new: 9aafabc7fece13c8e2a1f680908c73ee19f0f79b
