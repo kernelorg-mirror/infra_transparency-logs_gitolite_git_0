@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Sun, 21 Feb 2016 04:51:36 -0000
-Message-Id: <160433489191.22617.4895055686170442517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Sun, 21 Feb 2016 05:02:57 -0000
+Message-Id: <160433489201.22617.10378340612390223094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/dm-4.6
-    old: 26c0dfaadaf1709ac0ac91b11aeff57fd80743f0
-    new: 291494ea5fb822031bc84c3532b856a51a3c9134
+  - ref: refs/heads/next
+    old: 45b0f02407b04f759a905ce478141b53f93e2fb5
+    new: 99288b282a07c6f6d9b1b190f07ce4429f808cd1
