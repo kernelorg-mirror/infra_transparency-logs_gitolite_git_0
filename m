@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Sun, 21 Feb 2016 14:12:16 -0000
-Message-Id: <160433489300.22617.14399085694644853382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Sun, 21 Feb 2016 14:24:45 -0000
+Message-Id: <160433489310.22617.1945105958157829815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/tags/linux-can-fixes-for-4.5-20160221
+  - ref: refs/heads/perf/hierarchy-v7
     old: 0000000000000000000000000000000000000000
-    new: 516b6c84bec662f945c7fb17e67c7bcaba7b1de6
+    new: 7d34d2031de63b34e71a3f43431b4274134e54ae
