@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Sun, 21 Feb 2016 14:24:45 -0000
-Message-Id: <160433489310.22617.1945105958157829815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sun, 21 Feb 2016 15:03:39 -0000
+Message-Id: <160433489320.22617.17448054178835509102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/perf/hierarchy-v7
-    old: 0000000000000000000000000000000000000000
-    new: 7d34d2031de63b34e71a3f43431b4274134e54ae
+  - ref: refs/heads/dave-drm-fixes
+    old: bdbe58e6c60e49930d9c33e7d2b9a7789ed8c1a9
+    new: 4fbbed46dca83bcba3a0170205110a06c116a8e6
