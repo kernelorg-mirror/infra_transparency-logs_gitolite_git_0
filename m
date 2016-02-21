@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Sun, 21 Feb 2016 16:17:48 -0000
-Message-Id: <160433489369.22617.6107625517527075713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Sun, 21 Feb 2016 17:30:20 -0000
+Message-Id: <160433489377.22617.4639032946850106631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/fixes
-    old: ee1cdcdae59563535485a5f56ee72c894ab7d7ad
-    new: 81f70ba233d5f660e1ea5fe23260ee323af5d53a
-  - ref: refs/heads/next
-    old: bc9f904086ccf209b96f8b13a73f4b2cfc271574
-    new: 80a36175d565470f08659e207b4b773f7d3b5ca7
+  - ref: refs/head/next-kernel-read
+    old: 8dfc3625d6e5a093c9f5f81f094c32d0db055113
+    new: 0000000000000000000000000000000000000000
