@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Mon, 22 Feb 2016 14:46:40 -0000
-Message-Id: <160433490563.22617.2521300490367536975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Mon, 22 Feb 2016 14:54:28 -0000
+Message-Id: <160433490571.22617.10970231800238462636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 5e34f839c3d0dd42cb8c24ea752e59b5d79bbb89
-    new: 3e231637d8a22219a153e8df7b55bfca3f696b6d
+  - ref: refs/heads/master
+    old: 229e66cb9689ef20014ff8e5423316b19bfe6a11
+    new: 942e1cdb4a6a5be02672bc686169c679e775c2be
