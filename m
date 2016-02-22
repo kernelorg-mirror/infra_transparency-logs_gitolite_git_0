@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
 Date: Mon, 22 Feb 2016 03:41:07 -0000
-Message-Id: <160433489915.22617.10959292998131750384@gitolite.kernel.org>
+Message-Id: <160433489927.22617.5045869029864344363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 37760f219492cab45d3177351cee7c7f0b5745bf
-    new: 3748854209c4babee317994cc7da7fb5b52e4f80
+    old: 1ad5466812c0b4d7851f98573be6a332e82bc920
+    new: b5a099c67a1c36b91356624ce86eb3f9f48a82c7
