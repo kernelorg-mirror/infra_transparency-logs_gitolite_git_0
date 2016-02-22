@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Mon, 22 Feb 2016 18:42:31 -0000
-Message-Id: <160433490817.22617.17595171361713067520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
+Date: Mon, 22 Feb 2016 18:54:50 -0000
+Message-Id: <160433490824.22617.224954294434459535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: zwisler
+repo: pub/scm/linux/kernel/git/zwisler/linux
 changes:
-  - ref: refs/heads/master
-    old: 38c9e9f3b3faba3dea7f42c37d565a425867060e
-    new: 7647c775497f8c0f5841051377fba8cbb495c275
+  - ref: refs/heads/fsync_bdev_v4
+    old: 0000000000000000000000000000000000000000
+    new: 1f20410488863337259f528b3210c464c72ee27c
