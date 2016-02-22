@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Mon, 22 Feb 2016 07:29:57 -0000
-Message-Id: <160433490099.22617.1714864074860904166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 22 Feb 2016 07:32:58 -0000
+Message-Id: <160433490107.22617.3467391299373547823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/perf-core-for-acme
+  - ref: refs/heads/mm/readonly
     old: 0000000000000000000000000000000000000000
-    new: 6b3402ebfc36a4974756de29e44a099024a5e6db
+    new: 81f70ba233d5f660e1ea5fe23260ee323af5d53a
