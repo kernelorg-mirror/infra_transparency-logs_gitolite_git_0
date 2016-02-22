@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 22 Feb 2016 04:34:12 -0000
-Message-Id: <160433489969.22617.14692141593894219487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 22 Feb 2016 04:48:18 -0000
+Message-Id: <160433489979.22617.8832347845215667091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.6
-    old: 4c811edf65e809e6ac6ec35f4818efba2b1c6163
-    new: 019dd8fbffc3e99eb56801242a82db9109780cbf
-  - ref: refs/heads/devel
-    old: e57d51295708b953596170a17b735cf1f061edec
-    new: 726568e9c5829456a2ce854de6390b8a41597c7d
-  - ref: refs/heads/next
-    old: 86e0bb754b5b572eab0b315da39c74465aa48142
-    new: a9f613131ce2e93b5bb2463b7289964adae07a9e
-  - ref: refs/tags/renesas-devel-20160222-v4.5-rc5
+  - ref: refs/heads/topic/edma
+    old: e3faf2b8826b8ac58cdaad7f801e59e389320f0e
+    new: e4d8817cbe9dad5da7a8487184d1b9ee8c927d92
+  - ref: refs/heads/topic/idma
+    old: a2826e662eb13a041078260692b4e023ed5cbf62
+    new: 8e2067be0aa71d119ade237c5351245aff78e024
+  - ref: refs/heads/topic/omap
+    old: 1a7cf7b26f2594bb1c622f76765f77d3a5140293
+    new: 9bef6d8288eb568121d3a9ef8ada80960ad9bdec
+  - ref: refs/heads/topic/core
     old: 0000000000000000000000000000000000000000
-    new: 366df93fd7134a6b925fe2d06c71b7ebb9939cb9
-  - ref: refs/tags/renesas-next-20160222-v4.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c87a9a7168f55602c05d9dd345996fd445a173b6
+    new: e2e638e9a08f183ff51ef5a681c3b39d4fc85b72
