@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Mon, 22 Feb 2016 00:50:02 -0000
-Message-Id: <160433489614.22617.17412426128009525132@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 22 Feb 2016 01:01:49 -0000
+Message-Id: <160433489624.22617.8003816924297587863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/for-pci-v4.3-rc1
-    old: 457cd215c63618358910c6fee0e2ee676a6f3ea1
-    new: cdd2e5a2afa5246b1ea8bdbfd936a24eecc35e95
+  - ref: refs/heads/devel3
+    old: 291494ea5fb822031bc84c3532b856a51a3c9134
+    new: 5aeda52216980b169f440619fd157418bb5fb4c1
