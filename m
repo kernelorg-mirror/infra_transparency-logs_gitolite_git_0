@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 22 Feb 2016 16:15:10 -0000
-Message-Id: <160433490656.22617.8466964189338352112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 22 Feb 2016 16:50:02 -0000
+Message-Id: <160433490666.22617.8310053531470402221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/devel3
-    old: f946626cc80f7d63410ad9278e3fdf0b33a9305e
-    new: 1f64a7b79f55a887484f54d355e00b3fb2dc1a9a
+  - ref: refs/heads/for-linus
+    old: 520d913e2b474f4f64d11ba1eebb4d429a68c1f2
+    new: c5d3582af45932158fea5314e523797baf6464bb
