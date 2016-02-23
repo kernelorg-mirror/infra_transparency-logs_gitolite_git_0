@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 23 Feb 2016 21:25:59 -0000
-Message-Id: <160433492768.22617.13821007255233522029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Tue, 23 Feb 2016 21:36:23 -0000
+Message-Id: <160433492776.22617.18059731349411983544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
   - ref: refs/heads/master
-    old: a30a9ea6e21b495372aff549f3dfd63198bd1f45
-    new: f5461c27631672b9e95282812ee521c53f502eca
+    old: 420c43c642111f3eb5f3d14e7c859c92898bf7a6
+    new: 4fd2ea627811020f9db74a334b89b426f52a6e32
