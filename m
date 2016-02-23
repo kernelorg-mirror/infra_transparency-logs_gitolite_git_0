@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 23 Feb 2016 15:18:03 -0000
-Message-Id: <160433492160.22617.10149795685750865209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 23 Feb 2016 15:21:40 -0000
+Message-Id: <160433492171.22617.579216847515923101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/review-recursive-control
-    old: 2634e44d0919dd962cb34a79d7d7fe81f9b05ed9
-    new: 659e0fffc7d59be6f12531a856233deeff99170a
-  - ref: refs/heads/review-recursive-control-1
-    old: 0000000000000000000000000000000000000000
-    new: 2634e44d0919dd962cb34a79d7d7fe81f9b05ed9
+  - ref: refs/heads/staging-next
+    old: bb27d4998a9e8767674e8eda225c82cc149e5bc8
+    new: c4e315884ed8524a4d4660bf4d9f37cfb750959a
