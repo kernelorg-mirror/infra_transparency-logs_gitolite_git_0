@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
-Date: Tue, 23 Feb 2016 11:27:03 -0000
-Message-Id: <160433491878.22617.1852595274672693508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Tue, 23 Feb 2016 11:30:18 -0000
+Message-Id: <160433491885.22617.759773005852815278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/master
-    old: 1d879870d410a460ea5024c3e4659fac17bf072f
-    new: 420c43c642111f3eb5f3d14e7c859c92898bf7a6
+  - ref: refs/heads/NAN
+    old: e394556091af05ae3e48b85e8a52324657f6dd68
+    new: d80619cec6d9c25bede6f124a5147e30682d8624
