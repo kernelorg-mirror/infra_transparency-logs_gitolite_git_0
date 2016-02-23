@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Tue, 23 Feb 2016 09:50:38 -0000
-Message-Id: <160433491743.22617.5515264827526176317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 23 Feb 2016 09:58:51 -0000
+Message-Id: <160433491754.22617.14320495482290098614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/tags/mac80211-for-davem-2016-02-23
-    old: 0000000000000000000000000000000000000000
-    new: 204df400494b6db577f2e9c5ae3be6545f3b4d5a
+  - ref: refs/heads/master
+    old: 7a07ba8a733faf7e168200337e6ec194bd171d4c
+    new: e3e9b78e0ed0b64d2b1d994275673b9bc03a2876
