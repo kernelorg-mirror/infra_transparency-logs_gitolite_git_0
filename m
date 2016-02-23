@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 23 Feb 2016 12:29:41 -0000
-Message-Id: <160433491995.22617.15783315579579812912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 23 Feb 2016 12:30:23 -0000
+Message-Id: <160433492005.22617.9750587202907761746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/v4.5-rc5
+  - ref: refs/heads/foreign/liubo/replace-lockup
     old: 0000000000000000000000000000000000000000
-    new: e91f74b3b3c3aa2b9fc7720ff24ca63fefe467b4
+    new: 73beece9ca07c003e0e4f4825b12be167334d4ad
