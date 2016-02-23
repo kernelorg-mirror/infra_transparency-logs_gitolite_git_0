@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Tue, 23 Feb 2016 05:30:42 -0000
-Message-Id: <160433491457.22617.395068241154848804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 23 Feb 2016 05:35:14 -0000
+Message-Id: <160433491466.22617.7135930874316291781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-rafael
-    old: 9dc4caa61329626fa2c667ea3823ff3685fcec36
-    new: dbb0c7c430ddbe4299f3580baec0e2503f6f5a93
+  - ref: refs/heads/master
+    old: b1d95ae5c5bd3deba84d00c4f83d7d0836b5936f
+    new: b633353115e352d3c31c12d4c61978c810f05ea1
