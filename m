@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Tue, 23 Feb 2016 07:28:05 -0000
-Message-Id: <160433491602.22617.14132860384542784582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 23 Feb 2016 07:30:23 -0000
+Message-Id: <160433491612.22617.10705045578917674424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/migration-for-2.6-3
+  - ref: refs/heads/x86/stacktool
     old: 0000000000000000000000000000000000000000
-    new: 0e9ea090fd4c225b348d8355fbdbe35a8f178f06
+    new: 4de8ebeff8ddefaceeb7fc6a9b1a514fc9624509
