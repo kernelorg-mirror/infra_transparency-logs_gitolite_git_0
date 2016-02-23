@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Tue, 23 Feb 2016 14:27:00 -0000
-Message-Id: <160433492108.22617.6222860481428657564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Tue, 23 Feb 2016 14:32:10 -0000
+Message-Id: <160433492116.22617.4956281717237612284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/cpufreq-intel_pstate-window-v2r3
-    old: 0000000000000000000000000000000000000000
-    new: 5c82f3fdbf6983af2743b377cd3679a6c3ed352e
+  - ref: refs/heads/f2fs-dev
+    old: 3e231637d8a22219a153e8df7b55bfca3f696b6d
+    new: 775b6fd80324e5139ceb36359a189a2c5cb04d5a
