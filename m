@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 23 Feb 2016 12:32:23 -0000
-Message-Id: <160433492023.22617.6982691018427382779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/stm32
+Date: Tue, 23 Feb 2016 12:42:19 -0000
+Message-Id: <160433492034.22617.4487297806500025088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/stm32
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: 18558cae0272f8fd9647e69d3fec1565a7949865
-    new: 81f70ba233d5f660e1ea5fe23260ee323af5d53a
+  - ref: refs/heads/next/dt-for-v4.6
+    old: f48e3d687e06f27c6eebc7bc72ec6875fd25c75d
+    new: a985b66ae55838897234f69cab737e17e75c7420
