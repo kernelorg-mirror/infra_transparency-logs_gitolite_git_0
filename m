@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 23 Feb 2016 11:26:17 -0000
-Message-Id: <160433491870.22617.5541064477498321861@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Tue, 23 Feb 2016 11:27:03 -0000
+Message-Id: <160433491878.22617.1852595274672693508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
   - ref: refs/heads/master
-    old: 400b1f259750658e1ccd5294b875de08b4ab89ca
-    new: c4b29719e095c1aa42e1dec691d6178611c1096f
+    old: 1d879870d410a460ea5024c3e4659fac17bf072f
+    new: 420c43c642111f3eb5f3d14e7c859c92898bf7a6
