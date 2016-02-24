@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 24 Feb 2016 13:54:31 -0000
-Message-Id: <160433493572.22617.11215739521761337863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 24 Feb 2016 14:10:51 -0000
+Message-Id: <160433493579.22617.2748717871861001004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/tmp.perf/inline_annotate
-    old: e326a2c2f7567ee861c235285b3fc92d602a4863
-    new: 0abb877fc9a47ceecd2ec00f9af2bf78bd4430f9
+  - ref: refs/heads/perf/urgent
+    old: 059fcd8cd16622da6513804a7a3e826d152c6c96
+    new: 2320d5830cdc13ddd560ea122b4b77e778545e45
