@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 24 Feb 2016 14:33:20 -0000
-Message-Id: <160433493683.22617.3269046949040556239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 24 Feb 2016 14:34:26 -0000
+Message-Id: <160433493694.22617.13758186973322351332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/powerpc-4.5-4
-    old: 0000000000000000000000000000000000000000
-    new: b16c51a0a97e699d93489461f81a21c07232d94a
-  - ref: refs/tags/v4.5-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e91f74b3b3c3aa2b9fc7720ff24ca63fefe467b4
+  - ref: refs/heads/v4.6-armsoc/dts32
+    old: 9010c5b16027436c37d665d832a0710e9253fc83
+    new: 1c443a2a14772339fb35ec198335b7680601cb5b
