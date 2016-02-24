@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 24 Feb 2016 15:30:35 -0000
-Message-Id: <160433493789.22617.1959915374590682141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 24 Feb 2016 15:48:13 -0000
+Message-Id: <160433493796.22617.12192658490681689290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: 6bf515bcdb39ff135904d51f0106c208490bff56
-    new: d5f408d8d8e915395c14ee20f5966571240954e5
+  - ref: refs/heads/integration-4.6
+    old: 2df9515e7ec26ea89b4bd4d83e638db3b0c1d88d
+    new: 00df4ba7cf7bc00f39465a7cbfc2f7ebca385718
