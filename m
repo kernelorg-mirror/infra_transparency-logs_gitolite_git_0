@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Wed, 24 Feb 2016 18:10:19 -0000
-Message-Id: <160433494000.22617.14566719511718856100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
+Date: Wed, 24 Feb 2016 18:14:22 -0000
+Message-Id: <160433494009.22617.4893446343458870085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: zwisler
+repo: pub/scm/linux/kernel/git/zwisler/linux
 changes:
-  - ref: refs/tags/for-v4.5-rc
-    old: 0000000000000000000000000000000000000000
-    new: 884e50183589ecf17cd782a6d2c1f9b397c926cb
+  - ref: refs/heads/dax-fixes
+    old: f59583e93a9d7e9fa02f04383efbc59ffa1c6587
+    new: 0000000000000000000000000000000000000000
