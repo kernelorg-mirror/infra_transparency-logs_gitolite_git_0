@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Thu, 25 Feb 2016 01:52:18 -0000
-Message-Id: <160433494536.22617.3938835122542813778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 25 Feb 2016 01:54:05 -0000
+Message-Id: <160433494546.22617.10817609010301260297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-pci-v4.6-next
+  - ref: refs/tags/perf-core-for-mingo-20150224
     old: 0000000000000000000000000000000000000000
-    new: 647317309d4d572732d2c3bb5192b7a9e2614a98
+    new: b3c23ba7e730b2c5fef21c2eedbe8f02f5c4f828
