@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Thu, 25 Feb 2016 17:31:44 -0000
-Message-Id: <160433495340.22617.2634570278169337629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 25 Feb 2016 17:33:10 -0000
+Message-Id: <160433495350.22617.6039131571268742568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/keystone_dts_for_4.6_v2
+  - ref: refs/heads/ti/for-next
     old: 0000000000000000000000000000000000000000
-    new: 538e09c589e770b112cd4f3ec84654611fdbf94b
+    new: 2a35e14918879df7df4808387d8f56d3cd0edb76
