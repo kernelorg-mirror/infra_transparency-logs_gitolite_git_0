@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 25 Feb 2016 17:33:10 -0000
-Message-Id: <160433495350.22617.6039131571268742568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 25 Feb 2016 17:35:46 -0000
+Message-Id: <160433495360.22617.15829870400631541198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/ti/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 2a35e14918879df7df4808387d8f56d3cd0edb76
+  - ref: refs/heads/pci/host-synopsys
+    old: fe2a6c45dd20b2b48a47a405e98a0845820e25f7
+    new: 8dbf853e62db0caa83a203497f29356c15d7ed57
