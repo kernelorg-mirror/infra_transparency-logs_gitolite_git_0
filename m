@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Thu, 25 Feb 2016 22:27:53 -0000
-Message-Id: <160433495736.22617.14534604404717008961@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 25 Feb 2016 22:33:45 -0000
+Message-Id: <160433495745.22617.15375973891432660807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/docs/kernel/ksmap
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: dd2fc5b3b5b113588689e9a37039f8021d09b49c
-    new: c72e43c7c15644f4cb54387792d6671501380df6
+  - ref: refs/heads/pm-cpufreq-experimental
+    old: bbc410bbd488a8bc5cf7b16ebc385ab15219f367
+    new: 335d794bbc4b6e7d3e69ec1150799274024df562
