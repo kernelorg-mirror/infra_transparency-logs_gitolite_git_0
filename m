@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 25 Feb 2016 17:18:00 -0000
-Message-Id: <160433495309.22617.1696531797560096814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 25 Feb 2016 17:23:35 -0000
+Message-Id: <160433495319.22617.9678486308914288032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pm-cpufreq-experimental
-    old: 0000000000000000000000000000000000000000
-    new: bbc410bbd488a8bc5cf7b16ebc385ab15219f367
+  - ref: refs/heads/pci/host-synopsys
+    old: 247bc2ef6cff8941eeed94dcb10770c256b94f7f
+    new: fe2a6c45dd20b2b48a47a405e98a0845820e25f7
