@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Fri, 26 Feb 2016 15:15:45 -0000
-Message-Id: <160433496954.22617.2619865154417498977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
+Date: Fri, 26 Feb 2016 15:16:24 -0000
+Message-Id: <160433496966.22617.12091103280011273021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/efitools
 changes:
-  - ref: refs/tags/migration-for-2.6-5
-    old: 0000000000000000000000000000000000000000
-    new: d3c428a1a787def6a3496b39653e871afbbc1c70
+  - ref: refs/heads/master
+    old: 491059569251cb86c3ea8d62ada0331b8c274725
+    new: cf6e37d0690ed36d090bdc915ba090aa3e795145
