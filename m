@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Fri, 26 Feb 2016 10:59:51 -0000
-Message-Id: <160433496702.22617.8754861947092413429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 26 Feb 2016 11:09:31 -0000
+Message-Id: <160433496710.22617.3887744840887932743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: c699404db182836498bd9d9a36ef044de2cab4fd
-    new: 10da848f67a7e7152bf7cbe332e4c92d71a990d2
+  - ref: refs/heads/clk-shmobile-for-v4.6
+    old: f099aa075749c6fadb79554ce175fbdc31c45d7a
+    new: a080c8c346d650c84adfd5ff16ac2160b646d73e
