@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 26 Feb 2016 02:52:36 -0000
-Message-Id: <160433496115.22617.11031741893937839822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 26 Feb 2016 02:53:40 -0000
+Message-Id: <160433496124.22617.8843567836806617081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: 3c030f0deff79aedef26f705921ca25faa862a4b
-    new: 37d59de7c095385836792fe71d25dbcc497a16cc
-  - ref: refs/tags/for-linus
-    old: 557a3c48d31151bcefac40acc3f3d9c7d1000fda
-    new: 7921104adad0ba9217ada7b35e2add4a994f0f96
+  - ref: refs/heads/master
+    old: 619b17452a388d6be69a7b28dc92310ea3f5aa65
+    new: f1705ec197e705b79ea40fe7a2cc5acfa1d3bfac
