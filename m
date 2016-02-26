@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Fri, 26 Feb 2016 06:58:40 -0000
-Message-Id: <160433496445.22617.1187187079130317331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Fri, 26 Feb 2016 07:10:24 -0000
+Message-Id: <160433496452.22617.11067756177036167213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: wagi
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/for-next-merge
-    old: bc0195aad0daa2ad5b0d76cce22b167bc3435590
-    new: 98738c3003e61b5f35f2b59cb941efebe52b0e1c
+  - ref: refs/heads/master
+    old: 938126b3742905ba83a60f8926864c7f45375157
+    new: 80c628435d612e097160c372d4e520a8069d16ae
