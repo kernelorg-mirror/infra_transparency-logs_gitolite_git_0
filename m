@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Fri, 26 Feb 2016 07:45:57 -0000
-Message-Id: <160433496497.22617.6459777326077392338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Fri, 26 Feb 2016 07:48:22 -0000
+Message-Id: <160433496507.22617.13386171063036484271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/tags/linux-can-next-for-4.6-20160226
+  - ref: refs/heads/for-next
+    old: 9b60fd2fd657607cc8a511f54b1fdeceec5c7f6d
+    new: 3fd95536bf0d1bbba00623bcdced689e118f32b8
+  - ref: refs/heads/for-v4.6/drivers-soc-exynos-srom-2
     old: 0000000000000000000000000000000000000000
-    new: bb08d400ea6e7fcbbf29bfcda20f051f25d78359
+    new: 39dc2291a71fbff2aeb9507a848dae0cc424dc71
