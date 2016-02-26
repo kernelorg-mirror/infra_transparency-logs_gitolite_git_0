@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Fri, 26 Feb 2016 14:39:54 -0000
-Message-Id: <160433496894.22617.12861424920135970306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc-utils
+Date: Fri, 26 Feb 2016 14:44:19 -0000
+Message-Id: <160433496904.22617.12628703119535493281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/docs/kernel/ksmap
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc-utils
 changes:
   - ref: refs/heads/master
-    old: 5cad9782d64ca3fcc3d3e9a6616e8ced8f3aa8db
-    new: 96692abd97b40c4e4e7e2df2b8978cd8524387a7
+    old: 44f94b925894577f9ffcf2c418dd013a5e582648
+    new: 4af1749d23503c25f692a60f23d295d16ddcfb61
