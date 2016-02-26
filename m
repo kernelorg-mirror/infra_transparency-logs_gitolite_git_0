@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 26 Feb 2016 11:47:19 -0000
-Message-Id: <160433496724.22617.11722205937176510530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Fri, 26 Feb 2016 12:01:33 -0000
+Message-Id: <160433496732.22617.6991042886709389455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/pending
-    old: 4389fe3e4bfa5c434eb7989322a27a75b8fc150a
-    new: 92f739f61ddb9c6fb98320107592f6954980e02b
+  - ref: refs/heads/mm-reduce-thp-stall-v2r1
+    old: 197b5d10d208916191acfd462afb81965134fd35
+    new: 0000000000000000000000000000000000000000
