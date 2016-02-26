@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Fri, 26 Feb 2016 18:42:43 -0000
-Message-Id: <160433497433.22617.14268921192856383482@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 26 Feb 2016 18:43:20 -0000
+Message-Id: <160433497440.22617.6951221394518953404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/sync-5
-    old: fc2b040af90cfbf0efc2bd13bf15bee0b2709f12
-    new: bc80b85004da232686e51aab40304f6bb8041214
+  - ref: refs/heads/omap-for-v4.6/dt
+    old: b9d3ec1d98c658226606e66e55c940491447e617
+    new: 26c23ee6577fffbb11f6d22dcf6fa4b3602dd26c
