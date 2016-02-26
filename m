@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Fri, 26 Feb 2016 12:01:37 -0000
-Message-Id: <160433496740.22617.14506473149950344581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Fri, 26 Feb 2016 12:01:41 -0000
+Message-Id: <160433496747.22617.18444067734795782402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/master
-    old: e074cc1fa5e0a5ddd799aefd13aa16179821349a
-    new: d205d58b285542f845d59cab24793de7c12f4aca
+  - ref: refs/heads/mm-reduce-thp-stall-v2r2
+    old: 0000000000000000000000000000000000000000
+    new: 5d914236ec2a237e7e46ffe7d2783b626f64d5d2
