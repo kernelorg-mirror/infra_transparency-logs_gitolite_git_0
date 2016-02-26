@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Fri, 26 Feb 2016 08:21:24 -0000
-Message-Id: <160433496548.22617.1765030141366509448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Fri, 26 Feb 2016 08:54:01 -0000
+Message-Id: <160433496556.22617.14614385704632149479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: abelloni
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/for-linus
-    old: 613317bd212c585c20796c10afe5daaa95d4b0a1
-    new: 34d47a77591f2fe7988beeca86d8ee281aee827f
+  - ref: refs/heads/master
+    old: 80c628435d612e097160c372d4e520a8069d16ae
+    new: 39fe5a70dd02e223b84054aa20bed952abf261ef
