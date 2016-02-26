@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 26 Feb 2016 16:53:27 -0000
-Message-Id: <160433497214.22617.1512774036099256474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/infiniband/libibverbs
+Date: Fri, 26 Feb 2016 16:56:01 -0000
+Message-Id: <160433497225.22617.6572324212797954927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: dledford
+repo: pub/scm/libs/infiniband/libibverbs
 changes:
-  - ref: refs/heads/next/fixes-non-critical
-    old: d9fa15a56ac4b2e0176cb46fedffce081b14d91b
-    new: cc0336ec8a0cc7f83588019850ebe97df32c304c
+  - ref: refs/heads/master
+    old: e9f49fb9a57b242327b844c3842ed88ce561348b
+    new: 64b70a7060842e984a44546ce583e27ce8ec2bb9
+  - ref: refs/tags/libibverbs-1.2.0
+    old: 0000000000000000000000000000000000000000
+    new: b013758ab198e64c7119f988234bf4a2f501247d
