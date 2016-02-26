@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 26 Feb 2016 17:01:52 -0000
-Message-Id: <160433497246.22617.6417294796395184029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Fri, 26 Feb 2016 17:19:29 -0000
+Message-Id: <160433497257.22617.16248323543610247855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: agrimberg
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/for-next
-    old: 4455d3de7d77340f354ab36ab709e0ea37d3a6b9
-    new: 86fc9646763d54e6ae46def9937ddaf6d47d62f6
+  - ref: refs/heads/master
+    old: 0d17d397423be6f4aad7197ab9afee1da4dd3e92
+    new: 3e0a503245fc602c51a2ecd88f299fedf3ac18ba
