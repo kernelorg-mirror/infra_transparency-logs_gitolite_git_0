@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 26 Feb 2016 18:43:20 -0000
-Message-Id: <160433497440.22617.6951221394518953404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Fri, 26 Feb 2016 18:44:59 -0000
+Message-Id: <160433497448.22617.8133543863548854549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/omap-for-v4.6/dt
-    old: b9d3ec1d98c658226606e66e55c940491447e617
-    new: 26c23ee6577fffbb11f6d22dcf6fa4b3602dd26c
+  - ref: refs/tags/sunxi-config64-for-4.6
+    old: 0000000000000000000000000000000000000000
+    new: e9e03a6e0874a39aebc23ccbb83b19d14f34dc55
