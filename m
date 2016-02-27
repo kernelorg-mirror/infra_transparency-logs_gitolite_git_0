@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Sat, 27 Feb 2016 06:34:45 -0000
-Message-Id: <160433498245.22617.16347765525857345407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Sat, 27 Feb 2016 06:36:06 -0000
+Message-Id: <160433498257.22617.15880921376973775507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/docs/kernel/ksmap
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/master
-    old: 921ae1a559789fd35ff9e44bbe41bf7e948e7475
-    new: 02a37f465d8d10b64c9d6065a60965b45855fe7f
+  - ref: refs/heads/cpuidle
+    old: 6a13feb9c82803e2b815eca72fa7a9f5561d7861
+    new: afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc
+  - ref: refs/heads/turbostat
+    old: da527fc402d2f2a62118c3e95b262301c7a17979
+    new: 8d77b427d335d1d641212b80edaabc127226dcd3
