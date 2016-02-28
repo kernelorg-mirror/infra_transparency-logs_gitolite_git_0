@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 28 Feb 2016 12:28:58 -0000
-Message-Id: <160433498904.22617.5843428473010588016@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sun, 28 Feb 2016 12:42:11 -0000
+Message-Id: <160433498914.22617.7956344499656549152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 9f88270bed3520f75f059aebdf2089cdf4236bb4
-    new: d7a5af004c7b2e3110281d6d2d5eada2d0dd3d0d
+  - ref: refs/heads/master
+    old: b5d1c9241c6086a38668d166a0032d748d3d7c97
+    new: 3807dbf2f3ae86943677f8070f40e0a9402f8e98
+  - ref: refs/heads/v1_7_x
+    old: b4cf5e2dabf7c67691d88057c21aa9ae1c38a4b3
+    new: ddd587d78d43ccdc8124842e60ccbb21ceebf820
