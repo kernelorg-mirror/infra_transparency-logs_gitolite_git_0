@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Mon, 29 Feb 2016 15:06:49 -0000
-Message-Id: <160433499812.22617.10499507149871223699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Mon, 29 Feb 2016 15:07:47 -0000
+Message-Id: <160433499820.22617.9540094498849733943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
-  - ref: refs/heads/release/LinuxCore18
-    old: 5230e2e427b9df8532ce9bb9553cadbe672a92e3
-    new: 4764ba28c46a12fff8cfe766ceb63e1590576a0e
+  - ref: refs/heads/master
+    old: f99d3251a26a7290bea2d67eacf643b615a05e06
+    new: b22b921f271a325e9949b7bc921b09f18805e042
