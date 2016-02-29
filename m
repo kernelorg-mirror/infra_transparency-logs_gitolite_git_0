@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Mon, 29 Feb 2016 21:26:16 -0000
-Message-Id: <160433500440.22617.10929369179283959775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 29 Feb 2016 21:26:31 -0000
+Message-Id: <160433500447.22617.785290333731043949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/review-cgroup2-perf_event
-    old: 2de1cedd941b9006109c3728418f7b321324768e
-    new: 50202aaa23a30fb8dbe65989aab9f1276f3b48d6
+  - ref: refs/heads/devel3
+    old: eef1a11cd1d4592783d9d488184f66d39a955603
+    new: 808e62175f126de041ea1efe94b4e55511c6c119
