@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 29 Feb 2016 18:42:02 -0000
-Message-Id: <160433500245.22617.2402967851523046269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 29 Feb 2016 18:47:29 -0000
+Message-Id: <160433500256.22617.13354830700375299911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160229
-    old: 0000000000000000000000000000000000000000
-    new: 2b9c581c8374f77a2b1f6d2dbf200fb7a4ecdd44
+  - ref: refs/heads/next
+    old: 67aaab4cff18a54fcb52ae4e971158c1bfea3d06
+    new: bb0c70bcca6ba3c84afc2da7426f3b923bbe6825
+  - ref: refs/heads/queue
+    old: 42ab11cc0a449d183d1879c2d1f30d2c5926fda7
+    new: 50af3862d57b8e9cf855539e71737a47941e0a08
