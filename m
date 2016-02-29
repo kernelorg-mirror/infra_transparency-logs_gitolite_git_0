@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Mon, 29 Feb 2016 20:11:59 -0000
-Message-Id: <160433500335.22617.16239170532326648209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 29 Feb 2016 20:15:32 -0000
+Message-Id: <160433500346.22617.10210820572422874035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/tags/v4.4.3-rt9
-    old: 0000000000000000000000000000000000000000
-    new: 4d7bc73cd9f20411dde4680c97b2e5746eaf3d3b
+  - ref: refs/heads/devel3
+    old: d27eb582b2bbf8087249b1f215655fb14eec7af9
+    new: cbe0e9f630af54cc53cfc894bc7600714be1c752
