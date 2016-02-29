@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 29 Feb 2016 15:24:45 -0000
-Message-Id: <160433499834.22617.10852065546627430894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 29 Feb 2016 15:25:39 -0000
+Message-Id: <160433499841.22617.12232713688062330409@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/pm-cpufreq-experimental
-    old: 335d794bbc4b6e7d3e69ec1150799274024df562
-    new: cd138de94345caa48174d68531f465c7a5575395
-  - ref: refs/heads/pm-cpufreq-test
-    old: 856935f2d3da0f1d14514485b4cdfb3803174933
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/renesas/arm64
+    old: 0000000000000000000000000000000000000000
+    new: 2ee98234b88174f2bcafefb7918e2794a1fdbc98
+  - ref: refs/heads/renesas/dt-2
+    old: 0000000000000000000000000000000000000000
+    new: d92df7e59909940b2b65523981aa0ddb4327047a
+  - ref: refs/heads/renesas/dt64-2
+    old: 0000000000000000000000000000000000000000
+    new: 474efcae3b78167d82def103fcf497152db17c95
+  - ref: refs/heads/renesas/arm64-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: a9c42f02387ce8a231bce7c0901ef15fe4bfc3b4
