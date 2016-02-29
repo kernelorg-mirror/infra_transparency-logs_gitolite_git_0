@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 29 Feb 2016 18:29:30 -0000
-Message-Id: <160433500193.22617.2427219129372695527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Mon, 29 Feb 2016 18:31:41 -0000
+Message-Id: <160433500203.22617.10682469746397131372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/for-next
-    old: b7364eb223db7e531377ee052e61e448605de13a
-    new: a3116483930c81f3063c4dba74a6a2822ef120e5
+  - ref: refs/heads/v4.1-rt
+    old: 0000000000000000000000000000000000000000
+    new: dc1f047c0f6e2ee9dd85877b4a5c061b6be26b25
