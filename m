@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
-Date: Mon, 29 Feb 2016 15:07:47 -0000
-Message-Id: <160433499820.22617.9540094498849733943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 29 Feb 2016 15:24:29 -0000
+Message-Id: <160433499827.22617.4959417655844965788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/grokmirror/grokmirror
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
   - ref: refs/heads/master
-    old: f99d3251a26a7290bea2d67eacf643b615a05e06
-    new: b22b921f271a325e9949b7bc921b09f18805e042
+    old: 0fb00d326ffc36844fac0bfefd8644585a86d4a6
+    new: 70e4da7a8ff62f2775337b705f45c804bb450454
+  - ref: refs/heads/queue
+    old: 9923fe52c8c6fb4cf77143b68d39e356bb0ed43a
+    new: 79786c79fb540abdaaf903c4b9c1d7b5a8f90696
