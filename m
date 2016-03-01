@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 01 Mar 2016 00:16:57 -0000
-Message-Id: <160433501520.22617.9530696009335673903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Tue, 01 Mar 2016 00:17:33 -0000
+Message-Id: <160433501527.22617.6578087954574253604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: mturquette
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/tags/keys-next-20160229
-    old: 0000000000000000000000000000000000000000
-    new: ef43335f6765813d1703e4a5945fbdb0762d2890
+  - ref: refs/heads/clk-next
+    old: 811a498e5e9ab802cbd23a8ef9c844ec92450fa4
+    new: e6b00211d0f2f01b8f157faeb7f7aed8901831b9
