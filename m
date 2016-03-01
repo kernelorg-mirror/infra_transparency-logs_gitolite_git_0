@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 01 Mar 2016 06:32:14 -0000
-Message-Id: <160433501805.22617.12322688375816183307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 01 Mar 2016 07:09:59 -0000
+Message-Id: <160433501812.22617.2717260313314135297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/exynos-busfreq-v4
-    old: 5e12cd38de00b4026c9f0376138699061912da5f
-    new: eac381f75feb40e994adb1df7670616ff8239a71
+  - ref: refs/heads/for-upstream
+    old: 8cf60cf238ce1bea38593321e6ea8561fc32e38d
+    new: 34bf1912bfc06bd9200893916078eb0f16480a95
