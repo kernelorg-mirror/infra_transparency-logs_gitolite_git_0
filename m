@@ -1,88 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 01 Mar 2016 03:19:14 -0000
-Message-Id: <160433501597.22617.11383286314481401503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Tue, 01 Mar 2016 03:27:47 -0000
+Message-Id: <160433501607.22617.11331752525552263832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/fix/intel
-    old: c8560b7c917f8738f5d80dd516930edc1d05e4e4
-    new: 508ddfba37cad76d774da8f8d8e2387f0eca5fa4
-  - ref: refs/heads/topic/intel
-    old: 349bc80818dd15ff6f118bdfbd41f22b00b53479
-    new: dbc77eed6553362e08c1874ff30df640c96eca92
-  - ref: refs/heads/fix/ab8500
-    old: 0000000000000000000000000000000000000000
-    new: 4b606316129571c46381430852c149855ac50477
-  - ref: refs/heads/fix/adsp
-    old: 0000000000000000000000000000000000000000
-    new: 15c665700bf6f4543f003ac0fbb1e9ec692e93f2
-  - ref: refs/heads/fix/cs42l51
-    old: 0000000000000000000000000000000000000000
-    new: 89300b4e5a5b5b5c145318f3b257291239522da6
-  - ref: refs/heads/fix/da732x
-    old: 0000000000000000000000000000000000000000
-    new: fe9aba13108ee8e15ae59009a26db02460dbb04f
-  - ref: refs/heads/fix/dapm
-    old: 0000000000000000000000000000000000000000
-    new: 741338f99f16dc24d2d01ac777b0798ae9d10a90
-  - ref: refs/heads/fix/max98088
-    old: 0000000000000000000000000000000000000000
-    new: 9af39044753d7280fa795528598636fe9c58a54e
-  - ref: refs/heads/fix/max98095
-    old: 0000000000000000000000000000000000000000
-    new: 58c0213872816bf24d14364989c82dc4acd58103
-  - ref: refs/heads/fix/omap
-    old: 0000000000000000000000000000000000000000
-    new: f4d438eec7fe56d55998195e08dfaa5aa3e08f0c
-  - ref: refs/heads/fix/pxa
-    old: 0000000000000000000000000000000000000000
-    new: 419396d5a1d12003a18a58785687697800d2f02a
-  - ref: refs/heads/fix/tlv320dac33
-    old: 0000000000000000000000000000000000000000
-    new: 8733f99c23726532918034f4ae599d9e6d27bd1e
-  - ref: refs/heads/fix/wl1273
-    old: 0000000000000000000000000000000000000000
-    new: 154a0fddd4275aa93f4683705579a7d8ec3d177b
-  - ref: refs/heads/fix/wm8753
-    old: 0000000000000000000000000000000000000000
-    new: 0cad10539b281e88335afd765afaf9885dcfc3ef
-  - ref: refs/heads/fix/wm8904
-    old: 0000000000000000000000000000000000000000
-    new: c41a024c4e770fff999f4164cc4d1696e5f17437
-  - ref: refs/heads/fix/wm8958
-    old: 0000000000000000000000000000000000000000
-    new: d0784829ae3b0beeb69b476f017d5c8a2eb95198
-  - ref: refs/heads/fix/wm8983
-    old: 0000000000000000000000000000000000000000
-    new: b5ab265905b3e07ad9dc7d553a074404b25e9200
-  - ref: refs/heads/fix/wm8985
-    old: 0000000000000000000000000000000000000000
-    new: 251d604778f1f7bbf29672a79cccc4663a7efd62
-  - ref: refs/heads/fix/wm8994
-    old: 0000000000000000000000000000000000000000
-    new: 8019c0b37cd5a87107808300a496388b777225bf
-  - ref: refs/heads/fix/wm8996
-    old: 0000000000000000000000000000000000000000
-    new: 8293004c81dd33e6e91afe2f9a773fe6796893cc
-  - ref: refs/heads/fix/wm9081
-    old: 0000000000000000000000000000000000000000
-    new: 39a79fe10482572ce76fd724b7915b3ee4cbd81e
-  - ref: refs/heads/topic/max98095
-    old: 0000000000000000000000000000000000000000
-    new: 92e963f50fc74041b5e9e744c330dca48e04f08d
-  - ref: refs/heads/topic/tlv320dac33
-    old: 0000000000000000000000000000000000000000
-    new: 8733f99c23726532918034f4ae599d9e6d27bd1e
-  - ref: refs/heads/topic/wm8996
-    old: 0000000000000000000000000000000000000000
-    new: 8293004c81dd33e6e91afe2f9a773fe6796893cc
-  - ref: refs/heads/topic/wm9081
-    old: 0000000000000000000000000000000000000000
-    new: 92e963f50fc74041b5e9e744c330dca48e04f08d
+  - ref: refs/heads/fixes
+    old: 2850713576e81e3b887cd92a9965fba0dd1717c0
+    new: fc77dbd34c5c99bce46d40a2491937c3bcbd10af
