@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 01 Mar 2016 14:40:01 -0000
-Message-Id: <160433502229.22617.8263922480134450145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 01 Mar 2016 14:41:51 -0000
+Message-Id: <160433502236.22617.14566780518044507069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 6a6913c2157dc547045088db662c10201a01403a
-    new: 8d5dbec3bcb24a7d071962448e0fecaca8c75cc7
+  - ref: refs/tags/imx-defconfig-4.6
+    old: 0000000000000000000000000000000000000000
+    new: c2ded64730e1c3666f00ebcd8c83ea00be568e6d
