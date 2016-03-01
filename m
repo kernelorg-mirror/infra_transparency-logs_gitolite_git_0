@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 01 Mar 2016 18:39:38 -0000
-Message-Id: <160433502642.22617.15124987472406135896@gitolite.kernel.org>
+Date: Tue, 01 Mar 2016 18:39:46 -0000
+Message-Id: <160433502650.22617.17418462322572214568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kspp/postinit-readonly
-    old: 15be7f090971d92cd9a0fcc4ea5d5c01249ce278
-    new: 418805af33002707b9e5594ed7da87f946a89bf1
+  - ref: refs/heads/kspp/strtobool
+    old: 655393f5c223850d54ec682ea196a8a3bf1e051b
+    new: bee1c5790b05271f72eae8a79eb16b635ed847aa
