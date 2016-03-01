@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 01 Mar 2016 03:35:01 -0000
-Message-Id: <160433501630.22617.17259116374891249366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Tue, 01 Mar 2016 03:43:14 -0000
+Message-Id: <160433501641.22617.6861615218345049387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-linus
-    old: ca6221123526e971f0c43b58bed85b5ce1c3aa48
-    new: 301c524db5d773cce96971d71db78d4fc8e69118
-  - ref: refs/heads/for-next
-    old: bcdff7d7929fe934d5db953f44d42a0bb381ba95
-    new: f2b54bf1b4eecbc936b8f1cf8e08755bcb542d41
+  - ref: refs/heads/next
+    old: 7a02d9b6888e50f392faa6490e1db59ddd1138db
+    new: 0d059b5a7cd344f027f5f51231a4916dad3e1678
+  - ref: refs/heads/topic/pl330
+    old: 80abf8880cc6e1594c11b7c417f22dde60e25312
+    new: 0a18f9b268dd66c84c806a74b3bc0be6438e7ba7
