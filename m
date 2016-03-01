@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 01 Mar 2016 02:39:49 -0000
-Message-Id: <160433501583.22617.10225275431498232635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Tue, 01 Mar 2016 02:47:33 -0000
+Message-Id: <160433501590.22617.9661387699923533531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 5a412c38bb5bb6fc6a5faaeac0d6d33d2c731b4c
-    new: 6a6913c2157dc547045088db662c10201a01403a
+  - ref: refs/heads/turbostat
+    old: 8d77b427d335d1d641212b80edaabc127226dcd3
+    new: a58da4da8b7fb2d69192c99605c613e0449fa503
