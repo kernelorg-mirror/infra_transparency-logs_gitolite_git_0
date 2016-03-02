@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Wed, 02 Mar 2016 23:39:25 -0000
-Message-Id: <160433505757.22617.5236227718732011277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 02 Mar 2016 23:48:35 -0000
+Message-Id: <160433505767.22617.8641055667431757904@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/timers/core-v9
-    old: 0000000000000000000000000000000000000000
-    new: 4f49b90abb4aca6fe677c95fc352fd0674d489bd
+  - ref: refs/heads/pu
+    old: 50c817cd4178d240c79fc0b3a298af74236d16cd
+    new: ec9827710787865c3cb84f2781f2c69438557946
