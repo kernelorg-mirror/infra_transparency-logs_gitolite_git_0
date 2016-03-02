@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 02 Mar 2016 00:07:01 -0000
-Message-Id: <160433503916.22617.4857483002918772469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 02 Mar 2016 00:10:11 -0000
+Message-Id: <160433503927.22617.15886308602826942857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/dev-queue
-    old: 1ee6f6952cce4c6b4e74a31ca162bd86c4d1cf86
-    new: 7240eaa01e4a695799045007ba583c8b851adccb
+  - ref: refs/tags/staging-4.5-rc6
+    old: 000e5f879f6e112cb12b1b6a1bba95d35662772f
+    new: 0000000000000000000000000000000000000000
