@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 02 Mar 2016 01:39:09 -0000
-Message-Id: <160433504261.22617.7896693355585267433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 02 Mar 2016 01:57:58 -0000
+Message-Id: <160433504272.22617.5392353245567325288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/rcu/next
-    old: 2863b4e3dd92a9d697dd66b219710e478e0a4531
-    new: 25f0d48a42993d6707f126ca11fdf8a4fb329dff
+  - ref: refs/heads/omap-for-v4.6/dt-ti81xx
+    old: 0000000000000000000000000000000000000000
+    new: 5d7e23a79444385d03717dc19cc58dd2d5883052
