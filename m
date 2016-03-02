@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/website
-Date: Wed, 02 Mar 2016 15:45:06 -0000
-Message-Id: <160433504936.22617.1928632316449188485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 02 Mar 2016 15:49:57 -0000
+Message-Id: <160433504943.22617.1115078822061620749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/docs/kernel/website
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/tags/v2016-03-02-01
-    old: 0000000000000000000000000000000000000000
-    new: ee39612ec59cf7d222bf9e3a2c9511e77da9ebe9
+  - ref: refs/heads/integration-4.6
+    old: 97c86c11a5cb9839609a9df195e998c3312e68b0
+    new: b3156189ce83145f39f7496ecdd359ab5b8bda12
