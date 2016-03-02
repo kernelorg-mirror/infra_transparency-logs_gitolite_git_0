@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 02 Mar 2016 11:23:12 -0000
-Message-Id: <160433504752.22617.15744390414015753331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 02 Mar 2016 12:03:45 -0000
+Message-Id: <160433504761.22617.1938533161675670687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
   - ref: refs/heads/next
-    old: d2ec8ba69e63ce48b817772a276426760dbe47e3
-    new: ecde5b69a69b321c3db1f936d0db43ed1984db35
+    old: bb0c70bcca6ba3c84afc2da7426f3b923bbe6825
+    new: 9b4a3004439d5be680faf41f4267968ca11bb9f6
