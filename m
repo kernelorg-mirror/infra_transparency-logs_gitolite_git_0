@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 02 Mar 2016 20:37:28 -0000
-Message-Id: <160433505435.22617.17458353013837179356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 02 Mar 2016 20:43:54 -0000
+Message-Id: <160433505446.22617.6729495850693708368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: 3f84575f934a4154e7ea3460cb4f39bbb18c1293
-    new: 3e1cc7df8efc864082b69a365ffe096970ade52a
+  - ref: refs/heads/omap/dt2
+    old: 0000000000000000000000000000000000000000
+    new: 5193523ba644d60283986495d410659922660b5b
