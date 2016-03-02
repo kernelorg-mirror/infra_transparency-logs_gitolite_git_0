@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 02 Mar 2016 22:21:48 -0000
-Message-Id: <160433505593.22617.16769618946592049340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 02 Mar 2016 22:24:49 -0000
+Message-Id: <160433505603.22617.18169301404737943248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/coccinelle/clk_get_rate_div
-    old: 0000000000000000000000000000000000000000
-    new: 7b21b627eeb531349a548177dd177a5af8b0bb57
+  - ref: refs/heads/fixes
+    old: d877a214d54619762ae86114fbd04932002ffecd
+    new: f3c87e99f401a0ff0ef941346ec6e790f0fd526e
