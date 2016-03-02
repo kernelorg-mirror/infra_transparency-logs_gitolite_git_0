@@ -1,34 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Wed, 02 Mar 2016 19:58:08 -0000
-Message-Id: <160433505342.22617.9065732171131823187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 02 Mar 2016 20:08:15 -0000
+Message-Id: <160433505350.22617.8473652416170705552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/v4.4
-    old: 0000000000000000000000000000000000000000
-    new: b5be40b90dbaa6bd337f3b77de361bfc0723468b
-  - ref: refs/tags/v4.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b13adfcdf288a00a7e58556f326ecb56fbb53b92
-  - ref: refs/tags/v4.5-rc2
-    old: 0000000000000000000000000000000000000000
-    new: aa73385a80d39b9db114d164f9b958660d4d0f7a
-  - ref: refs/tags/v4.5-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2a458cef29af1ce7bb087e72ae2fdbe4c5ecc2dc
-  - ref: refs/tags/v4.5-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b726a6ccc1f4d80f1dcdb7ec93c466027dc9f6a8
-  - ref: refs/tags/v4.5-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e91f74b3b3c3aa2b9fc7720ff24ca63fefe467b4
-  - ref: refs/tags/v4.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 527cae8caa26632d8355074027a03af92931ce07
+  - ref: refs/heads/staging-testing
+    old: 5a9ff74d8e681f9ac6af6cc1444a812b74e7c2de
+    new: 2faedcd5b3d0838e8a612e3f7fd70d84113360dd
