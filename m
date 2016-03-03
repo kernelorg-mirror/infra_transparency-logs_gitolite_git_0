@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 03 Mar 2016 11:53:57 -0000
-Message-Id: <160433506332.22617.1359384936414615046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/virtio-rng
+Date: Thu, 03 Mar 2016 12:19:41 -0000
+Message-Id: <160433506339.22617.2072582921446584106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: amit
+repo: pub/scm/virt/qemu/amit/virtio-rng
 changes:
-  - ref: refs/heads/rawhide
-    old: 80cb54c00510a10025708f349b8946d2e06e31fe
-    new: d8d3b297a19840102fa2abf8a175a1efd7ed817f
-  - ref: refs/tags/kernel-4.5.0-0.rc6.git1.1.fc25
+  - ref: refs/tags/rng-for-2.6-1
     old: 0000000000000000000000000000000000000000
-    new: d8d3b297a19840102fa2abf8a175a1efd7ed817f
+    new: 9c24c49af5f98e4901eb2b24efd0cf15a1530fbd
