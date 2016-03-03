@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 03 Mar 2016 14:22:40 -0000
-Message-Id: <160433506425.22617.8669813816552285693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Thu, 03 Mar 2016 14:27:21 -0000
+Message-Id: <160433506433.22617.7203843899960767860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/devel
-    old: 3b19aa1a2dd705f2d59dabe3563a1ee23cc05bc6
-    new: 35cec70720db028bfd18d739fd3df65f21c34590
-  - ref: refs/heads/for-next
-    old: 683072c71ff13ab7c90e61da3a3b1f020e1d2c45
-    new: cf48fde5f6c9682dd8d1e5fe6cd92337c1292aa1
+  - ref: refs/heads/stable-3.12-queue
+    old: 7949b7bfff8be7cf0fc02d06b80f4e9d1c1189ae
+    new: a1adccc8348b1d8fea728e430e9d4cf245f5b94f
