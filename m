@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Thu, 03 Mar 2016 16:59:36 -0000
-Message-Id: <160433506619.22617.10262845802561100727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 03 Mar 2016 17:14:31 -0000
+Message-Id: <160433506627.22617.12739459455345480595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/n950-display
-    old: 715bec3ec27577b4e938eaf35b1da848bcf32253
-    new: 9abc880fe6b312a4e4bb67aadaec9dba59d4ff23
+  - ref: refs/heads/master
+    old: 3ebeac1d029550a860ea2d034bf1c7f1de52d442
+    new: 998fc1d0803bff10d6d8a6f6ed67689f327d9315
