@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 03 Mar 2016 10:24:20 -0000
-Message-Id: <160433506178.22617.13655775203142169285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Thu, 03 Mar 2016 10:49:19 -0000
+Message-Id: <160433506188.22617.11267885976950166129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/timers/core
-    old: 232d26373d310a941ef2ab46e53ea62fe076ed13
-    new: 82e88ff1ea948d83125a8aaa7c9809f03ccc500f
+  - ref: refs/heads/master
+    old: fc77dbd34c5c99bce46d40a2491937c3bcbd10af
+    new: f983cd32cd5d2ec47ac8868f387bad15e8f11f85
+  - ref: refs/heads/next
+    old: 5c3c7ede2bdcb85fa2fd51c8147cdf70ebc17fcb
+    new: bf6a4d5b75d1ea87897fe68d0e45d35a2996c678
+  - ref: refs/heads/test
+    old: 5c3c7ede2bdcb85fa2fd51c8147cdf70ebc17fcb
+    new: dc017c0b01ac469bd9a8df52ff9082e399bb155b
