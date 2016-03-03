@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Thu, 03 Mar 2016 16:30:16 -0000
-Message-Id: <160433506551.22617.8263693138309452609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Thu, 03 Mar 2016 16:34:46 -0000
+Message-Id: <160433506561.22617.8355743381069469956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/tags/usb-serial-4.5-rc7
+  - ref: refs/heads/asan-clean-shadow
     old: 0000000000000000000000000000000000000000
-    new: a77270199689f1774d723e09498928af2441e4e9
+    new: 5ace7a476c7ee3b8e8358bf8cd4af5bd5d6435b8
