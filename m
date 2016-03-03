@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 03 Mar 2016 08:30:08 -0000
-Message-Id: <160433506082.22617.3197020151493082809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Thu, 03 Mar 2016 08:31:12 -0000
+Message-Id: <160433506092.22617.2238820045637497801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/for-benoit
-    old: 6b1755ff0c809b78efac9f000e2f9b5cad64297a
-    new: cf854a0cb7fc3519dc1f22ab8a065927e792670b
+  - ref: refs/heads/stable-3.12-queue
+    old: 1ad54cac44cf206fb0a774edc172ba76ba4f8cc2
+    new: 57008ec9cf578186ac15564d7f68d3870c600c7d
