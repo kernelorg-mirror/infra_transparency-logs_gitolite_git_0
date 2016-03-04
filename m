@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 04 Mar 2016 15:34:08 -0000
-Message-Id: <160433507947.22617.8962763852549409126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Fri, 04 Mar 2016 15:34:31 -0000
+Message-Id: <160433507957.22617.7575552800138811704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/tags/trace-fixes-v4.5-rc6
+  - ref: refs/heads/sync_test
     old: 0000000000000000000000000000000000000000
-    new: d95a2100d788934803c86722bf35b105b6357cd1
+    new: b543b65f8dcf7e6f5401f1107b48b3e6046117aa
