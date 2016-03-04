@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 04 Mar 2016 04:39:07 -0000
-Message-Id: <160433507378.22617.2073840475158288445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 04 Mar 2016 05:00:08 -0000
+Message-Id: <160433507386.22617.6043175573720712670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/usb-testing
-    old: 8073fb828310d5af5597b3059f0523c0e0dd5a22
-    new: 83253b3b0286ab6111e0266da74fb10b7b92746b
+  - ref: refs/heads/overlayfs-next
+    old: 84889d49335627bc770b32787c1ef9ebad1da232
+    new: b81de061fa59f17d2730aabb1b84419ef3913810
