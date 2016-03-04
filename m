@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 04 Mar 2016 22:16:40 -0000
-Message-Id: <160433508345.22617.4874872050848415606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 04 Mar 2016 22:20:44 -0000
+Message-Id: <160433508354.22617.2466786703429590295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/wilson/capsule
-    old: 34d42a33afd72d086a8ad816ca018bb2891eb8ad
-    new: ba961d862920a72dc97236dd5e6a7281fdae336c
+  - ref: refs/heads/dev-queue
+    old: 25f5d756f087bf24b1f2bce03dadfd2ba46f2254
+    new: b417099629a63d7b573a175b77b6b6534657a860
