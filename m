@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 04 Mar 2016 15:55:04 -0000
-Message-Id: <160433507996.22617.10399903450069500994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 04 Mar 2016 16:11:42 -0000
+Message-Id: <160433508006.22617.12259695272427944735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/rtc-next
-    old: aad8f620eaef8e5541effffd4c9d2918345a4fe6
-    new: 069a9c509c4c4970071ebf8e54f08cc5f8969ff7
+  - ref: refs/heads/rxrpc-rewrite
+    old: 0000000000000000000000000000000000000000
+    new: a4373a489e87e2bf8794194bc275b6c05f1af2f7
+  - ref: refs/tags/rxrpc-rewrite-20160304
+    old: 0000000000000000000000000000000000000000
+    new: 36dd3bbcc994393a7f1c8664e9ef1bb26b88df08
