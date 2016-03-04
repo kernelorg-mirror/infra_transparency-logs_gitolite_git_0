@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 04 Mar 2016 21:43:53 -0000
-Message-Id: <160433508318.22617.8270318116312188615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Fri, 04 Mar 2016 21:58:54 -0000
+Message-Id: <160433508326.22617.10807316530804277376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/next
-    old: a314966fad613dbe644066d34eee9edc8afd6258
-    new: 938ab77dbd2e02b2d3721a0251bf5cbd300df93c
+  - ref: refs/heads/master
+    old: 74c7b2af37ad431c3b69961a5cdbd0a92292c92a
+    new: e3c2ef41f88e50c8557270868600d3132028af3b
