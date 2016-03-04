@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Fri, 04 Mar 2016 19:42:14 -0000
-Message-Id: <160433508177.22617.15947621438442786959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 04 Mar 2016 20:04:33 -0000
+Message-Id: <160433508187.22617.11583691528610304799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
   - ref: refs/heads/master
-    old: 8c34d8d9bec0b2a38e8beab46a643e9b323c8310
-    new: 1edbdfe03982f097fde4fb82fc49927a33fdcdb7
+    old: 564a68de8e82b84697007e034a1b7d691effb60a
+    new: cd1480ae4dd0bbfd3d7339d00c3573e4c64ebbd5
+  - ref: refs/heads/next
+    old: 564a68de8e82b84697007e034a1b7d691effb60a
+    new: cd1480ae4dd0bbfd3d7339d00c3573e4c64ebbd5
