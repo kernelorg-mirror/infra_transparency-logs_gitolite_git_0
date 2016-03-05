@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Sat, 05 Mar 2016 12:25:55 -0000
-Message-Id: <160433508749.22617.3046110191081208982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Sat, 05 Mar 2016 12:29:57 -0000
+Message-Id: <160433508758.22617.11297203858710342262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/topic/pxa2xx
-    old: c1b03f116453cebb9381fa64311ab047ecece485
-    new: 590745017ef3658b33a581fe0c6d60b70e92df85
-  - ref: refs/heads/topic/rockchip
-    old: 9b7a56221590cad777e56ec40afe7a6a68f9ac01
-    new: b920cc3191d7612f26f36ee494e05b5ffd9044c0
+  - ref: refs/heads/tip-microcode-3
+    old: 0000000000000000000000000000000000000000
+    new: 5e269d6f61139e603f875c1b7216a79c455757ec
