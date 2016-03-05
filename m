@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Sat, 05 Mar 2016 14:09:23 -0000
-Message-Id: <160433508875.22617.10251656604725681149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 05 Mar 2016 14:24:32 -0000
+Message-Id: <160433508884.22617.6566754952645428033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/wt-2016-03-05
-    old: 0000000000000000000000000000000000000000
-    new: 73887f2b3b76ed62350c347193ac43c2a9ceb663
+  - ref: refs/heads/watchdog-next
+    old: a57fbd9df07c362deb5553521e1e1301bf8967bf
+    new: 212fffaca5c1023bdbcf4c5e1fb0695dc3920d4e
