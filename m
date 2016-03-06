@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sun, 06 Mar 2016 22:08:48 -0000
-Message-Id: <160433509660.22617.14869491155805682168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 06 Mar 2016 22:56:15 -0000
+Message-Id: <160433509668.22617.12814908706495904698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: e983e14d3514cad7ea534eda6906a847a168c0bc
-    new: c8fe4c3f1e452c8f9fa9a280eec3643af08c2163
+  - ref: refs/heads/master
+    old: 21b27a74ec0f4e52e001912c89570a49494705a2
+    new: f6cede5b49e822ebc41a099fe41ab4989f64e2cb
+  - ref: refs/tags/v4.5-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 4dbe92d445c77fed92d4bb1b655ea52c61205b78
