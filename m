@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Sun, 06 Mar 2016 21:23:45 -0000
-Message-Id: <160433509652.22617.9457358735806792054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sun, 06 Mar 2016 22:08:48 -0000
+Message-Id: <160433509660.22617.14869491155805682168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: 4c5e6154516b636b9b8e7e145cacd02675a74afb
-    new: db6fc729a663031c12c26413a110857960708893
-  - ref: refs/heads/for-4.6/upstream
-    old: 0000000000000000000000000000000000000000
-    new: 335e073faacc9d90bee1527fa2550d6df045df63
+  - ref: refs/tags/armsoc-fixes
+    old: e983e14d3514cad7ea534eda6906a847a168c0bc
+    new: c8fe4c3f1e452c8f9fa9a280eec3643af08c2163
