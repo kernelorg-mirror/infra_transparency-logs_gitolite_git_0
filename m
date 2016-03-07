@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Mon, 07 Mar 2016 17:42:04 -0000
-Message-Id: <160433510718.22617.2035532898048457773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Mon, 07 Mar 2016 18:16:44 -0000
+Message-Id: <160433510727.22617.13736926523482826753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/for-next
-    old: c97e0602bcfeaabf303b125e07ed7ba35c656495
-    new: 0f9ce866e0938f2e5f9c77277834b429661844b1
+  - ref: refs/tags/edac_fix_for_4.5
+    old: 0000000000000000000000000000000000000000
+    new: 737f7ad042124d1be728f4125e97da89ad180efa
