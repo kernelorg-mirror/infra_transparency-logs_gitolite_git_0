@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 07 Mar 2016 02:43:06 -0000
-Message-Id: <160433509777.22617.178482860605537358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Mon, 07 Mar 2016 02:55:04 -0000
+Message-Id: <160433509784.22617.16877364736914701069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/tags/asoc-fix-v4.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cec8b951a580a7bd4a2ab9f17725a8474bb91487
+  - ref: refs/heads/master
+    old: 5acaf89f88b97849d550d6fbb10362e3d84b5082
+    new: 7617a24f83b5d67f4dab1844956be1cebc44aec8
