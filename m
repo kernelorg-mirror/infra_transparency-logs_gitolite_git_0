@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Mon, 07 Mar 2016 17:31:28 -0000
-Message-Id: <160433510710.22617.11586304218236574110@gitolite.kernel.org>
+Date: Mon, 07 Mar 2016 17:42:04 -0000
+Message-Id: <160433510718.22617.2035532898048457773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: shli
 repo: pub/scm/linux/kernel/git/shli/md
 changes:
   - ref: refs/heads/for-next
-    old: 70d9798b95562abac005d4ba71d28820f9a201eb
-    new: c97e0602bcfeaabf303b125e07ed7ba35c656495
+    old: c97e0602bcfeaabf303b125e07ed7ba35c656495
+    new: 0f9ce866e0938f2e5f9c77277834b429661844b1
