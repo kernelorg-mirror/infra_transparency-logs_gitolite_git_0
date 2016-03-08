@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 08 Mar 2016 15:50:02 -0000
-Message-Id: <160433511951.22617.7318634613296340773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Tue, 08 Mar 2016 15:56:23 -0000
+Message-Id: <160433511962.22617.14675197124748960083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/for-4.6/drivers
-    old: 5e454c67fc594150e6c0da32b388a43d40200759
-    new: 08095e70783f1d8296f858d37a9e1878f5da0623
-  - ref: refs/heads/for-next
-    old: c7ce4cbd029e2ad4bde88fd5e7d25cf9cde547a4
-    new: 6bcfb7b2242d428823d75aafa55a3f8bf353b347
+  - ref: refs/heads/stable-3.12
+    old: bb47c5ece25da44126f06a0583cc836e2abbe1e4
+    new: e890f13e596ef311c219d8ffe8d7107e56971ee4
+  - ref: refs/tags/v3.12.56
+    old: 0000000000000000000000000000000000000000
+    new: 908fd4fb3e612adba1520246c1a45e6e8235eb72
