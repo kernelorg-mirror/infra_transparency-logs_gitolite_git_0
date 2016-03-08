@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Tue, 08 Mar 2016 16:33:50 -0000
-Message-Id: <160433512060.22617.6621944274979024096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Tue, 08 Mar 2016 16:37:29 -0000
+Message-Id: <160433512068.22617.17978024586481206634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/dev
-    old: c6e8a6bdc4138a949b94e2dfa2f5f984dcd5508e
-    new: 9b09631c8f82b4687c179a6a4b86a4e6c5b4df75
+  - ref: refs/heads/n950-display
+    old: 9abc880fe6b312a4e4bb67aadaec9dba59d4ff23
+    new: 08af03c3a12b644b34b8a089aa5eef65c500b4be
