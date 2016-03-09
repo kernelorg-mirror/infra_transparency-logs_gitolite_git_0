@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Wed, 09 Mar 2016 15:45:30 -0000
-Message-Id: <160433513620.22617.14828596650420398143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Wed, 09 Mar 2016 15:48:42 -0000
+Message-Id: <160433513628.22617.3724170998673735573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 2ed8df85e70babc261fdf91832be4ed0eb17dd87
-    new: dd577f7d40f41bf9f6a55a28856ea3ae341dd09a
+  - ref: refs/heads/master
+    old: 075431c065fb174ee783c2bb1666f77a3e4389a2
+    new: 0831fcd67fc5bddd360bca51a3892bbd33048dbb
