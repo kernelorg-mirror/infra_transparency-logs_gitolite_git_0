@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Wed, 09 Mar 2016 15:27:34 -0000
-Message-Id: <160433513572.22617.7110320424543869491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 09 Mar 2016 15:32:26 -0000
+Message-Id: <160433513581.22617.11882654883987931002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 8bb7e0ff77c831c68b632faf6cb137e7f3e79f54
-    new: 9e91f65984796c94cd05faba5885c86e349f2aa5
+  - ref: refs/heads/usb-testing
+    old: a567500598961a487f6c9a78b61d419c8df90c8b
+    new: ce53bfc4374cada8b645765e2b4ad5831e760932
