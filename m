@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Wed, 09 Mar 2016 19:02:38 -0000
-Message-Id: <160433513864.22617.17086967969784802887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 09 Mar 2016 19:03:19 -0000
+Message-Id: <160433513875.22617.6591275623453187803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/tags/iwlwifi-next-for-kalle-2016-03-09_2
-    old: 9d42e0081d30e41129a4414cc2d226595d5a1c6c
-    new: 9ca6c0a3acc03fde27842c70fc0dc92d9e062ea7
+  - ref: refs/heads/topic/rcar-sysc-pd-integration-v3
+    old: 0000000000000000000000000000000000000000
+    new: df1eee190c3ac3e61877c5bcd92ac8f8f32026c9
