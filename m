@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 09 Mar 2016 12:59:24 -0000
-Message-Id: <160433513266.22617.7249104642388364979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 09 Mar 2016 13:03:47 -0000
+Message-Id: <160433513274.22617.2047572427734925970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 9e96310aeef8aefc8de1b41ade21ad0cc1e17788
-    new: 24a200efed42325b77512559dd638a548d425791
+  - ref: refs/heads/next
+    old: bb9eadf0c35f2e7eb5ca6468f46ebb7473b85537
+    new: ab92f30875a7ec3e84644a5494febd8901e66742
