@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 09 Mar 2016 00:23:44 -0000
-Message-Id: <160433512708.22617.16411674897884167088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-pkeys
+Date: Wed, 09 Mar 2016 00:56:04 -0000
+Message-Id: <160433512719.22617.7940951384329813318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-pkeys
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: d9609dbb3da01b643114d40d12ab25b2c246670f
-    new: 0cf57cad61246761f68f4912689787436b61daf8
-  - ref: refs/heads/linux-next
-    old: 53e2325f8e275fc87a88f8f44c2e65a8569b8039
-    new: 6468cfa3e413e057d7c27c6f734bad267fdae139
+  - ref: refs/heads/pkeys-v026
+    old: 0000000000000000000000000000000000000000
+    new: 9b94e49f933194830b91595cfdbca9c378129882
