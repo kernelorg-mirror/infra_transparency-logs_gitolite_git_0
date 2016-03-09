@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 09 Mar 2016 15:06:01 -0000
-Message-Id: <160433513523.22617.12918352799482017375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Wed, 09 Mar 2016 15:15:47 -0000
+Message-Id: <160433513531.22617.3380391241935454176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/devel
-    old: 7b1e5dc86c0030314f8f6e828177a6c5bb7b9006
-    new: 9d93efe35ed011327999675d70bb1b12ccdbd62d
+  - ref: refs/heads/for-next
+    old: c6f4d40d4efba7d3804535e6294b69173dcbdc3a
+    new: 8bb7e0ff77c831c68b632faf6cb137e7f3e79f54
