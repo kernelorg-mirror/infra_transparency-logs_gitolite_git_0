@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 09 Mar 2016 18:01:34 -0000
-Message-Id: <160433513760.22617.1878952322815410477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Wed, 09 Mar 2016 18:13:13 -0000
+Message-Id: <160433513771.22617.14305522511786762866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/x86/vdso
-    old: 06079088639eddd756e2092b735ce4a682081308
-    new: be92804dffd75c2a221ced179dbf182a90ebb822
+  - ref: refs/heads/for-next
+    old: 550da24f8d62fe81f3c13e3ec27602d6e44d43dc
+    new: fb3229d5cd4c8e65178afe55f6727ff645cdb81a
