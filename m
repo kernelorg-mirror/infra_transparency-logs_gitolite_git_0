@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 09 Mar 2016 22:19:26 -0000
-Message-Id: <160433514331.22617.6046443068432117396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/scottwood/linux
+Date: Wed, 09 Mar 2016 22:41:19 -0000
+Message-Id: <160433514339.22617.6854461173873178960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: scottwood
+repo: pub/scm/linux/kernel/git/scottwood/linux
 changes:
-  - ref: refs/heads/fixes
-    old: f3c87e99f401a0ff0ef941346ec6e790f0fd526e
-    new: 1dea581f86f51563d5bf468abc36c74bc88f8aac
-  - ref: refs/heads/for-next
-    old: 2379bf18edfb2879fb4a73518483b9d58ae23090
-    new: 4e7673d03715d21a9ddd5996956abb8ccc45151e
+  - ref: refs/heads/next
+    old: ea6370d23c919127b2cd204af213223a89457477
+    new: 3b5eb41b8ce0a8be1e0da0f3f0f91cc29f4fcb16
