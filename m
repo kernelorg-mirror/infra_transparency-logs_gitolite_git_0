@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Thu, 10 Mar 2016 05:52:38 -0000
-Message-Id: <160433514755.22617.7261956845457144418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Thu, 10 Mar 2016 06:16:59 -0000
+Message-Id: <160433514764.22617.18336754052685334549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/tags/realview-dt-cleanup-2
-    old: 0000000000000000000000000000000000000000
-    new: 29e799875dee90679c29461aa3eb7b86e96f46dc
-  - ref: refs/tags/v4.5-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2a458cef29af1ce7bb087e72ae2fdbe4c5ecc2dc
-  - ref: refs/tags/v4.5-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b726a6ccc1f4d80f1dcdb7ec93c466027dc9f6a8
-  - ref: refs/tags/v4.5-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e91f74b3b3c3aa2b9fc7720ff24ca63fefe467b4
+  - ref: refs/heads/rtc-next
+    old: b20a480e0db7a79e09be4fab6749fea5a6b73a51
+    new: 4baecb6d9a0445cf7e5134de61c182b9b8cdf976
