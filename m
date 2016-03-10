@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 10 Mar 2016 20:00:12 -0000
-Message-Id: <160433515467.22617.10583321151668258255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 10 Mar 2016 20:23:37 -0000
+Message-Id: <160433515476.22617.13896977637784163852@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/dev-test
-    old: dba2a934568f870ad7d04bef7c69873c8920ecfb
-    new: df47d58936176eaf83ea5f0074393237c5a6b4d7
+  - ref: refs/heads/pci/vpd
+    old: 24757b01b3e554e0759fd6fc8240d169e3d2089b
+    new: 0dea3878a0d78ef51b247a592ba87a058f64edcf
