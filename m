@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 10 Mar 2016 14:55:27 -0000
-Message-Id: <160433515158.22617.11382692756438930743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 10 Mar 2016 15:02:24 -0000
+Message-Id: <160433515165.22617.13939461473188295488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/hugetmpfs/v4
-    old: 0000000000000000000000000000000000000000
-    new: 37e8c03b64a56ea6d9284f8be58dab00aac88d32
+  - ref: refs/heads/irq/core
+    old: f49e0eb221f64334797b0c7fb7c6d5d94bac4510
+    new: 52b2a05fa7c8cfceebb59117a95decd68cf7e465
