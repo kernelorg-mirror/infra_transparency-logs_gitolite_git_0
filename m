@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
-Date: Thu, 10 Mar 2016 07:24:39 -0000
-Message-Id: <160433514817.22617.3694718078425350863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Thu, 10 Mar 2016 07:35:53 -0000
+Message-Id: <160433514825.22617.1202043420902579956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/tags/iwlwifi-fw-2016-03-09
-    old: 0000000000000000000000000000000000000000
-    new: e295311dcac9a4fa5473c1cd810fb74386c0e766
+  - ref: refs/heads/net-next-ipsec-offload
+    old: ba260945689b23816267e9d67b5163a348439852
+    new: 8cae982c5cc5c40d75893b3306f53445684b1cbc
