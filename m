@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/infiniband/libibverbs
-Date: Thu, 10 Mar 2016 14:14:17 -0000
-Message-Id: <160433515116.22617.7845200028070322294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 10 Mar 2016 14:31:11 -0000
+Message-Id: <160433515123.22617.13572506470013123643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/libs/infiniband/libibverbs
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/master
-    old: 64b70a7060842e984a44546ce583e27ce8ec2bb9
-    new: 0e60aab43bfb752ff18dd568cf9efc35c0b4855a
+  - ref: refs/heads/f2fs-dev
+    old: dd577f7d40f41bf9f6a55a28856ea3ae341dd09a
+    new: bf0c836912979f52cf3374bd6a5344f1ddeb541c
