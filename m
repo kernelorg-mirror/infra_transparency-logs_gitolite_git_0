@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 10 Mar 2016 14:00:04 -0000
-Message-Id: <160433515075.22617.3416376120986605988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Thu, 10 Mar 2016 14:02:18 -0000
+Message-Id: <160433515082.22617.14955103415216596360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: e28c554059b944b4637097fd0617134cb1ee273d
-    new: 56ff134721a3f470c36fd4954652d1e68a4cca05
+    old: 88bb2fae101df5339399ad5d08d9d649b65fc413
+    new: 492796dbb0be4d6ee6df51be626746e395529f39
