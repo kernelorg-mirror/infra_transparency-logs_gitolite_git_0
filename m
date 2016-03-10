@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Thu, 10 Mar 2016 01:41:16 -0000
-Message-Id: <160433514491.22617.16107457169580775540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 10 Mar 2016 01:51:32 -0000
+Message-Id: <160433514500.22617.6728422360325509475@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
-    new: 489011652a2d5555901def04c24d68874e8ba9a1
+  - ref: refs/heads/rcu/dev
+    old: 4d9b2cca0c97f8138560491c1efe6c01fb697c89
+    new: 9b6a8aa99b1b2a6daae6bb0be49fbf6c2638bc30
