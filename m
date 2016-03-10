@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 10 Mar 2016 08:22:10 -0000
-Message-Id: <160433514833.22617.18366896699224010390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 10 Mar 2016 09:00:49 -0000
+Message-Id: <160433514841.22617.16728914090607748260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/features
-    old: 17da28361967f80adb8c041514593703b0787d51
-    new: 7eb792bf7c253cb63202aae72885f5f7abdd8668
-  - ref: refs/heads/fixes
-    old: 7a76aa95f6f6682db5629449d763251d1c9f8c4e
-    new: 3446c13b268af86391d06611327006b059b8bab1
-  - ref: refs/heads/for-linus
-    old: 17da28361967f80adb8c041514593703b0787d51
-    new: 3446c13b268af86391d06611327006b059b8bab1
+  - ref: refs/heads/devel
+    old: 9d93efe35ed011327999675d70bb1b12ccdbd62d
+    new: 1e2a05253da6316c8cfffb9aaf41e63d54733f18
+  - ref: refs/heads/for-next
+    old: cf46798e17e1f89c7ad12b513e9a1ccf4df000c2
+    new: ec57bde1a1f2d5570fd3a0517d292ef1f608f23f
