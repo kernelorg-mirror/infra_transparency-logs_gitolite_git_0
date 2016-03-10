@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Thu, 10 Mar 2016 22:38:36 -0000
-Message-Id: <160433515659.22617.5386156463256501773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 10 Mar 2016 22:53:46 -0000
+Message-Id: <160433515669.22617.758475255384333007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/xfs-for-linus-4.5-rc7
+  - ref: refs/heads/f23
+    old: ea8bb096c63152a93dba37fdba1ef79d64816bbd
+    new: 9fef78632b47e77f88ecbe520cc7e1ef60a910fa
+  - ref: refs/tags/kernel-4.4.5-300.fc23
     old: 0000000000000000000000000000000000000000
-    new: 0aa557d50a885989a4bb08e2af1fb7a81e1e08fa
+    new: 9fef78632b47e77f88ecbe520cc7e1ef60a910fa
