@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Thu, 10 Mar 2016 22:29:37 -0000
-Message-Id: <160433515652.22617.15805488970755375694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Thu, 10 Mar 2016 22:38:36 -0000
+Message-Id: <160433515659.22617.5386156463256501773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/review-cgroup2-rgroup
+  - ref: refs/tags/xfs-for-linus-4.5-rc7
     old: 0000000000000000000000000000000000000000
-    new: b8a6f70a51d537bf2a1fd47b90a29af6807ad978
+    new: 0aa557d50a885989a4bb08e2af1fb7a81e1e08fa
