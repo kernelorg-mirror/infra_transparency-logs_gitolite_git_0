@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 10 Mar 2016 14:05:07 -0000
-Message-Id: <160433515108.22617.7171141861933123053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/infiniband/libibverbs
+Date: Thu, 10 Mar 2016 14:14:17 -0000
+Message-Id: <160433515116.22617.7845200028070322294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: dledford
+repo: pub/scm/libs/infiniband/libibverbs
 changes:
   - ref: refs/heads/master
-    old: 126b0424d371f55aa8747b62865eca1ec4ef7a97
-    new: cf13dcf4a6b0b88122c9787e9c9e220cf65187ef
+    old: 64b70a7060842e984a44546ce583e27ce8ec2bb9
+    new: 0e60aab43bfb752ff18dd568cf9efc35c0b4855a
