@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 11 Mar 2016 00:04:50 -0000
-Message-Id: <160433515777.22617.2005937032411804878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Fri, 11 Mar 2016 00:08:00 -0000
+Message-Id: <160433515784.22617.11558738917811766170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/synaptics-rmi4
-    old: a47165da4891b57b58d3cc71d820cf5465cbe791
-    new: 48147b9768b83265bf2e1211bcadeca035011380
+  - ref: refs/heads/linux-next
+    old: 2f47f0294edd3b1c10d377b631f96c16b9f15a9a
+    new: fd0e21c31e1e6383af978239d07ced6e4e5d82c3
+  - ref: refs/heads/vhost
+    old: 2127ce75e2341fc0ff6bec064a0037f0c3b078c7
+    new: 5f6e12af634bb652fa57a1291b1a5904c529bd3d
