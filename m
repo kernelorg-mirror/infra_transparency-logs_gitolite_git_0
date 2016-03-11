@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Fri, 11 Mar 2016 13:02:16 -0000
-Message-Id: <160433516275.22617.9370390395249139034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 11 Mar 2016 13:21:35 -0000
+Message-Id: <160433516284.22617.12155513133657378169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/review-cgroup2-perf_event
-    old: 5db347162604840e5d59b6a073f99cbddcd5f9c3
-    new: ed399354bd82e8882e2048d5b3559218f5b7cdd6
-  - ref: refs/heads/review-cgroup2-rgroup
-    old: b8a6f70a51d537bf2a1fd47b90a29af6807ad978
-    new: cf8b32e9f4b734f8cf512d02e03b900e9f774cd0
+  - ref: refs/heads/rawhide
+    old: 7fcae4ae7cea53889bf6d3cd17dcb4ba338020d0
+    new: 36ca3bda37f4ba8137ce77a35a9b2a38f2d8588e
+  - ref: refs/tags/kernel-4.5.0-0.rc7.git3.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: 36ca3bda37f4ba8137ce77a35a9b2a38f2d8588e
