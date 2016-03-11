@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Fri, 11 Mar 2016 15:51:46 -0000
-Message-Id: <160433516584.22617.1534584981802962860@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Fri, 11 Mar 2016 16:16:03 -0000
+Message-Id: <160433516593.22617.6216385128789226419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: b4711e111e7473c2a6cdf714ce4ad77aedc7905a
-    new: e94079c500a204da006c4c665054a11fa84357df
+  - ref: refs/tags/dmaengine-fix-4.5
+    old: 0000000000000000000000000000000000000000
+    new: bcca49c439e59dc87265627afaff08b4e67d1f46
