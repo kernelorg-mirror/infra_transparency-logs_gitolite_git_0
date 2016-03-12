@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 12 Mar 2016 19:01:45 -0000
-Message-Id: <160433517943.22617.130816690531962335@gitolite.kernel.org>
+Date: Sat, 12 Mar 2016 19:59:21 -0000
+Message-Id: <160433517951.22617.7494012916307524973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
+user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/x86-urgent-for-linus
-    old: 9bf148cb0812595bfdf5100bd2c07e9bec9c6ef5
-    new: 452308de61056a539352a9306c46716d7af8a1f1
+  - ref: refs/heads/smp/hotplug
+    old: 2a58c527bb566b7abad96289fa5b973040c33c82
+    new: d10ef6f9380b8853c4b48eb104268fccfdc0b0c5
