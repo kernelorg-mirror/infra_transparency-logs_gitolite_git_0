@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Sat, 12 Mar 2016 06:26:16 -0000
-Message-Id: <160433517623.22617.2412858946191469036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 12 Mar 2016 06:26:27 -0000
+Message-Id: <160433517631.22617.14326143325473613113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-upstream
-    old: 34bf1912bfc06bd9200893916078eb0f16480a95
-    new: 6a0e78072c2ae7b20b14e0249d8108441ea928d2
+  - ref: refs/heads/staging-testing
+    old: b794d796b45907a82c3541d64dc3947039f1d15e
+    new: 2df122bdebaba1daad3a8087b89a5e3456474538
