@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Sat, 12 Mar 2016 02:23:27 -0000
-Message-Id: <160433517563.22617.9771946857969309386@gitolite.kernel.org>
+Date: Sat, 12 Mar 2016 02:24:00 -0000
+Message-Id: <160433517571.22617.11154090670359706211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: shuah
 repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/media_gfp_api
-    old: 0000000000000000000000000000000000000000
-    new: e4e4e432e8db549921e6e1a3ea094024c0958d28
+  - ref: refs/heads/master
+    old: bc465aa9d045feb0e13b4a8f32cc33c1943f62d6
+    new: f6cede5b49e822ebc41a099fe41ab4989f64e2cb
