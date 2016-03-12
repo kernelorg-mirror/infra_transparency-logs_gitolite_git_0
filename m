@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Sat, 12 Mar 2016 08:13:06 -0000
-Message-Id: <160433517750.22617.16333717624528812294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 12 Mar 2016 08:27:38 -0000
+Message-Id: <160433517760.22617.18246217297748510504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/docs/kernel/ksmap
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 9d4be7f3010ff8db7124ae65dd4e6a50df4e4c40
-    new: f0912cc6b194d4e3b85ec54c815f93a98576cf39
+  - ref: refs/heads/renesas/sdhi-uhs
+    old: 29a5386f6afe361228f76198cea62d610e7c7eb7
+    new: 3f828525b9839decc279e035834fba8919bed467
