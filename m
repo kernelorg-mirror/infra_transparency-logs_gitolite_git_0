@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Sat, 12 Mar 2016 06:05:08 -0000
-Message-Id: <160433517593.22617.4441288298834828577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Sat, 12 Mar 2016 06:12:22 -0000
+Message-Id: <160433517601.22617.3844155654033299225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/docs/kernel/ksmap
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 58b9e45e112db3422293e5b660e79809337b59ab
-    new: 9d4be7f3010ff8db7124ae65dd4e6a50df4e4c40
+  - ref: refs/heads/staging-testing
+    old: 1a2fcc93023ea52fd25995d04c83a2b72eb9e46b
+    new: f75baf8d90bf45221694a1a5f0e5acdcb3245760
