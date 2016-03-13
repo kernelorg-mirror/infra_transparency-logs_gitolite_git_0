@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Sun, 13 Mar 2016 10:37:10 -0000
-Message-Id: <160433518213.22617.14800995185701233151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sun, 13 Mar 2016 13:28:14 -0000
+Message-Id: <160433518223.22617.684244739473899894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/release/LinuxCore18
-    old: d09e7d8ae7be99c82b9c6ad07415f68293b8a6d2
-    new: cf595e35bf5a8ed570f45b92d7949afecd13fea0
+  - ref: refs/heads/pci/host-designware
+    old: 67ed5cc05deb2f579fdca5002e36faf25126004b
+    new: 517466d2adc89c3f39b1e1f6495169f9b0d6759a
