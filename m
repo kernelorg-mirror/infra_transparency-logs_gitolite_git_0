@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Sun, 13 Mar 2016 10:14:38 -0000
-Message-Id: <160433518177.22617.11554170033506448235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Sun, 13 Mar 2016 10:33:10 -0000
+Message-Id: <160433518188.22617.3384554812981600176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: apw
-repo: pub/scm/docs/kernel/ksmap
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
   - ref: refs/heads/master
-    old: f0912cc6b194d4e3b85ec54c815f93a98576cf39
-    new: 752719894c84fdb5355b7a2fc71ae67f1bbbe756
+    old: 1c4b6def1b36200cc732872992dc960a8e0aa43d
+    new: 15b237edaba78fa83696a11d442a7fa9eefd2dae
