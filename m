@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 14 Mar 2016 15:28:08 -0000
-Message-Id: <160433519552.22617.4336834919647065940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 14 Mar 2016 15:38:02 -0000
+Message-Id: <160433519561.22617.13396155817557420943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/v3.2-rt
-    old: 5f0ad001127d6f44a362d494c6b515a74cf27cfc
-    new: d697e6288aa38097b6bf0f990dc0b262b2158641
+  - ref: refs/heads/rtc-next
+    old: 4baecb6d9a0445cf7e5134de61c182b9b8cdf976
+    new: fa3061a48fbd41fdc905cdb5b112cfa0968cbb7f
