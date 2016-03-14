@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 14 Mar 2016 11:02:09 -0000
-Message-Id: <160433518958.22617.6133589423058274848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 14 Mar 2016 11:03:49 -0000
+Message-Id: <160433518965.22617.15690005167771042983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/dev
-    old: 3512585bdc429b296d61d44b065a40b80c61bf98
-    new: d93b771f35ced10925764f5d78496922a4c45821
+  - ref: refs/heads/locking-core-for-linus
+    old: 337f13046ff03717a9e99675284a817527440a49
+    new: 38460a2178d225b39ade5ac66586c3733391cf86
