@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
-Date: Mon, 14 Mar 2016 18:58:32 -0000
-Message-Id: <160433519864.22617.11750956464042819915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 14 Mar 2016 19:03:22 -0000
+Message-Id: <160433519871.22617.3664366399698982404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vapier
-repo: pub/scm/linux/kernel/git/vapier/blackfin
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: afd2ff9b7e1b367172f18ba7f693dfb62bdcb2dc
-    new: b562e44f507e863c6792946e4e1b1449fbbac85d
+    old: 916848ca6f10e1bbf0c2af72ef51e494aaa5c466
+    new: 7c82a7b998c6c6a2cb8a42aeb1d5d3450e51afb3
