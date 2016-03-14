@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Mon, 14 Mar 2016 14:51:46 -0000
-Message-Id: <160433519446.22617.14220135153029948405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Mon, 14 Mar 2016 14:54:19 -0000
+Message-Id: <160433519456.22617.13174454264098178293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jikos
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/v3.10-rt
-    old: c443dcfea9e25bfbf12b6648d7b8fb77d9546be2
-    new: dfac2de1745d44804fdd4f14bc0217982b9c412b
+  - ref: refs/heads/master
+    old: 752719894c84fdb5355b7a2fc71ae67f1bbbe756
+    new: 02c37d11202fd2dcd34d96d351863b1b69c64c80
