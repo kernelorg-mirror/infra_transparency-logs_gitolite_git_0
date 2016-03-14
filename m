@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 14 Mar 2016 11:59:53 -0000
-Message-Id: <160433519020.22617.3420005602465753034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Mon, 14 Mar 2016 12:02:17 -0000
+Message-Id: <160433519027.22617.10326208666481688701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/sched-core-for-linus
-    old: 0905f04eb21fc1c2e690bed5d0418a061d56c225
-    new: f9c904b7613b8b4c85b10cd6b33ad41b2843fa9d
+  - ref: refs/heads/wilson/capsule
+    old: cf7f60f7dd2010717aec492b64daa3efb6e509a5
+    new: 8c2c9881cf91a3b71c8c794cb324433f0ccddcb2
