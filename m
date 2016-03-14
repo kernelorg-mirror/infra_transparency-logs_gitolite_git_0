@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 14 Mar 2016 10:38:28 -0000
-Message-Id: <160433518908.22617.826442732489910764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 14 Mar 2016 10:45:58 -0000
+Message-Id: <160433518919.22617.13620326914586582531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/fix/imx
-    old: ba4a3550e93415f4ff300810b8d0659949fea193
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rockchip
-    old: 844c9f476a43db0bdf61df409026a026ce98ec1b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-rcu-for-linus
+    old: 3104fb3dd45bb47ff1382d1c079c251710ddcae3
+    new: 3e5bfb8316d02496a3a964ca51434a45b1a784e3
