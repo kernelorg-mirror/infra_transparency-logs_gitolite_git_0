@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 14 Mar 2016 09:35:42 -0000
-Message-Id: <160433518730.22617.16498490159959807672@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Mon, 14 Mar 2016 09:35:59 -0000
+Message-Id: <160433518738.22617.17937324316312004905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 64461819e780ef6bdd51bb14430be4ab636b9344
-    new: 2b75e4967774c7eabd88de72d4523198ae35f904
+  - ref: refs/heads/versatile-dt-realview
+    old: b918c87a96254b80c800e3c3b2a502aa06b84b36
+    new: aedba557df6ed5af9118506b5e9100ba0f8de053
