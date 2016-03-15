@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Tue, 15 Mar 2016 00:29:11 -0000
-Message-Id: <160433520314.22617.15883173836141410371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 15 Mar 2016 01:00:04 -0000
+Message-Id: <160433520323.22617.14475336781037204083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 05752523e56502cd9975aec0a2ded465d51a71f3
-    new: e39365be031e37b229f745ea49db0b25e82436fa
+  - ref: refs/heads/4.6/scsi-queue
+    old: 688875826f0dfbe34d9eda4c47b707d08130fe7b
+    new: f6a695cf7a21519fe32b8005ff1a45d81c307f2c
