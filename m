@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 15 Mar 2016 19:10:18 -0000
-Message-Id: <160433521217.22617.12340558980083003565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Tue, 15 Mar 2016 19:42:04 -0000
+Message-Id: <160433521228.22617.3830623023524382928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/arm/netwinder
-    old: 8250ac2b70bbfbb27a38d3007614db65d833b87a
-    new: 48cada57bb23f5838dd0872faea5dcf2d66493f2
+  - ref: refs/heads/master
+    old: 8af5ccd86d21149d4a098715e310fad8a5ac1672
+    new: 9df42c68265d1750eecbf386fca1c47d428ac207
