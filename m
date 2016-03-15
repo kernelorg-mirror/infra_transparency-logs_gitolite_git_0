@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 15 Mar 2016 10:05:52 -0000
-Message-Id: <160433520648.22617.14378518438293946553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Tue, 15 Mar 2016 10:21:38 -0000
+Message-Id: <160433520654.22617.3104488947966822363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/ti/4.4-omapdrm
-    old: 2ea035a191251256d810117ee1e1d9bbb28efeb1
-    new: 14c2b3d33492be0a51c3051132004cfd22ecd135
+  - ref: refs/heads/for-curr
+    old: f778cc65717687a3d3f26dd21bef62cd059f1b8b
+    new: 87110202820a1fcf9809be036a1dabbc1c0f705f
