@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 15 Mar 2016 16:55:10 -0000
-Message-Id: <160433521124.22617.10868173345272897870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Tue, 15 Mar 2016 17:30:30 -0000
+Message-Id: <160433521135.22617.4489858944560186771@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/dev-test
-    old: 1a8104f4b1f9375c8e02696b6005d99b6389d937
-    new: 117d01b6740315e8345059a67203e5a142c4c0b0
+  - ref: refs/heads/master
+    old: 2566cc2c8715459e57007640a484b4ebfcc0410e
+    new: 8af5ccd86d21149d4a098715e310fad8a5ac1672
