@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 15 Mar 2016 14:30:10 -0000
-Message-Id: <160433520978.22617.18268319815750112425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 15 Mar 2016 14:32:10 -0000
+Message-Id: <160433520989.22617.6566105431930280596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/for-4.6/thingm
-    old: 43a4a04d4ddb268373d5857c7a7bcbe3658e5b48
-    new: 1d1b564ff852944a10b524f21dfb78818bd43f52
-  - ref: refs/heads/for-next
-    old: 4e6637b34cbcd587166e3830e5043ac3ffc66478
-    new: 56e375d8eda6a12e8c4c2c563299c7b64df14b23
+  - ref: refs/heads/pci
+    old: 9f5462b5c950c8a167e541e5254410a38bc8eaeb
+    new: 3a2e406a27d6ef5aa8bc478d553b264de015eb77
+  - ref: refs/tags/for_autotest
+    old: 3a198ee99e3322c39b4247af3aebd9db29e56701
+    new: 7b28e19d919ae1e39658e2ceb88963e5c1396df6
+  - ref: refs/tags/for_autotest_next
+    old: 3a198ee99e3322c39b4247af3aebd9db29e56701
+    new: 7b28e19d919ae1e39658e2ceb88963e5c1396df6
+  - ref: refs/tags/for_upstream
+    old: 3a198ee99e3322c39b4247af3aebd9db29e56701
+    new: 7b28e19d919ae1e39658e2ceb88963e5c1396df6
