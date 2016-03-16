@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y
-Date: Wed, 16 Mar 2016 03:42:30 -0000
-Message-Id: <160433521516.22617.2314001715942891654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 16 Mar 2016 05:16:38 -0000
+Message-Id: <160433521523.22617.14959518209404960565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lizf
-repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/linux-3.4.y-test
-    old: 2e66af28d4b304771826c82b14caf1c6295d483e
-    new: cdea77a4810756b774a167f09eb52699104a1a04
+  - ref: refs/heads/master
+    old: 710d60cbf1b312a8075a2158cbfbbd9c66132dcc
+    new: 9256d5a308c95a50c6e85d682492ae1f86a70f9b
