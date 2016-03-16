@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Wed, 16 Mar 2016 08:48:01 -0000
-Message-Id: <160433521691.22617.7505475163949288429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 16 Mar 2016 09:02:08 -0000
+Message-Id: <160433521701.22617.11797553199470263569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: fad8e3879cf3762aa630bfd047b8aef67e98421c
-    new: 7d948d6660266ba55a4dd92f563cf515b7eee4b0
+  - ref: refs/heads/dev
+    old: d93b771f35ced10925764f5d78496922a4c45821
+    new: 5727116a7f3e081f7695ff0c937c136145a4ef47
