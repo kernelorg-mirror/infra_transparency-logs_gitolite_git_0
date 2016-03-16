@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 16 Mar 2016 13:49:48 -0000
-Message-Id: <160433521918.22617.4430156359852105912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Wed, 16 Mar 2016 13:53:54 -0000
+Message-Id: <160433521925.22617.14438369119675983051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/tags/dm-4.6-changes
-    old: 0000000000000000000000000000000000000000
-    new: f4c2c034561af5f278423aebfc78b8be9de4a781
+  - ref: refs/heads/for-next
+    old: 744742d692e37ad5c20630e57d526c8f2e2fe3c9
+    new: 742f992708dff0ada8b426228900ffb009c7167b
