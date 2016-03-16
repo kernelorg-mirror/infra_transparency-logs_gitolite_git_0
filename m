@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Wed, 16 Mar 2016 22:22:21 -0000
-Message-Id: <160433522466.22617.4084272211523249046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Wed, 16 Mar 2016 22:22:46 -0000
+Message-Id: <160433522474.22617.17513439164207127227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/master
-    old: 0359eb3bd846d0b9cf4f6cd3dc04d01682ff791a
-    new: e68ec1a28c1864fb8376760edd7f6c22bc3747a4
+  - ref: refs/heads/for-next
+    old: 5976318b4e962d6b85ddff4fb795a305709884cb
+    new: ba8d6e80a27517af9ddc36887053587190dd711e
