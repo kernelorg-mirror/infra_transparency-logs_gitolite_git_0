@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Wed, 16 Mar 2016 18:24:20 -0000
-Message-Id: <160433522340.22617.6189596477360163446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 16 Mar 2016 19:19:25 -0000
+Message-Id: <160433522347.22617.6431192045716668506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/for-linus
-    old: f29c003f53ced641c42039383e5711f17f988b8e
-    new: 1c303e658efd9aca282fc1f07b0e1b1c576f1d4e
-  - ref: refs/tags/for-next
-    old: 0e02912bbe9b23b89b491e6396d794b3e01fc97b
-    new: d1bf6c333a95b7e453a4d3c883f73938909fda2d
+  - ref: refs/heads/rawhide
+    old: 127f2395f04b49134f3baaf8a0d83418c4e0ea6a
+    new: 6e49ee0ae2315650eb1210b4b74bf117af64be78
+  - ref: refs/tags/kernel-4.6.0-0.rc0.git2.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: 6e49ee0ae2315650eb1210b4b74bf117af64be78
