@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 16 Mar 2016 17:12:18 -0000
-Message-Id: <160433522162.22617.7216717481492311473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Wed, 16 Mar 2016 17:14:07 -0000
+Message-Id: <160433522169.22617.16609649102056177958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
   - ref: refs/heads/for-next
-    old: c99dce976ab333f693ee6a1f7329e07d91e09819
-    new: ed3253e1d8a5c68a94b69cbdb52befe30e0d809b
+    old: 00a41f9852652870ffbf65d0d8dca96adff206cb
+    new: 26948ee65980415dd554e3fad38b0a0a2388e6b6
