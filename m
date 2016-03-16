@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Wed, 16 Mar 2016 17:00:03 -0000
-Message-Id: <160433522146.22617.13269939539639795422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 16 Mar 2016 17:09:35 -0000
+Message-Id: <160433522153.22617.1899146766659339858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/turbostat
-    old: 685b535b2cdb9cdf354321f8af9ed17dcf19d19f
-    new: 3540fc401aed578862d6bf7fcefe0bd4871ce0cc
+  - ref: refs/heads/work.misc
+    old: a5b3a80b899bda0f456f1246c4c5a1191ea01519
+    new: 5f8d498d4364f544fee17125787a47553db02afa
