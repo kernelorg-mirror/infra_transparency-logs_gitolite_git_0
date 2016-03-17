@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 17 Mar 2016 11:05:19 -0000
-Message-Id: <160433522899.22617.7458554219345016830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Thu, 17 Mar 2016 11:05:51 -0000
+Message-Id: <160433522910.22617.2702267425443218927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/rawhide
-    old: 3626011813b1d29e462ff9dd082cc612cc331c93
-    new: af599cbbd6c90a05e0d20c6a71e64a0fe6eee5a7
-  - ref: refs/tags/kernel-4.6.0-0.rc0.git5.1.fc25
-    old: 0000000000000000000000000000000000000000
-    new: af599cbbd6c90a05e0d20c6a71e64a0fe6eee5a7
+  - ref: refs/heads/master
+    old: 52717aa430949249993f1f7d570f70be863c2652
+    new: 215276c0147ef49bc07692ca68bae35a30a64b9a
