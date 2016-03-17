@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 17 Mar 2016 16:24:50 -0000
-Message-Id: <160433523499.22617.3402188788421227755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 17 Mar 2016 17:08:22 -0000
+Message-Id: <160433523508.22617.16094837748294099254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: e4d3df016e4714becc031cc029fe5033ab376a38
-    new: 6504e7090e788fd79c07f7fa03405270e2f7249c
+  - ref: refs/heads/f22
+    old: e5113a8baea03d129223f64e643e02d98669bdca
+    new: 288cc007fdf7ec3b52793ffd274e3997db1ae9b9
+  - ref: refs/tags/kernel-4.4.6-200.fc22
+    old: 0000000000000000000000000000000000000000
+    new: 288cc007fdf7ec3b52793ffd274e3997db1ae9b9
