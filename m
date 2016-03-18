@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Fri, 18 Mar 2016 19:00:30 -0000
-Message-Id: <160433524853.22617.14828105316075023566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Fri, 18 Mar 2016 19:34:39 -0000
+Message-Id: <160433524862.22617.1780667367032912094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/test-merge-for-4.6
-    old: 49d78665429a68f68a8d4b174d92ef24bf867fd3
-    new: d4ade6f6fe22895438988721e1ec3e940a7e03b9
+  - ref: refs/heads/2016-03-18/nsroot
+    old: e2cdf823b987daa1789c5953aa8da205f1727a05
+    new: 07c41043cda2372f82eb85bedb6da36a2e28d5d5
