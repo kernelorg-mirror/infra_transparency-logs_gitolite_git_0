@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 18 Mar 2016 20:26:28 -0000
-Message-Id: <160433524942.22617.6163960764253329856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Fri, 18 Mar 2016 20:30:00 -0000
+Message-Id: <160433524953.22617.9023309989742585459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/for-linus
-    old: bd48128539ab89986b24ad08ecd3e027dd1993a1
-    new: 93a9ff151754fbdf951b1b993bcf96453f6e36b3
-  - ref: refs/heads/for-next
-    old: bd48128539ab89986b24ad08ecd3e027dd1993a1
-    new: 93a9ff151754fbdf951b1b993bcf96453f6e36b3
   - ref: refs/heads/master
-    old: 94e8deaa4736a5eb505fa1a67f9e69536c887687
-    new: 8a9fb6e14e3b39bdf4f03c20e1852b7e890caa84
+    old: e3760b72c6fa8eda632c0fd80fa991ca38f86f28
+    new: 855c5e0dfbb8aee295a0a0baa6278fcfa6c1c8a4
+  - ref: refs/heads/next
+    old: 82e48fb1637a2b6d4d789516eae57d27fefb605e
+    new: 855c5e0dfbb8aee295a0a0baa6278fcfa6c1c8a4
