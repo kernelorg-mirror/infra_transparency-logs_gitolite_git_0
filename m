@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Fri, 18 Mar 2016 07:17:15 -0000
-Message-Id: <160433524040.22617.582054249094214014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Fri, 18 Mar 2016 07:59:28 -0000
+Message-Id: <160433524047.22617.1599337787619754941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/2016-03-18/nsroot
-    old: 0000000000000000000000000000000000000000
-    new: e2cdf823b987daa1789c5953aa8da205f1727a05
+  - ref: refs/heads/master
+    old: 93d3a61783ec71e56f06087368da9ef7485dbd44
+    new: 6508f8dbe82b7b0564df5b3f9f7be621ea1f37d8
