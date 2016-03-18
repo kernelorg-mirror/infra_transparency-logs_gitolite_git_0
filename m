@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/kgraft
-Date: Fri, 18 Mar 2016 15:51:38 -0000
-Message-Id: <160433524476.22617.16750069845327898984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Fri, 18 Mar 2016 15:53:44 -0000
+Message-Id: <160433524484.22617.6692263672762316372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/kgraft
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/kgraft-4.4
-    old: 5b04d92a330f43e854fdde9d83b936033ef0ab77
-    new: 58eda8532588704eb275402a1d5f228c06e348e0
+  - ref: refs/heads/devel
+    old: c2013c82420f3b300d0900ccac577471ac368829
+    new: 067703b9d49d5102f22c300d93804f1e22e9da8f
