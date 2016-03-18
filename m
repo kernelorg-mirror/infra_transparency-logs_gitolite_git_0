@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 18 Mar 2016 12:18:00 -0000
-Message-Id: <160433524258.22617.6069646543254303002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 18 Mar 2016 12:37:45 -0000
+Message-Id: <160433524265.22617.14633201747566664606@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/for-next
-    old: 73b462d2808d7cbca4d7886cf6aaed850640e6cd
-    new: 9dffdb38d864ae89e16ff7b3a09451270736e35b
+  - ref: refs/heads/attempts/oom-detection-rework-4.4-rebase
+    old: afc8824e35ce902b25f1a933e4206b447b386411
+    new: 0a9c50995a5ecf1286baa119e7b1d242f0dc2b61
