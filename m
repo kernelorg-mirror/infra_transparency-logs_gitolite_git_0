@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Fri, 18 Mar 2016 12:42:40 -0000
-Message-Id: <160433524275.22617.10516114273252824448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 18 Mar 2016 12:50:15 -0000
+Message-Id: <160433524286.22617.7616518904437801358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/stable-3.12
-    old: e890f13e596ef311c219d8ffe8d7107e56971ee4
-    new: d9d351829536cc2cf6331c83e7859f5cb495e0c5
-  - ref: refs/tags/v3.12.57
-    old: 0000000000000000000000000000000000000000
-    new: fce6780469eb78c4ff5dce6ab31d3993174046f9
+  - ref: refs/heads/attempts/oom-detection-rework-4.4-rebase
+    old: 0a9c50995a5ecf1286baa119e7b1d242f0dc2b61
+    new: c971b3206efc21723812a0705b146cb9ae5b07c5
