@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Fri, 18 Mar 2016 20:50:37 -0000
-Message-Id: <160433524973.22617.5264863723532648489@gitolite.kernel.org>
+Date: Fri, 18 Mar 2016 21:21:45 -0000
+Message-Id: <160433524980.22617.17962360448768297748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: tytso
 repo: pub/scm/fs/ext2/e2fsprogs
 changes:
   - ref: refs/heads/master
-    old: 855c5e0dfbb8aee295a0a0baa6278fcfa6c1c8a4
-    new: 25040c0431e4f8508f643bc731e4b4034fdd9b82
+    old: 25040c0431e4f8508f643bc731e4b4034fdd9b82
+    new: 37000b024574d78b1313168443fd110b09c6d85b
   - ref: refs/heads/next
-    old: 855c5e0dfbb8aee295a0a0baa6278fcfa6c1c8a4
-    new: 25040c0431e4f8508f643bc731e4b4034fdd9b82
+    old: 25040c0431e4f8508f643bc731e4b4034fdd9b82
+    new: 37000b024574d78b1313168443fd110b09c6d85b
