@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 19 Mar 2016 12:59:01 -0000
-Message-Id: <160433525533.22617.4232522395723205477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sat, 19 Mar 2016 14:12:01 -0000
+Message-Id: <160433525540.22617.4683559860422385168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 3e8db2246b434c6b18a6a9f09904038bddcf76c7
-    new: 57d335ce88d055eb212e2531dd7a8b4240404a57
+  - ref: refs/heads/master
+    old: 48d10bda1f2c69980601a61194015bb0790fb7ab
+    new: 6b5f04b6cf8ebab9a65d9c0026c650bb2538fd0f
