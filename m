@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Sun, 20 Mar 2016 13:23:36 -0000
-Message-Id: <160433525899.22617.7996715714107570999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Sun, 20 Mar 2016 13:27:00 -0000
+Message-Id: <160433525907.22617.12680047116506101679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/tags/for_linus
-    old: a101d86e1cd54cb66301ecd3b4ad7917c88a425b
-    new: 68a701d65522a7f9f0ad2692d899681d6303bc0f
+  - ref: refs/heads/master
+    old: bf06771941deb60f699d04ea4a7ffb5674cc0373
+    new: 5a20f976f199bd30c40734ac7625ae477b528852
