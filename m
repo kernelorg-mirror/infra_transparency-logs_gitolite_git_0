@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sun, 20 Mar 2016 01:40:41 -0000
-Message-Id: <160433525730.22617.2242580806108869706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Sun, 20 Mar 2016 02:26:18 -0000
+Message-Id: <160433525741.22617.7348745185175172237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/for-linus
-    old: f93812846f31381d35c04c6c577d724254355e7f
-    new: 8b23a8ce1094f25a85826e25217c5b9779a4f5aa
+  - ref: refs/heads/2016-03-18/nsroot
+    old: 6147f1dff91b9760bcc9db7b9e2b276f80ce6d97
+    new: d44a4dc0a8dc00100ea593e95767936273438c90
