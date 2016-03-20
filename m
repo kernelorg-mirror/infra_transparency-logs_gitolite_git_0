@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 20 Mar 2016 03:04:27 -0000
-Message-Id: <160433525763.22617.8383344551880179040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sun, 20 Mar 2016 03:18:05 -0000
+Message-Id: <160433525770.22617.12840751367610814007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/dev
-    old: 0304688676bdfc8159e165313d71da19c118ba27
-    new: ff2ea405b86cbdc0a7b9f70fac5d06d53c9e9a0b
-  - ref: refs/heads/origin
-    old: 74dae4278546b897eb81784fdfcce872ddd8b2b8
-    new: 0304688676bdfc8159e165313d71da19c118ba27
+  - ref: refs/heads/master
+    old: 4d7b1d2b347423a7a79647e51b31744f3e044612
+    new: 2e45ec63199377039f1552ed85a2d80fc80d958f
