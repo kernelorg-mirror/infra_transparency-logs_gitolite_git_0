@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ido/linux
-Date: Sun, 20 Mar 2016 06:46:36 -0000
-Message-Id: <160433525800.22617.16345738601510837105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Sun, 20 Mar 2016 07:08:18 -0000
+Message-Id: <160433525807.22617.7058326834749412697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ido
-repo: pub/scm/linux/kernel/git/ido/linux
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/master
-    old: e2857b8f11a289ed2b61d18d0665e05c1053c446
-    new: 1e75a9f34a5ed5902707fb74b468356c55142b71
+  - ref: refs/heads/2016-03-18/nsroot
+    old: e2469d8a216a31ec4616553a3a2b250f86f524e9
+    new: 228b01c8a63e9b1038d14d3720059298897e51a1
