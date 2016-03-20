@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Sun, 20 Mar 2016 23:02:32 -0000
-Message-Id: <160433526128.22617.16043263306183771193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Sun, 20 Mar 2016 23:39:19 -0000
+Message-Id: <160433526137.22617.16904068370776296936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 9459f3650ca1e21292c556088c8395beee082a00
-    new: 03142f99bb4062835134200a9ca25d736cd0fe96
+  - ref: refs/heads/exynos-artik5
+    old: 0000000000000000000000000000000000000000
+    new: c4bf2d3dfd0585e72c96795467d7c9a3d48064ef
