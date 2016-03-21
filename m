@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Mon, 21 Mar 2016 14:05:15 -0000
-Message-Id: <160433526750.22617.15527020390567432214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 21 Mar 2016 14:16:23 -0000
+Message-Id: <160433526759.22617.17582332119151132923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/iommu-updates-v4.6
-    old: 7f053ae1008421ffe356ef95cc9d4121226f944c
-    new: 94f2f6f9a78f5191aec08da2208a33c8e8d9b2f6
+  - ref: refs/heads/queue
+    old: 55d3f629b39c7d4cf7d44d74a9015e9f2a17588c
+    new: 4362f40927eecd339243273078f0f781d16852a8
