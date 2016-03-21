@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Mon, 21 Mar 2016 23:14:44 -0000
-Message-Id: <160433527637.22617.4055021427472794198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 21 Mar 2016 23:14:59 -0000
+Message-Id: <160433527645.22617.15405854730471440814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 8cbffb62729ba54800a0110420aaeb7d4217fdb7
-    new: e1a2470d630f66e20db69a381beee38c3ce29df3
-  - ref: refs/tags/v134
-    old: 0000000000000000000000000000000000000000
-    new: e1a2470d630f66e20db69a381beee38c3ce29df3
+  - ref: refs/heads/dev-queue
+    old: ede87446e00d86f6599ca04953e97a49881487aa
+    new: 24b49247fea2c4ab922959f907fcbff659190ec3
