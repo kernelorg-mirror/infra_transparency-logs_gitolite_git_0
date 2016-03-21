@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 21 Mar 2016 13:53:59 -0000
-Message-Id: <160433526732.22617.3414930617428953944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Mon, 21 Mar 2016 14:04:45 -0000
+Message-Id: <160433526741.22617.3805965401808295264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/tags/v3.4.111
-    old: 0000000000000000000000000000000000000000
-    new: f64e8764d68af8e75bcde994ab39fa4eebed148d
+  - ref: refs/heads/master
+    old: d9e50221950a15417a73dc85a78ec77068ebebfa
+    new: 415c42cccbb2f629ff1bbe0b28bdb489fb5e2b47
+  - ref: refs/heads/next
+    old: d459a0941140414309d44ef616862f1f42920055
+    new: 70cf769c5ba283483a42c46f3734202b55dd3041
