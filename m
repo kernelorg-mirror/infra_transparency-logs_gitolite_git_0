@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 21 Mar 2016 17:22:56 -0000
-Message-Id: <160433526944.22617.713242881037554042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 21 Mar 2016 17:32:33 -0000
+Message-Id: <160433526952.22617.10405055530965434708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/maint
-    old: 539d3ae3da75021fe391a68c2714b4bb29ddc199
-    new: 8f6f8602dc1037fb8fc2051fb062c0209f8baa2a
-  - ref: refs/heads/next
-    old: 37000b024574d78b1313168443fd110b09c6d85b
-    new: b42b7bae73317a5e73ffa1aedc0e40d1a2a79024
+  - ref: refs/heads/master
+    old: 1c191307af5f0135b9e35975f3cef4168cefee66
+    new: 7d34fa75d3ee99a90ebb33c2917aa9152fb36a9c
