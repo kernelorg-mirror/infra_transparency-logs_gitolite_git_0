@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 21 Mar 2016 20:03:59 -0000
-Message-Id: <160433527277.22617.9091538615515241026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/radim/kvm
+Date: Mon, 21 Mar 2016 20:07:54 -0000
+Message-Id: <160433527289.22617.3457957894973984468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: radim
+repo: pub/scm/linux/kernel/git/radim/kvm
 changes:
-  - ref: refs/heads/master
-    old: 73f4f3d925d3dfb0c2f2b3246bceb5f6bfb5fa20
-    new: fcae406394af6e1a5b298638fe017053c22ef9e8
+  - ref: refs/heads/kvmclock
+    old: 4362f40927eecd339243273078f0f781d16852a8
+    new: 59e0779aeb55749d369ae400b316e279684c1490
