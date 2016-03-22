@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 22 Mar 2016 09:18:22 -0000
-Message-Id: <160433528125.22617.5981851669584499870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 22 Mar 2016 09:26:42 -0000
+Message-Id: <160433528136.22617.10784568305795623620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: 03e778b09bdcb4ec18c5cab446c6ce7ec233a437
-    new: a4cd3eba8027b99dfa0185c6c813b04b8c10cdc2
+  - ref: refs/heads/master
+    old: 0ebbe9f1048e1c7ef7d74034bd3b092fd0ef4d3e
+    new: 3421709a583ca6de583fad1f8e3418020f96870a
