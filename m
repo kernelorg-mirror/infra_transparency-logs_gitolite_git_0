@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 22 Mar 2016 10:26:15 -0000
-Message-Id: <160433528236.22617.881467083056835481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Tue, 22 Mar 2016 10:28:52 -0000
+Message-Id: <160433528243.22617.648906111609060535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/tags/sound-fix-4.6-rc1
+  - ref: refs/heads/sunxi/dt-for-4.7
     old: 0000000000000000000000000000000000000000
-    new: 90a7608d2c57e9315ab344cc95eadea80b497328
+    new: a8bd0a4ada6014e090d2569913b50fec19f523f7
