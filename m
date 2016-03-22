@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Tue, 22 Mar 2016 17:50:47 -0000
-Message-Id: <160433528619.22617.12040451407959132633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 22 Mar 2016 17:51:54 -0000
+Message-Id: <160433528631.22617.2321170565768205892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: a0abe1e66724d1bdd9cc34994953eeda6f3aab2a
-    new: a58e0da4436269cdb5f40efadf94f4d02b7e8d61
+  - ref: refs/heads/perf/fixes_4
+    old: 0000000000000000000000000000000000000000
+    new: 6a6f6c8c0e37e840eb9f54b511d05d5a953ba7dc
