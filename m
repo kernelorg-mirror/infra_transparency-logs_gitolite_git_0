@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Tue, 22 Mar 2016 11:00:48 -0000
-Message-Id: <160433528272.22617.11524237874871220597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Tue, 22 Mar 2016 11:02:43 -0000
+Message-Id: <160433528279.22617.8307167441171805091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/devel
-    old: 83317a8237166c7e8cf16719c95ede96b6f80ba3
-    new: 5748f4d1873261505bc8f87ea8b37ae728ca768c
+  - ref: refs/heads/master
+    old: 415c42cccbb2f629ff1bbe0b28bdb489fb5e2b47
+    new: 6a064683073a62651c2b7d9f70f0ef8dc7d2a915
