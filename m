@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Tue, 22 Mar 2016 12:18:54 -0000
-Message-Id: <160433528344.22617.14686641731392478469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 22 Mar 2016 12:59:02 -0000
+Message-Id: <160433528352.22617.3540133017158145116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: edd6a3b28076a4a1b59c84a9e1e5417e36144d1a
-    new: 31e2452ea40b54d400df3075ad40ac07315f29e4
+  - ref: refs/heads/for-linus
+    old: 30b5b8808c12bcd947dd474980482561b69c1bcb
+    new: 9188269a2e8ea5b32affef99d42c5eda91c07fdf
