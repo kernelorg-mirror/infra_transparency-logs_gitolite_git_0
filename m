@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 22 Mar 2016 12:59:02 -0000
-Message-Id: <160433528352.22617.3540133017158145116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Tue, 22 Mar 2016 12:59:10 -0000
+Message-Id: <160433528360.22617.5199187509496571513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
   - ref: refs/heads/for-linus
-    old: 30b5b8808c12bcd947dd474980482561b69c1bcb
-    new: 9188269a2e8ea5b32affef99d42c5eda91c07fdf
+    old: 0b5da8db145bfd44266ac964a2636a0cf8d7c286
+    new: 742f992708dff0ada8b426228900ffb009c7167b
