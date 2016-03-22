@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 22 Mar 2016 11:35:56 -0000
-Message-Id: <160433528319.22617.7068133276094991536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 22 Mar 2016 11:38:39 -0000
+Message-Id: <160433528327.22617.16899259681477435827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-next
-    old: 3d926c1d4d089f37a8d871ceb0838fbf47282431
-    new: fd30a352d56bf38da3a4bb0de81c9e0c14c4da87
+  - ref: refs/heads/rawhide
+    old: fd2c0f55fc502af478400e1bddc0ba94812ed3fa
+    new: c74c1e51e5b68a3e24317ef2a71c28b2428ba45a
+  - ref: refs/tags/kernel-4.6.0-0.rc0.git17.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: c74c1e51e5b68a3e24317ef2a71c28b2428ba45a
