@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 22 Mar 2016 00:24:09 -0000
-Message-Id: <160433527714.22617.15987813518881280512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 22 Mar 2016 01:10:40 -0000
+Message-Id: <160433527722.22617.8348821208022531472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: def45d56330f7c1c6cc23940bd64ed7909a9b47a
-    new: 07ac7c8c38a18435c02ec46ecef0e21f00dfb47b
-  - ref: refs/heads/linux-next
-    old: 6a9c8816542f2e01bf446252fc6870c0e458f80e
-    new: 2b021865db888f65084834d8f57ba3706b1ebb30
+  - ref: refs/heads/master
+    old: 6508f8dbe82b7b0564df5b3f9f7be621ea1f37d8
+    new: 4c66c8b2f24bd6262d01f57fb182a99576c26ab3
+  - ref: refs/tags/v2.0.12
+    old: 0000000000000000000000000000000000000000
+    new: 7a74e8fea65a46187b38f1f03874cdcdfdc388e9
