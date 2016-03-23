@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 23 Mar 2016 05:50:02 -0000
-Message-Id: <160433529115.22617.3203055622180520843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 23 Mar 2016 06:01:36 -0000
+Message-Id: <160433529126.22617.3581066196377807255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: e531cdf50a8a0fb7a4d51c06e52097bd01e9bf7c
-    new: a24e3d414e59ac76566dedcad1ed1d319a93ec14
-  - ref: refs/heads/wb-buf-throttle
-    old: bc170c5d2edbfbcfadfef2957d6d6047d6c193ef
-    new: 9752c4f44cd072760f2cfb98a2a581202981eda8
+  - ref: refs/heads/exynos-busfreq
+    old: a4cd3eba8027b99dfa0185c6c813b04b8c10cdc2
+    new: 683d7b5dad7575ff0f337e7c14b9007cc367140e
