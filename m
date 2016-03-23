@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 23 Mar 2016 23:07:19 -0000
-Message-Id: <160433530053.22617.8225930737584036392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 23 Mar 2016 23:17:56 -0000
+Message-Id: <160433530060.22617.2565961784575934613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/kspp/lkdtm/poison
-    old: 8841ce20869e16abab820ba04b58a54efe41dc1b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: b562e44f507e863c6792946e4e1b1449fbbac85d
+    new: c130423620331a104492bbbcc49f25125e26a21a
