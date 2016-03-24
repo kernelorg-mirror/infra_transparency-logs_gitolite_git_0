@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Thu, 24 Mar 2016 16:36:29 -0000
-Message-Id: <160433530801.22617.17285283181509963487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Thu, 24 Mar 2016 16:49:29 -0000
+Message-Id: <160433530810.22617.8122160380150226945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: aa839014e7b367b150b688e5608f14bc7941722f
-    new: 859f1cd26ec85ca950d1658ef57116fc363c3e06
+  - ref: refs/heads/integration-4.6
+    old: 00d33fa6502c8e671c64d5c41a9c4ef0e9c07c59
+    new: 25e8bd555c116be983b66308ddb894a15271f4ae
