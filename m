@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 24 Mar 2016 05:18:28 -0000
-Message-Id: <160433530279.22617.6490134390872867457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Thu, 24 Mar 2016 05:24:50 -0000
+Message-Id: <160433530286.22617.1847772652625041248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/exynos-busfreq
-    old: 765fd532399133569e9b4a3def568cf924508ff1
-    new: 89deb016d23c57b3bbf7e3753264329e9221a045
+  - ref: refs/heads/release
+    old: 281baf7a702693deaa45c98ef0c5161006b48257
+    new: 1664c8b16a75e9f73f4f40186c0c843bbf7dbde8
+  - ref: refs/heads/cpuidle-test
+    old: 0000000000000000000000000000000000000000
+    new: 1664c8b16a75e9f73f4f40186c0c843bbf7dbde8
