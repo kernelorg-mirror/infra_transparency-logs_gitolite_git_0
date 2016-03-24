@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 24 Mar 2016 17:20:57 -0000
-Message-Id: <160433530845.22617.10523972918876936164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Thu, 24 Mar 2016 17:27:46 -0000
+Message-Id: <160433530856.22617.7945436094798983526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for-next/core
-    old: f09f1bacfe2b1e64a5d94bc2711f73b654c95514
-    new: 691b1e2ebf727167a2e3cdcd1ea0851dee10247b
+  - ref: refs/heads/master
+    old: 859f1cd26ec85ca950d1658ef57116fc363c3e06
+    new: ba61153ab48d2dc95b17c162d03e5b515248bb8f
