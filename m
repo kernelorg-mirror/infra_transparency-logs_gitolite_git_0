@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Fri, 25 Mar 2016 22:00:53 -0000
-Message-Id: <160433532265.22617.4119857918097312916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 25 Mar 2016 22:02:30 -0000
+Message-Id: <160433532273.22617.8444454683138606751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/please-pull-preadv2
-    old: 0000000000000000000000000000000000000000
-    new: 63d63edd787721e7bd759171d87cbda2b7ec907f
+  - ref: refs/heads/pu
+    old: 5da58d817dbd498657d4eb096dbfd4228938082f
+    new: 7705b6235249a0733e5fa6f59b9de754a495ba7d
