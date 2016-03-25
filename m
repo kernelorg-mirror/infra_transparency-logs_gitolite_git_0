@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Fri, 25 Mar 2016 22:03:17 -0000
-Message-Id: <160433532303.22617.10875657277858058059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 25 Mar 2016 22:44:19 -0000
+Message-Id: <160433532310.22617.10498575621427082266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 041c7407ee9848ad0d2a1f489286cbbcbd71047b
-    new: 828b480c65afd331ca866473e0a9fa86d796d8f3
+  - ref: refs/heads/lsm/loadpin
+    old: 4abc5076a3f53366f5801b6b411897c7b71285ad
+    new: 36c1f6c0d8e8610d8e4b4b32ce6961141e3acaed
