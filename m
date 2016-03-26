@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 26 Mar 2016 11:34:54 -0000
-Message-Id: <160433532433.22617.4576876199866820649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
+Date: Sat, 26 Mar 2016 12:03:03 -0000
+Message-Id: <160433532441.22617.9829748818198379531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: hubcap
+repo: pub/scm/linux/kernel/git/hubcap/linux
 changes:
-  - ref: refs/tags/scsi-misc
-    old: ebeba7367fb7e00d27e07f295e1a5184a81a5646
-    new: 04a03801fa5331064d7539182f17ea00e936a389
+  - ref: refs/heads/for-next
+    old: 2f83ace37181e445cab83d1d2a3a1dc88a36a814
+    new: 45996492e5c85aa0ac93a95d1b2d1ed56851c865
