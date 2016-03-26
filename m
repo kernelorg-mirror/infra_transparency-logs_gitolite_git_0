@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Sat, 26 Mar 2016 17:03:05 -0000
-Message-Id: <160433532457.22617.13795568364852672444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 26 Mar 2016 18:24:17 -0000
+Message-Id: <160433532468.22617.12201392981955717548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/ofs-pull-tag-1
+  - ref: refs/heads/orangefs
     old: 0000000000000000000000000000000000000000
-    new: 1d1f8c120b771818cecd5d04eadac7ca91c74d62
+    new: 45996492e5c85aa0ac93a95d1b2d1ed56851c865
