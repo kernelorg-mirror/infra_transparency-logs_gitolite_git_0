@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 27 Mar 2016 11:05:05 -0000
-Message-Id: <160433532950.22617.9646750195327895920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Sun, 27 Mar 2016 14:05:24 -0000
+Message-Id: <160433532961.22617.9773310448542795959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/v4.7-clk/next
-    old: 677bd49af19d180674d03c8e8669f3af39fc4c76
-    new: 1d003eb0805ac5b549e76202a1e95da33f62cb9a
+  - ref: refs/heads/exynos-busfreq
+    old: 26739ded21feb46d6e0bbefe25697fc50157571f
+    new: 2c989c53aed6b35a867a91dc9526cd3f8a742f78
