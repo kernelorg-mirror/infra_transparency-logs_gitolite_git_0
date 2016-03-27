@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Sun, 27 Mar 2016 09:11:51 -0000
-Message-Id: <160433532896.22617.18310684243481345488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Sun, 27 Mar 2016 09:18:11 -0000
+Message-Id: <160433532907.22617.8992921140560271735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/for-linus
-    old: 78b5a17c35bd3b301bac25a72a1988b7537e5dc6
-    new: fb9ad04b444c46b5763dbbea570fbb0b0f00ae90
-  - ref: refs/heads/for-next
-    old: 78b5a17c35bd3b301bac25a72a1988b7537e5dc6
-    new: 92c7432e67fb5a185af10a4384509d49110f3591
+  - ref: refs/heads/master
+    old: 04c30add008cba993a8ae5d7d900e521bb6c7ed6
+    new: b1367a634c6b7690db6a7c0270f3a2706a3810f0
