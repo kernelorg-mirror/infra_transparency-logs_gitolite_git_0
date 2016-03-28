@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Mon, 28 Mar 2016 22:16:13 -0000
-Message-Id: <160433534228.22617.6138675205672654995@gitolite.kernel.org>
+Date: Mon, 28 Mar 2016 22:19:29 -0000
+Message-Id: <160433534238.22617.5235216197934901588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,18 @@ service: git-receive-pack
 user: sboyd
 repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/clk-fixes
-    old: a0d54c3899aaeb047969d9479263c6bcf385c331
-    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
-  - ref: refs/heads/clk-next
-    old: 4d3ac6662452060721599a3392bc2f524af984cb
-    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
-  - ref: refs/heads/master
-    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
-    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+  - ref: refs/heads/clk-bcm2835
+    old: 79c1e2fc2c0e0243d6ecaacfb650cf0ad5ad4aa5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ipq4019
+    old: 6971e863990b2514ae76a7bb245b1c33959c129a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-iproc
+    old: df416e565d6e1d18cfa3b5e016a667bf51ce6aac
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-samsung
+    old: 85997a7cba7bc1578eb554e88f82023d85fb499a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/clk-ti
+    old: 8a8b6eb7a87f12804f44128d6e4c59b19f224308
+    new: 0000000000000000000000000000000000000000
