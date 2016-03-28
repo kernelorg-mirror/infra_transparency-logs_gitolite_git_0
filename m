@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Mon, 28 Mar 2016 22:58:41 -0000
-Message-Id: <160433534268.22617.6118679681373669908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Mon, 28 Mar 2016 22:59:14 -0000
+Message-Id: <160433534276.22617.2941194075640030235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/for-next
-    old: 2cdb958aba6afbced5bc563167813b972b6acbfe
-    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
-  - ref: refs/heads/master
-    old: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
-    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
-  - ref: refs/tags/v4.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5c1930df65df4be8312d705037ac9a8a33cc2a31
+  - ref: refs/heads/dev-test
+    old: 9d4315b8bc15146b005e21184867086bf1dbd77f
+    new: 28f4dc125fa2dfab3de3cb0c4c3934b3b63d8300
