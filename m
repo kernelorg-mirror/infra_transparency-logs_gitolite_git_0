@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sonicz/blackfin-linux
-Date: Mon, 28 Mar 2016 11:11:01 -0000
-Message-Id: <160433533484.22617.6240976125731494639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 28 Mar 2016 11:17:25 -0000
+Message-Id: <160433533491.22617.6185371377196652739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sonicz
-repo: pub/scm/linux/kernel/git/sonicz/blackfin-linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-linus
-    old: 275f5a8573e7832d0cf344a1b29da357c7038870
-    new: 7b8b0bcd27f7a73e51377af60d258828d72ed1c6
+  - ref: refs/heads/v4.7-armsoc/drivers
+    old: 6be05b5ec16132f3df3f1d857ab01e30f726b542
+    new: fd8b62cc38b356bcdf20ac8f1a647db7b11240cf
+  - ref: refs/heads/v4.7-shared/pdids
+    old: 0000000000000000000000000000000000000000
+    new: 86e6e64be72be95debac65aa4d2118bd70982ee9
