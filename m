@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 28 Mar 2016 13:00:19 -0000
-Message-Id: <160433533527.22617.5004900969052822338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Mon, 28 Mar 2016 13:34:10 -0000
+Message-Id: <160433533535.22617.14958975938132607229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/v4.7-clk/next
-    old: 8df32eb8e547256d56c0c6ea76e3afc3c46c8f3b
-    new: 115510053e5e5872f1f19a2220b04aab5542c5c4
-  - ref: refs/heads/v4.7-shared/clkids
-    old: 0000000000000000000000000000000000000000
-    new: f35f622536b8279574edc1b3d82f8f35ddd89132
+  - ref: refs/heads/fixes
+    old: ccb361d2fdda8975c8bbc8a1749c31dbd62dd276
+    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
