@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 29 Mar 2016 13:43:24 -0000
-Message-Id: <160433535320.22617.13009439429321994304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 29 Mar 2016 13:48:25 -0000
+Message-Id: <160433535328.22617.3501551786693081863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/for-HS-upstream
-    old: 1a38e79487f68785e8474b32767bcd29cd155fe7
-    new: 735ca43c502e57298aa460c970f48a1eff426dfd
+  - ref: refs/heads/for-next
+    old: c7bc3b24d539da3a7dc00aaaa285986a1650e47d
+    new: b428a267271e9a963771e94fccbc48347d94ac1a
