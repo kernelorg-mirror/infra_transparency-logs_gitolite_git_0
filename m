@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 29 Mar 2016 20:08:21 -0000
-Message-Id: <160433536079.22617.6945563425597749042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Tue, 29 Mar 2016 20:56:50 -0000
+Message-Id: <160433536087.22617.1621504248267864684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/v3.14-rt
-    old: f1d2391d1c641f19c1e548c6daec89d53093291f
-    new: 85093d7b4dfe1f0080bfd557a32bc717bd7c4a03
+  - ref: refs/heads/topic/reef
+    old: 3cb55a939c825cf5b82c67c38b4caf3fb241d9b6
+    new: 1fc14c804d4422f7925938612f9a1b845019c159
