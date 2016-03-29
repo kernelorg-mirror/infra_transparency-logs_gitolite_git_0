@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 29 Mar 2016 18:45:33 -0000
-Message-Id: <160433535938.22617.7115340048256151994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 29 Mar 2016 19:03:16 -0000
+Message-Id: <160433535946.22617.10188772301912773267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/for-linus
-    old: dac2f7e5fcf08e8fa31c0211fa4d3296f9d88d16
-    new: 21b7afe12b159671db9d29cc07f49c59291c23e5
-  - ref: refs/heads/for-next
-    old: 3992061ad8ee97af26b5c3285d1ef8ef0a16500e
-    new: dd84222eaa0e4e4a27311628e10e6d52b88d4572
+  - ref: refs/heads/fixes
+    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+    new: 505ce68c6da3432454c62e43c24a22ea5b1d754b
