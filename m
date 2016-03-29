@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 29 Mar 2016 00:55:30 -0000
-Message-Id: <160433534494.22617.3933493009271403517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Tue, 29 Mar 2016 00:59:33 -0000
+Message-Id: <160433534504.22617.8400838394518042435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
   - ref: refs/heads/master
-    old: a892f4b32007640c16194e94ffe1f45a355a434c
-    new: 682b9318d46d7336ab5b13c90dfdbbd33d8c629e
-  - ref: refs/tags/next-20160329
-    old: 0000000000000000000000000000000000000000
-    new: 950f12022c61e0328021a2f4104315495d272d24
+    old: 85f5db46815b933f037693312a3b84c188ab4487
+    new: a9a9975920179726cea0e24228499cb154fab0a7
