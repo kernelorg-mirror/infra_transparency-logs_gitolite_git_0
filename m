@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 29 Mar 2016 17:12:07 -0000
-Message-Id: <160433535751.22617.7352367433035441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 29 Mar 2016 17:13:33 -0000
+Message-Id: <160433535763.22617.6283884487043172004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 0327426685549f915655282f395faf49fbe0cfd5
-    new: 3a3a5fece6f28c14d3d05c74fb7696412e53a067
+  - ref: refs/heads/topic/adsp
+    old: 0000000000000000000000000000000000000000
+    new: c13202f7d7101a6f5542f3a31b9a6787ae7b746c
