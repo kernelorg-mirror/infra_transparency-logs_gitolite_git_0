@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 29 Mar 2016 20:56:50 -0000
-Message-Id: <160433536087.22617.1621504248267864684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 29 Mar 2016 21:26:09 -0000
+Message-Id: <160433536096.22617.7637875116362721876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/topic/reef
-    old: 3cb55a939c825cf5b82c67c38b4caf3fb241d9b6
-    new: 1fc14c804d4422f7925938612f9a1b845019c159
+  - ref: refs/heads/rcu/dev
+    old: 3d0e9a66652818ac6bf3c70e39176ccdc7cd74fa
+    new: 7bd9adf8dd9eba3c7e52b3aa5cc41995e597ffc3
+  - ref: refs/heads/rcu/next
+    old: 7220b7742659c5725c4dbdfdde8052aa70206cd0
+    new: 7bd9adf8dd9eba3c7e52b3aa5cc41995e597ffc3
