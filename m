@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Tue, 29 Mar 2016 21:41:16 -0000
-Message-Id: <160433536119.22617.18203054724813358433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 29 Mar 2016 21:42:01 -0000
+Message-Id: <160433536128.22617.4071156229321474021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/network/nfc/neard
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 7d948d6660266ba55a4dd92f563cf515b7eee4b0
-    new: 421fd97857dee92e258aeea233d3cc6210a21d49
+  - ref: refs/heads/staging-testing
+    old: b2073dcb80b61043f6ae6aeb2311907b0418392a
+    new: 9fca845577c07e7bbd659625e03dfda8ebda4b91
