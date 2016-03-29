@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 29 Mar 2016 23:45:47 -0000
-Message-Id: <160433536333.22617.11682889381196961167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Tue, 29 Mar 2016 23:54:12 -0000
+Message-Id: <160433536342.22617.3196840494483409973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/for-next
-    old: a7e614dd1f9163ded0438b4316996823c1f2d435
-    new: d158a3ac8ca94c22c7f59ca48d20aba6fa32bb99
-  - ref: refs/tags/for-linus
-    old: 2a491408f169a8b3bed93beafb22b2a89046ceab
-    new: d4beffc90f2ee28bc5f3d2e068306b3d2c34355f
+  - ref: refs/heads/in-fences-v4.6-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 481deb6bd7cdf3b5b73553acb63b62eb6705c696
