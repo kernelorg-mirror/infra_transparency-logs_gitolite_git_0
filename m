@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 29 Mar 2016 19:58:59 -0000
-Message-Id: <160433536050.22617.16863999929123871808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Tue, 29 Mar 2016 20:02:30 -0000
+Message-Id: <160433536057.22617.17201823944712284161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/v3.18-rt-rebase
-    old: 03f5bc5c3dcb39f2a4a0192ed2d267c8541e2ab4
-    new: 3b7ba0fbf97ed21b17134278ca218c6314fe267c
+  - ref: refs/heads/out-fences-v4.6-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 31703c9a2636233e051077270db115b5e3f5360c
