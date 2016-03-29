@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 29 Mar 2016 23:39:14 -0000
-Message-Id: <160433536283.22617.16903319561766564892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 29 Mar 2016 23:39:19 -0000
+Message-Id: <160433536292.22617.16486990727853288271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160329
-    old: 0000000000000000000000000000000000000000
-    new: d5f1d3f0a057d2eafbf2a00710162391da694522
+  - ref: refs/heads/topic/tas571x
+    old: 0400485076e8bb167d5f4b3eb5f6d05e4b4361b7
+    new: f40d5ea2f48a3ad78f80b60f209507f160aa044b
