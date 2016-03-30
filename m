@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Wed, 30 Mar 2016 05:02:02 -0000
-Message-Id: <160433536569.22617.3703702029383104670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 30 Mar 2016 05:59:20 -0000
+Message-Id: <160433536579.22617.17820516948743194705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/dev-queue
-    old: 0213b49fbee10d491da06f0301a4c827c802bcca
-    new: f1f4b3fb83408178ea0b5f85f828d7d4ff3bd295
+  - ref: refs/heads/xhci-remove-plat-type
+    old: 834166add43314ea7d6138cd7e5252ae649ab191
+    new: 3e15a3181895b79da01438bea8169f3dcd40326c
