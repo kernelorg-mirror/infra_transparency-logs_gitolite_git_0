@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 30 Mar 2016 13:05:23 -0000
-Message-Id: <160433537182.22617.9442280910008924751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Wed, 30 Mar 2016 13:08:00 -0000
+Message-Id: <160433537192.22617.7363434767914059645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 03d27ade4941076b34c823d63d91dc895731a595
-    new: 6490865c67825277b29638e839850882600b48ec
+  - ref: refs/tags/iwlwifi-for-kalle-2016-03-30
+    old: 0000000000000000000000000000000000000000
+    new: 3d4bbe92654edfe56bd811c5d8517a570dd05474
