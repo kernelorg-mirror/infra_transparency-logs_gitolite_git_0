@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
-Date: Wed, 30 Mar 2016 08:26:51 -0000
-Message-Id: <160433536674.22617.7334067060488336694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Wed, 30 Mar 2016 08:30:00 -0000
+Message-Id: <160433536683.22617.5418219174976592680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lftan
-repo: pub/scm/linux/kernel/git/lftan/nios2
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 8e3d7c834ba0f79f200c155cf0647eacd39f2fbe
-    new: fc9964ada7c5fa220f68fea708c34bd6c9261d04
+  - ref: refs/heads/devel
+    old: b4d21a63406959356b85ac5bf97ba930b1202f92
+    new: 1180dab212f6b6102bd836b0ae669d38de2981d0
