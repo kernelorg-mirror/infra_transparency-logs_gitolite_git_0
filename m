@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Wed, 30 Mar 2016 20:35:01 -0000
-Message-Id: <160433537869.22617.9826678008885772340@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Wed, 30 Mar 2016 20:48:29 -0000
+Message-Id: <160433537876.22617.16663259128525080827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/master
-    old: 1dc4905ab1f08d0b66350fef060a0597f21f280f
-    new: d77f5b97882d5c4cbfc3c39115e4d2f399a8d820
+  - ref: refs/heads/fences
+    old: 199d46bceb5d922d3630da7bcbf7c96c248c49a0
+    new: 50d464e6acf70aaccc4357905cf8a12301a4ea7c
