@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 30 Mar 2016 22:12:18 -0000
-Message-Id: <160433538011.22617.17806863392090534201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 30 Mar 2016 22:27:34 -0000
+Message-Id: <160433538021.22617.9246940611225242640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-20160330
-    old: 0000000000000000000000000000000000000000
-    new: 5efd4684d70bcf2effdbeeccf35889208699da9c
+  - ref: refs/heads/dev-queue
+    old: 43a3e2598ec3374f7de7922dacdd669824e75f21
+    new: b3daf5dfdcab7ac6fb8555cac28bbf570795d828
