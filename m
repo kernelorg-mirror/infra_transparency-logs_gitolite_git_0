@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Wed, 30 Mar 2016 07:41:30 -0000
-Message-Id: <160433536664.22617.7492462023438631442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Wed, 30 Mar 2016 08:26:51 -0000
+Message-Id: <160433536674.22617.7334067060488336694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/master
-    old: b0d6829e0175beffa8bd612bf72b0807814830f3
-    new: 5d4824dc2bbddcc6f5150cf5ab1f7fd4a2e051db
+  - ref: refs/heads/for-next
+    old: 8e3d7c834ba0f79f200c155cf0647eacd39f2fbe
+    new: fc9964ada7c5fa220f68fea708c34bd6c9261d04
