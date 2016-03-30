@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Wed, 30 Mar 2016 13:26:46 -0000
-Message-Id: <160433537255.22617.6867227503448529699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 30 Mar 2016 13:40:05 -0000
+Message-Id: <160433537266.22617.7143711115912633210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/zbc.v3
-    old: 0000000000000000000000000000000000000000
-    new: d49830b8aaa1c24c8d2dc8f7c506e727e046da0a
+  - ref: refs/heads/rcu/next
+    old: 7bd9adf8dd9eba3c7e52b3aa5cc41995e597ffc3
+    new: abec4017af67236ad376e940e2d22cbac07bb2e8
