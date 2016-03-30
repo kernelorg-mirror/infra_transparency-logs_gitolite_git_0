@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Wed, 30 Mar 2016 08:36:01 -0000
-Message-Id: <160433536694.22617.17555137257983371295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Wed, 30 Mar 2016 08:36:30 -0000
+Message-Id: <160433536701.22617.18121714934199555433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/docs/kernel/ksmap
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/master
-    old: 29e11f905a4087b208cd5c1ae513ed07e9b77a12
-    new: 5a9dc2d13ed33f45a82cbe6c847fef4b7f53cca0
+  - ref: refs/heads/ux500-core
+    old: c5a6fd5af19400e4793e2a30e4756910d4667ad5
+    new: 0000000000000000000000000000000000000000
