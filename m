@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Wed, 30 Mar 2016 01:54:23 -0000
-Message-Id: <160433536470.22617.14215361785435229768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Wed, 30 Mar 2016 01:56:32 -0000
+Message-Id: <160433536481.22617.3029075570163517763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: d0c31e02005764dae0aab130a57e9794d06b824d
-    new: 5ec712934ce1ff6e33bf3878034a91ca9bd600c9
+  - ref: refs/heads/exynos-busfreq
+    old: 50bbff18aa7305fc901090a2f9ded97cd698c80d
+    new: cf68d4bebeea6340c4d41884e19a17f730d676ff
