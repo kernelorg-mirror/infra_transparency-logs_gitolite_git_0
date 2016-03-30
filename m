@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
-Date: Wed, 30 Mar 2016 14:20:45 -0000
-Message-Id: <160433537340.22617.8405850091865766430@gitolite.kernel.org>
+Date: Wed, 30 Mar 2016 14:21:10 -0000
+Message-Id: <160433537351.22617.16783461969479077920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: wagi
 repo: pub/scm/linux/kernel/git/wagi/linux
 changes:
-  - ref: refs/heads/completion-test-3
+  - ref: refs/heads/baseline
     old: 0000000000000000000000000000000000000000
-    new: 5e20c37a0ebb03ee021d4147ef402a7ff9bcfe88
+    new: 5b87ae2462c9f544d75c400ad57605bc49a02ab5
