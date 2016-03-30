@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 30 Mar 2016 10:46:25 -0000
-Message-Id: <160433537003.22617.1095358072030956706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Wed, 30 Mar 2016 10:47:45 -0000
+Message-Id: <160433537014.22617.1934368434377196566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/tags/fixes-for-v4.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 8a4dd37bf033031d9becfc86abdaaa6f361dc602
+  - ref: refs/heads/devel
+    old: 1180dab212f6b6102bd836b0ae669d38de2981d0
+    new: 1c2fdd5f077c689cf93e68b750713c50b5de0b03
