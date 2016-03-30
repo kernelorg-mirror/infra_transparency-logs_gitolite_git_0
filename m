@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Wed, 30 Mar 2016 09:56:59 -0000
-Message-Id: <160433536928.22617.9111882409300320189@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Wed, 30 Mar 2016 10:06:06 -0000
+Message-Id: <160433536940.22617.6285167233837370463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/master
-    old: 92e963f50fc74041b5e9e744c330dca48e04f08d
-    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+  - ref: refs/tags/nios2-v4.6-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 405b91d23352051688ff510946faca4f5b3a5c53
