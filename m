@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 31 Mar 2016 23:34:41 -0000
-Message-Id: <160433539755.22617.11220637018065785711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Thu, 31 Mar 2016 23:56:46 -0000
+Message-Id: <160433539766.22617.18375528802048091517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/exynos-busfreq-odroid-xu3
-    old: 5523562144ba8f251ddb697edc0ec0f7129e1cfe
-    new: c8fe2c1cca4a6b751658def7deae86f7582ed150
+  - ref: refs/heads/char-misc-testing
+    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+    new: 423de92f56bdfc3e68503af31e6ec041d59a6a25
