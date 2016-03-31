@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Thu, 31 Mar 2016 22:51:28 -0000
-Message-Id: <160433539723.22617.7880627313330753126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 31 Mar 2016 22:51:38 -0000
+Message-Id: <160433539734.22617.2652104957352430501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/for-next
-    old: 40da97b0b40c55b7b1b19ea223a7c6416c912e69
-    new: 423f5fed42fa2db11d11b7241857b6bf37969dc4
+  - ref: refs/heads/pu
+    old: 718c0b31e51ab07181954fb5147e3283793553f4
+    new: 2d47408df24055254b5b0986ff96c5a74e6116e9
