@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Thu, 31 Mar 2016 05:10:31 -0000
-Message-Id: <160433538464.22617.8925228609464743374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 31 Mar 2016 05:45:57 -0000
+Message-Id: <160433538475.22617.755834361358778469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/turbostat
-    old: 253e15477a6c0f1ad073e7789479a14f70f46419
-    new: ccee2b832da525fa5145b3b4f851dfef63d6d3eb
+  - ref: refs/heads/for-next
+    old: 97cc2ed27e5a168cf423f67c3bc7c6cc41d12f82
+    new: a2e5536b6e4b66dd15d9e3aefa7a487b8ae4f120
+  - ref: refs/heads/master
+    old: f2fcc0523c6f4b5550e89fda52cbc27d514e51a5
+    new: 2fee8b9a37cef2c14ea7923556d19d6828683a15
