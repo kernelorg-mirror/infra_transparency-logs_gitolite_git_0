@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 31 Mar 2016 13:50:16 -0000
-Message-Id: <160433539037.22617.446243806779446874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 31 Mar 2016 14:03:35 -0000
+Message-Id: <160433539048.22617.12764629954625738642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
   - ref: refs/heads/for-next
-    old: 97cc2ed27e5a168cf423f67c3bc7c6cc41d12f82
-    new: c7d1565ed254cfde0920e131af1e7d3ce4759f96
-  - ref: refs/heads/master
-    old: 1e8122c13f034970cee16f93be082d460ca38ed2
-    new: 85068d657ff546c488cec0709d2495b770942f34
-  - ref: refs/heads/topic/hda-i915-fix
-    old: a2e5536b6e4b66dd15d9e3aefa7a487b8ae4f120
-    new: 6359b8b5c201d3a561a2764a19fb0d8b64f9e414
+    old: aebdc51d2f139d86c9f3bf2459847605fc72b148
+    new: e78364cecaced41362d52ec3053899eb066938b7
