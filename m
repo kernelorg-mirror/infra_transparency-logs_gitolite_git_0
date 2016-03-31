@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Thu, 31 Mar 2016 17:22:06 -0000
-Message-Id: <160433539329.22617.7014027919262856180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Thu, 31 Mar 2016 17:22:11 -0000
+Message-Id: <160433539339.22617.13577507941916561533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 24f8c0175e04bab78e7555698e34d7002b01c87f
-    new: 0e8a13a6465a1b9b48374afce628693ddc298b92
+  - ref: refs/heads/for-next
+    old: f66918ebe3224fc45a36fb54ff426838dcb299c9
+    new: 6fcb5909101c19c1e66f6977adb8e7dad3091a3b
+  - ref: refs/tags/for-linus
+    old: 51a1944f6b46b61bd0e2a58410ff91a5f6c9361c
+    new: c2c218d14c411e65eafdce342e083ec0626bbd4c
