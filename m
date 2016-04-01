@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Fri, 01 Apr 2016 02:01:49 -0000
-Message-Id: <160433540456.22617.6018485763906853207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Fri, 01 Apr 2016 02:04:02 -0000
+Message-Id: <160433540462.22617.17155143594552505958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/for-kernelci
-    old: a134b4143b65ab1e3ec04c9626039b3c0cf94681
-    new: c960fe12d00275c52dffc0013d64c5a50538a74c
+  - ref: refs/heads/master
+    old: f3eabd28e68aa8ee664b40324d3639b3d082ecd1
+    new: 2232abdd990b7d112cbf6ab4c83dd5726f8a57d8
