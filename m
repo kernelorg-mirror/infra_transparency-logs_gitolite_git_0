@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Fri, 01 Apr 2016 19:43:37 -0000
-Message-Id: <160433541267.22617.17786875408136013045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 01 Apr 2016 19:54:55 -0000
+Message-Id: <160433541276.22617.3499041212057539480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/docs/kernel/ksmap
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: 5a9dc2d13ed33f45a82cbe6c847fef4b7f53cca0
-    new: eaa62f938f0a7642cda3cc18c9a4c2400646f118
+  - ref: refs/heads/parisc-for-4.7
+    old: 0000000000000000000000000000000000000000
+    new: 3ab9e639564880b267bfcc207be033b545a546cb
