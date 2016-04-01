@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Fri, 01 Apr 2016 08:04:02 -0000
-Message-Id: <160433540655.22617.4689227661599129409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Fri, 01 Apr 2016 08:03:59 -0000
+Message-Id: <160433540662.22617.13484456246659520289@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 96d948914f534001cc9d4a0929b8248411af3387
-    new: 95bf66c176427999c5e09df13ad9aba257fb8b07
+  - ref: refs/heads/master
+    old: 215276c0147ef49bc07692ca68bae35a30a64b9a
+    new: d6af1a31cc72fbd558c7eddbc36f61bf09d1cf6a
