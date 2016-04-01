@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 01 Apr 2016 16:51:18 -0000
-Message-Id: <160433541165.22617.10315795512000205275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 01 Apr 2016 17:08:39 -0000
+Message-Id: <160433541175.22617.12572893476941398418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/i2c/8bit_macro
-    old: 0000000000000000000000000000000000000000
-    new: 8110c3349fd05f7509e425fed63f8cef7aaf8118
+  - ref: refs/heads/rcu/dev
+    old: 255d716ecc26d8873fedb4413817ea14f2712e62
+    new: f4bcc8ebc79a62631bfa0bc756891f448758bee0
