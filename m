@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Mon, 04 Apr 2016 10:15:15 -0000
-Message-Id: <160433542942.22617.15456834350374889257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Mon, 04 Apr 2016 10:36:33 -0000
+Message-Id: <160433542953.22617.17379958251285460188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: dvrabel
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/tags/linux-3.2.79
-    old: 0000000000000000000000000000000000000000
-    new: 98ae23e13810008366b99dd4a7fdf3a193906ecc
+  - ref: refs/heads/for-linus-4.6
+    old: 85d1a29de8e4e5bce20ca02103acf1082a6e530a
+    new: 101ecde566963b8d95d2b1b5ce0d4f3ed2f75933
