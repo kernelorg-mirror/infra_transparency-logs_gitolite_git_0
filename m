@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 04 Apr 2016 09:03:33 -0000
-Message-Id: <160433542754.22617.14441059486502157849@gitolite.kernel.org>
+Date: Mon, 04 Apr 2016 09:03:38 -0000
+Message-Id: <160433542764.22617.16219777041505005604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/versatile-dt-cleanup
+  - ref: refs/tags/versatile-cleanup-1
     old: 0000000000000000000000000000000000000000
-    new: 7fbbe38aa11816ef15844238e8eb3164b887d265
-  - ref: refs/heads/versatile-dt-dts
+    new: 746896088cea54ff603a702feb9ea5611f6b5bfd
+  - ref: refs/tags/versatile-dts-1
     old: 0000000000000000000000000000000000000000
-    new: dfc8a117388786ab3cfdf0880a09abd05c4e0a4d
+    new: 1f1bf2e7895dbb42a99758fee9156f57594d6361
