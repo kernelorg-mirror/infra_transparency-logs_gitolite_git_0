@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Mon, 04 Apr 2016 14:50:10 -0000
-Message-Id: <160433543145.22617.6091457045820471117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 04 Apr 2016 14:53:36 -0000
+Message-Id: <160433543155.22617.5477951977549709126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-v3r11
-    old: 0000000000000000000000000000000000000000
-    new: cc140b6919a0a5d7ab7096803cc93a931c31c890
+  - ref: refs/heads/ath-qca
+    old: 6fe3a3aa9397b22853b0ee0b5880346bb91039bf
+    new: cd1b055278dafb18bc16aeb4c3c0d8baf7d512b4
