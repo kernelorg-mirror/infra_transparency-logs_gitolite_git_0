@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 04 Apr 2016 10:57:30 -0000
-Message-Id: <160433542990.22617.12155809291455186735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Mon, 04 Apr 2016 11:49:32 -0000
+Message-Id: <160433542999.22617.10892700602373625078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/testing/next
-    old: 8cbb054892d6b170513393b683b0c72acc120924
-    new: 45b7b3b003d6f843839828723443fa01c4ca8ed8
+  - ref: refs/tags/mmotm-2016-04-01-16-24
+    old: 0000000000000000000000000000000000000000
+    new: 53f76ba59734743ab5e9a9b6b81e43318db128c3
