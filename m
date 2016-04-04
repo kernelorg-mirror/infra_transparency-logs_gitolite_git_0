@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Mon, 04 Apr 2016 22:44:11 -0000
-Message-Id: <160433543619.22617.17599585295989559033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 04 Apr 2016 22:45:56 -0000
+Message-Id: <160433543627.22617.4241252372399968510@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 03d5c35025b3e17890920bc35110c28f01620cdb
-    new: 49b25dba40ae8ccf96df8a92b12babf69ef80c06
+  - ref: refs/heads/dev-queue
+    old: 2305a9ab04b524b978c35710f1e60e5305d2a2ac
+    new: dddaf65ca99cb22d6bc3a0d3d573fd70e3421462
