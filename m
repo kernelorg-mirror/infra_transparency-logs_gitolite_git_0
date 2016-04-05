@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 05 Apr 2016 08:01:47 -0000
-Message-Id: <160433544127.22617.10494292870483542735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Tue, 05 Apr 2016 08:08:42 -0000
+Message-Id: <160433544134.22617.3866210904377523740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/100GbE
-    old: 0d722ec8bf46cb6547d10e8c5d9b8b6498bc7f97
-    new: fe9077c453b3736b3ccf4489752e6789c8dc7d9f
+  - ref: refs/heads/exyons-busfreq-xu3
+    old: b021845f11ce467cee36e39e129d43cf26c634b8
+    new: 0000000000000000000000000000000000000000
