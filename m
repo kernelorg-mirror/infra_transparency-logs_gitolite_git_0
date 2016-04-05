@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 05 Apr 2016 02:28:18 -0000
-Message-Id: <160433543932.22617.1407361334274301047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Tue, 05 Apr 2016 03:26:13 -0000
+Message-Id: <160433543942.22617.465598518628233646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: dgc
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/dev-queue
-    old: e40abc94075028c1b3261dc6060ca21546276e64
-    new: 9178a4d3ec9dd5af343d1c7a52f6cfefc4bfb539
+  - ref: refs/heads/master
+    old: b90938ec1de646eac69495cca969a79a011ff73d
+    new: 74c37088c04fa7f45df403e7b42cb147b2d36db6
