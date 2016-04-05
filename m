@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Tue, 05 Apr 2016 15:12:50 -0000
-Message-Id: <160433544508.22617.8645040635440885076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 05 Apr 2016 15:22:06 -0000
+Message-Id: <160433544515.22617.17587286213970448165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 1e3039221e4705d2a8e518b4b07b14b38019d813
-    new: 41d06fe5d080222f23961d9f87da7ab3219a45da
+  - ref: refs/heads/for-4.6/upstream-fixes
+    old: c847a89a871e1ea21d45120c3045c9b443e258f5
+    new: 326ea2a90500fe4add86c5fb95d914d46910e780
+  - ref: refs/heads/for-next
+    old: b7c33d5dcfe2d790a62c287bbcfc273d28ec9773
+    new: 76f0199a2afbeb802cc29226c624690a037d2b5c
