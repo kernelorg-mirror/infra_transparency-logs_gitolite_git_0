@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Tue, 05 Apr 2016 14:26:51 -0000
-Message-Id: <160433544450.22617.13158842055368337393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 05 Apr 2016 14:33:44 -0000
+Message-Id: <160433544457.22617.16255865240714578588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
   - ref: refs/heads/master
-    old: 3be4602442b88d42d9b4b61e87b43e035c279618
-    new: 20dfff23da110dc1db507e386f7e80bffaab55b1
+    old: 1993b176a8224e371e0732ffada7ab9eb3b0912b
+    new: 95272c29378ee7dc15f43fa2758cb28a5913a06d
+  - ref: refs/heads/next
+    old: 1993b176a8224e371e0732ffada7ab9eb3b0912b
+    new: 95272c29378ee7dc15f43fa2758cb28a5913a06d
+  - ref: refs/tags/for-linus
+    old: a61601d85b3155a932d40d6c64215436c1cf673e
+    new: 046d9f968781ceafd329959ff1fc57203f1d2a7f
