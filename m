@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 05 Apr 2016 05:04:37 -0000
-Message-Id: <160433544068.22617.6714691184292898468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 05 Apr 2016 05:13:07 -0000
+Message-Id: <160433544079.22617.7373968871278393761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/exyons-busfreq-xu3
-    old: 0000000000000000000000000000000000000000
-    new: b021845f11ce467cee36e39e129d43cf26c634b8
+  - ref: refs/heads/testing/next
+    old: f0b6dad8b0ace59978436f3ec193f2d6dc4956a0
+    new: eac6b9922641f88a7da87a145d6ad9bed706c9ec
