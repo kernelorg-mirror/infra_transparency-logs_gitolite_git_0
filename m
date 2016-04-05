@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 05 Apr 2016 10:05:35 -0000
-Message-Id: <160433544252.22617.1168691072103965358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 05 Apr 2016 10:09:12 -0000
+Message-Id: <160433544260.22617.10821784002876521308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/pci
-    old: d4207b223eef3f99e0b598436c9b9cd8490354d0
-    new: 60606cbc514b32a826fc9433a33b3bcd61cdcfda
+  - ref: refs/heads/mps2
+    old: 6cad676c97f6bb4eb1e16834204691ce1e1e0eda
+    new: d41d0ae523f8ae78480b895774611aaeb21956f8
