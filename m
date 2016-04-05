@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 05 Apr 2016 16:35:02 -0000
-Message-Id: <160433544585.22617.15590220996862291669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 05 Apr 2016 16:57:56 -0000
+Message-Id: <160433544592.22617.9864079297737995451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/base
-    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
-    new: 9735a22799b9214d17d3c231fe377fc852f042e9
+  - ref: refs/heads/for-linus
+    old: 162f98dea487206d9ab79fc12ed64700667a894d
+    new: d63b0f0c0f19dc8687387ead5a28148dcad1a4b9
