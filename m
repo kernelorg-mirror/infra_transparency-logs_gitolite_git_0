@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 05 Apr 2016 22:36:57 -0000
-Message-Id: <160433544954.22617.10621923345229010162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 05 Apr 2016 22:48:54 -0000
+Message-Id: <160433544961.22617.640844106701517493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/renesas/sdhi-uhs
-    old: 3edb4c3ef233a31c0225a708c2afe11beaf847e0
-    new: 8232cb205664b84b417e3023d84ebb65aec497e0
+  - ref: refs/heads/dev-queue
+    old: 52f35e6d2afb54a95fcab469c4efb12c34b749f6
+    new: e94c3f93b31a22d1b0abc4f0dc62daf5ebee1fa8
