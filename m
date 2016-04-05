@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 05 Apr 2016 11:49:54 -0000
-Message-Id: <160433544339.22617.3852580098797503424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 05 Apr 2016 12:11:41 -0000
+Message-Id: <160433544345.22617.3009158117944707407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/pinctrl-v4.6-2
-    old: 0000000000000000000000000000000000000000
-    new: 626ebe34f87857973eb87cd4d6b9808c9654944a
+  - ref: refs/heads/irq/percpu-partition
+    old: 7b0d6b7f6f31f6e849b3195d87231246ce96df03
+    new: 7b73ed93a0f7b50130d7ba677298d97784412fbf
