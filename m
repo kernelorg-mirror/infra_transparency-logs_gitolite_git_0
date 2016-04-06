@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 06 Apr 2016 14:33:23 -0000
-Message-Id: <160433545748.22617.14326781001802331114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
+Date: Wed, 06 Apr 2016 14:38:40 -0000
+Message-Id: <160433545756.22617.14703542623407488405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: dledford
+repo: pub/scm/linux/kernel/git/dledford/rdma
 changes:
-  - ref: refs/heads/fix/edma
-    old: ae0add740cd06169cd124f9aaa6eceb11e5b3060
-    new: a482f4e0d848d0914ff119ef32fe1d11434d570c
-  - ref: refs/heads/fixes
-    old: c7cc7ffd8ff1d7c1bf2d9bc7cf74c12c01040a95
-    new: 1bd05c716090369b4c179f9c09885bf506d349c4
-  - ref: refs/heads/next
-    old: 742c044f44afae6173e45d9ba5a16f491be1d8bd
-    new: 1da982eeebfc766c89f19179a5f2ac72c6f76967
+  - ref: refs/heads/k.o/for-4.6-rc
+    old: 9735a22799b9214d17d3c231fe377fc852f042e9
+    new: 2fe7857176ad6b70e8b2a318506525410e774f34
+  - ref: refs/heads/master
+    old: 1b5caa3eaa5f98a0d29ac46c7b545091520c5b26
+    new: 541d8f4d59d79f5d37c8c726f723d42ff307db57
+  - ref: refs/tags/for-linus
+    old: 5151be584830e31023b601d78174ddd8636f78ca
+    new: 528d8f454fe48c985c7e5608c12c9e27b5636628
