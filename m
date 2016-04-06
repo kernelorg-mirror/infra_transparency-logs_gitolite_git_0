@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 06 Apr 2016 23:14:09 -0000
-Message-Id: <160433546675.22617.7796322496976300484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Wed, 06 Apr 2016 23:20:29 -0000
+Message-Id: <160433546687.22617.9932132956314923471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/v4.7-armsoc/dts32
-    old: 1ab0c304a029fe3f2338c505b81df02d4220dbc7
-    new: 6691409224de8f7badc3f5d072c2bf72b223395d
+  - ref: refs/heads/lkdtm/tip
+    old: 35cd1d583c8467c532241335d85f4f023d945975
+    new: 8ab1801449d6e03e8b8dd7ca071a71914dc84fbd
