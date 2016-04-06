@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Wed, 06 Apr 2016 21:36:20 -0000
-Message-Id: <160433546148.22617.4025213588193581766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 06 Apr 2016 21:36:32 -0000
+Message-Id: <160433546156.22617.4406324726637901461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 8a21ec4e0abb99884ef2da3e4f950025f3bf7fd3
-    new: 58a01d4dc43e60208b70ce08604b5bcbb907f0d1
+  - ref: refs/heads/topic/pcm-hdmi
+    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+    new: 0000000000000000000000000000000000000000
