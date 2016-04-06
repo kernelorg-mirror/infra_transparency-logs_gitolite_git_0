@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 06 Apr 2016 10:27:54 -0000
-Message-Id: <160433545506.22617.9125738720276968598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 06 Apr 2016 10:55:29 -0000
+Message-Id: <160433545514.22617.14599605150283771141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/next
-    old: c54f0d6ae057444453f5167e66ed999e8cf26936
-    new: c87ff1433acafa66d1f097cf71ce4c9cd413397f
+  - ref: refs/heads/misc
+    old: 6ee5e75bb10dab4265a3c22d55f0eb119f169ffd
+    new: 9157b6a923852e2b3edb22efb5cb82dd1b9f9b6c
