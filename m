@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 06 Apr 2016 23:02:25 -0000
-Message-Id: <160433546438.22617.9628725442574477094@gitolite.kernel.org>
+Date: Wed, 06 Apr 2016 23:02:33 -0000
+Message-Id: <160433546448.22617.8702053413363354362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kspp/lkdtm-exec-rodata
-    old: c83be1065a765821165f72e5c0d3a37f443bc64d
-    new: aac4460e1a458aa0a9d780f4590f0f7a6500dcc1
+  - ref: refs/heads/lkdtm/tip
+    old: 1993b176a8224e371e0732ffada7ab9eb3b0912b
+    new: 35cd1d583c8467c532241335d85f4f023d945975
