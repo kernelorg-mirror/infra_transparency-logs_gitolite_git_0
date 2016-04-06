@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 06 Apr 2016 21:34:23 -0000
-Message-Id: <160433546129.22617.2772614793649726369@gitolite.kernel.org>
+Date: Wed, 06 Apr 2016 21:35:34 -0000
+Message-Id: <160433546137.22617.1908938369098831334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/hdmi-pcm
-    old: 0000000000000000000000000000000000000000
-    new: 4a462ce084d5beb92cfc68f53f88c035c82e6b59
-  - ref: refs/heads/topic/pcm-hdmi
-    old: 0000000000000000000000000000000000000000
-    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+  - ref: refs/heads/for-linus
+    old: 2e9ce34b18402ec38b496cee581267c163cbd7af
+    new: 9dbeacf057eb3a9ba1f813b80291319c122d6b25
+  - ref: refs/heads/for-next
+    old: bf8e9fb8e419f811961fa6ad71d451c568d2d011
+    new: f4934916e631c4a492045ef58059359528324912
