@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Thu, 07 Apr 2016 12:50:47 -0000
-Message-Id: <160433547174.22617.16816783803677459943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 07 Apr 2016 13:02:25 -0000
+Message-Id: <160433547182.22617.20099113892933351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/master
-    old: f96b13022403b593ce05455b2ebc91429f2d6d0c
-    new: 1dcee1c9cbcf9592275914706b76b1931490092c
+  - ref: refs/tags/mmotm-2016-04-06-20-40
+    old: 0000000000000000000000000000000000000000
+    new: 0ec8063d5422bfb18f72b8312fc317959a7e024c
