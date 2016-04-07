@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Thu, 07 Apr 2016 08:41:03 -0000
-Message-Id: <160433547036.22617.17530391697922340452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 07 Apr 2016 08:47:26 -0000
+Message-Id: <160433547043.22617.1827380135483831688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-v3r11
-    old: cc140b6919a0a5d7ab7096803cc93a931c31c890
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mm/urgent
+    old: dc8cfd957d8510dbfc9b179aab0cbaa40b9cf5ad
+    new: c12d2da56d0e07d230968ee2305aaa86b93a6832
