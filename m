@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 07 Apr 2016 11:48:37 -0000
-Message-Id: <160433547152.22617.12652681217926287470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 07 Apr 2016 11:48:41 -0000
+Message-Id: <160433547160.22617.16465982512049554033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/topic/rcar-sysc-pd-v4
-    old: 0000000000000000000000000000000000000000
-    new: 7021fc6e9446fd7397dbf1782cbf8d5a5c8655f6
+  - ref: refs/heads/queue
+    old: 127bab8bbbe7a7d0db8a7b85153b3e8512f07802
+    new: 39480129ac3f354d60cf18f393098441b1390861
