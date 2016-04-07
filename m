@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Thu, 07 Apr 2016 00:33:50 -0000
-Message-Id: <160433546839.22617.1971471513435208656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 07 Apr 2016 01:07:35 -0000
+Message-Id: <160433546849.22617.14962068580495772441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 3d4b941d69db264eef9622b15249baf25c32da24
-    new: fd7d82f72cd8412dc083eacf4c7aeb4b74e994eb
+  - ref: refs/heads/rawhide
+    old: cb8b8aea0586ebd0171d773fd43da74c986b2357
+    new: 0a0ccf2b21269a108684a509c87d55117a077d5a
+  - ref: refs/tags/kernel-4.6.0-0.rc2.git0.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: 0a0ccf2b21269a108684a509c87d55117a077d5a
