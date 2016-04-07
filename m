@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/libs/python/python-inet_diag/python-inet_diag
-Date: Thu, 07 Apr 2016 14:42:08 -0000
-Message-Id: <160433547309.22617.13414626898297187751@gitolite.kernel.org>
+Date: Thu, 07 Apr 2016 14:43:14 -0000
+Message-Id: <160433547316.22617.17296846448180102047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jkastner
 repo: pub/scm/libs/python/python-inet_diag/python-inet_diag
 changes:
-  - ref: refs/heads/master
-    old: 9176fa6dd4853f9539c4d8395f7c4839b993b069
-    new: fb23574beb5dfde920447051a47c7db575412d03
+  - ref: refs/tags/v0.2.1
+    old: e2f689bbbbe6afcff53860b63959d175c8a45f79
+    new: 0000000000000000000000000000000000000000
