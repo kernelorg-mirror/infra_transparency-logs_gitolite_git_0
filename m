@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Thu, 07 Apr 2016 09:46:04 -0000
-Message-Id: <160433547079.22617.6272824065524770739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
+Date: Thu, 07 Apr 2016 09:47:17 -0000
+Message-Id: <160433547086.22617.6603751286048598966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/sti
 changes:
-  - ref: refs/heads/NAN
-    old: c749a0f5d8f7f48aca19b23c233e0c84ca53ea8d
-    new: 330e0bb8693f85486006d5ab1b038c6bb4dab801
+  - ref: refs/heads/sti-defconfig-for-v4.7
+    old: 0000000000000000000000000000000000000000
+    new: 6d54fb8a08a7b9ac06bbf4d7c41e6818d22e392f
