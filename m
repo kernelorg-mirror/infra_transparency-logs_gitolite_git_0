@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
-Date: Thu, 07 Apr 2016 14:32:51 -0000
-Message-Id: <160433547301.22617.17263745295497834949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-inet_diag/python-inet_diag
+Date: Thu, 07 Apr 2016 14:42:08 -0000
+Message-Id: <160433547309.22617.13414626898297187751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcoquelin
-repo: pub/scm/linux/kernel/git/mcoquelin/sti
+user: jkastner
+repo: pub/scm/libs/python/python-inet_diag/python-inet_diag
 changes:
-  - ref: refs/heads/sti-soc-for-v4.7
-    old: 0000000000000000000000000000000000000000
-    new: 33406c805730377ff48741f9ad99e7aada91595b
+  - ref: refs/heads/master
+    old: 9176fa6dd4853f9539c4d8395f7c4839b993b069
+    new: fb23574beb5dfde920447051a47c7db575412d03
