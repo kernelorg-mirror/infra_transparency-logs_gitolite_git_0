@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 08 Apr 2016 11:10:56 -0000
-Message-Id: <160433548362.22617.1669550804406059823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 08 Apr 2016 11:41:46 -0000
+Message-Id: <160433548369.22617.3231466854784827962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/attempts/oom_repeaper-4.4-with-down_killable
-    old: 1c105a3d2e1ba5e8dbd971a7352ccc055b8e35c1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 6aa37338ff72fa2b7bc71766f33e4979cd1526fd
+    new: 0628449e0c754a1efdc3d180aae451caf0febf0a
