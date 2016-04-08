@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 08 Apr 2016 01:36:40 -0000
-Message-Id: <160433548002.22617.10346498928357189217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 08 Apr 2016 01:39:04 -0000
+Message-Id: <160433548013.22617.8207078215304500963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/exynos-busfreq-xu3-int
-    old: 2d004f01e4beafa900324ba9e260356f9647d0d4
-    new: 60700bfdfbdd4a9173afd93cb8c6f27abfb64f9a
+  - ref: refs/heads/watchdog-next
+    old: 7243a117ff5e0570d836c08d866c8136fe8a918b
+    new: fde5b3855ffdded39cd49c335b0240b1388e35e4
