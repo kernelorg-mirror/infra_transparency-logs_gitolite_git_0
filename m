@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Fri, 08 Apr 2016 12:43:12 -0000
-Message-Id: <160433548415.22617.17485255864359201764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcoquelin/sti
+Date: Fri, 08 Apr 2016 12:47:05 -0000
+Message-Id: <160433548423.22617.8918818931731954093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: mcoquelin
+repo: pub/scm/linux/kernel/git/mcoquelin/sti
 changes:
-  - ref: refs/heads/master
-    old: 768092f348240d39fc73ae349a7e4ac7e03e4cc6
-    new: 3429c201c60cad5d57d89dddad2ee4282c854284
+  - ref: refs/tags/sti-soc-for-v4.7-1
+    old: 0000000000000000000000000000000000000000
+    new: 6095ef87bb4e2945a346c4f015d099faf6364c2f
