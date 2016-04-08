@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Fri, 08 Apr 2016 14:48:56 -0000
-Message-Id: <160433548518.22617.10743722407419758253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 08 Apr 2016 14:51:46 -0000
+Message-Id: <160433548526.22617.4645919061392702830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/v4.4.6-rt14
-    old: 0000000000000000000000000000000000000000
-    new: 86f31fea29fbc2981c713dc6346500c28c248bde
-  - ref: refs/tags/v4.4.6-rt14-patches
-    old: 0000000000000000000000000000000000000000
-    new: 3e6d9c26d4d4dcd0e44be6a7f2a8a9e8974025d1
-  - ref: refs/tags/v4.4.6-rt14-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 2d6d82b57ead225e83cc8871351ed7bf313ca357
+  - ref: refs/heads/queue
+    old: aac0ca7582579c2ea0dc7642d9f94529ad7e303c
+    new: 69f7846d53393cc1b0faa5af5a274dee8911cc96
