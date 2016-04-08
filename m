@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 08 Apr 2016 01:00:18 -0000
-Message-Id: <160433547925.22617.5416983743587844178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Fri, 08 Apr 2016 01:00:51 -0000
+Message-Id: <160433547935.22617.11933383736657752485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/master
-    old: 03be98226c14d787939381b9f42d81764ea8eedc
-    new: b33b0a1bf69faff89693df49519fa7b459f5d807
+  - ref: refs/heads/sched/nohz-v2
+    old: 0000000000000000000000000000000000000000
+    new: 55cb7c1a25acb140253ca4e55f8d43cd31404b55
