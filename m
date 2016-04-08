@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 08 Apr 2016 00:43:17 -0000
-Message-Id: <160433547903.22617.11068113971066416160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 08 Apr 2016 00:51:41 -0000
+Message-Id: <160433547914.22617.17076794619239294459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/exynos-busfreq-xu3-int
-    old: 3872f4e508bdd8b6cae98eabf3765fdd05cccad6
-    new: 2d004f01e4beafa900324ba9e260356f9647d0d4
+  - ref: refs/heads/master
+    old: d3436a1d03f9a416d8bedd968f16296e0140adcb
+    new: 93061f390f107c37bad7e3bf9eb07bda58a4a99f
