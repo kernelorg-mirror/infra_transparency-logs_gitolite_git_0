@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 08 Apr 2016 20:02:56 -0000
-Message-Id: <160433548853.22617.4301322572633040150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
+Date: Fri, 08 Apr 2016 20:04:57 -0000
+Message-Id: <160433548861.22617.1420363757713390728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: hubcap
+repo: pub/scm/linux/kernel/git/hubcap/linux
 changes:
-  - ref: refs/heads/for-linus-4.6
-    old: 232cad8413a0bfbd25f11cc19fd13dfd85e1d8ad
-    new: 56f23fdbb600e6087db7b009775b95ce07cc3195
+  - ref: refs/tags/for-linus-4.6-ofs1
+    old: 0000000000000000000000000000000000000000
+    new: ab0b205e04f677d8d4c5a9105032d63d68646fb7
