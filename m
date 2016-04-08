@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Fri, 08 Apr 2016 22:49:54 -0000
-Message-Id: <160433549140.22617.4762940386278576331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 08 Apr 2016 23:11:45 -0000
+Message-Id: <160433549150.22617.3412570935564669721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/20160408-pv-disabled-v6
-    old: 0000000000000000000000000000000000000000
-    new: 1ea66d3b18f43248177df30a304e8a85bd1393de
+  - ref: refs/heads/for-linus
+    old: 7500c38ac3258815f86f41744a538850c3221b23
+    new: 17ee7fc85eaa18c413b1947c52d7b928e78bc8b1
