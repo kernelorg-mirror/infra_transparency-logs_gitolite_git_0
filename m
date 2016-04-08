@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Fri, 08 Apr 2016 22:23:25 -0000
-Message-Id: <160433549102.22617.14819025129965204250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 08 Apr 2016 22:28:26 -0000
+Message-Id: <160433549111.22617.16736571990094289565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/for_4.6/net-next/rds-fixes
-    old: 0000000000000000000000000000000000000000
-    new: e9155afb1902380938ca83ba8504aaa2d7ee5210
+  - ref: refs/heads/master
+    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+    new: 9735a22799b9214d17d3c231fe377fc852f042e9
