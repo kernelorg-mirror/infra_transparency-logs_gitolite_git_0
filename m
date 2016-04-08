@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 08 Apr 2016 09:41:59 -0000
-Message-Id: <160433548340.22617.6512868927206991052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 08 Apr 2016 11:09:10 -0000
+Message-Id: <160433548347.22617.12397214070504964790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/tags/kvm-arm-for-4.6-rc4
+  - ref: refs/heads/attempts/oom-detection-rework-4.5
     old: 0000000000000000000000000000000000000000
-    new: eda986d920bc40344e0d644b570be9f48e23040d
+    new: e728db60c2810c2387c42183a474cf56c5add91a
