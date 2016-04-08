@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable-security
-Date: Fri, 08 Apr 2016 16:26:46 -0000
-Message-Id: <160433548565.22617.7528593682877386378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 08 Apr 2016 16:29:53 -0000
+Message-Id: <160433548575.22617.7059349050574023506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable-security
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/linux-4.5.y-security
-    old: 0000000000000000000000000000000000000000
-    new: b562e44f507e863c6792946e4e1b1449fbbac85d
+  - ref: refs/heads/master
+    old: f8711655f862eabc0cb03e2bccd871069399c53e
+    new: 70f767d3afa9b2cd447b3dfc33c2751833dce931
