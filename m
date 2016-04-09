@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable-security
-Date: Sat, 09 Apr 2016 01:36:50 -0000
-Message-Id: <160433549252.22617.15026342772220903937@gitolite.kernel.org>
+Date: Sat, 09 Apr 2016 02:16:55 -0000
+Message-Id: <160433549258.22617.1003938157165244727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,33 +11,30 @@ service: git-receive-pack
 user: sashal
 repo: pub/scm/linux/kernel/git/sashal/linux-stable-security
 changes:
-  - ref: refs/heads/linux-4.0.y-security
+  - ref: refs/heads/linux-3.19.y-security
     old: 0000000000000000000000000000000000000000
-    new: 89af3afa422a930dd673ee1350535ff8799310aa
-  - ref: refs/tags/v4.0.1-security
+    new: f8e1b5d5da7e3baf5d57f3a7bf9e215c04aa1354
+  - ref: refs/tags/v3.19.1-security
     old: 0000000000000000000000000000000000000000
-    new: a9a289ba529d9e936b6921a871adde93f11fdf70
-  - ref: refs/tags/v4.0.2-security
+    new: 22c654162adb3d2ff8556ad8df8fbe9d5dfd0fcb
+  - ref: refs/tags/v3.19.2-security
     old: 0000000000000000000000000000000000000000
-    new: fc2e8786549a084543008ae126c236afbfca38e5
-  - ref: refs/tags/v4.0.3-security
+    new: eda23622efb9e60ea9c0f813192937d8c4e18171
+  - ref: refs/tags/v3.19.3-security
     old: 0000000000000000000000000000000000000000
-    new: 410aa7eaa0cbc5aa136ad452c92ad30909dbfaaf
-  - ref: refs/tags/v4.0.4-security
+    new: b1c966679d0d15d7eade8ecc710d5bfb68626613
+  - ref: refs/tags/v3.19.4-security
     old: 0000000000000000000000000000000000000000
-    new: 9ede6703ab53784f4ddf0ebd06d0a272488cb57e
-  - ref: refs/tags/v4.0.5-security
+    new: 1b9a36a78947c7c70e765a470875532a88e58ac5
+  - ref: refs/tags/v3.19.5-security
     old: 0000000000000000000000000000000000000000
-    new: 4951edf504d930d2af2644cabff64180e666776c
-  - ref: refs/tags/v4.0.6-security
+    new: e06e02c4e1bdccb0dd4638959c2d3ca83a446b3f
+  - ref: refs/tags/v3.19.6-security
     old: 0000000000000000000000000000000000000000
-    new: 5633cc253a6c29b31fa703f49a34afbb1213b5c6
-  - ref: refs/tags/v4.0.7-security
+    new: d592a9429197c6169833edbedf31d8ed861bddcd
+  - ref: refs/tags/v3.19.7-security
     old: 0000000000000000000000000000000000000000
-    new: 58af3170d4004772164114fa59557a0553b241fc
-  - ref: refs/tags/v4.0.8-security
+    new: 5d57607628cccc5a20821d08a974e0a5b55faacc
+  - ref: refs/tags/v3.19.8-security
     old: 0000000000000000000000000000000000000000
-    new: a3c68e27da12032001389d120bff0cf2a9ff277d
-  - ref: refs/tags/v4.0.9-security
-    old: 0000000000000000000000000000000000000000
-    new: 6789b2420411f23b2b9ee644670f4aca93250ea2
+    new: 30674e557d179ab19bd107702de94a2204cbef8e
