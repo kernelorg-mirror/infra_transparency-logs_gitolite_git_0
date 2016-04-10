@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Sun, 10 Apr 2016 16:22:33 -0000
-Message-Id: <160433550042.22617.7896171882859562918@gitolite.kernel.org>
+Date: Sun, 10 Apr 2016 16:22:40 -0000
+Message-Id: <160433550051.22617.12770574663771348935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: sre
 repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
   - ref: refs/heads/next
-    old: 4a99fa06a8ca27a5187636e630568658000af575
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 4a99fa06a8ca27a5187636e630568658000af575
