@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Sun, 10 Apr 2016 19:58:37 -0000
-Message-Id: <160433550337.22617.13600123022306323863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/ibft
+Date: Sun, 10 Apr 2016 20:08:33 -0000
+Message-Id: <160433550348.22617.14174807014476245654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/ibft
 changes:
-  - ref: refs/tags/for-linus
-    old: 046d9f968781ceafd329959ff1fc57203f1d2a7f
-    new: 19b0b0316450c034444d146a35ee9c66edcecfb4
+  - ref: refs/heads/linux-next
+    old: 2a3977e02d74dc7b7fa5ae6463e7e0b4dcb48c79
+    new: b9d77e3b1f0a6b99a3928591f11917e1e69f64bf
+  - ref: refs/heads/stable/for-linus-4.7
+    old: 0000000000000000000000000000000000000000
+    new: b9d77e3b1f0a6b99a3928591f11917e1e69f64bf
