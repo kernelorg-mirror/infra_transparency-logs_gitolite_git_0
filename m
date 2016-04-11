@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 11 Apr 2016 08:21:57 -0000
-Message-Id: <160433550763.22617.13573896077266335055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 11 Apr 2016 09:03:41 -0000
+Message-Id: <160433550773.22617.1843233228699198246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 4a5c9aedc93ccb80202736c7fdf5c843fc489fcb
-    new: 6f02833a9cae39c4a998bbd6df7ba06b3c37fcb4
+  - ref: refs/heads/irq/percpu-partition
+    old: eef9d69a4149ef5d6c44b2a2936616119c7c973f
+    new: 7946c6aa76ef571088e135d94c53f98aed5d7367
