@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Mon, 11 Apr 2016 22:09:24 -0000
-Message-Id: <160433551754.22617.5330269086308503849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 11 Apr 2016 22:10:22 -0000
+Message-Id: <160433551766.22617.16011793687136551925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-4.7/dsm
-    old: 0000000000000000000000000000000000000000
-    new: d8e62db6830558c361c6ed6de9f8c2c7fdc6d05f
+  - ref: refs/heads/master
+    old: 6ff33f3902c3b1c5d0db6b1e2c70b6d76fba357f
+    new: 2073bfeaa5ffaf82c23112898bfcfff89199a67d
