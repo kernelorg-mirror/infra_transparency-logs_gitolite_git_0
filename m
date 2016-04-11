@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mce-test
-Date: Mon, 11 Apr 2016 22:33:07 -0000
-Message-Id: <160433551871.22617.16472273627867624800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 11 Apr 2016 22:40:35 -0000
+Message-Id: <160433551881.22617.3022643885992842989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mce-test
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: f3df4b7daec9c8535b6407e1328572fd0af3022b
-    new: ff05588f1aa117e73a82d10aa880d148d9c6cdc8
+  - ref: refs/heads/extcon-next
+    old: 90b1907f4f288bcaceb76b24f290561f5a004530
+    new: af59836135bf603bf26a08cdf56faaa67e6841a5
