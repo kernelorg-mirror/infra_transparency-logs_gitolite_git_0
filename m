@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 11 Apr 2016 13:46:47 -0000
-Message-Id: <160433550945.22617.14547802417458268817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 11 Apr 2016 13:49:06 -0000
+Message-Id: <160433550952.22617.3213327885962995376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/for-linus
-    old: e1c9b9ff2420c0d8c25924be312bc422bf9dc056
-    new: 326ea2a90500fe4add86c5fb95d914d46910e780
+  - ref: refs/heads/master
+    old: 9735a22799b9214d17d3c231fe377fc852f042e9
+    new: bf16200689118d19de1b8d2a3c314fc21f5dc7bb
