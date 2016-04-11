@@ -1,16 +1,73 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 11 Apr 2016 19:42:14 -0000
-Message-Id: <160433551589.22617.12107301408627407729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable-security
+Date: Mon, 11 Apr 2016 20:01:09 -0000
+Message-Id: <160433551596.22617.3373293675295030560@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable-security
 changes:
-  - ref: refs/heads/master
-    old: 41d06fe5d080222f23961d9f87da7ab3219a45da
-    new: da46c46c20591b11ee01fbf90fa59e769c6672e5
+  - ref: refs/heads/linux-3.2.y-security
+    old: 6de1da081eda5834043cb7c7351546f0494a88b5
+    new: c77439829c40a8de0014751292a0d332641f6fc0
+  - ref: refs/tags/v3.2.32-security
+    old: 0000000000000000000000000000000000000000
+    new: 8fd3a74bc030d79a998766e758009c5bf895395d
+  - ref: refs/tags/v3.2.33-security
+    old: 0000000000000000000000000000000000000000
+    new: cdd17c17eb9753f62e953ef319b7ed6751e9d18f
+  - ref: refs/tags/v3.2.34-security
+    old: 0000000000000000000000000000000000000000
+    new: 9626d5e870b70f8826ff1381c89003ae09afb636
+  - ref: refs/tags/v3.2.35-security
+    old: 0000000000000000000000000000000000000000
+    new: f34e88c7c24269bc91426728a410e52c376a523a
+  - ref: refs/tags/v3.2.36-security
+    old: 0000000000000000000000000000000000000000
+    new: bd055caddda2d6c5d11d782b00d035e37c113557
+  - ref: refs/tags/v3.2.37-security
+    old: 0000000000000000000000000000000000000000
+    new: 794ad3e10d71d43a46490224dac1796a40af5bb8
+  - ref: refs/tags/v3.2.38-security
+    old: 0000000000000000000000000000000000000000
+    new: caca9e875e16196208dc81a60085758c648743e1
+  - ref: refs/tags/v3.2.39-security
+    old: 0000000000000000000000000000000000000000
+    new: cef032ca32e4de6eb1bdc178ef075481e715d47d
+  - ref: refs/tags/v3.2.40-security
+    old: 0000000000000000000000000000000000000000
+    new: 3366f14b07394dd34dfb35b0b355d02a54cd211f
+  - ref: refs/tags/v3.2.41-security
+    old: 0000000000000000000000000000000000000000
+    new: bca6133fce2130f69e93ee63c4cd34cda8dd9060
+  - ref: refs/tags/v3.2.42-security
+    old: 0000000000000000000000000000000000000000
+    new: a6454709eb6f904fd852b30bd85c23a0c194b638
+  - ref: refs/tags/v3.2.43-security
+    old: 0000000000000000000000000000000000000000
+    new: 2f63e54cb6413fadfa12b83bfd104fe97197895b
+  - ref: refs/tags/v3.2.44-security
+    old: 0000000000000000000000000000000000000000
+    new: 4c073ef76bf8dbbe71ce82e31dc65ffc662148da
+  - ref: refs/tags/v3.2.45-security
+    old: 0000000000000000000000000000000000000000
+    new: a9bb5eb9831a2992e0f90c58154e63827380dabe
+  - ref: refs/tags/v3.2.46-security
+    old: 0000000000000000000000000000000000000000
+    new: ed7d70ca6d6a0ca26a903b694451afe1bdefe71e
+  - ref: refs/tags/v3.2.47-security
+    old: 0000000000000000000000000000000000000000
+    new: 6d913af94738b93aa4ef29bc1d59b171e8013ef2
+  - ref: refs/tags/v3.2.48-security
+    old: 0000000000000000000000000000000000000000
+    new: 12b7015f8c485fb35e494fd24cb1885b82ac0f6a
+  - ref: refs/tags/v3.2.49-security
+    old: 0000000000000000000000000000000000000000
+    new: cb382f2c6726b0fdfcfb936a670dcf370c308aea
+  - ref: refs/tags/v3.2.50-security
+    old: 0000000000000000000000000000000000000000
+    new: cce1a67901ffd13867e767fbd9080d7a7599aec8
