@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 11 Apr 2016 01:48:41 -0000
-Message-Id: <160433550460.22617.1789969390538428162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 11 Apr 2016 01:50:01 -0000
+Message-Id: <160433550470.22617.710952956502515427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: axboe
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/renesas-fixes-for-v4.6
-    old: 0000000000000000000000000000000000000000
-    new: f57da296b259eb07f288c6bf9468a34b8bc1987c
+  - ref: refs/heads/queue
+    old: cbab0d1481e9fd3e58c284fee8ca8e3e69a61d77
+    new: 10ae7d8f48e1ce1c003e24002b4d76856ce892c3
