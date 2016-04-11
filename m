@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 11 Apr 2016 09:03:41 -0000
-Message-Id: <160433550773.22617.1843233228699198246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 11 Apr 2016 09:04:28 -0000
+Message-Id: <160433550784.22617.683672464126734519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/irq/percpu-partition
-    old: eef9d69a4149ef5d6c44b2a2936616119c7c973f
-    new: 7946c6aa76ef571088e135d94c53f98aed5d7367
+  - ref: refs/heads/stable-3.12-queue
+    old: 1713d69c3b3d7c37711cddbb5c6c1d39bea9fccc
+    new: 4d8b2836a83fdd81b096e93ade9a58a0f853edd8
