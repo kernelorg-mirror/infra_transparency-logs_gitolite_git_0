@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 12 Apr 2016 19:16:39 -0000
-Message-Id: <160433554045.22617.17757810655173795226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 12 Apr 2016 19:21:25 -0000
+Message-Id: <160433554057.22617.16500388689889958430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/kaslr/highmem
-    old: e3ee7396961fd34b199e2f6b25ba16af335c5bb7
-    new: a62396b1c096a7a0f4e7fc4f9cbf835eace398a3
+  - ref: refs/heads/perf/core
+    old: b39211e7d1a1134afc58977de78f4d6273768581
+    new: afdad8bfce8d2e90ce6325a0c6e09c4a82d38387
