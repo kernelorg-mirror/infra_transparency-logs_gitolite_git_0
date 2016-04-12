@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Tue, 12 Apr 2016 14:18:45 -0000
-Message-Id: <160433552939.22617.10600535609013538196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Tue, 12 Apr 2016 14:19:53 -0000
+Message-Id: <160433552950.22617.8259623363516244156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/next/defconfig
-    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
-    new: 98d729c4b2e7ecf6ad775b7d1ff4c866e4f01b6c
+  - ref: refs/heads/for-testing
+    old: 17193b50e63bfaad8a0e570b1dc59a583a91783d
+    new: f8e474d59ebdc3201acb0606b3b87f712781a54c
