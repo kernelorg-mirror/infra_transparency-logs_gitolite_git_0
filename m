@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 12 Apr 2016 14:26:29 -0000
-Message-Id: <160433552994.22617.666823329650385697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 12 Apr 2016 14:27:26 -0000
+Message-Id: <160433553005.22617.10725036496457437784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/tags/rxrpc-rewrite-20160412
-    old: 0000000000000000000000000000000000000000
-    new: 0a2c0facfc57cd693e9eb5f9c279646084170e5b
+  - ref: refs/heads/next/dt
+    old: 40a2432a033155282f501d91336c819fa4179834
+    new: c0785c8d78d0366220716ace6c444c596c25053f
