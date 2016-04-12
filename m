@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 12 Apr 2016 19:11:42 -0000
-Message-Id: <160433553962.22617.2057344960082138863@gitolite.kernel.org>
+Date: Tue, 12 Apr 2016 19:11:50 -0000
+Message-Id: <160433553974.22617.14841846534331602630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/userns/sysctl-lock
-    old: 79fe344858bbd431d7314fa973294401834fe528
-    new: 68590fc81eef98ccf07d6b6a5255f1049b0ff7f1
+  - ref: refs/heads/yama/errors
+    old: fd96e0b8cdfacdb9e70f947b0fb8958d3b751646
+    new: 2c0f1aa939b7244294439413d36af0d11445a239
