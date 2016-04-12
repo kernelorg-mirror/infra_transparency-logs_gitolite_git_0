@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 12 Apr 2016 05:20:31 -0000
-Message-Id: <160433552275.22617.7258192061625428890@gitolite.kernel.org>
+Date: Tue, 12 Apr 2016 05:21:46 -0000
+Message-Id: <160433552282.22617.12728410710460902919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/v4.7-armsoc/dts64
-    old: 52e89de1165266312c0651c1482729eb511e10f3
-    new: 40ac568d0ef07b60ba8cc0f2e88ccdd4dd0e176a
+  - ref: refs/heads/for-next
+    old: d207eb3acbcbb420ba5924752217b9b451c157f1
+    new: 3ca335860606f46d5531a77e1b5fcaffda919dfa
