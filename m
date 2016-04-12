@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Tue, 12 Apr 2016 10:09:40 -0000
-Message-Id: <160433552647.22617.13330324744225558539@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 12 Apr 2016 10:11:49 -0000
+Message-Id: <160433552655.22617.3632687441683153155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/testing
-    old: 52a99cdb3077c34c0c7738ebc3209d78527a8050
-    new: d193a2d04df5eb0dd3df9743e63f0c9326f199d6
+  - ref: refs/heads/testing/fixes
+    old: 4e6dcfe464885d7c1786798eee5a0242dd4b99da
+    new: c7232c5fdcc5e1b6fc39b498b58573553ebb43da
