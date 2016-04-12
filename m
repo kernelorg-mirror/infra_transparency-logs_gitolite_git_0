@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 12 Apr 2016 13:33:56 -0000
-Message-Id: <160433552840.22617.12211416656148235187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Tue, 12 Apr 2016 13:34:41 -0000
+Message-Id: <160433552851.22617.3524595794299701453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/queue
-    old: 316314cae15fb0e3869b76b468f59a0c83ac3d4e
-    new: 0da7d1f439dec65fd492d42fccae0c53244f4fba
+  - ref: refs/heads/ux500-rmi4-touchscreen
+    old: ddca4d523b1a9c0164af50cdd1765ddd0ef3c055
+    new: 0000000000000000000000000000000000000000
