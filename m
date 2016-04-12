@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 12 Apr 2016 18:17:34 -0000
-Message-Id: <160433553531.22617.15735007142846901764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 12 Apr 2016 18:20:41 -0000
+Message-Id: <160433553542.22617.15058365158253301878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/tags/for-linus-4.6-rc4
+  - ref: refs/tags/keys-fixes-20160416
+    old: 1824721d796cc715d2ecb718694b1066ca2d32ac
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/keys-fixes-20160412
     old: 0000000000000000000000000000000000000000
-    new: 5fa447ccec983409f675fd64f67bcc75815ee608
+    new: bb79cd6f93cefae58645ad26b9a6c84b4006b1b6
