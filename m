@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Tue, 12 Apr 2016 14:56:01 -0000
-Message-Id: <160433553061.22617.16699584861238926265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 12 Apr 2016 15:01:36 -0000
+Message-Id: <160433553073.22617.13907122690235724819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/attempts/oom-detection-rework-4.5
-    old: a81b070f2459ed396cffe055e64869d6f0000f79
-    new: b3e2185286eb5098cb3677416ed44cba9b597b28
+  - ref: refs/heads/for-next
+    old: c673f2334187c068cc5dd7442ac34b048f42c3c9
+    new: 190b9dbbb4d6e3b4c5f6f21d69439a495709bdf5
