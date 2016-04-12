@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 12 Apr 2016 22:29:48 -0000
-Message-Id: <160433554439.22617.9256008364498169356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 12 Apr 2016 22:40:02 -0000
+Message-Id: <160433554446.22617.14727194169781691898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/r/revert-4.3
-    old: cdd73517240596dddedff6703a54c1bfedfe96a4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/r/revert-4.4
-    old: 52b8dd10c2910792e5da4de6e4a6c7bcd904589d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rcu/dev
+    old: f4bcc8ebc79a62631bfa0bc756891f448758bee0
+    new: 59d7d587f0cd473fd25dfa829309cf4186d3c025
