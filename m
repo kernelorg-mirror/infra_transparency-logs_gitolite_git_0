@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Wed, 13 Apr 2016 23:30:23 -0000
-Message-Id: <160433556457.22617.2456737564262288827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Wed, 13 Apr 2016 23:30:34 -0000
+Message-Id: <160433556468.22617.8621957539704583417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/2016-04-13/nsroot
+  - ref: refs/heads/omap-for-v4.7/soc
     old: 0000000000000000000000000000000000000000
-    new: 3b8d3b436874ec72cd575a0c454a8ee13d0716a8
+    new: 814a9586fdeb8cce4f6661288fada4a6ae94a94f
