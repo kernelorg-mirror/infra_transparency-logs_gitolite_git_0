@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 13 Apr 2016 10:23:30 -0000
-Message-Id: <160433555431.22617.4956467562208561613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Wed, 13 Apr 2016 10:24:01 -0000
+Message-Id: <160433555442.22617.9363771074298126999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/exynos-5433
-    old: 7b44e167834f13962d24a2cc87a9c472e5c5b6f4
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: ef134a54047d17b951b3093d54082219bb3fd9c0
+    new: 6d91c7a195d88ec0cea8f98f3eb25f8692807c70
