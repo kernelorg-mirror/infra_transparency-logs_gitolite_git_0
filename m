@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 13 Apr 2016 09:38:10 -0000
-Message-Id: <160433555313.22617.12923034417207153023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Wed, 13 Apr 2016 09:38:20 -0000
+Message-Id: <160433555321.22617.12831148353791317749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/tags/samsung-defconfig-4.7
+  - ref: refs/heads/down_write_killable-core-4.5
     old: 0000000000000000000000000000000000000000
-    new: e2009228851ca7bd84fd342ff3472b80c2f525fd
-  - ref: refs/tags/samsung-defconfig64-4.7
-    old: 0000000000000000000000000000000000000000
-    new: 65b440a05da4e6f2aff456f29a520ba6f718f9db
-  - ref: refs/tags/samsung-dt64-4.7
-    old: 0000000000000000000000000000000000000000
-    new: 3f97afcc9135e52dd943b91c85aa0e9d862fd6e7
-  - ref: refs/tags/samsung-dt-4.7
-    old: 0000000000000000000000000000000000000000
-    new: e9cc51da00c76264d944ba6799f2a22ab81d97ac
+    new: b5e50bccc40edf01218784bd14a6f9c2222b638b
