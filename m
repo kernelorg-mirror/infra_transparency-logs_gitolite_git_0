@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Wed, 13 Apr 2016 08:28:39 -0000
-Message-Id: <160433555093.22617.1414815835977952381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 13 Apr 2016 08:28:22 -0000
+Message-Id: <160433555104.22617.10744600612052188426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 916fe619951f41b55d4f2b9f26d64ad981bc0dfa
-    new: fea728c098ee1e6a4a2855962390487ee5d1cdc2
+  - ref: refs/heads/next/dt64
+    old: fbfcf4bf1c11f16b0afbf77e366cba0c7a621003
+    new: 8a93f715566b4f05a0370b9b276ff824dea9bc4a
