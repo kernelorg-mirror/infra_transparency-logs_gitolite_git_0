@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 13 Apr 2016 16:50:55 -0000
-Message-Id: <160433555867.22617.2342610259964346795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 13 Apr 2016 17:08:44 -0000
+Message-Id: <160433555875.22617.13543596955440618850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 95bf66c176427999c5e09df13ad9aba257fb8b07
-    new: c04c76e1cddda15aec252cf8335c9ded97737db3
+  - ref: refs/heads/for-next/kaslr
+    old: 318e5ed98edb669db78fc53cda99f861079a4041
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/pgtable
+    old: 068a17a5805dfbca4bbf03e664ca6b19709cc7a8
+    new: 0000000000000000000000000000000000000000
