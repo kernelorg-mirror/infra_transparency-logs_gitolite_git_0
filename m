@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Wed, 13 Apr 2016 23:43:22 -0000
-Message-Id: <160433556540.22617.1310743970314692679@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 13 Apr 2016 23:50:49 -0000
+Message-Id: <160433556552.22617.17650825002061346952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/20160413-pv-disabled-v6
-    old: 0000000000000000000000000000000000000000
-    new: 828f995affe5c59d17186ccdeba33b5628c0e310
+  - ref: refs/heads/dev-queue
+    old: f2c62fff42adfd25f08c21712ce010a4165841a5
+    new: e544a8975fd5cac46868492efc2e98f1d758b9ef
