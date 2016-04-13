@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 13 Apr 2016 22:21:47 -0000
-Message-Id: <160433556360.22617.978026868112586601@gitolite.kernel.org>
+Date: Wed, 13 Apr 2016 22:34:23 -0000
+Message-Id: <160433556369.22617.17632754503526943802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,20 +12,32 @@ user: olof
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
   - ref: refs/heads/for-next
-    old: d26ea166802e75b9d5c20fca9885d961d0e00538
-    new: 7bf58e7aa6ea5828d44f0d2d2f3192bf7b619d45
-  - ref: refs/heads/next/arm64
-    old: a2c8eecb36b54458716c3d5f60c05c57c0727f73
-    new: 8cb555b603f386cdde77d0377318eb7051918045
+    old: 7bf58e7aa6ea5828d44f0d2d2f3192bf7b619d45
+    new: 7f4698e59f8b9234bf90cd7e4b43d9fe2e9d9671
+  - ref: refs/heads/next/cleanup
+    old: 4b051f925c3a924ccb6e56f1768140d7f726db7b
+    new: f8433ac982fa2adb409797b3b8619e5980f6947a
+  - ref: refs/heads/next/defconfig
+    old: 3d217ef6ca4e2afe7384ab7ead10a4f6719abe3c
+    new: b6ac00bb9fa4f979f40030e8218a3dd03f9260b7
+  - ref: refs/heads/next/drivers
+    old: 41f81a5100292fcdef113f54105d0dee01dedf87
+    new: a961bf24ba7137a223475c24a5b222112a1f1b88
   - ref: refs/heads/next/dt
-    old: 390dc69e225c66e7e4d64599227db43463a023c9
-    new: ed53ecbea7949efc6efa6dbb6d96ab805b268977
+    old: ed53ecbea7949efc6efa6dbb6d96ab805b268977
+    new: 8bd641ff01982d0e985e542183dd195e26686017
   - ref: refs/heads/next/dt64
-    old: 49695dfac7e3c71d3fa155d07503d3093d930f23
-    new: 56a0eccdc0dec223d4625c80de31514f04390159
-  - ref: refs/heads/lpc18xx/dts
+    old: 56a0eccdc0dec223d4625c80de31514f04390159
+    new: e24f89e37bee8a11050ce87293814e2c86e3b330
+  - ref: refs/heads/rockchip/drivers
     old: 0000000000000000000000000000000000000000
-    new: 1db7f6201dfce1740e41f87c81389cc2e9c73e99
-  - ref: refs/heads/socfpga/dts
+    new: 4506697d9f8537a8d33e9e002f8efceb32d10757
+  - ref: refs/heads/rockchip/dt32
     old: 0000000000000000000000000000000000000000
-    new: 249ff32e1f8b6ffa92e1390e371702dd8633bcac
+    new: fbf15046f12d6c8d5821c0dc5bf3ffc55a132243
+  - ref: refs/heads/rockchip/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 40ac568d0ef07b60ba8cc0f2e88ccdd4dd0e176a
+  - ref: refs/heads/rockchip/soc32
+    old: 0000000000000000000000000000000000000000
+    new: 26d5192953d88d6231d173281848a1c61f9e5d34
