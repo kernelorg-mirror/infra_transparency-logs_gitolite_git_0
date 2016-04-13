@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 13 Apr 2016 07:30:24 -0000
-Message-Id: <160433554994.22617.12534770176247234712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Wed, 13 Apr 2016 07:31:02 -0000
+Message-Id: <160433555003.22617.11958201616924824645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: 774d628baecdb299fb4084088e19c418dba98ef5
-    new: c9c2a39e3076adffe1a9432393f2fdb9c389f2b6
+  - ref: refs/tags/imx-clk-fixes-4.6
+    old: 0000000000000000000000000000000000000000
+    new: 0af152842d649c017ff59cb0b7a7e14fa0b693b3
