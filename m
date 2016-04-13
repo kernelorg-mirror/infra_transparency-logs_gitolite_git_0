@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 13 Apr 2016 14:22:35 -0000
-Message-Id: <160433555684.22617.7889296996720973975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 13 Apr 2016 14:35:25 -0000
+Message-Id: <160433555692.22617.10400351784887468546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/x86/vmap_stack
-    old: a1e3b83a5f97e203945b8dd8ce8530ccb9f78362
-    new: b83a761177bf3f53f0dae0473abe9b0dde7410ce
+  - ref: refs/tags/perf-core-for-mingo-20160413
+    old: 0000000000000000000000000000000000000000
+    new: 4600b63e88516c37bd26cb12085c72cffabff56e
