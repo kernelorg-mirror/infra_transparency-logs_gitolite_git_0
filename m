@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 13 Apr 2016 07:39:57 -0000
-Message-Id: <160433555036.22617.9930438988404816410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 13 Apr 2016 07:47:28 -0000
+Message-Id: <160433555044.22617.846966493997459971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/busfreq-next-xu3-vdd-int
-    old: 0000000000000000000000000000000000000000
-    new: ddea6a9faf898771f981b0256c4ace249b100f3c
+  - ref: refs/heads/irq/percpu-partition
+    old: 7946c6aa76ef571088e135d94c53f98aed5d7367
+    new: f9c2e52b80890981901127fa560845a30d255f05
