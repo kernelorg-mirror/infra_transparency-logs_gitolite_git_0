@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 14 Apr 2016 07:57:22 -0000
-Message-Id: <160433557755.22617.12593997684892567072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Thu, 14 Apr 2016 08:49:08 -0000
+Message-Id: <160433557767.22617.2305159998721966424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/heads/testing/next
-    old: 7a0debee7db32e3ce57fff41b7768461d454e925
-    new: 578bfe42fc37d588effe0d9fcd5e35e10d3d2e78
+  - ref: refs/heads/master
+    old: 7dda8cca6df01763f720e8f1c239b27a6443073d
+    new: e8cb90fb9697da24cdf553a1b8cf120f94c20832
