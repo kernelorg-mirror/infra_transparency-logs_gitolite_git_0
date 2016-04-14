@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 14 Apr 2016 16:01:49 -0000
-Message-Id: <160433558218.22617.1431785718312993807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 14 Apr 2016 16:02:43 -0000
+Message-Id: <160433558227.22617.15283466418923535168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/ftrace-for-4.6
-    old: 0000000000000000000000000000000000000000
-    new: 366dd4ea9d5f0eb78fdf4982d76506f99480ec0a
+  - ref: refs/heads/renesas/sdhi-uhs
+    old: d2438d732bc01be5fd1be4e1ab53bbf8371fc750
+    new: c82957e2e9ae968a304282f124e3d2bc484da6e1
