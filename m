@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 14 Apr 2016 06:17:39 -0000
-Message-Id: <160433557628.22617.10126811908848888367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 14 Apr 2016 06:18:33 -0000
+Message-Id: <160433557640.22617.3584402036497082867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/auto-latest
-    old: ec4baaa719c599dacd2f29340d3f2f6775709acf
-    new: 3ecf481f3d473010d0958f7a5a052a2bf4eb1a37
+  - ref: refs/heads/linus
+    old: e54358915d0a00399c11c2c23ae1be674cba188a
+    new: 47cd30608f3fc3dbb4fdf37300baca911e2dde34
