@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Thu, 14 Apr 2016 14:08:49 -0000
-Message-Id: <160433557998.22617.16007581786984825180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 14 Apr 2016 14:09:42 -0000
+Message-Id: <160433558005.22617.5334080399149782697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/next
-    old: 6d91c7a195d88ec0cea8f98f3eb25f8692807c70
-    new: 320602d406f88ed7e10e41a0a503fcd477107095
+  - ref: refs/heads/locking-urgent-for-linus
+    old: f75d48644c56a31731d17fa693c8175328957e1d
+    new: 5c8a010c2411729a07cb1b90c09fa978ac0ac6c0
