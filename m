@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 14 Apr 2016 06:38:27 -0000
-Message-Id: <160433557697.22617.9294899514171657054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 14 Apr 2016 06:44:04 -0000
+Message-Id: <160433557708.22617.15760824733232436637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/topic/livepatch
-    old: 0000000000000000000000000000000000000000
-    new: 85baa095497f3e590df9f6c8932121f123efca5c
+  - ref: refs/heads/master
+    old: 57fbcce37be7c1d2622b56587c10ade00e96afa3
+    new: 71bbe25d01fa4f35551ff7bffc3e03ddd3e960cd
