@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Thu, 14 Apr 2016 12:35:58 -0000
-Message-Id: <160433557895.22617.2708882514750490425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 14 Apr 2016 12:39:21 -0000
+Message-Id: <160433557903.22617.2421103388506817861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/mm-pagealloc-opt-v3r7
-    old: 0000000000000000000000000000000000000000
-    new: c7879e7f274a6e69fcaf3c8a434d1ed5db5bad8d
+  - ref: refs/heads/master
+    old: 3e584e8576aef83f934e8409d07758550dd019cb
+    new: e778642a9eb96975fcf3baa61dfa10add628af1a
