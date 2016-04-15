@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 15 Apr 2016 16:29:55 -0000
-Message-Id: <160433559588.22617.17768300693832536453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 15 Apr 2016 16:31:41 -0000
+Message-Id: <160433559596.22617.17930984135433746557@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/perf/core
-    old: 3c7f5a9c04908aff5d5bfa0059f2363a8c1dc3b2
-    new: 5cf9c84e21067ec7a44648aedbc38c197d707258
+  - ref: refs/tags/vexpress-for-v4.7/updates
+    old: 0000000000000000000000000000000000000000
+    new: 7f18d55b894ebf8ac5d04e7bb42d6d3cbbbb9667
