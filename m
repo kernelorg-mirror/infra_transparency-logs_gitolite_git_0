@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 15 Apr 2016 06:40:21 -0000
-Message-Id: <160433558931.22617.10032546595632725336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 15 Apr 2016 07:05:17 -0000
+Message-Id: <160433558943.22617.4737398170643363367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/busfreq-next-xu3-vdd-mif
-    old: ab073acc21b605aa4124d7a1104bf53c1cbc6521
-    new: 3f411d1d51e373725ccfe39ccd5976b7052ba99a
+  - ref: refs/heads/for-next
+    old: 9e72376659d9c381879c60e5e54c2c4b4beef093
+    new: 1d4cd60a13be92a1fcd8950a8c82187dd9f2f77e
