@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Fri, 15 Apr 2016 04:28:33 -0000
-Message-Id: <160433558838.22617.1483666058325938236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 15 Apr 2016 04:35:23 -0000
+Message-Id: <160433558845.22617.7440960744916079156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/pkt_ptr
-    old: c0b1d74509ac50df01046b44a85ed0a9302d72e9
-    new: bfeab9c9acc44631dded542edd457704e4fa36c4
+  - ref: refs/heads/4.7/scsi-queue
+    old: 1484a62bfc8d8fb794469336949db461f43d3b53
+    new: 0237d1ea51f0e2bc45dec165963ac646d12a7d27
