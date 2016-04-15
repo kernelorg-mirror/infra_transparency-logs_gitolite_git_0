@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 15 Apr 2016 09:42:47 -0000
-Message-Id: <160433559146.22617.489488229458008578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Fri, 15 Apr 2016 09:42:53 -0000
+Message-Id: <160433559154.22617.10399148338708199229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: 1477df6ed421f8023d5f76ef7b816fab828b6562
-    new: 1aa05e7139e8c36819c1b03be478ee67acd54057
+  - ref: refs/heads/devel
+    old: 1951384cb16e50c40cc714bbaaae3cee364ba763
+    new: 1417b35e29367b3ea73f80c564e4ce7a9a09b729
+  - ref: refs/heads/fixes
+    old: 6dd22a116614acf33aeef13861e32510ef9d5392
+    new: 56b367c0cd67d4c3006738e7dc9dda9273fd2bfe
