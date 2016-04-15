@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Fri, 15 Apr 2016 20:21:25 -0000
-Message-Id: <160433559918.22617.9887413162255992456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 15 Apr 2016 20:38:29 -0000
+Message-Id: <160433559925.22617.661454031444173009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 8a56ca9c75a1d23abbda73751d11d1e0671e792c
-    new: e4aca6312aee03066ab45632a7bee23dc892a425
-  - ref: refs/tags/v136
+  - ref: refs/heads/testing.lookups
     old: 0000000000000000000000000000000000000000
-    new: e4aca6312aee03066ab45632a7bee23dc892a425
+    new: e2d622ae5bb50425fe1405db14a7a9fc0096014f
