@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 15 Apr 2016 19:50:02 -0000
-Message-Id: <160433559904.22617.14482859518353876173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 15 Apr 2016 20:10:50 -0000
+Message-Id: <160433559911.22617.2953601786240168802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/wb-buf-throttle
-    old: 46f800c5515cbed3f47242f0f14c012a446a07c2
-    new: f546ea24daf08f305469a10284d6a6f25375131d
+  - ref: refs/heads/master
+    old: 25fb0b6c73122a4718cf218a164e468b11449a2d
+    new: 0818556cd0afe4104139eb094f4112f9781c0f7e
