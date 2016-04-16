@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Sat, 16 Apr 2016 12:43:59 -0000
-Message-Id: <160433560434.22617.2364928823022304856@gitolite.kernel.org>
+Date: Sat, 16 Apr 2016 12:44:55 -0000
+Message-Id: <160433560444.22617.29022670085045685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: acme
 repo: pub/scm/linux/kernel/git/acme/linux
 changes:
   - ref: refs/heads/perf/core
-    old: 9243ae5b28d02dc7d71a4f00c981ef6feaede3f1
-    new: 1ca2dadd932115b8d00652d64a6841f45d40d273
+    old: 1ca2dadd932115b8d00652d64a6841f45d40d273
+    new: ccd62a896ffe3dbd60f3b7570a2b74e4fe030ed6
