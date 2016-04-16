@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 16 Apr 2016 00:40:56 -0000
-Message-Id: <160433560160.22617.1250673228724961381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sat, 16 Apr 2016 01:05:36 -0000
+Message-Id: <160433560171.22617.3683441837289549464@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/work.lookups
-    old: ed782b5a70a016dbfe503089fd5c11dd74953cc4
-    new: e2d622ae5bb50425fe1405db14a7a9fc0096014f
+  - ref: refs/heads/misc
+    old: 1484a62bfc8d8fb794469336949db461f43d3b53
+    new: 0237d1ea51f0e2bc45dec165963ac646d12a7d27
