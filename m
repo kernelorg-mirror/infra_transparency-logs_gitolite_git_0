@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Sun, 17 Apr 2016 11:16:51 -0000
-Message-Id: <160433560836.22617.5494351624645472731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 17 Apr 2016 12:25:22 -0000
+Message-Id: <160433560844.22617.7783682610316913588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/down_write_killable-core-4.5
-    old: b5e50bccc40edf01218784bd14a6f9c2222b638b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 7eb5ca09e48ec671586218ec4f381c43d534f2f4
+    new: eda5ecc0a6b865561997e177c393f0b0136fe3b7
