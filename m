@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 17 Apr 2016 10:04:35 -0000
-Message-Id: <160433560792.22617.11300450283974833009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Sun, 17 Apr 2016 11:15:59 -0000
+Message-Id: <160433560802.22617.1696757061022602674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/testing
-    old: 964d97bdab7d81bb65453d84ed3a51f4605a7e9c
-    new: cfac114cfaa1bad6e3dbd57606c37fb4dad0d89d
+  - ref: refs/heads/down-write-killable-next-v1
+    old: 63e070e5e573777432bc4d84911a277a533be4a1
+    new: 0000000000000000000000000000000000000000
