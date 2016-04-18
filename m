@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 18 Apr 2016 17:05:39 -0000
-Message-Id: <160433561809.22617.1497374989475331601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 18 Apr 2016 17:23:07 -0000
+Message-Id: <160433561817.22617.31379937375340059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 197b5e7b1955e78e07d9d9dded5aa09adb4249ae
-    new: f9d872cec417990fcc63c0148db2718eefa06ad8
+  - ref: refs/heads/topic/davinci
+    old: 0000000000000000000000000000000000000000
+    new: 5f9a50c3e55ee887b7a0ccb68045b92579972b55
+  - ref: refs/heads/topic/hdmi
+    old: 0000000000000000000000000000000000000000
+    new: 09184118a8abae030539469848d475adcc0e5839
