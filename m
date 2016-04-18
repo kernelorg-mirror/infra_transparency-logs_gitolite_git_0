@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Mon, 18 Apr 2016 09:28:17 -0000
-Message-Id: <160433561455.22617.15967656058290970776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 18 Apr 2016 09:37:34 -0000
+Message-Id: <160433561464.22617.16304587585032014321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-next
-    old: d00cd819d7dfb1a24d814457f47ff4d6c7be152c
-    new: c19ca6cb4c0891049009d48a0da79d9e8c475462
-  - ref: refs/heads/master
-    old: 49dc2b7173010792c6923930ffcee84b7094b7de
+  - ref: refs/heads/fixes
+    old: bf16200689118d19de1b8d2a3c314fc21f5dc7bb
     new: c3b46c73264b03000d1e18b22f5caf63332547c9
+  - ref: refs/heads/testing/fixes
+    old: 81949fc3531ff3d597ea19ff367bf69be3ed0d68
+    new: 5505d5254aeb06b94f73f65ba68061b02e959e98
+  - ref: refs/tags/v4.6-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 35c0e46ca81f4d7d67f7b33bb62de42d43c46cb0
