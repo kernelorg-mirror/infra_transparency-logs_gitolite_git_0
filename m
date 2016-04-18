@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 18 Apr 2016 18:55:54 -0000
-Message-Id: <160433561882.22617.2233952824348961209@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 18 Apr 2016 19:03:33 -0000
+Message-Id: <160433561889.22617.14647788370824789672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: d723b38bdbd14d57038ef9fd42bb2c1a3a516cf8
-    new: 8e6cb470bac6b1e7afa4642a40a71f9bcd066242
+  - ref: refs/heads/fix/qspi
+    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pic32-qspi
+    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+    new: 0000000000000000000000000000000000000000
