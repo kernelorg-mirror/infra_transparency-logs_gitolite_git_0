@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 18 Apr 2016 03:50:01 -0000
-Message-Id: <160433561113.22617.6933067955975307144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Mon, 18 Apr 2016 04:04:40 -0000
+Message-Id: <160433561124.22617.11259736371466701653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/wb-buf-throttle
-    old: 84e553768b4986c5945c0ca8a90fa8225dd9397c
-    new: e4fad5066709db34ff35a30cd8d64d9dfaee945a
+  - ref: refs/heads/master
+    old: d2f863be8ae49616055d3b2f2f77b9f4b5c91332
+    new: d88ab7dd40dbb53264a0554d6b04e92dffe0fa4a
