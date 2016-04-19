@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 18 Apr 2016 23:56:28 -0000
-Message-Id: <160433562317.22617.4484513143724890852@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 19 Apr 2016 00:40:12 -0000
+Message-Id: <160433562328.22617.2619842762919874354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/pci-v4.6-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: a5893a89296861fcc098fd8d28edfe7bc15e246e
+  - ref: refs/heads/bleeding-edge
+    old: 1d13fbf43ec4231d3d3f9d23d6844a3824106d6e
+    new: f10503242155b4bc1f4d557f94e1df4bddb32a18
+  - ref: refs/heads/linux-next
+    old: 13a0f867ec009e2261e5e636dd71b124f14771a6
+    new: f10503242155b4bc1f4d557f94e1df4bddb32a18
