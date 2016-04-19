@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 19 Apr 2016 06:19:53 -0000
-Message-Id: <160433562445.22617.12701978978875518160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
+Date: Tue, 19 Apr 2016 06:46:59 -0000
+Message-Id: <160433562453.22617.8937959052574948936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: sumits
+repo: pub/scm/linux/kernel/git/sumits/dma-buf
 changes:
-  - ref: refs/heads/tty-linus
-    old: 0c66940d584d1aac92f6a78460dc0ba2efd3b7ba
-    new: f077b73682910bc7dc9439e50e7b1ad97f28f3f1
+  - ref: refs/heads/for-next
+    old: 8f496d3fcc9df8823e36a023a2fd8b08c7993f4c
+    new: 12566cc35d0e68308bde7aad615743d560cb097b
