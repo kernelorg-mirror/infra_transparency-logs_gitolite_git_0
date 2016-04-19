@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 19 Apr 2016 08:14:54 -0000
-Message-Id: <160433562505.22617.10245472005737308164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 19 Apr 2016 08:41:11 -0000
+Message-Id: <160433562512.22617.7795351102286918639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/testing/next
-    old: 761aa987a847e0e8b9a8d806f1be82217b88b0d3
-    new: 818ec3aba883f58225c9f5a2318cf373263869ed
+  - ref: refs/heads/v4.7-armsoc/drivers
+    old: 4506697d9f8537a8d33e9e002f8efceb32d10757
+    new: 1a9ac75b478d4378e24fd83dd767050cafc1001e
