@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Tue, 19 Apr 2016 14:51:14 -0000
-Message-Id: <160433562768.22617.490430063314722484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Tue, 19 Apr 2016 14:52:04 -0000
+Message-Id: <160433562776.22617.16664006722027530781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 4a710285a8a2c97d13e5ca538801efa86bb75c36
-    new: 9dfcd3a8f55ce1d77cc34298100655cc214b83f5
+  - ref: refs/heads/net-next
+    old: 346410bdb49fe104476789260d6a43989a756e8f
+    new: 441cdf710ec3d6ead5aae43880463ca3e0960e85
