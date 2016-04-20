@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Wed, 20 Apr 2016 19:28:38 -0000
-Message-Id: <160433564542.22617.10356228116325383934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 20 Apr 2016 19:40:43 -0000
+Message-Id: <160433564549.22617.3428539394962577833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/for-next
-    old: 7e6867bf831c71fe0e47438831ae3a94d4c7ab3c
-    new: d50c744ecde7ee3ba4d7ffb0e1c55e7a2f6bbc8e
+    old: 1ef27c516c24d4aefe9bf1c8eafe18435bf2f012
+    new: 695499920489eba7e610bc938921c989a1fd2435
