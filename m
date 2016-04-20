@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 20 Apr 2016 22:05:05 -0000
-Message-Id: <160433564648.22617.5245839677135075169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 20 Apr 2016 22:23:30 -0000
+Message-Id: <160433564658.22617.5114233496590403673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/devm
-    old: 3de27debda75f3db8ab41e411d59291005d96aa9
-    new: 855110a63ad75a1edd91c95c1166e904c9d4a3a6
+  - ref: refs/heads/master
+    old: c7c999cb18da88a881e10e07f0724ad0bfaff770
+    new: 151c37bc29bcbc4b34450c76a8125a5b155520e7
