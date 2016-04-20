@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 20 Apr 2016 12:45:23 -0000
-Message-Id: <160433564109.22617.11474909703173954083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
+Date: Wed, 20 Apr 2016 12:54:05 -0000
+Message-Id: <160433564117.22617.13523598807141976018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: jth
+repo: pub/scm/linux/kernel/git/jth/linux
 changes:
-  - ref: refs/tags/kvms390-20160420
+  - ref: refs/heads/mcb-for-v4.7
     old: 0000000000000000000000000000000000000000
-    new: 473c79ac474d60af1f5229a141a710af87c79f91
+    new: 423ee630003abb0ec5578e4aeec1dbe1152a15bc
