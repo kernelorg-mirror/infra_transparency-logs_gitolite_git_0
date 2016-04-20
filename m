@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Wed, 20 Apr 2016 07:02:13 -0000
-Message-Id: <160433563820.22617.6828470177171719167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
+Date: Wed, 20 Apr 2016 07:08:35 -0000
+Message-Id: <160433563827.22617.9642035331461700602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: mmarek
+repo: pub/scm/linux/kernel/git/mmarek/kbuild
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: b36eba9b4dd4344ed51b8f644049aeac606ccff2
-    new: f151e73cea45b97a5690806f3391d10e547d04d9
+  - ref: refs/heads/kbuild
+    old: ea8daa7b97842aab8507b5b5b1e3226cf2d514a6
+    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+  - ref: refs/heads/kconfig
+    old: 6b87b70c5339f30e3c5b32085e69625906513dc2
+    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+  - ref: refs/heads/misc
+    old: 6ef41e22a320d95a246d45b673aa7247cc1bbf7b
+    new: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
