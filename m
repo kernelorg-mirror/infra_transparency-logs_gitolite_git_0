@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 20 Apr 2016 09:38:36 -0000
-Message-Id: <160433563951.22617.15182419626212678830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Wed, 20 Apr 2016 09:40:48 -0000
+Message-Id: <160433563958.22617.14143283133531828050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/topic/gen3-latest
-    old: 0f6ef8ea491123266a3e12c2a26849e065034022
-    new: 01bb7f3ef961f4670b4168255d15be2b1d61e114
+  - ref: refs/heads/linus
+    old: 47cd30608f3fc3dbb4fdf37300baca911e2dde34
+    new: f709b45ec461b548c41a00044dba1f1b572783bf
