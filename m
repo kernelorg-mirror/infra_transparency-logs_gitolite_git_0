@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 20 Apr 2016 19:05:35 -0000
-Message-Id: <160433564518.22617.18329057235971604823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Wed, 20 Apr 2016 19:09:36 -0000
+Message-Id: <160433564524.22617.14189610980817745389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/master
-    old: 9a0e3eea25d3ab267aff9d4eaed83fbe46d989d0
-    new: 55f058e7574c3615dea4615573a19bdb258696c6
+  - ref: refs/heads/sync
+    old: 5a5e701d61d5066e86c41cc91585b6a14e13a301
+    new: 8de30c9e3eafe97c4ee58ba5bb7b6e9f19d76ea0
