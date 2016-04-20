@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
-Date: Wed, 20 Apr 2016 12:54:05 -0000
-Message-Id: <160433564117.22617.13523598807141976018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 20 Apr 2016 13:14:38 -0000
+Message-Id: <160433564126.22617.5879459028412572594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jth
-repo: pub/scm/linux/kernel/git/jth/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/mcb-for-v4.7
-    old: 0000000000000000000000000000000000000000
-    new: 423ee630003abb0ec5578e4aeec1dbe1152a15bc
+  - ref: refs/heads/v4.7-armsoc/drivers
+    old: 1a9ac75b478d4378e24fd83dd767050cafc1001e
+    new: 69871f4b8985a9c2385e2910eca6832231fe46ea
