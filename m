@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
-Date: Wed, 20 Apr 2016 10:39:25 -0000
-Message-Id: <160433564008.22617.1490060491647953229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 20 Apr 2016 11:16:35 -0000
+Message-Id: <160433564018.22617.11351570594361233079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/stm
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/stm-dev
-    old: 0552cc4b6d8fed5fa1608cc55d47bdea96641d66
-    new: aaa3ca82286d53c5409d2c22204426c9ca419d8c
+  - ref: refs/heads/topic/rcar-sysc-pd-v6
+    old: a9aaa7854aa18ba6cdd7a4e3e7eb6b5c21008018
+    new: c583fb707a62b078ba63391baaaa7f47fd6847b7
