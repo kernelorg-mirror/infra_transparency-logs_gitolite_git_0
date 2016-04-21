@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 21 Apr 2016 22:03:47 -0000
-Message-Id: <160433566145.22617.10327600085843024995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Thu, 21 Apr 2016 22:05:30 -0000
+Message-Id: <160433566151.22617.14377036737666856678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/for-next
-    old: 670939f6a0eb6fcd40e6894d275357851c249a6f
-    new: 67624847297a41710d5bb855673c372cdc196353
+  - ref: refs/heads/master
+    old: 514f21cd4156c68e17f78c1dfd58ced50c1d68ed
+    new: 431a80df9d6ecb0c2d7de4cafa5b154bfca4c4af
