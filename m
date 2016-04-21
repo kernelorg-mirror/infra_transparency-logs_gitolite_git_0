@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Thu, 21 Apr 2016 10:22:39 -0000
-Message-Id: <160433565211.22617.8609395771520879019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Thu, 21 Apr 2016 11:09:48 -0000
+Message-Id: <160433565218.22617.10346285200843161796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/byt_new
-    old: 0000000000000000000000000000000000000000
-    new: 206fd5b488a686d1f5fd5c6219cadd223bb5063e
+  - ref: refs/heads/next
+    old: 320602d406f88ed7e10e41a0a503fcd477107095
+    new: 55b438f538473f5c016be261fe42cf7b27a9d6e5
