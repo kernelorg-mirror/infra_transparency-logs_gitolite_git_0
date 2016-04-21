@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 21 Apr 2016 10:05:12 -0000
-Message-Id: <160433565165.22617.7087983854548319534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Thu, 21 Apr 2016 10:05:48 -0000
+Message-Id: <160433565174.22617.17034769769767331471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/busfreq-next-xu3-vdd-int
-    old: b551d71ac8414d2211e22f5a40f4110443342cf3
-    new: 59cb8f7d6ca3d89ef3e73a70971aa3e4014427b7
+  - ref: refs/heads/next/dt
+    old: 4b7be5e4f8058baf1875cb497117f5164f380558
+    new: b92576d0cb80b879c24381dcc9d0e51cc5b3ed8b
