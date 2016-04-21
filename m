@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 21 Apr 2016 21:09:19 -0000
-Message-Id: <160433566079.22617.7087479473739401031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Thu, 21 Apr 2016 21:11:44 -0000
+Message-Id: <160433566090.22617.15578508080519847354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/v4.7-armsoc/drivers
-    old: 69871f4b8985a9c2385e2910eca6832231fe46ea
-    new: 074c6a422d86fff76e05cf31be25e0eb752e1bd4
+  - ref: refs/heads/rtc-next
+    old: b93d68f0ebd56c9a068d6a59ef268615cc966ebe
+    new: 0861cce100fceea8fbe4d0e6cb94be24dc1aa371
