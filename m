@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 21 Apr 2016 12:16:12 -0000
-Message-Id: <160433565255.22617.14442751479905311606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Thu, 21 Apr 2016 12:41:06 -0000
+Message-Id: <160433565264.22617.573382247210869328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
   - ref: refs/heads/master
-    old: bf75218e45180b957192f08c3fa5d5b147b66c31
-    new: 5f91ed0b5345e132d9fe1fa815bfd968778df5ea
+    old: de478a61389cacafe94dc8b035081b681b878f9d
+    new: e2841ea91611622370f66b4dfaa62599e8850d48
