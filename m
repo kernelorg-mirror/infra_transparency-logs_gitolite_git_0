@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 21 Apr 2016 10:04:41 -0000
-Message-Id: <160433565157.22617.5085640650832343262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 21 Apr 2016 10:05:12 -0000
+Message-Id: <160433565165.22617.7087983854548319534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/locking/urgent
-    old: 89e9e66ba1b3bde9d8ea90566c2aee20697ad681
-    new: fba7cd681b6155e2d93e7862fcd6f970336b83c3
+  - ref: refs/heads/busfreq-next-xu3-vdd-int
+    old: b551d71ac8414d2211e22f5a40f4110443342cf3
+    new: 59cb8f7d6ca3d89ef3e73a70971aa3e4014427b7
