@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Thu, 21 Apr 2016 10:21:59 -0000
-Message-Id: <160433565204.22617.9581762523862052279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
+Date: Thu, 21 Apr 2016 10:22:39 -0000
+Message-Id: <160433565211.22617.8609395771520879019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/firmware
 changes:
-  - ref: refs/heads/master
-    old: 20dfff23da110dc1db507e386f7e80bffaab55b1
-    new: 055cf2b16c45b8cd5f78f065da05da21271408ad
+  - ref: refs/heads/byt_new
+    old: 0000000000000000000000000000000000000000
+    new: 206fd5b488a686d1f5fd5c6219cadd223bb5063e
