@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 21 Apr 2016 14:50:03 -0000
-Message-Id: <160433565466.22617.16031727726856994634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 21 Apr 2016 15:04:14 -0000
+Message-Id: <160433565476.22617.10117984205084185687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/fbdev-fixes-4.6
-    old: 0000000000000000000000000000000000000000
-    new: 0b0e9928e48010936e93b26329a8453751a9c5a1
+  - ref: refs/heads/master
+    old: 66160f9b6380cba88e8b14283cf1fb1cddf75799
+    new: 77856af5bd18965c1b083f7c865c14e63ee583f7
