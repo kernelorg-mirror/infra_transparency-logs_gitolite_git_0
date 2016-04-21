@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 21 Apr 2016 14:49:45 -0000
-Message-Id: <160433565458.22617.12678456802005963124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 21 Apr 2016 14:50:03 -0000
+Message-Id: <160433565466.22617.16031727726856994634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 608e3617f7b64168a5f3f0320e3071793d35b232
-    new: 5c7bc0cbef65dd9de54407b865de4765b56fa36e
+  - ref: refs/tags/fbdev-fixes-4.6
+    old: 0000000000000000000000000000000000000000
+    new: 0b0e9928e48010936e93b26329a8453751a9c5a1
