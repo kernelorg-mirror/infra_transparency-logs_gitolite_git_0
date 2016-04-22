@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 22 Apr 2016 15:29:33 -0000
-Message-Id: <160433567111.22617.12651047523678447376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Fri, 22 Apr 2016 15:32:05 -0000
+Message-Id: <160433567118.22617.955358374381484056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/for-linus
-    old: da4de13e664dd8172e086d28acfdf10d266245ba
-    new: 7b31ec7fe8155f8e9cd5f0b3fc55710da4ee6ce0
-  - ref: refs/heads/for-next
-    old: 73218bcf0bebecea9a90bb291425270e8d5b7ee9
-    new: af6243139919ac0301e68ff430b55b7e8dac0641
+  - ref: refs/heads/topic/reef-v4.6
+    old: 0000000000000000000000000000000000000000
+    new: 305f6409df25ed06105287c35384a1e70e833b1b
