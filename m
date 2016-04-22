@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 22 Apr 2016 07:33:47 -0000
-Message-Id: <160433566525.22617.13456206605357124813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 22 Apr 2016 07:39:19 -0000
+Message-Id: <160433566532.22617.9069229805358545987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/rcar-sysc-for-v4.7
-    old: 839a04d847f5871516f500091519c52dc40fe01d
-    new: c7b4ba9d017a8d80e9852f05ec0252bb7db525dc
+  - ref: refs/heads/timers/urgent
+    old: b7c8b4aac6ea6746b1c49fda0a0563a07203dd26
+    new: 16eeed7e5558a3dcf30f75526a896b2632f299f9
