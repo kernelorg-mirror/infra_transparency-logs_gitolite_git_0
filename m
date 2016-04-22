@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 22 Apr 2016 15:27:41 -0000
-Message-Id: <160433567083.22617.16702708820861284700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 22 Apr 2016 15:28:24 -0000
+Message-Id: <160433567094.22617.5637122898236105427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/pic32-qspi
-    old: 3270ac230f660843a7f7d631746ee2c8ee63f347
-    new: 989ffc7bd6b0f5ea3423631981f87fde495a8acb
-  - ref: refs/heads/topic/orion
-    old: 0000000000000000000000000000000000000000
-    new: 710a1d54452afbc9435bdb3f48f81f6801db14d6
+  - ref: refs/heads/for-linus
+    old: c4f108d1cfe9bddce25fab0c8b5a4e8a308a608e
+    new: ea770678ab281af08787d6cfce69056560d730ef
+  - ref: refs/heads/for-next
+    old: dc2cebcc59dda4e592b6962818df82183ca293b0
+    new: 46ed39ea5fe6691bba1f979f70bd9b848dbe0ed9
