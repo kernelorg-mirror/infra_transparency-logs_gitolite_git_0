@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Fri, 22 Apr 2016 17:20:43 -0000
-Message-Id: <160433567261.22617.181802769026880099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Fri, 22 Apr 2016 18:13:24 -0000
+Message-Id: <160433567272.22617.15867956297266382393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/net-next
-    old: 32c0b9b7a8211d83ef82fc030c3cb2e137e00821
-    new: 6df9c7a06a8454db30121b9890ecd5a544f9710e
+  - ref: refs/heads/devm
+    old: 855110a63ad75a1edd91c95c1166e904c9d4a3a6
+    new: 3024f920eb5f6e60453d035f26ec963c7126f517
