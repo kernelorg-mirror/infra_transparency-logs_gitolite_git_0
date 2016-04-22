@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Thu, 21 Apr 2016 23:33:52 -0000
-Message-Id: <160433566267.22617.4284530921062627261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 22 Apr 2016 00:27:09 -0000
+Message-Id: <160433566274.22617.17960157913233558834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/x86/switch_mm_irq
-    old: 18408e6f37d158f7d81021653fe22f5e5f7adc38
-    new: f19baf759693c9dcae64bbff76189db77cb13398
+  - ref: refs/heads/fixes
+    old: 0b24f7a8d6e0d17bcf24433ce5827841a05b5b46
+    new: 2193a3fd7bc6ffd607c1a791d05d22a4a2282c57
