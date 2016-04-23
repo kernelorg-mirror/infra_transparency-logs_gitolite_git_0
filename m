@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Sat, 23 Apr 2016 00:48:43 -0000
-Message-Id: <160433567583.22617.3600374964749330029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Sat, 23 Apr 2016 02:39:14 -0000
+Message-Id: <160433567590.22617.17785529472016625811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/turbostat
-    old: 844d64d362195e67265412998c6711c99dc4d120
-    new: 850e3663cf71591f638fca8103e1d91c8b708a7c
+  - ref: refs/heads/locking/atomic
+    old: 0000000000000000000000000000000000000000
+    new: 5a2b572f548f4e65757adf1b8f9a7121c9c2e206
