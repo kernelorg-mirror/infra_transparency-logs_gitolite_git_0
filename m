@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sun, 24 Apr 2016 06:40:25 -0000
-Message-Id: <160433567986.22617.8192604809804535806@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Sun, 24 Apr 2016 08:45:07 -0000
+Message-Id: <160433567993.22617.3833117296301434477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/test/hrtimer-fix
-    old: 0000000000000000000000000000000000000000
-    new: 0ed9fcc6486316ad89391ac8d8dae4976a91eb2a
+  - ref: refs/heads/usb-linus
+    old: bf16200689118d19de1b8d2a3c314fc21f5dc7bb
+    new: c3b46c73264b03000d1e18b22f5caf63332547c9
