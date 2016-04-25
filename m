@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/man-pages
-Date: Mon, 25 Apr 2016 22:05:42 -0000
-Message-Id: <160433570019.22617.6901087926584013059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 25 Apr 2016 22:07:30 -0000
+Message-Id: <160433570026.22617.936681744192533993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/man-pages
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/2016-04-25/1
-    old: e0b4236ad3347fd463813b73ecd06ebf8e37ba2a
-    new: 15b2c1516cef549d49efc8308da62548ecc6d68e
+  - ref: refs/heads/tegra/soc
+    old: 0000000000000000000000000000000000000000
+    new: 605aa5e48bfc3dbf0272bc4aac8674e06c19c1b3
