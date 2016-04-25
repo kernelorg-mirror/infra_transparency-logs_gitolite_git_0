@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 25 Apr 2016 20:42:21 -0000
-Message-Id: <160433569789.22617.3184988852218542618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 25 Apr 2016 20:48:08 -0000
+Message-Id: <160433569796.22617.5569993616305222939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/x86/fsgsbase
-    old: 07b350b620539d27c0823112868c6e054ee259af
-    new: ffb9e2a144fb52082db71f3a749b8d08844db2f8
+  - ref: refs/heads/samsung/dt64
+    old: 0000000000000000000000000000000000000000
+    new: afa05e55a047f8aa7c865dde5353d96d136aeab2
