@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 25 Apr 2016 23:24:19 -0000
-Message-Id: <160433570141.22617.4621192830542615134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 25 Apr 2016 23:33:04 -0000
+Message-Id: <160433570148.22617.1435573264871490117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 9c2c8a8d347c56a96138142bdb7498d707829721
-    new: f41717d21af8bab0fb5bde64419f91e621a379af
+  - ref: refs/heads/master
+    old: c3b46c73264b03000d1e18b22f5caf63332547c9
+    new: 02da2d72174c61988eb4456b53f405e3ebdebce4
