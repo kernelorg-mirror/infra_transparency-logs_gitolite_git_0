@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Mon, 25 Apr 2016 22:17:53 -0000
-Message-Id: <160433570055.22617.15190098082320037798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 25 Apr 2016 22:23:15 -0000
+Message-Id: <160433570062.22617.9569858842489025670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/fences
-    old: 6029372f2a52d707e4ce66af972eecf5182ef595
-    new: c1e40244063c74e625b1f82b0dc05d339105a6bc
+  - ref: refs/heads/omap/dt-ti81xx
+    old: 0000000000000000000000000000000000000000
+    new: 5d7e23a79444385d03717dc19cc58dd2d5883052
