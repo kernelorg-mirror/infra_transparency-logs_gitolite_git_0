@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 25 Apr 2016 14:26:25 -0000
-Message-Id: <160433569008.22617.7226731080420054069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 25 Apr 2016 14:28:54 -0000
+Message-Id: <160433569018.22617.16880539968927148396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/draft_cgroups
-    old: 99677d4295f4674f2ce6f092ad5e4af7dba16995
-    new: 6f7643e3f0e9c9b6f3b96ced32339af8fc6db0a3
+  - ref: refs/heads/for-next
+    old: eca999f1db56ff53a57a747f6a87fdf03f3ac443
+    new: 9465a4747f1696525ed8ecebf2eb3e071ac2897c
