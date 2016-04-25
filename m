@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 25 Apr 2016 14:39:05 -0000
-Message-Id: <160433569029.22617.4851013110813201558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Mon, 25 Apr 2016 14:47:37 -0000
+Message-Id: <160433569039.22617.3612824188768139761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/for-4.6/upstream-fixes
-    old: e1123fe975852cc0970b4e53ea65ca917e54c923
-    new: 567a44ecb44eb2584ddb93e962cfb133ce77e0bb
-  - ref: refs/heads/for-next
-    old: f9606ab863ebcef7af1b1fc8c52b34d0ef7fd77c
-    new: e686a7d8e47045d37bc662956051b55c148fd3ea
+  - ref: refs/heads/master
+    old: 8a1805184010b3f5a7a78eee69b94314368e0eef
+    new: 5d7fb6bb92c32d2a17e5ca17858865ec0710c115
