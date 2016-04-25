@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 25 Apr 2016 21:07:19 -0000
-Message-Id: <160433569882.22617.17839951510764373066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 25 Apr 2016 21:14:55 -0000
+Message-Id: <160433569889.22617.12955256229029778136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/v4.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 66ddb3c4430579382992b5226ebd0f893707c08d
-  - ref: refs/tags/v4.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2073bfeaa5ffaf82c23112898bfcfff89199a67d
-  - ref: refs/tags/v4.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 35c0e46ca81f4d7d67f7b33bb62de42d43c46cb0
-  - ref: refs/tags/v4.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 8ef3ad9a813abdf0817acb0b2be30be70bf25a9b
+  - ref: refs/heads/master
+    old: 557fc4a098039cf296fe33f118bab99a925fd881
+    new: 5a5f0792e98bdc8d2db89d1d49cb078fd836c1fa
