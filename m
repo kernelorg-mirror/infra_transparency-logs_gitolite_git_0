@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 25 Apr 2016 14:28:54 -0000
-Message-Id: <160433569018.22617.16880539968927148396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 25 Apr 2016 14:39:05 -0000
+Message-Id: <160433569029.22617.4851013110813201558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
+  - ref: refs/heads/for-4.6/upstream-fixes
+    old: e1123fe975852cc0970b4e53ea65ca917e54c923
+    new: 567a44ecb44eb2584ddb93e962cfb133ce77e0bb
   - ref: refs/heads/for-next
-    old: eca999f1db56ff53a57a747f6a87fdf03f3ac443
-    new: 9465a4747f1696525ed8ecebf2eb3e071ac2897c
+    old: f9606ab863ebcef7af1b1fc8c52b34d0ef7fd77c
+    new: e686a7d8e47045d37bc662956051b55c148fd3ea
