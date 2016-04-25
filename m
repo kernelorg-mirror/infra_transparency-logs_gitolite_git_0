@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/man-pages
-Date: Mon, 25 Apr 2016 21:35:48 -0000
-Message-Id: <160433569937.22617.7329894954658644118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 25 Apr 2016 21:43:51 -0000
+Message-Id: <160433569947.22617.16746391834908467830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/man-pages
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/2016-04-25/1
-    old: 0000000000000000000000000000000000000000
-    new: e75f017b7ec1df41781802673c0a2f4f6d0eeeae
+  - ref: refs/heads/bleeding-edge
+    old: e2889e8a5874a61e87741bc189ba3a80efc9bb27
+    new: 899566da44ee00f199b408d86e7414fefcf0a97f
+  - ref: refs/heads/linux-next
+    old: bd921b55cf8e9962166680f6b89018e3921086d8
+    new: 899566da44ee00f199b408d86e7414fefcf0a97f
