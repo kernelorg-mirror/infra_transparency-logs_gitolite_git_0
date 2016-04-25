@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 25 Apr 2016 08:58:17 -0000
-Message-Id: <160433568560.22617.9960925189789735801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 25 Apr 2016 09:02:43 -0000
+Message-Id: <160433568568.22617.2028546998543735118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/for-curr
-    old: d9676fa152c83b82137af950b1d4f629045d90c9
-    new: da67e68c0e4601e87612918496fd8c7d72795e50
+  - ref: refs/heads/master
+    old: bfb16c94ad8dd1314415cddf2ffe2b9b8df5d0f4
+    new: a25581736668315181ef7fb5d9311efbd2004cd6
