@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 26 Apr 2016 15:56:04 -0000
-Message-Id: <160433571305.22617.14101482657902841489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 26 Apr 2016 16:02:38 -0000
+Message-Id: <160433571313.22617.7624067474679560692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/kvm-arm64/new-vgic-test
-    old: 2a5839d85651d05f23d704e32a7b6c8aa3d6bee6
-    new: e0f143cca7bcce9cdd356b4bc07791f348aeb5f8
+  - ref: refs/heads/for-mingo
+    old: ef28849c7c40e69e213b69812ddbd8d64d831e17
+    new: dcd36d01fb3f99d1d5df01714f6ccbe3fbbaf81f
