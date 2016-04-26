@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 26 Apr 2016 11:41:40 -0000
-Message-Id: <160433570954.22617.16935294266057956053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
+Date: Tue, 26 Apr 2016 11:47:20 -0000
+Message-Id: <160433570962.22617.10443537276639614067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mmarek
+repo: pub/scm/linux/kernel/git/mmarek/kbuild
 changes:
-  - ref: refs/heads/oxnas/soc
-    old: 0000000000000000000000000000000000000000
-    new: e557959d5599037899dd974f4a79419c664dcf79
+  - ref: refs/heads/for-next
+    old: 4bf284b27780335e827a1e39262ff664db6e548c
+    new: 867853145cea25491054ef067ff8af8946f37e2d
+  - ref: refs/heads/kbuild
+    old: b42841b7bb6286da56b4fa79835c27166b7e228b
+    new: 2441e78b19192cd9ea1ce93027a5732a2117f026
