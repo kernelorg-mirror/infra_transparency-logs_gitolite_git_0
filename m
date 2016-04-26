@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 26 Apr 2016 12:10:08 -0000
-Message-Id: <160433570984.22617.4717303285593407299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 26 Apr 2016 12:10:33 -0000
+Message-Id: <160433570994.22617.8320849884765904766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/rawhide
-    old: d266d0dbcbc9d753e81b68f7a8cfedf67c941348
-    new: 779217dfa6481ee456933697652bd42926e3ddc7
-  - ref: refs/tags/kernel-4.6.0-0.rc5.git0.1.fc25
+  - ref: refs/heads/renesas/rcar-sysc2
     old: 0000000000000000000000000000000000000000
-    new: 779217dfa6481ee456933697652bd42926e3ddc7
+    new: 23f1e2ecdecee9f2ec45de0a468b82bb1f7f3ca2
+  - ref: refs/heads/renesas/pci-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 350a73b4f896e620216d8e9429bbac16d89da8b0
+  - ref: refs/heads/hisi/config
+    old: 0000000000000000000000000000000000000000
+    new: 2b905d3a8d7e40c3486abbf585419fafa220a8f8
+  - ref: refs/heads/oxnas/dt
+    old: 0000000000000000000000000000000000000000
+    new: 0767a5cb425374aafa89d33d6b1190a01d7f6b0e
