@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 26 Apr 2016 15:50:01 -0000
-Message-Id: <160433571284.22617.355501574921371109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 26 Apr 2016 15:50:59 -0000
+Message-Id: <160433571291.22617.10421156748849195815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/wb-buf-throttle
-    old: e26e88f9c125a9cd6d3df0087386992183c1f47e
-    new: 3fdbde61dc33b0265dfbc190a18fd1377cd630cb
+  - ref: refs/heads/x86/urgent
+    old: 0000000000000000000000000000000000000000
+    new: 59bd15f7f4b56b633a611b7f70876c6d2ad01a98
