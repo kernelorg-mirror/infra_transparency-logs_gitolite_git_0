@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 26 Apr 2016 06:08:48 -0000
-Message-Id: <160433570540.22617.8816967772569780134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 26 Apr 2016 06:20:58 -0000
+Message-Id: <160433570547.22617.11242032650494896416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/draft_cgroups
-    old: 6f7643e3f0e9c9b6f3b96ced32339af8fc6db0a3
-    new: 8638ea2c0d6adf1d71f00a785f329e19e7c69566
+  - ref: refs/heads/for-next
+    old: f41717d21af8bab0fb5bde64419f91e621a379af
+    new: 4d0c97780d285aad6371b70a44d33ac92f703921
+  - ref: refs/heads/next/drivers
+    old: c5f9d6b1379a4584b47dd80271ab3a6883f979a9
+    new: 2b9cf18982b0ba7317f258663560e181594a9bf8
