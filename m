@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 26 Apr 2016 10:34:59 -0000
-Message-Id: <160433570855.22617.5340471336342824259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Tue, 26 Apr 2016 10:36:00 -0000
+Message-Id: <160433570863.22617.6967807897198756143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
-  - ref: refs/heads/for-next
-    old: b80a3dc27db32a4b9efa67aad91ffd220f444091
-    new: 36d860c6039edaeb6fbece09c13fa4257e77717b
+  - ref: refs/heads/master
+    old: a163f2cb393d9d71cad57bfe6a8c7f452a478fb4
+    new: 6cd54fc60cc9d307c09bd2675f410c1086050e7d
