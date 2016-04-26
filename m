@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 26 Apr 2016 10:20:06 -0000
-Message-Id: <160433570735.22617.12725673050435461243@gitolite.kernel.org>
+Date: Tue, 26 Apr 2016 10:21:02 -0000
+Message-Id: <160433570744.22617.15287051601101453864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,12 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 1fcfa002044e74dcd44a66fe93287461592399b4
-    new: fb2212bf9ee7db947febf7961e4ea8f7db00fbc8
-  - ref: refs/tags/renesas-drivers-2016-04-26-v4.6-rc5
+  - ref: refs/heads/clk-renesas-for-v4.7
+    old: 2066390ad47b374f3d35075a32325b47d15bf735
+    new: 1d60e9385af268a1e5104f68ce89a6db8d6c0cd1
+  - ref: refs/heads/topic/salvator-x-ipmmu-rfc-v3-rebased2
     old: 0000000000000000000000000000000000000000
-    new: 706b0ee46c64b57d8810a90f2020e8bd09ef17a7
-  - ref: refs/tags/renesas-devel-20160426-v4.6-rc5
+    new: aa9e81bd2ae000c58f0f96ec2ff406e72b95cf49
+  - ref: refs/heads/topic/salvator-x-hdmi-prototype-v1-rebased3
     old: 0000000000000000000000000000000000000000
-    new: a633ba36451879f16ef7fc6e5d03093491df8687
-  - ref: refs/tags/v4.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 8ef3ad9a813abdf0817acb0b2be30be70bf25a9b
+    new: 098db6224ca22f299d93588c9a459e5c50cc5aee
