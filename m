@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 26 Apr 2016 10:11:48 -0000
-Message-Id: <160433570697.22617.16116120376280424694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 26 Apr 2016 10:15:30 -0000
+Message-Id: <160433570706.22617.796233622780048777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/for-next/mps2-defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 22978eae57b09eceb401acb3d354df69c308804f
+  - ref: refs/heads/misc-next
+    old: 21fa6229c3e0b16e676c11644523e527f2b966e6
+    new: 0000000000000000000000000000000000000000
