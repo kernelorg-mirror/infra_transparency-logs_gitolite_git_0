@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 26 Apr 2016 21:14:53 -0000
-Message-Id: <160433572079.22617.8127686980279881880@gitolite.kernel.org>
+Date: Tue, 26 Apr 2016 21:15:02 -0000
+Message-Id: <160433572086.22617.12139612957691974265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/no-android
-    old: db4b92060daef6d0f3459d05e37998d38ac86f8f
-    new: 2e51b1ea3eed40f0ca6880cc3ea693986f7b156c
+  - ref: refs/heads/seccomp/arm-2phase
+    old: 0350f910aeeff12c735b8597bad1615951728ab8
+    new: a30b4642a98e0a857c7f4c7e9231bc036a3643b5
