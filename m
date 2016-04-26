@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 26 Apr 2016 21:13:48 -0000
-Message-Id: <160433572018.22617.196582726843457761@gitolite.kernel.org>
+Date: Tue, 26 Apr 2016 21:13:56 -0000
+Message-Id: <160433572025.22617.8303787357954326147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/mmap-clear-setid/delayed
-    old: f01bbfb8452e203b14d683f526cb3e26d1a67e37
-    new: a8b71f283006a7f3be470898fcf9494cfb9d2b95
+  - ref: refs/heads/mmap-clear-setid/mprotect-restart
+    old: 6a4f9116c51cf3dd3217bd4f07249ce43f67aa91
+    new: d3568bf26ef551d7b8333022b3816dd91d29495f
