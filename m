@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 27 Apr 2016 08:43:46 -0000
-Message-Id: <160433572846.22617.15180260206419713038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Wed, 27 Apr 2016 08:44:58 -0000
+Message-Id: <160433572854.22617.10491734660833271442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/tags/samsung-dt-exynos-srom-fixup-4.7
-    old: 0000000000000000000000000000000000000000
-    new: b110c327d69744f4a090f76d861895212b324d2c
+  - ref: refs/heads/for-next
+    old: 8fe889274c7a4d95c3e2d06f87ead499ea6faa2d
+    new: a8950e49bd241dc9ad90c24e92e23e95dbe9f018
