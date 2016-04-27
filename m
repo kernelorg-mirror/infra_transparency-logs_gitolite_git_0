@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 27 Apr 2016 16:34:34 -0000
-Message-Id: <160433573373.22617.14602340929591337835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 27 Apr 2016 16:35:08 -0000
+Message-Id: <160433573381.22617.14200743444310782227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/arizona
-    old: 2ab8e744a437d39619b323d7303fa2e6513274b2
-    new: 56574d541f93cf8c9449f9ecadc83d97323cfcec
-  - ref: refs/heads/topic/topology
-    old: 67d1c21e37301ca3cea3705951950ce21f2723e1
-    new: 06eb49f72fa57f5a49acdf9f4af84d2d326513b3
-  - ref: refs/heads/topic/atmel
+  - ref: refs/heads/fix/axp20x
+    old: 8d4d5c3a7c25e69075e60e5e70c1e05c205aef89
+    new: a2262e5a12e05389ab4c7fc5cf60016b041dd8dc
+  - ref: refs/heads/topic/rk808
+    old: 4a5ed8c1adc39f86a2887183c71b007bc962fdce
+    new: 129d7cf98f5c739014ae5aa0311e48f6a64b0758
+  - ref: refs/heads/topic/supply
+    old: c438b9d017362b65f6b1a9e54f7f35e7f873dc7c
+    new: 45389c47526d1eca70f96872c172aea0941e8520
+  - ref: refs/heads/topic/axp20x
     old: 0000000000000000000000000000000000000000
-    new: 80833ff0eea693d8e0c3305a869159a64141fdad
-  - ref: refs/heads/topic/dmaengine
-    old: 0000000000000000000000000000000000000000
-    new: 73fe01cfb3babff01748a9fbc95cc3ea2079cc7f
-  - ref: refs/heads/topic/tas5270
-    old: 0000000000000000000000000000000000000000
-    new: bd023ada36a66fe3d2fde619926b49b9a0428133
+    new: 05195ed3ec96926388d253608a40d7f2b4b07413
