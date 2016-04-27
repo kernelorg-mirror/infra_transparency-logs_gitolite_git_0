@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 27 Apr 2016 06:57:57 -0000
-Message-Id: <160433572776.22617.7123222653348063746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 27 Apr 2016 07:07:02 -0000
+Message-Id: <160433572784.22617.8988442208838909961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: a9f10f32e968a94608c85351d6b3d0bfcc5bfdaa
-    new: 29fab3a5a2a1e818385271cfe29db98438191a79
-  - ref: refs/tags/next-20160427
-    old: 2a91e1ac2143ef0b59437fb46771e926000347a9
-    new: 7a1eedbaaf039b9917e048f0f90e424d4a0507df
+  - ref: refs/heads/next
+    old: 9b091556a073a9f5f93e2ad23d118f45c4796a84
+    new: da20dfe6b50ea4c1a82797b7ee8655a370535d73
