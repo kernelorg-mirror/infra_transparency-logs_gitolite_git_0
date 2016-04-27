@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Wed, 27 Apr 2016 19:48:34 -0000
-Message-Id: <160433573614.22617.18086697730458836529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+Date: Wed, 27 Apr 2016 19:56:05 -0000
+Message-Id: <160433573622.22617.17788951048133926027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/release/LinuxCore18
-    old: 9b0e0a353409c95511c88e51c5007a3aa2696dee
-    new: 6583b8e0acddd651dcc4e8234d3452a368d5d530
+  - ref: refs/heads/linux-3.4.y
+    old: 604c577ee066985fd7765f7bedbf043df0d0ba8d
+    new: 5b2523fc731f68cb48ca3d82f3ef2952a61ae5ba
