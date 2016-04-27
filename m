@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 27 Apr 2016 03:00:23 -0000
-Message-Id: <160433572578.22617.9680155134174181497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Wed, 27 Apr 2016 03:00:52 -0000
+Message-Id: <160433572585.22617.16924894979193990674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/for-next
-    old: 9f14a90252b3e8f5b7266efa96907e945254add7
-    new: ca2c44b4980ce7528c021ab9d19dd896ddb3cd91
+  - ref: refs/tags/v4.6-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 35c0e46ca81f4d7d67f7b33bb62de42d43c46cb0
