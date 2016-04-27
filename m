@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Wed, 27 Apr 2016 17:16:15 -0000
-Message-Id: <160433573495.22617.12736531897421499057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 27 Apr 2016 17:17:42 -0000
+Message-Id: <160433573504.22617.6390832431758903747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/v4.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 35c0e46ca81f4d7d67f7b33bb62de42d43c46cb0
-  - ref: refs/tags/v4.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 8ef3ad9a813abdf0817acb0b2be30be70bf25a9b
+  - ref: refs/heads/to-build
+    old: 22a4aa31981cc5345fe7ea653595190cbeaa13e7
+    new: 806fdcce017dc98c4dbf8ed001750a0d7d2bb0af
