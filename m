@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Wed, 27 Apr 2016 09:13:44 -0000
-Message-Id: <160433572926.22617.8714662232407305843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 27 Apr 2016 09:24:11 -0000
+Message-Id: <160433572936.22617.4052347502203222573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/stable-3.12
-    old: 4a710285a8a2c97d13e5ca538801efa86bb75c36
-    new: 0fd090c8b6c1f72165fc14bf2984508497a8ad10
-  - ref: refs/tags/v3.12.59
-    old: 0000000000000000000000000000000000000000
-    new: af5c1d04bfc8f073f20e849773fe92f2b24449fe
+  - ref: refs/heads/for-4.7/upstream
+    old: 95d1c8951e5bd50bb89654a99a7012b1e75646bd
+    new: 282bf1fe6dca4b768d6bedc14aea1b82c36241c1
+  - ref: refs/heads/for-next
+    old: e686a7d8e47045d37bc662956051b55c148fd3ea
+    new: a299086f23d12cd7d117b6b2bb45829194a0a561
