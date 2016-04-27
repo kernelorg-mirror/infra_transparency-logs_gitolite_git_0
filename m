@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 27 Apr 2016 06:26:00 -0000
-Message-Id: <160433572742.22617.19807549648879159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 27 Apr 2016 06:37:37 -0000
+Message-Id: <160433572750.22617.16235090800392672878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 7553c7e68fd144643e74a279ef51b74a15214071
-    new: 2fc5ddaa3f1f1d7a1f7f455e287e97bf298ab8d7
+  - ref: refs/heads/akpm-base
+    old: 7ddd42d37de384bf4a37fdd764505375148c7577
+    new: 68ed2011f4c46e154ef9a50dbf6f17a82558f4a0
+  - ref: refs/heads/master
+    old: 1ed5c5d25f58fcdc4bf93f1541871b6661f35c75
+    new: a9f10f32e968a94608c85351d6b3d0bfcc5bfdaa
+  - ref: refs/tags/next-20160127
+    old: ca72b4565d601f8fa81a8492f9470c4ea99183f3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20160427
+    old: 0000000000000000000000000000000000000000
+    new: 2a91e1ac2143ef0b59437fb46771e926000347a9
