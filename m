@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Wed, 27 Apr 2016 15:36:30 -0000
-Message-Id: <160433573237.22617.12875929298606626826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 27 Apr 2016 15:39:46 -0000
+Message-Id: <160433573248.22617.6639646569287736572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/at91-dt2
-    old: 722fb46efe5c11d666250baec72333d0f24b61c8
-    new: 19d3f9ab91f13d9ee16215373c4bf0aa5061f7b6
+  - ref: refs/heads/master
+    old: e9bdd4e8143d131d69d09c8a04ea9ba1ff6c874a
+    new: 0b35d7d8bea10147189fa0db250095c21614d4ae
