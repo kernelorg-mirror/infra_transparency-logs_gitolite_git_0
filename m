@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
-Date: Wed, 27 Apr 2016 08:44:58 -0000
-Message-Id: <160433572854.22617.10491734660833271442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Wed, 27 Apr 2016 08:54:25 -0000
+Message-Id: <160433572862.22617.15470065466676463701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lftan
-repo: pub/scm/linux/kernel/git/lftan/nios2
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/for-next
-    old: 8fe889274c7a4d95c3e2d06f87ead499ea6faa2d
-    new: a8950e49bd241dc9ad90c24e92e23e95dbe9f018
+  - ref: refs/heads/master
+    old: 8f815cdde3e550e10c2736990d791f60c2ce43eb
+    new: e6436be21e77e3659b4ff7e357ab5a8342d132d2
