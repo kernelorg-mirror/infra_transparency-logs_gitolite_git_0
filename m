@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 28 Apr 2016 17:48:47 -0000
-Message-Id: <160433575100.22617.3309626323846042534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 28 Apr 2016 17:49:24 -0000
+Message-Id: <160433575111.22617.10154494029467642249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/hda
-    old: 0000000000000000000000000000000000000000
-    new: 9fc7c862e78ba8bec142935673227f2463aa05a5
+  - ref: refs/heads/locking-urgent-for-linus
+    old: fba7cd681b6155e2d93e7862fcd6f970336b83c3
+    new: 75dd602a5198a6e5f75534db52b6e6fbaabb33d1
