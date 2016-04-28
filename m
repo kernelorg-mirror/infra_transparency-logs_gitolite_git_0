@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/kvm-mips
-Date: Thu, 28 Apr 2016 17:07:44 -0000
-Message-Id: <160433575055.22617.10569825185097218680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 28 Apr 2016 17:28:38 -0000
+Message-Id: <160433575062.22617.6836607123323580664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/kvm-mips
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/v4.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 35c0e46ca81f4d7d67f7b33bb62de42d43c46cb0
+  - ref: refs/heads/for-chris-4.7-20160428
+    old: afb8a58bc414cd1ef37d807ab1957f6bb3771603
+    new: 823e91f625f851cf097a5ee198013e84c8addc90
