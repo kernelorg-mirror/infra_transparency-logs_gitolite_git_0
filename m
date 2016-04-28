@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Thu, 28 Apr 2016 08:57:25 -0000
-Message-Id: <160433574393.22617.8242682280578202582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Thu, 28 Apr 2016 09:01:59 -0000
+Message-Id: <160433574404.22617.17220823866338552099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/heads/byt
-    old: 0000000000000000000000000000000000000000
-    new: 0f88c5908464ed25ee8f579f45e8412796fb7b9c
+  - ref: refs/heads/for-next
+    old: dc5a533f91305f91645513abde2da52026385a04
+    new: 52bbe141f37f093e2c612e97c40d27422e5a1fdf
