@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Thu, 28 Apr 2016 14:27:35 -0000
-Message-Id: <160433574774.22617.18001061804634924024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Thu, 28 Apr 2016 14:42:23 -0000
+Message-Id: <160433574783.22617.9537101698928682399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/tags/socfpga_dts_for_v4.7_part_2
-    old: 0000000000000000000000000000000000000000
-    new: 12bd5e292a440d396c2dae78e3be510abf5b18df
+  - ref: refs/heads/sync
+    old: 0707ba274c8b9b63413292ad94be196cd9394fc0
+    new: 418784b29d2607afca5e4e9b3433338d41cb87b5
