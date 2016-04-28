@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Wed, 27 Apr 2016 23:58:50 -0000
-Message-Id: <160433574132.22617.17426141735613532682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Thu, 28 Apr 2016 00:35:39 -0000
+Message-Id: <160433574140.22617.51919895021560206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/amlogic/wip/pinctrl
+  - ref: refs/heads/func_compat_fix
     old: 0000000000000000000000000000000000000000
-    new: 3183e953e415bf75ef2412cf912d0f491ee2380a
+    new: 749c22e7432660d091d6b71d98d0d10f776e2b29
