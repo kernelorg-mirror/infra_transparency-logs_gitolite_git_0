@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 28 Apr 2016 10:49:48 -0000
-Message-Id: <160433574505.22617.14007402919184229614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 28 Apr 2016 12:00:12 -0000
+Message-Id: <160433574513.22617.2615550273310232589@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/master
-    old: f28f20da704d399fb1e4d8838ffd697a357d9cc8
-    new: b75a2bf899b668b1d52de8846aafdbcf81349c73
+  - ref: refs/tags/mmotm-2016-04-27-15-21
+    old: 0000000000000000000000000000000000000000
+    new: 43cb64ba668f32c3ed14f0a2837d2402d0bf025f
