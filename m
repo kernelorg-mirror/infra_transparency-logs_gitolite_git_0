@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
-Date: Fri, 29 Apr 2016 18:48:26 -0000
-Message-Id: <160433576965.22617.11282414033932063567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 29 Apr 2016 18:53:37 -0000
+Message-Id: <160433576973.22617.13957269677804636351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/20160430-sysdata-api-v2
-    old: 0000000000000000000000000000000000000000
-    new: 636c6fb5eef7205e1c2e9b8cbbb38674b5b97a52
+  - ref: refs/heads/dm-4.7
+    old: 3ff6a535b994e22dac5d38afd0171a35fbb52ddb
+    new: 0222c76e96163355620224625c1cd80991086dc7
