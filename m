@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 29 Apr 2016 08:58:28 -0000
-Message-Id: <160433576108.22617.3904846957543054586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 29 Apr 2016 09:07:40 -0000
+Message-Id: <160433576115.22617.10867110443561242715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/since-4.5
-    old: 81cc2e6f1e8bd81ebc7564a3cd3797844ee1712e
-    new: e2eae362f4763ee311c6d3f3d5069ab74664a585
+  - ref: refs/heads/next
+    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
+    new: c471df347f8027deb92d9dcb7e77cdcc2aebe7ad
