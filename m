@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 29 Apr 2016 16:17:05 -0000
-Message-Id: <160433576785.22617.10926850226824816634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Fri, 29 Apr 2016 16:34:39 -0000
+Message-Id: <160433576797.22617.150151657987784672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/tags/tegra-for-4.7-defconfig
+  - ref: refs/heads/sunxi/dt-for-4.7
+    old: 541ac1554e1269c4462a2166992d87b752abda64
+    new: b52e345d43cfe9214fecfa92375525a086d39581
+  - ref: refs/tags/sunxi-dt-for-4.7
     old: 0000000000000000000000000000000000000000
-    new: a3802334e281645dac40281b796e0911e8a11473
+    new: b8c7de3af92ac7ceff4d4b5b243e3967d7fcbc4f
