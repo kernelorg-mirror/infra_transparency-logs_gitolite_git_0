@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
-Date: Fri, 29 Apr 2016 02:13:22 -0000
-Message-Id: <160433575774.22617.1733655025054043178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 29 Apr 2016 02:15:03 -0000
+Message-Id: <160433575782.22617.8268842660484854351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/20160428-sysdata-api-v1
-    old: 0000000000000000000000000000000000000000
-    new: aa8104a0e6553f440e8a8cb5591c8ae2cf17413b
+  - ref: refs/heads/master
+    old: b75a2bf899b668b1d52de8846aafdbcf81349c73
+    new: 6fa9bffbccb91e07519e1deb05e001d191f0df43
