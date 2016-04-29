@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 29 Apr 2016 10:57:05 -0000
-Message-Id: <160433576384.22617.576175565201021799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Fri, 29 Apr 2016 10:57:32 -0000
+Message-Id: <160433576393.22617.269745448260878900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/xen/tip
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/linux-next
-    old: 3a61cfdd47c47acc1ca9021912bee733be23e88e
-    new: d2c6bd8d625970033e722a766be4a444fa326dc3
+  - ref: refs/tags/davinci-for-v4.7/dt-part2
+    old: 0000000000000000000000000000000000000000
+    new: 1eb739a5e04480a3a0823b58e03338add0fbafba
