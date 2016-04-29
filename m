@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Fri, 29 Apr 2016 15:29:54 -0000
-Message-Id: <160433576704.22617.13729330635084740941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Fri, 29 Apr 2016 15:37:04 -0000
+Message-Id: <160433576711.22617.13541888910796710229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/master
-    old: 1a186f65ebf903e40f7dbb96ba2043ccec7ef777
-    new: 439e259835d8b2788ca28c1dbe06badbd178dccf
+  - ref: refs/heads/f2fs-dev
+    old: d7890a017778c0b481d6a49702f2bd30061cfe26
+    new: 6a30b320ee81c27a78f3ddbc38200c35043ebdd2
