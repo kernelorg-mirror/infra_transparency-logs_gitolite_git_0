@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Mon, 02 May 2016 17:14:49 -0000
-Message-Id: <160433580559.22617.7646224926685708888@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 02 May 2016 17:20:33 -0000
+Message-Id: <160433580569.22617.8228568197382604783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/md/4.6-rc6-fix
-    old: 0000000000000000000000000000000000000000
-    new: b8a0b8e94648179b92191e5cf4fd3c4379b31cc4
+  - ref: refs/heads/master
+    old: 50d5d2bd1d4273f1417135965a151e13f1f061c4
+    new: 582a1db98892ef4c1f34c7338b272331994d44ab
