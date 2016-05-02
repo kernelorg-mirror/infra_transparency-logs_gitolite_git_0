@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
-Date: Mon, 02 May 2016 13:41:18 -0000
-Message-Id: <160433580160.22617.15506490423842340615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 02 May 2016 13:46:24 -0000
+Message-Id: <160433580171.22617.16135315875013135535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 7688a98fa974b61e6188c4cc4ab3baba71007072
-    new: 45da70cef39ae40456156c3ce2e4f97e4eecf1c8
+  - ref: refs/heads/queue
+    old: 1f644a737340592a7c20a7c525e8d279e9a4f119
+    new: f24632475d4ffed5626abbfab7ef30a128dd1474
