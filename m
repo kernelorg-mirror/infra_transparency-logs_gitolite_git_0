@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Mon, 02 May 2016 19:51:08 -0000
-Message-Id: <160433580831.22617.4786256573320958470@gitolite.kernel.org>
+Date: Mon, 02 May 2016 19:51:24 -0000
+Message-Id: <160433580840.22617.14368361305528752349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
