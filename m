@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 02 May 2016 00:06:40 -0000
-Message-Id: <160433579307.22617.4741038358357568122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 02 May 2016 00:13:22 -0000
+Message-Id: <160433579316.22617.5447963611344457703@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/40GbE
-    old: 47d3483988f649739ad8d6462eaa1723e5d077c3
-    new: 1c7b4a23d12f63a2864c2a67ad96e74d0dbbf39c
+  - ref: refs/heads/for-next
+    old: 7d2dbb9faf05c0c0dd211ce8335b46e762ffc4bd
+    new: 30b972e0d7264e139b38d8aef170a3c449d5160d
