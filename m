@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Mon, 02 May 2016 13:51:09 -0000
-Message-Id: <160433580195.22617.8156013777123696710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 02 May 2016 14:00:30 -0000
+Message-Id: <160433580207.22617.11558740800231089565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/master
-    old: 350563bf794b0fc404f0952fac7fa6cbba4987ec
-    new: b70aa412d77078c2afa3dd4dc40f47206062447d
+  - ref: refs/heads/regulatory
+    old: 531847a87391101d068528a6aa95f3e426ac2378
+    new: 1537698875e3d1680d50d42d64d7851501f33cb9
