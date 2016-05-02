@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 02 May 2016 09:52:07 -0000
-Message-Id: <160433579851.22617.13059914683996147875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 02 May 2016 10:12:41 -0000
+Message-Id: <160433579862.22617.2051612107763629202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/topic/tegra
-    old: 05e866b42e65c2f68dea7fc7be4fcf534f4d8a12
-    new: 00ef4490ebfa417094014d19b1e56fde0b6c1685
+  - ref: refs/heads/perf/core
+    old: 03d85a63ee3e2d3a43460f936b86334b32f88c89
+    new: 72b503e3fbeed2002e31aec40fe4a48dadc8f435
