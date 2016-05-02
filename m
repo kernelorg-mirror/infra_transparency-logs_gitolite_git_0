@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 02 May 2016 15:38:51 -0000
-Message-Id: <160433580362.22617.5983219554557693936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 02 May 2016 15:44:46 -0000
+Message-Id: <160433580371.22617.6254469999275731897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/rcu/dev
-    old: f55c2ffb4e105fa0450fe495788765dffc4b752e
-    new: 72a616bf7f99b2ef4f211f73c6def7fa884d6ca4
-  - ref: refs/heads/rcu/next
-    old: f55c2ffb4e105fa0450fe495788765dffc4b752e
-    new: 72a616bf7f99b2ef4f211f73c6def7fa884d6ca4
+  - ref: refs/heads/usb-linus
+    old: 550af790882f82ed24bb6d75557c2b117a7a0c9d
+    new: 9be427efc764464fbcbc1ca3f0d34f575cb0f037
