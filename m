@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Tue, 03 May 2016 17:03:42 -0000
-Message-Id: <160433582597.22617.9102612569535417532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 03 May 2016 17:13:54 -0000
+Message-Id: <160433582604.22617.5327179761269041024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/ofono/ofono
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/1.18
+  - ref: refs/heads/topic/ipoib-device-address
     old: 0000000000000000000000000000000000000000
-    new: e19919b8ec0b4c0817dd1f16b35efe1f56e17ee8
+    new: cc0f9cb01ae2b3e5b427283d7e0a4dc40ea33ee0
