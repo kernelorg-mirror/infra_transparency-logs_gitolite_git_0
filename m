@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Tue, 03 May 2016 10:30:11 -0000
-Message-Id: <160433581978.22617.5496774933694989158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 03 May 2016 10:58:49 -0000
+Message-Id: <160433581988.22617.10803604068681683629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/for-v4.7-late/dts-exynos-devfreq
-    old: b5f69fc5f6f2f4186de6fea4c81f2cdbcfffb0c2
-    new: 3f2129fd0daeaf9e60a51f9ebd2d9faabb437308
+  - ref: refs/heads/queue
+    old: d4b9e0790aa764c0b01e18d4e8d33e93ba36d51f
+    new: a53d892dfb6f14f77c508e1027f5e1bdb400fd23
