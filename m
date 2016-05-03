@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 03 May 2016 15:12:39 -0000
-Message-Id: <160433582372.22617.13956953069956459869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Tue, 03 May 2016 15:12:31 -0000
+Message-Id: <160433582382.22617.9766160822191076513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/imx-defconfig64-4.7
-    old: 0000000000000000000000000000000000000000
-    new: b6bc9d60e7f80a2cc11f5dbde368ff593c0b3ae3
+  - ref: refs/heads/f2fs-dev
+    old: 14939e8e675e4e8c5ca00c1320f99d381c0a2fbf
+    new: 376c33fc62dc5f90bc6f11fa5e1876c5a94ae4aa
