@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Tue, 03 May 2016 14:06:04 -0000
-Message-Id: <160433582248.22617.323172097911010447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 03 May 2016 14:32:35 -0000
+Message-Id: <160433582255.22617.16354327868660499900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: efbec135f11d6f14f40806935827c53d8889f59b
-    new: 9a6462763b170bd22be707d5d9e2b8ba8cc4028e
-  - ref: refs/heads/master
-    old: 7027c3ac4741cb01c832ba1fc3508387796fac17
-    new: fb224030bdd69140373b325615c1b68d9394c0aa
+  - ref: refs/heads/rcu/dev
+    old: 099b0530a5f0d7b390671f07e714c06399af62a1
+    new: 2ba259ab67a8e815adfecf1bb94ec6ba062ae7d5
+  - ref: refs/heads/rcu/next
+    old: 099b0530a5f0d7b390671f07e714c06399af62a1
+    new: 2ba259ab67a8e815adfecf1bb94ec6ba062ae7d5
