@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 04 May 2016 15:40:41 -0000
-Message-Id: <160433584094.22617.18064419253350156389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 04 May 2016 15:49:19 -0000
+Message-Id: <160433584105.22617.11327880937983160533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/for-linus-4.6-rc6-tag
-    old: 0000000000000000000000000000000000000000
-    new: 7ef8c7f06f117f267f575613383bc9b3d061e4b0
+  - ref: refs/heads/perf/urgent
+    old: cf3beb7c90a8efa16a06b26634cddddc92bb819c
+    new: b592a0d91676fd332c8507beef402585c4d2811b
