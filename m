@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Wed, 04 May 2016 12:02:01 -0000
-Message-Id: <160433583894.22617.937391767135801929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 04 May 2016 12:06:36 -0000
+Message-Id: <160433583905.22617.10701358710733512949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/chromeos-3.14__release/LinuxCore18
-    old: ce3e31363ab8e08462c5558ec400ae22be0d3f33
-    new: 996fbc13b16f2e9e732c35bf1a4027462139c6fe
+  - ref: refs/heads/rawhide
+    old: 403fa9a9c1e55e83c04c6048f7be33a4a06a3826
+    new: 43bc65d924b086e1f008f7f67994c0d2b0ef402b
+  - ref: refs/tags/kernel-4.6.0-0.rc6.git1.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: 43bc65d924b086e1f008f7f67994c0d2b0ef402b
