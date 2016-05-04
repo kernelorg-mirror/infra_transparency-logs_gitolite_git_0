@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 04 May 2016 13:49:22 -0000
-Message-Id: <160433583985.22617.5711905380100639572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 04 May 2016 13:51:13 -0000
+Message-Id: <160433583992.22617.17659404793881750709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: 4dd703ea6c49881ad11349f5a1799d8a3edda18a
-    new: 7d80112d4fc19452eeff6d81154d41c78e12ee3c
+  - ref: refs/heads/for-next
+    old: 904d1857ad09b43f514897dd42daffe200d1ca50
+    new: 0fc1b09ff1ff404ddf753f5ffa5cd0adc8fdcdc9
