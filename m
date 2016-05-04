@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
-Date: Wed, 04 May 2016 22:42:41 -0000
-Message-Id: <160433584860.22617.12374451856635904786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 04 May 2016 23:02:05 -0000
+Message-Id: <160433584867.22617.10683773480016066758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/asm-generic
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/asm-generic
-    old: 58adc350dad1a7901a253a0c395f043c90f9b616
-    new: b0da6d44157aa6e652de7634343708251ba64146
   - ref: refs/heads/master
-    old: 58adc350dad1a7901a253a0c395f043c90f9b616
-    new: b0da6d44157aa6e652de7634343708251ba64146
+    old: 5ad629a82de37cbcaffc17861e07b5ec68ab75f4
+    new: d144cf42eee0eabdb2e76ea67a9b0437c5070751
+  - ref: refs/heads/next
+    old: 5ad629a82de37cbcaffc17861e07b5ec68ab75f4
+    new: d144cf42eee0eabdb2e76ea67a9b0437c5070751
