@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Wed, 04 May 2016 13:51:13 -0000
-Message-Id: <160433583992.22617.17659404793881750709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 04 May 2016 13:56:48 -0000
+Message-Id: <160433583999.22617.12095862787762113761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/for-next
-    old: 904d1857ad09b43f514897dd42daffe200d1ca50
-    new: 0fc1b09ff1ff404ddf753f5ffa5cd0adc8fdcdc9
+  - ref: refs/heads/topic/core
+    old: 0569a88f3d1ffed94b15569d53872f16e2351099
+    new: 8ba811a7d2f0f86a37bd8aaaff35ce1004633430
+  - ref: refs/heads/topic/rockchip
+    old: 0000000000000000000000000000000000000000
+    new: 5de7ed0c980c4bcfd8ea5c0b84a61b76df7d6c08
+  - ref: refs/heads/topic/zynqmp
+    old: 0000000000000000000000000000000000000000
+    new: ba412e343d8bd628c1568a9b130210cc7d55e01c
