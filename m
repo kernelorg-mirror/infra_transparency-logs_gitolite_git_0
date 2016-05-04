@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 04 May 2016 12:57:11 -0000
-Message-Id: <160433583948.22617.12098838200269092381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 04 May 2016 13:02:12 -0000
+Message-Id: <160433583955.22617.13983144989691651538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/tags/samsung-dt-devfreq-4.7
-    old: 0000000000000000000000000000000000000000
-    new: 33ed7bc4e58fc6d665e3727b29386ed4eb1a56d9
+  - ref: refs/heads/master
+    old: 3d6db3fdb1382fa2eb33cd7bccb27f6daaaf10ee
+    new: 832bbc73b26f8bffc1f57c29cf9d819ef5d1bc4f
