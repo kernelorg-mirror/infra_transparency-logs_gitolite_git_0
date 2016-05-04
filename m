@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 04 May 2016 17:54:27 -0000
-Message-Id: <160433584314.22617.1212015947482768239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 04 May 2016 17:57:09 -0000
+Message-Id: <160433584325.22617.6070178529928987017@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/lsm-fixes-next
-    old: 0000000000000000000000000000000000000000
-    new: c6cb1ecf0edabf0dbd080e007d085eacd8e9a502
+  - ref: refs/heads/master
+    old: f132ae7c46370c981412a68ccec9f2145812a9b6
+    new: 53da5b47cb6eeaa9aa80772219eadb4cce1abcb6
