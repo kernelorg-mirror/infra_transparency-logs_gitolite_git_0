@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Wed, 04 May 2016 16:38:35 -0000
-Message-Id: <160433584227.22617.3241486272150458226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Wed, 04 May 2016 16:45:05 -0000
+Message-Id: <160433584234.22617.12137260488435329835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/libnvdimm-fixes
-    old: 7d6aacb4349dd690650eff8cf19a36c56f648d92
-    new: 2eea65829dc6c20dccbe79726fd0f3fe7f8aa43b
+  - ref: refs/heads/master
+    old: deb1c6613ec14fd828d321e38c7bea45fe559bd5
+    new: ea97a4fcc45ddd11c4e48ae2ded1ebcf428e38b3
