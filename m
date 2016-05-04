@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Wed, 04 May 2016 15:26:43 -0000
-Message-Id: <160433584063.22617.16604788887005784777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 04 May 2016 15:29:42 -0000
+Message-Id: <160433584070.22617.15810383485781668024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 376c33fc62dc5f90bc6f11fa5e1876c5a94ae4aa
-    new: 25489ab6f482cef883176f1c3b2b81c3146cf21e
+  - ref: refs/heads/staging-next
+    old: 5c69585837686e127762bd20658b18c14dfaf57c
+    new: a0ca97b808c06793fd9dfb69243ce945c9fff501
