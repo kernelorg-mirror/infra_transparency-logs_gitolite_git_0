@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 05 May 2016 19:41:49 -0000
-Message-Id: <160433585644.22617.9394627912644516025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/asm-generic
+Date: Thu, 05 May 2016 19:47:26 -0000
+Message-Id: <160433585655.22617.17473832949403391864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/asm-generic
 changes:
-  - ref: refs/heads/for-next
-    old: 011d6f5c3e5f38a767c8f4c7e2de73dc91959cb0
-    new: b6010770f33279cb42491c388f6fc6d05d6a821d
+  - ref: refs/tags/asm-generic-4.6
+    old: 9c354fc8144cff7ff7df29d7e9050d4c5221ad3d
+    new: b8bef0d50f96d8e20b54a576cd115ad553f4a82d
