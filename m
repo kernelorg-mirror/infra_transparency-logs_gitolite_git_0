@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 05 May 2016 11:25:18 -0000
-Message-Id: <160433585152.22617.18202756001099094503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Thu, 05 May 2016 12:18:05 -0000
+Message-Id: <160433585159.22617.8485939973479088777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/f23
-    old: fa7943391a378037a07680b13be590ded5c8a403
-    new: ae7ae59d44ba0cd817e2b507056a5d40fcc5ed2f
-  - ref: refs/tags/kernel-4.4.9-300.fc23
-    old: 0000000000000000000000000000000000000000
-    new: ae7ae59d44ba0cd817e2b507056a5d40fcc5ed2f
+  - ref: refs/tags/efi-urgent
+    old: 893663ecb2727085ab3b244c87adb7b9c9e0ceb3
+    new: 5f04a6b4dafd502e32feea28843b81d1d7d88ea2
