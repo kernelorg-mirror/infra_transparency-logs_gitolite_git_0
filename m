@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 05 May 2016 15:04:07 -0000
-Message-Id: <160433585349.22617.5006468564982224774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 05 May 2016 15:12:38 -0000
+Message-Id: <160433585360.22617.13342167144276428143@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/dm-4.7-async-discard-longer-chains
-    old: e086ec9e135d5848f789133e479de51c4701c754
-    new: 995ed6f9416d1c4a45b83b98fd8db2ff4328887d
+  - ref: refs/heads/irq/core
+    old: 287e9357abcc0ef079bf4e439e098a3bd6246a05
+    new: 9d9b7eed59eb847c229225e6465fc2ead9971902
