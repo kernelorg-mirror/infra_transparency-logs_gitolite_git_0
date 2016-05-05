@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 05 May 2016 22:23:53 -0000
-Message-Id: <160433586049.22617.4193434194621435622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Thu, 05 May 2016 22:24:01 -0000
+Message-Id: <160433586058.22617.8016903813102397450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/no-android
-    old: 2e51b1ea3eed40f0ca6880cc3ea693986f7b156c
-    new: b1bf0a5ca2e3925d1e36429d39a1963f20ddb1f1
+  - ref: refs/heads/fences
+    old: b368a8182fabdef6f1f4cfd9034b477fe6928f6b
+    new: 9ab9d2551a4da0f904c02cf6b5d164298df15b49
