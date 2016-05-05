@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 05 May 2016 14:49:23 -0000
-Message-Id: <160433585318.22617.4193738333405748632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 05 May 2016 15:00:09 -0000
+Message-Id: <160433585328.22617.16365229850884129433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/master
-    old: 2078c1369f993b4d760d3fe1f90cb6ffa4389fe5
-    new: 4e2d9699d87459cc0aeff80cb135af2db5f3bd84
+  - ref: refs/heads/for-chris-4.7-20160505
+    old: 0000000000000000000000000000000000000000
+    new: 020bdb9ab40fbff82d554b26e7bf9e91be2efd38
