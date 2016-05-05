@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Thu, 05 May 2016 19:11:08 -0000
-Message-Id: <160433585563.22617.991234538385377779@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 05 May 2016 19:16:51 -0000
+Message-Id: <160433585574.22617.7235073817841168281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/fixes-togreg-in-a-hurry
-    old: 0000000000000000000000000000000000000000
-    new: 393dbe4e18dd5b17b3952c7d36ac88f61ec40924
+  - ref: refs/heads/perf/core
+    old: 3e1261ebfcf4b7eabb747ae93a0d7da3e2c95764
+    new: 8e63151c23a46b6ca9c8e3b2a49c6b4ecad57e6b
