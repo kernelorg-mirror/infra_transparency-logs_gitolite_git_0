@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
-Date: Fri, 06 May 2016 15:38:43 -0000
-Message-Id: <160433587046.22617.3030773790032240370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 06 May 2016 15:39:47 -0000
+Message-Id: <160433587052.22617.3525018410120068328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/wagi/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/completion
-    old: 0000000000000000000000000000000000000000
-    new: 7d0d440ad0c1ceb9459a9da6fa358a524521b876
+  - ref: refs/heads/perf/core
+    old: 4c4d6e519091a3551a0ad2e2e8423d77f3000400
+    new: c34bd0e2fa255084b77c08aa2e60bb5c32a7c6a4
