@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 06 May 2016 18:00:22 -0000
-Message-Id: <160433587342.22617.14773579948121163875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/pahole/pahole
+Date: Fri, 06 May 2016 18:04:48 -0000
+Message-Id: <160433587352.22617.14655726230619655789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: acme
+repo: pub/scm/devel/pahole/pahole
 changes:
-  - ref: refs/heads/draft_cgroups
-    old: 4c9acfcf9a31382e909ccafc53d908b769eb56f0
-    new: 299207ca1d96cce9c4b5e8924c17bd3d64fade3f
+  - ref: refs/heads/master
+    old: 9df42c68265d1750eecbf386fca1c47d428ac207
+    new: 0fbb39291d5996c052ee026308052b3cc5f726e9
