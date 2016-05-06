@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 06 May 2016 21:24:05 -0000
-Message-Id: <160433587558.22617.14787000519591837661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Fri, 06 May 2016 21:28:08 -0000
+Message-Id: <160433587566.22617.5422039502653877525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hauke
-repo: pub/scm/linux/kernel/git/backports/backports
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/tags/backports-20160216
-    old: 0000000000000000000000000000000000000000
-    new: 8100e7e41388fd0ac3a72febe30df35a436c1d01
+  - ref: refs/tags/efi-next
+    old: 291e851ed3bddcadd807df09f110493e969c8a6e
+    new: a985347906b0b53cff896011110e377394ef1283
