@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 06 May 2016 15:30:53 -0000
-Message-Id: <160433587039.22617.12884582559024265342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
+Date: Fri, 06 May 2016 15:38:43 -0000
+Message-Id: <160433587046.22617.3030773790032240370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: wagi
+repo: pub/scm/linux/kernel/git/wagi/linux
 changes:
-  - ref: refs/heads/for-next/core
-    old: 394bf2f24834352f461cb139eb8e00af26d5f51a
-    new: 5bb1cc0ff9a6b68871970737e6c4c16919928d8b
+  - ref: refs/heads/completion
+    old: 0000000000000000000000000000000000000000
+    new: 7d0d440ad0c1ceb9459a9da6fa358a524521b876
