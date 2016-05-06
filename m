@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 06 May 2016 23:00:18 -0000
-Message-Id: <160433587641.22617.800860926679287839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/cocci-tact
+Date: Fri, 06 May 2016 23:08:57 -0000
+Message-Id: <160433587650.22617.13364709323479535179@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/cocci-tact
 changes:
   - ref: refs/heads/master
-    old: 17af2bce88d31e65ed73d638bb752d2e13c66ced
-    new: 5113bfdbc63845402eec7f419204d22283c9cd4c
+    old: 0000000000000000000000000000000000000000
+    new: d2c9fe5406dafbbf01d5edfff1e05dc221182ba9
