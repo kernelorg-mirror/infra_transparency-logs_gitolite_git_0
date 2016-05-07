@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 07 May 2016 09:03:34 -0000
-Message-Id: <160433587826.22617.17631389044223175051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Sat, 07 May 2016 11:06:29 -0000
+Message-Id: <160433587833.22617.4193492688072251035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: ea02931cbfea8b2dd70008e9e7ea1f3ba194e4b9
-    new: 0629bbf2ed50ca4e1a49c86d7e5b9d94a198c3f7
+  - ref: refs/tags/samsung-fixes-non-critical-4.7
+    old: 0000000000000000000000000000000000000000
+    new: 508ac4a211de4fe93da59e4f858561515e40a189
