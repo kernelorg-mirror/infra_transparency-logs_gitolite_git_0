@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Mon, 09 May 2016 22:02:28 -0000
-Message-Id: <160433589933.22617.14603024428455144938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Mon, 09 May 2016 22:26:22 -0000
+Message-Id: <160433589940.22617.13983448551229633141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 3aacd7fe552b093fc24a8082e16467eb26c2fa32
-    new: b31d5103c33280738188c51e226224dff4401c7b
+  - ref: refs/heads/libnvdimm-fixes
+    old: 2eea65829dc6c20dccbe79726fd0f3fe7f8aa43b
+    new: 1b8d2afde54fade94339f573c4e05644f9ae9866
