@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Mon, 09 May 2016 08:27:52 -0000
-Message-Id: <160433588689.22617.17004481409683806393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 09 May 2016 08:30:21 -0000
+Message-Id: <160433588700.22617.14103395389941688279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/tags/v4.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: edff27137675622d8e2e6597eb3c7381e6ffb664
+  - ref: refs/heads/for_next
+    old: 373afbd499421a2129131b36a13ca47d9ac563e0
+    new: 2a28900be20640fcd1e548b1e3bad79e8221fcf9
