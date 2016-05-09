@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 09 May 2016 00:22:44 -0000
-Message-Id: <160433588356.22617.15261718769836542032@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 09 May 2016 01:08:46 -0000
+Message-Id: <160433588365.22617.15995225136314554905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/devel
-    old: 14963dbf202f36edc60b24e64dcf266ca1a46ef4
-    new: 5f75f93082d859a07291d3854bb5c342ff745c84
-  - ref: refs/tags/renesas-devel-20160509-v4.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: ea240d40ecb6489c3e6d7ccd9ad5316e5b417dcf
-  - ref: refs/tags/v4.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: edff27137675622d8e2e6597eb3c7381e6ffb664
+  - ref: refs/heads/for-4.7
+    old: 51ca8c6ad80d702ed1cd6d6ec8e6e1706cdcc49f
+    new: c9b5560aac7aa774143ce16c1fe7e0007dea79e2
+  - ref: refs/heads/for-next
+    old: 337179e3fee75bf935039cdbb9357ca14b9dba17
+    new: c5cf484d03f1bcbb33ad4c2efba52f5676d5df88
+  - ref: refs/heads/tmp
+    old: c25dbd0ba72fe3d2e3be33b8d8e6b9ebf3979aee
+    new: 1938801e32ac0d45f8c2ff53db03f02db61e29ba
