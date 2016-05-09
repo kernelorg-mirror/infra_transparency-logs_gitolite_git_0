@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 09 May 2016 21:26:10 -0000
-Message-Id: <160433589897.22617.1446238799907064451@gitolite.kernel.org>
+Date: Mon, 09 May 2016 21:40:28 -0000
+Message-Id: <160433589907.22617.14344616924326085586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: acme
 repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/perf/max-stack
-    old: 6f48d8a2869bbaaad68114e3b7b24aca18381dca
-    new: 28eb4d3bee1316c5b207a4a1694e1650cebfa875
+  - ref: refs/heads/perf/core
+    old: 4aeefdee70801b5e07e90adc6606ce8097ca3d3a
+    new: 9c7b37cd63d0d910c531233209286f169993cbd9
