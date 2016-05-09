@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 09 May 2016 16:10:46 -0000
-Message-Id: <160433589610.22617.1123244109372726112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 09 May 2016 16:16:52 -0000
+Message-Id: <160433589618.22617.5049690388342209033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/reef
-    old: 2fc9134b2b9986a7c35377e05a8bbf76bc27f8b0
-    new: ab741553092d72269f95055b9650d5ed141a62a5
+  - ref: refs/heads/master
+    old: b73fa313fb341f0ac73302c0456be4e16219ed9c
+    new: 794b40cd208bc8956c2209acff55a6768de357fb
+  - ref: refs/tags/v4.6-rc7
+    old: 0000000000000000000000000000000000000000
+    new: edff27137675622d8e2e6597eb3c7381e6ffb664
