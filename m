@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Mon, 09 May 2016 20:09:23 -0000
-Message-Id: <160433589828.22617.14210561407943643141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 09 May 2016 20:14:22 -0000
+Message-Id: <160433589834.22617.9439491161602803770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/sunxi-dt-for-4.7-2
-    old: 0000000000000000000000000000000000000000
-    new: 1cb5af831176e32dbb39f0133a2c70f3c218be4b
+  - ref: refs/heads/master
+    old: e8ed77dfa90dd79c5343415a4bbbfdab9787b35a
+    new: e800072c18f0d7b89a80fa46dceb3d080c80e09c
