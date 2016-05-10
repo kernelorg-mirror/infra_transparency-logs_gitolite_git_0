@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Tue, 10 May 2016 17:04:31 -0000
-Message-Id: <160433591369.22617.12290965238163892506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Tue, 10 May 2016 17:09:15 -0000
+Message-Id: <160433591377.22617.2410656065401819499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
   - ref: refs/heads/master
-    old: 2c92230ac60c4a4ea139b00e035544e1b015e25e
-    new: dc0a2238108af97bd481f3d62e45be7f1a850b79
+    old: e1ca790c8a32c0c77b9d89089ac7e73b72c2adfc
+    new: 251a9605ab882998009002bf1f5176a049beba53
