@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Tue, 10 May 2016 12:12:44 -0000
-Message-Id: <160433590945.22617.9558712130720558514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Tue, 10 May 2016 12:15:54 -0000
+Message-Id: <160433590953.22617.5131291704868463852@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/tags/ux500-defconfig-armsoc2
+  - ref: refs/tags/at91-defconfig2
     old: 0000000000000000000000000000000000000000
-    new: d5c25f5611fda9dcbbaf88d138af3c3333669c7b
+    new: ab4dd84aab7eeea03eebed7210088a017d687bc0
