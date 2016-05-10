@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 10 May 2016 12:53:53 -0000
-Message-Id: <160433591008.22617.12429349945876438815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 10 May 2016 12:55:58 -0000
+Message-Id: <160433591015.22617.12328349167866126214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/mvebu/arm64
+  - ref: refs/heads/staging/ks7010
     old: 0000000000000000000000000000000000000000
-    new: 1f664ab7d9d46abdcde294e3e6e9d5d98a2e6f73
+    new: d596cbdee47252416bc2e25a81820336d2e07e64
