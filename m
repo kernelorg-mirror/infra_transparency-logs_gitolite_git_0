@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 10 May 2016 02:05:56 -0000
-Message-Id: <160433590207.22617.15090240123222655592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Tue, 10 May 2016 02:05:57 -0000
+Message-Id: <160433590217.22617.8387922355401314910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 1de1d449c6cf701e09d2941d042b28328118ad1a
-    new: 27c0f739a009971aaf43ee71d9b150a56ee57012
+  - ref: refs/tags/v4.6-rc7
+    old: 0000000000000000000000000000000000000000
+    new: edff27137675622d8e2e6597eb3c7381e6ffb664
