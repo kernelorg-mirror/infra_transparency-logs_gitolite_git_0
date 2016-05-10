@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 10 May 2016 14:03:55 -0000
-Message-Id: <160433591092.22617.14089347026340762893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 10 May 2016 14:09:27 -0000
+Message-Id: <160433591101.22617.14396718352381912628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/socfpga_updates_for_v4.7
+  - ref: refs/heads/aspeed/dt
     old: 0000000000000000000000000000000000000000
-    new: 51f8715c4165273c04fbc6180ab66f6db605e367
+    new: 02440622656d26a0d68308db9e4ce1d2510f6530
