@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 10 May 2016 07:05:29 -0000
-Message-Id: <160433590471.22617.16174632614118692023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Tue, 10 May 2016 07:14:41 -0000
+Message-Id: <160433590485.22617.11295747945899566601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/staging-next
-    old: 4096e645d85d575e7b6e699f470f5519c34fda5d
-    new: ffc83a79b44e02995ab5e93af07e26f6c7243c53
+  - ref: refs/heads/at91-4.6-fixes
+    old: 0000000000000000000000000000000000000000
+    new: b8453d4ee9e24c6590dd0eecbab1c3cc2028317f
