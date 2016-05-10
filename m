@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 10 May 2016 13:54:06 -0000
-Message-Id: <160433591084.22617.6818090283652232034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 10 May 2016 14:03:55 -0000
+Message-Id: <160433591092.22617.14089347026340762893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-20160510
+  - ref: refs/tags/socfpga_updates_for_v4.7
     old: 0000000000000000000000000000000000000000
-    new: 8c7fd917200a9fa48a9e5432b60f0468b1f3c197
+    new: 51f8715c4165273c04fbc6180ab66f6db605e367
