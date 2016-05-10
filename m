@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Tue, 10 May 2016 06:43:16 -0000
-Message-Id: <160433590439.22617.16401607020197185697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Tue, 10 May 2016 06:43:19 -0000
+Message-Id: <160433590447.22617.15375832770273814370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: a390180291dd9a2392bbab4242cde712c326efc6
-    new: e53f0982515603079fadee1ac33aa96707e31ee1
+  - ref: refs/heads/exynos-drm-next
+    old: b5bf0f1ea3658254bd72ef64abc97786e8a32255
+    new: c8bf2dd5d9b4e3339d93d411df0fa94846eff1a8
