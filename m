@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 11 May 2016 20:11:41 -0000
-Message-Id: <160433593341.22617.6355021621015430963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Wed, 11 May 2016 20:13:42 -0000
+Message-Id: <160433593347.22617.1352895859384400715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/ath-next
-    old: 41842dc1f072d69ca40f36ce5032ccfd23488f51
-    new: ee9ca147c59c0ee128bbf7fc079ee49401070086
+  - ref: refs/tags/wt-2016-05-11
+    old: 0000000000000000000000000000000000000000
+    new: 4d1e83b3ce5c37254e58dc228d743390924771e5
