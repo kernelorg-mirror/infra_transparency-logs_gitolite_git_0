@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 11 May 2016 12:38:37 -0000
-Message-Id: <160433592492.22617.9465225765126990134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 11 May 2016 12:57:32 -0000
+Message-Id: <160433592502.22617.7583018495788083116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/topic/ipoib-device-address
-    old: cc0f9cb01ae2b3e5b427283d7e0a4dc40ea33ee0
-    new: 8053f4dbf09521d35dfbbc6c3f42cc8fd4b7011e
+  - ref: refs/heads/staging/ks7010
+    old: d596cbdee47252416bc2e25a81820336d2e07e64
+    new: dd30195f7c0de0cc00c3687220a679e5483087b9
