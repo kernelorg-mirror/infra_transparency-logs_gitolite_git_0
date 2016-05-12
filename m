@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 12 May 2016 09:38:29 -0000
-Message-Id: <160433593908.22617.10698264270002190963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 12 May 2016 09:42:35 -0000
+Message-Id: <160433593917.22617.5624353010912556925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/hugetmpfs/v8
+  - ref: refs/tags/sound-4.6
     old: 0000000000000000000000000000000000000000
-    new: d727d3d68bc1ba1da44adb0aeaf87622c98fc34d
+    new: 2b79db2ca8054c809897c5c3f0e91154767131ea
