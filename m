@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 12 May 2016 17:58:16 -0000
-Message-Id: <160433594396.22617.9915397816351472636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
+Date: Thu, 12 May 2016 18:01:57 -0000
+Message-Id: <160433594406.22617.7420591804873338443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: zwisler
+repo: pub/scm/linux/kernel/git/zwisler/linux
 changes:
-  - ref: refs/heads/devel
-    old: efdade604780e5f9777c7a9f62fb0c65e8e838ac
-    new: 74039f288d0dc489cb0e7af89bcbe343ae78359d
+  - ref: refs/heads/dax-error-handling
+    old: 0000000000000000000000000000000000000000
+    new: 8e2e775e0e0f7973882650c2b1e40e4a87ce93a1
