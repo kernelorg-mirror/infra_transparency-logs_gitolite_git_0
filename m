@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 12 May 2016 11:04:29 -0000
-Message-Id: <160433593972.22617.12916245938096933074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 12 May 2016 11:04:31 -0000
+Message-Id: <160433593980.22617.16563297381193470579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/keys-fixes
-    old: 952cca6a724c420a1efb6025e41862dfd2c1edc3
-    new: 23c8a812dc3c621009e4f0e5342aa4e2ede1ceaa
-  - ref: refs/tags/keys-fixes-20160512
+  - ref: refs/tags/mac80211-next-for-davem-2016-05-12
     old: 0000000000000000000000000000000000000000
-    new: 2c5ab1d1d56e875f073686456d1e8e18ee3f6bb3
+    new: 20a16142f2e75715ae32425ce045a70783e096cb
