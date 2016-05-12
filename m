@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/linux
-Date: Thu, 12 May 2016 19:28:10 -0000
-Message-Id: <160433594448.22617.15147038970250086607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Thu, 12 May 2016 19:41:51 -0000
+Message-Id: <160433594458.22617.4424398257226763447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/linux
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/sched/rq-clock
-    old: 17e74a08bcf9878778ffcbc446f8f7314d51f8d3
-    new: 5e1f139af85bc3a88b0fcbf8611c7cdf5fe49489
+  - ref: refs/heads/master
+    old: 1dcee1c9cbcf9592275914706b76b1931490092c
+    new: 6ac963cef0178800ac6d1a1852bf857bd9be0817
