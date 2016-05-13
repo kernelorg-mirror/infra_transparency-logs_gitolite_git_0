@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Fri, 13 May 2016 01:21:07 -0000
-Message-Id: <160433595183.22617.1969864839554108618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Fri, 13 May 2016 01:28:13 -0000
+Message-Id: <160433595192.22617.9112834307413983286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/dev-queue
-    old: a7557cc7fb745f334c34a76761d38be95c6a70d7
-    new: 8e6d1de0e7a8d1e92388cca34f94b6108aed6167
+  - ref: refs/heads/master
+    old: d73dc6ec2743060615d382e4ca911bc7dbc112a7
+    new: 27a812c0ee990a2932c643633cbb2660359bb66d
