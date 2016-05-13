@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 13 May 2016 11:27:05 -0000
-Message-Id: <160433595619.22617.8559036626695095426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Fri, 13 May 2016 11:28:11 -0000
+Message-Id: <160433595633.22617.13316676677114782743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/heads/dwc3-fix-suspend
-    old: 4fac664bddbc6ad2d8edfa31306ded872f74c87b
-    new: 0079df6200abd2a34891fdb3cfa1e82de2a1a976
+  - ref: refs/heads/master
+    old: 07837831047fb72856d1f61a726a4094397facd8
+    new: a2ccb68b1e6add42c0bf3ade73cd11c98d32b890
+  - ref: refs/tags/media/v4.6-6
+    old: 0000000000000000000000000000000000000000
+    new: e907f2f913d3ba3a0567c51684bb2d439b744d13
