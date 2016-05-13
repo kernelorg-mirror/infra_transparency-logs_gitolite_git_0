@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Fri, 13 May 2016 22:02:10 -0000
-Message-Id: <160433596819.22617.12802749058549036164@gitolite.kernel.org>
+Date: Fri, 13 May 2016 22:03:14 -0000
+Message-Id: <160433596828.22617.18337769762663123792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jkacur
 repo: pub/scm/utils/rt-tests/rt-tests
 changes:
-  - ref: refs/heads/stable/v1.0
-    old: bddffd32c9483318fe72d02183981bdcf006d9dc
-    new: d98128f022033f6a06e97ed8a5ffa06624669e50
+  - ref: refs/heads/devel/v2.0
+    old: e1b1537a20b35af75a49bf55dcf70296f8a62467
+    new: dff174f994f547a5785d32454865f140daacb0f5
