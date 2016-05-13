@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 13 May 2016 14:55:14 -0000
-Message-Id: <160433596241.22617.8790711270046703641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/grokmirror/grokmirror
+Date: Fri, 13 May 2016 15:08:10 -0000
+Message-Id: <160433596253.22617.10613797979793544303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: mricon
+repo: pub/scm/utils/grokmirror/grokmirror
 changes:
   - ref: refs/heads/master
-    old: bf389cabb3b8079c23f9762e62b05f291e2d5e99
-    new: 72f9f8b58bc743e6b6abdc68f60db98486c3ffcf
+    old: 08be8148aa9eb7f01110e10b307b8485e2261ffc
+    new: bc3ffece1f369e9a9b5e5b5a4318bf276f6b9f62
