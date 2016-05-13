@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 13 May 2016 12:51:41 -0000
-Message-Id: <160433595904.22617.4661774535850281347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 13 May 2016 12:55:26 -0000
+Message-Id: <160433595919.22617.16578040272395975937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/dwc3-fix-suspend
-    old: 8a1a4078c5fcdc0f81ecf15675c9fae5d61d6956
-    new: 8f3035482e8219d32cea31fe85f099b3326da001
+  - ref: refs/heads/for-kbuild-bot/current-stable
+    old: 6a62b2159e42935f9a7737bc8560bfd592491d5d
+    new: 0b50b172cfdcd012970ee28f7ce0c211a0915c30
+  - ref: refs/heads/for-kbuild-bot/prepare-release
+    old: 6a62b2159e42935f9a7737bc8560bfd592491d5d
+    new: 0b50b172cfdcd012970ee28f7ce0c211a0915c30
