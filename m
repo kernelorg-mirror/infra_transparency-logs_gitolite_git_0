@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Fri, 13 May 2016 10:49:10 -0000
-Message-Id: <160433595540.22617.14974793847283324880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 13 May 2016 11:10:20 -0000
+Message-Id: <160433595553.22617.15869957078265386617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/wireless-drivers-next-for-davem-2016-05-13
-    old: 0000000000000000000000000000000000000000
-    new: 743502b64b19cacb7e27df6edb504081af9c5fc2
+  - ref: refs/heads/master
+    old: b1b3d93c9699025acfc03027078befa6c51e0c14
+    new: e1dca468f598aefd774a7902786d7b9b8fb07331
