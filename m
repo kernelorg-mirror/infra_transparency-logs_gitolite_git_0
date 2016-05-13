@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 13 May 2016 10:31:49 -0000
-Message-Id: <160433595497.22617.9795314168609221191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 13 May 2016 10:41:57 -0000
+Message-Id: <160433595512.22617.9946742631342927570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/regulator-fix-v4.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 6b17fa0f19f27ff097071f097729b96b2b020981
+  - ref: refs/heads/dwc3-fix-suspend
+    old: 7c38518f5ea748ecccce651d899cf7714dfb653f
+    new: f882fad790dd498fddae3df07cfdcd513d6152c0
