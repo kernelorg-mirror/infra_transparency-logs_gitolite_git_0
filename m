@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sat, 14 May 2016 11:55:38 -0000
-Message-Id: <160433597108.22617.11314949234124812829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sat, 14 May 2016 13:25:32 -0000
+Message-Id: <160433597117.22617.13513808870264097405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/v4.8-armsoc/dts32
-    old: d58e07914fa5490ce0e1c1a03b7f0ce69d4b1c95
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/volatile-v4.8-armsoc/dts32
-    old: 0000000000000000000000000000000000000000
-    new: d58e07914fa5490ce0e1c1a03b7f0ce69d4b1c95
+  - ref: refs/heads/f2fs-dev
+    old: 49cfc9fd7f69af7d25bf439168dab94c78b10556
+    new: 2a5db0c61fb7e0628c3b50ff51affa3113e5c611
