@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Sat, 14 May 2016 10:16:26 -0000
-Message-Id: <160433597074.22617.5447534040207432928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sat, 14 May 2016 11:16:11 -0000
+Message-Id: <160433597085.22617.16772756619426237159@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/master
-    old: 4186391b43bf101fda08e92185359c94812e2c3d
-    new: c51f8fa45885a739a728d0139ea59c3e17ffcc4e
-  - ref: refs/remotes/origin/master
-    old: 4186391b43bf101fda08e92185359c94812e2c3d
-    new: c51f8fa45885a739a728d0139ea59c3e17ffcc4e
-  - ref: refs/remotes/public/master
-    old: 37c9315c504f266c23d51e62e59d32422dbbe9e7
-    new: 4186391b43bf101fda08e92185359c94812e2c3d
+  - ref: refs/heads/for-upstream
+    old: a0af53b511423cca93900066512379e21586d7dd
+    new: 72f9f8b58bc743e6b6abdc68f60db98486c3ffcf
