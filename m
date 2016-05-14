@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/pciutils/pciutils
-Date: Sat, 14 May 2016 09:58:24 -0000
-Message-Id: <160433597053.22617.3723167336697670254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Sat, 14 May 2016 10:12:19 -0000
+Message-Id: <160433597064.22617.16264818983435420021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mj
-repo: pub/scm/utils/pciutils/pciutils
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 37c9315c504f266c23d51e62e59d32422dbbe9e7
-    new: 4186391b43bf101fda08e92185359c94812e2c3d
-  - ref: refs/remotes/github/master
-    old: acf56dd28df9d265a421b0207516134b99237fcc
-    new: 37c9315c504f266c23d51e62e59d32422dbbe9e7
-  - ref: refs/remotes/origin/master
-    old: 37c9315c504f266c23d51e62e59d32422dbbe9e7
-    new: 4186391b43bf101fda08e92185359c94812e2c3d
-  - ref: refs/remotes/public/master
-    old: acf56dd28df9d265a421b0207516134b99237fcc
-    new: 37c9315c504f266c23d51e62e59d32422dbbe9e7
+  - ref: refs/heads/topic/arizona
+    old: 56574d541f93cf8c9449f9ecadc83d97323cfcec
+    new: ca7e86dd6d4902c23890d17b5984542490f51054
