@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 15 May 2016 21:58:25 -0000
-Message-Id: <160433597449.22617.823826816563477689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 15 May 2016 22:46:00 -0000
+Message-Id: <160433597455.22617.16598254684217718402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 44549e8f5eea4e0a41b487b63e616cb089922b99
-    new: 272911b889f47aa5bc3e004804fc2382f0ac6ce6
-  - ref: refs/heads/volatile-v4.8-armsoc/dts32
-    old: d58e07914fa5490ce0e1c1a03b7f0ce69d4b1c95
-    new: 704708120e8b9b96287e09513913a07ba13ac813
+    old: 5f95063c686a86e7214988e04f08b9c0003cf83f
+    new: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
+  - ref: refs/tags/v4.6
+    old: 0000000000000000000000000000000000000000
+    new: a902836aade7b56f8dc31f50f9c6ca6d0fa01e45
