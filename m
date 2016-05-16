@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Mon, 16 May 2016 09:23:03 -0000
-Message-Id: <160433597808.22617.15144149360228753295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 16 May 2016 10:17:27 -0000
+Message-Id: <160433597815.22617.7546832285673622178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/arm64-perf
-    old: e96fa13b2ca349125f109eb6075e653f3c058850
-    new: f650a0c8c597be97b0ba0ac5ac1ccdc71503f9cb
-  - ref: refs/tags/arm64-upstream
-    old: a869b9e7c8f570515ef4701d9832b0160ad310a0
-    new: 1993f0dfd651963f2122a52ad931e8d4dd11dd5c
+  - ref: refs/heads/dwc3-fix-suspend
+    old: 38390e934dd26c4092b8ea3b8866d8716f6fb3a1
+    new: 7f7129cb569626b681a6709f36254735ccc366e5
