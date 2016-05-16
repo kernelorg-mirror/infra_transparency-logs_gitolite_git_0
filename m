@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 16 May 2016 20:59:28 -0000
-Message-Id: <160433598775.22617.4983750343062793735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 16 May 2016 21:06:09 -0000
+Message-Id: <160433598786.22617.6305847851298084530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/pm-4.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 59b0842de7c46955cb6428b8e30a4feab5930ee7
-  - ref: refs/tags/acpi-4.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: fd93a7fddfa5b286e9db6593fa9845e0a3863854
-  - ref: refs/tags/device-properties-4.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3aa15f764212b082ca1fff77f73734c4fb654ea4
+  - ref: refs/heads/master
+    old: 49817c33433a3cd6f320b13699e6746cc39b453b
+    new: 3469d261eac65912927dca13ee8f77c744ad7aa2
