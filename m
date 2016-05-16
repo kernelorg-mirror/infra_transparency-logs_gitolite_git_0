@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ido/linux
-Date: Mon, 16 May 2016 15:13:30 -0000
-Message-Id: <160433598372.22617.5578774432664033083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/ibft
+Date: Mon, 16 May 2016 15:16:05 -0000
+Message-Id: <160433598382.22617.17026071089825552548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ido
-repo: pub/scm/linux/kernel/git/ido/linux
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/ibft
 changes:
-  - ref: refs/heads/master
-    old: 1e75a9f34a5ed5902707fb74b468356c55142b71
-    new: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
+  - ref: refs/heads/stable/for-linus-4.7
+    old: b9d77e3b1f0a6b99a3928591f11917e1e69f64bf
+    new: b3c8eb50383178f3a4dcf1dc867001156da6473d
