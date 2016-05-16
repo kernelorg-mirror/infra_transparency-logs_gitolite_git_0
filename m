@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 16 May 2016 06:45:10 -0000
-Message-Id: <160433597733.22617.2387467826774698301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 16 May 2016 07:14:44 -0000
+Message-Id: <160433597744.22617.4985219726903563907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/dwc3-fix-suspend
-    old: c81d6ccdbdc94da5991224aca792a2fabfe16a1b
-    new: 38390e934dd26c4092b8ea3b8866d8716f6fb3a1
+  - ref: refs/heads/for-linus
+    old: 84add303ef950b8d85f54bc2248c2bc73467c329
+    new: 581abbaa03367f0b1327521f30bd2b69b8075b2f
+  - ref: refs/heads/for-next
+    old: 639db596165746ca87bbcb56559b094fd9042890
+    new: 581abbaa03367f0b1327521f30bd2b69b8075b2f
+  - ref: refs/heads/upstream
+    old: 44549e8f5eea4e0a41b487b63e616cb089922b99
+    new: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
