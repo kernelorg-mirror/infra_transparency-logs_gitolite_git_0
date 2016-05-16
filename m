@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Mon, 16 May 2016 16:59:07 -0000
-Message-Id: <160433598472.22617.7328966287899767177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 16 May 2016 17:03:52 -0000
+Message-Id: <160433598479.22617.16295224312727611297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/dt/testing
-    old: 047eb65024c00807ff8f0407580f088b23cf908e
-    new: 4da8d6f6abe7ea23112b16113ef97adaafaff2e1
+  - ref: refs/heads/sched-core-for-linus
+    old: f9c904b7613b8b4c85b10cd6b33ad41b2843fa9d
+    new: ef0491ea17f8019821c7e9c8e801184ecf17f85a
