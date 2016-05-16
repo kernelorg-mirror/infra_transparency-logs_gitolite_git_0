@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 16 May 2016 14:51:33 -0000
-Message-Id: <160433598260.22617.4704356706481920802@gitolite.kernel.org>
+Date: Mon, 16 May 2016 14:55:29 -0000
+Message-Id: <160433598269.22617.13770858747738827445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/locking-rwsem-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 4544ba8c6b1743499cabb682897a469911845f15
+  - ref: refs/heads/perf-core-for-linus
+    old: ced30bc9129777d715057d06fc8dbdfd3b81e94d
+    new: 3f56e687a138481894a1088d5aa7d41951bdb020
