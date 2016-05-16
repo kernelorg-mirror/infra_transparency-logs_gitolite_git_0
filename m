@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 16 May 2016 15:07:08 -0000
-Message-Id: <160433598318.22617.9923376198996816546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 16 May 2016 15:09:00 -0000
+Message-Id: <160433598329.22617.17009737644702446373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/next
-    old: f55532a0c0b8bb6148f4e07853b876ef73bc69ca
-    new: 6eab37daf0ec1077fd612ff27ab513db20f33767
+  - ref: refs/tags/perf-core-for-mingo-20160516
+    old: 0000000000000000000000000000000000000000
+    new: 750b177b0eccc83533a6e4f95a8c5e361e37214a
