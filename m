@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 17 May 2016 07:26:33 -0000
-Message-Id: <160433599695.22617.9788077851098554871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 17 May 2016 07:27:28 -0000
+Message-Id: <160433599703.22617.5133163215630364504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/dev-queue
-    old: 379c614c4f09ee6debd91a8ce65c1118cdf99f20
-    new: 74f3f9802f6a91d25e609b91210ae2fe0306d1ea
+  - ref: refs/tags/v4.6
+    old: 0000000000000000000000000000000000000000
+    new: a902836aade7b56f8dc31f50f9c6ca6d0fa01e45
+  - ref: refs/tags/v4.6-rc6
+    old: 0000000000000000000000000000000000000000
+    new: e23626e59033cf3d43c646c4f3df426dcea5bead
+  - ref: refs/tags/v4.6-rc7
+    old: 0000000000000000000000000000000000000000
+    new: edff27137675622d8e2e6597eb3c7381e6ffb664
