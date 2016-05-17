@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Tue, 17 May 2016 06:17:03 -0000
-Message-Id: <160433599594.22617.14238394842300661470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 17 May 2016 06:21:21 -0000
+Message-Id: <160433599604.22617.14403645242597583452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/1.43
-    old: 0000000000000000000000000000000000000000
-    new: 4e17874258905c1e6d30d3faf52dfca2af49fbc3
+  - ref: refs/heads/for-linus
+    old: 16a9fad4ef80ba18d84615eec1a6286b9d71e909
+    new: 0e0162bb8c008fa7742f69d4d4982c8a37b88f95
