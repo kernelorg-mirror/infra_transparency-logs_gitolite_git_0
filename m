@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Tue, 17 May 2016 00:42:13 -0000
-Message-Id: <160433599210.22617.699463442166408597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Tue, 17 May 2016 01:04:52 -0000
+Message-Id: <160433599218.22617.4918947246274284812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: vishal
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/tags/v4.6
-    old: 0000000000000000000000000000000000000000
-    new: a902836aade7b56f8dc31f50f9c6ca6d0fa01e45
-  - ref: refs/tags/v4.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: edff27137675622d8e2e6597eb3c7381e6ffb664
+  - ref: refs/heads/dax-error-handling
+    old: 775b223cebcd7471934fd78b6ff1c8365abd05f6
+    new: 0000000000000000000000000000000000000000
