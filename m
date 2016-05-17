@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Tue, 17 May 2016 10:07:08 -0000
-Message-Id: <160433599825.22617.6572922677171579374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 17 May 2016 10:36:19 -0000
+Message-Id: <160433599836.22617.5512260143042478819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: 7e545d6eca20ce8ef7f66a63146cbff82b2ba760
-    new: be69f70e6395a4ba9c178b2531433547e1955195
+  - ref: refs/tags/asoc-v4.7-fix-hdac
+    old: 0000000000000000000000000000000000000000
+    new: 9aaff170ed51686688c29d07b147f4b047b77374
