@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 17 May 2016 11:04:39 -0000
-Message-Id: <160433599868.22617.3848074481910173870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Tue, 17 May 2016 11:17:43 -0000
+Message-Id: <160433599879.22617.16791550569836654722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/heads/arm64/misc/hardening
-    old: 0000000000000000000000000000000000000000
-    new: d49f9f73c712a007213fdb69aff16f9f294a0321
+  - ref: refs/heads/for-linus
+    old: d00cd819d7dfb1a24d814457f47ff4d6c7be152c
+    new: 52bbe141f37f093e2c612e97c40d27422e5a1fdf
