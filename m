@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 17 May 2016 02:16:39 -0000
-Message-Id: <160433599389.22617.15333419226065078184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 17 May 2016 02:18:02 -0000
+Message-Id: <160433599399.22617.3611088835664768661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160516
-    old: c50e73b310b28f06d26cf85416ad0283f56eb8c0
-    new: b5f4e6ae1fdd927bd100a958a3e00bb5ca62ff1a
+  - ref: refs/heads/master
+    old: 92964c79b357efd980812c4de5c1fd2ec8bb5520
+    new: a8df35d45800c2af2b9bac04a8f9d4e426862e4d
