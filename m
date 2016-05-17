@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 17 May 2016 05:33:06 -0000
-Message-Id: <160433599562.22617.17376176204642285773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Tue, 17 May 2016 06:09:15 -0000
+Message-Id: <160433599571.22617.15684606369806360842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/topic/iwcm
-    old: f0161003d4834ba9d18d2bd4ffa0ea51a4e0ed97
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 54a5e73f4d6e31d5628e08b4d575c71d71670e09
+    new: ff7199b04f08e1a72637ba66cd2c05842dc592d0
