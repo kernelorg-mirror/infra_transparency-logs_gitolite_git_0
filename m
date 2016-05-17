@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Tue, 17 May 2016 06:21:21 -0000
-Message-Id: <160433599604.22617.14403645242597583452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 17 May 2016 06:23:35 -0000
+Message-Id: <160433599615.22617.10495827246510837406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-linus
-    old: 16a9fad4ef80ba18d84615eec1a6286b9d71e909
-    new: 0e0162bb8c008fa7742f69d4d4982c8a37b88f95
+  - ref: refs/heads/irq-core-for-linus
+    old: 8e7fe2660d4a98255a2741c64b64e3961d020bf5
+    new: 0097852c302aca943a8b76f7f85e133af6e1701a
