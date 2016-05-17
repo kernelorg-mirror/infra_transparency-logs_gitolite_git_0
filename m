@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-pkeys
-Date: Tue, 17 May 2016 20:46:20 -0000
-Message-Id: <160433601052.22617.6070850464363726297@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 17 May 2016 21:10:11 -0000
+Message-Id: <160433601060.22617.14004758287423093659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-pkeys
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/pkeys-v032
+  - ref: refs/heads/v4.7-clk/fixes
     old: 0000000000000000000000000000000000000000
-    new: 2a8ed383b8adbfb8f2ee897a3c8ee72e04c950c6
+    new: 2db6037f551ca62438c1cf80fd85c52591c5f06f
