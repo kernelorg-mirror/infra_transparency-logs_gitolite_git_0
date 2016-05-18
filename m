@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 18 May 2016 16:35:59 -0000
-Message-Id: <160433602596.22617.14843454786174518491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 18 May 2016 17:03:43 -0000
+Message-Id: <160433602605.22617.2357803896465575266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/ti/4.4-omapdrm-pll
+  - ref: refs/heads/fix/twl6040
     old: 0000000000000000000000000000000000000000
-    new: 72c16dec399cbb1662069fc9a282f8021b87ff32
+    new: 45c04704e467fffe3525205454d9627325dae308
