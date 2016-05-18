@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 18 May 2016 03:30:46 -0000
-Message-Id: <160433601638.22617.11104041469679056155@gitolite.kernel.org>
+Date: Wed, 18 May 2016 03:30:54 -0000
+Message-Id: <160433601648.22617.18184952093490159873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kaslr/arm
-    old: 4765f3732e42a52a66c77331de22bb0b64ca30ba
-    new: eea57e1c99acb3b070cd3bc71a2451ee555376bf
+  - ref: refs/heads/kaslr/highmem
+    old: d6d72645326bf07bc46793a0ae53ec29b5c5ba63
+    new: 63ca458061217513237a090be38530ea624b9d99
