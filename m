@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Wed, 18 May 2016 16:02:11 -0000
-Message-Id: <160433602528.22617.12148638463482096808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Wed, 18 May 2016 16:03:12 -0000
+Message-Id: <160433602539.22617.775122831952325380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/2016-05-18/capsetfile
-    old: 23fecbf1cc112fccd0bbe116ee7be7ab423b918b
-    new: 22cf6a59eeab07c1cfa3036e482c49c9a82a1662
+  - ref: refs/heads/base
+    old: bf16200689118d19de1b8d2a3c314fc21f5dc7bb
+    new: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
