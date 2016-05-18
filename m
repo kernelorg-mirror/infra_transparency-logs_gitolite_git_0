@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 18 May 2016 16:33:06 -0000
-Message-Id: <160433602578.22617.13753891883682573225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 18 May 2016 16:33:54 -0000
+Message-Id: <160433602587.22617.3519339312944401276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/tags/kvm-4.7-1
-    old: 0000000000000000000000000000000000000000
-    new: 43ad12848b9a3de404903810e713ddaec7f2530d
+  - ref: refs/heads/for-4.7/pwm-atomic
+    old: c52905ebf99e0147a7970af402339c8617671ad2
+    new: 23e3523f5d3a980edf7f189743cf4bb9490400a9
