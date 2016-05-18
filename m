@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 18 May 2016 10:56:48 -0000
-Message-Id: <160433602330.22617.2372899326480904816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Wed, 18 May 2016 10:59:53 -0000
+Message-Id: <160433602341.22617.1551253157964156061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/devfreq-event-next
-    old: 0000000000000000000000000000000000000000
-    new: 59cb8f7d6ca3d89ef3e73a70971aa3e4014427b7
+  - ref: refs/heads/stable-3.12-queue
+    old: c5be0447586df3510420bc463d7ffa28b2ecb3f3
+    new: 87776dde6892234adea5b2c0a87ff13368246b0b
