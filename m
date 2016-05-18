@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Wed, 18 May 2016 17:53:02 -0000
-Message-Id: <160433602686.22617.9277859515197370307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 18 May 2016 17:53:12 -0000
+Message-Id: <160433602696.22617.9064097846393350052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,23 +9,116 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/fix/be
-    old: 0dbdb76c0ca8e7caf27c9a210f64c4359e2974a4
+  - ref: refs/heads/fix/axp20x
+    old: f40d4896bf3284573f1e70e8840c1bcfe1c6bf2d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/doc
-    old: 2596e07a3ed5a5f4d8b89be316c2b704d6f5dc5f
+  - ref: refs/heads/fix/bypass
+    old: dd1a571daee7cdd6504a5771721e34f9b118f17a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/mmio
-    old: 2ed94f6fde066fb37bc3553b786edb805561699e
+  - ref: refs/heads/fix/ccv
+    old: ec4c436652cfdf5dcad60f553020ee99596b937b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/spmi
-    old: dec8e8f6e6504aa3496c0f7cc10c756bb0e10f44
+  - ref: refs/heads/fix/constrain
+    old: 45fa2038cf7820ecfcca8793b81e656ca3caaf0f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/core
+    old: 2c0a303a128cbef54a7b58dc2e413b874d760097
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/da9063
+    old: ac40b441742b7af76fc04ecfd77c9e86c27d9e36
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/defer
+    old: a2151374230820a3a6e654f2998b2a44dbfae4e1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/gpio
+    old: 8d48794bb3bf7d7e421204a8cc3bd5c95ffc609b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/s2mps11
+    old: 3b672623079bb3e5685b8549e514f2dfaa564406
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/abb
+    old: 1a4d5a3e2caacd104e82ebd3c4964e681de1aa8a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/act8865
+    old: c5c9c2df4d97e20cd4e05c848dc8ceff926d162f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/as3722
+    old: 162c5a368fb788f040e9c51a1251ac36d80bff32
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/axp20x
+    old: f2e6721af4466f1a53f16ccb8f1df57b3a0cd18e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/bypass
+    old: fef95019016ac10e250d2c67a3c97af5797e3938
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/can-change
+    old: 6a0028b3dd67b86d7265ed873c8738743adec855
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/constrain
+    old: 8a34e979f684aa13e6c4bf23b394cca9dfabf4a9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/core
+    old: de4a54c4dfaed0604565c1b27488dce56997acc0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/debugfs
+    old: 2d80a91b2f2a96f38877bc328dac135d69564911
     new: 0000000000000000000000000000000000000000
   - ref: refs/heads/topic/doc
-    old: 267c85860308d36bc163c5573308cd024f659d7c
+    old: abf2f825d115397944cab91a20c937331d77e37c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/flat
-    old: 6e4f28780f38e27cb7ca0edeb1d7ebb4edfd1fc5
+  - ref: refs/heads/topic/fan53555
+    old: e57cbb70b7b3773f78fc6b8b70ab1eb3367e5350
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/lp3971
+    old: 40e1d79ee16968bff7b3cf12c65d5740c02be1b6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/lp3972
+    old: 7cb7348f75e442e2ea4bc0b2430a232b13998abf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/lp873x
+    old: 994aae32b13e373dcbe001af33d5b01379483463
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max77620
+    old: 5aa43599daddbe972f955b2357c76866a6f92973
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max77686
+    old: a9597305d97f6cf7c9e89dc1461e834c446d91fd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max8973
+    old: d2d5437bdfdde20a75bdf59db1c1a77721613b22
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/maxim
+    old: 724fef53449d22ed41c99164aff7d7c3654603e2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/palmas
+    old: 6c7d614fa22d32d038b5a6e88d71acb2711e7035
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pv88080
+    old: 99cf3af5e2d5c74e016ae9517a4dced3f1dbcf6a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pwm
+    old: bc0868c62bb13834b20a864f684cced1f84a2412
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qcom-spmi
+    old: b1d21a24df458c897911af51cb637460c1ac5d95
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rk808
+    old: 9e9daa0a67d59df432664cdca1cf4659057fd00c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/s2mps11
+    old: 94be46b9e5e2954b6d5962750f8aae8b5f099baa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/supply
+    old: 45389c47526d1eca70f96872c172aea0941e8520
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/sysfs-init
+    old: 469b640e4f4a28bdd50f0ac1d2b310907afb464c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/tps6524x
+    old: ae714c3b8e50a64d967188f3bc585bcd6a79539d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/twl
+    old: 74d8b45fa344129b3dfd37019877ba68b1287e18
     new: 0000000000000000000000000000000000000000
