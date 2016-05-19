@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 19 May 2016 03:44:46 -0000
-Message-Id: <160433603276.22617.16565077978629000250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 19 May 2016 04:16:30 -0000
+Message-Id: <160433603286.22617.11412394520484091880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/topic/r8a7796
+  - ref: refs/tags/arc-4.7-rc1
     old: 0000000000000000000000000000000000000000
-    new: e6b7a1b9e91bd6be456f160867e45e9c1e91dc22
+    new: c5b7cc411480f1f4082f92f9a0b791f4704afd4b
