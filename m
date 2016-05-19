@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 19 May 2016 11:11:55 -0000
-Message-Id: <160433603652.22617.17215831564682127523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 19 May 2016 11:14:05 -0000
+Message-Id: <160433603659.22617.13708063632048700556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/pinctrl-v4.7-1
-    old: 0000000000000000000000000000000000000000
-    new: b612ebc4794d312f056f6c529f637ae438eadeba
+  - ref: refs/heads/master
+    old: 8f84fb49faa69b0ddde3d534ee9c72119256f4c9
+    new: 1ab1803a438e4f50c78227dbd147e9ed45582e37
+  - ref: refs/heads/v1_7_x
+    old: 0c7ce6215b5ff750327c2539dc91c68c136037c7
+    new: d59d935308091d3bc36703598357d0988e2360d1
