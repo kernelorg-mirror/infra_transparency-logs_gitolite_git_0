@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-kconfig
-Date: Thu, 19 May 2016 17:59:03 -0000
-Message-Id: <160433604086.22617.9042161466303611143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 19 May 2016 18:05:46 -0000
+Message-Id: <160433604094.22617.10529845783109283000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-kconfig
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/localmodconfig-v4.7
-    old: 0000000000000000000000000000000000000000
-    new: 0f4f7ec8af1f13ea3ab18c9e8acbcb742978b03e
+  - ref: refs/heads/master
+    old: 2600a46ee0ed57c0e0a382c2a37ebac64d374d20
+    new: 07b75260ebc2c789724c594d7eaf0194fa47b3be
