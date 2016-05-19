@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 19 May 2016 10:22:40 -0000
-Message-Id: <160433603594.22617.16506728985066765225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 19 May 2016 10:39:36 -0000
+Message-Id: <160433603603.22617.2401800595956612675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/juno-for-v4.7/dt-updates
-    old: 77c86067c80e0f6370953227a7321a509f53325b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dwc3-fix-suspend
+    old: 53123bd833f11fafd4abe3848910549b0018815e
+    new: 92e5097c5501c824eba979d522e42666a9dde730
