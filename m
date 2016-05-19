@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 19 May 2016 15:30:26 -0000
-Message-Id: <160433603931.22617.1513998012508240311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 19 May 2016 15:51:01 -0000
+Message-Id: <160433603941.22617.7834575116871384783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 1eec2fc46eb6a1d94018ac895f157db85c2aa953
-    new: b8a79b605ee00c283a14d01234353b6491f0f40f
+  - ref: refs/heads/exynos-drm-next
+    old: dd65a6867454117ecaeb8944dc231a4737681782
+    new: 7c10ddf87472c07eabc206e273dc59f77c700858
