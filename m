@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 19 May 2016 22:19:38 -0000
-Message-Id: <160433604342.22617.18048054190425194041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/blktrace
+Date: Thu, 19 May 2016 22:50:02 -0000
+Message-Id: <160433604350.22617.15042929189203890930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/blktrace
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160519
-    old: f55c3e001196e42a3f2a0b3db9d939f933b2c662
-    new: 2f0e09e0fcc6a62477713b1f8b63ba84f027516d
+  - ref: refs/heads/master
+    old: 7644909627859a9d9d837df8b2ecf21a169f0ff0
+    new: 86596c7579c6e374e6e24c2b14398b0808a93f18
