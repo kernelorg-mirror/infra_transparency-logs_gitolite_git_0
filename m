@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
-Date: Wed, 18 May 2016 23:39:42 -0000
-Message-Id: <160433603125.22617.7086725745000382872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 19 May 2016 00:03:10 -0000
+Message-Id: <160433603134.22617.12897329238810152616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/20160518-linker-table-subsection-dev1
-    old: 0000000000000000000000000000000000000000
-    new: c6750940ec4c30704ddaba71609a62a76c04c791
+  - ref: refs/heads/master
+    old: 4a5219edcdae52bfb5eea0dfc2a7bd575961dad7
+    new: 675e0655c12209ba1f40af0dff7cd76b17a1315c
