@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
-Date: Thu, 19 May 2016 00:30:32 -0000
-Message-Id: <160433603158.22617.1085220015500305731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Thu, 19 May 2016 01:09:43 -0000
+Message-Id: <160433603168.22617.18205280158315428875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/master
-    old: 049e6dde7e57f0054fdc49102e7ef4830c698b46
-    new: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
+  - ref: refs/tags/nios2-v4.7
+    old: 33cd42c7947add1bcd30e7b64634d1464aa93007
+    new: 0000000000000000000000000000000000000000
