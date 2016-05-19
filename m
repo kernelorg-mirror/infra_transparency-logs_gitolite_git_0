@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Thu, 19 May 2016 10:03:16 -0000
-Message-Id: <160433603574.22617.11736146418309718175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 19 May 2016 10:22:14 -0000
+Message-Id: <160433603584.22617.17869139039730036133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 9bc615f4143bfdb0f3c78ad3de87ad986b273f22
-    new: bad6a185b4d6f81d0ed2b6e4c16307969f160b95
+  - ref: refs/tags/vexpress-for-v4.7/updates
+    old: b2a3a90c9ef71c2186854f0c93e5b5ccee150a18
+    new: 0000000000000000000000000000000000000000
