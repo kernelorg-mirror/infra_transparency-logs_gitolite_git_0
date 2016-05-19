@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 19 May 2016 11:07:27 -0000
-Message-Id: <160433603635.22617.7898911425891686202@gitolite.kernel.org>
+Date: Thu, 19 May 2016 11:07:36 -0000
+Message-Id: <160433603645.22617.2956413596882169726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
   - ref: refs/heads/for_review/arm64_lpi
-    old: a8b008a3fb5e7644fd1e97a4ae5f1b9d618333d6
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: c56284772da64cba3ff15107a7bc1e171733f448
