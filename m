@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/blktrace
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
 Date: Thu, 19 May 2016 22:50:02 -0000
-Message-Id: <160433604350.22617.15042929189203890930@gitolite.kernel.org>
+Message-Id: <160433604359.22617.16466800193495532582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: axboe
-repo: pub/scm/linux/kernel/git/axboe/blktrace
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
   - ref: refs/heads/master
-    old: 7644909627859a9d9d837df8b2ecf21a169f0ff0
-    new: 86596c7579c6e374e6e24c2b14398b0808a93f18
+    old: 2600a46ee0ed57c0e0a382c2a37ebac64d374d20
+    new: f4c80d5a16eb4b08a0d9ade154af1ebdc63f5752
