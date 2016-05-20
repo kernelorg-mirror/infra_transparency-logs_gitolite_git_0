@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 20 May 2016 20:39:11 -0000
-Message-Id: <160433605166.22617.12774034686664300284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Fri, 20 May 2016 20:49:32 -0000
+Message-Id: <160433605176.22617.17111142813748380352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/perf/disassembler-1
-    old: 0000000000000000000000000000000000000000
-    new: 6c2dff468bbd37d5db7d9bc57bcc6e48e6982276
+  - ref: refs/heads/rtc-next
+    old: 854ec813cc23df88cee39dc2295aa5d3aaa53489
+    new: e81cdaddb610bdb5f3f2b0f4f65d9847c1bcb23c
