@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 20 May 2016 15:17:22 -0000
-Message-Id: <160433604886.22617.13092780925839965986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 20 May 2016 15:46:44 -0000
+Message-Id: <160433604893.22617.8627849833978560304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/tags/for-v4.7
-    old: 0000000000000000000000000000000000000000
-    new: 4c1897af196608611169b28dcc6bc5bc5ed2ae52
+  - ref: refs/heads/dev-replace-fixes-4.7
+    old: e7db6de2d160c28a4ca5a0d39f0b10aa4f56f708
+    new: e50e2d3697682caa2385fce48eb293f4527156d4
