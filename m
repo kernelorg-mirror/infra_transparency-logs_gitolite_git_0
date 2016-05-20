@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 20 May 2016 15:03:16 -0000
-Message-Id: <160433604843.22617.2123442083517023604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 20 May 2016 15:06:51 -0000
+Message-Id: <160433604854.22617.11643426362798804590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/next
-    old: 06485053244480f5f403d8f89b8617bd7d549113
-    new: 35a2d58588f0992627e74b447ccab21570544c86
+  - ref: refs/heads/dev-replace-fixes-4.7
+    old: 0000000000000000000000000000000000000000
+    new: e7db6de2d160c28a4ca5a0d39f0b10aa4f56f708
