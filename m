@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 20 May 2016 08:18:31 -0000
-Message-Id: <160433604686.22617.1950870847042055127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 20 May 2016 08:25:43 -0000
+Message-Id: <160433604695.22617.14711788441137241683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/fbdev-4.7
-    old: 0000000000000000000000000000000000000000
-    new: f1110df9352ac868c69537877c55a61a5ea1964a
+  - ref: refs/heads/dwc3-fix-suspend
+    old: 92e5097c5501c824eba979d522e42666a9dde730
+    new: 3bcdce8fe21a29c75e0bb4d1c3ef7194495f7e00
