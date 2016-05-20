@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Fri, 20 May 2016 15:46:44 -0000
-Message-Id: <160433604893.22617.8627849833978560304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Fri, 20 May 2016 15:52:37 -0000
+Message-Id: <160433604901.22617.13329488792733763987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/dev-replace-fixes-4.7
-    old: e7db6de2d160c28a4ca5a0d39f0b10aa4f56f708
-    new: e50e2d3697682caa2385fce48eb293f4527156d4
+  - ref: refs/heads/master
+    old: 843b2d0946fd7b5839cb69fcee8ddb0edb4c691c
+    new: 43088e90b9aa6c3c51b09dcdc17d970f4662690a
