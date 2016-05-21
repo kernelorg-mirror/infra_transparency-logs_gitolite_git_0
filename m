@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Sat, 21 May 2016 03:30:27 -0000
-Message-Id: <160433605610.22617.17139693390720234608@gitolite.kernel.org>
+Date: Sat, 21 May 2016 03:30:34 -0000
+Message-Id: <160433605621.22617.8425259860175266931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kaslr/relocs
-    old: 6e49b4f951076651006947bfc9879ddbd5b0831e
-    new: 969dacbb22c9e1f080b0725fc4e3f636d11579cb
+  - ref: refs/heads/kaslr/weak-symbols
+    old: d4700f1030086a5a6f9612cd076222a2083f92fb
+    new: b5a308a1e2b8815e10d89d34c8c8afc3b04c9f55
