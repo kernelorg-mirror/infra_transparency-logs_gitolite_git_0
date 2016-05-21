@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Sat, 21 May 2016 02:56:19 -0000
-Message-Id: <160433605391.22617.5833996516084356984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sat, 21 May 2016 03:07:53 -0000
+Message-Id: <160433605401.22617.9442505901597405282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/debian-1.43-2
+  - ref: refs/tags/usb-4.7-rc1
     old: 0000000000000000000000000000000000000000
-    new: 73fb183d03c547d6d3b7e6640ef94e2f98101960
-  - ref: refs/tags/v1.43
-    old: 0000000000000000000000000000000000000000
-    new: af8caf89265ab70fb98c665121a17edc63e97045
+    new: ddc85bd3a2c9eb42e532102da254dffbce6c8011
