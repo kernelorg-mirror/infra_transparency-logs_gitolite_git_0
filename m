@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 22 May 2016 15:11:45 -0000
-Message-Id: <160433606472.22617.2322148157432936688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Sun, 22 May 2016 16:48:27 -0000
+Message-Id: <160433606483.22617.4845364921625737408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/hwmon
-    old: 7a18afe8097731b8ffb6cb5b2b3b418ded77c105
-    new: f6c658df63856db3bf8f467024b1dbee37b5399c
-  - ref: refs/heads/hwmon-staging
-    old: eaef2ec89d18b5c2605d0f7d77d8df24b5d31828
-    new: 168888be88abb0a90242fd1b910446d585a4868b
+  - ref: refs/heads/linux-next
+    old: 21ba4174ef408fb0f648bbc163a99e66a9d03986
+    new: 09e1257c4af9fbb468102e14f557f3cb89024b60
+  - ref: refs/heads/vhost
+    old: 21ba4174ef408fb0f648bbc163a99e66a9d03986
+    new: 09e1257c4af9fbb468102e14f557f3cb89024b60
+  - ref: refs/tags/for_linus
+    old: fbab9d8836ad1a960234b6da9dbabb1ec634a0ca
+    new: b2590c563388edfe6d0fac21cfe5385e9245ee49
