@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 23 May 2016 11:35:26 -0000
-Message-Id: <160433606968.22617.4470670225252436215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 23 May 2016 11:36:13 -0000
+Message-Id: <160433606977.22617.10500921017870201058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,98 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/davinci
-    old: 823ecdd684e28d4e71686fc8787b6d31b1223382
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-ssi
-    old: 3cc6185bcccff32df41faa97d592a99d258db185
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/hdac
-    old: 29cf67b99527296e9c9b9f6995c1d271d21f79c0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rockchip
-    old: 7e885d211f023dfd201fad8246bbf3c3bd126c61
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt286
-    old: b9c17f13ba484d8492278c67cd95b7207def776f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/adsp
-    old: 721be3be2f75c69cf0f2d7826007a6eefee7dac3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ak4624
-    old: b6bf3289bc3c1d8df9f37c2f4f8450cc677fb286
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: 80833ff0eea693d8e0c3305a869159a64141fdad
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/au1x
-    old: 896491b304f956d3e87208a242db4fdfa952cdc5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm2835
-    old: beff053c0ef6983897e3481169292e6435ef0a2d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/cs42l56
-    old: de06f22f717b30641229036439b804ae79a7ad4d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/da7213
-    old: abc189eadf6c12e60f95030e9c84083175526eaf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/da7218
-    old: ae48a35c408732413880d0ac0d6467baa5b3d68a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/da7219
-    old: b58cea7355875d6ae7aacb66c105f5c99f489909
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dai-link
-    old: 2f0ad49104cbb19db24442af736614659363d2ab
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dapm
-    old: 32902177f7f6ae70e1d5e71d935aa1bfcae7f01c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/davinci
-    old: ddecd1492de476488a92493510fb86c6ffe9acbd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dmaengine
-    old: 73fe01cfb3babff01748a9fbc95cc3ea2079cc7f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dwc
-    old: 3fafd14d9422c46f5c2a142298384dc15dbf88b2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/es8328
-    old: ca0d8797397c5daa6260a6c67b845d79f65140f5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/find-dai
-    old: fbb88b5ca1dc84416fc1fec34773948b6780492c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl
-    old: aeea2fdd9b623fcd6991ac3617ef6a3b646c2899
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-sai
-    old: 4d2458507d0b465c62ae80f3e81b8c008ec96b05
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-ssi
-    old: 027db2e122db81b055a2b569d72f2f1d29c4d007
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/hda
-    old: 9fc7c862e78ba8bec142935673227f2463aa05a5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/hdmi
-    old: 8f658815da156a9239b98b34e5ba1d3db71a2f6e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/hdmi-pcm
-    old: 4a462ce084d5beb92cfc68f53f88c035c82e6b59
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: e92077c3f45395881ad8c690bb86a85ffe5198ba
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/intel
-    old: b2047e996cd88d36eb0f4e84fe6aedab831a4b31
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pcm5102
-    old: 97d3ddd71fbf663a5da52897757333341a8b254f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rt5645
-    old: 381437dd0bd590902320b97e6512792b075becd4
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
+    new: c4e85b7e6ff71a130710692fcb8daae5a638941f
