@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 23 May 2016 10:43:16 -0000
-Message-Id: <160433606887.22617.1654763125780380928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 23 May 2016 10:53:21 -0000
+Message-Id: <160433606899.22617.10655189857675381406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 9ef1954096d000910d2de5d2ebb01c4059f7bf7c
-    new: 0d55b1de250e63a370dbe91473922bf6e250d890
-  - ref: refs/tags/next-20160523
-    old: 0fb271096a8ead3af1f3c7dbf85cd7264c2d0758
-    new: 8052197d8312f03ac6f977605a6e2a6cf985e46e
+  - ref: refs/heads/dwc3-fix-suspend
+    old: 5ff8ad1c94f8bbbdc35361dfd1dcc11ba906e7fa
+    new: d64984f33480cc5c4eba8a9c84d458fba1441454
