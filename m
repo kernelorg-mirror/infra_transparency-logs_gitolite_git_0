@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 23 May 2016 10:53:21 -0000
-Message-Id: <160433606899.22617.10655189857675381406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 23 May 2016 11:09:56 -0000
+Message-Id: <160433606911.22617.12749934755753583544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/dwc3-fix-suspend
-    old: 5ff8ad1c94f8bbbdc35361dfd1dcc11ba906e7fa
-    new: d64984f33480cc5c4eba8a9c84d458fba1441454
+  - ref: refs/heads/for-linus
+    old: cf90ea934028375805e2d39c796eb276001574d7
+    new: 653bd4568ba083dfd5a06a83de3f0dc1e53dd42b
