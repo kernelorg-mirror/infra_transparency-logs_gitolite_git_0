@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Mon, 23 May 2016 15:04:36 -0000
-Message-Id: <160433607087.22617.13808571691632672125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 23 May 2016 15:42:35 -0000
+Message-Id: <160433607098.22617.15894113382952925923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/cpufreq/interactive-orig
-    old: 80d926369959e27f3a295e3c5f4fdccbb457bb4c
-    new: 406863e767ac589423d83cefaac0e0a1f7083c72
+  - ref: refs/heads/kvm-arm64/vgic-fixes-4.7
+    old: 2ea13d0c8f75c324a751a1c64c2af8d2bea3aa7d
+    new: 1fdbcf2d86cc8958f4dadff8a0d3fed1fbe80f2a
