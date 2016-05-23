@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 23 May 2016 06:26:49 -0000
-Message-Id: <160433606710.22617.13323319383391005453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Mon, 23 May 2016 07:19:37 -0000
+Message-Id: <160433606719.22617.18071863663016116854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/xhci-running-avg-trb
-    old: 057e35e15d73a373ffc4902fce7f022bab64dff8
-    new: 76fcc68b452f469b5fd6736ffcccc381824b3af2
+  - ref: refs/heads/for-4.8
+    old: 0000000000000000000000000000000000000000
+    new: f0fe4eacc6fff05ceb71757483c510fcd5fda815
