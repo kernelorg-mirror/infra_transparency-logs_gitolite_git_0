@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 23 May 2016 15:42:35 -0000
-Message-Id: <160433607098.22617.15894113382952925923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/virtio-rng
+Date: Mon, 23 May 2016 15:45:59 -0000
+Message-Id: <160433607109.22617.11832015858978962381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: amit
+repo: pub/scm/virt/qemu/amit/virtio-rng
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-fixes-4.7
-    old: 2ea13d0c8f75c324a751a1c64c2af8d2bea3aa7d
-    new: 1fdbcf2d86cc8958f4dadff8a0d3fed1fbe80f2a
+  - ref: refs/tags/rng-2.7-1
+    old: 0000000000000000000000000000000000000000
+    new: 5c965d49c6242fb9afaa5aba497999c4e8722fc5
