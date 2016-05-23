@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Mon, 23 May 2016 09:44:17 -0000
-Message-Id: <160433606854.22617.7763239554591692614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 23 May 2016 09:57:14 -0000
+Message-Id: <160433606865.22617.2967531578347790022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/cpufreq/interactive-orig
-    old: 26ff84086dae7eb69ed33d9f478157f1756ae9f1
-    new: 80d926369959e27f3a295e3c5f4fdccbb457bb4c
+  - ref: refs/heads/dwc3-fix-suspend
+    old: 691cd4e4cfbb4c1e5ef0e214984e3fc8e68de910
+    new: 5ff8ad1c94f8bbbdc35361dfd1dcc11ba906e7fa
