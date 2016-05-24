@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 24 May 2016 07:50:57 -0000
-Message-Id: <160433607759.22617.12747799116402113816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/tuna/tuna
+Date: Tue, 24 May 2016 08:08:14 -0000
+Message-Id: <160433607765.22617.11067355283096890737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: jkastner
+repo: pub/scm/utils/tuna/tuna
 changes:
-  - ref: refs/heads/master
-    old: 952efea7bdf85fda26f23ee9bbe6ecae03a223d1
-    new: a779ec83c9266e552174a7490d5e5f40483699a0
+  - ref: refs/heads/devel-0.13
+    old: 756e762eaccb12d277890cfee6cc9eec4a8eba3e
+    new: 6cfb861b9c7188901ac629eb012f1085f49049b5
