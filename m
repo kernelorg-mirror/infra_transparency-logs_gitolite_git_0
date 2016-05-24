@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 24 May 2016 09:21:52 -0000
-Message-Id: <160433607794.22617.8472377274288145893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 24 May 2016 09:37:10 -0000
+Message-Id: <160433607801.22617.7023255647484101252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/ti/benoit-test
-    old: 52e7584ce2594a63bd4182671039bee90583204d
-    new: 7587df1a40a12803aef4a1f826a3a4fa187ab851
+  - ref: refs/heads/dwc3-fix-suspend
+    old: b3e5be7890c5723bf01b9a087cd67b0d013630eb
+    new: fe72fb0b625df27363485c6302c2ac6c8a0f716b
