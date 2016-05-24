@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Tue, 24 May 2016 23:11:05 -0000
-Message-Id: <160433608726.22617.15357105001779307647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Tue, 24 May 2016 23:24:27 -0000
+Message-Id: <160433608733.22617.3913191857018877234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/master
-    old: 269ecf78485e234c245aa29975101918b403d90d
-    new: a988f7798f7585fae41e7a8427a9ab1ba5c2573b
+  - ref: refs/heads/dev-queue
+    old: ea97a4fcc45ddd11c4e48ae2ded1ebcf428e38b3
+    new: 5668cf1cc6e74bdfe5259ac684d0eec3b56c71b5
