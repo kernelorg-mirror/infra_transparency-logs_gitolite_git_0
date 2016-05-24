@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 24 May 2016 12:29:59 -0000
-Message-Id: <160433607961.22617.10459203342894290660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 24 May 2016 12:33:11 -0000
+Message-Id: <160433607968.22617.17154847580670850471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/testing/next
-    old: 30eb1c0a88834034abfd8a88e7ea516784941957
-    new: f6547e80752517e46b42edf67de92d2a14dfad05
+  - ref: refs/heads/f22
+    old: b6a385b392c6e1f0685e0db39ee2549a06102779
+    new: bed65fc32f0f00d09e4194d4763100035abc6552
+  - ref: refs/tags/kernel-4.4.11-200.fc22
+    old: 0000000000000000000000000000000000000000
+    new: bed65fc32f0f00d09e4194d4763100035abc6552
