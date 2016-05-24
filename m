@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Tue, 24 May 2016 14:29:01 -0000
-Message-Id: <160433608066.22617.5203075303645424841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Tue, 24 May 2016 14:45:52 -0000
+Message-Id: <160433608075.22617.13696582277910930633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/tags/ext4_for_linus
-    old: 0000000000000000000000000000000000000000
-    new: 3e6dea09e551989c53a7aff1f14f7d841478b30b
+  - ref: refs/heads/master
+    old: 90a6e7983ff16f5625d6e6d791460b7a1e6d5b6e
+    new: f7ed430a53cdb0dd8ff99338b48bf640c18d8004
