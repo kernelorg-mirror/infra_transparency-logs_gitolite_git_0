@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Tue, 24 May 2016 09:56:47 -0000
-Message-Id: <160433607841.22617.18442104934266194908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
+Date: Tue, 24 May 2016 10:11:25 -0000
+Message-Id: <160433607849.22617.18157170990619195900@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/keyutils
 changes:
-  - ref: refs/heads/master
-    old: b562e44f507e863c6792946e4e1b1449fbbac85d
-    new: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
+  - ref: refs/heads/pkey
+    old: da4adf8f5a6dd7668cda6b9edad6dcb4dc609063
+    new: 4f5e7595119592ec07c49bcd3f3fa945f0dfef31
