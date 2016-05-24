@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 24 May 2016 13:42:18 -0000
-Message-Id: <160433608014.22617.10299750632199016969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/tuna/tuna
+Date: Tue, 24 May 2016 13:54:26 -0000
+Message-Id: <160433608021.22617.329032268521320177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkastner
+repo: pub/scm/utils/tuna/tuna
 changes:
-  - ref: refs/heads/irq/urgent
-    old: 91951f980e521d8f7e92283735b99fb9f4b05d93
-    new: 59fa5860204ffc95128d60cba9f54f9740a42c7d
+  - ref: refs/heads/master
+    old: 95c4e2ad2603cd29af1357c0ceb780da8dc161cc
+    new: afdfe1b90f9bc9c94b6fccd9a8143c787a62ba11
