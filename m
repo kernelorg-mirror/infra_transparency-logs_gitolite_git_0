@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Tue, 24 May 2016 19:32:58 -0000
-Message-Id: <160433608364.22617.6669426497108364765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 24 May 2016 19:58:11 -0000
+Message-Id: <160433608376.22617.13081685854627733947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zwisler
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/dax-locking-for-4.7
-    old: 0000000000000000000000000000000000000000
-    new: 11d4c0f27352fce3622c89c4b8dbdb79ca61027d
+  - ref: refs/heads/fixes
+    old: 4c1d76a1e15e0d66e581764b4d29d08d207aff4a
+    new: 09564b7d84d753e4aa1198017b5a5e86c7b0539f
+  - ref: refs/heads/for-next
+    old: 74db14d8d9521bd4bcfc5aa0d1ee75c841f1a9f2
+    new: d6be64b09dd18ac3d22d55ae250cf839722f37e3
