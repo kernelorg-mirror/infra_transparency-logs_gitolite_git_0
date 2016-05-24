@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Tue, 24 May 2016 14:45:52 -0000
-Message-Id: <160433608075.22617.13696582277910930633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 24 May 2016 14:48:16 -0000
+Message-Id: <160433608082.22617.1073324196237097077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 423cd785619ac6778252fbdb916505aa1c153959
+    new: 7d727869c7b86da0874436ac5675dcdadaf3a0a1
+  - ref: refs/heads/for-next
+    old: 17e1717c11a34f9b0956e33e0c4a4e4ae8c51a57
+    new: 7d727869c7b86da0874436ac5675dcdadaf3a0a1
   - ref: refs/heads/master
-    old: 90a6e7983ff16f5625d6e6d791460b7a1e6d5b6e
-    new: f7ed430a53cdb0dd8ff99338b48bf640c18d8004
+    old: f8203e51d2575fcdf0d5d792d02d5306f33afc89
+    new: 64a0ee066a1ccde5390be851bc46ea8d8b05641e
