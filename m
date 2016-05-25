@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 25 May 2016 14:14:13 -0000
-Message-Id: <160433609226.22617.11404278344040949141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/schbench
+Date: Wed, 25 May 2016 14:29:40 -0000
+Message-Id: <160433609236.22617.7622092079067130171@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: mason
+repo: pub/scm/linux/kernel/git/mason/schbench
 changes:
-  - ref: refs/heads/queue
-    old: 9842df62004f366b9fed2423e24df10542ee0dc5
-    new: fabc712866435660f7fa1070e1fabe29eba5bc4c
+  - ref: refs/heads/master
+    old: e8f6c9f4385c6281ac249cec2b0ecdbe49cba3cd
+    new: 3d16b2322fbc2eb674a60e925d29a9a13d5240c7
