@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 25 May 2016 21:02:26 -0000
-Message-Id: <160433610011.22617.18291092519012684269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Wed, 25 May 2016 21:12:22 -0000
+Message-Id: <160433610019.22617.5938137448831301205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/v4.6
-    old: 0000000000000000000000000000000000000000
-    new: a902836aade7b56f8dc31f50f9c6ca6d0fa01e45
-  - ref: refs/tags/v4.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: edff27137675622d8e2e6597eb3c7381e6ffb664
+  - ref: refs/heads/mmap-clear-setid/delayed
+    old: b9f7fb33c9fe7ccb1c8179d0af1c3b9cd8cc3c3f
+    new: 0000000000000000000000000000000000000000
