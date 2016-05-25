@@ -1,16 +1,76 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Wed, 25 May 2016 10:39:25 -0000
-Message-Id: <160433609015.22617.4132970954140558429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 25 May 2016 10:51:57 -0000
+Message-Id: <160433609025.22617.12672538203989254830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/net-next-ipsec-offload-api
-    old: 0000000000000000000000000000000000000000
-    new: 60bb98e3508d992b21b9dfb4ea313e9d0698b112
+  - ref: refs/heads/topic/bcm53xx
+    old: a7b221d8f0d75511c5f959584712a5dd35f88a86
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/cadence
+    old: 148b1eb93c9b54e61d7937b5a5760030276240ab
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/core
+    old: 8ba811a7d2f0f86a37bd8aaaff35ce1004633430
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/davinci
+    old: fe5fd2540947a6c584e70f1249007dd636e62d78
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/dln2
+    old: 71c5e53b42f3641f6066c34b2c060dfe64d0ac2e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/dw
+    old: 3208a1ccb23018c650ff9e08c4bd1c8b01f6d8f1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/flash-read
+    old: 7ba2f2757d84eae533679306f03c93c118437a87
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fsl-dspi
+    old: c145344763192042135ef6172b779baaf4a16c1e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fsl-espi
+    old: 6319a68011b86fa61dc63e94dc4fb716628037f3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/kconfig
+    old: 46cb41534a1a1d1f75aae5eab0dd8c06a9461e6b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/octeon
+    old: 3ae36c8b67e450dcb7011181658c198bec386e98
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/omap2-mcspi
+    old: b085c6129a8cabdad9c625fae56d9d3f2977808e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/orion
+    old: 710a1d54452afbc9435bdb3f48f81f6801db14d6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pic32
+    old: 866e48b0994c6338e6aa4ae7c413b5888ab432d1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pic32-qspi
+    old: 21825ff11d683fa2fc0f5668cc2ec0a0652ee64b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pxa2xx
+    old: 280af2b8eb3674628223b8d143b5f71cd2a96159
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qup
+    old: d2442287e77926ee3552acf3bf31a6047ecb0ac1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rockchip
+    old: 5de7ed0c980c4bcfd8ea5c0b84a61b76df7d6c08
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/st-ssc4
+    old: 1051550e9d2d3550e7c17cd563b908638833979d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/xlp
+    old: bf23d1917d551487e85378c4f4a7a0efcfe77f4e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/zynqmp
+    old: ba412e343d8bd628c1568a9b130210cc7d55e01c
+    new: 0000000000000000000000000000000000000000
