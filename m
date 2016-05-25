@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 25 May 2016 13:34:40 -0000
-Message-Id: <160433609178.22617.15623660137700984363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 25 May 2016 13:36:05 -0000
+Message-Id: <160433609185.22617.11469080397014822154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 5523fecc24a1b23310a17f826ce99025eefad6b5
-    new: ed9a92d64d88336730923f35f96dfb6607fae567
+  - ref: refs/heads/renesas/pretimeout-with-userspace-gov
+    old: 0000000000000000000000000000000000000000
+    new: 192d88ad087a1f20505c3249c6d51992d9f3caa8
