@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
-Date: Tue, 24 May 2016 23:35:59 -0000
-Message-Id: <160433608795.22617.9650095632938592079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 25 May 2016 00:04:10 -0000
+Message-Id: <160433608806.22617.13359806684496784195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/ethtool
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/dev-queue
-    old: 947b874dbe523d84b6fbcb8c7e1b269d9171cb69
-    new: d78bd7449e7f6b6c21ebb1019a80677453440823
+  - ref: refs/heads/dev-test
+    old: bb344375028448c500490ce058ca4d79bde0fcfe
+    new: aced0f42ee42fc85bc485ff179998a552647fbb5
