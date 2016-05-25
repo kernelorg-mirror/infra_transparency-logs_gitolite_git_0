@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 25 May 2016 13:18:22 -0000
-Message-Id: <160433609149.22617.6134833310549436680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 25 May 2016 13:22:02 -0000
+Message-Id: <160433609159.22617.15691943558875037094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/v1_7_x
-    old: d59d935308091d3bc36703598357d0988e2360d1
-    new: de14f78e25da5400fc5aacdfbedba7b1a5f38170
+  - ref: refs/heads/renesas/pretimeout
+    old: 0000000000000000000000000000000000000000
+    new: 2b8c3c4cf4f09624673e83c950b5181e331bb4e1
