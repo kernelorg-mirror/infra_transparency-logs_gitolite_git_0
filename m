@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 25 May 2016 22:21:42 -0000
-Message-Id: <160433610079.22617.6569628726698549112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Wed, 25 May 2016 22:36:40 -0000
+Message-Id: <160433610087.22617.13710912052315324934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: cee436c4e4584eb296283e3e0edbfe578e4e991c
-    new: 0040773bff7b585fc948565a0558e5a6a4680e96
+  - ref: refs/heads/master
+    old: 2073dbad172f5d55545c1aadc5f7ce8792dfc060
+    new: f6988cb63a4e698d8a62a1d085d263d1fcc351ea
