@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 26 May 2016 11:28:35 -0000
-Message-Id: <160433610675.22617.12571928853573093793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 26 May 2016 12:02:09 -0000
+Message-Id: <160433610681.22617.9867415253726968175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/td_fragment
+  - ref: refs/heads/topic/scif-fifo-v1
     old: 0000000000000000000000000000000000000000
-    new: dfc84655d86bc4961713754d09e1e04270d11ab8
+    new: bd6109d85798e3dff0b4afe01e714839978fde55
