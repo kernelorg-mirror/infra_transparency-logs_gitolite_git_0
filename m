@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 26 May 2016 18:35:44 -0000
-Message-Id: <160433610951.22617.12057621431793021819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Thu, 26 May 2016 18:38:45 -0000
+Message-Id: <160433610961.22617.6854110929714797684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 2f7c3a18a2dc79ddf7b83ae199b099a675e1adb2
-    new: ea8ea737c46cffa5d0ee74309f81e55a7e5e9c2a
+  - ref: refs/heads/2016-05-26/capsetfile.2
+    old: a36350c3c9b46cb34198ac87edf0b7cadd5fff7e
+    new: 2b26c2cce6b47a762ea282d8d0a21db9fc669110
