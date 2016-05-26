@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 26 May 2016 13:57:15 -0000
-Message-Id: <160433610743.22617.4040645490435567117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 26 May 2016 14:27:10 -0000
+Message-Id: <160433610751.22617.17856974026451372838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/ti-4.4-pull
-    old: 5a17b96d1524c157975daa2e3dceef751d218f49
-    new: 7871b14c5bbf8f2cec66da51864894e48e77b339
+  - ref: refs/heads/master
+    old: 1cab1d554d683b119247fede19fb1c4284a3b3c8
+    new: ff7837b054aa4a6a5a442b4b49d6294c04abf6f2
