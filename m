@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Thu, 26 May 2016 04:27:52 -0000
-Message-Id: <160433610351.22617.15219517244125842457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Thu, 26 May 2016 04:32:09 -0000
+Message-Id: <160433610362.22617.10489437936622316506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/2016-05-25/capsetfile
-    old: 3f15b1b82644c651f5ab6c7370924db37c87e107
-    new: c766accece40a298990e10b72f59afd0629906d3
+  - ref: refs/heads/for-next
+    old: 03b979dd0323ace8e29a0561cd5232f73a060c09
+    new: 4125758074279115346c1f17c986d24cd1ab799c
