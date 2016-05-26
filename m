@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Thu, 26 May 2016 18:14:51 -0000
-Message-Id: <160433610911.22617.13707621869156384238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 26 May 2016 18:21:34 -0000
+Message-Id: <160433610919.22617.7883270293886441714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/2016-05-26/capsetfile.2
-    old: f601744593bcba594088f83a92bf50af2b1f358d
-    new: 392592e5a373dc180281fe715a90d17f32a54612
+  - ref: refs/tags/for-linus
+    old: 43ad12848b9a3de404903810e713ddaec7f2530d
+    new: f0aef30c4c230c3316014dd9d69f165238755bfb
