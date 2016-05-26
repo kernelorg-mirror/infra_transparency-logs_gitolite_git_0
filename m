@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Thu, 26 May 2016 17:51:15 -0000
-Message-Id: <160433610896.22617.2149772022104637597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Thu, 26 May 2016 17:53:00 -0000
+Message-Id: <160433610903.22617.13357028972492418715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/korg_nvdimm_rw/libnvdimm-for-4.7-merge
-    old: 0000000000000000000000000000000000000000
-    new: 67cbab18fe673b7c1b5284c7455c770963434931
+  - ref: refs/heads/2016-05-26/capsetfile.2
+    old: 149e7877068fbe6669dce44ea629e676983716d5
+    new: f601744593bcba594088f83a92bf50af2b1f358d
