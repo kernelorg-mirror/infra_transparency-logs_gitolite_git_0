@@ -1,61 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
-Date: Thu, 26 May 2016 09:07:56 -0000
-Message-Id: <160433610540.22617.1083823603740135740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Thu, 26 May 2016 09:44:27 -0000
+Message-Id: <160433610549.22617.14821209816973894075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/linux/kernel/git/jdelvare/staging
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/v4.5
-    old: 0000000000000000000000000000000000000000
-    new: 0fc80a1fc05dd08762fda6e8efafbb54e88608f4
-  - ref: refs/tags/v4.5-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b13adfcdf288a00a7e58556f326ecb56fbb53b92
-  - ref: refs/tags/v4.5-rc2
-    old: 0000000000000000000000000000000000000000
-    new: aa73385a80d39b9db114d164f9b958660d4d0f7a
-  - ref: refs/tags/v4.5-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2a458cef29af1ce7bb087e72ae2fdbe4c5ecc2dc
-  - ref: refs/tags/v4.5-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b726a6ccc1f4d80f1dcdb7ec93c466027dc9f6a8
-  - ref: refs/tags/v4.5-rc5
-    old: 0000000000000000000000000000000000000000
-    new: e91f74b3b3c3aa2b9fc7720ff24ca63fefe467b4
-  - ref: refs/tags/v4.5-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 527cae8caa26632d8355074027a03af92931ce07
-  - ref: refs/tags/v4.5-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 4dbe92d445c77fed92d4bb1b655ea52c61205b78
-  - ref: refs/tags/v4.6
-    old: 0000000000000000000000000000000000000000
-    new: a902836aade7b56f8dc31f50f9c6ca6d0fa01e45
-  - ref: refs/tags/v4.6-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5c1930df65df4be8312d705037ac9a8a33cc2a31
-  - ref: refs/tags/v4.6-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 66ddb3c4430579382992b5226ebd0f893707c08d
-  - ref: refs/tags/v4.6-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 2073bfeaa5ffaf82c23112898bfcfff89199a67d
-  - ref: refs/tags/v4.6-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 35c0e46ca81f4d7d67f7b33bb62de42d43c46cb0
-  - ref: refs/tags/v4.6-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 8ef3ad9a813abdf0817acb0b2be30be70bf25a9b
-  - ref: refs/tags/v4.6-rc6
-    old: 0000000000000000000000000000000000000000
-    new: e23626e59033cf3d43c646c4f3df426dcea5bead
-  - ref: refs/tags/v4.6-rc7
-    old: 0000000000000000000000000000000000000000
-    new: edff27137675622d8e2e6597eb3c7381e6ffb664
+  - ref: refs/heads/sched/core
+    old: ef0491ea17f8019821c7e9c8e801184ecf17f85a
+    new: ede40902cf80714ece199977b308e2ee437cae0b
