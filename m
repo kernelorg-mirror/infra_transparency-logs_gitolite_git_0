@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 26 May 2016 17:29:23 -0000
-Message-Id: <160433610874.22617.4173298105379112392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
+Date: Thu, 26 May 2016 17:43:21 -0000
+Message-Id: <160433610881.22617.8069408479816767625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/linux-security
 changes:
-  - ref: refs/heads/pending
-    old: 38ca08ed69cfe459fbdea1e21d30cf0a9bcf34e4
-    new: 85db34d5fcd6b58c0f9455847ed12474c0da57b9
-  - ref: refs/heads/master-pending
+  - ref: refs/heads/2016-05-26/capsetfile.2
     old: 0000000000000000000000000000000000000000
-    new: f6a1347679cf139660ae6f45cb66880ff6294f4b
+    new: 149e7877068fbe6669dce44ea629e676983716d5
