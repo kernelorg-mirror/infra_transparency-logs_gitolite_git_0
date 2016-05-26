@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 26 May 2016 14:27:10 -0000
-Message-Id: <160433610751.22617.17856974026451372838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sage/ceph-client
+Date: Thu, 26 May 2016 14:34:30 -0000
+Message-Id: <160433610761.22617.15200206561227939275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: sage
+repo: pub/scm/linux/kernel/git/sage/ceph-client
 changes:
-  - ref: refs/heads/master
-    old: 1cab1d554d683b119247fede19fb1c4284a3b3c8
-    new: ff7837b054aa4a6a5a442b4b49d6294c04abf6f2
+  - ref: refs/heads/for-linus
+    old: d3767f0faeda5abdf205f947ae912d48dc70fa06
+    new: e536030934aebf049fe6aaebc58dd37aeee21840
