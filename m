@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 26 May 2016 13:11:06 -0000
-Message-Id: <160433610721.22617.11825933355431535836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 26 May 2016 13:55:17 -0000
+Message-Id: <160433610732.22617.5503961518365992260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/master
-    old: 924c93d9df118338fd54cd73b4a45ccddc4ac103
-    new: 1eb16fd78065dd6485731c4fb70924bc9b69df3a
+  - ref: refs/tags/ti-4.4-pull
+    old: 8d70c60005db1b9ab74714364eeeccdfc6203f9b
+    new: 5a17b96d1524c157975daa2e3dceef751d218f49
