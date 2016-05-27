@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 27 May 2016 08:12:53 -0000
-Message-Id: <160433611461.22617.6006573928415047741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Fri, 27 May 2016 08:14:31 -0000
+Message-Id: <160433611472.22617.11661072494203993228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/since-4.6
-    old: 7b07c25b602912ef95eb7fcb20237d6142cc892d
-    new: b2e680a956f3ef858537048249d943dd22ed0867
+  - ref: refs/heads/master
+    old: 3bbf7ebf1053ea1fddf4a2b413d84f30d75e7d07
+    new: 5ff410afdd8c819e2e26cf4076c258673b14c4f1
