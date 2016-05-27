@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Fri, 27 May 2016 07:04:58 -0000
-Message-Id: <160433611429.22617.15402846936125414315@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 27 May 2016 07:12:40 -0000
+Message-Id: <160433611439.22617.14734447161280462078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/2016-05-26/capsetfile.4
-    old: 6f5e0b58d9fa27262faba407a73c51ba66946b36
-    new: 30411c5831ab75bbc0b8301e98cfc57577e78e91
+  - ref: refs/heads/overlayfs-linus
+    old: 38b78a5f18584db6fa7441e0f4531b283b0e6725
+    new: 942fd803e6dfc64d32f2ae4f160b2986bc5897b8
