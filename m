@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 29 May 2016 18:07:01 -0000
-Message-Id: <160433612513.22617.1257328368343146722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 29 May 2016 18:17:19 -0000
+Message-Id: <160433612524.22617.9968242245724272628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/m68k-queue
-    old: d946dcd7193ca28b21bb2db6035664e4590841f4
-    new: 07d60fbdf36a0b62837d91ae2d7c2b42777dcd6f
+  - ref: refs/heads/perf/urgent
+    old: 275ae411e56f8f900fa364da29c4706f9af4e1f3
+    new: 711460514b1c80494f14001bdf30dd70fd401a8f
