@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Sun, 29 May 2016 17:17:54 -0000
-Message-Id: <160433612491.22617.15960398542200166022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Sun, 29 May 2016 18:06:43 -0000
+Message-Id: <160433612501.22617.11501895749103464776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
   - ref: refs/heads/master
-    old: 80d463be829abcee4dbdca8432b9a69452e2021d
-    new: 7db6ab934fc0196c41f40ea07218de2cab27abb5
+    old: ea673873fea17ba19e9222149a2c3263bf8c9494
+    new: f5769c3e399a847c55dc415737a4f3deba93c602
