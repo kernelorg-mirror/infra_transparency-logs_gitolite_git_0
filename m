@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Mon, 30 May 2016 08:32:30 -0000
-Message-Id: <160433613519.22617.7061396795409838480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
+Date: Mon, 30 May 2016 08:47:34 -0000
+Message-Id: <160433613527.22617.15390495744356928209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux
 changes:
-  - ref: refs/heads/since-4.6
-    old: b2e680a956f3ef858537048249d943dd22ed0867
-    new: 7ae743ccf6acd793e2e118030796f4ee7668bb4f
+  - ref: refs/heads/work.xattr
+    old: 2a9cf3780f0414b3ba0343953840d461343456be
+    new: 858a98dc57e54f7da7685ac74c9b576221f708d3
