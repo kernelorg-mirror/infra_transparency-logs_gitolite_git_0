@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 30 May 2016 15:09:45 -0000
-Message-Id: <160433613830.22617.14003840758856132416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Mon, 30 May 2016 15:14:59 -0000
+Message-Id: <160433613838.22617.9952272391556884326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/dev-replace-fixes-4.7
-    old: e50e2d3697682caa2385fce48eb293f4527156d4
-    new: 7a92a84e0ca28ea2e1a146266b683d1bdd2b6e44
+  - ref: refs/heads/devel
+    old: b09600c4df56aa57916c994b14f4f4fb88407b3f
+    new: 9db60344d84ffe66308349a6614e069818b21f28
+  - ref: refs/heads/fixes
+    old: 54d77198fdfbc4f0fe11b4252c1d9c97d51a3264
+    new: 545ebd9a9be6bcbcf3e8dc24b874bfd634131946
