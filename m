@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 30 May 2016 17:10:57 -0000
-Message-Id: <160433614092.22617.5342902802136494751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 30 May 2016 17:13:02 -0000
+Message-Id: <160433614100.22617.7071258618424987241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: 5469dc270cd44c451590d40c031e6a71c1f637e8
-    new: 1a695a905c18548062509178b98bc91e67510864
+  - ref: refs/heads/topic/salvator-x-hdmi-prototype-drivers-v3
+    old: 0000000000000000000000000000000000000000
+    new: 1e7a0274e608744a5bd2c2e73bf7b838c8215884
+  - ref: refs/heads/topic/salvator-x-hdmi-prototype-integration-v3
+    old: 0000000000000000000000000000000000000000
+    new: 1fa96f62b4bc001de79a68bc99a283120e78fe1a
