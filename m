@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 30 May 2016 12:48:27 -0000
-Message-Id: <160433613650.22617.2833490741249386069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 30 May 2016 12:48:55 -0000
+Message-Id: <160433613662.22617.10915129493852840531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/v4.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2fa60a513cc5f5007310895202d1cf708610d2ee
+  - ref: refs/heads/fixes
+    old: 5128de85124c728cdbb6b35bd9dc7410f02c0ca1
+    new: 1a695a905c18548062509178b98bc91e67510864
