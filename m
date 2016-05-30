@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 30 May 2016 04:39:30 -0000
-Message-Id: <160433613098.22617.7974242504852299982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Mon, 30 May 2016 04:45:32 -0000
+Message-Id: <160433613106.22617.1847336830906685872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/for-curr
-    old: 44549e8f5eea4e0a41b487b63e616cb089922b99
-    new: 49acadff2a0cb4f7ff4efe0fb6c23f5fad81a3b3
+  - ref: refs/heads/master
+    old: c3b46c73264b03000d1e18b22f5caf63332547c9
+    new: 1a695a905c18548062509178b98bc91e67510864
