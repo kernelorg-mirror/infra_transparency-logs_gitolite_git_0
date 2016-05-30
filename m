@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 30 May 2016 17:43:44 -0000
-Message-Id: <160433614289.22617.3582092939191270476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 30 May 2016 19:24:05 -0000
+Message-Id: <160433614296.22617.4640038914491532437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/usb-testing
-    old: 5469dc270cd44c451590d40c031e6a71c1f637e8
-    new: 1a695a905c18548062509178b98bc91e67510864
+  - ref: refs/tags/perf-core-for-mingo-20160530
+    old: 0000000000000000000000000000000000000000
+    new: 86a23bf5812e95a8a30abf09e0ef3b27e220473f
