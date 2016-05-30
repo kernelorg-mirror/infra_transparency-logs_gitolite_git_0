@@ -1,15 +1,15 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 30 May 2016 12:13:44 -0000
-Message-Id: <160433613639.22617.18164805939638635729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 30 May 2016 12:48:27 -0000
+Message-Id: <160433613650.22617.2833490741249386069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
   - ref: refs/tags/v4.7-rc1
     old: 0000000000000000000000000000000000000000
