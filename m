@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 30 May 2016 07:55:33 -0000
-Message-Id: <160433613414.22617.1289465147133865638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 30 May 2016 07:57:52 -0000
+Message-Id: <160433613425.22617.10562516546126633777@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/v4.7-rc1-dts
-    old: 0000000000000000000000000000000000000000
-    new: f14ccffcdddac6fa5785d667a1054dd261628899
+  - ref: refs/heads/master
+    old: ea8ea737c46cffa5d0ee74309f81e55a7e5e9c2a
+    new: 1a695a905c18548062509178b98bc91e67510864
