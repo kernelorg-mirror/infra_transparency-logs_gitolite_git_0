@@ -1,76 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 30 May 2016 01:16:16 -0000
-Message-Id: <160433612935.22617.6155792411381442785@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 30 May 2016 01:29:01 -0000
+Message-Id: <160433612944.22617.9706557334079524340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/fix/ak4642
-    old: d3030d11961a8c103cf07aed59905276ddfc06c2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/kirkwood
-    old: b01518ca88410195ace38ce755c1206588e5c167
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/twl6040
-    old: 45c04704e467fffe3525205454d9627325dae308
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/kconfig
-    old: 54aba08f13fab00f31938993c9f7a9b0cd54f666
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max98371
-    old: af37d21a3245c4a54d608c1d85588203ebfe1ef9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pcm5102as
-    old: 29cf67b99527296e9c9b9f6995c1d271d21f79c0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa
-    old: e5b7d71aa5b32180adec49a17c752e577c68f740
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qcom
-    old: cef794f76485f4a4e6affd851ae9f9d0eb4287a5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rcar
-    old: de1965159a34951a86267d13db4f2a67234139d3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rt298
-    old: 9ff49ce475cfeaf486321a2db8132a9500740faa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rt5677
-    old: 2dfadff69e8b1da8f8661e9edb131b208cc389b7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/simple
-    old: 7c3767115a04bc7aa87bdbd3352d1801d4bbeea4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/st
-    old: 29cf67b99527296e9c9b9f6995c1d271d21f79c0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sti
-    old: ee4c879b53eb5d757661b9bc8fcdf1a3d2e5fdfb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sto
-    old: 29cf67b99527296e9c9b9f6995c1d271d21f79c0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tas5270
-    old: bd023ada36a66fe3d2fde619926b49b9a0428133
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tlv320aic32x4
-    old: 2213fc350841e99598e52232b56add7b873529a0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/topology
-    old: 8ea416748bb04b7a778cb8d2fd5ec7fa51b9d521
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/twl6040
-    old: 1135ef1139b3ebd5dc762b6b02384f8a7a84f8d4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/wm8960
-    old: 3fcdfc9dad07c2a6ea19dfb98a2151cd86d06c6a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/wm8962
-    old: 937e92dc50231bb41294262abf56d2bdddc4d38c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 7777322816a31edff4fb9f429847d11f8974f264
+    new: f3913c2d03abc660140678a9e14dac399f847647
+  - ref: refs/heads/next
+    old: 588f76c1c841e15acb8f8d54eac33333ad60935d
+    new: 1b4839b6261c3a4d8eb9ee682c9ec92b2582faaf
+  - ref: refs/heads/pu
+    old: 84e85b00c75e47e0999ba426211dbc0a018ed8f5
+    new: 033300b558ebeef9b47729f1d4d0705962aec164
