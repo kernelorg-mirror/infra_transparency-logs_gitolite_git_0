@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 31 May 2016 10:24:50 -0000
-Message-Id: <160433614920.22617.14596222121484636448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 31 May 2016 10:44:52 -0000
+Message-Id: <160433614930.22617.12366137855651018934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 44549e8f5eea4e0a41b487b63e616cb089922b99
-    new: 1a695a905c18548062509178b98bc91e67510864
-  - ref: refs/heads/i2c/for-next
-    old: e6be18f6d62c1d3b331ae020b76a29c2ccf6b0bf
-    new: 1a695a905c18548062509178b98bc91e67510864
   - ref: refs/heads/master
-    old: 2dcd0af568b0cf583645c8a317dd12e344b1c72a
-    new: 1a695a905c18548062509178b98bc91e67510864
+    old: 4717ef6d59c3204e385c8f43eddcb7ad7a69e84c
+    new: f06c553b241e3704e11a682128059406e9a73dca
+  - ref: refs/tags/renesas-drivers-2016-05-31-v4.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5191f93e60d71491b204afe457aa5930146ed589
+  - ref: refs/tags/renesas-devel-20160530-v4.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: aef79d6c9bdc6cb888511b411e7643c3b2bc3dca
+  - ref: refs/tags/v4.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2fa60a513cc5f5007310895202d1cf708610d2ee
