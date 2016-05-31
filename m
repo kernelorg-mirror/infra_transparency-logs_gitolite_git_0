@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Tue, 31 May 2016 10:06:32 -0000
-Message-Id: <160433614825.22617.2120140703501865507@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Tue, 31 May 2016 10:09:13 -0000
+Message-Id: <160433614833.22617.12014173952660152608@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 9412578f8d5bf4f7b0f2f5510d67bfa2cef4a8bf
-    new: bd000b82e86503d5e8b9e6d40a3257bc9dddb96d
+  - ref: refs/heads/devfreq-event-next
+    old: fbcaa9ba87194dcc3dcc173e2a0722f051fae1bf
+    new: 67bdcbb05c838c3e5ccd569bffd8d757dddd1197
