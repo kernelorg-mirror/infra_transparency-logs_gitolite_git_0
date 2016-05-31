@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 31 May 2016 07:11:21 -0000
-Message-Id: <160433614508.22617.6193709738206419422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Tue, 31 May 2016 07:19:28 -0000
+Message-Id: <160433614515.22617.7878819369243075941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/testing/fixes
-    old: ab1d8a4fa8a55c46faff461c3abec2ddaecc0682
-    new: 1d0496d0e1ca46d1f0bb895dce1885708822c8bf
+  - ref: refs/heads/master
+    old: b0bb2e4bb17396fef80630c7e66b3956c4a4e665
+    new: a8a2ad2a3a14bfe6925dee8b922b20526a8f16e2
