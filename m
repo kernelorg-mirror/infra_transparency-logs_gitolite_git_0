@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 31 May 2016 11:19:48 -0000
-Message-Id: <160433615034.22617.15708994799833958127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Tue, 31 May 2016 11:30:11 -0000
+Message-Id: <160433615042.22617.284372040635635618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/master-pending
-    old: 3d74050781c43ea8f013b220f9543554e2dd6e2c
-    new: 5f1d7312af475bd442112ee283763d6032b4205c
+  - ref: refs/heads/richacl-wip
+    old: 325f6edb6e5345130b35baa0a3e09b95ca0781ff
+    new: 4672c907d5763be5c171139527949b9933723081
+  - ref: refs/tags/richacl-2016-05-31
+    old: 0000000000000000000000000000000000000000
+    new: 4672c907d5763be5c171139527949b9933723081
