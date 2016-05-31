@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 31 May 2016 07:48:57 -0000
-Message-Id: <160433614543.22617.5879358664814960516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 31 May 2016 07:59:19 -0000
+Message-Id: <160433614550.22617.12447614356055113411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: 44549e8f5eea4e0a41b487b63e616cb089922b99
-    new: b02b1fbdd338f70e49efa9ca9899214134526701
+  - ref: refs/heads/attempts/process-share-mm-oom-sanitization
+    old: 0b13553010bcd5a91e16fc388f9885675b9f0dd9
+    new: 4a4520bd4c8a53fac3daba743eda7435a53d9f94
