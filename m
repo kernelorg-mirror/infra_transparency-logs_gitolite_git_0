@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Tue, 31 May 2016 22:02:51 -0000
-Message-Id: <160433620162.22617.6778082986140468669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Tue, 31 May 2016 22:07:29 -0000
+Message-Id: <160433620174.22617.1402000780459042982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: kyle
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/ell-key-crypto
-    old: 0000000000000000000000000000000000000000
-    new: f2b0dcc96d873fcd1b58009f9a566e14fa4128b8
+  - ref: refs/heads/master
+    old: 7db6ab934fc0196c41f40ea07218de2cab27abb5
+    new: f5598347032b1e4dd49e15401a1a9b867062625c
