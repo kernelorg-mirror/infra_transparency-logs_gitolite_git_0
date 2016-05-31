@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Tue, 31 May 2016 21:40:45 -0000
-Message-Id: <160433618594.22617.11992396063550411084@gitolite.kernel.org>
+Date: Tue, 31 May 2016 21:40:47 -0000
+Message-Id: <160433618601.22617.1455656182187986198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: martineau
 repo: pub/scm/linux/kernel/git/martineau/linux
 changes:
-  - ref: refs/tags/v3.15-rc3
-    old: 42cb88a8267096a0a1a05209dabf41a320555e4f
+  - ref: refs/tags/v3.15-rc4
+    old: d75c1fc4bcb7a77ad05a6ade92604781b52cc8c4
     new: 0000000000000000000000000000000000000000
