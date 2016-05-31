@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 31 May 2016 17:02:06 -0000
-Message-Id: <160433615370.22617.3133429366868078155@gitolite.kernel.org>
+Date: Tue, 31 May 2016 17:02:14 -0000
+Message-Id: <160433615381.22617.12825136515511062971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kspp/gcc-plugins/infrastructure
-    old: f55b105ea3370b896c9aa20191aac5db0e9b3d5d
-    new: 5daf0437634e7c1da4ed211dbd98c3a39e1e19fc
+  - ref: refs/heads/kspp/gcc-plugins/latent_entropy
+    old: 8ac2fbfdfc722451f0c44fda7c3480b9df114e4d
+    new: b2ca1870086b2ced1a694affb33937b7fb6bcfae
