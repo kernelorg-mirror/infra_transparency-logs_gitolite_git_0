@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 31 May 2016 07:21:21 -0000
-Message-Id: <160433614529.22617.12669024562124743914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 31 May 2016 07:45:43 -0000
+Message-Id: <160433614537.22617.12620593727696814043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/tags/gpio-v4.7-2
+  - ref: refs/heads/attempts/process-share-mm-oom-sanitization
     old: 0000000000000000000000000000000000000000
-    new: f58d91866bc0048c5d63ac11ae9c5901ebf2b1f6
+    new: 0b13553010bcd5a91e16fc388f9885675b9f0dd9
