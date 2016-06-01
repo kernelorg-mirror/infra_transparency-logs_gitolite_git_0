@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Wed, 01 Jun 2016 20:10:28 -0000
-Message-Id: <160433621969.22617.8033232568776900236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 01 Jun 2016 20:47:54 -0000
+Message-Id: <160433621980.22617.16753092547984675694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/linux-4.1.y-queue-tmp
-    old: 1d421bba8a120ad88368165e39256bf954f68af8
-    new: e903627a434b711e933b686d6627ed45803c0763
+  - ref: refs/heads/bleeding-edge
+    old: 07937a7cf8c975dc8f300ae55402493eaebbeeba
+    new: fb66f868c5d5f9a0fe85765ae2a3539bdb191901
+  - ref: refs/heads/linux-next
+    old: 1a695a905c18548062509178b98bc91e67510864
+    new: fb66f868c5d5f9a0fe85765ae2a3539bdb191901
