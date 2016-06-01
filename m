@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Wed, 01 Jun 2016 16:56:00 -0000
-Message-Id: <160433621602.22617.7008610673959773116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 01 Jun 2016 17:32:10 -0000
+Message-Id: <160433621609.22617.7097746039786940396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/v4.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2fa60a513cc5f5007310895202d1cf708610d2ee
+  - ref: refs/heads/locking/urgent
+    old: 75dd602a5198a6e5f75534db52b6e6fbaabb33d1
+    new: 5672c7156a3d4c0f9021b168cfcc60736dd5b639
