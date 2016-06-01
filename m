@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 01 Jun 2016 09:45:20 -0000
-Message-Id: <160433621272.22617.16360830826520871889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 01 Jun 2016 09:52:55 -0000
+Message-Id: <160433621279.22617.12453851227661801752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/kvm-arm64/work-4.8
-    old: 0000000000000000000000000000000000000000
-    new: d8d842d70b4f4b262192d8c5239265b599a0d039
+  - ref: refs/heads/renesas/sdhi-uhs
+    old: c82957e2e9ae968a304282f124e3d2bc484da6e1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/renesas/v8-wdt
+    old: f1d9fd2f358ce011a2b106501d2cac6e2d2a15ab
+    new: 0000000000000000000000000000000000000000
