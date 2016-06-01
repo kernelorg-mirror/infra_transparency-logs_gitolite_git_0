@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 01 Jun 2016 12:42:01 -0000
-Message-Id: <160433621434.22617.13750280959197724027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Wed, 01 Jun 2016 12:48:17 -0000
+Message-Id: <160433621444.22617.6001688485167270966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 644b9bed426eaf9f5cac1851e5d755d1e8ff3800
-    new: 012a38ea4b0fc4a1642b271c783dbab310f69713
+  - ref: refs/heads/fences
+    old: a72de66ccf39c5882be6a9c01662cbdf456ea8bf
+    new: 4d31a0d64da3407e92250a9586bb162b0d64c5dc
