@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 01 Jun 2016 19:42:36 -0000
-Message-Id: <160433621959.22617.11402748515329685396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Wed, 01 Jun 2016 20:10:28 -0000
+Message-Id: <160433621969.22617.8033232568776900236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: d7b772adee161fc50add4afe747e732994efaedf
-    new: 27f5380d5c943f92eda0fa58fe9e40b4b36a1602
+  - ref: refs/heads/linux-4.1.y-queue-tmp
+    old: 1d421bba8a120ad88368165e39256bf954f68af8
+    new: e903627a434b711e933b686d6627ed45803c0763
