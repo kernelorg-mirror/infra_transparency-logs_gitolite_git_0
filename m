@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 01 Jun 2016 05:41:08 -0000
-Message-Id: <160433621003.22617.17871771833250552506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sumits/dma-buf
+Date: Wed, 01 Jun 2016 05:58:21 -0000
+Message-Id: <160433621011.22617.357119576724927775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: sumits
+repo: pub/scm/linux/kernel/git/sumits/dma-buf
 changes:
-  - ref: refs/heads/master
-    old: 367d3fd50566a313946fa9c5b2116a81bf3807e4
-    new: 6b15d6650c5301ce023d8df0cc3a60b1a76d377e
+  - ref: refs/tags/dma-buf-for-4.7
+    old: 0000000000000000000000000000000000000000
+    new: bc6f541348d5dd12f5459baa9ba9aa949b1255b0
