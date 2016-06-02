@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Thu, 02 Jun 2016 22:40:54 -0000
-Message-Id: <160433623092.22617.6345209999550385755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 02 Jun 2016 22:50:02 -0000
+Message-Id: <160433623102.22617.8628796392771142304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/fixes
-    old: 1a695a905c18548062509178b98bc91e67510864
-    new: 1a77e2bd8c89a37703dc9de18a7b552ad76e1c12
+  - ref: refs/heads/master
+    old: 6b15d6650c5301ce023d8df0cc3a60b1a76d377e
+    new: 4340fa55298d17049e71c7a34e04647379c269f3
