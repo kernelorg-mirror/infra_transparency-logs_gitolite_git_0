@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 02 Jun 2016 08:27:05 -0000
-Message-Id: <160433622368.22617.5194524467871650328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 02 Jun 2016 09:16:26 -0000
+Message-Id: <160433622376.22617.10119095047552088804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/testing/next
-    old: ef852f4188bb5729c5975b0343e80173328b3068
-    new: a2c45550f90fe14fe9d756b039d8079f4b672754
+  - ref: refs/tags/v4.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2fa60a513cc5f5007310895202d1cf708610d2ee
