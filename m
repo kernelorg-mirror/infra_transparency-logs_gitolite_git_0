@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Thu, 02 Jun 2016 05:06:20 -0000
-Message-Id: <160433622261.22617.10169393933540008106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Thu, 02 Jun 2016 06:14:33 -0000
+Message-Id: <160433622272.22617.14793807985033189326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
   - ref: refs/heads/master
-    old: fc14963f249f9aca1ac84c9c8659b4f35e0a315e
-    new: 14b84e8654c89ed59f433654e6bb64c886d095cd
+    old: d71d25d76012896521f937bf0c69f27b1a37cdc2
+    new: 1ee0ae24ea0985589364a755d33b0159a8b0eee1
