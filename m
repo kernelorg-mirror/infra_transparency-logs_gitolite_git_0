@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 02 Jun 2016 12:56:00 -0000
-Message-Id: <160433622548.22617.18323551737687480180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Thu, 02 Jun 2016 13:02:13 -0000
+Message-Id: <160433622559.22617.16666174815373521519@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/chardev-step-2
-    old: 2103adf2438ee1cc5d0ff2846f192b25cccc0ebf
-    new: d7be8821fb724136345fbf329df14093e47bf8b2
-  - ref: refs/heads/devel
-    old: 9dad77030429e620742d31b5b054666d2315277e
-    new: 2ca0f3ac589be16126cdb27f5d9c918e07ee5512
-  - ref: refs/heads/gpiolib-for-everyone
-    old: f033fb880001605655fcdbfefe6a21d83bb7ceb4
-    new: cb129f06cbf9ce7d5a7720d771174335b81893f3
+  - ref: refs/heads/linux-3.18.y-queue
+    old: 3b6aa07b936b09d38c1bfcee1e06845b968df475
+    new: 74dca4ea87388c4fba8fb253b59bc3fa122063df
+  - ref: refs/heads/linux-4.1.y-queue
+    old: e429f243df2823451c92227317e5fce5f310b674
+    new: e903627a434b711e933b686d6627ed45803c0763
