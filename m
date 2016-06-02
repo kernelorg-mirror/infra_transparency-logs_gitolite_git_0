@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 02 Jun 2016 13:55:28 -0000
-Message-Id: <160433622592.22617.11328925983640475248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 02 Jun 2016 14:20:11 -0000
+Message-Id: <160433622605.22617.3417446793207647984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/cpufreq/sorted-freq-table
-    old: 420078604dd0a4e8ac4b9e66a533fea6b7add3c2
-    new: 322fe1420334fb7db1e9c01faacd47b6cd8dfb6b
+  - ref: refs/heads/wip
+    old: 8c77c8b3e2cdf7d8f144acf64e38832acc0687b1
+    new: 2e0e341de512eaaa73b55ed13a9e838a872e7467
