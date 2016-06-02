@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Thu, 02 Jun 2016 06:32:43 -0000
-Message-Id: <160433622316.22617.2413702118072985054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 02 Jun 2016 06:40:09 -0000
+Message-Id: <160433622323.22617.4527294106945708596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/at91-ab-drivers
-    old: fe90f737b18deb0f7775bc57283c15f15b427da6
-    new: 1fdab21d1d52a85c31f932844242fec5fb81daac
+  - ref: refs/heads/testing/next
+    old: 784cd16b6a64ef643593985a0dd9aef3ebd6a145
+    new: ec5ca41255ebe1cea96f2315fdb5ae2b8e5fcb0b
