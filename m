@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 03 Jun 2016 01:50:46 -0000
-Message-Id: <160433623277.22617.17704255317952575019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 03 Jun 2016 02:14:28 -0000
+Message-Id: <160433623285.22617.17042117651289141537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/v3.14.71
-    old: 0000000000000000000000000000000000000000
-    new: 7578a3837f33244f0141d4048384014cc7181c55
-  - ref: refs/tags/v4.4.12
-    old: 0000000000000000000000000000000000000000
-    new: 58f61ffad737719b01f1cc0e12f7a4ea1748ab0b
-  - ref: refs/tags/v4.5.6
-    old: 0000000000000000000000000000000000000000
-    new: 861c0a7cadaca0235ee48cc527aa1f47f8f435eb
-  - ref: refs/tags/v4.6.1
-    old: 0000000000000000000000000000000000000000
-    new: 83c0fe264bc211fac64a8c09e3574d41069c4511
+  - ref: refs/heads/perf/trace_bpf_sockaddr_args
+    old: 06f4e4a1e2ca370c5b6e19e4c039b0e2082a096b
+    new: 72b1c37cdad91d792ddcf00fc8b2bdbfde89c34f
