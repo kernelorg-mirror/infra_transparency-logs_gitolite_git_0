@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 03 Jun 2016 11:02:29 -0000
-Message-Id: <160433623666.22617.6995414373809116564@gitolite.kernel.org>
+Date: Fri, 03 Jun 2016 11:03:29 -0000
+Message-Id: <160433623672.22617.765976028531894109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/pwm
-    old: 830583004e615a4637eacc77866b84908414d7a0
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 037fcf86edc77e0419ef122d6e0655137f8ab117
+    new: 753ba53dbda458bf0f95cc15940d9d2dff58b6cb
