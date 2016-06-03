@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 03 Jun 2016 16:09:56 -0000
-Message-Id: <160433624486.22617.10097069865460899729@gitolite.kernel.org>
+Date: Fri, 03 Jun 2016 16:10:05 -0000
+Message-Id: <160433624497.22617.3009641069153182995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/seccomp/arm-2phase
-    old: 7e10507eb132c345b3e3db2ebd8609c22e525b8b
-    new: 89610bdf18f707e7662d5d2cd6856bf7347600c9
+  - ref: refs/heads/seccomp/plug-ptrace
+    old: e23ed7f7103aa5e64b53d5ff6c1ab0614fc92d55
+    new: 428156ddb1080aa30e6075857e598e2ee1f4fb54
