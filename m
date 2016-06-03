@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 03 Jun 2016 02:14:28 -0000
-Message-Id: <160433623285.22617.17042117651289141537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 03 Jun 2016 02:34:19 -0000
+Message-Id: <160433623295.22617.11813545540186131541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/perf/trace_bpf_sockaddr_args
-    old: 06f4e4a1e2ca370c5b6e19e4c039b0e2082a096b
-    new: 72b1c37cdad91d792ddcf00fc8b2bdbfde89c34f
+  - ref: refs/heads/master
+    old: 27f5380d5c943f92eda0fa58fe9e40b4b36a1602
+    new: 69a726796013f98568f8c1555e76925588602abb
