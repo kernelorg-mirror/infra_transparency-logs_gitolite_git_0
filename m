@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Fri, 03 Jun 2016 08:38:34 -0000
-Message-Id: <160433623479.22617.4454024515906583252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 03 Jun 2016 08:59:01 -0000
+Message-Id: <160433623487.22617.8093782241658276282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/for-next
-    old: 1a1809ba49ac7bae69d53dbf3aa18f8ae2a08669
-    new: cc671d40dfe9d8d4da77a98e33f19768cfc1a523
+  - ref: refs/heads/attempts/process-share-mm-oom-sanitization
+    old: 4a4520bd4c8a53fac3daba743eda7435a53d9f94
+    new: b6b49fa9acfd9e8e00732c9412b8ade2255fc085
