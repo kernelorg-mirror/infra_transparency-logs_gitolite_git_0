@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 03 Jun 2016 12:38:03 -0000
-Message-Id: <160433623900.22617.2010819827610617877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Fri, 03 Jun 2016 12:45:29 -0000
+Message-Id: <160433623907.22617.43880846313020373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-next
-    old: f2c27767af0a91cbdc3d832231f953110473e853
-    new: f83803305b008ca3d75b00092b6493bc19eda60b
+  - ref: refs/heads/testing/rdma-linus
+    old: 890d5e44259cb08cda67a0e67e819dd1fe242992
+    new: 56e4e7e04f5dbc7513f28e528c9ce5218a346ef8
+  - ref: refs/heads/testing/rdma-next
+    old: 9ba5db7fbd7c500add091fae6437d74881817235
+    new: 779ecd5b50c790a8b0dc63cae2b2721c79bb617f
+  - ref: refs/heads/topic/fixes-ib-mlx5
+    old: 6c04dac9d4a0f3665298843466b6081c193b880b
+    new: 5104ad5dc1430d7abe17a8067b45b70bdb8adf5d
