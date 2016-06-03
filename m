@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
-Date: Fri, 03 Jun 2016 17:53:46 -0000
-Message-Id: <160433624709.22617.15952478098905309955@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Fri, 03 Jun 2016 18:02:58 -0000
+Message-Id: <160433624717.22617.2882187301780644488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/kexec-tools
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/master
-    old: 52497c4f8c66207d2de5bb4b69c051faba2ad89d
-    new: 86caa9c8569eff31eac3d71a4cb32321af94eaab
+  - ref: refs/tags/amlogic-soc
+    old: 0000000000000000000000000000000000000000
+    new: 8c38c7a09affe9a2ead6d39084f6bbd7c7de3ee7
