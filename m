@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 03 Jun 2016 09:15:29 -0000
-Message-Id: <160433623496.22617.15954486401528409915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Fri, 03 Jun 2016 09:35:12 -0000
+Message-Id: <160433623509.22617.253444868579434030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/attempts/process-share-mm-oom-sanitization
-    old: b6b49fa9acfd9e8e00732c9412b8ade2255fc085
-    new: 15facfb929a0b749a8b1005a21b699c6ec80640c
+  - ref: refs/heads/for-next
+    old: c7103f650a11328f28b9fa1c95027db331b7774b
+    new: fbedcaf43fba35677c01a4ae51e6f79edf4049ba
