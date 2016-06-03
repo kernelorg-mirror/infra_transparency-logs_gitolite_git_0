@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 03 Jun 2016 08:19:04 -0000
-Message-Id: <160433623445.22617.7536506024292924841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Fri, 03 Jun 2016 08:20:53 -0000
+Message-Id: <160433623454.22617.13425320891754750691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/topic/ipmmu-multi-arch-v3
-    old: 0000000000000000000000000000000000000000
-    new: 6ad206b65332650a75f73af9fdb630fe7245e6a6
+  - ref: refs/heads/master
+    old: de26859dcf363d520cc44e59f6dcaf20ebe0aadf
+    new: 31143e2933d1675c4c1ba6ce125cdd95870edd85
