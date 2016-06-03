@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 03 Jun 2016 20:00:39 -0000
-Message-Id: <160433624932.22617.14641355602757236207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Fri, 03 Jun 2016 20:48:36 -0000
+Message-Id: <160433624939.22617.15256289904338590065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/irq-urgent-for-linus
-    old: 91951f980e521d8f7e92283735b99fb9f4b05d93
-    new: 2eec3707a33fbf1c2e0a88ffc9fc0e465c2a59fd
+  - ref: refs/heads/fences
+    old: 4d31a0d64da3407e92250a9586bb162b0d64c5dc
+    new: 0a6c6fb086b450bb32708e43b31e36c83290771f
