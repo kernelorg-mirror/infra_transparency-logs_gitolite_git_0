@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 03 Jun 2016 06:36:58 -0000
-Message-Id: <160433623397.22617.4102367398778995069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Fri, 03 Jun 2016 06:54:58 -0000
+Message-Id: <160433623407.22617.10863452023432409623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/fixes
-    old: 06061dc63bff8d609bc8d64f5d3ef59d0a673b25
-    new: 31b2a32f708bb33b3f35b03ce3d2cb31f7d1e684
+  - ref: refs/heads/cpufreq/sorted-freq-table
+    old: 322fe1420334fb7db1e9c01faacd47b6cd8dfb6b
+    new: b55f416117f1e2e626cb0377ba931043a9781e3b
