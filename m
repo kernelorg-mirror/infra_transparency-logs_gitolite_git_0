@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 03 Jun 2016 07:42:23 -0000
-Message-Id: <160433623430.22617.10383566629051780916@gitolite.kernel.org>
+Date: Fri, 03 Jun 2016 08:07:56 -0000
+Message-Id: <160433623438.22617.3100235829003644863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: bp
 repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/tip-microcode
-    old: 0000000000000000000000000000000000000000
-    new: 63ffce9637d9ad0e8ef00af8ef5411a8e2db2337
+  - ref: refs/heads/for-next
+    old: 3f37a36b6282621d7c5a99b6911275f989766996
+    new: c7103f650a11328f28b9fa1c95027db331b7774b
