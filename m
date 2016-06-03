@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 03 Jun 2016 19:33:39 -0000
-Message-Id: <160433624878.22617.5953266497283275404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Fri, 03 Jun 2016 19:37:41 -0000
+Message-Id: <160433624886.22617.6384031660405658615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/for-linus-4.7
-    old: f881dd29bf31fb9e8072a3a47c834fa804f7d249
-    new: 8dff9c85341032767d7b519217a79ea04cd676b0
+  - ref: refs/heads/master
+    old: 45a87c2f31335a759190dff663a881bc78ca5443
+    new: 2e466cce45ac2397ea426a765c829c621901664b
