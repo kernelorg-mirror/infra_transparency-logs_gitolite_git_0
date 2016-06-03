@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Fri, 03 Jun 2016 17:18:31 -0000
-Message-Id: <160433624634.22617.3767768216921305008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Fri, 03 Jun 2016 17:18:39 -0000
+Message-Id: <160433624640.22617.14905141230250987505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/dev
-    old: 07a53a3c0d4715a81b5adcf9f24af569958ea7ed
-    new: 120212ac703c01e4814b72c685d2a0173d1e7ffd
+  - ref: refs/heads/master
+    old: 3aa9657f6dc335f214406b196b86a78ba868646c
+    new: 03f95325715c3071c714fe7b2099f2b24784af09
