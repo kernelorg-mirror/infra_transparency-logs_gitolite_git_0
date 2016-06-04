@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 04 Jun 2016 14:37:27 -0000
-Message-Id: <160433625554.22617.14170733404770225095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 04 Jun 2016 14:55:58 -0000
+Message-Id: <160433625563.22617.1867468339833664630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: 787ab6e97024926f38773287d9f98a9b330bce23
-    new: 6b3bacc9a328c113aa439ec5f026cbe4bd40de7c
+  - ref: refs/heads/hwmon
+    old: 4350db39882e1509211fbe418b686e5e5fa47b1a
+    new: 897129cce9924b59491b765e589828780e8c1c48
+  - ref: refs/heads/hwmon-next
+    old: a6ce6d4792cdac1803f3c08eaeb9d2192497d06d
+    new: 25dfa20e8ae4886c7d3cb820202c4805949ff8dd
