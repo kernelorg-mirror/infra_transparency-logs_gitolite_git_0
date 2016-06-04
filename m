@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Sat, 04 Jun 2016 15:35:35 -0000
-Message-Id: <160433625585.22617.13899639500304794696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Sat, 04 Jun 2016 15:41:07 -0000
+Message-Id: <160433625593.22617.11951743786591592223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/tags/wireless-drivers-for-davem-2016-06-04
-    old: 0000000000000000000000000000000000000000
-    new: 6a7ca208df5ef08f6379e5ea2ad20a99d0cf7580
+  - ref: refs/heads/master
+    old: 2aaeb6d135a511f19e801a4246f024c92c6830ce
+    new: 88458cec9274296071a06966c38345490739cfbc
