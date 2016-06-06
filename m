@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 06 Jun 2016 12:30:36 -0000
-Message-Id: <160433626633.22617.8458213493030115385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 06 Jun 2016 12:35:14 -0000
+Message-Id: <160433626641.22617.12069588504689796763@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 012a38ea4b0fc4a1642b271c783dbab310f69713
-    new: 77bddea4cbbdceb4538eb3afa6a1d771695e2200
+  - ref: refs/heads/master
+    old: 8b60d354f5f716474f0ac3674c8929d9291a771a
+    new: af8c34ce6ae32addda3788d54a7e340cad22516b
