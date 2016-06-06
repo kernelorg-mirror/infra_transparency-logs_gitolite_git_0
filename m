@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 06 Jun 2016 09:30:28 -0000
-Message-Id: <160433626514.22617.16226507844306938453@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 06 Jun 2016 09:32:05 -0000
+Message-Id: <160433626522.22617.17693598695492241892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/next
-    old: b937190c40de0f6f07f592042e3097b16c6b0130
-    new: 2885c1e3e0c29e4a1915214ddc9673925f538299
+  - ref: refs/heads/vexpress-for-v4.8/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 4369b3e3131ef098dd2c745abe4923bbb2248f1b
