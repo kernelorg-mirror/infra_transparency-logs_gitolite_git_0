@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 06 Jun 2016 08:41:27 -0000
-Message-Id: <160433626426.22617.13878118890412497338@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
+Date: Mon, 06 Jun 2016 08:43:35 -0000
+Message-Id: <160433626436.22617.6184113357117990778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/firmware
 changes:
-  - ref: refs/heads/for-next
-    old: 6712bcbbbebffb48a225f9827a4509f0d309c028
-    new: 9037766900ffa4d6192e7bf598768d60e43c6396
-  - ref: refs/heads/for-4.8/i2c-hid
-    old: 0000000000000000000000000000000000000000
-    new: 982e42d655ad9a579147e0feaf9a050b57d3d71e
+  - ref: refs/heads/master
+    old: 7db6ab934fc0196c41f40ea07218de2cab27abb5
+    new: f5b546819836f207a6df58d48423ca6112cd2801
