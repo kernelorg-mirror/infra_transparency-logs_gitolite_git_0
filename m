@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 06 Jun 2016 18:42:24 -0000
-Message-Id: <160433627081.22617.11581947461242746640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Mon, 06 Jun 2016 18:43:18 -0000
+Message-Id: <160433627087.22617.6680862444511315954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/wip
-    old: 1ce6f9e0b69f1b10e28702cc7fecd3ad3118e2c8
-    new: 02e7446c9e2693d47641f3ce9c56640bfffdc386
+  - ref: refs/heads/master
+    old: 2f0d42b3f26ddbc9892502b66b45cd96e56a508f
+    new: b15ff235acc8ddab93a46859a580da6fd0e6c167
