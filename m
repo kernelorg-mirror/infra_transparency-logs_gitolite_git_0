@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Mon, 06 Jun 2016 19:39:29 -0000
-Message-Id: <160433627142.22617.7148581075114981424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 06 Jun 2016 20:03:38 -0000
+Message-Id: <160433627149.22617.7711947435867398682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: b62e0696e3c0509d96ef646eafa4668bcf6a8e71
-    new: 01ad6ba9c076959e9f88dd904731873319a8c164
+  - ref: refs/heads/dm-4.8
+    old: 7611fde3e89768ba5ed741feae06e3c3f4e70b1b
+    new: b4d3bd4deeb0e0d9fd0b801dd29b6b4f19dc7593
