@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Mon, 06 Jun 2016 21:44:35 -0000
-Message-Id: <160433627260.22617.15426818645642078310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 06 Jun 2016 22:00:03 -0000
+Message-Id: <160433627270.22617.13434255831149545940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: de92c72563cd7b5058397aac6612e932e09c3301
-    new: 44d7e5ac6ffae29656d86f7cf1fde96a425f364b
-  - ref: refs/tags/v138
-    old: 0000000000000000000000000000000000000000
-    new: 44d7e5ac6ffae29656d86f7cf1fde96a425f364b
+  - ref: refs/heads/pci/host-request-windows
+    old: b326147f2d09b153b0e811405f9813bb659faa67
+    new: 43127420b1ec348d7200edf84c1a20b9904912cf
