@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 06 Jun 2016 04:19:53 -0000
-Message-Id: <160433626203.22617.2430450765107107784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 06 Jun 2016 04:47:23 -0000
+Message-Id: <160433626210.22617.18008771186323380457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 64289ca05e2da843120e9ebf726dd336194996ae
-    new: 93114d94ec54832131d8d79b6486c0836b7b9871
-  - ref: refs/tags/next-20160606
-    old: 0000000000000000000000000000000000000000
-    new: 9ae41c341c8c13f3a43e3be8088559ba65757a54
-  - ref: refs/tags/v4.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f4b955c0f6674ed5294eef53b3d79801f0bfc466
+  - ref: refs/heads/work.asm-exports
+    old: e3fc4b2a56fd09c3aee65924f4bf6af0e94e3e47
+    new: 360377d919221eb1f124f30ed770f32805757508
