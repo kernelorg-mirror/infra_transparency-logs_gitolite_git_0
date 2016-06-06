@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Mon, 06 Jun 2016 08:48:39 -0000
-Message-Id: <160433626457.22617.18001000611888032112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Mon, 06 Jun 2016 08:54:16 -0000
+Message-Id: <160433626469.22617.17241484663103757772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/BSW
-    old: f5b546819836f207a6df58d48423ca6112cd2801
-    new: 1d079ff33967673e9de44f1ac33de8b62f021b32
+  - ref: refs/heads/master
+    old: b31d5103c33280738188c51e226224dff4401c7b
+    new: b94eb2ce3b2abc1b6b533975d3e7750b78b35a83
