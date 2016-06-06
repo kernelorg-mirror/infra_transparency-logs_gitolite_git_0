@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Mon, 06 Jun 2016 21:26:00 -0000
-Message-Id: <160433627242.22617.57253060110328627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 06 Jun 2016 21:42:13 -0000
+Message-Id: <160433627251.22617.8991700154408507117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/fences
-    old: 0a6c6fb086b450bb32708e43b31e36c83290771f
-    new: a8e693acc7e753fa6453c30931322bd258c95920
+  - ref: refs/heads/rcu/dev
+    old: 13ee0de9cd2444b57ce30c4f1607b49b90aa0c38
+    new: 13d4a7b7218285764b89738c061c22d017077ddb
+  - ref: refs/heads/rcu/next
+    old: 13ee0de9cd2444b57ce30c4f1607b49b90aa0c38
+    new: 13d4a7b7218285764b89738c061c22d017077ddb
+  - ref: refs/tags/v4.7-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2fa60a513cc5f5007310895202d1cf708610d2ee
+  - ref: refs/tags/v4.7-rc2
+    old: 0000000000000000000000000000000000000000
+    new: f4b955c0f6674ed5294eef53b3d79801f0bfc466
