@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Mon, 06 Jun 2016 07:40:11 -0000
-Message-Id: <160433626335.22617.2063145639502605126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 06 Jun 2016 07:40:23 -0000
+Message-Id: <160433626346.22617.12989541729006055912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/4.8/omapdrm
-    old: 0000000000000000000000000000000000000000
-    new: ecf140dfc3fe169aaff8f5561d345f6b96d7b476
+  - ref: refs/heads/master
+    old: f5769c3e399a847c55dc415737a4f3deba93c602
+    new: 05bb8d33eb99544c01a9a25e57008030f536278d
