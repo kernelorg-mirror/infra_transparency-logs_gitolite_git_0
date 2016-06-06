@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 06 Jun 2016 14:13:43 -0000
-Message-Id: <160433626754.22617.15554603484087530429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 06 Jun 2016 14:29:02 -0000
+Message-Id: <160433626765.22617.10602018811687602853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/tags/v4.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f4b955c0f6674ed5294eef53b3d79801f0bfc466
+  - ref: refs/heads/overlayfs-next
+    old: 7d43ba76af20b8c591403fefbd2973f3c06defa0
+    new: 6510690149a9e9259a63234131dffed109e7220c
