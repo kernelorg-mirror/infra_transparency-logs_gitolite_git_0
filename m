@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 06 Jun 2016 17:45:09 -0000
-Message-Id: <160433626979.22617.111352736431794713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
+Date: Mon, 06 Jun 2016 17:47:53 -0000
+Message-Id: <160433626988.22617.10924870997498700662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: jeffm
+repo: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
 changes:
-  - ref: refs/heads/ath-qca
-    old: 6e597d00a603f415103b1263cd208b00aca00a38
-    new: 8e2d7764caee73ed44f16b68dd8b96e8d35c2311
+  - ref: refs/heads/master
+    old: 59dc067e7947475eab88fc1a83178f405515d7ca
+    new: 14ca4a6bbe685895e83a28542bbe9ea7914e083d
