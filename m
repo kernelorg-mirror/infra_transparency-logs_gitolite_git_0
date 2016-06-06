@@ -1,31 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 06 Jun 2016 11:54:22 -0000
-Message-Id: <160433626592.22617.3284141947916092062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Mon, 06 Jun 2016 12:00:08 -0000
+Message-Id: <160433626602.22617.15560414037087608474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/acpi
-    old: 60c07f80b04698f6c054b675cb67ec5e7ee8db27
-    new: af8c34ce6ae32addda3788d54a7e340cad22516b
-  - ref: refs/heads/bleeding-edge
-    old: 63b8c854fc8e830105e46fc186f362332120b78b
-    new: 2f9b4c17dbca6df4b66fce22b2811bfcebb4388b
-  - ref: refs/heads/linux-next
-    old: 63b8c854fc8e830105e46fc186f362332120b78b
-    new: 2f9b4c17dbca6df4b66fce22b2811bfcebb4388b
-  - ref: refs/heads/master
-    old: 1a695a905c18548062509178b98bc91e67510864
-    new: af8c34ce6ae32addda3788d54a7e340cad22516b
-  - ref: refs/heads/pm
-    old: 8cd8cbd4906126951f1bd6ab8a28ee57f0dc1efc
-    new: af8c34ce6ae32addda3788d54a7e340cad22516b
-  - ref: refs/heads/testing
-    old: f769ea1463955def36dc5cd9e9734a37031785c5
-    new: e5efabecb83aa272d1ebc07a488cd1e3baf86e4d
+  - ref: refs/tags/samsung-dt64-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 6f41d16c2ddc5c34f2728d174fae8c3dd0db30d3
+  - ref: refs/tags/samsung-soc64-4.8
+    old: 0000000000000000000000000000000000000000
+    new: d789469354eab0b6556e61a35168d54fe8bbe9a5
+  - ref: refs/tags/samsung-drivers-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 0d78b4128ddf55c625a16ab696d5b307e4753ef4
+  - ref: refs/tags/samsung-defconfig-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 363e400f4fc22e287bef5c4fdc7cffa3835c728f
+  - ref: refs/tags/samsung-drivers-exynos-mfc-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 87ee6817c11427acf5f956b56c44c3f8a5a3e46e
+  - ref: refs/tags/samsung-dt-odroid-xu-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 647d53219a2d8fa1e6ef86ea26eb59f82f0072ea
+  - ref: refs/tags/samsung-dt-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 650b631d6cf86bbae8efd93abdb3d6d20ae82173
