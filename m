@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Mon, 06 Jun 2016 15:45:11 -0000
-Message-Id: <160433626851.22617.14186039500784772234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 06 Jun 2016 15:48:27 -0000
+Message-Id: <160433626862.22617.13246475362313621934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: f8a801d05fb12b4e6011d9e366d224d5626736d3
-    new: 254c50ff5fb7a3c37e58dee69efb3baa9d19e04b
-  - ref: refs/heads/next
-    old: f8a801d05fb12b4e6011d9e366d224d5626736d3
-    new: 254c50ff5fb7a3c37e58dee69efb3baa9d19e04b
+  - ref: refs/heads/wip
+    old: a408f70982eabb87f457cf5ec6fac0c36f5030ab
+    new: b1c8a921e07589082772f8cf7b4ac1e9bf0d14a8
