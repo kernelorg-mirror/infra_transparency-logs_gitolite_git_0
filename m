@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 07 Jun 2016 10:22:54 -0000
-Message-Id: <160433627902.22617.13850872487818350029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 07 Jun 2016 10:42:25 -0000
+Message-Id: <160433627912.22617.3348912213146745992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/testing/next
-    old: fc4d1f3f522648d92d0c046beedbc1469979499a
-    new: 520e24f3a70e43b8ac2dbbcf443f7698c6c00f6a
+  - ref: refs/heads/topic/renesas-debug
+    old: 4044741977d196aff3881350c245801faf944f2f
+    new: d99a06ad2c3f1b8cbe311445cb9db1c6f1977234
