@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Tue, 07 Jun 2016 02:09:36 -0000
-Message-Id: <160433627476.22617.1619709574884137106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/infiniband/libibverbs
+Date: Tue, 07 Jun 2016 02:25:35 -0000
+Message-Id: <160433627486.22617.12991544077568872398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: dledford
+repo: pub/scm/libs/infiniband/libibverbs
 changes:
-  - ref: refs/heads/for-linus
-    old: f824465e3eab42200340c977d1c17bed4d9ae3d3
-    new: d71ed6c930ac7d8f88f3cef6624a7e826392d61f
+  - ref: refs/heads/master
+    old: 8f59a5c28654ac69e792d8944528b967a497fb76
+    new: d0e4e455b96e48832cbc349723ddca1da728f59e
