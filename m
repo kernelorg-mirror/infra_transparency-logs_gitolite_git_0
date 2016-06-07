@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/linux-stable
-Date: Tue, 07 Jun 2016 16:28:16 -0000
-Message-Id: <160433628272.22617.5488897540498356695@gitolite.kernel.org>
+Date: Tue, 07 Jun 2016 16:29:10 -0000
+Message-Id: <160433628280.22617.9147089989115745532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,90 +11,81 @@ service: git-receive-pack
 user: wtarreau
 repo: pub/scm/linux/kernel/git/wtarreau/linux-stable
 changes:
-  - ref: refs/heads/linux-2.6.11.y
-    old: 8e63197ffe7750c94c8ea9d159ce3e46a76bfcf2
+  - ref: refs/heads/linux-3.0.y
+    old: 5dba9ddd98cbc7ad319d687887981a0ea0062c75
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.12.y
-    old: d04a37911968d919fa842ad40fa9e9ff1dd10904
+  - ref: refs/heads/linux-3.1.y
+    old: 9bb1282f6a7754955c18be912fbc2b55d133f1b9
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.13.y
-    old: 816e9c6c226227c4862b2067aace0f450cc92635
+  - ref: refs/heads/linux-3.11.y
+    old: 5ee54f38171b9b3541c5e9cf9c3a9e53455fd8b4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.14.y
-    old: 789f444285aedfb04af7aa3748aa52e99ac4bd8f
+  - ref: refs/heads/linux-3.12.y
+    old: d038b9c4a0d288d1fd56e37cdbe310b69a4c1a05
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.15.y
-    old: f70602f4f6248735a02c61a1323c9151a33a3775
+  - ref: refs/heads/linux-3.13.y
+    old: 2d20120bba8475c963a8d28dd0ffa13637fa3ad7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.16.y
-    old: 6b0daf99dd2392b024bdca05530e4e761bc3cdae
+  - ref: refs/heads/linux-3.14.y
+    old: f06cb456a442c7df95a4ba6e2f3a341cf925d7cf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.17.y
-    old: 78ace17e51d4968ed2355e8f708d233d1cc37f6d
+  - ref: refs/heads/linux-3.15.y
+    old: f35b5e46feabab668a44df5b33f3558629f94dfc
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.18.y
-    old: 299a2479bca6211f845158761920ec480f35a229
+  - ref: refs/heads/linux-3.16.y
+    old: e3c5b8847ab23df6e864af92f04725ee7f73fc3f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.19.y
-    old: 09780ab3b26507776671900e0ed7920f297498ed
+  - ref: refs/heads/linux-3.17.y
+    old: bc15d4627aa8f562a1c5ec9d84076b8db25bab31
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.20.y
-    old: f3815da6b4fd508cc3574399248e2e15cb8a617f
+  - ref: refs/heads/linux-3.18.y
+    old: 3b6aa07b936b09d38c1bfcee1e06845b968df475
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.21.y
-    old: a31a9035702124423c3aa5aa848937f165753a4f
+  - ref: refs/heads/linux-3.19.y
+    old: fcf4fe0e3e820408890ae137a684e56010c55f99
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.22.y
-    old: 37579d1574f6c18f1f648201c6b0850ac94094cd
+  - ref: refs/heads/linux-3.2.y
+    old: fad79858d2f2d8d18c3a1a4d1f4bb87a0c49b1d1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.23.y
-    old: 6531868a73a6c91bf0e3e60ded7d1440ee24dfa8
+  - ref: refs/heads/linux-3.3.y
+    old: 845720650c557a75262b629b0bc228fffcf64638
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.24.y
-    old: 928bb8c418b5f9e96dbccc8d7eafb6635ae81548
+  - ref: refs/heads/linux-3.4.y
+    old: 343a5fbeef08baf2097b8cf4e26137cebe3cfef4
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.25.y
-    old: 00935daeb04cd54a67b66c9e3babc23389251a98
+  - ref: refs/heads/linux-3.5.y
+    old: f2b152564afdf9c9917c17d1c41c1082c82067bd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.26.y
-    old: 63e0e67b17dc233f93f709610971bbfadc97f75e
+  - ref: refs/heads/linux-3.6.y
+    old: b2824f4e0990716407b0c0e7acee75bb6353febf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.27.y
-    old: bc4e1a77b06519a01e7aed1125695598e27ddeb2
+  - ref: refs/heads/linux-3.7.y
+    old: 356d8c6fb2a7cf49e836742738a8b9a47e77cfea
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.28.y
-    old: 5861c853a3f529b9c6a338dd7c4a7afec397ea7a
+  - ref: refs/heads/linux-3.8.y
+    old: dbf932a9b316d5b29b3e220e5a30e7a165ad2992
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.29.y
-    old: 12010107aaf417503b7e413d84f2554080aebfe2
+  - ref: refs/heads/linux-3.9.y
+    old: 896f5009ed1fbaec43f360c4ebf022639cd61d5f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.30.y
-    old: 0d0675cf44c85bd3c0d891845aa02f9249cd7c68
+  - ref: refs/heads/linux-4.0.y
+    old: 391b01b08db659e3a4e873f95f63b848f945d257
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.31.y
-    old: a389e98d2c6e1900f035befe215f541436bcb0b2
+  - ref: refs/heads/linux-4.1.y
+    old: e429f243df2823451c92227317e5fce5f310b674
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.32.y
-    old: 2896b357f6d1619f8ed767fe816ced87dbf5abe4
+  - ref: refs/heads/linux-4.2.y
+    old: 5f5c1db041b45cb74da1c842e13866afcb33975c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.33.y
-    old: 86a705267a2a502a3d62ef0797e449677b25835f
+  - ref: refs/heads/linux-4.3.y
+    old: 49f9ae92af54217fd9821a7613342178893a72af
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.34.y
-    old: 5878e067ecac4bd2320e933ec485c01190a5b881
+  - ref: refs/heads/linux-4.4.y
+    old: 351d2d4d3108a9a0f0e112dabbc36c2b1446e4f8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.35.y
-    old: 675f7660ffb0e1880011f6b3c4f9ac241491e3cd
+  - ref: refs/heads/linux-4.5.y
+    old: ec2a7555f46858fc960300e61b97e2b2406116f6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.36.y
-    old: 69ad303ab8321656d6144d13b2444a5595bb6581
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.37.y
-    old: e396c9d8699c95d52b2abcc2d4d5f9616e839734
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.38.y
-    old: 4b7a6d2528bfb625cc359d89ac16439b0ec744ea
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/linux-2.6.39.y
-    old: ea0dc0dc1c1dca25e50384e300a528db57ee7de5
+  - ref: refs/heads/linux-4.6.y
+    old: d3c1ffd75577556662a1e8cac3490a8877f7f557
     new: 0000000000000000000000000000000000000000
