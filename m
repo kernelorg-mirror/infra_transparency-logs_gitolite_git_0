@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 08 Jun 2016 04:04:34 -0000
-Message-Id: <160433629244.22617.16887190560810818499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 08 Jun 2016 04:16:48 -0000
+Message-Id: <160433629252.22617.14436981463936213269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/nvmet-configfs-ng
-    old: 25a3100ac876acb738c7da6d67b41fbd11d12b15
-    new: a3db94e5d611c861fc5ee518357673dfe0e9911f
+  - ref: refs/heads/rcu/dev
+    old: 13d4a7b7218285764b89738c061c22d017077ddb
+    new: b8ec0e6dbecf0ba82466872f5f841f0af088fc40
+  - ref: refs/heads/rcu/next
+    old: 13d4a7b7218285764b89738c061c22d017077ddb
+    new: b8ec0e6dbecf0ba82466872f5f841f0af088fc40
