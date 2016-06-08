@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 08 Jun 2016 09:17:52 -0000
-Message-Id: <160433629775.22617.5511717452343174911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 08 Jun 2016 09:25:23 -0000
+Message-Id: <160433629781.22617.453573268297441387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/devel
-    old: 4d6ddd3b2279d56a72a75a3c07c85f69c4f94eef
-    new: 9467f5688bdc0469ece5cfaa4bb4ee8a35e80abd
-  - ref: refs/heads/fixes
-    old: 5edf673d07fdcb6498be24914f3f38f8d8843199
-    new: 01a3876fafe8fc9e1ade33b90421168f9d1b79ff
+  - ref: refs/heads/topic/rt5614
+    old: 0000000000000000000000000000000000000000
+    new: 6eebf35b0e4a02248f7dba5d1719c6896afe41ba
+  - ref: refs/heads/topic/sti
+    old: 0000000000000000000000000000000000000000
+    new: 05c1b4480e86a871b18030d6f3d532dc0ecdf38c
