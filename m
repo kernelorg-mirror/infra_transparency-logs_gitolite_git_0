@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 08 Jun 2016 18:34:58 -0000
-Message-Id: <160433630845.22617.11346710641962276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 08 Jun 2016 19:07:01 -0000
+Message-Id: <160433630853.22617.458210326011318201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/auto-latest
-    old: a8c04d0bab2c7d284a8fd195d0e5539c96b53389
-    new: abaca881338a48c55031c2455b4b8329c0f7b854
+  - ref: refs/heads/socfpga_for_next_v4.8_dts
+    old: 0000000000000000000000000000000000000000
+    new: 4586e4ea7eddb123322e25b63369fad35976d9e6
