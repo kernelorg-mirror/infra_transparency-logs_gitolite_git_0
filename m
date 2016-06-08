@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Wed, 08 Jun 2016 00:25:28 -0000
-Message-Id: <160433628983.22617.9410095395117617374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 08 Jun 2016 00:26:11 -0000
+Message-Id: <160433628990.22617.3805944709506872027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 3debb8cf3272216119cb2e59a4963ce3c18fe8e3
-    new: dfd1de0460999561e6b82e927ec917df009e6505
+    old: b1c201482bc20d0a31d27697523eb304a0445548
+    new: f0950d49098a499810a200310a9064d13700e3e3
