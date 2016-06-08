@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 08 Jun 2016 13:58:05 -0000
-Message-Id: <160433630392.22617.6456013809185329559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 08 Jun 2016 14:08:43 -0000
+Message-Id: <160433630400.22617.17149298131358638956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/wip
-    old: fd009a5f48a21521dfe79395e39baa0ba554c62e
-    new: 09731f36f397d892869899e1ea4efc157d2b7bcc
+  - ref: refs/heads/locking/core
+    old: 17544d7dc82bc0ce43ba7e3f12d37c6a2337dc01
+    new: ca50e426f96c905e7d14a9c7a6bd4e0330516047
