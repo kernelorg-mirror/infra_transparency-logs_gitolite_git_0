@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 08 Jun 2016 00:26:11 -0000
-Message-Id: <160433628990.22617.3805944709506872027@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 08 Jun 2016 00:43:12 -0000
+Message-Id: <160433628997.22617.15947453761903991477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: b1c201482bc20d0a31d27697523eb304a0445548
-    new: f0950d49098a499810a200310a9064d13700e3e3
+  - ref: refs/tags/renesas-dt-for-v4.8
+    old: 0000000000000000000000000000000000000000
+    new: 25359d37af2d44f1c3cd5a85f9231794ad6a6fca
