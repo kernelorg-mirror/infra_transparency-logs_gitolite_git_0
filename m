@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 09 Jun 2016 19:45:31 -0000
-Message-Id: <160433632123.22617.16927875825666894614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Thu, 09 Jun 2016 20:03:57 -0000
+Message-Id: <160433632135.22617.5507800970403301377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/tags/devicetree-fixes-for-4.7
-    old: b98a67725c7ecae026e6d777843a1a3cbf634bd4
-    new: dec4ce829d7842f3ab82bb4355c60a3e88cdb6c6
+  - ref: refs/heads/kexec-v18-test
+    old: ac2856b2f3611e9d37e5ceae539c70d9cf1d6a32
+    new: d4247c07341d541412e88ca01a099814eb959e21
