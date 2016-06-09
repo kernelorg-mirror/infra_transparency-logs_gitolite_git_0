@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 09 Jun 2016 06:32:24 -0000
-Message-Id: <160433631398.22617.11858154730312028824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Thu, 09 Jun 2016 06:59:31 -0000
+Message-Id: <160433631407.22617.5293129309349806057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
+  - ref: refs/heads/features
+    old: 73be43b48fecbfcd3061e95e7c826fc06bcf5153
+    new: 4425448063965e4e4712483573be8d5fa344cba2
   - ref: refs/heads/master
-    old: df091b331319bb8446e6e007fb439b3c08790d43
-    new: 8f6027f7e808ed7c1fd8c8d37fc7a5076c683c4f
-  - ref: refs/tags/next-20160609
-    old: 0000000000000000000000000000000000000000
-    new: 15ebf0e32db6f8a129721e0b73026d7be18e82c2
+    old: af8c34ce6ae32addda3788d54a7e340cad22516b
+    new: c8ae067f2635be0f8c7e5db1bb74b757d623e05b
