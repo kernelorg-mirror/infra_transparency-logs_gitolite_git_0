@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 09 Jun 2016 04:42:42 -0000
-Message-Id: <160433631284.22617.2207438876065685054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 09 Jun 2016 04:46:33 -0000
+Message-Id: <160433631291.22617.5311876224566335981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: 40e4e713ebb279eb569584836d7cc6b799ed7f7f
-    new: 753c104becaf0893fe5760fb411a44006f6b558e
+  - ref: refs/heads/testing/rdma-next
+    old: 026cfe2d5389f2014ecbfc3a8d222bf13f30ff7b
+    new: 9be69489dd39d6f7f63d65d9e859565ee10dab9f
+  - ref: refs/heads/topic/net-mlx5
+    old: 3e18bf66c8b3e367ec51526de2c180fb89ed6bd5
+    new: 488a028d3b462bd899dfcb7e111829de4be42b51
