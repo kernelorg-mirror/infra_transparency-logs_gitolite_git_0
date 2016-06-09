@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Thu, 09 Jun 2016 12:32:49 -0000
-Message-Id: <160433631666.22617.18186847518149847753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 09 Jun 2016 12:39:30 -0000
+Message-Id: <160433631673.22617.4594792989762124321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 65766d43de976cdee1e7c51b5e2c2399c8c1e70d
-    new: 6e50793989d9b3a0fa95a208d4fc6708d2feb3a9
+  - ref: refs/heads/vexpress-for-v4.8/fixes
+    old: 5cfa71a62547aef57e242dbe208c13f611441489
+    new: 838b48db39a0c89d00f35c2c61e20d82cff94cc5
