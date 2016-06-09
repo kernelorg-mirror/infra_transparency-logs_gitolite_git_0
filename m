@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Thu, 09 Jun 2016 16:19:13 -0000
-Message-Id: <160433631848.22617.8183689745650249840@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Thu, 09 Jun 2016 16:19:23 -0000
+Message-Id: <160433631859.22617.15022619132498803363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/staging-next
-    old: 73e81350ad7a45117c17fb3ec433a266b3fa7d78
-    new: aabb406008fc722ff2c992867d755ec2176e55b5
+  - ref: refs/heads/master
+    old: 47ce90f9f08ae282dee4beecc5c736a1e41f61c1
+    new: d02fb8f14b2d1779870744ff0ab435141491bf5f
