@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 09 Jun 2016 15:28:21 -0000
-Message-Id: <160433631811.22617.3078126595533709324@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 09 Jun 2016 15:53:08 -0000
+Message-Id: <160433631822.22617.2508708616056066835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
-    new: c8ae067f2635be0f8c7e5db1bb74b757d623e05b
+  - ref: refs/heads/wip
+    old: 09731f36f397d892869899e1ea4efc157d2b7bcc
+    new: 67ece5b5e204097848837e08556e8595269c3614
