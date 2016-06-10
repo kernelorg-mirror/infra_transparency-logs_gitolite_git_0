@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Fri, 10 Jun 2016 12:55:34 -0000
-Message-Id: <160433633092.22617.17809241876045379133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 10 Jun 2016 12:56:14 -0000
+Message-Id: <160433633103.22617.6917913217294741142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/v4.8/soc
-    old: 0000000000000000000000000000000000000000
-    new: ca5c098f75ec21d47f9e824d12aa11c45f2a1fe5
+  - ref: refs/heads/for-next
+    old: 5c66191b5c76526317b70177cc09f84f8f96c066
+    new: a877930dfbb277dd7d928d849d62ebc2e5df5fc2
