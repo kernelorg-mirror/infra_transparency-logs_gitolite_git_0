@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 10 Jun 2016 19:43:17 -0000
-Message-Id: <160433633547.22617.3580146735235239677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Fri, 10 Jun 2016 19:46:33 -0000
+Message-Id: <160433633554.22617.3939970313337873461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/irq/core
-    old: 0097852c302aca943a8b76f7f85e133af6e1701a
-    new: ff5b706f5189fe8d2a6fd576b491b769ec1d29d3
+  - ref: refs/heads/for-linus-4.7
+    old: 8dff9c85341032767d7b519217a79ea04cd676b0
+    new: 719da39a61173c849f70656ed1a302e4b6deaa5b
