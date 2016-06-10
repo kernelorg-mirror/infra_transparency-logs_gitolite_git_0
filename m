@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 10 Jun 2016 07:19:14 -0000
-Message-Id: <160433632644.22617.16448056774250396857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 10 Jun 2016 07:24:13 -0000
+Message-Id: <160433632654.22617.16618526651505091195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 719c44d340beeecd22cbda91b00ef55585b3c1a0
-    new: 50219538ffc0493a2b451a3aa0191138ef8bfe9d
+  - ref: refs/heads/clk-renesas-for-v4.8
+    old: e4e2d7c388350eba8b1dbc2569441ac9b545a8c4
+    new: 3d9e5ffe7c758420e7aab761f0f8936a9f327c81
