@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 10 Jun 2016 12:23:31 -0000
-Message-Id: <160433632970.22617.12303254855649574303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Fri, 10 Jun 2016 12:25:09 -0000
+Message-Id: <160433632976.22617.16661472097546160865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/iwlwifi-for-kalle-2016-06-10
+  - ref: refs/remotes/wireless-drivers/master
     old: 0000000000000000000000000000000000000000
-    new: 6de46433e00822818632f65fb0f0b22af058d1eb
+    new: 182fd9eecb287e696c82b30d06c6150d80a49c5b
