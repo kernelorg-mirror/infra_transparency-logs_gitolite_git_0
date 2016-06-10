@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 10 Jun 2016 22:14:25 -0000
-Message-Id: <160433633641.22617.17147156119920763486@gitolite.kernel.org>
+Date: Fri, 10 Jun 2016 22:26:15 -0000
+Message-Id: <160433633652.22617.458101356716146891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: luto
 repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/uvc_compat
-    old: f89dec72e98b34b3be66bb1ef1be62974c0f8483
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/20160610_uvc_compat_for_linus
+    old: 0000000000000000000000000000000000000000
+    new: 813fe3076c416d80cba4e84d15b56e2bbcda9b54
