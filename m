@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 10 Jun 2016 16:34:33 -0000
-Message-Id: <160433633360.22617.17115569558979795880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Fri, 10 Jun 2016 16:37:28 -0000
+Message-Id: <160433633368.22617.1395263184251909377@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/tags/hwmon-for-linus-v4.7-rc3
+  - ref: refs/heads/for-4.8/pwm-capture
     old: 0000000000000000000000000000000000000000
-    new: bb50f1fed8f6849e17b7bc5df3e613b6b88aa5fb
+    new: 1a366fe9153f445e950a7a344932b7419aa83094
