@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 10 Jun 2016 06:55:16 -0000
-Message-Id: <160433632614.22617.7220118625804102232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/migration
+Date: Fri, 10 Jun 2016 06:56:24 -0000
+Message-Id: <160433632621.22617.12630856614712756296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: amit
+repo: pub/scm/virt/qemu/amit/migration
 changes:
-  - ref: refs/heads/topic/ipmmu-multi-arch-v4
+  - ref: refs/tags/migration-for-2.7-2
     old: 0000000000000000000000000000000000000000
-    new: 0777aa12094ec326c85fc8424eb8273237c892c3
+    new: 7a1224c6a8bb7257b47cfd596d58190666664b37
