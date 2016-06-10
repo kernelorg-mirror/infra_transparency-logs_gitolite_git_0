@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 10 Jun 2016 01:54:50 -0000
-Message-Id: <160433632428.22617.3832728643541030589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 10 Jun 2016 02:13:21 -0000
+Message-Id: <160433632435.22617.3194358800411184438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/next
-    old: cecbf8d52e6c7f16d954091be9283b928199ed92
-    new: d04b674e188756c8e90a1cf422fe12ab1f147e4e
+  - ref: refs/heads/ib-extcon-powersupply-4.8
+    old: 3cbe64e61056baac71685816f6cb9ca288b61eef
+    new: 830ae442202e314c2bdf7cb4c7cc64d76db0e197
