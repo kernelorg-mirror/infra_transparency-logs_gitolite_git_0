@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 10 Jun 2016 08:09:30 -0000
-Message-Id: <160433632675.22617.4832127449392540404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 10 Jun 2016 08:21:08 -0000
+Message-Id: <160433632686.22617.9417358256855021974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/phy-for-4.7-rc
+  - ref: refs/tags/kvm-s390-master-4.7-1
     old: 0000000000000000000000000000000000000000
-    new: 0c9ac83a1d4b00638752327a823f9f8adaa82303
+    new: 8db1c94fc3e71387220995d4345d9c5eb57a5f14
