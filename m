@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Sat, 11 Jun 2016 00:06:11 -0000
-Message-Id: <160433636048.22617.8751688077634149027@gitolite.kernel.org>
+Date: Sat, 11 Jun 2016 00:06:13 -0000
+Message-Id: <160433636059.22617.16745949629990068528@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: abelloni
 repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/tags/v3.0-rc7
-    old: 394d6f903ac6889fa50ca5c19111ae659d524b4c
+  - ref: refs/tags/v3.1
+    old: a732360658fc100add6ded23ac6c8013b50cef1f
     new: 0000000000000000000000000000000000000000
