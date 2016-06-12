@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Sun, 12 Jun 2016 06:44:47 -0000
-Message-Id: <160433638065.22617.17959624952913606099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/for-greg
+Date: Sun, 12 Jun 2016 09:45:25 -0000
+Message-Id: <160433638076.22617.12317835141731011498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: wtarreau
+repo: pub/scm/linux/kernel/git/wtarreau/for-greg
 changes:
-  - ref: refs/heads/ci-next
-    old: 28c3334242a9e615c2fe71365015dcda7c432ba0
-    new: a6a0dc165cee6e5cca6e2b8db1072a0161c7ea34
+  - ref: refs/heads/linux-3.10.y
+    old: 0000000000000000000000000000000000000000
+    new: ca1199fccf14540e86f6da955333e31d6fec5f3e
+  - ref: refs/tags/v3.10.102
+    old: 0000000000000000000000000000000000000000
+    new: 2f576ef339ff99b49dc806c94d7665f0739b8311
