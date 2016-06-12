@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Sun, 12 Jun 2016 19:58:05 -0000
-Message-Id: <160433638325.22617.8308210177069160046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sun, 12 Jun 2016 20:50:02 -0000
+Message-Id: <160433638336.22617.2247757616011302916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 1efb2852a328f59f768fe1e6ae3a98399c6c2ef2
-    new: 04bb47ff2f5c5a83430c2816a95cc901367fad60
+  - ref: refs/heads/master
+    old: 8714f8f5fe396ca513ccaaac2304497439c181fb
+    new: 5edb56491d4812c42175980759da53388e5d86f5
