@@ -1,39 +1,18 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Mon, 13 Jun 2016 00:55:18 -0000
-Message-Id: <160433638376.22617.4168779496977176907@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 13 Jun 2016 00:57:10 -0000
+Message-Id: <160433638383.22617.11714061245257815913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/cf
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
-    new: 5edb56491d4812c42175980759da53388e5d86f5
-  - ref: refs/heads/cfmmu
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
-    new: 5edb56491d4812c42175980759da53388e5d86f5
-  - ref: refs/heads/for-linus
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
-    new: 5edb56491d4812c42175980759da53388e5d86f5
-  - ref: refs/heads/for-next
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
-    new: 5edb56491d4812c42175980759da53388e5d86f5
-  - ref: refs/heads/i2c
-    old: c713d391482e3e0d885a51e4d550374124615d0d
-    new: b38f0f3877ba82c019d766d610e5d445a36e4cb3
   - ref: refs/heads/master
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
-    new: 5edb56491d4812c42175980759da53388e5d86f5
-  - ref: refs/remotes/origin/HEAD
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
-    new: 5edb56491d4812c42175980759da53388e5d86f5
-  - ref: refs/remotes/origin/master
-    old: af8c34ce6ae32addda3788d54a7e340cad22516b
+    old: 3d0f0b6a5520878305589411b8d434fe088e4f21
     new: 5edb56491d4812c42175980759da53388e5d86f5
   - ref: refs/tags/v4.7-rc3
     old: 0000000000000000000000000000000000000000
