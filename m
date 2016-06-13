@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 13 Jun 2016 08:37:27 -0000
-Message-Id: <160433638805.22617.4220799308345224091@gitolite.kernel.org>
+Date: Mon, 13 Jun 2016 08:37:42 -0000
+Message-Id: <160433638813.22617.6199125583374879342@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tmlind
 repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: a877930dfbb277dd7d928d849d62ebc2e5df5fc2
-    new: f823934678b51fb1b6268e9d1ded2ac24454ccff
+  - ref: refs/tags/omap-for-v4.7/fixes-powedomain
+    old: 0000000000000000000000000000000000000000
+    new: 0b2e2618ec6a56ac3f4a6752630bad29a85ca37a
