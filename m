@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 13 Jun 2016 13:46:43 -0000
-Message-Id: <160433639030.22617.16018537782943691440@gitolite.kernel.org>
+Date: Mon, 13 Jun 2016 13:46:48 -0000
+Message-Id: <160433639038.22617.998635431035094678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/locking/atomic_fetch_op
+  - ref: refs/heads/sched/rfc
     old: 0000000000000000000000000000000000000000
-    new: c4871fa6e54f1095ab2bf67f2a82380f0e3b906c
+    new: ae6f3451ca91060b376922224e1ca00121d9c08a
