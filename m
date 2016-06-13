@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 13 Jun 2016 20:33:32 -0000
-Message-Id: <160433639675.22617.6316409299897251971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 13 Jun 2016 20:33:40 -0000
+Message-Id: <160433639688.22617.124124688561599250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/kspp/lkdtm-exec-rodata
-    old: 1c10718b33356b0bf452bcff4aa277f77925ea4b
-    new: 0aa86b539fdf407a46ab9f8ab98c483f52b0d5b8
+  - ref: refs/heads/i2c/for-current
+    old: 9f05e6219023116b59f6495e8c4d4ba352dd5fea
+    new: 5edb56491d4812c42175980759da53388e5d86f5
+  - ref: refs/heads/i2c/for-next
+    old: 9f05e6219023116b59f6495e8c4d4ba352dd5fea
+    new: 33c77abcf4aa5e9679f702a2f979d44a470f6e6e
+  - ref: refs/heads/master
+    old: af8c34ce6ae32addda3788d54a7e340cad22516b
+    new: 5edb56491d4812c42175980759da53388e5d86f5
