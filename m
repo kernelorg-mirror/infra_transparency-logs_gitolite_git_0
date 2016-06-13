@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 13 Jun 2016 16:56:35 -0000
-Message-Id: <160433639365.22617.8636345031654343457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 13 Jun 2016 17:57:54 -0000
+Message-Id: <160433639373.22617.359030268289989410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/next
-    old: 7cddbd9468be1c0b7f36e6b7100965cad083e6cf
-    new: 916a890eaff2f13414ac738fca95c5a66a8c7e92
-  - ref: refs/heads/topic/xilinx
-    old: 62147866517b3c2b22f52adec2b21bf97ce1e684
-    new: f67c3bdabbab47555232f1b883d4758792dd2bc4
+  - ref: refs/heads/wip
+    old: 61818a2345112d9626691add70e744b8f2c6e866
+    new: 0672c6adaa75468058cf7ad2f50afa2f456552f8
