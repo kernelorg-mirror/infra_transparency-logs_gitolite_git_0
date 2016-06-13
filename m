@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Mon, 13 Jun 2016 15:04:01 -0000
-Message-Id: <160433639130.22617.6784209569860982945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 13 Jun 2016 15:16:24 -0000
+Message-Id: <160433639137.22617.17470104657255760927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/samsung-fixes-4.7-2
-    old: 0000000000000000000000000000000000000000
-    new: b48d1d66e324dbe06dc8bc495484ee9b5cb1bf26
+  - ref: refs/heads/misc-fixes-4.7
+    old: 5f9e1059d9347191b271bf7d13bd83db57594d2a
+    new: 0000000000000000000000000000000000000000
