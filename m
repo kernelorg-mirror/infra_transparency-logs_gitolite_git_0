@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Mon, 13 Jun 2016 09:47:35 -0000
-Message-Id: <160433638872.22617.14891614397136894790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 13 Jun 2016 10:59:10 -0000
+Message-Id: <160433638879.22617.17406493982011524057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: ab6a11a7c8ef47f996974dd3c648c2c0b1a36ab1
-    new: 19ced623db2fe91604d69f7d86b03144c5107739
+  - ref: refs/heads/irq/irqchip-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 3faf24ea894a34887c0ca412f1643540251b9d82
