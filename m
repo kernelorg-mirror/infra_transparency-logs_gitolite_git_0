@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 13 Jun 2016 13:10:55 -0000
-Message-Id: <160433638970.22617.16620894567624615040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 13 Jun 2016 13:15:32 -0000
+Message-Id: <160433638977.22617.7394115140324994889@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/keys-blacklist
-    old: 0fff97943c859a3ea666990daabe87b27716ee6d
-    new: 40ff2cdefc5956a102a47b87ac5a0c8410d52f5e
-  - ref: refs/heads/rxrpc-rewrite
-    old: bef7ced8e20c9a654eabf7cb0c7c2ebed98e403f
-    new: 0d81a51ab94a536a9fb742a5546b6d011ed26c7f
-  - ref: refs/tags/rxrpc-rewrite-20160613
-    old: 0000000000000000000000000000000000000000
-    new: b4ceec6a10c6aa7007a663d8eb76bcdda8711c5f
+  - ref: refs/heads/testing/rdma-next
+    old: a0e30d5bcb054c1bb42219322f11f9b37d36bda3
+    new: db6066bcf46500692fbec448d92f3361defe6f03
+  - ref: refs/heads/topic/rxe
+    old: 8066fbd71431f19f577cab2a261ba0f891d3dea5
+    new: 32ff8fb66f0541b2bb25c723b1d92ad8439a8c14
