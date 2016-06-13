@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 13 Jun 2016 08:37:42 -0000
-Message-Id: <160433638813.22617.6199125583374879342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Mon, 13 Jun 2016 08:50:38 -0000
+Message-Id: <160433638822.22617.8465281874017580482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/tags/omap-for-v4.7/fixes-powedomain
-    old: 0000000000000000000000000000000000000000
-    new: 0b2e2618ec6a56ac3f4a6752630bad29a85ca37a
+  - ref: refs/heads/nvmet-configfs-ng
+    old: b83a418247cc7ccc60be99e38cbd8a462abe477d
+    new: b75ad796462431e38bba0fb04d277fd83c919575
