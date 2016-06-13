@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 13 Jun 2016 15:59:56 -0000
-Message-Id: <160433639257.22617.3418158929542737494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 13 Jun 2016 16:06:32 -0000
+Message-Id: <160433639263.22617.16078949909411246294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/tags/regulator-fix-v4.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 21b6e557c8f357163e3112cb3e456d85fe517288
+  - ref: refs/heads/wip
+    old: 67ece5b5e204097848837e08556e8595269c3614
+    new: 65ea07640869f7480bdb8159e8272849600ab565
