@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Mon, 13 Jun 2016 12:22:36 -0000
-Message-Id: <160433638937.22617.6915116319841489590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Mon, 13 Jun 2016 12:28:59 -0000
+Message-Id: <160433638947.22617.4173646689109386814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/intel
-    old: c7eecb45a6a8ab170f8f1931067594b1250e4a6a
-    new: 6886f888776094fdd2aa198975f6170851da83e8
+  - ref: refs/heads/master
+    old: 7405c8d7ff979f5a5baa79006b8d2704e316f581
+    new: e434cd2dc4de344a45b868679cad774d6b802018
