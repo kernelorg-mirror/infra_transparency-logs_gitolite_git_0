@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 14 Jun 2016 03:50:02 -0000
-Message-Id: <160433640197.22617.4189814067226155742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Tue, 14 Jun 2016 04:20:23 -0000
+Message-Id: <160433640214.22617.14415023680416640276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/for-4.8/drivers
-    old: f5fa90dc0a5b0bcfa3fa851dbee9e3ab6381076b
-    new: 1b57e66384e2d21150301e68078526fac5680a16
-  - ref: refs/heads/for-next
-    old: 6f785ee3645f529959b030a71de87f2a3ce541ab
-    new: 824c2d9c2cafc0483f67da83884bf5898848420b
+  - ref: refs/heads/nvmet-configfs-ng
+    old: b75ad796462431e38bba0fb04d277fd83c919575
+    new: 9589c853cae62cadabb17a3c48f9fdb3da5fa83c
