@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 14 Jun 2016 09:19:05 -0000
-Message-Id: <160433640421.22617.1189401762325758892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
+Date: Tue, 14 Jun 2016 09:36:43 -0000
+Message-Id: <160433640429.22617.12784819256213817306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: will
+repo: pub/scm/linux/kernel/git/will/kvmtool
 changes:
-  - ref: refs/heads/fix/sunxi
-    old: 0000000000000000000000000000000000000000
-    new: 719bd6542044efd9b338a53dba1bef45f40ca169
-  - ref: refs/heads/topic/imx
-    old: 0000000000000000000000000000000000000000
-    new: a5561add24d6ce5e95c76b8ea1aea6ea2e553eab
-  - ref: refs/heads/topic/sunxi
-    old: 0000000000000000000000000000000000000000
-    new: 794912cff6dba8b5e93948243299bb0b2cb11277
+  - ref: refs/heads/master
+    old: d62653e177597251c24494a6dda60acd6d846671
+    new: e4f04b1997082a93d8c7d58fe6666168c58b692c
