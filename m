@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Tue, 14 Jun 2016 04:20:23 -0000
-Message-Id: <160433640214.22617.14415023680416640276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 14 Jun 2016 06:20:45 -0000
+Message-Id: <160433640229.22617.13946530458044636512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/nvmet-configfs-ng
-    old: b75ad796462431e38bba0fb04d277fd83c919575
-    new: 9589c853cae62cadabb17a3c48f9fdb3da5fa83c
+  - ref: refs/heads/master
+    old: 5edb56491d4812c42175980759da53388e5d86f5
+    new: db06d759d6cf903aeda8c107fd3abd366dd80200
