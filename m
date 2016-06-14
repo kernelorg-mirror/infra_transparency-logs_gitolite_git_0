@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 14 Jun 2016 17:41:47 -0000
-Message-Id: <160433640839.22617.12528944330854645623@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Tue, 14 Jun 2016 17:42:28 -0000
+Message-Id: <160433640847.22617.4839907534281976623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/wip
-    old: 5ce292889aa778fa34a8f42da906a3dde10dd5f0
-    new: 3389fe107933627f64b62beef0177d5af57c1560
+  - ref: refs/heads/master
+    old: 26c62b8e763fc360f827ff307db7f8e22f376006
+    new: 6e6e98746dba7e900f23e92bbb0da01fe7a169da
