@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Tue, 14 Jun 2016 08:18:17 -0000
-Message-Id: <160433640373.22617.8688684120135229471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
+Date: Tue, 14 Jun 2016 08:23:40 -0000
+Message-Id: <160433640382.22617.18286204661259774607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: rzhang
+repo: pub/scm/linux/kernel/git/rzhang/linux
 changes:
-  - ref: refs/heads/devel
-    old: ce9d078876e2781722dea8212e9c1ef21d62490d
-    new: 5782e2ace38901015b488fcda4e295fb7cc88cfe
   - ref: refs/heads/master
-    old: c8ae067f2635be0f8c7e5db1bb74b757d623e05b
-    new: db06d759d6cf903aeda8c107fd3abd366dd80200
-  - ref: refs/heads/next_master
-    old: 8f6027f7e808ed7c1fd8c8d37fc7a5076c683c4f
-    new: 81e615f6c645cb39359a9a7e40177682c299e597
+    old: 852f42a69b93dc71507adedeed876d57b8c2c2fa
+    new: 5edb56491d4812c42175980759da53388e5d86f5
+  - ref: refs/heads/next
+    old: 546afd1a3678829f0904a91bc14a09964e04ca19
+    new: 93cd3a393aebdd22b47708af8af3a5f9b546c1ee
