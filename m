@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 14 Jun 2016 12:51:56 -0000
-Message-Id: <160433640617.22617.1976501131742102827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 14 Jun 2016 13:05:37 -0000
+Message-Id: <160433640625.22617.12085877851101957591@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: b523e31421937a30bd0a8506c7093f78e75abe94
-    new: 56a3411a5fd30992726cea1ee8d5ea3402893990
+  - ref: refs/heads/r/ptm
+    old: 0000000000000000000000000000000000000000
+    new: f0c10c6a8ddf405a627e0b054e252a7df092e13a
