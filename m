@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Tue, 14 Jun 2016 20:36:24 -0000
-Message-Id: <160433641097.22617.6650452793743708044@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Tue, 14 Jun 2016 20:36:33 -0000
+Message-Id: <160433641103.22617.16483348676994621597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/topic/reef
-    old: ab741553092d72269f95055b9650d5ed141a62a5
-    new: 7727759ee8362ff4d8f68cdad438b062122d36db
+  - ref: refs/tags/amlogic-dt64
+    old: 0000000000000000000000000000000000000000
+    new: 9cbb9299454ca3c43e3567765760f46a991dc985
