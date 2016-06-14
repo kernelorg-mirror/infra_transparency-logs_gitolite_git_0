@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 14 Jun 2016 09:45:18 -0000
-Message-Id: <160433640444.22617.10032297753198918037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Tue, 14 Jun 2016 10:05:48 -0000
+Message-Id: <160433640451.22617.4473210805943417242@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/irq/core
-    old: a5c8a01968fc9dc94f182172cee7ab40bc496ea4
-    new: 21c57fd135894f69ba2b8acc715ca81e90eeba15
+  - ref: refs/heads/at91-next
+    old: 5a0d7c6a48ae60c41304858c6e885e3daeb8a083
+    new: 0f59c948faed3715331c2648b46d6d0033d86f5c
