@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Tue, 14 Jun 2016 08:59:55 -0000
-Message-Id: <160433640414.22617.1826057412865796095@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 14 Jun 2016 09:19:05 -0000
+Message-Id: <160433640421.22617.1189401762325758892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 80efc32744447d9af7056436f2d7039164bd0339
-    new: e855c1a07571d40c885a8f83dcf3ee769f3a0db3
+  - ref: refs/heads/fix/sunxi
+    old: 0000000000000000000000000000000000000000
+    new: 719bd6542044efd9b338a53dba1bef45f40ca169
+  - ref: refs/heads/topic/imx
+    old: 0000000000000000000000000000000000000000
+    new: a5561add24d6ce5e95c76b8ea1aea6ea2e553eab
+  - ref: refs/heads/topic/sunxi
+    old: 0000000000000000000000000000000000000000
+    new: 794912cff6dba8b5e93948243299bb0b2cb11277
