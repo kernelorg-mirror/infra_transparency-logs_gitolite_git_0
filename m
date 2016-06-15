@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 15 Jun 2016 18:08:02 -0000
-Message-Id: <160433642181.22617.7096867250595418945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 15 Jun 2016 18:17:16 -0000
+Message-Id: <160433642190.22617.12635090109296333963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160615
-    old: 0000000000000000000000000000000000000000
-    new: 15cdd331043b5b1906d5144da99a3791296e04e6
+  - ref: refs/heads/next-merge
+    old: 408b88c48b6721ddadd7a57e8e750f9df6bc7c0d
+    new: 0000000000000000000000000000000000000000
