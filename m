@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 15 Jun 2016 19:37:15 -0000
-Message-Id: <160433642254.22617.693228622650404901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 15 Jun 2016 19:46:00 -0000
+Message-Id: <160433642261.22617.12216017366284202854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/fixes
-    old: c4480ce7b912d37cd90ee452e9012301655dd454
-    new: f80eb4289491f6ddb0788636ce0bd6f5d3a2012a
+  - ref: refs/heads/x86/vmap_stack
+    old: 317d3b2c0cfdbda05742a3fd5a90da257eb2f2ab
+    new: 1c4d69bf529c08e7a5c74ffacea820deb6b95daf
