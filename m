@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Wed, 15 Jun 2016 13:54:51 -0000
-Message-Id: <160433642023.22617.9727480078351994158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Wed, 15 Jun 2016 14:20:14 -0000
+Message-Id: <160433642030.22617.404913267022335393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 9cbfb08c7754ff0c6821ccefc8816d76e296c683
-    new: 1f3d0f528ecf863b11a0e594207ea925736cb791
+  - ref: refs/heads/for-next
+    old: 66e7c641a080ee34a5689824dcd7a496f7a50d98
+    new: ea12c45f1b368e2a0ad080e863291171ee2f98b1
