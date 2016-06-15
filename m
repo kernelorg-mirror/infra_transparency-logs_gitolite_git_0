@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 15 Jun 2016 15:44:56 -0000
-Message-Id: <160433642080.22617.292580436129761157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 15 Jun 2016 16:00:54 -0000
+Message-Id: <160433642090.22617.2675803755077233495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/rxrpc-rewrite
-    old: 0d81a51ab94a536a9fb742a5546b6d011ed26c7f
-    new: 4f95dd78a77edc42454de55bb32332be293fb461
-  - ref: refs/tags/rxrpc-rewrite-20160615
-    old: 0000000000000000000000000000000000000000
-    new: 55747765376ef04373d4f4297ee83157812f9c7a
+  - ref: refs/heads/rcu/dev
+    old: 539453b33db40b99882e8d05a6ae78d59b524db1
+    new: 6b9a0df357d14887420d7174c34ea22fd6c65d80
+  - ref: refs/heads/rcu/next
+    old: 539453b33db40b99882e8d05a6ae78d59b524db1
+    new: 6b9a0df357d14887420d7174c34ea22fd6c65d80
