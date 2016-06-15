@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Wed, 15 Jun 2016 14:40:45 -0000
-Message-Id: <160433642070.22617.7320597242192241959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 15 Jun 2016 15:44:56 -0000
+Message-Id: <160433642080.22617.292580436129761157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-next
-    old: d86007e58274aadcab4435ab42577cc9ca815197
-    new: 9e8cb76c328d512ffe43e274d49d7daeb2bdf8ca
-  - ref: refs/tags/for-linus
-    old: 0d2a8ef4395e84aa9623ac1e282417c75a73490c
-    new: 4ab758a776a5e461309b8bc7909e537c0ee5c37f
+  - ref: refs/heads/rxrpc-rewrite
+    old: 0d81a51ab94a536a9fb742a5546b6d011ed26c7f
+    new: 4f95dd78a77edc42454de55bb32332be293fb461
+  - ref: refs/tags/rxrpc-rewrite-20160615
+    old: 0000000000000000000000000000000000000000
+    new: 55747765376ef04373d4f4297ee83157812f9c7a
