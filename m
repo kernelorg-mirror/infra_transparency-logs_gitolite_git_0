@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 15 Jun 2016 01:21:43 -0000
-Message-Id: <160433641393.22617.9111082767509297283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Wed, 15 Jun 2016 01:35:14 -0000
+Message-Id: <160433641400.22617.14489469350392515578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
-  - ref: refs/heads/linux-4.6.y
-    old: 536b1f59b9b2be80e5cdc02ca3300d7fe9f44cc1
-    new: 24a0fe72ac2797be7e9e86efcf3bccd7d7ccbd58
+  - ref: refs/heads/master
+    old: e9a0e25afae159820ad1b9d2be14aafd87bc6469
+    new: 9fac55644e548f821fcac590c6e20b587b99dc3c
