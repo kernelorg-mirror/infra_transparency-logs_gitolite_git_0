@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Wed, 15 Jun 2016 14:20:14 -0000
-Message-Id: <160433642030.22617.404913267022335393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 15 Jun 2016 14:37:30 -0000
+Message-Id: <160433642041.22617.6709161282020896117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 66e7c641a080ee34a5689824dcd7a496f7a50d98
-    new: ea12c45f1b368e2a0ad080e863291171ee2f98b1
+  - ref: refs/heads/features
+    old: cfc831104536eb05ce8f5196507a6c313cbfdccd
+    new: 63bf903583d72283ab4f5358f1a26e1d2dd5ee22
