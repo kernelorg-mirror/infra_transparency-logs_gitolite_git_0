@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 15 Jun 2016 07:55:34 -0000
-Message-Id: <160433641693.22617.10024050087448176078@gitolite.kernel.org>
+Date: Wed, 15 Jun 2016 08:14:52 -0000
+Message-Id: <160433641703.22617.6914818886268252932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
   - ref: refs/heads/for-next
-    old: 6a99ad7e92c5656b9b734ffae57a32b738475f19
-    new: 78f4f7c2341f1cf510152ad494108850fec1ae39
+    old: 78f4f7c2341f1cf510152ad494108850fec1ae39
+    new: 76f64b24e692978a90d3c2e8f57f3a1f0cd7172a
   - ref: refs/heads/master
-    old: b85e8d25c74a5c7245be6806d2ea8bf9772638cb
-    new: e94467f25de46f7a809c28c3fee728f3bcf564d9
+    old: e94467f25de46f7a809c28c3fee728f3bcf564d9
+    new: 8b9377c95ae97e5002fa4fb036d54c77ab9c13f6
