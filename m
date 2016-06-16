@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 16 Jun 2016 18:00:13 -0000
-Message-Id: <160433643366.22617.11170622597441256251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Thu, 16 Jun 2016 18:00:37 -0000
+Message-Id: <160433643373.22617.3240500370840616234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
   - ref: refs/heads/master
-    old: 5edb56491d4812c42175980759da53388e5d86f5
-    new: d325ea859490511322d1f151dc38577ee9a7c6da
+    old: 6e6e98746dba7e900f23e92bbb0da01fe7a169da
+    new: 0febb20c458a488460eadade74a6c283aadaf96a
