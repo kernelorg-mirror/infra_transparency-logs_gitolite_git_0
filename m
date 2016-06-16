@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Thu, 16 Jun 2016 10:09:09 -0000
-Message-Id: <160433643022.22617.13454710016090567946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Thu, 16 Jun 2016 10:17:18 -0000
+Message-Id: <160433643032.22617.15069598541431595929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 1c343f7b0e177e8ca7f4d4a5dd1fa790f85abbcc
-    new: 9254e70c4ef1fee2e5c43feded4433d19cbb6177
+  - ref: refs/heads/master
+    old: 751e5f5c753e8d447bcf89f9e96b9616ac081628
+    new: d325ea859490511322d1f151dc38577ee9a7c6da
