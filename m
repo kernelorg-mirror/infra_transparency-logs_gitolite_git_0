@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Thu, 16 Jun 2016 23:46:32 -0000
-Message-Id: <160433643834.22617.10431609933847049878@gitolite.kernel.org>
+Date: Thu, 16 Jun 2016 23:46:51 -0000
+Message-Id: <160433643841.22617.4650895488549469454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: geoff
 repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/master
+  - ref: refs/heads/kexec-v19-test
     old: 18f8fa6ad5f76fba864fa328a30f205b56f0c151
     new: 5190ca094cdab7600b2800c1ce7cb6768eb9adae
