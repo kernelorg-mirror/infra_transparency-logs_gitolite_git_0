@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 16 Jun 2016 06:08:58 -0000
-Message-Id: <160433642775.22617.14234665533258902171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 16 Jun 2016 06:36:43 -0000
+Message-Id: <160433642786.22617.4839488329022549962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/testing/rdma-next
-    old: 1406ce7d9cc57f45d4ca6705d5a6ee7ac049a53a
-    new: f8c3c295c9d5a542b24f6d6a733411e5e9f90030
-  - ref: refs/heads/topic/net-next-mlx5
-    old: 155ee72107624e4389511523c9804a59b51bf4bc
-    new: 381ec9535d306afb0eb25de3d975a96037cfca04
+  - ref: refs/tags/v4.7-rc3
+    old: 0000000000000000000000000000000000000000
+    new: a0b42bf4b0397d9cec150ac1d353f028d7b45e60
