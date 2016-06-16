@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 16 Jun 2016 15:47:29 -0000
-Message-Id: <160433643268.22617.5780851186061834550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 16 Jun 2016 16:11:02 -0000
+Message-Id: <160433643275.22617.1511197215901704713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 13565fcdd1d7a3273fe95194596ecd0beb6cff33
-    new: 1cf9326d4c07238f86265c8291ed29476632f42a
+  - ref: refs/heads/dm-4.8
+    old: 6e20902e8f9e1551afa75bd499be853a95745b9f
+    new: 68c1c4d5eafc65dda05bf7d3d172f10f6982e092
