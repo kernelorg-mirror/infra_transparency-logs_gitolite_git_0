@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 17 Jun 2016 22:08:16 -0000
-Message-Id: <160433645112.22617.12625905894074627662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Fri, 17 Jun 2016 22:18:14 -0000
+Message-Id: <160433645120.22617.15503522709137218047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/ftrace/core
-    old: 8329e818f14926a6040df86b2668568bde342ebf
-    new: 1214247f284b83141450ba1b16f6e4ab2d0c8834
+  - ref: refs/heads/runtime-pm-fixes
+    old: f7eff2a5fd6774e124fef731a19dffd20018d858
+    new: 4cf0b14750da030bb81107870318c551260e99ce
