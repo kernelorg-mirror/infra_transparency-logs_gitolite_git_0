@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 17 Jun 2016 12:56:22 -0000
-Message-Id: <160433644453.22617.8878960283133158770@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/migration
+Date: Fri, 17 Jun 2016 13:00:11 -0000
+Message-Id: <160433644462.22617.10784874195689485177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: amit
+repo: pub/scm/virt/qemu/amit/migration
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-v7r15
+  - ref: refs/tags/migration-for-2.7-5
     old: 0000000000000000000000000000000000000000
-    new: 59e65dccb2e598d48e89d7e61a477bb70082fa5e
+    new: ed5f8a0b6945c046df3c61f373d83cbd5a382145
