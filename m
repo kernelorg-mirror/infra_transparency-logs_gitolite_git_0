@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 17 Jun 2016 11:29:30 -0000
-Message-Id: <160433644322.22617.2204959727971266551@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 17 Jun 2016 11:30:38 -0000
+Message-Id: <160433644329.22617.17822916730481684652@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: 50b7618a2e9e851967f36a609aeed5c00d5277c9
-    new: 7204554379caf56513ef9d6543a1908628d3fb16
+  - ref: refs/heads/ti/4.4-pull
+    old: 54bb8aef4d4e45284f42f23f18203cca657bdc64
+    new: d89b54bb3c9a5c4cc144bd56ac903c96dde5258b
