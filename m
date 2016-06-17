@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 17 Jun 2016 16:47:44 -0000
-Message-Id: <160433644788.22617.9611590004239829742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Fri, 17 Jun 2016 16:53:46 -0000
+Message-Id: <160433644795.22617.1400124209340385162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/tags/for-chris
+  - ref: refs/heads/ssi-runtime-pm-fixes
     old: 0000000000000000000000000000000000000000
-    new: f002f0748a3e3f6162ed2e579053f43f73279a56
+    new: 050c1d29a632e35942c41603efee677459038f55
