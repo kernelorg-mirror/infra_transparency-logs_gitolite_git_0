@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Fri, 17 Jun 2016 22:18:14 -0000
-Message-Id: <160433645120.22617.15503522709137218047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 17 Jun 2016 22:19:18 -0000
+Message-Id: <160433645130.22617.14763433642605641726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/runtime-pm-fixes
-    old: f7eff2a5fd6774e124fef731a19dffd20018d858
-    new: 4cf0b14750da030bb81107870318c551260e99ce
+  - ref: refs/heads/x86/vmap_stack
+    old: 8c37bc98358b3b116f56c451ec8f2d9eccb53403
+    new: 396095471b875294688a8fc71fca3b6725ab3c89
