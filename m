@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 17 Jun 2016 15:36:31 -0000
-Message-Id: <160433644649.22617.11322437115075236462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 17 Jun 2016 15:39:29 -0000
+Message-Id: <160433644660.22617.14247957954103171351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: a6f90cc75b12bf9358bff5f4536ac732eb98e616
-    new: 7cb1bc7303490d86558f95caa43a0bf83c069132
+  - ref: refs/heads/juno-for-v4.8/dts
+    old: 6f1bd36188060b35db77999881ba78727af93d67
+    new: da63398bec2be7c247b5e94c9cabc4339fb65e28
