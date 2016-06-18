@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sat, 18 Jun 2016 11:20:12 -0000
-Message-Id: <160433645700.22617.8156247129028393927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 18 Jun 2016 12:00:39 -0000
+Message-Id: <160433645711.22617.10602325499332786689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/testing/rdma-next
-    old: 0cb14315e32528a25f357caf445603d8d50f455a
-    new: a5792590474b1ce3cb45a25338dc5c656d9cd0c0
-  - ref: refs/heads/topic/rxe
-    old: 6a320576c7304905df722afcf1b8d49242c8ae48
-    new: ad60e76832b8339e6a39dc7640ff1ede0c7399c7
+  - ref: refs/heads/master
+    old: c8ae067f2635be0f8c7e5db1bb74b757d623e05b
+    new: d325ea859490511322d1f151dc38577ee9a7c6da
+  - ref: refs/heads/v4.8-armsoc/dts64
+    old: 95c27ba7bd92febbd72a74658db1132f37a52d2f
+    new: 69e5a8fe8c54e8d1579f1927ca8c30abeee8862d
