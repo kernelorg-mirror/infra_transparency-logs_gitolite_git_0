@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Sat, 18 Jun 2016 08:46:24 -0000
-Message-Id: <160433645648.22617.17040386627334420082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Sat, 18 Jun 2016 10:10:06 -0000
+Message-Id: <160433645657.22617.17648134849664341291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/devel
-    old: 682d68b882e1270f287abb3ea0d2243722d6c959
-    new: 98849fa0163e755ef2c4565c814bf08ffb5a2c4a
+  - ref: refs/heads/next
+    old: d04b674e188756c8e90a1cf422fe12ab1f147e4e
+    new: 2e05b518c89714d60000dfe0cd39490da68763e0
