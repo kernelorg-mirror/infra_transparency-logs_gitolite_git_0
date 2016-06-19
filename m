@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sun, 19 Jun 2016 16:05:02 -0000
-Message-Id: <160433646342.22617.12619175880027848653@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Sun, 19 Jun 2016 16:10:03 -0000
+Message-Id: <160433646349.22617.14987211506846835513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/linux-3.18.y-queue-tmp
-    old: 74dca4ea87388c4fba8fb253b59bc3fa122063df
-    new: 6bc1cf64467febf454bc33f3c4bafef42e27bfc9
+  - ref: refs/heads/for_next
+    old: b9d8905e4a751e2cdc0fb474856b7183c594dcc6
+    new: e008bb6134a6e68fd2c827a46b27d017d920de8f
