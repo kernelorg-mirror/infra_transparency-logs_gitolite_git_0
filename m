@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
-Date: Mon, 20 Jun 2016 19:28:32 -0000
-Message-Id: <160433647693.22617.14038748671489804216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 20 Jun 2016 19:34:54 -0000
+Message-Id: <160433647706.22617.3460002057905561364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/linux-kexec
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: 825aee65091222a70ac16109fbcc1b62b10653da
-    new: 13094fcf78df5a61dbc04417ea7e26c8ca177c64
+  - ref: refs/heads/x86/vmap_stack
+    old: 1d8602129b49dc083669c163d05ef00b13217b91
+    new: ee70ad95dbe81c8b5fc63812ca87369322406fb7
