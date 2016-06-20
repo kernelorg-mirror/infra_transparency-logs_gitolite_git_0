@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Mon, 20 Jun 2016 10:17:37 -0000
-Message-Id: <160433646917.22617.2067633025725559493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 20 Jun 2016 10:17:48 -0000
+Message-Id: <160433646928.22617.3133586385039291503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-v7r17
-    old: 0988b64290588b98f3faef01d96398642f8e4e0b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 5edb56491d4812c42175980759da53388e5d86f5
+    new: 33688abb2802ff3a230bd2441f765477b94cc89e
