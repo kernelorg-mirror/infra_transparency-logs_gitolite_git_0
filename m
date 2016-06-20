@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 20 Jun 2016 13:40:58 -0000
-Message-Id: <160433647167.22617.6742410884466002991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Mon, 20 Jun 2016 13:47:06 -0000
+Message-Id: <160433647173.22617.14407058140431881368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/renesas/topic/h3-pfc-set-voltage
-    old: 2375b81779a78ba8ea4cae76ba713e794ff94c29
-    new: 086ea1a57e3bc60b0b73d7e5dedc138f23361154
+  - ref: refs/heads/ftrace/urgent
+    old: 59643d1535eb220668692a5359de22545af579f6
+    new: 0ded5174e976e2b2a354fe38abf1ebf4492c6dc3
