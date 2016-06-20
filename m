@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 20 Jun 2016 17:50:49 -0000
-Message-Id: <160433647603.22617.684086541276526331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 20 Jun 2016 17:54:59 -0000
+Message-Id: <160433647612.22617.16488208931126548037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/linux-4.6.y
-    old: 4b50d51b862b7fccfca8104d65a64466b985ddd2
-    new: 7da47c70d868f17b1910e2587c886ec4bafb4e9b
+  - ref: refs/heads/dm-4.8
+    old: e83068a5faafb8ca65d3b58bd1e1e3959ce1ddce
+    new: 68c1c4d5eafc65dda05bf7d3d172f10f6982e092
