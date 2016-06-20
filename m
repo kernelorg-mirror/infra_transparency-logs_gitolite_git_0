@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 20 Jun 2016 13:08:31 -0000
-Message-Id: <160433647079.22617.17696231282929894402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Mon, 20 Jun 2016 13:13:29 -0000
+Message-Id: <160433647086.22617.7081344916227284531@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/master
-    old: b5bb8af4e79ac68d6e3ffa03b2fd17c20465ad22
-    new: c426c1988ffc226d40445efe1bcd245d5fee63e4
+  - ref: refs/heads/zbc
+    old: 0000000000000000000000000000000000000000
+    new: f3c577bc2e0d310761f970024bbb3a746d8f31d6
