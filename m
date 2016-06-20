@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Mon, 20 Jun 2016 20:03:19 -0000
-Message-Id: <160433647751.22617.8804564507699114632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 20 Jun 2016 20:40:49 -0000
+Message-Id: <160433647761.22617.4732978219271859371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/perf/watch_8
+  - ref: refs/heads/x86/ptrace
     old: 0000000000000000000000000000000000000000
-    new: 1fc7deae11821f02eca6bc125efd975920c5dcdd
+    new: 1dc962f81b32112591da632fdb505c9c7f9d5156
