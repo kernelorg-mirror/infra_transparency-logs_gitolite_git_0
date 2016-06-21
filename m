@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 21 Jun 2016 16:27:26 -0000
-Message-Id: <160433648970.22617.17520756879317605654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 21 Jun 2016 16:31:39 -0000
+Message-Id: <160433648979.22617.6945571346865272578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160621
+  - ref: refs/heads/for_4.8/keystone
     old: 0000000000000000000000000000000000000000
-    new: b9ea3652305b1820cce1463a5c61499b2aaa56c5
+    new: 39a5cbbc0e24586fc30af9ebfc9957c00f1c9f3b
