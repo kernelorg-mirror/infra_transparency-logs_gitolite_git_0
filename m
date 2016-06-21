@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 21 Jun 2016 23:22:25 -0000
-Message-Id: <160433649413.22617.17007507294359770986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Tue, 21 Jun 2016 23:31:31 -0000
+Message-Id: <160433649424.22617.13265416110015538415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 36c24cc4b84bd4293fe49b19ad817c49fbe085ab
-    new: df5ec0283af55bd693a760befa89aa7a675df2a0
+  - ref: refs/heads/v4.7/eth-hack
+    old: 471322926c3a31c30b3716243d492b14d0fb736d
+    new: 0000000000000000000000000000000000000000
