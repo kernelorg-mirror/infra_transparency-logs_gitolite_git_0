@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Tue, 21 Jun 2016 19:15:41 -0000
-Message-Id: <160433649218.22617.7763540028073994362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 21 Jun 2016 19:30:17 -0000
+Message-Id: <160433649226.22617.16117538284500105527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/20160621-cocciconfig-v3
-    old: 0000000000000000000000000000000000000000
-    new: a5f000d69a90c286bfaeaa185220d860e744852a
+  - ref: refs/heads/x86/vmap_stack
+    old: 2540bdec9bc8a76e85b84a8cce994485e6580ac1
+    new: 55a49d5f983e4607192677568bb4bc4adbc5d944
