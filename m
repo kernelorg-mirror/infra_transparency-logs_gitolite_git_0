@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 21 Jun 2016 21:01:14 -0000
-Message-Id: <160433649287.22617.14060435638725191329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Tue, 21 Jun 2016 21:04:18 -0000
+Message-Id: <160433649298.22617.17553967585784026921@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/kaslr/highmem
-    old: 56a72d87c3f6db20e8d882bed6b6d9c134e8a80e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: d46136bb59c46609ee8050636f0681f2831d2225
+    new: 2206d7f763a1c9cf88f77d0ab19e410d17749361
