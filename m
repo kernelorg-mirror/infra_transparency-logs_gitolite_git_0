@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Tue, 21 Jun 2016 07:02:46 -0000
-Message-Id: <160433648274.22617.15535620226697748949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 21 Jun 2016 07:36:15 -0000
+Message-Id: <160433648282.22617.16640089321780954970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/clean
-    old: e1133a860761cc7d88d343ba76dd0858f764f887
-    new: 596eaf0e5ecc7ef33502ab331a92c9c866a6cc67
+  - ref: refs/heads/testing/next
+    old: d1c4b12bd0a4e486613c39ea577eb815d19d06ff
+    new: 78303fba2f80571c73522e14bc1a24e43589ce9c
