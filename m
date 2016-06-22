@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lizf/linux-3.4.y
-Date: Wed, 22 Jun 2016 15:48:19 -0000
-Message-Id: <160433650420.22617.327696374465727941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 22 Jun 2016 15:56:03 -0000
+Message-Id: <160433650432.22617.7861982557130130705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lizf
-repo: pub/scm/linux/kernel/git/lizf/linux-3.4.y
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/linux-3.4.y-test
-    old: 121743d2cb1186a68935c1fc2e62705cb082050a
-    new: cea253d6b6a5fa9e70e2cd7327e3071c9d9c6a15
+  - ref: refs/heads/clcd-redux
+    old: 6a9d892df2ebcdd49e4c44902721e7b3c54850df
+    new: 3c58d1631be3cc4bbe1da92c14d91c3b05c2aeb1
