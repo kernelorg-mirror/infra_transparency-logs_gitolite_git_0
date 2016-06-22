@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 22 Jun 2016 21:12:49 -0000
-Message-Id: <160433650866.22617.1469427486029190951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 22 Jun 2016 21:13:37 -0000
+Message-Id: <160433650873.22617.7389157638376981101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/apq8060-dragonboard-bmp058
-    old: b0ead5ba49b60a499117b7ef76fbe7dea8e5eb6b
-    new: 3294957046cb6084118cea567e8c28ea1187aa5a
+  - ref: refs/tags/test_20160622_vmap_stack_sg_init_stackbuf
+    old: 0000000000000000000000000000000000000000
+    new: 16aaa6acabe4f37e909c4f24f0df32f609d1dad9
