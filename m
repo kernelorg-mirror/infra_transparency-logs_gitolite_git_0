@@ -1,16 +1,82 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 22 Jun 2016 15:00:42 -0000
-Message-Id: <160433650245.22617.11968149639001899040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Wed, 22 Jun 2016 15:01:39 -0000
+Message-Id: <160433650257.22617.3300879313560677075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: jdelvare
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
-  - ref: refs/heads/perf/c2c_88
+  - ref: refs/heads/i2c-tools-3.1
     old: 0000000000000000000000000000000000000000
-    new: 3ad75b38754273d7890c5025a1d250f0dfc99937
+    new: d58c9009c7dd774857140f7d4bc9ac5eb8ad38f0
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: 3516235700e9cec358ce4771537d631d9233227a
+  - ref: refs/original/refs/heads/i2c-tools-3.1
+    old: 0000000000000000000000000000000000000000
+    new: f216eca1c6ebab20473070dc411cc6cb927a77db
+  - ref: refs/original/refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: 9726bed900c1e4a46b2c024a43dec987215570be
+  - ref: refs/original/refs/remotes/future/i2c-tools-3.1
+    old: 0000000000000000000000000000000000000000
+    new: f216eca1c6ebab20473070dc411cc6cb927a77db
+  - ref: refs/original/refs/remotes/future/master
+    old: 0000000000000000000000000000000000000000
+    new: 9726bed900c1e4a46b2c024a43dec987215570be
+  - ref: refs/original/refs/remotes/origin/i2c-tools-3.1
+    old: 0000000000000000000000000000000000000000
+    new: f216eca1c6ebab20473070dc411cc6cb927a77db
+  - ref: refs/original/refs/remotes/origin/master
+    old: 0000000000000000000000000000000000000000
+    new: 9726bed900c1e4a46b2c024a43dec987215570be
+  - ref: refs/original/refs/tags/v3.0.0
+    old: 0000000000000000000000000000000000000000
+    new: 704284a86b575fda62e03a35107716f4cdc35bd2
+  - ref: refs/original/refs/tags/v3.0.1
+    old: 0000000000000000000000000000000000000000
+    new: 96972e20278c1bb24d061861d663f670f8fac41d
+  - ref: refs/original/refs/tags/v3.0.2
+    old: 0000000000000000000000000000000000000000
+    new: 1cbc16700cf93d979bc774c5610c1b7e81575bf4
+  - ref: refs/original/refs/tags/v3.0.3
+    old: 0000000000000000000000000000000000000000
+    new: 0aafd1c49eaedee4c6dba4ba19e29a0ae8611baa
+  - ref: refs/original/refs/tags/v3.1.0
+    old: 0000000000000000000000000000000000000000
+    new: b9b19ebfc1904e775e142b4af872c75fe7b0b2d6
+  - ref: refs/remotes/future/i2c-tools-3.1
+    old: 0000000000000000000000000000000000000000
+    new: d58c9009c7dd774857140f7d4bc9ac5eb8ad38f0
+  - ref: refs/remotes/future/master
+    old: 0000000000000000000000000000000000000000
+    new: 3516235700e9cec358ce4771537d631d9233227a
+  - ref: refs/remotes/origin/HEAD
+    old: 0000000000000000000000000000000000000000
+    new: 3516235700e9cec358ce4771537d631d9233227a
+  - ref: refs/remotes/origin/i2c-tools-3.1
+    old: 0000000000000000000000000000000000000000
+    new: d58c9009c7dd774857140f7d4bc9ac5eb8ad38f0
+  - ref: refs/remotes/origin/master
+    old: 0000000000000000000000000000000000000000
+    new: 3516235700e9cec358ce4771537d631d9233227a
+  - ref: refs/tags/v3.0.0
+    old: 0000000000000000000000000000000000000000
+    new: 53ebfce9dc226119fb84241fb658864e4e2f9e58
+  - ref: refs/tags/v3.0.1
+    old: 0000000000000000000000000000000000000000
+    new: 85443f4b8fb83cbc2ba4d9672d7f76548d49fe47
+  - ref: refs/tags/v3.0.2
+    old: 0000000000000000000000000000000000000000
+    new: ed1356ea0ba99e50372755700287592ee0c72fd9
+  - ref: refs/tags/v3.0.3
+    old: 0000000000000000000000000000000000000000
+    new: 7e636d2ae340899572be928d80c3ef9a376ff19e
+  - ref: refs/tags/v3.1.0
+    old: 0000000000000000000000000000000000000000
+    new: d0a411f46c0df511a0ac3092715665dafd8c914b
