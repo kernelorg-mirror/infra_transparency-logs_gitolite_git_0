@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/elder/linux
-Date: Wed, 22 Jun 2016 01:49:48 -0000
-Message-Id: <160433649511.22617.4726038532093101682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Wed, 22 Jun 2016 01:59:18 -0000
+Message-Id: <160433649520.22617.5239075356113278277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: elder
-repo: pub/scm/linux/kernel/git/elder/linux
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
+  - ref: refs/heads/for-next
+    old: c5d584c06b52b5d30f4fa2904d9d6f9297b56862
+    new: fb2595e968282039b778c5d0efbe1e97aaddbc7b
   - ref: refs/heads/master
-    old: 7f0d32e0c1a7a23216a0f2694ec841f60e9dddfd
-    new: 67016f6cdfd079e632bbc49e33178b2d558c120a
+    old: c5d584c06b52b5d30f4fa2904d9d6f9297b56862
+    new: fb2595e968282039b778c5d0efbe1e97aaddbc7b
+  - ref: refs/tags/v4.7.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 76aa4af506576741a6a5f3f7419e2b98d20c5b46
