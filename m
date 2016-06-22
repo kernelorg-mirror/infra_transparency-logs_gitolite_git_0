@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Wed, 22 Jun 2016 20:44:49 -0000
-Message-Id: <160433650766.22617.11209296623913252995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 22 Jun 2016 20:53:55 -0000
+Message-Id: <160433650775.22617.15363526247182157798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/shot
-    old: d92dd85feee273b738ff8a0e32f149d2bafec5a5
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: ab522fd68bc78f3f81f6c553f785dae3462859fa
+    new: acd43fe85b2d1dbad55ce211b8817e6d6687246f
