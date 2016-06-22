@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 22 Jun 2016 00:47:30 -0000
-Message-Id: <160433649493.22617.9289533580052142784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 22 Jun 2016 00:58:47 -0000
+Message-Id: <160433649501.22617.4366210032085648003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/kaslr/memory
-    old: 47a5473f03eefef96a42be850593a19cae0cc78a
-    new: a3ba66c1f5fe631d57633dd58df7ec8ba27e91d1
+  - ref: refs/heads/x86/ptrace
+    old: 9c5c3fd519dcc2e4596ecb074e1f8967f83080ef
+    new: 433b11640d3de450617c9e111597e1f86c6ff02c
