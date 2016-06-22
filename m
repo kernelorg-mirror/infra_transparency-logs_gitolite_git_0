@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 22 Jun 2016 13:06:57 -0000
-Message-Id: <160433650175.22617.6623897801589073710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 22 Jun 2016 13:19:51 -0000
+Message-Id: <160433650182.22617.13244656112800792342@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/rxrpc-rewrite
-    old: da0e5cd8677a30479f82bd80869194c47bb61389
-    new: aa390bbe2113dd0de99cf35c39d7701d4412b744
+  - ref: refs/heads/for-linus
+    old: 8198868f0a283eb23e264951632ce61ec2f82228
+    new: c9058d43d99404986133112393be1d1a4daf1b69
+  - ref: refs/heads/master
+    old: 195cc968446abe70e15352dcc6b8ffbbfcaa14fc
+    new: adf624ff3bfee64ddb169be0f87e1aa18307afa6
