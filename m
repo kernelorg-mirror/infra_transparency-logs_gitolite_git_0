@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 22 Jun 2016 09:08:25 -0000
-Message-Id: <160433649826.22617.5718581123010110113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Wed, 22 Jun 2016 09:10:06 -0000
+Message-Id: <160433649834.22617.7063913740434480386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/topic/renesas-overlays
-    old: 3412fbcf5f252e40db01db89bc1c546b522d1d06
-    new: 15ecb2999e3bea4796cccc62b7fe640ecf89d918
+  - ref: refs/heads/add_pwrseq_for_usb
+    old: 0000000000000000000000000000000000000000
+    new: 236dd95c9a8872af797cc504ea9d0fe74b8c55d3
