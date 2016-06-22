@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 22 Jun 2016 03:40:22 -0000
-Message-Id: <160433649592.22617.11412491140692907650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Wed, 22 Jun 2016 04:53:53 -0000
+Message-Id: <160433649603.22617.8493809322071262832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/topic/i2c-demux-v3
-    old: 482493fc15e58dc413c0385aac4e78e278868272
-    new: 99901f11428e6329bf0a06888bd7fa3969c40d63
+  - ref: refs/tags/pull_req_3.7_rc
+    old: 4547f7c8134f6d0c84214a2757a86aa1573ac37c
+    new: 0000000000000000000000000000000000000000
