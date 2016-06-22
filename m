@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 22 Jun 2016 19:11:12 -0000
-Message-Id: <160433650637.22617.16271024884249958073@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 22 Jun 2016 19:11:35 -0000
+Message-Id: <160433650645.22617.2579720547139883298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.8_dts_part2
-    old: 0000000000000000000000000000000000000000
-    new: 8521fd27a9a7f038d7bca36a22f9d720709bb6b1
+  - ref: refs/heads/apq8060-dragonboard-bmp058
+    old: ff299a6732a28c50790d0144d401536e5119008a
+    new: 3fc0a48c692ef83588eaa8ae06d5d3e994161ab1
+  - ref: refs/heads/master
+    old: 33688abb2802ff3a230bd2441f765477b94cc89e
+    new: 67016f6cdfd079e632bbc49e33178b2d558c120a
