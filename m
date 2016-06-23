@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 23 Jun 2016 08:29:43 -0000
-Message-Id: <160433651667.22617.10416072613968159401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 23 Jun 2016 08:41:52 -0000
+Message-Id: <160433651679.22617.2393365405261093908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/topic-ioc-setup-early-2
-    old: 0000000000000000000000000000000000000000
-    new: fa707f29c46c3f088b6258908d7843b6ed5dcc7c
+  - ref: refs/heads/sh-pfc-for-v4.8
+    old: 33ae36049cdeff45ebc565091f5fdb39a45facdc
+    new: b0f95c75b6e1cd7b05065d77ae5684fc7004f3b5
