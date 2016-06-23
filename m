@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 23 Jun 2016 13:25:51 -0000
-Message-Id: <160433651984.22617.17454374372608666485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 23 Jun 2016 13:26:02 -0000
+Message-Id: <160433651992.22617.14037719525977942311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/keys-asym-keyctl
-    old: 9059dc246ada48a5f1363a8a6355e50c2a7f5bcf
-    new: dbe2818c4492ae4575668530bed3b766e92e089e
-  - ref: refs/heads/keys-next
-    old: 75aeddd12f205d07b36ed76db3426e974b8f2a21
-    new: 05638c9bc586a0c8897f7e909aaa0a3d1ff052e0
+  - ref: refs/heads/sh-pfc-for-v4.8
+    old: b0f95c75b6e1cd7b05065d77ae5684fc7004f3b5
+    new: 2d7758319889bf9def19e0a7a5daf1f87c9a9116
