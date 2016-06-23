@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Thu, 23 Jun 2016 09:05:08 -0000
-Message-Id: <160433651724.22617.3447052225783366466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Thu, 23 Jun 2016 09:08:16 -0000
+Message-Id: <160433651731.22617.4416365384289454690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/since-4.6
-    old: b5024caffd7c0b39340f4101bc086753a68f1c7d
-    new: db0593dd741eee26aa7f6019d2d899b7253a2669
+  - ref: refs/tags/linux-can-fixes-for-4.7-20160623
+    old: 0000000000000000000000000000000000000000
+    new: 3ab730b33a4116e91f0de7acee8f82b67adce9ff
