@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Thu, 23 Jun 2016 05:43:16 -0000
-Message-Id: <160433651327.22617.6540906212061934796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Thu, 23 Jun 2016 06:03:58 -0000
+Message-Id: <160433651335.22617.6451503542906299397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/dev-queue
-    old: 0e78325341444abdc48fa9f9502f228224f036a5
-    new: fd5ffaa45c6d2db69a20469cc774f8a1b4d2f224
+  - ref: refs/heads/intel
+    old: 16c571d652b9810b6a228101ac06028de833592c
+    new: 1162f92de14cce93dbbbbea950cdb2ef6b435eef
