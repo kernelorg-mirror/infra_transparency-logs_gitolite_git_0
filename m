@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 24 Jun 2016 19:50:28 -0000
-Message-Id: <160433653704.22617.13930267404939287577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 24 Jun 2016 19:50:42 -0000
+Message-Id: <160433653711.22617.3359974326223531437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/dt/next
-    old: f2c27767af0a91cbdc3d832231f953110473e853
-    new: e1bcbee6f95301197e1039b4e4104cbdc4a332a6
+  - ref: refs/heads/v3.18-rt-rebase
+    old: de5939de2c531b98561deef0eebb8f5007a70c18
+    new: acf3241165e9cdb639fb6d5e149581043fa2ff96
