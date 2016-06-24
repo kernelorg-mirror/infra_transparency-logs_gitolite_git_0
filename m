@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 24 Jun 2016 01:23:02 -0000
-Message-Id: <160433652896.22617.3788912020060915102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Fri, 24 Jun 2016 01:40:25 -0000
+Message-Id: <160433652906.22617.13938916977575679333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/x86/vmap_stack
-    old: 7acf3761aea0a301770c03483a646abcf92a55cc
-    new: 493ad701329e8c26fbcdf20f26aae64361b8732b
+  - ref: refs/heads/n950-display
+    old: 1110cf49ac2a4c159ac201630c60de30baea0d2e
+    new: cc350be03ddfd30f6e16fe88390c7bbbb66202b2
