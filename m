@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 24 Jun 2016 09:57:45 -0000
-Message-Id: <160433653203.22617.12310185704773287176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 24 Jun 2016 11:17:09 -0000
+Message-Id: <160433653211.22617.17234363771656784639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/for-linus-4.7b
-    old: d6b186c1e2d852a92c43f090d0d8fad4704d51ef
-    new: d2bd05d88d245c13b64c3bf9c8927a1c56453d8c
+  - ref: refs/tags/mmotm-2016-06-23-16-33
+    old: 0000000000000000000000000000000000000000
+    new: 0761b6882e3b1582cc64b9008908cdec421a6aa8
