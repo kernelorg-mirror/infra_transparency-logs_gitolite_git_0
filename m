@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Fri, 24 Jun 2016 11:38:07 -0000
-Message-Id: <160433653231.22617.11189173915963637400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Fri, 24 Jun 2016 11:43:22 -0000
+Message-Id: <160433653239.22617.680630486088651745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/devel/v1.1.1-devel
+  - ref: refs/heads/v4.8/davinci
     old: 0000000000000000000000000000000000000000
-    new: 02b15d056e6127f773fb71f69c0c5fe393422a87
+    new: 6bce5efd442488434a317a25c5482fcd5a66bb0f
