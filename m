@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Fri, 24 Jun 2016 12:57:19 -0000
-Message-Id: <160433653330.22617.233661904048389421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 24 Jun 2016 13:18:15 -0000
+Message-Id: <160433653342.22617.12143878000557209169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: f83c32925d45926cd0e0f18bf28e6039116c4486
+    new: 0f087ee3f3b86a4507db4ff1d2d5a3880e4cfd16
   - ref: refs/heads/master
-    old: b9b0210b3f64116cb66d54e3ae69c27b73dec9ce
-    new: 40650bf1694bbc833a40afa239a81627ef4fb5c6
+    old: e3946335316e571477f21e7a8de5e22edf576c3b
+    new: be7437ffaa27a55e00bdac2e3cd4d52c477adaf4
