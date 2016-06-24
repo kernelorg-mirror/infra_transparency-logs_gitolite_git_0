@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 24 Jun 2016 15:52:00 -0000
-Message-Id: <160433653521.22617.726482914503431576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 24 Jun 2016 15:54:17 -0000
+Message-Id: <160433653533.22617.15571158044574704365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: ea256b2179238f94adfe0e05d6e3d947692fcc8b
-    new: 02548776ded1185e6e16ad0a475481e982741ee9
+    old: 49cbbf7dc83f06f36c5d772e7224bda8a5e4addf
+    new: 5fd3fd526a1ea89a6f4022f3acf39a2ac09ba31c
