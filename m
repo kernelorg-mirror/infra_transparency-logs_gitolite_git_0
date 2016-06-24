@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 24 Jun 2016 14:36:39 -0000
-Message-Id: <160433653413.22617.16458672609644905072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 24 Jun 2016 14:44:07 -0000
+Message-Id: <160433653424.22617.16016070910321583594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/for-linus
-    old: 0f087ee3f3b86a4507db4ff1d2d5a3880e4cfd16
-    new: d5dbbe6569481bf12dcbe3e12cff72c5f78d272c
-  - ref: refs/heads/master
-    old: be7437ffaa27a55e00bdac2e3cd4d52c477adaf4
-    new: 51cc12c64de422cf1561b5bad88ccf67fa5dd5ff
+  - ref: refs/heads/topic/scif-fifo-v2
+    old: 0000000000000000000000000000000000000000
+    new: abcfa745b3e4cd35efbba908c2794f4c2cbf8134
