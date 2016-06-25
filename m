@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Sat, 25 Jun 2016 04:21:17 -0000
-Message-Id: <160433653980.22617.9330837634911802062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 25 Jun 2016 05:04:21 -0000
+Message-Id: <160433653987.22617.9375052641646874773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/ci-next
-    old: 275804c07f4119d4a121ea497f022a40e434a266
-    new: fe02b18c62d55a8e55a443658d23f45aa78e8367
+  - ref: refs/heads/for-next
+    old: cc50a07a247e17db76b1f0b0ca06652556e04fa3
+    new: aad82892af261b9903cc11c55be3ecf5f0b0b4f8
