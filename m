@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Fri, 24 Jun 2016 23:13:14 -0000
-Message-Id: <160433653898.22617.14860127174013529635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sat, 25 Jun 2016 00:01:14 -0000
+Message-Id: <160433653907.22617.9483553626422667672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: ea58d4232b5c0a77a30a244280c35e6a18525f0a
-    new: 1ea1a3bc70cb5cb7912ac495e1ef1f42df2cd27f
+  - ref: refs/heads/usb-linus
+    old: 33688abb2802ff3a230bd2441f765477b94cc89e
+    new: 3641fdeb17a84a170b2259a5a38d9bfd106c5a6e
