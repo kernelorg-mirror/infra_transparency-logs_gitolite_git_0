@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sat, 25 Jun 2016 17:34:41 -0000
-Message-Id: <160433654235.22617.3537181026256780105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Sat, 25 Jun 2016 17:40:53 -0000
+Message-Id: <160433654246.22617.17582158891744254181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/x86/vmap_stack
-    old: 493ad701329e8c26fbcdf20f26aae64361b8732b
-    new: e72924f0e4d721d6136402743cc35c8ec7fb9ead
+  - ref: refs/heads/tty-testing
+    old: 9a3f5bf275e68b6651a2bc935beaac938cf27adc
+    new: 9b6519009dbe2b361a73284ea0fd2e9b86aeef4d
