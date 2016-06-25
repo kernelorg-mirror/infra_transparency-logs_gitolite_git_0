@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Sat, 25 Jun 2016 11:45:22 -0000
-Message-Id: <160433654067.22617.3221002333549243339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Sat, 25 Jun 2016 13:22:22 -0000
+Message-Id: <160433654074.22617.13953606042701270335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/f24
-    old: 397e5bf7ce13cf34716805621b607b8044418776
-    new: 1dbd53d48ec031e39e7f37b85502349971ba9dbf
-  - ref: refs/tags/kernel-4.6.3-300.fc24
-    old: 0000000000000000000000000000000000000000
-    new: 1dbd53d48ec031e39e7f37b85502349971ba9dbf
+  - ref: refs/heads/for-linus-4.7-part2
+    old: c13f27b8dfafe7d1241a2a5ae8e880d277b91ae8
+    new: 02dbfc99b424dde3cf0a492ed3bec4f222441754
