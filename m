@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sat, 25 Jun 2016 09:39:15 -0000
-Message-Id: <160433654045.22617.14799045243744420063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sat, 25 Jun 2016 10:59:48 -0000
+Message-Id: <160433654052.22617.10200827882793240425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/edac-for-4.8-2
+  - ref: refs/tags/powerpc-4.7-4
     old: 0000000000000000000000000000000000000000
-    new: 5f297ee5efdca2e19c551e47621d9bd81f0cd39c
+    new: 14db69f451be1bb0ca9f02de80979faa737d24f3
