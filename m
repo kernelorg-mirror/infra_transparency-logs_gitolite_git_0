@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Sun, 26 Jun 2016 09:04:39 -0000
-Message-Id: <160433654514.22617.10069123970468729373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 26 Jun 2016 10:29:17 -0000
+Message-Id: <160433654524.22617.16070011931993259442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/network/ethtool/ethtool
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 225fdc697f4e16f4ad2870d6cc86d22c12f73a3d
-    new: 5579bead759207192f34d6ec9c28f60498758440
+  - ref: refs/heads/x86/urgent
+    old: 592aef2a1e0cac345e53d5e2cd5e7cd3ca5d9b77
+    new: 8d950d2fb23b696d393020486ab6a350bcb2c582
