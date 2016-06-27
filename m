@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 27 Jun 2016 14:01:36 -0000
-Message-Id: <160433655471.22617.17498773083698252335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 27 Jun 2016 14:08:24 -0000
+Message-Id: <160433655478.22617.17392054756743548105@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/apq8060-dragonboard-bmp058
-    old: 3294957046cb6084118cea567e8c28ea1187aa5a
-    new: fa35e2211f8d927323119a3c1dab08374831c20d
+  - ref: refs/heads/master
+    old: a37503bc387ce2434106d4bf4870bd73081c7355
+    new: 5aa3e24928bb95ddb159c5949f1c09493e9e8505
