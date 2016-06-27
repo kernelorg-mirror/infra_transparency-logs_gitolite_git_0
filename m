@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 27 Jun 2016 11:11:16 -0000
-Message-Id: <160433655279.22617.3507547057880432307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 27 Jun 2016 11:35:00 -0000
+Message-Id: <160433655289.22617.17914133818014712627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: 05fb05a6ca25e02ad8c31bc440b3c4996864f379
-    new: 591d215afcc2f94e8e2c69a63c924c044677eb31
+  - ref: refs/heads/extcon-next
+    old: a05f44c89ee1151b0da3ddd43d9e57d8f15b2f20
+    new: ab7b13755a761d93914cf0fef33ec01c550340f1
