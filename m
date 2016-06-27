@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/binfmt_misc
-Date: Mon, 27 Jun 2016 16:05:44 -0000
-Message-Id: <160433655601.22617.9556642398188303639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 27 Jun 2016 16:11:01 -0000
+Message-Id: <160433655609.22617.7351486824539795556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/binfmt_misc
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/persistent-handlers
-    old: 0000000000000000000000000000000000000000
-    new: 4af75df6a410ce76d9f60f27b07e5645ecc2c5ed
+  - ref: refs/heads/rtc-next
+    old: 0a553cbabd369c52b921fced5e1a1ea3e60e0e0d
+    new: 1a72b7161483e6917be18a4ae09d8aa224b77d6a
