@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 27 Jun 2016 04:24:41 -0000
-Message-Id: <160433655031.22617.3435056658468497024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Mon, 27 Jun 2016 04:24:34 -0000
+Message-Id: <160433655038.22617.1917855473585842646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/x86/vdso
-    old: df90aebbd064cf8b5f2df65c8c7591ecfb537e30
-    new: 29fd0f18890529c78307c7abeacfbf2b2bc0fa86
+  - ref: refs/heads/cpufreq/sorted-freq-table
+    old: 312fb5acf39c8e06f93a65ec187f5219425e9eb5
+    new: 29326603f17249f7636fc4ada43b96ad455fecbb
