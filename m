@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Mon, 27 Jun 2016 18:01:20 -0000
-Message-Id: <160433655803.22617.17126599076081407512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 27 Jun 2016 18:18:47 -0000
+Message-Id: <160433655812.22617.16237594992581035060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 2a6f9cfa8b31a4adf2ba6a3f9b2c8c69ea8f65b5
-    new: 08401220a936cedd439a605c923122825641ff44
+  - ref: refs/heads/topic/sunxi
+    old: 794912cff6dba8b5e93948243299bb0b2cb11277
+    new: 0b06d8cf4f9307887d52776d77bdbc8d6dd9d98d
