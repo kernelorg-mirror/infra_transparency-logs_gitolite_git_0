@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Mon, 27 Jun 2016 22:38:56 -0000
-Message-Id: <160433656110.22617.2742399131833912329@gitolite.kernel.org>
+Date: Mon, 27 Jun 2016 22:39:09 -0000
+Message-Id: <160433656122.22617.8413114762997666208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: agross
 repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/tags/qcom-soc-for-4.8
+  - ref: refs/tags/qcom-defconfig-for-4.8
     old: 0000000000000000000000000000000000000000
-    new: 063fa82fa3c40e08a87947f3179223c46275cc19
+    new: 0c8f979f0a2dccb229afbffe147f95d8ae4fa83b
