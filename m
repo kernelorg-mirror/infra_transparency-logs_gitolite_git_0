@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 27 Jun 2016 17:55:16 -0000
-Message-Id: <160433655759.22617.4868476944949665769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Mon, 27 Jun 2016 17:56:12 -0000
+Message-Id: <160433655771.22617.8000320191182786543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/topic/r8a7796-clk-wdt-v1
-    old: 0000000000000000000000000000000000000000
-    new: 45d095bcbc8809647a173f6f3fdee3d21a79c7c7
-  - ref: refs/heads/topic/r8a7796-rwdt-v1
-    old: 0000000000000000000000000000000000000000
-    new: 8a7036d27fff45248e4125d489588626c24e0aed
+  - ref: refs/heads/master
+    old: 5b26063c256c68d4b4f1f13931e57cdcd226e360
+    new: 2a6f9cfa8b31a4adf2ba6a3f9b2c8c69ea8f65b5
