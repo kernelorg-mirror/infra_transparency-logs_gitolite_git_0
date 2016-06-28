@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linker-tables
-Date: Tue, 28 Jun 2016 00:53:13 -0000
-Message-Id: <160433656232.22617.10523049955475410844@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 28 Jun 2016 01:31:18 -0000
+Message-Id: <160433656239.22617.15180492164830364918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linker-tables
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 3d445cd5f5bb09d034c35dd3e0910f9f185e19be
-    new: 3adf023d2a05a89f4851bd49fd6a3be78bb7f77f
+  - ref: refs/heads/bleeding-edge
+    old: 544bb32f52971997b91bb81894c262527349fbaa
+    new: 432ee480724830b2ee179df3afb2b5d8ffd3430b
