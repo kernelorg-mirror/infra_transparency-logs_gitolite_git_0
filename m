@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Tue, 28 Jun 2016 00:38:51 -0000
-Message-Id: <160433656206.22617.410891285759570088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Tue, 28 Jun 2016 00:41:13 -0000
+Message-Id: <160433656213.22617.2539704931968028565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/tags/for-v4.7-rc
-    old: 0000000000000000000000000000000000000000
-    new: 9ea8335bbbbd2f9c7d79b0396bfe989dbd313107
+  - ref: refs/heads/libnvdimm-for-next
+    old: 36092ee8ba695fce023b2118ececa6c2a56b1331
+    new: fbbabc209d80169fd0aec57920aecba04e4ab0e2
