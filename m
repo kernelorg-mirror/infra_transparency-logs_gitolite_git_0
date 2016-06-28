@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 28 Jun 2016 01:59:39 -0000
-Message-Id: <160433656247.22617.15664458561289610870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 28 Jun 2016 02:51:43 -0000
+Message-Id: <160433656255.22617.411104595331494032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/hwmon
-    old: 5ce91714b0d8c0a3ff9b858966721f508351cf4c
-    new: 4c2e07c6a29e0129e975727b9f57eede813eea85
-  - ref: refs/heads/hwmon-next
-    old: d4db8217f4b793826fb5aa28df98c6c4d5daa39a
-    new: 4e6163e859cd572acb4bc2525e00714f6c1905c8
-  - ref: refs/tags/v4.7-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 284561c2e0216e12c426ea1db27b2a30189e729c
+  - ref: refs/heads/imx/cleanup
+    old: 510aca642040cfb05e392218f6540ea35af51916
+    new: 44af782227b3977b98be6967533b0d23add40eb4
+  - ref: refs/heads/imx/defconfig
+    old: 77610fe6f3c3159f2b9967f679dcf15578d499e5
+    new: b57d82d7bafeda5d82d3426dc4ad8a50a82a867c
+  - ref: refs/heads/imx/dt
+    old: 6b75a66b6e04e30c0d2c2183b3632a891bffd7bf
+    new: b326629f25b7c1a6d1c63a8c5483c8db11689d9c
+  - ref: refs/heads/imx/soc
+    old: 47096103ef03b273db250f7ba0fad001767f0c9d
+    new: 18245c24259acaea4584464bf0215bf413dc7d23
