@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 28 Jun 2016 12:33:56 -0000
-Message-Id: <160433656601.22617.1538475251487862291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 28 Jun 2016 12:37:23 -0000
+Message-Id: <160433656608.22617.7939259265277224647@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/tags/imx-defconfig-4.8
-    old: 0000000000000000000000000000000000000000
-    new: a4b575a5585199c709e88330d8d529f3259eac08
+  - ref: refs/heads/overlayfs-next
+    old: f920c41f047a72bfc0b23bf31136e7a56742def6
+    new: 77abf0f6294df299a981240f71f60aad99fe0b1c
