@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 29 Jun 2016 13:03:41 -0000
-Message-Id: <160433657651.22617.3728669181951828775@gitolite.kernel.org>
+Date: Wed, 29 Jun 2016 13:04:16 -0000
+Message-Id: <160433657660.22617.10137916173220475376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,18 +11,12 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.8
-    old: e3c66446e7f937ad18686b4d08c2864b7235b1b2
-    new: 2c9616a1fc01c656f04f03feb58fa12d9b30802a
-  - ref: refs/heads/dt-for-v4.8
-    old: 3e1839e91dfcb50cf5c1c9a7ac2ed61891400b92
-    new: 65b133cd79cfde9f4e0157deb0e0f88f92811ad3
-  - ref: refs/heads/rcar-sysc-for-v4.8
-    old: 7e49c845983e9aae86c70464786aa2ee191929a6
-    new: ced42730d19dd140a76f86c3761f646b83a35d09
-  - ref: refs/tags/renesas-devel-20160629-v4.7-rc5
-    old: 0000000000000000000000000000000000000000
-    new: dba5f5f0cb4416cbbf80952408e2f6e1ab685dff
-  - ref: refs/tags/renesas-next-20160629-v4.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3c75b30c8b0f28d150bb88ac1f73102a2794beed
+  - ref: refs/heads/devel
+    old: 66297317ccb1db2322a9d7dd6f527bf69d1e3a2d
+    new: e6e9b8984d85ba1aacbddf0a69fe5c7ed88a2300
+  - ref: refs/heads/next
+    old: 334566aa6787dc78bd35ba520574c04e49583477
+    new: 62dffb68c22d29c752f58ddee7e38d30298e3143
+  - ref: refs/heads/soc-for-v4.8
+    old: 31f46f93640b32255b1bce40bcd23b8d88e1f7ae
+    new: f89a51700d7ae0ef58956a8c8f0e2c68767bcdae
