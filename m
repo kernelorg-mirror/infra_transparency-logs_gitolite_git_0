@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 29 Jun 2016 21:39:40 -0000
-Message-Id: <160433658364.22617.11015413692482170167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Wed, 29 Jun 2016 21:42:03 -0000
+Message-Id: <160433658375.22617.3939738887405063693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 687383828dd79344e04365ff29416d6b8f9c47c7
-    new: 44fae621607debf1833b8921b81486775a116c10
+  - ref: refs/heads/libnvdimm-for-next
+    old: fbbabc209d80169fd0aec57920aecba04e4ab0e2
+    new: a461529a988792290c31e43cdb8a096ade8a185e
