@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 29 Jun 2016 09:12:08 -0000
-Message-Id: <160433657382.22617.12237398350604508525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 29 Jun 2016 09:12:48 -0000
+Message-Id: <160433657389.22617.2107627734572634700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/ib-mfd-regulator-arm-4.8
-    old: 0000000000000000000000000000000000000000
-    new: a370f60a58ec7bad7045803041524ccdc4d79c75
+  - ref: refs/heads/master
+    old: 742fb20fd4c75bd08733b0ea232c7e0fa67a6f87
+    new: 5eca2914f3cf787cced92e818bff5f1ac4f0a8b2
