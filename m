@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 29 Jun 2016 21:10:51 -0000
-Message-Id: <160433658333.22617.14396247766932713293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Wed, 29 Jun 2016 21:29:42 -0000
+Message-Id: <160433658343.22617.4925465541618763964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: ceff73db0e3d662ef486f2d61be9380d1d47ba64
-    new: 687383828dd79344e04365ff29416d6b8f9c47c7
-  - ref: refs/heads/linux-next
-    old: ceff73db0e3d662ef486f2d61be9380d1d47ba64
-    new: 687383828dd79344e04365ff29416d6b8f9c47c7
-  - ref: refs/heads/testing
-    old: ceff73db0e3d662ef486f2d61be9380d1d47ba64
-    new: 687383828dd79344e04365ff29416d6b8f9c47c7
+  - ref: refs/heads/20160629-coccicheck-v4
+    old: 0000000000000000000000000000000000000000
+    new: 1d60f6e2b0a36f2626df237b4c771069d356e119
