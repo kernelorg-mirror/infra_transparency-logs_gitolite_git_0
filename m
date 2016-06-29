@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Wed, 29 Jun 2016 10:18:38 -0000
-Message-Id: <160433657514.22617.3680363538460514245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 29 Jun 2016 11:52:42 -0000
+Message-Id: <160433657521.22617.12695643214445633090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: f8de55b6252b30f9bc1dcb62964f7b49e00983fa
-    new: c34252fd712c10da3a0b018b3b5dbe552ac1e7b9
+  - ref: refs/heads/next
+    old: 1d23d16a88e6c8143b07339435ba061b131ebb8c
+    new: 15e4292a2d21e9997fdb2b8c014cc461b3f268f0
