@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 29 Jun 2016 00:19:26 -0000
-Message-Id: <160433657044.22617.13885955997637228276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Wed, 29 Jun 2016 00:56:54 -0000
+Message-Id: <160433657051.22617.915280575474254645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: dgc
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: c336b953c03ad0ebcefbbbb99822dbd6a1c281d3
-    new: ceff73db0e3d662ef486f2d61be9380d1d47ba64
-  - ref: refs/heads/linux-next
-    old: c336b953c03ad0ebcefbbbb99822dbd6a1c281d3
-    new: ceff73db0e3d662ef486f2d61be9380d1d47ba64
-  - ref: refs/heads/testing
-    old: 7bf7871fa1722e5d5e59128d3295527166dde1b2
-    new: ceff73db0e3d662ef486f2d61be9380d1d47ba64
+  - ref: refs/heads/master
+    old: 5f02db6f02e4e0f8d4ddd53e7f5e0c3d5e32d347
+    new: 54774d4bb5f8b5756913034cf9fdd28ba5bee03c
