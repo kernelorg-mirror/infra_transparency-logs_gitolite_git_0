@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 29 Jun 2016 04:42:01 -0000
-Message-Id: <160433657133.22617.6049806640138195947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 29 Jun 2016 05:05:08 -0000
+Message-Id: <160433657141.22617.17252864637581223906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/dev-queue
-    old: b3283dccfcb6f3574882e04eecb6aa038c3c3298
-    new: baf443ddaa79b6d69dcda394fd6c2a643c0eb1e6
+  - ref: refs/heads/next
+    old: 73a14400c949d204e9076448f5c4d577ee62cb28
+    new: bd29885d705acdb189fc73e8c07f8d252ea19722
