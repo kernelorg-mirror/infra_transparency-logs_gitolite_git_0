@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Thu, 30 Jun 2016 07:40:42 -0000
-Message-Id: <160433658671.22617.2459599070212646452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Thu, 30 Jun 2016 07:45:29 -0000
+Message-Id: <160433658679.22617.12947354937485132103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: f160c802ea778bb3e0e6da122b9599632340ff5e
+  - ref: refs/heads/master
+    old: 3fb5e59c888759407f2130e6c6213d1244de465c
+    new: 595d9e34eedc4b8d0631260ce93bbeb08e5b3bd7
