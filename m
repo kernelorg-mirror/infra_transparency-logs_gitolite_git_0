@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
-Date: Thu, 30 Jun 2016 04:47:37 -0000
-Message-Id: <160433658523.22617.7308282005467022778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 30 Jun 2016 05:40:06 -0000
+Message-Id: <160433658533.22617.7859510848502039020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: yinghai
-repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/for-x86-v4.8-kaslr-debug
-    old: 0000000000000000000000000000000000000000
-    new: 66b678f7253b7f085c129a4c8a1c03bae4f13742
+  - ref: refs/heads/next
+    old: 848b134bf8e78eec8b3ca5017b36ec6015a80a25
+    new: 544e1cea03e6674e3c12a3b8e8cc507c3dbeaf0c
