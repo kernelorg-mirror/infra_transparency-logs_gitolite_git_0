@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Thu, 30 Jun 2016 15:23:09 -0000
-Message-Id: <160433659167.22617.2257025161586621694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
+Date: Thu, 30 Jun 2016 15:27:29 -0000
+Message-Id: <160433659178.22617.6181758753043672337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: ash
+repo: pub/scm/linux/kernel/git/ash/stm
 changes:
-  - ref: refs/heads/might-rebase/net-sched-convert-qdisc-list-to-hash
+  - ref: refs/tags/stm-for-greg-20160630
     old: 0000000000000000000000000000000000000000
-    new: 4e129086cd478a3e88a57b8357046664ce8df58d
+    new: 56ae9b7d89763455d12cd8330a276be3ca648e25
