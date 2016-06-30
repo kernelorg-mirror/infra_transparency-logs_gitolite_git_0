@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 30 Jun 2016 13:17:26 -0000
-Message-Id: <160433658971.22617.8813935734182034650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Thu, 30 Jun 2016 13:20:59 -0000
+Message-Id: <160433658981.22617.3489064596127205264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/renesas-rcar-sysc2-for-v4.8
-    old: 0000000000000000000000000000000000000000
-    new: d06cb64c3313c475e0c4ef0df322554868a0a01e
+  - ref: refs/heads/extcon-next
+    old: 8a163be5d8cb3188ffc0d5623dcb13fc8f5d3d37
+    new: af61f96109b73fefbe0589c320d2219567f4f660
