@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 30 Jun 2016 14:27:41 -0000
-Message-Id: <160433659077.22617.3580028365430302415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 30 Jun 2016 14:50:02 -0000
+Message-Id: <160433659088.22617.6729876176709097097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/rxrpc-rewrite
-    old: efb766e6a0d05d3f1d6acff478fdf1159060dca9
-    new: 8b22c6eb4c737adc4107b9a395b2e8e2ae56ea36
-  - ref: refs/tags/rxrpc-rewrite-20160630-2
-    old: 0000000000000000000000000000000000000000
-    new: 43842e7de659714c7c78971937e6469140ae12a9
+  - ref: refs/heads/master
+    old: 32826ac41f2170df0d9a2e8df5a9b570c7858ccf
+    new: e7bdea7750eb2a64aea4a08fa5c0a31719c8155d
