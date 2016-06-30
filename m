@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 30 Jun 2016 21:39:30 -0000
-Message-Id: <160433659510.22617.14025347186162701465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Thu, 30 Jun 2016 21:46:09 -0000
+Message-Id: <160433659520.22617.13912775189286124950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160630
-    old: 0000000000000000000000000000000000000000
-    new: b9e751ad91d09bc58cb2d0e52030cfb68c43f85b
+  - ref: refs/heads/libnvdimm-fixes
+    old: 1b8d2afde54fade94339f573c4e05644f9ae9866
+    new: 1bcbf42d2732b3fdaa8559b0dfc91567769e23c8
