@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Thu, 30 Jun 2016 03:50:33 -0000
-Message-Id: <160433658512.22617.7402946717583211186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Thu, 30 Jun 2016 04:47:37 -0000
+Message-Id: <160433658523.22617.7308282005467022778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/wip
-    old: 521cbead4b8d08a095d0e287be38572276a9d847
-    new: 76c3dc8f2af8af627b36113362cd2fb3b8545e25
+  - ref: refs/heads/for-x86-v4.8-kaslr-debug
+    old: 0000000000000000000000000000000000000000
+    new: 66b678f7253b7f085c129a4c8a1c03bae4f13742
