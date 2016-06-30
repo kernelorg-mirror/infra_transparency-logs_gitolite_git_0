@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 30 Jun 2016 15:22:22 -0000
-Message-Id: <160433659157.22617.4642708110595519519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Thu, 30 Jun 2016 15:23:09 -0000
+Message-Id: <160433659167.22617.2257025161586621694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/dm-4.8
-    old: 68c1c4d5eafc65dda05bf7d3d172f10f6982e092
-    new: ae9e3abb3ca8287c67c474a4130655f43852625d
+  - ref: refs/heads/might-rebase/net-sched-convert-qdisc-list-to-hash
+    old: 0000000000000000000000000000000000000000
+    new: 4e129086cd478a3e88a57b8357046664ce8df58d
