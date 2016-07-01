@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
-Date: Fri, 01 Jul 2016 12:07:03 -0000
-Message-Id: <160433660693.22617.646359313078341396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
+Date: Fri, 01 Jul 2016 12:12:08 -0000
+Message-Id: <160433660700.22617.15237939008624701712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/maint-scripts
+user: minchan
+repo: pub/scm/linux/kernel/git/minchan/linux
 changes:
-  - ref: refs/heads/master
-    old: df58c6f1a1a765db19f9a0160686baaa47fcfd92
-    new: 3be300d91c1b6c3932e33cd3fdda7721ce7270b9
+  - ref: refs/heads/mm/non-lru-mapped-v1r2-v4.7-rc4-mmotm-2016-06-24-15-53
+    old: 0000000000000000000000000000000000000000
+    new: 9b258fc5f07b7dbaba37f4c0be8e8649ce61df6c
