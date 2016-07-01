@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Fri, 01 Jul 2016 12:12:08 -0000
-Message-Id: <160433660700.22617.15237939008624701712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 01 Jul 2016 12:47:17 -0000
+Message-Id: <160433660709.22617.13644901737020589123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/mm/non-lru-mapped-v1r2-v4.7-rc4-mmotm-2016-06-24-15-53
-    old: 0000000000000000000000000000000000000000
-    new: 9b258fc5f07b7dbaba37f4c0be8e8649ce61df6c
+  - ref: refs/heads/master
+    old: 29fdedc2bc99a990857200cf357447351900c117
+    new: f29bc6e1cc4ed9f76bded543c6ab393f674ec3ed
