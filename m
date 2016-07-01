@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Fri, 01 Jul 2016 09:59:40 -0000
-Message-Id: <160433660566.22617.16122890037907317978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 01 Jul 2016 10:04:31 -0000
+Message-Id: <160433660573.22617.8957883152405517381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/sti-dt-for-v4.8
+  - ref: refs/heads/fix/rt5645
     old: 0000000000000000000000000000000000000000
-    new: 4543976eaf9ca9f379ac3a0bb8c5c8c84fe0a965
+    new: fdfe3b32db70aa49d1d60a1ddd2280099174bddb
+  - ref: refs/heads/topic/rt5645
+    old: 0000000000000000000000000000000000000000
+    new: e62ebf156f009e0cadf11f5b680066cc6dc8fcfe
