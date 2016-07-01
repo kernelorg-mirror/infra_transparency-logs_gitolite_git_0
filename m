@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 01 Jul 2016 11:52:20 -0000
-Message-Id: <160433660685.22617.4532452056547511425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/maint-scripts
+Date: Fri, 01 Jul 2016 12:07:03 -0000
+Message-Id: <160433660693.22617.646359313078341396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/maint-scripts
 changes:
   - ref: refs/heads/master
-    old: 6c448f452e380a76eec5b93ae6994ec7fed09354
-    new: 29fdedc2bc99a990857200cf357447351900c117
+    old: df58c6f1a1a765db19f9a0160686baaa47fcfd92
+    new: 3be300d91c1b6c3932e33cd3fdda7721ce7270b9
