@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 01 Jul 2016 16:46:25 -0000
-Message-Id: <160433661085.22617.9618764596111369216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Fri, 01 Jul 2016 17:22:57 -0000
+Message-Id: <160433661093.22617.2068266284333109404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/perf/c2c_95
+  - ref: refs/heads/topic/axi
     old: 0000000000000000000000000000000000000000
-    new: 6e7b63a7b6688cd6f2f5e7f7bc105e4c726956c8
+    new: 71831f652968f05270ace83a0bfd607bfed20760
