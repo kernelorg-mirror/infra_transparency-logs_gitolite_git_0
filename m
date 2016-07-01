@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Fri, 01 Jul 2016 15:31:07 -0000
-Message-Id: <160433660943.22617.12875617753392670809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Fri, 01 Jul 2016 15:32:33 -0000
+Message-Id: <160433660950.22617.4701873468152112715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/master
-    old: b193778aa7ee91e7677e2544353d3ce1844c4e63
-    new: 4421d9551b903d720bb8534a02c3564187eab045
+  - ref: refs/tags/iommu-fixes-v4.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 0dc79bf824640972061143f4df90b14bc88c9b86
+  - ref: refs/tags/v4.7-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 4c3cf21c98a95873f3f6a267ee48527d255a84f7
+  - ref: refs/tags/v4.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 284561c2e0216e12c426ea1db27b2a30189e729c
