@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 01 Jul 2016 09:47:32 -0000
-Message-Id: <160433660511.22617.14099080024310110366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 01 Jul 2016 09:51:08 -0000
+Message-Id: <160433660518.22617.10981968987260139387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/regulator-pwm-enable
-    old: 0000000000000000000000000000000000000000
-    new: 21326f158fe9dd57ccc4d89de53deac7be127d41
+  - ref: refs/heads/master
+    old: 19689e38eca5d7b32755182d4e62efd7a5376c45
+    new: e3cc6e37a7ce8f6b3d992893d169ff2c51835f5b
