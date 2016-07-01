@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 01 Jul 2016 06:42:00 -0000
-Message-Id: <160433660351.22617.3967831915426295111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
+Date: Fri, 01 Jul 2016 07:33:37 -0000
+Message-Id: <160433660359.22617.7162840965286770758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/firmware
 changes:
-  - ref: refs/heads/master
-    old: ff97c025b66fbca025fe2fa7bdae987b1bd330ac
-    new: 1514df34aaee8d630bcb8fa033f6102c88dd925d
+  - ref: refs/heads/skl
+    old: 3ef7857d511ce6a91c5ce609da76c4702651cfa5
+    new: d4274de33ed9448e91b970225ce9afdb74d5f13e
