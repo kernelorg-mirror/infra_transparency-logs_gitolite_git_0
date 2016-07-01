@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sforshee/linux
-Date: Fri, 01 Jul 2016 00:34:07 -0000
-Message-Id: <160433660260.22617.17224754330301816931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Fri, 01 Jul 2016 02:13:40 -0000
+Message-Id: <160433660269.22617.10196307373269247448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sforshee
-repo: pub/scm/linux/kernel/git/sforshee/linux
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/nsmount-ext4
-    old: 6d357d7d56b893e8d0fe315d2d5b30bc5cc89bbb
-    new: e7296c68a26f0bb57a77408308b8260685b77639
+  - ref: refs/tags/usb-v4.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: a84d250dd05146955ddc404af9abec0376d99791
