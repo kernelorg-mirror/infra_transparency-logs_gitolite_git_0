@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Sat, 02 Jul 2016 03:08:59 -0000
-Message-Id: <160433661451.22617.11035554703894643696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Sat, 02 Jul 2016 03:32:19 -0000
+Message-Id: <160433661458.22617.5816349332366980780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/fixes
-    old: 728771cd0e900c544f69a2a8ca1deb8a34ce08fd
-    new: 98709b75bbd897239b03287028daf560915ab4e1
+  - ref: refs/heads/dm-4.8
+    old: 028b39e314dd8b4ab8d3ac401285db40ab1f39d8
+    new: 602d1657c603eedd7379a8bcde1ad3a2972ecc5f
