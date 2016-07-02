@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 01 Jul 2016 23:53:26 -0000
-Message-Id: <160433661307.22617.15518103643214972994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Sat, 02 Jul 2016 00:00:21 -0000
+Message-Id: <160433661315.22617.5117642130217384521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 99199532a5697c4b7fee26d2c89ab0d847697971
-    new: 9a6ad96927305a3059500b396a2154641dcaff0a
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 14d9884e2678389ed478ac425674f502b5fff781
+    new: 7d16d79588c6bb96dcb366756337a30099844f29
