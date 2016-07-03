@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sun, 03 Jul 2016 20:31:27 -0000
-Message-Id: <160433662051.22617.1326112964473563036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Sun, 03 Jul 2016 21:09:11 -0000
+Message-Id: <160433662058.22617.10026954254463054362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/for-next
-    old: 97f8827a8c7963756ae7d3ee898675b4667eca73
-    new: 7fa8b7171a638ad896acabd9a17183b75b70aeb4
+  - ref: refs/heads/queue
+    old: 0996353f8ec6c6dba4a1f916bf6d9ace6f7d2b49
+    new: 50926d82fa271fa76d5717b546a66f7b5703ff05
