@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 03 Jul 2016 02:35:05 -0000
-Message-Id: <160433661848.22617.11945934613971995698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Sun, 03 Jul 2016 07:41:06 -0000
+Message-Id: <160433661859.22617.13324749959398095935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: 99b0f54e6a3a4012aacfaada5644a8e520447d80
-    new: 4f302921c1458d790ae21147f7043f4e6b6a1085
+  - ref: refs/heads/overlayfs-linus
+    old: 03bea60409328de54e4ff7ec41672e12a9cb0908
+    new: e7c0b5991dd1be7b6f6dc2b54a15a0f47b64b007
