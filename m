@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sun, 03 Jul 2016 21:09:11 -0000
-Message-Id: <160433662058.22617.10026954254463054362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
+Date: Sun, 03 Jul 2016 21:37:37 -0000
+Message-Id: <160433662065.22617.16045695325148979393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/random
 changes:
-  - ref: refs/heads/queue
-    old: 0996353f8ec6c6dba4a1f916bf6d9ace6f7d2b49
-    new: 50926d82fa271fa76d5717b546a66f7b5703ff05
+  - ref: refs/heads/dev
+    old: d21b27abc9f3b78fd83fd2e889f392940a489e10
+    new: 86a574de4590ffe6fd3f3ca34cdcf655a78e36ec
