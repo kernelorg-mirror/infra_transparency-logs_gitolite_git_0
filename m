@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/benh/powerpc
-Date: Mon, 04 Jul 2016 09:11:32 -0000
-Message-Id: <160433662314.22617.7085557076080867721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Mon, 04 Jul 2016 09:28:05 -0000
+Message-Id: <160433662324.22617.1997635963142710119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: benh
-repo: pub/scm/linux/kernel/git/benh/powerpc
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/wip
-    old: d31e1fe1d952b362a6a6243a7293c566d63af2c8
-    new: d9157a1f6936f2030f7fee9b67b4d2148597ce09
+  - ref: refs/heads/net-next-ipsec-offload-api
+    old: eb170fe282a7372ddac478e071bc60400a6fe7c8
+    new: cd08e5f44b3fd542336a6ae6ddc78d16ba8af21b
