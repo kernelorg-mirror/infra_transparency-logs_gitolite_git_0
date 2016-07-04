@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 04 Jul 2016 11:31:14 -0000
-Message-Id: <160433662463.22617.2536331829322008900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 04 Jul 2016 11:50:00 -0000
+Message-Id: <160433662469.22617.1051589406090970500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 9a6ad96927305a3059500b396a2154641dcaff0a
-    new: 70890b185ac3d62f0578919aa0e4d4683469bc65
-  - ref: refs/heads/linux-next
-    old: 99199532a5697c4b7fee26d2c89ab0d847697971
-    new: 70890b185ac3d62f0578919aa0e4d4683469bc65
-  - ref: refs/heads/testing
-    old: 99199532a5697c4b7fee26d2c89ab0d847697971
-    new: 70890b185ac3d62f0578919aa0e4d4683469bc65
+  - ref: refs/tags/phy-set-mode
+    old: de52fa0036678f8a8cfcc6ae9ad592c65da83b5a
+    new: 981e651f017ddb406f97e550061b9dc093e8d90c
