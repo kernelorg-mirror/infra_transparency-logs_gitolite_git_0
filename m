@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Mon, 04 Jul 2016 06:52:03 -0000
-Message-Id: <160433662152.22617.13399713416368129022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Mon, 04 Jul 2016 07:01:30 -0000
+Message-Id: <160433662162.22617.15047434247693446486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: b1ae40a5db6191c42e2e45d726407096f030ee08
-    new: a3eac76cdf7225aa1f87aa4514664f0372b9a1c1
+  - ref: refs/heads/omap-for-v4.8/soc
+    old: 44e7475d40eb26b8d3a6e2b2f7a5f12a5fe0942e
+    new: b3bf289c1c4561b4262084b64d1a115e4ba845cf
