@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 04 Jul 2016 03:32:12 -0000
-Message-Id: <160433662116.22617.15848109502831815834@gitolite.kernel.org>
+Date: Mon, 04 Jul 2016 03:42:23 -0000
+Message-Id: <160433662126.22617.12965245572783700439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: chanwoo
 repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
   - ref: refs/heads/devfreq-event-fixes
-    old: 8d271a838281d57137f037997e22cf993984ff32
-    new: bfa0308047dc3bf27f3a0abdbc9be6352ac357b7
+    old: bfa0308047dc3bf27f3a0abdbc9be6352ac357b7
+    new: 8c3bc39ea49f21fb71f8a24431956f4fe81de057
