@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 05 Jul 2016 17:25:38 -0000
-Message-Id: <160433664034.22617.7331674770703739245@gitolite.kernel.org>
+Date: Tue, 05 Jul 2016 17:29:24 -0000
+Message-Id: <160433664044.22617.2114999347587665339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,21 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 59cac7ca44433f6b352d0c158a2f0809a4e1b7ad
-    new: 6948ddc74276778820a2b262ecb1e16dc8291a58
-  - ref: refs/tags/renesas-drivers-2016-07-05-v4.7-rc6
+  - ref: refs/heads/sh-pfc-for-v4.9
     old: 0000000000000000000000000000000000000000
-    new: 6cc392ffa68e6e6d33d5278a1b1a9b0f7825d77d
-  - ref: refs/tags/renesas-devel-20160704-v4.7-rc6
+    new: 8733665e74a40ecc316c2b273df98896b23e8d45
+  - ref: refs/heads/topic/r8a7796-pfc-v1-rebased1
     old: 0000000000000000000000000000000000000000
-    new: e4948a369cefdd4940a36c2c5ecbb2186b08c0bf
-  - ref: refs/tags/v4.7-rc6
+    new: 42364df2a232beb2ae7183556a6053c7bbfb17c8
+  - ref: refs/heads/topic/niklas-for-renesas-drivers-rebased1
     old: 0000000000000000000000000000000000000000
-    new: b659fd7eb2387752f2742c9690b0146cd5188d63
+    new: 0ae9066024c3bd1b427fd2ffb8150158865c30e3
+  - ref: refs/heads/topic/pinchartl-for-renesas-drivers-rebased1
+    old: 0000000000000000000000000000000000000000
+    new: 8e3187ee9fa86a3ee69e2165d1327936cc439a0f
+  - ref: refs/heads/topic/fcpf-v1-rebased5
+    old: 0000000000000000000000000000000000000000
+    new: 65910faf489f442ad5807843f173a7f8fd110893
+  - ref: refs/heads/topic/fdp1-rebased1
+    old: 0000000000000000000000000000000000000000
+    new: 7c4fd8d203138e51b76dbace2ba5bb6b63cc6b4c
