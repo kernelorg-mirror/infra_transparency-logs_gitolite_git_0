@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 05 Jul 2016 09:46:49 -0000
-Message-Id: <160433663590.22617.13447816823388675439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 05 Jul 2016 09:55:59 -0000
+Message-Id: <160433663597.22617.7793614800051699704@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/rxrpc-rewrite
-    old: 8b7fcd1c84c4ca84f2611453c13b5db01957d1e2
-    new: 63fd598d2f98c04ae194f356f798844b6fff2828
-  - ref: refs/tags/rxrpc-rewrite-20160705
-    old: 0000000000000000000000000000000000000000
-    new: 73cf10556566d01e539a394f538d8610b0a0ba79
+  - ref: refs/heads/topic/mtk
+    old: 1f458d53f76c25a8240736294453e95bd9a34e18
+    new: 4bdc8d452c18a5b4f439a1bffdda6789c4a6c606
