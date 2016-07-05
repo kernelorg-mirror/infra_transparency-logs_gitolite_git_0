@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Tue, 05 Jul 2016 13:42:09 -0000
-Message-Id: <160433663800.22617.4695627951321927251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 05 Jul 2016 13:50:50 -0000
+Message-Id: <160433663810.22617.15914885252895860806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/send_fixes
-    old: 9c51773fde2d13f1b78494206f1f54872fcc3540
-    new: 2f1d8b1314d751213513a9dea3f8665dd0d63b79
+  - ref: refs/heads/for-linus
+    old: e06b933e6ded42384164d28a2060b7f89243b895
+    new: 8914fbb70abec1310b36829a68c55a90b850a9c0
