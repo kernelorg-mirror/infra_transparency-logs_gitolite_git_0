@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 05 Jul 2016 04:58:16 -0000
-Message-Id: <160433663402.22617.18339828965737650343@gitolite.kernel.org>
+Date: Tue, 05 Jul 2016 05:50:07 -0000
+Message-Id: <160433663409.22617.16247889675146948355@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,65 +12,47 @@ user: olof
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
   - ref: refs/heads/for-next
-    old: fcfe0c8bf1fc9587086bd72369ab91861daf328b
-    new: fa97267e449005302362b1a052e29cba90beb34a
+    old: fa97267e449005302362b1a052e29cba90beb34a
+    new: 52bfccca3b1afc6460d2f4fae7ceab6cfb263217
   - ref: refs/heads/next/arm64
-    old: 72557a658a4e0603814e09f3bc8551f2d3b58802
-    new: e124174e4ce6269fdf6b579ef1ab253454d28877
-  - ref: refs/heads/next/cleanup
-    old: 5d82ae6ed1d127860958e6839e356cf09249cb57
-    new: 49a7114fa9b4a8879d055385eca708600190f40b
+    old: e124174e4ce6269fdf6b579ef1ab253454d28877
+    new: 031bd3a91c6d366a09a9efcc5d8aef4ca2455703
   - ref: refs/heads/next/defconfig
-    old: 856dfb0ccd3bfaa8011ce0e20a5ed813629bf8ac
-    new: 59f23b6e428bf0a17d55f96df32e71652b597131
+    old: 59f23b6e428bf0a17d55f96df32e71652b597131
+    new: a963e0924017a37c6dc41a79e5ff9f549de3f42c
   - ref: refs/heads/next/drivers
-    old: 13d0b76b93fea4ed31764d30e6cfb4cc79ecf039
-    new: a136deed0139df4b6fc92fd94468cba97b2105b9
+    old: a136deed0139df4b6fc92fd94468cba97b2105b9
+    new: 7cd4837ee2febd6478ca80eb318d6d1a72f26654
   - ref: refs/heads/next/dt
-    old: be6e3f31602d939bb8cd8e12ed3718dbbc0ec0bc
-    new: abda5334d28f0c7e79d9f45f77b523da6d081399
+    old: abda5334d28f0c7e79d9f45f77b523da6d081399
+    new: 24cf731637faee2c4c0fe02bbf55e0aa80c41af5
   - ref: refs/heads/next/dt64
-    old: 7a4fad480d0a54a8c615a759853ef4ccada52b0d
-    new: b6aec2b94da44f59c1a0766df1c68ed8e0b54ec1
+    old: b6aec2b94da44f59c1a0766df1c68ed8e0b54ec1
+    new: 87040f7c96614b0642c9df6a099638df81f4ec83
   - ref: refs/heads/next/soc
-    old: 8739a229b61b26bbb79bee00e4b2903ca4138345
-    new: 217c55dbd0a2fbf0cae64f462efc4d3127798b72
-  - ref: refs/heads/at91/drivers2
+    old: 217c55dbd0a2fbf0cae64f462efc4d3127798b72
+    new: 06de15694bb0c9d6c27b1f33dbf8337f1985a59d
+  - ref: refs/heads/davinci/sco
     old: 0000000000000000000000000000000000000000
-    new: 8a86a093ca3b924e6c2d5267cffb809965582a8d
-  - ref: refs/heads/at91/dt2
+    new: 6bce5efd442488434a317a25c5482fcd5a66bb0f
+  - ref: refs/heads/omap/gpmc
     old: 0000000000000000000000000000000000000000
-    new: b8bca7eaef9eeda4876b8ded1f49862b0b85181c
-  - ref: refs/heads/at91/soc2
+    new: 32dd625a9f3541ee6d390f12f810f28531d016c7
+  - ref: refs/heads/qcom/arm64
     old: 0000000000000000000000000000000000000000
-    new: ab6778eee51b72f2dae79763bf918e3d43331c12
-  - ref: refs/heads/drivers/scpi
+    new: a6702798980812c666a5c32e6b12c24f72ef7245
+  - ref: refs/heads/qcom/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 8bec4337ad4023b26de35d3b0c3a3b2735ffc5c7
-  - ref: refs/heads/juno/defconfig
+    new: 8aa788d3e59a14845c95446ac25a267e75711374
+  - ref: refs/heads/qcom/defconfig64
     old: 0000000000000000000000000000000000000000
-    new: 2a0e527c7ed60f9c85233bfe69a9023798c1d428
-  - ref: refs/heads/keystone/config
+    new: f1a176f25aec6a2602040c62e09375596f4dc1a0
+  - ref: refs/heads/qcom/drivers
     old: 0000000000000000000000000000000000000000
-    new: 229a4bc846e85461252ab7aec3ab2cae4bf22a9c
-  - ref: refs/heads/keystone/dts
+    new: dd4fe5b292226f2459305965c960d8dc39f36e0f
+  - ref: refs/heads/qcom/dt
     old: 0000000000000000000000000000000000000000
-    new: 30220085a4b471e555f9233f861f43e4f24a0750
-  - ref: refs/heads/keystone/soc
+    new: c3d5313001b0c8e9f70807e58438c3dcd30a4817
+  - ref: refs/heads/qcom/soc
     old: 0000000000000000000000000000000000000000
-    new: 39a5cbbc0e24586fc30af9ebfc9957c00f1c9f3b
-  - ref: refs/heads/mvebu/cleanup
-    old: 0000000000000000000000000000000000000000
-    new: d705c1a66e151e587271265c29844817d5108375
-  - ref: refs/heads/mvebu/defconfig64
-    old: 0000000000000000000000000000000000000000
-    new: 4cf28937cac21f90cacc9477e917d90c2d9ff0b3
-  - ref: refs/heads/omap/dt
-    old: 0000000000000000000000000000000000000000
-    new: 52c7c91319e469142628199548852198bcc3150f
-  - ref: refs/heads/socfpga/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 2baf9e9ec0d2528c94f0af41ccc014f63bb3ca03
-  - ref: refs/heads/xgene/dts
-    old: 0000000000000000000000000000000000000000
-    new: ddbc71d96012fbcc4b9e42fd1c131f185875f73f
+    new: 78700c0a2102dbe0fb35b6c146a639dc4622036f
