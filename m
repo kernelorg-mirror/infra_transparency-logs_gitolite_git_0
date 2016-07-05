@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 05 Jul 2016 20:24:19 -0000
-Message-Id: <160433664237.22617.3078126326525220850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 05 Jul 2016 20:27:05 -0000
+Message-Id: <160433664247.22617.16765070077590686718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: 8a09277d18f942ed35354e31e38df50d991a595a
-    new: f1c4b3727386bd8da3617a6730ad55cf2ba04ec8
+  - ref: refs/heads/for-testing
+    old: bc22589df1eb640614b60d644ce078bd2ae79689
+    new: 81754357770ebd900801231e7bc8d151ddc00498
