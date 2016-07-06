@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 06 Jul 2016 20:29:36 -0000
-Message-Id: <160433665180.22617.17047453467129994256@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeffm/linux-btrfs
+Date: Wed, 06 Jul 2016 20:51:04 -0000
+Message-Id: <160433665190.22617.7673772772270135010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jeffm
+repo: pub/scm/linux/kernel/git/jeffm/linux-btrfs
 changes:
-  - ref: refs/heads/v4.8-armsoc/dts64
-    old: 5d26ad9cfb2ebe2aba75342813e7542d5a68d644
-    new: 6d3cdbf1c219f9817290903e9d1e8de7462a7b54
+  - ref: refs/heads/btrfs-testing/kdave/for-next/root-fsinfo-cleanup+dynamic_debug
+    old: 0000000000000000000000000000000000000000
+    new: 0c0c284eae4c80fa091e61db25cf05e8f9048ef9
