@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 06 Jul 2016 13:41:25 -0000
-Message-Id: <160433664837.22617.15866868028865540685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 06 Jul 2016 13:43:25 -0000
+Message-Id: <160433664847.22617.16257933129981993276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/perf/c2c_103
-    old: 0000000000000000000000000000000000000000
-    new: 3c420cf7e546eb1233b388f2121f373e8e826269
+  - ref: refs/heads/devel
+    old: 8e40439b068e436105cde4751109b957c6875a4a
+    new: 8229bcf887b5891e6afa3cdeee5be89f4f516c86
+  - ref: refs/heads/for-next
+    old: 8e40439b068e436105cde4751109b957c6875a4a
+    new: 8229bcf887b5891e6afa3cdeee5be89f4f516c86
