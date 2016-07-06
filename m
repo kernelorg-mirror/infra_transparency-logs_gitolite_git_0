@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Tue, 05 Jul 2016 23:28:32 -0000
-Message-Id: <160433664348.22617.3394768614788326476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 06 Jul 2016 00:06:40 -0000
+Message-Id: <160433664356.22617.7065659763850718807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: 437590332a9840d1abd7034cf84e84954914174a
-    new: 22af283e2a52cdf4a1c944fc97f00ce6a7a25ef8
+  - ref: refs/heads/extcon-next
+    old: 1b6cf310103799f371066453f55755088b008be0
+    new: 27210e4efd5259c691c4c3ab53e74239efa0d581
