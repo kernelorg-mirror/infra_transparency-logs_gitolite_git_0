@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 06 Jul 2016 16:31:00 -0000
-Message-Id: <160433665013.22617.14048368409582402556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeffm/linux-btrfs
+Date: Wed, 06 Jul 2016 16:37:53 -0000
+Message-Id: <160433665023.22617.4795073599851576618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: jeffm
+repo: pub/scm/linux/kernel/git/jeffm/linux-btrfs
 changes:
-  - ref: refs/heads/dmaengine_cleanups
-    old: a66d0e7a725a83fc76811f6339a9409f8f310ac2
-    new: 9b0ef818268d4e0e81bdeed1b87a1f8a0a06c2ce
+  - ref: refs/heads/master
+    old: f9020d17416ae62f1b1c6459d61e65abb4af79b5
+    new: a99cde438de0c4c0cecc1d1af1a55a75b10bfdef
