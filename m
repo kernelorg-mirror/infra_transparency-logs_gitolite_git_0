@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 06 Jul 2016 22:33:49 -0000
-Message-Id: <160433665344.22617.17529865623748597155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 06 Jul 2016 22:40:53 -0000
+Message-Id: <160433665354.22617.13973759778424587459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/lkdtm/tip
-    old: c0e510e8dac2d9ce7a750c460febc0600ad08be5
-    new: 76598c12e98fe02acd59d75025d5edfe56346b99
+  - ref: refs/tags/amlogic-dt64-2
+    old: 0000000000000000000000000000000000000000
+    new: b1811cbeda87e79bbe091810cf9d0c81386c2365
