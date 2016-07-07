@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Thu, 07 Jul 2016 02:51:30 -0000
-Message-Id: <160433665543.22617.3300229163061835492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 07 Jul 2016 03:53:44 -0000
+Message-Id: <160433665550.22617.1309987707832925800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/20160706-remove-lto-initcall
-    old: 0000000000000000000000000000000000000000
-    new: 0eb03664bd89261a442e1c57ac8da6e5cdfdb59a
+  - ref: refs/heads/master
+    old: 4c2e07c6a29e0129e975727b9f57eede813eea85
+    new: a99cde438de0c4c0cecc1d1af1a55a75b10bfdef
