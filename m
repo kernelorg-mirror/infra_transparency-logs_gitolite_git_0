@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Thu, 07 Jul 2016 20:33:04 -0000
-Message-Id: <160433666592.22617.17616999274547403687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Thu, 07 Jul 2016 21:51:45 -0000
+Message-Id: <160433666599.22617.4173039874513432234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/might-rebase/net-sched-qdiscs
-    old: 27aa3a60216d5682cf9fa24e7e08681bed186fca
-    new: d43d1f2cf45ed7af9e7f8e5f3aa6374147e05a65
+  - ref: refs/heads/fences
+    old: 3854dcce816bef98ce17c725d39414b6144e0451
+    new: df450c5dda46205e9eede1cae767d5fae5ff8fcc
