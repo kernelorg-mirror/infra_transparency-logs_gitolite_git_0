@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Thu, 07 Jul 2016 13:45:30 -0000
-Message-Id: <160433666149.22617.17416569468284481992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 07 Jul 2016 13:49:22 -0000
+Message-Id: <160433666156.22617.2232309033217989739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/perf/python_tracepoints
+  - ref: refs/heads/brcm/dt64-2
     old: 0000000000000000000000000000000000000000
-    new: 0534d5be07414de89ff3ee4b0052a96369a96014
+    new: b2aa1bb2be9c9cf4727ddb81ae1d0ad5a0c683a8
