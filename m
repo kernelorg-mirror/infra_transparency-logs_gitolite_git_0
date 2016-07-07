@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 07 Jul 2016 22:41:51 -0000
-Message-Id: <160433666628.22617.13062678635004339604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 07 Jul 2016 22:47:43 -0000
+Message-Id: <160433666637.22617.12200696222538906909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: 076501ff6ba265a473689c112eda9f1f34f620b5
-    new: ac904ae6e6f0a56be7b9a1cf66fbd50dd025fb06
+  - ref: refs/heads/pu
+    old: 6765fc27a8c613195d53dca9ad117581bc7b9821
+    new: a99364426af835e2db486a4561e09be355215791
