@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Thu, 07 Jul 2016 07:27:31 -0000
-Message-Id: <160433665727.22617.3910816753899282410@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 07 Jul 2016 07:44:33 -0000
+Message-Id: <160433665738.22617.1209204065621936875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/tags/sti-dt-for-v4.8
-    old: 0000000000000000000000000000000000000000
-    new: 4543976eaf9ca9f379ac3a0bb8c5c8c84fe0a965
+  - ref: refs/heads/master
+    old: 3889234f7116d7f0b39a609d5d65c490251f7d5e
+    new: f8ff380bd5aadc00061c6537c54ca14728ded6cd
