@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 07 Jul 2016 07:12:25 -0000
-Message-Id: <160433665709.22617.4952152125570134580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 07 Jul 2016 07:16:39 -0000
+Message-Id: <160433665716.22617.11260711414194359992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/locking/arch-atomic
-    old: b7271b9f3e18181559b96a610f4e42bdb04b07f5
-    new: a99cde438de0c4c0cecc1d1af1a55a75b10bfdef
+  - ref: refs/heads/master
+    old: 028b5760e88cc182ede17e0c3efa8278f0518616
+    new: a8fa0597584504ea5db72a3a34c77b50e01e5348
