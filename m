@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 07 Jul 2016 11:53:26 -0000
-Message-Id: <160433665969.22617.15086398193810400883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 07 Jul 2016 12:09:01 -0000
+Message-Id: <160433665976.22617.14018768224843993907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/strings/i2c
+  - ref: refs/heads/reset/for-4.8-3
     old: 0000000000000000000000000000000000000000
-    new: 81e74ed087d9dd70cec4f11cfb2cfb58f0482ecc
+    new: af3e1629c8d0d26627f3dcc237a6facda8bb1090
