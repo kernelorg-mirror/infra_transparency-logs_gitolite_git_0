@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 07 Jul 2016 16:04:42 -0000
-Message-Id: <160433666359.22617.18121072229849695113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 07 Jul 2016 16:22:06 -0000
+Message-Id: <160433666369.22617.3021550035099731760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/for_review/arm64_lpi
-    old: af68d55921bead1d8721d37c5d6404bcc9f77fd2
-    new: cc484e80ce89533e84597508db890a061983ad68
+  - ref: refs/heads/pu
+    old: 6addd022ce5331ee7dc41781ded714e5d5f01206
+    new: 383211f1ed13aefb50a65fb1d9e27032b0d2d5c6
