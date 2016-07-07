@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Thu, 07 Jul 2016 17:03:54 -0000
-Message-Id: <160433666410.22617.16939705291069340925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 07 Jul 2016 17:49:36 -0000
+Message-Id: <160433666420.22617.15017245302955804530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/v4.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: b659fd7eb2387752f2742c9690b0146cd5188d63
+  - ref: refs/heads/lkdtm/tip
+    old: 76598c12e98fe02acd59d75025d5edfe56346b99
+    new: 4c544c6d530b0f44522dbf8644b65dcb642f42d6
