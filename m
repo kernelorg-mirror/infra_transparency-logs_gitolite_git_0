@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 07 Jul 2016 18:13:12 -0000
-Message-Id: <160433666489.22617.13309878961011138452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Thu, 07 Jul 2016 18:22:22 -0000
+Message-Id: <160433666500.22617.10202995081435486600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/tags/lkdtm-next
-    old: 0000000000000000000000000000000000000000
-    new: f0499c86648210b243b5a5efe6b9ec8664eb953b
+  - ref: refs/heads/master
+    old: 370a8107e7883634c2c333c0e1b4ebd62dcf9fe6
+    new: 3777ed688fba82d0bd43f9fc1ebbc6abe788576d
