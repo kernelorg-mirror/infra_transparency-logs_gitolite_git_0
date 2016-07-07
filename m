@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Thu, 07 Jul 2016 20:12:28 -0000
-Message-Id: <160433666569.22617.13821348259075528868@gitolite.kernel.org>
+Date: Thu, 07 Jul 2016 20:17:51 -0000
+Message-Id: <160433666577.22617.11277415978902060618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: martineau
 repo: pub/scm/linux/kernel/git/martineau/linux
 changes:
-  - ref: refs/heads/keyctl-restrict
-    old: 4dcf6926c6f3a6fb66d91a7990f91839f3529072
-    new: 3ed0c87c79413455c84ba144e2bf39ca292ec526
+  - ref: refs/heads/master
+    old: 63c04ee7d3b7c8d8e2726cb7c5f8a5f6fcc1e3b2
+    new: b659fd7eb2387752f2742c9690b0146cd5188d63
