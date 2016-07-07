@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 07 Jul 2016 04:00:33 -0000
-Message-Id: <160433665572.22617.6827211771286407221@gitolite.kernel.org>
+Date: Thu, 07 Jul 2016 04:01:21 -0000
+Message-Id: <160433665579.22617.16418561391995877732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: chanwoo
 repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/busfreq-next
-    old: 06a6d95a7d736b9ee6aaf2bd0e9922b906500cca
-    new: 4170245625e65670f4b9763446571356587e74e0
+  - ref: refs/heads/devfreq-event-next
+    old: 274b75a46e255d41df0d0c9d6e36df2b2c456139
+    new: 5a8d661a16a808a5f1c52131aa6193bba8ec7195
