@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 08 Jul 2016 07:09:20 -0000
-Message-Id: <160433666839.22617.7900091835860440800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Fri, 08 Jul 2016 07:16:57 -0000
+Message-Id: <160433666847.22617.11375394082224724509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/ath-next
-    old: aaab50fcea78ae3414c3afc25aae8d0603df34d0
-    new: ce30c4fe1a229bffab3fe3594306f332e120c199
-  - ref: refs/heads/ath-qca
-    old: f29c3db775e209c7b12f646332ec61c4d3651fff
-    new: b6440b8ff0e48421e28eabd8b1cb75c19ea408c8
+  - ref: refs/heads/pwrseq-lib
+    old: 72289855b3d236efef879059b315940de9e80df2
+    new: 8e06295b457bae5f5f427725bd5acaefa7bb08a0
