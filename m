@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 08 Jul 2016 14:22:20 -0000
-Message-Id: <160433667411.22617.8887196963329719427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Fri, 08 Jul 2016 14:24:06 -0000
+Message-Id: <160433667418.22617.2594483719900353352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/tags/iommu-fixes-v4.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 9235fe787599d3c62114e6e7b6112a1158a04626
-  - ref: refs/tags/v4.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: b659fd7eb2387752f2742c9690b0146cd5188d63
+  - ref: refs/heads/rtc-next
+    old: 803bb30145df3132f9c8c8704d11a9e6732340c7
+    new: a1ee3977bc1630b059bf9050a020b7b18edf072a
