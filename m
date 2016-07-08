@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Fri, 08 Jul 2016 12:20:03 -0000
-Message-Id: <160433667158.22617.11824392774114531754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 08 Jul 2016 12:20:29 -0000
+Message-Id: <160433667165.22617.2746143686106916858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/fixes
-    old: bcf4dd5f9ee096bd1510f838dd4750c35df4e38b
-    new: 22d5adf7dff2ed08376d2e92cec609744ace71cd
-  - ref: refs/heads/for-linus
-    old: bcf4dd5f9ee096bd1510f838dd4750c35df4e38b
-    new: 22d5adf7dff2ed08376d2e92cec609744ace71cd
-  - ref: refs/heads/master
-    old: a99cde438de0c4c0cecc1d1af1a55a75b10bfdef
-    new: cc23c619f8da3ccbe6a856c79fb5a3d245b68daf
+  - ref: refs/tags/arm64-fixes
+    old: 599baaf905a9c9af58991ce1c3540064a8be0611
+    new: 0658b7eef4e84f34e8d576223a31eb44ca243c97
