@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
-Date: Fri, 08 Jul 2016 15:43:07 -0000
-Message-Id: <160433667552.22617.18409048194619742479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Fri, 08 Jul 2016 16:15:15 -0000
+Message-Id: <160433667560.22617.1323201282328776662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tyhicks
-repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/tags/ecryptfs-4.7-rc7-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 6f9591cf2a70310224fb671636644ed8b33fb058
+  - ref: refs/heads/for-next
+    old: 15b272fbfc1d8854e6be6e3d016b4dd95c8b93c0
+    new: 48fec6e0766539beacdd24bbaf1ffc20879d268d
