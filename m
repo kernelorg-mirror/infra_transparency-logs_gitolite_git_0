@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 08 Jul 2016 14:56:24 -0000
-Message-Id: <160433667514.22617.16507105925896664211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Fri, 08 Jul 2016 15:16:46 -0000
+Message-Id: <160433667522.22617.915316382384521152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-v9r6
-    old: 0000000000000000000000000000000000000000
-    new: 84a0b8135b289edafd449ff7e5a0ecb51e8b306d
+  - ref: refs/heads/for-next
+    old: 8910a6a600ee91c7a70f0a8b15b485392b4eea9d
+    new: 7a9e121d6c1b5413c2092e2e277d613e99b18e92
