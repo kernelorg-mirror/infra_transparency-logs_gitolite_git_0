@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Fri, 08 Jul 2016 10:04:55 -0000
-Message-Id: <160433666953.22617.3503555840218226415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Fri, 08 Jul 2016 10:30:52 -0000
+Message-Id: <160433666963.22617.16758600655689608953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/cht
-    old: 3c981533cf3203b4ac8994bb9ac1ee407950b01b
-    new: 1036d9ccf3754920a600219ba4f19d7e57af2a8f
+  - ref: refs/heads/master
+    old: 26124f4b773078bce9d240be8c3f87217a90e80b
+    new: 585dfe813fa56683a90350eeb173d98da8b6be5c
