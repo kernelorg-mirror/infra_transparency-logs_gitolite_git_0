@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sat, 09 Jul 2016 04:17:39 -0000
-Message-Id: <160433667903.22617.1502753854755428743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Sat, 09 Jul 2016 04:19:40 -0000
+Message-Id: <160433667910.22617.2971206342031355826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/linux-4.1.y-queue-tmp
-    old: debf79f8912b2a7d4426af7340ba3074e5161b2c
-    new: e6b8398560648fbd4a5f8e7009f95e4c961d529e
+  - ref: refs/heads/master
+    old: 99a50bb11cad44cd1d478256d2388e7afce982ac
+    new: f1533cce60d1f84378c1dd925f9ef1038fa93507
