@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Sat, 09 Jul 2016 12:40:16 -0000
-Message-Id: <160433667969.22617.12083362777764458003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sat, 09 Jul 2016 14:09:33 -0000
+Message-Id: <160433667976.22617.16333198295407687270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/wt-2016-07-09
+  - ref: refs/heads/rawhide
+    old: 6e90c9e3ae6b635f4c022318efa671c78880f488
+    new: ad03f075272740330a56b7dbb44fbc6cc4599d25
+  - ref: refs/tags/kernel-4.7.0-0.rc6.git2.2.fc25
     old: 0000000000000000000000000000000000000000
-    new: 4c2e9d78f19bc82a3fa94a64884eff268ebea009
+    new: ad03f075272740330a56b7dbb44fbc6cc4599d25
