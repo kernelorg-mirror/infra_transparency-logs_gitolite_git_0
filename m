@@ -1,28 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 11 Jul 2016 14:53:57 -0000
-Message-Id: <160433669209.22617.5049988651583049356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Mon, 11 Jul 2016 14:58:07 -0000
+Message-Id: <160433669221.22617.1383751621532630327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/acpi
-    old: b6d90158c935d4a22e56f41647b479ab5ea449d4
-    new: 92d21ac74a9e3c09b0b01c764e530657e4c85c49
-  - ref: refs/heads/bleeding-edge
-    old: e349abe0d1e00876c8000948a518c8974dddf7a3
-    new: 4dbbe08c28d09c2cc07e9cbc9721a68eb024b483
-  - ref: refs/heads/linux-next
-    old: 4258c1bebe5363e04ff90736528825003ae74ff6
-    new: 4dbbe08c28d09c2cc07e9cbc9721a68eb024b483
-  - ref: refs/heads/master
-    old: a99cde438de0c4c0cecc1d1af1a55a75b10bfdef
-    new: 92d21ac74a9e3c09b0b01c764e530657e4c85c49
-  - ref: refs/heads/pm
-    old: 7fe39a21557b251e101671f2c3f79558a756afef
-    new: 92d21ac74a9e3c09b0b01c764e530657e4c85c49
+  - ref: refs/heads/for-next
+    old: 34db2df13ab71e983a29889703fb122409662760
+    new: 1bfdb687fd68a9ca52c7a2d70f15282753997f6e
+  - ref: refs/heads/for-4.8/arm/soc
+    old: 0000000000000000000000000000000000000000
+    new: da35cbcafad3d46daa96a6f01022f11842e8e7b6
+  - ref: refs/heads/for-4.8/arm/dt
+    old: 0000000000000000000000000000000000000000
+    new: 85afd20e4bccc39f4eae01cb50e435ca45aef912
+  - ref: refs/heads/for-4.8/arm64/dt
+    old: 0000000000000000000000000000000000000000
+    new: 52a2c7c9b0363658ca960ca596ef41ca930d0190
+  - ref: refs/heads/for-4.8/arm64/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 10a7b37b5b969d9998912e50946f7a03111037eb
