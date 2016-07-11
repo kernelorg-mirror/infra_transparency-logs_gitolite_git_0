@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 11 Jul 2016 15:17:15 -0000
-Message-Id: <160433669267.22617.10211284260773214331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Mon, 11 Jul 2016 15:21:59 -0000
+Message-Id: <160433669277.22617.16729487011851675844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/devel
-    old: 0946075edc4b04d8004c2b269cc509f1249425ea
-    new: 4287d2aea9bf8b39eb5f9da4c0e557f8925f34e6
-  - ref: refs/heads/for-next
-    old: e0877571c3decba8aa85700f1a6eac24fbbed8a7
-    new: 4287d2aea9bf8b39eb5f9da4c0e557f8925f34e6
+  - ref: refs/tags/tegra-for-4.8-arm-soc
+    old: 0000000000000000000000000000000000000000
+    new: dd61a793d08f907f3a3ae2005acc269cfd839bf3
+  - ref: refs/tags/tegra-for-4.8-arm-dt
+    old: 0000000000000000000000000000000000000000
+    new: 21775441c8961587825c08addf52d3c8df81ab29
+  - ref: refs/tags/tegra-for-4.8-arm64-dt
+    old: 0000000000000000000000000000000000000000
+    new: ca44d4e1ecbc803723c52a95aa85edc4a7f00411
+  - ref: refs/tags/tegra-for-4.8-arm64-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 1ad8ef92011bdcd1184952734cd8103797d57659
