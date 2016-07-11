@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Mon, 11 Jul 2016 21:28:13 -0000
-Message-Id: <160433670063.22617.8526019564193257332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 11 Jul 2016 21:31:05 -0000
+Message-Id: <160433670072.22617.3328034032442191525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/x86/vmap_stack
-    old: 66aba8a845dbe1e913462293da2fbc87189ac123
-    new: 1ff8c3e69b8d4f1ad717affa073b279a74ee4309
+  - ref: refs/heads/master
+    old: a536a6e13ecd0d6eb0ffc36c5d56555896617282
+    new: cf81b2ccad03a9477cf3fd135341642420d18620
