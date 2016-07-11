@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Mon, 11 Jul 2016 07:35:21 -0000
-Message-Id: <160433668721.22617.9369751604743175185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 11 Jul 2016 07:37:55 -0000
+Message-Id: <160433668732.22617.1852220342081653567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/sti-soc-for-v4.8
-    old: 0000000000000000000000000000000000000000
-    new: 777059651a1d9757f04db23414fc60e21509b489
+  - ref: refs/heads/x86/timers
+    old: a3dc6a4c9c329bf6ac4ee996c67557664d6b780e
+    new: 37c528ee1af7f24eb31f4195b8b7d4f23e6c716d
