@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 11 Jul 2016 07:48:46 -0000
-Message-Id: <160433668789.22617.4077487327864739160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Mon, 11 Jul 2016 07:51:21 -0000
+Message-Id: <160433668799.22617.8570901006908468462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/WIP.hotplug
-    old: 0000000000000000000000000000000000000000
-    new: 0e5de16e9e45b4d853a31761fd74ff56998169a1
+  - ref: refs/tags/sti-defconfig-for-v4.8
+    old: 15f82341a7cbb70ab5a7aee3c717204a9fc11722
+    new: 0000000000000000000000000000000000000000
