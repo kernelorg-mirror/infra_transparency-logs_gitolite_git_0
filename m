@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Mon, 11 Jul 2016 01:11:39 -0000
-Message-Id: <160433668517.22617.5675734266856332487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 11 Jul 2016 01:26:38 -0000
+Message-Id: <160433668525.22617.4648821525404358775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/n950-bluetooth
-    old: c416e56962017b40c0cb63367a1d1cff7a5425dd
-    new: 75951b646d5882476ea3dfe8caeabef8cf7a6365
+  - ref: refs/heads/extcon-test
+    old: 47cba80f6c574cf7cf1ab337a8af13effb413890
+    new: 9fa1e0c8330952b89b84a768101075bd4ce43b96
