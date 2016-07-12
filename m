@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Tue, 12 Jul 2016 11:09:46 -0000
-Message-Id: <160433670942.22617.138121663534471685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 12 Jul 2016 11:17:50 -0000
+Message-Id: <160433670953.22617.14260449480080357005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/acked
-    old: c159aabe349bdb36633d8d52c815a61a0263a6a4
-    new: 2477d82696ec76c97fe543216d72045523b56dc2
-  - ref: refs/heads/master
-    old: 8d3ea5e4ea303eb1e30926e01015815d9f6241fc
-    new: 844d6e5912df504daf00b3eeaa88977b6be2d2ec
+  - ref: refs/heads/linux-4.6.y
+    old: 536b1f59b9b2be80e5cdc02ca3300d7fe9f44cc1
+    new: 310ca59d1f1ced193c296e2ecd867b9f7fb1d297
+  - ref: refs/heads/linux-4.6.y-rt
+    old: a15b3fd95b76ebee50d96c860814d087a7985697
+    new: 23639e6ecc472e2d7883bc7a025d30121f940c6f
+  - ref: refs/heads/linux-4.6.y-rt-patches
+    old: 5d2c597266888703b5212abb1ce43b58c4a7b641
+    new: 2794710f8319e935ca6b4e3e753a8267bf8ce844
