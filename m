@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Tue, 12 Jul 2016 02:04:58 -0000
-Message-Id: <160433670370.22617.14315093035372834979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 12 Jul 2016 02:10:19 -0000
+Message-Id: <160433670381.22617.16421647363692178522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 6bee547bdcbbf9e84e7b0eb9c477b26272c9948b
-    new: 7a3b33dfb8d439bb3ec6cdc4d579bd259365876c
+  - ref: refs/heads/f24
+    old: 1dbd53d48ec031e39e7f37b85502349971ba9dbf
+    new: 0f2b944639754068c4622fd8e9cb1618c523b594
+  - ref: refs/tags/kernel-4.6.4-300.fc24
+    old: 0000000000000000000000000000000000000000
+    new: 0f2b944639754068c4622fd8e9cb1618c523b594
