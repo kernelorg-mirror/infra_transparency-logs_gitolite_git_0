@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Tue, 12 Jul 2016 09:26:07 -0000
-Message-Id: <160433670829.22617.11134731907680730980@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Tue, 12 Jul 2016 09:30:24 -0000
+Message-Id: <160433670837.22617.5599798942586878387@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/tags/ux500-cleanup-bundle
-    old: 0000000000000000000000000000000000000000
-    new: 417a155cd0cdf544b39059014938e125ff28f0fb
-  - ref: refs/tags/v4.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: b659fd7eb2387752f2742c9690b0146cd5188d63
+  - ref: refs/heads/stable-3.12-queue
+    old: 35291f0c0a6dceab71b49701d9a304a089a48351
+    new: a51fd422adc36bac9966e51ec2f8f88627365282
