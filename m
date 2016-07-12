@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Tue, 12 Jul 2016 09:21:50 -0000
-Message-Id: <160433670802.22617.13864316615876612894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Tue, 12 Jul 2016 09:25:48 -0000
+Message-Id: <160433670813.22617.8170024181572939353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/linux-next
-    old: bdadcaf2a7c19d667c7c021da2ffc8fa18c44031
-    new: 6ba286ad845799b135e5af73d1fbc838fa79f709
+  - ref: refs/heads/pressure
+    old: 0babd863ec52d25bd5a7a8a625133406b8fc6d51
+    new: 0000000000000000000000000000000000000000
