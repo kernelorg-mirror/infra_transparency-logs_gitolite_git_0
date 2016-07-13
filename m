@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 13 Jul 2016 00:54:02 -0000
-Message-Id: <160433671623.22617.13126295852256054096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 13 Jul 2016 01:08:24 -0000
+Message-Id: <160433671632.22617.14703074055273901235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 3b22c9588cfe8c0ebeacf9051d9a5725823394d9
-    new: 2b5925ea64305aa10fda4c709484dcbc9618c82d
+  - ref: refs/heads/ra-next
+    old: 607259e17b37017e9ec0249a8b0a7d8b76b572aa
+    new: d4d03f74a73f3b8b2801d4d02011b6b69778cbcc
