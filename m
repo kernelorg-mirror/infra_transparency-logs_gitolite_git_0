@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-htmldocs
-Date: Wed, 13 Jul 2016 22:15:03 -0000
-Message-Id: <160433672479.22617.12951877657208819166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git-manpages
+Date: Wed, 13 Jul 2016 22:15:12 -0000
+Message-Id: <160433672490.22617.12742209719069269366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: junio
-repo: pub/scm/git/git-htmldocs
+repo: pub/scm/git/git-manpages
 changes:
   - ref: refs/heads/master
-    old: 48931e26012d8d7ad1a7e1d9701f52be1b77e45a
-    new: 92d80370646a0ce43b0c769027492b3c891090aa
+    old: b985c512ab4796ddbbdf516755484ac689e3484b
+    new: 9a12bd7411ad09e37dc048f26d757edc8b8b400d
