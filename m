@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 13 Jul 2016 15:06:10 -0000
-Message-Id: <160433672260.22617.9661671143473081155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Wed, 13 Jul 2016 15:28:18 -0000
+Message-Id: <160433672268.22617.17481924857490952976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/heads/smp/hotplug
-    old: 8bff8a90a19c39ce34a31b596b610bcbdce1ca83
-    new: e877bde234ee8e7aa73b8b3e3f1f67bc99c9b034
+  - ref: refs/heads/xensock-2
+    old: 0000000000000000000000000000000000000000
+    new: 8561fa3f7ce2bcd945d6affe11587a256b882a9d
