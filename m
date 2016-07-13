@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 13 Jul 2016 12:54:24 -0000
-Message-Id: <160433672107.22617.12398579057821504639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Wed, 13 Jul 2016 13:00:41 -0000
+Message-Id: <160433672118.22617.8404815977661022812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/timers-urgent-for-linus
-    old: dfc2507b26af22b0bbc85251b8545b36d8bc5d72
-    new: 2c13ce8f6b2f6fd9ba2f9261b1939fc0f62d1307
+  - ref: refs/heads/zac.v3
+    old: fcba959421f9765b87a63e731acb3d7b7a8d62b3
+    new: d26d6f264a6716115a9766643c8ae51416cac8f2
