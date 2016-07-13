@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 13 Jul 2016 13:15:24 -0000
-Message-Id: <160433672149.22617.9903420642954477636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 13 Jul 2016 13:27:49 -0000
+Message-Id: <160433672160.22617.9938586859360801642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/v4.8-exynos5433-tm2
-    old: 57881dc48272d006bf4ec5dc517ee9cb5dee4201
-    new: e288436a169fc0445add5f8dd3d149e177cdbd8d
+  - ref: refs/heads/master
+    old: 4c2e07c6a29e0129e975727b9f57eede813eea85
+    new: 92d21ac74a9e3c09b0b01c764e530657e4c85c49
+  - ref: refs/heads/testing/rdma-linus
+    old: 4c2e07c6a29e0129e975727b9f57eede813eea85
+    new: 92d21ac74a9e3c09b0b01c764e530657e4c85c49
+  - ref: refs/heads/testing/rdma-next
+    old: 37db4c9066f12cde25fdab49cee5fa7d93f618c7
+    new: 92d21ac74a9e3c09b0b01c764e530657e4c85c49
