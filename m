@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 14 Jul 2016 10:22:34 -0000
-Message-Id: <160433673014.22617.17818152571556465084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/pacrunner
+Date: Thu, 14 Jul 2016 10:23:04 -0000
+Message-Id: <160433673023.22617.15507804980102232210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: pflykt
-repo: pub/scm/network/connman/connman
+repo: pub/scm/network/connman/pacrunner
 changes:
   - ref: refs/heads/master
-    old: 00e7aaf5a4f6c9d6ce1f17ea4687e4edd17a1045
-    new: 2449a46de047cfc8f093a0238a886be81f0f68ae
+    old: ecb0e5fc98ac91c53cc3cc6aeb5b77e268c0b767
+    new: 0744e43c8e1278dd23436fea9837584e10803a04
