@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 14 Jul 2016 07:04:40 -0000
-Message-Id: <160433672849.22617.16356964577552878294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 14 Jul 2016 07:22:05 -0000
+Message-Id: <160433672860.22617.8815733129178634215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/char-misc-next
-    old: e2402b1d214e5d50e807773563d590115a161f45
-    new: b25948afccf4253969a4e08d2a9901580c3ef500
+  - ref: refs/heads/queue
+    old: c4e1a59282dec9041c696bc83ea1aedbbc3cbf87
+    new: 26e8d16b387e544a178b68f0baed41b113fa6807
