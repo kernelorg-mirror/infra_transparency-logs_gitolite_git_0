@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
-Date: Thu, 14 Jul 2016 10:17:48 -0000
-Message-Id: <160433673007.22617.637688267756040597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 14 Jul 2016 10:22:34 -0000
+Message-Id: <160433673014.22617.17818152571556465084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/stm
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/stm-for-greg-20160714
-    old: aeccb11b79b2d18fdb69bc7840dabbe31ae80512
-    new: fb7db430e4f23f7c26fc616cc2f2f7cd4a62895a
+  - ref: refs/heads/master
+    old: 00e7aaf5a4f6c9d6ce1f17ea4687e4edd17a1045
+    new: 2449a46de047cfc8f093a0238a886be81f0f68ae
