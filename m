@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Thu, 14 Jul 2016 14:21:12 -0000
-Message-Id: <160433673505.22617.11706990841692416178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 14 Jul 2016 14:25:42 -0000
+Message-Id: <160433673513.22617.10753498302294135467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/for-4.8/arm64/dt
-    old: 52a2c7c9b0363658ca960ca596ef41ca930d0190
-    new: 34993594181dc1b34eaf8e3b878dde5ed810e61f
-  - ref: refs/heads/for-next
-    old: 1bfdb687fd68a9ca52c7a2d70f15282753997f6e
-    new: 6cd44615a1ee59c93d9f6cc44841953fb314ab47
-  - ref: refs/heads/for-4.8/gm20b
-    old: 0000000000000000000000000000000000000000
-    new: 4ad7951a38b68479a78d941dc3d5bb85c9dd18a8
+  - ref: refs/heads/v3.12-rt
+    old: a08cc8f7785d94117847a28febe66490ec9f2bcb
+    new: 275c808f91fc8e1873873718290a7f242fe127cd
