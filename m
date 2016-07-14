@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 14 Jul 2016 13:59:00 -0000
-Message-Id: <160433673406.22617.12787777337472721047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 14 Jul 2016 14:01:20 -0000
+Message-Id: <160433673417.22617.12094007328382088175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/hisi/dt-2
-    old: 0000000000000000000000000000000000000000
-    new: 810bd15fe0f049233ce6b89e1fbfaaff124be8c2
+  - ref: refs/heads/v4.1-rt
+    old: 8e2fdcbbc040d053e4c850bfd36ec894ebb74cca
+    new: 19f31cf0a5e2c6c52d7b0ca781121d774a103041
