@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 14 Jul 2016 12:06:17 -0000
-Message-Id: <160433673149.22617.2977142019935938483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 14 Jul 2016 12:26:51 -0000
+Message-Id: <160433673157.22617.7256179231954620427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 5d8bcf4b2b575d2abbfbb798dfa59f22defe601b
-    new: 0dd23bd8913faf493edbf271dbad339c2b99d782
+  - ref: refs/heads/wip-luks2
+    old: bc8f05a3085c5561697c12949221d2f640bbd896
+    new: 5ffeb7804754068d45473b60eff671de7035fa22
