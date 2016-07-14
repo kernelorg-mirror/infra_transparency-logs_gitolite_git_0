@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 14 Jul 2016 13:16:59 -0000
-Message-Id: <160433673241.22617.5041189786163970411@gitolite.kernel.org>
+Date: Thu, 14 Jul 2016 13:26:23 -0000
+Message-Id: <160433673253.22617.16133588774213024767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/omap/defconfig-2
+  - ref: refs/heads/ux500/cleanup
     old: 0000000000000000000000000000000000000000
-    new: 0992b2f16bc055df4fcd30558653490912637edd
+    new: a16729ea822806a6f87415bcb523eaeb7f4b4ebd
