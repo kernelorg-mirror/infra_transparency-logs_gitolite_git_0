@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 14 Jul 2016 00:31:12 -0000
-Message-Id: <160433672628.22617.12993420678981509196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 14 Jul 2016 00:36:44 -0000
+Message-Id: <160433672635.22617.12056944492847230271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: fcd6eb50eadd83f857eac55f99316f1789707cdb
-    new: 946c8432aab03feba14104aebcb3037636297eee
-  - ref: refs/heads/next
-    old: fcd6eb50eadd83f857eac55f99316f1789707cdb
-    new: 946c8432aab03feba14104aebcb3037636297eee
+  - ref: refs/heads/driver-core-next
+    old: 33688abb2802ff3a230bd2441f765477b94cc89e
+    new: 92d21ac74a9e3c09b0b01c764e530657e4c85c49
