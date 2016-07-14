@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 14 Jul 2016 11:57:47 -0000
-Message-Id: <160433673139.22617.15476791617115855352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Thu, 14 Jul 2016 12:06:17 -0000
+Message-Id: <160433673149.22617.2977142019935938483@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: 34a42f9f49d4ad8897c4890af5b9a455e1335c66
-    new: 5a3773dbe6b48a872295d6a10f87e5329f0113a1
+  - ref: refs/heads/overlayfs-next
+    old: 5d8bcf4b2b575d2abbfbb798dfa59f22defe601b
+    new: 0dd23bd8913faf493edbf271dbad339c2b99d782
