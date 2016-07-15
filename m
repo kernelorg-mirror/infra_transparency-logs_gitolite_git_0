@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 15 Jul 2016 08:18:06 -0000
-Message-Id: <160433674366.22617.1437896792974090447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Fri, 15 Jul 2016 08:18:37 -0000
+Message-Id: <160433674373.22617.13267131956706071513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-follow-up-v2r1
-    old: 0000000000000000000000000000000000000000
-    new: d5502746ab169a810a4adc0ec760117790e477df
+  - ref: refs/heads/devel
+    old: 6b355117d191968984d1d00002f5593a80f57f71
+    new: a45642fa1d249030e8fd922ed9d8e72a9f074def
