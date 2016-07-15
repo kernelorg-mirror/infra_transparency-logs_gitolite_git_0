@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 15 Jul 2016 01:45:15 -0000
-Message-Id: <160433674132.22617.12667648545307955802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Fri, 15 Jul 2016 01:47:13 -0000
+Message-Id: <160433674140.22617.6437352382600092370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/v4.4-rt
-    old: b4059f165a21ace3e150cf8e14752bb05f27137b
-    new: 27df5dad54944684e50dd4690e0bbc4038e3f54a
+  - ref: refs/heads/v4.8-exynos5433-tm2
+    old: e288436a169fc0445add5f8dd3d149e177cdbd8d
+    new: f8cfb1a33ccc9735191e626ca3fe13f604c50956
