@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sat, 16 Jul 2016 15:32:12 -0000
-Message-Id: <160433675488.22617.10096855365965861945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sat, 16 Jul 2016 16:07:39 -0000
+Message-Id: <160433675498.22617.2361864970032898114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/queue
-    old: 40c4f8d27296428c894551c9e30d8016a2551116
-    new: b7cee1aa236da495b56e4ea1aad4033c36f7cbab
+  - ref: refs/heads/perf/fixes
+    old: e7ae6f6e42d274756f26cbe7a1b6af182a242920
+    new: 0000000000000000000000000000000000000000
