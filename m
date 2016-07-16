@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sat, 16 Jul 2016 07:16:58 -0000
-Message-Id: <160433675311.22617.18386551476747873834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 16 Jul 2016 08:23:05 -0000
+Message-Id: <160433675322.22617.15156022000535301983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 501c2375253c0795048f48368e0b3e8b2f6646dc
-    new: 78aebca2c955c1c5aeb48e12645e13fe3c3461f2
+  - ref: refs/heads/master
+    old: c05491022f4f29464daa1a1a7a916cc228e80447
+    new: 3efc4d4dcd61890a1143917f79e7295d0a89bd9d
