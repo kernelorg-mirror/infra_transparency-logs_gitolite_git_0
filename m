@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Sat, 16 Jul 2016 03:13:37 -0000
-Message-Id: <160433675242.22617.2741305694604082792@gitolite.kernel.org>
+Date: Sat, 16 Jul 2016 03:21:05 -0000
+Message-Id: <160433675249.22617.36197463819054801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,11 +12,8 @@ user: rostedt
 repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
   - ref: refs/heads/v3.14-rt-rebase
-    old: 4789b9f353674fadfb73020ba373317f50edc30c
-    new: 1a42977d74d9fa08e16422c3c2b60e655dd219a5
-  - ref: refs/tags/v3.14.73-rt78
-    old: 0000000000000000000000000000000000000000
-    new: 80db19ca377409a57361bbc2bb7777a2b74c418c
+    old: 1a42977d74d9fa08e16422c3c2b60e655dd219a5
+    new: 8eab5464c53d7f1a34c3aa835b258097d08880fc
   - ref: refs/tags/v3.14.73-rt78-rebase
-    old: 0000000000000000000000000000000000000000
-    new: c6ad14e571afcb9799f3bf2abd45cd84c1bec353
+    old: c6ad14e571afcb9799f3bf2abd45cd84c1bec353
+    new: 4437d63ac1a8eb6f29171dd868e86d8699e26412
