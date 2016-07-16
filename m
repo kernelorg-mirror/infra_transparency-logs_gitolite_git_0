@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Sat, 16 Jul 2016 13:35:13 -0000
-Message-Id: <160433675422.22617.6212647724511437170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sat, 16 Jul 2016 13:44:07 -0000
+Message-Id: <160433675433.22617.18341633567047175169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
   - ref: refs/heads/master
-    old: 5ff410afdd8c819e2e26cf4076c258673b14c4f1
-    new: a245b0627ecf73319b3a32672b42eda8916e6feb
+    old: 2b23c3a6e3eb2fba77eb35fdfa3d71a9aa3f33b7
+    new: b244c9fc251e14a083a1cbf04bef10bd99303a76
