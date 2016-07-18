@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 18 Jul 2016 07:38:20 -0000
-Message-Id: <160433676188.22617.13105226234732326801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 18 Jul 2016 08:16:53 -0000
+Message-Id: <160433676194.22617.3410414660737583358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/testing
-    old: 8e6ce7ebeb34f0992f56de078c3744fb383657fa
-    new: 1ba5bf993c6a3142e18e68ea6452b347f9cb5635
+  - ref: refs/heads/master
+    old: b2999c195bb5cec1a1c713f17c7f382bbcdb8b39
+    new: e7acf43024e95faa7460e77fe7e0fec2a3de582a
