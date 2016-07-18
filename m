@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 18 Jul 2016 02:36:55 -0000
-Message-Id: <160433676095.22617.17599982186910655736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Mon, 18 Jul 2016 04:41:03 -0000
+Message-Id: <160433676105.22617.8856127726571023962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/devel
-    old: 0b927c8e530da856743ec090e8dbe272a0ab8026
-    new: d42543996c0ea3347993aa797153c969d518011f
-  - ref: refs/tags/renesas-devel-20160718-v4.7-rc7
+  - ref: refs/heads/pstore/virtio-v1
     old: 0000000000000000000000000000000000000000
-    new: db30affc01de9cc5a45064fb23db5800fd8e7490
-  - ref: refs/heads/dt-for-v4.9
-    old: 0000000000000000000000000000000000000000
-    new: 1350f5e564381426a7eeb97aa134dafc321844fb
+    new: 101c8bd7acb1bed140ef5f27ce42bdb67a5abdc6
