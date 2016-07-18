@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 18 Jul 2016 15:51:34 -0000
-Message-Id: <160433676338.22617.15152529227286180661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/linux-kexec
+Date: Mon, 18 Jul 2016 16:54:35 -0000
+Message-Id: <160433676344.22617.10893362466436327992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/linux-kexec
 changes:
-  - ref: refs/heads/usb-testing
-    old: a1ca2c6b2924a602bb19dce7390a6e9604dd45bf
-    new: cb42b63d893d8d22d1739ddea0d86b10fd921aac
+  - ref: refs/tags/v4.7-rc6
+    old: 0000000000000000000000000000000000000000
+    new: b659fd7eb2387752f2742c9690b0146cd5188d63
+  - ref: refs/tags/v4.7-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2a8653d68222a365505e2bc7413aa8a340cfc199
