@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Mon, 18 Jul 2016 04:41:03 -0000
-Message-Id: <160433676105.22617.8856127726571023962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 18 Jul 2016 05:27:51 -0000
+Message-Id: <160433676116.22617.8550473584115544809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/pstore/virtio-v1
-    old: 0000000000000000000000000000000000000000
-    new: 101c8bd7acb1bed140ef5f27ce42bdb67a5abdc6
+  - ref: refs/heads/master
+    old: 858d68f10238fdd1ebdd0096f912f063e97c6766
+    new: bd25997d77730d0c6679883a899899a939c704b3
