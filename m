@@ -1,16 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 18 Jul 2016 08:45:45 -0000
-Message-Id: <160433676209.22617.10968119417503432543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Mon, 18 Jul 2016 09:15:39 -0000
+Message-Id: <160433676217.22617.14201608634733009759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/extcon-test
-    old: 7a4f5cc18145775b7ad88a2ad094b053a4c421b7
-    new: 754c12f1da2f044d2e9210ca67ea1d23384e5680
+  - ref: refs/heads/akpm
+    old: 45b6a5788679cb0cd68862d2de157242e4472e6b
+    new: 5655379dbef3c84ced5287dacdb74e907b9467cb
+  - ref: refs/heads/akpm-base
+    old: ec0cd938efba3d83414ee870aab028ac2308650a
+    new: f7203a7d92fb44300de1a6889caee8928a4ad93d
+  - ref: refs/heads/master
+    old: 084458fea6ce5a47d8e60267deb2c1396fbf4059
+    new: 7dd90b17d1d6c2ab80b45f824f1ce244cdc42f5c
+  - ref: refs/heads/stable
+    old: f97d10454e4da2aceb44dfa7c59bb43ba9f50199
+    new: 47ef4ad2684d380dd6d596140fb79395115c3950
+  - ref: refs/tags/next-20160418
+    old: e14e12634b9c6bb165744918f70796c7dc5ebb06
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20160718
+    old: 0000000000000000000000000000000000000000
+    new: 448ad974d325b4fc96dc4929b2ae27e5938b0bb8
