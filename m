@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 18 Jul 2016 22:28:51 -0000
-Message-Id: <160433676683.22617.142011803669166523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 18 Jul 2016 22:38:52 -0000
+Message-Id: <160433676693.22617.17391436895467155894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/pci
-    old: 269fe4c3ab0cf29329317eb868f8ec90ac761b41
-    new: 1e66115107e0ea86054f91d3336f361405b16621
-  - ref: refs/tags/for_autotest
-    old: 87beb37430b9086dc8d03faf288a9447c28ddfd5
-    new: 26ec4d110faae673c1ffb237bd72fe39f80e0565
-  - ref: refs/tags/for_autotest_next
-    old: 87beb37430b9086dc8d03faf288a9447c28ddfd5
-    new: 26ec4d110faae673c1ffb237bd72fe39f80e0565
-  - ref: refs/tags/for_upstream
-    old: 87beb37430b9086dc8d03faf288a9447c28ddfd5
-    new: 26ec4d110faae673c1ffb237bd72fe39f80e0565
+  - ref: refs/heads/next
+    old: f901cdae51369c5c8ad50bfb58bb4c020a9db8cd
+    new: a430a9797684c80a6568f94673942a75ad2da843
+  - ref: refs/heads/pu
+    old: 405cc0af10a9c93be8c285b3d331bd58c2b07f92
+    new: 213104a6beae51e7b61a05f116d2a29fa89c1209
