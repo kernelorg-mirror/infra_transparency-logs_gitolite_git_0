@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Mon, 18 Jul 2016 20:16:10 -0000
-Message-Id: <160433676446.22617.15184517233591431503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rusty/linux
+Date: Mon, 18 Jul 2016 20:41:10 -0000
+Message-Id: <160433676455.22617.3861315799452277150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: rusty
+repo: pub/scm/linux/kernel/git/rusty/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 7e01dad0469ba65e361e2161bf0a46053bc33352
-    new: 53af10835c6db9ab664c3f7684f03dce4d5278d0
-  - ref: refs/heads/kbuild
-    old: 5ee02af153661ed98b5ccdfb984d78e7a8881b56
-    new: db547ef1906400eb34682e43035dd4d81b9fdcfb
-  - ref: refs/heads/misc
-    old: 7a2358b3818691521c7df531415d1ea4d0398520
-    new: b7b2ee41f300b69c67c798df0cd5b8648bcb26a3
+  - ref: refs/heads/master
+    old: b75a2bf899b668b1d52de8846aafdbcf81349c73
+    new: 47ef4ad2684d380dd6d596140fb79395115c3950
+  - ref: refs/heads/modules-next
+    old: e2d1248432c4bc8b3e4cdfc13074acbce3a749cd
+    new: 9fc3d73bedc721f0b795dc65d1135a3d37187578
+  - ref: refs/heads/pending-rebases
+    old: 1d2e14065976ab800ce9bf913b2f19e6eb5d6c68
+    new: c7fb43d1e0e3e6bb88e16ac5d985920098c5a18d
