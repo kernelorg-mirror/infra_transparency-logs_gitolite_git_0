@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 18 Jul 2016 17:21:04 -0000
-Message-Id: <160433676386.22617.7948472841714355627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 18 Jul 2016 18:01:24 -0000
+Message-Id: <160433676397.22617.7228131358466599381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/dev-test
-    old: ed931044166edc9e935999d7c93eade6f0a2f2e8
-    new: c316708435b53448aee2ecec63fcfe495c2a49a9
+  - ref: refs/heads/queue
+    old: b76ac1d7dcf7dde628fa6418c4ed251d19208b00
+    new: 3a88bded203591d4683aacdbb65cd0f549bc58cb
