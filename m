@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Tue, 19 Jul 2016 01:42:44 -0000
-Message-Id: <160433676851.22617.9769539338251600817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Tue, 19 Jul 2016 03:30:47 -0000
+Message-Id: <160433676862.22617.7257863317268686178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/20160718-linker-table-v3
-    old: 0000000000000000000000000000000000000000
-    new: e36e68b9f46625a96d61f8cb42754b3d5288dc6f
+  - ref: refs/heads/fix-missing-of-node-put
+    old: 270696be7c6259c8924432287998553e9852d17e
+    new: 1537f23f922efe2be4f07e58f60028dab8d805ec
