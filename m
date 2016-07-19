@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 19 Jul 2016 18:06:13 -0000
-Message-Id: <160433677621.22617.10235648635049836110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 19 Jul 2016 18:07:49 -0000
+Message-Id: <160433677628.22617.12530709916393488659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/v4.9-armsoc/dts64
-    old: 2922f080551690099344c36adfb1f560ca4cd273
-    new: ed6fcaa5d361a5373515d673e7a8e002f717feb3
+  - ref: refs/heads/next
+    old: 40c4f8d27296428c894551c9e30d8016a2551116
+    new: 3a88bded203591d4683aacdbb65cd0f549bc58cb
