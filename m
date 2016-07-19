@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 19 Jul 2016 08:35:13 -0000
-Message-Id: <160433677135.22617.5836986005202668484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 19 Jul 2016 08:38:13 -0000
+Message-Id: <160433677141.22617.15110080030769969702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/next
-    old: 9acc317b183fdd3ed3bca218271875c0e808daae
-    new: 2a5f38fbe5f8eb8c5f926af1de1d8a7de5be7b51
+  - ref: refs/tags/mmotm-2016-07-18-16-40
+    old: 0000000000000000000000000000000000000000
+    new: 43a46cebd9a76d3695567262f0264510213ef450
