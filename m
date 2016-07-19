@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 19 Jul 2016 18:59:42 -0000
-Message-Id: <160433677684.22617.234112705374311655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Tue, 19 Jul 2016 19:49:20 -0000
+Message-Id: <160433677695.22617.11021779055683095408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/topic/diag_counters
+  - ref: refs/heads/20160719-linker-table-v3
     old: 0000000000000000000000000000000000000000
-    new: d3eff0922d3d33c208c11ca5f1c1ff11c3a08bf0
+    new: 67fc5616d3304c255f4db1784ea6e365e24bd71d
