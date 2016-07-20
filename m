@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 20 Jul 2016 14:04:28 -0000
-Message-Id: <160433678409.22617.2919449622455906268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 20 Jul 2016 14:44:07 -0000
+Message-Id: <160433678417.22617.2819513616490244716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/mm-vmscan-node-lru-oom-fix-v4r2
-    old: 0000000000000000000000000000000000000000
-    new: 369b605535fd85cd3a6e6f3dfd266cd17595bccf
+  - ref: refs/heads/master
+    old: c07f5d3da643329f38ff7c2ef2252723453dd9c4
+    new: 16dee78005be9908197c707393a3b6a61a14b4fb
