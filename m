@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Wed, 20 Jul 2016 10:15:17 -0000
-Message-Id: <160433678288.22617.14676924181615642731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 20 Jul 2016 10:25:07 -0000
+Message-Id: <160433678297.22617.13929585463900534927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/acpi/iort-smmu-v3
-    old: 14777bb3a0aecbaff74d9507504ceb8964ec2a09
-    new: 9beb7adda54688e07c5ab9d92d46f08723cbbc24
+  - ref: refs/heads/bxt-typec-pd-fixes
+    old: 1b7c22d3603f103c080d60ea658e4b064d490441
+    new: 7e568b5ef4f10b2b6d781ee777927542c1e3a77a
