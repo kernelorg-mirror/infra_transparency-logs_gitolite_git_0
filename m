@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Wed, 20 Jul 2016 01:32:25 -0000
-Message-Id: <160433678036.22617.10379759265327380131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 20 Jul 2016 01:54:41 -0000
+Message-Id: <160433678044.22617.10284864564101109183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next
-    old: d787be4092e27728cb4c012bee9762098ef3c662
-    new: 0e5313e2d4ef93bdf6c22dad647d28635b86472a
+  - ref: refs/heads/hwmon-next
+    old: ec9268ba1a96520015842f6cdf7c37f787ceeb12
+    new: 1bb6791e0a42fb8a9aaf0e70bcdbc44c9ea5fe0a
