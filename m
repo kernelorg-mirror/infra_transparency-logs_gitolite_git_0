@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Wed, 20 Jul 2016 14:44:07 -0000
-Message-Id: <160433678417.22617.2819513616490244716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Wed, 20 Jul 2016 15:11:14 -0000
+Message-Id: <160433678426.22617.7363372700595319751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: c07f5d3da643329f38ff7c2ef2252723453dd9c4
-    new: 16dee78005be9908197c707393a3b6a61a14b4fb
+  - ref: refs/heads/for-4.8
+    old: 01c292068e43e72091c22542df5f01b3c09714b2
+    new: 0516900adfa1955f91f1c310f9a2fa857949de1c
+  - ref: refs/heads/for-next
+    old: 2f599675f1919bb18ab6a9383d41e5aacabcd164
+    new: 667a077d0febf42f888fa2518b5fcef6a5d3ba9b
