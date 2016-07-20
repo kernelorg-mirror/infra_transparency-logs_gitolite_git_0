@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 20 Jul 2016 09:34:38 -0000
-Message-Id: <160433678281.22617.3212620882199458641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Wed, 20 Jul 2016 10:15:17 -0000
+Message-Id: <160433678288.22617.14676924181615642731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/master
-    old: f1f5f21ee664c232df1454a322f2570301ee1add
-    new: 78e7f78896f2c9cf1b2615c8c555a64dcd9d2642
+  - ref: refs/heads/acpi/iort-smmu-v3
+    old: 14777bb3a0aecbaff74d9507504ceb8964ec2a09
+    new: 9beb7adda54688e07c5ab9d92d46f08723cbbc24
