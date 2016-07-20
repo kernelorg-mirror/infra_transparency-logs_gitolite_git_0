@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Wed, 20 Jul 2016 19:44:30 -0000
-Message-Id: <160433678635.22617.3145714946282725303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Wed, 20 Jul 2016 20:32:08 -0000
+Message-Id: <160433678641.22617.6887122601514487395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/rtl8xxxu-devel
-    old: 32e8292a3222036b934aeebe5dbf13c729dc3dfe
-    new: 031c086dcd5e17bb1e792ba215c997adcb570844
+  - ref: refs/heads/for-next/kspp
+    old: b68ec830f205a94d941052b0ea3b2dea67c350a3
+    new: c802d8b16509a8d453e2b7eb8a77bb221ad3fd0d
