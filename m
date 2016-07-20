@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Wed, 20 Jul 2016 07:44:12 -0000
-Message-Id: <160433678195.22617.879263679220997194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Wed, 20 Jul 2016 08:05:36 -0000
+Message-Id: <160433678202.22617.590025857737164211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/docs/kernel/ksmap
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/master
-    old: dd9d68bc7ab857f7c8d828c0a4feabb80cbb107a
-    new: fb0c3b455ed2e0495a07b914efa738cc59bc2af5
+  - ref: refs/heads/intel
+    old: 4208c711f39f9cda3a6e16ab948b00282fe74a1a
+    new: a8f2d58a103646634ce685057c3996d3c902b5bc
