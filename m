@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Thu, 21 Jul 2016 19:01:07 -0000
-Message-Id: <160433679587.22617.8259476764288649775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Thu, 21 Jul 2016 19:42:21 -0000
+Message-Id: <160433679596.22617.16922002902888483960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: c922221e2522fd24f86e5a0de0bfba60b14353c0
-    new: 52209d6ee1183581e148791cf6ee4d60a0193b1d
+  - ref: refs/heads/linux-3.12.y
+    old: 1f3d0f528ecf863b11a0e594207ea925736cb791
+    new: a656195aeaa584cd4e8c896e3a54c3bad97bdbb0
