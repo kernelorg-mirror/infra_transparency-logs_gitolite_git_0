@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vishal/nvdimm
-Date: Thu, 21 Jul 2016 01:38:42 -0000
-Message-Id: <160433678896.22617.6309633887051504756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Thu, 21 Jul 2016 02:39:25 -0000
+Message-Id: <160433678904.22617.10682485162086773764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vishal
-repo: pub/scm/linux/kernel/git/vishal/nvdimm
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/ars-ondemand
-    old: e306badb456e7019cd8448dc1b78dbbc81765dd8
-    new: 03a71f13f5daff36569ad9b9615399f9042ac64e
+  - ref: refs/heads/n950-bluetooth
+    old: 0bc98e9fdc1ab5dc28e193917500f9327e6062ad
+    new: f0273f168418a633fc9ada8c831461c306cdc62d
