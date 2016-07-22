@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Fri, 22 Jul 2016 07:47:35 -0000
-Message-Id: <160433679963.22617.13659838427138252760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/qemu/amit/migration
+Date: Fri, 22 Jul 2016 07:58:16 -0000
+Message-Id: <160433679971.22617.7546927249389026102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: amit
+repo: pub/scm/virt/qemu/amit/migration
 changes:
-  - ref: refs/heads/features
-    old: 64a40c84001e55001a4d80496b6b56e4d04e4360
-    new: 55d1544ea11e98e1012d7bf1734e2d79146d7827
+  - ref: refs/tags/migration-for-2.7-6
+    old: 0000000000000000000000000000000000000000
+    new: dc21b046ee550659c550f7d5013a3377bc0efa00
