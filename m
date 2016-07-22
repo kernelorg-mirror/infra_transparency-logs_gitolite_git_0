@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
-Date: Fri, 22 Jul 2016 04:22:31 -0000
-Message-Id: <160433679848.22617.2224429351098315774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 22 Jul 2016 04:22:32 -0000
+Message-Id: <160433679855.22617.15507626475654827439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/linux-xfs
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/for-next
-    old: dc4113d2433e01b06685743552d99573c9d470f3
-    new: f2bdfda9a1c668539bc85baf5625f6f14bc510b1
-  - ref: refs/heads/xfs-4.8-misc-fixes-4
-    old: 0000000000000000000000000000000000000000
-    new: 72ccbbe154fc307c98153725822be515fc0326d3
+  - ref: refs/heads/extcon-test
+    old: faecaca03649ed12c184f1dd0f576c9883850208
+    new: d6d0ee22ac6bfc790df03d3ab0e2b6e2aaeebb29
