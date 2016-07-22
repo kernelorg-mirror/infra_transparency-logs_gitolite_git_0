@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Fri, 22 Jul 2016 00:41:03 -0000
-Message-Id: <160433679798.22617.18261096885672533820@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 22 Jul 2016 00:42:20 -0000
+Message-Id: <160433679809.22617.3159161979030962197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: mturquette
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/20160721-linker-table-v3-try2
-    old: 0000000000000000000000000000000000000000
-    new: 6bcec66516bb1da727ec5e5858a391574e25396f
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 7d16d79588c6bb96dcb366756337a30099844f29
+    new: 2780cb9a7c1bd8e7cd8d25d990d8ce0a741f8570
