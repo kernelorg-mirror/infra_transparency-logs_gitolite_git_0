@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Fri, 22 Jul 2016 09:21:42 -0000
-Message-Id: <160433680033.22617.10449915831851732587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 22 Jul 2016 10:01:11 -0000
+Message-Id: <160433680040.22617.5069759011567078765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/extcon-test
-    old: 80a6bb9b2c0e4abfb82c46f07e443aa46a0fe515
-    new: a2325b6b9e7aef1e80f1980396c4cf7c53d1fff7
+  - ref: refs/heads/master
+    old: 81dc0365cfa7bc7c08a0e44d9ee04964df782e19
+    new: 87dcdebd6beb54f183ae874664ba47bf071ebf95
