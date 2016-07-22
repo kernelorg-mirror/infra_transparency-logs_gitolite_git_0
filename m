@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Fri, 22 Jul 2016 07:58:16 -0000
-Message-Id: <160433679971.22617.7546927249389026102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 22 Jul 2016 08:15:46 -0000
+Message-Id: <160433679978.22617.12201900014581306089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/tags/migration-for-2.7-6
+  - ref: refs/tags/mmotm-2016-07-21-15-11
     old: 0000000000000000000000000000000000000000
-    new: dc21b046ee550659c550f7d5013a3377bc0efa00
+    new: e756e2824c7696ccdd28ad5a6819b58153de417a
