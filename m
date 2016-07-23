@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Sat, 23 Jul 2016 00:22:09 -0000
-Message-Id: <160433680622.22617.7896425866580795671@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Sat, 23 Jul 2016 03:10:40 -0000
+Message-Id: <160433680629.22617.12699660351229887535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/dev-test
-    old: e4b41bd4bd2575f18e30ee8d7be09da6150105da
-    new: 9995ad759d298c4aec740ec24844771596945c28
+  - ref: refs/heads/linus
+    old: 81dc0365cfa7bc7c08a0e44d9ee04964df782e19
+    new: 87dcdebd6beb54f183ae874664ba47bf071ebf95
