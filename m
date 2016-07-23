@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Sat, 23 Jul 2016 16:59:02 -0000
-Message-Id: <160433680768.22617.3048914814037882610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sat, 23 Jul 2016 17:18:00 -0000
+Message-Id: <160433680776.22617.3157548135731525094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-testing
-    old: bdd20132c624a976f88b108ff37c7481c6f33e70
-    new: 54cc07a761deb38318aca64ddf07fc45157c85e0
+  - ref: refs/heads/master
+    old: b244c9fc251e14a083a1cbf04bef10bd99303a76
+    new: 4c47eb1c18c38b755eb4894a6ca38f834de3ec23
