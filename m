@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 23 Jul 2016 09:56:32 -0000
-Message-Id: <160433680719.22617.9671743498406084940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
+Date: Sat, 23 Jul 2016 10:32:09 -0000
+Message-Id: <160433680728.22617.2341765803809365561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: pablo
+repo: pub/scm/linux/kernel/git/pablo/nf-next
 changes:
-  - ref: refs/heads/smp/hotplug
-    old: 484afa6961eb9409ea120b38397e6883696d8aa6
-    new: cd894f149732a06ba4b2ccdc4cb86edf7ff68620
+  - ref: refs/heads/master
+    old: 6e1f760e13c75eb0c21c75c6eed918e25b54cd07
+    new: 4b512e1c1f8de6b9ceb796ecef8658e0a083cab7
