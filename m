@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Sat, 23 Jul 2016 12:04:23 -0000
-Message-Id: <160433680745.22617.13362226621563796575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sat, 23 Jul 2016 14:42:37 -0000
+Message-Id: <160433680753.22617.15871430464191332541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-next
-    old: 846469dbbc345434f1b7af06649fde03196842c0
-    new: 81754357770ebd900801231e7bc8d151ddc00498
+  - ref: refs/heads/master
+    old: 276b8c77c3e4838f574d37e25ec8ba52d0418475
+    new: 970a7a2e13ff2209e64d5cfccd524c70c12a72fb
