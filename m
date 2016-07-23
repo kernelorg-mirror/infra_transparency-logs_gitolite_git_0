@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Sat, 23 Jul 2016 10:32:38 -0000
-Message-Id: <160433680737.22617.14358818227790317964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 23 Jul 2016 12:04:23 -0000
+Message-Id: <160433680745.22617.13362226621563796575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/next
-    old: b1a4e336d5004ceeb90f47f517a8783f925dc9f3
-    new: 766917e3de975cfb3b0dbd6cf21aab74d14a040f
-  - ref: refs/heads/topic/dmaengine_cleanups
-    old: e2e2e4ee38bb377ca2b6548fe1b8c528151a908d
-    new: 184ff2aa3c0ba7f1cd44ed7e8d766e12e43694e2
+  - ref: refs/heads/for-next
+    old: 846469dbbc345434f1b7af06649fde03196842c0
+    new: 81754357770ebd900801231e7bc8d151ddc00498
