@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 24 Jul 2016 13:20:03 -0000
-Message-Id: <160433681061.22617.4670947254190565528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Sun, 24 Jul 2016 13:30:43 -0000
+Message-Id: <160433681067.22617.1844678018690052362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/fixes-togreg-post-rc1
-    old: c49b46451c9b62881abc90fd043149ec29785642
-    new: 2deeda7c2b91c639c5ee598bf06a94207be130f0
+  - ref: refs/heads/master
+    old: 00b6caf09b020e040ecae87a299d9578b094b754
+    new: 15365ff519461cce65399a48d05dd511ed5db282
