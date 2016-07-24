@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 24 Jul 2016 12:24:48 -0000
-Message-Id: <160433681025.22617.6710798476864803360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 24 Jul 2016 13:19:21 -0000
+Message-Id: <160433681033.22617.8834402124947368988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: d43affeeb8b8517e5742c717bfa4070c3e115e40
-    new: a4823bbffc969b9ae6ef618ac3e66334bf6511b0
+  - ref: refs/heads/fixes-togreg-post-rc1
+    old: e78417309729bd87cc8339a30e322a1100aa4aae
+    new: c49b46451c9b62881abc90fd043149ec29785642
