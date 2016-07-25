@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 25 Jul 2016 19:59:07 -0000
-Message-Id: <160433682916.22617.13835513883777920533@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 25 Jul 2016 19:59:43 -0000
+Message-Id: <160433682928.22617.16092118276980928639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/dev-test
-    old: 9995ad759d298c4aec740ec24844771596945c28
-    new: e23239a00758561b0eec4832e82eea6b9784745d
+  - ref: refs/tags/for-v4.8
+    old: 0000000000000000000000000000000000000000
+    new: 521aa25a91e58e4748417f7b431753540483e8f9
