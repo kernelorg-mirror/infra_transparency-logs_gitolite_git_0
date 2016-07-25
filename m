@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 25 Jul 2016 14:08:53 -0000
-Message-Id: <160433682301.22617.11357568585754723546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 25 Jul 2016 14:22:39 -0000
+Message-Id: <160433682312.22617.15186795031265007790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/devel
-    old: 76213e951eebd3caa8ee2d11c2c7ebf1c6041dd8
-    new: ff009f1b4819c41057b261aa349b3e02b0140a33
-  - ref: refs/heads/master
-    old: 47ef4ad2684d380dd6d596140fb79395115c3950
-    new: dd9506954539dcedd0294a065ff0976e61386fc6
-  - ref: refs/heads/next_master
-    old: 7dd90b17d1d6c2ab80b45f824f1ce244cdc42f5c
-    new: f7d63d99206b9ea674b6869f01ab68d651c717a2
+  - ref: refs/heads/for-4.8/drivers
+    old: 5a0f18855918298726b91798d3562f94a139f381
+    new: 1f0d3bb02785f698dc273b9006a473194c32f874
+  - ref: refs/heads/for-4.8/regulator
+    old: 69e593ab9acd5eb7b30a24a80e4b8a6c777a7278
+    new: 58fd822b2e344edae6b4dbc09b19bd0c4a2f8f60
+  - ref: refs/heads/for-next
+    old: 9637e7e0403af9e92fc354fbd78af90d24bb3c92
+    new: c5949c29e3ddd05b644e9d0c403470584962f17a
