@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 25 Jul 2016 12:13:21 -0000
-Message-Id: <160433682224.22617.16813134124452597873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Mon, 25 Jul 2016 12:35:47 -0000
+Message-Id: <160433682235.22617.7795484790752660136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: dvrabel
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/strings/usb_base
-    old: 0000000000000000000000000000000000000000
-    new: b6740f262d3497ec97afd70a2d911c3cc416f87b
+  - ref: refs/heads/for-linus-4.8
+    old: aea305e11f7a7af12aa2beb7c7e053a338659c49
+    new: ee42d665d3f5db975caf87baf101a57235ddb566
