@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 25 Jul 2016 15:22:35 -0000
-Message-Id: <160433682411.22617.8994297701298639702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Mon, 25 Jul 2016 15:25:41 -0000
+Message-Id: <160433682422.22617.8611132852550831119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/tags/asoc-v4.8
-    old: 0000000000000000000000000000000000000000
-    new: a808364fa0ef4b7990ffd371ed8d7673db1e413e
+  - ref: refs/heads/next
+    old: bc6e082f7a4bec4efde100b5b6528f5a2ea82106
+    new: 0678ca5146e153eed965a911db7b31bfdb65ef44
