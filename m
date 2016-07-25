@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 25 Jul 2016 06:16:00 -0000
-Message-Id: <160433681781.22617.15788875606326243546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 25 Jul 2016 06:24:45 -0000
+Message-Id: <160433681789.22617.11539247635332038096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 6f9bfbf3e7da5b1038f3785fc3511c140e190aae
-    new: f7d63d99206b9ea674b6869f01ab68d651c717a2
-  - ref: refs/tags/next-20160725
-    old: 0000000000000000000000000000000000000000
-    new: 053b5048369c12699e0963c1882086c761d7e037
-  - ref: refs/tags/v4.7
-    old: 0000000000000000000000000000000000000000
-    new: 5563368c573d2a245d14737b9ff32dcdee4126dc
+    old: bfe9b9d2df669a57a95d641ed46eb018e204c6ce
+    new: bc0c419e0b4398424ccc9a92e2db6960413d1559
