@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Mon, 25 Jul 2016 14:23:55 -0000
-Message-Id: <160433682323.22617.598807974497658889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 25 Jul 2016 14:29:34 -0000
+Message-Id: <160433682334.22617.11115053862671230026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-next
-    old: c5949c29e3ddd05b644e9d0c403470584962f17a
-    new: 53de7c26ded7f5e954bfc202dffc43c0dd165337
-  - ref: refs/heads/for-4.8/mfd
-    old: 0000000000000000000000000000000000000000
-    new: 2b66bd692c40034d42d905f37f7f20c3540f185e
+  - ref: refs/heads/upstream
+    old: 47ef4ad2684d380dd6d596140fb79395115c3950
+    new: dd9506954539dcedd0294a065ff0976e61386fc6
