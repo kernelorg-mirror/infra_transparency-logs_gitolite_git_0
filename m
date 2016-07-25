@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Mon, 25 Jul 2016 18:31:53 -0000
-Message-Id: <160433682836.22617.4829831171500826383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 25 Jul 2016 18:47:47 -0000
+Message-Id: <160433682847.22617.10916146184634936860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/for-linus-4.8-ofs1
+  - ref: refs/heads/kvm-arm64/vgic-fail
     old: 0000000000000000000000000000000000000000
-    new: 146946ddeca7daf1fcaae347ace961879fc1f803
+    new: 606d2d22156084ba719f7acec220f2a124b660be
