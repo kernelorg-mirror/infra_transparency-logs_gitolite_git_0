@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Mon, 25 Jul 2016 22:51:32 -0000
-Message-Id: <160433683189.22617.2492709309589306832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Mon, 25 Jul 2016 23:52:26 -0000
+Message-Id: <160433683200.22617.16888465117814178466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/master
-    old: e826d12ffe177944af24d4aa5e28a7d57b92f175
-    new: b344903d2c63eb1ce0bab8dcafe07bb4934b0fd8
+  - ref: refs/heads/hugeext4/v1
+    old: 3feee8718218d4f6ce8b958db35ecfcea5cd42da
+    new: d7833ea622837354a09d123b353abfbf9c917e26
+  - ref: refs/tags/v4.7-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 284561c2e0216e12c426ea1db27b2a30189e729c
+  - ref: refs/tags/v4.7-rc6
+    old: 0000000000000000000000000000000000000000
+    new: b659fd7eb2387752f2742c9690b0146cd5188d63
+  - ref: refs/tags/v4.7-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2a8653d68222a365505e2bc7413aa8a340cfc199
