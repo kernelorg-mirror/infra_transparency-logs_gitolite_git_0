@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 26 Jul 2016 07:47:51 -0000
-Message-Id: <160433683459.22617.1129466046350912948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 26 Jul 2016 08:11:41 -0000
+Message-Id: <160433683469.22617.16515471937400059042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/renesas/vsp1/uds
-    old: 096fced403e5eb6f6bcf22a0fcfe94e4a0674bff
-    new: fad9290c4ae0845cd78acf0a1821863c13aa1206
+  - ref: refs/heads/auto-latest
+    old: 0000000000000000000000000000000000000000
+    new: 2ed8151a93bc29e34e76c523694add1651b457e7
