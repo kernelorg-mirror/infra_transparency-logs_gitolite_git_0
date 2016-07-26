@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Tue, 26 Jul 2016 12:51:10 -0000
-Message-Id: <160433683569.22617.14329376671732190146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 26 Jul 2016 13:15:09 -0000
+Message-Id: <160433683577.22617.7747049034473001192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/fences
-    old: f4d58aaf5d13993b569fc28291dc561b62ad3258
-    new: baa7710a0be2f93c9cf24695dc4d5a593a4f2054
+  - ref: refs/heads/bxt-backport-yocto
+    old: 0000000000000000000000000000000000000000
+    new: 989869f3703627092fe61c07e4c8d12037544800
