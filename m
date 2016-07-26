@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 26 Jul 2016 15:59:54 -0000
-Message-Id: <160433683878.22617.9416172053272037949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 26 Jul 2016 16:00:24 -0000
+Message-Id: <160433683885.22617.2328049539702192278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 374db42b3cf9231a439894faf3c9355d88fb2b66
-    new: 2a028f25f205226f279de172facc3c2b6afaf850
-  - ref: refs/tags/ath-201607261549
-    old: 0000000000000000000000000000000000000000
-    new: 2a028f25f205226f279de172facc3c2b6afaf850
+  - ref: refs/heads/next
+    old: cde07f453bedd529c9ab7d57535e45f7e90a5c83
+    new: d78388dbec256b179f1c42e714cf4acf630067c6
