@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Wed, 27 Jul 2016 13:50:28 -0000
-Message-Id: <160433684983.22617.13746914929233645288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Wed, 27 Jul 2016 13:57:06 -0000
+Message-Id: <160433684990.22617.11989355234407425966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/tags/media/v4.8-4
-    old: d54d4b67cc2e792a1ccad959e4b8112814e6b4b6
-    new: 6188a2b867a96b16d5b5d171cb65e487f889992b
+  - ref: refs/heads/master
+    old: 15365ff519461cce65399a48d05dd511ed5db282
+    new: 5e9b9857f9c753bf176a57e22ee549e410beeb27
