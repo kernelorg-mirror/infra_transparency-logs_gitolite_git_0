@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Wed, 27 Jul 2016 04:15:34 -0000
-Message-Id: <160433684537.22617.471677588159817880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 27 Jul 2016 04:36:29 -0000
+Message-Id: <160433684545.22617.2482760826489785452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 2caf9a321867662dc195bef5fa214a03ba8fd070
-    new: 6721ab08bd2772da9f3aa1ae7b46b7cb5c0e8308
+  - ref: refs/heads/4.8/scsi-queue
+    old: 0cb621aa619a2e954518a74efa7ecc5cd811c154
+    new: d242e6680e81cea0343bd93ba862efa70a91a56c
