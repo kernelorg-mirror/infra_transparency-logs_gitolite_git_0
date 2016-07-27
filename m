@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
-Date: Wed, 27 Jul 2016 09:06:09 -0000
-Message-Id: <160433684864.22617.11830941422397827894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Wed, 27 Jul 2016 09:08:47 -0000
+Message-Id: <160433684871.22617.11376102307835741925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/wagi/linux
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/heads/complete_all-2
-    old: 1740ac4e87ba50125ae5aa115181370cf7529b38
-    new: 4265621090c6d2330da15ddc45abef9dfd2a1eec
+  - ref: refs/tags/media/v4.8-3
+    old: 0000000000000000000000000000000000000000
+    new: 49f99e8f862d80d5351d3335ee17ae68028ea321
