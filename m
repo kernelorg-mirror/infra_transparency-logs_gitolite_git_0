@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 27 Jul 2016 17:48:31 -0000
-Message-Id: <160433685337.22617.7752848097534299708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Wed, 27 Jul 2016 17:52:34 -0000
+Message-Id: <160433685344.22617.2264955531102110019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/master
-    old: 0e06f5c0deeef0332a5da2ecb8f1fcf3e024d958
-    new: ba4f67899f9b3091744da4a4ce4057123ed02c4e
+  - ref: refs/tags/md/4.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0e5313e2d4ef93bdf6c22dad647d28635b86472a
