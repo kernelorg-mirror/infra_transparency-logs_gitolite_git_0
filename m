@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 27 Jul 2016 07:16:50 -0000
-Message-Id: <160433684815.22617.9407846465656880000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 27 Jul 2016 07:27:01 -0000
+Message-Id: <160433684826.22617.7292524330949289975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/for-next/core
-    old: b9c220b589daaf140f5b8ebe502c98745b94e65c
-    new: fd6380b75065fd2ff51b5f7cbbe6be77d71ea9c7
-  - ref: refs/heads/master
-    old: e65805251f2db69c9f67ed8062ab82526be5a374
+  - ref: refs/heads/features
+    old: 55d1544ea11e98e1012d7bf1734e2d79146d7827
+    new: 370fc4a8d9f861f3920ede4f3fffd7d3449d7999
+  - ref: refs/heads/fixes
+    old: 22d5adf7dff2ed08376d2e92cec609744ace71cd
     new: 0e06f5c0deeef0332a5da2ecb8f1fcf3e024d958
-  - ref: refs/tags/arm64-upstream
-    old: 465807a8ff39851f3d3f1cbe2fcb2d521d129906
-    new: ea9ce2488f3f1434e320a9a18adb321c481c9274
+  - ref: refs/heads/for-linus
+    old: 64a40c84001e55001a4d80496b6b56e4d04e4360
+    new: 0e06f5c0deeef0332a5da2ecb8f1fcf3e024d958
+  - ref: refs/heads/master
+    old: 47ef4ad2684d380dd6d596140fb79395115c3950
+    new: 0e06f5c0deeef0332a5da2ecb8f1fcf3e024d958
