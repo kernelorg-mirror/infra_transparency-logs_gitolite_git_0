@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Thu, 28 Jul 2016 03:37:19 -0000
-Message-Id: <160433685823.22617.16167335882617090470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
+Date: Thu, 28 Jul 2016 04:12:59 -0000
+Message-Id: <160433685831.22617.9667387734024090239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/random
 changes:
-  - ref: refs/heads/for-linus
-    old: fe93232ed4d6c5445693e7ab32bd638e5d5571ce
-    new: 002d2f01f13f1671d771e1493a3405ed4986694d
+  - ref: refs/heads/dev
+    old: 86a574de4590ffe6fd3f3ca34cdcf655a78e36ec
+    new: 59b8d4f1f5d26e4ca92172ff6dcd1492cdb39613
