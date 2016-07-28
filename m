@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Thu, 28 Jul 2016 12:30:06 -0000
-Message-Id: <160433686123.22617.1065199353550847061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Thu, 28 Jul 2016 13:08:30 -0000
+Message-Id: <160433686133.22617.11926913574461130308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/v4.7.x
-    old: 696ee3c4cc7a02aa5fd2d6e28fee6f187843198e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/net-next-ipsec-offload-api2
+    old: 0000000000000000000000000000000000000000
+    new: 22bf1c9847dc819f0d8176d0b6dcde3657e7abae
