@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Thu, 28 Jul 2016 17:45:52 -0000
-Message-Id: <160433686329.22617.3753034248745648166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 28 Jul 2016 17:46:01 -0000
+Message-Id: <160433686340.22617.15221368092358409692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,68 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/i2c
-    old: d4ef930638086aa40d14f245799cf7c56aaa91ff
+  - ref: refs/heads/fix/da9053
+    old: 707319b60ade4fefa4fc31138f4147f2a5abb88b
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/iopoll
-    old: 08188ba8822163922e6b9c600095d21ce02f6a84
+  - ref: refs/heads/fix/s2mps11
+    old: 04c16b84e49a6d609c88f4f5523237ece3612b74
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/irq
-    old: ccc12561926c0bef9a40865db93b926a0927e93f
+  - ref: refs/heads/topic/act8865
+    old: 842a8824274de3fbbc8e230355d5c75237453bf5
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/maintainers
-    old: 9398a639c8b175460828ee7c45e6b7a4c3f586b9
+  - ref: refs/heads/topic/axp20x
+    old: 636e2a39cf904946a0e062bc05445149b366ba2e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/can-change-voltage
+    old: fc1e1c4a249e8bf0aff68576fad776dd5adc0562
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/da9210
+    old: 2d0cf04ce166581c617f8943a116587a730f40b6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/da9211
+    old: 7524c1cebc0a4e2ab186fcb5f87116f3d9018ee4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fixed
+    old: f5a6d3516362f85d6a07e930bc10cd4b59f306c7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/headers
+    old: c8a28a0dbeef7b8ac459dd84e6580b9e7602e754
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/lp837x
+    old: 4335f6537a62df50c049427134fe07d9bc6354ab
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/max8973
+    old: d0abd6f5f5eac758f4bcf4001f6cc377320ebc84
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/mt6323
+    old: 634f41dcecc9dfe4d74420789b0a54f382aa45ea
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/mt6397
+    old: 056925132722312d9ca7fa686138b87b24b7c04c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/of
+    old: a0f78bc89c0396d14b6102c6f72485e14c8821f3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pfuze100
+    old: 7eeeab8c02c546207be971283adfca1ebf18e387
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/pwm
+    old: c2588393e6315ab68207323d37d2a73713d6bc81
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qcom-smd
+    old: b7a8524cfae0b3bde80be38c171e4ecac8ba527e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/qcom-spmi
+    old: 919163f6362ac23138d31fc8befdd52e5d7e488d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rn5t618
+    old: 10d832d607c621c101922442f4771737296e1241
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/tps65218
+    old: 3fb2ef111d6f799f3da8860c1a90ef3d9c36ea55
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/twl
+    old: 2ac1ea2c4a8c714d8994ce35d0f6f9fec5e8cdc5
     new: 0000000000000000000000000000000000000000
