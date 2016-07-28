@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/binfmt_misc
-Date: Thu, 28 Jul 2016 02:30:48 -0000
-Message-Id: <160433685803.22617.2882778066598434398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 28 Jul 2016 03:14:36 -0000
+Message-Id: <160433685813.22617.1320965236237843839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/binfmt_misc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/binfmt-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: e8fbf5685095159ab66bdbabe697e7a67d54de9f
+  - ref: refs/heads/master
+    old: 8448cefe499a45222430ebbcabcd9e26369895c3
+    new: 194dc870a5890e855ecffb30f3b80ba7c88f96d6
