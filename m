@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Fri, 29 Jul 2016 10:02:43 -0000
-Message-Id: <160433686894.22617.16490963072030847081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 29 Jul 2016 10:20:42 -0000
+Message-Id: <160433686903.22617.7321999912502698346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: 33688abb2802ff3a230bd2441f765477b94cc89e
-    new: c624c86615fb8aa61fa76ed8c935446d06c80e77
+  - ref: refs/heads/overlayfs-next
+    old: e9c5d5a5b27213d7b48e92f75949b0e40cadd5a1
+    new: b92a89750dba48ec503b6ae87941e7518b6e7e46
