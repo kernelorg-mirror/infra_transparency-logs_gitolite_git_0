@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Fri, 29 Jul 2016 05:39:55 -0000
-Message-Id: <160433686823.22617.9868983545162073447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Fri, 29 Jul 2016 06:43:03 -0000
+Message-Id: <160433686830.22617.16213759409393495127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/net-next-ipsec-offload-api2
-    old: 22bf1c9847dc819f0d8176d0b6dcde3657e7abae
-    new: 59e893ea1a9d4c5388db110dc0a8c4afe05c2283
+  - ref: refs/heads/devel
+    old: ff009f1b4819c41057b261aa349b3e02b0140a33
+    new: eac067172e3887143401b1bfab5f2eae2fb3cd71
