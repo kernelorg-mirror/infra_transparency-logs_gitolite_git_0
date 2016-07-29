@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Fri, 29 Jul 2016 09:01:21 -0000
-Message-Id: <160433686879.22617.3917272193324800098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Fri, 29 Jul 2016 10:02:26 -0000
+Message-Id: <160433686886.22617.3714649428936524745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/v4.5-aa2.8-out-of-tree
-    old: 0000000000000000000000000000000000000000
-    new: 018c26a9d917d67d157b0ee5c9113c080ca44760
+  - ref: refs/heads/for-linus
+    old: 13652b7e803792fbc8216a17bbb9707f96f968e0
+    new: 55f1cf83d5cf885c75267269729805852039c834
