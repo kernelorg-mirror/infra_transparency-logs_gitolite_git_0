@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 29 Jul 2016 04:43:58 -0000
-Message-Id: <160433686816.22617.6397194056561361510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Fri, 29 Jul 2016 05:39:55 -0000
+Message-Id: <160433686823.22617.9868983545162073447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/master
-    old: d4e661a48572b90ab727149e2f2ec087380a573b
-    new: d4cef4349fe6295725447473a6f7af6a7d2d7f8d
-  - ref: refs/tags/next-20160729
-    old: 0000000000000000000000000000000000000000
-    new: f136c73acf430b1d647b0a737abcd55d6c7278c1
+  - ref: refs/heads/net-next-ipsec-offload-api2
+    old: 22bf1c9847dc819f0d8176d0b6dcde3657e7abae
+    new: 59e893ea1a9d4c5388db110dc0a8c4afe05c2283
