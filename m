@@ -1,97 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 01 Aug 2016 10:18:46 -0000
-Message-Id: <160433689069.22617.16125494446184999798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Mon, 01 Aug 2016 10:19:20 -0000
+Message-Id: <160433689079.22617.13299009403075838787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/fix/locking
-    old: ef4d96ec4ad947360f48677b6007a4c77953b090
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pax2xx
-    old: 152bc19e2fc2b7fce7ffbc2a9cea94b147223702
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rockchip
-    old: 5185a81c02d4118b11e6cb7b5fbf6f15ff7aff90
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bfin-sport
-    old: eac9837f87017c7a3a6c0a8908fdda66f7f9c076
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bfin5xx
-    old: 9b96f0704b5ad75ef26085d03934bee21d3362f0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/clps711x
-    old: ea2ff61ba3f8239483f5cd823ac0113d194b469f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/doc
-    old: 0fb7620fba7feb977a5138f8d7f6b42514f81ea9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dt
-    old: a777059a3fc13f51e91442ccf043c8e3bcd1c48f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/flash-dma
-    old: f4502dd1da9b060a49d539eb754ff86cb97b89f0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: ff1ba3dac08eb10bd096d799430e5d1494f2ddfb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/loopback
-    old: b7ddfb9f496e23eafccd1d630f25b68f105e0ee8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/maintainers
-    old: 87306eb7008ac87940c13c200ace585f7c860042
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/mpc52xx-psc
-    old: ac96b737cdec77023bf2ead142a3875174af0c7a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/octeon
-    old: 63d49afefc87d1503956185e94fad43140c2ba9e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap2-mcspi
-    old: 0ba1870f886501beca0e2c19ec367a85ae201ea8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/orion
-    old: 57c624ae1c0aa631f11768992a74998c531a7fee
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pic32
-    old: 57c2b0ddd14d8831cbaab855373fe8797812ea53
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: ca80ef718b12eebe247b776d4b97a5e571bb489d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rockchip
-    old: aa29ea3df27dbba19ef59023d0f7330f2fdc58ae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: 0dbe70a1feb411d17fbcf8e73d61e6c7f33fda72
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh
-    old: 38e099208c80b2617015385fe821b68a64757008
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: a6802cc05f9e48e86bc3f9f056c74a69dc5e37fa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev
-    old: cf9f4327a306be58df6c0b3817d7ef06a2a3da03
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sunxi
-    old: 0b06d8cf4f9307887d52776d77bdbc8d6dd9d98d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ti-qspi
-    old: 77cca63acc444d0eee66d3631659831b6339c95e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/topcliff-pch
-    old: 0d35773979b9c0925edfefeaac173bbeafc83d94
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/txx9
-    old: b43afff7dc3719612dd5140fe2b0357ae1faf9b7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/xilinx
-    old: d33648478501407267557b1bf6897169625f4178
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/might-rebase/net-sched-qdiscs
+    old: 429156506e2c949a77ce0b84f7b5e49e35cc5be6
+    new: 10f32f8087db018cd9cde4fde894864920f0e96f
