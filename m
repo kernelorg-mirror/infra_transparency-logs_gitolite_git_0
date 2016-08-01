@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 01 Aug 2016 21:27:56 -0000
-Message-Id: <160433689648.22617.17214184414245050441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 01 Aug 2016 21:36:05 -0000
+Message-Id: <160433689656.22617.3653837992966008840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/lkdtm-v4.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: f035442ff51622831e2e1a8782c5cab79c7fed78
+  - ref: refs/tags/armsoc-arm64
+    old: 3780f091afd55b42669cf1ba1e62bd3c4407b831
+    new: 6812a75869cdf15efe84394161652599e6321e54
