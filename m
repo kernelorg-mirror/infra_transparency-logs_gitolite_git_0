@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 02 Aug 2016 21:23:53 -0000
-Message-Id: <160433690518.22617.6540608633531258039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Tue, 02 Aug 2016 21:25:00 -0000
+Message-Id: <160433690525.22617.787178216480898230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/features
-    old: e64a5470dcd2900ab8f8f83638c00098b10e6300
-    new: 44cee85a8824464e7e951e590243c2a85d79c494
-  - ref: refs/heads/fixes
-    old: bad60e6f259a01cf9f29a1ef8d435ab6c60b2de9
-    new: 44cee85a8824464e7e951e590243c2a85d79c494
-  - ref: refs/heads/for-linus
-    old: e64a5470dcd2900ab8f8f83638c00098b10e6300
-    new: 44cee85a8824464e7e951e590243c2a85d79c494
   - ref: refs/heads/master
-    old: bad60e6f259a01cf9f29a1ef8d435ab6c60b2de9
-    new: 44cee85a8824464e7e951e590243c2a85d79c494
+    old: c1f9846dca7df2bfd37f0279092a5887913bf342
+    new: 550beaad94a11beef70dfb4057797ff8800c8a72
