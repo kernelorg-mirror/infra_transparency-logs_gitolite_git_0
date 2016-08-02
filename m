@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 02 Aug 2016 17:20:41 -0000
-Message-Id: <160433690320.22617.14589766416755468345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 02 Aug 2016 17:42:17 -0000
+Message-Id: <160433690327.22617.4914076378868785262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 059b61f219b15db434eddc2207b876c6a0bad6c0
-    new: 9bbefaa2056e8551805bbf8915adbc81cedd68e8
+  - ref: refs/heads/dm-4.7-mpath-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 7b2665ab37ee4717f84841d28c9121bc6731f799
