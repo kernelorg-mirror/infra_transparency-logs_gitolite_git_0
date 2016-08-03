@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Wed, 03 Aug 2016 20:38:46 -0000
-Message-Id: <160433691574.22617.296812823593383690@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 03 Aug 2016 20:45:33 -0000
+Message-Id: <160433691583.22617.8368981283624511383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/master
-    old: 4245ca567d4a29623bd5bae8c6a94e53f1b19594
-    new: a92bcaae230cf3a85c3ffff7f2568bd98d659851
+  - ref: refs/heads/for-linus-4.8-merged
+    old: 0000000000000000000000000000000000000000
+    new: d3a4137661931316e8d71df2946405c30d8306e3
