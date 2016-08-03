@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 03 Aug 2016 19:13:59 -0000
-Message-Id: <160433691518.22617.15722727370106471801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Wed, 03 Aug 2016 19:22:46 -0000
+Message-Id: <160433691527.22617.7543467159564054306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 3b79579a58ddda840d3ffb0fa8e77954cf6749a8
-    new: 956a83c5b87e8bd4e9ee7c90790d6fda08b8a5d3
+    old: 731c7d3a205ba89b475b2aa71b5f13dd6ae3de56
+    new: bf0f500bd0199aab613eb0ecb3412edd5472740d
