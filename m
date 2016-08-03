@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 03 Aug 2016 14:20:15 -0000
-Message-Id: <160433691332.22617.13823482725316667556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 03 Aug 2016 14:30:53 -0000
+Message-Id: <160433691342.22617.15543076407937295205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 70569c0c13430d64a1a76e026c1b5776c1ed73b7
-    new: ce656393490d5da492c088823dbc8571f14a10e0
+  - ref: refs/heads/dm-4.8
+    old: eaf9a7361f47727b166688a9f2096854eef60fbe
+    new: f15f64d65bc0a4cc0973b5a30854bb5091d34153
