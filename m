@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
-Date: Wed, 03 Aug 2016 03:48:01 -0000
-Message-Id: <160433690941.22617.7630670803079931562@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Wed, 03 Aug 2016 03:50:25 -0000
+Message-Id: <160433690949.22617.7097775686112343668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/sfr/next-fixes
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
   - ref: refs/heads/master
-    old: 22065b8b8dc5b62b5eac0d6569b946f80acf33ba
-    new: 77a87824ed676ca8ff8482e4157d3adb284fd381
-  - ref: refs/remotes/origin/master
-    old: 766fd5f6cdaf1d558afba19850493b2603c9625d
-    new: 77a87824ed676ca8ff8482e4157d3adb284fd381
+    old: feea1fa6c4e85e3f5b60b93fe9141bd6a3197107
+    new: f26cc2599e12d4c21145e987ca3afdb7b86661e9
