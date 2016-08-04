@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 04 Aug 2016 12:00:41 -0000
-Message-Id: <160433692164.22617.2510250821703424608@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 04 Aug 2016 12:04:03 -0000
+Message-Id: <160433692171.22617.6516049283662466093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/dmaengine_cleanups
-    old: 690aae9cae6a296259c601fd7023200b101cc6a4
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 85802a49a85c49d3e9174b686d471cb86c90a1cb
+    new: 96b585267f552d4b6a28ea8bd75e5ed03deb6e71
