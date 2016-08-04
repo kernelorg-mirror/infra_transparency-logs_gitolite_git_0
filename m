@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 04 Aug 2016 07:52:44 -0000
-Message-Id: <160433691849.22617.10763001311338147480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 04 Aug 2016 08:08:07 -0000
+Message-Id: <160433691860.22617.15612849924544285195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/devel
-    old: d8423f99e0ed28fc67580bfc4eb5d7430ff04237
-    new: 795a06c65b11fe4a7cd1bf177fef75a244db0b5a
-  - ref: refs/heads/for-next
-    old: d8423f99e0ed28fc67580bfc4eb5d7430ff04237
-    new: 795a06c65b11fe4a7cd1bf177fef75a244db0b5a
-  - ref: refs/heads/gpiolib-for-everyone
-    old: d8423f99e0ed28fc67580bfc4eb5d7430ff04237
-    new: 795a06c65b11fe4a7cd1bf177fef75a244db0b5a
+  - ref: refs/heads/master
+    old: 956a83c5b87e8bd4e9ee7c90790d6fda08b8a5d3
+    new: 04fd6f5264f9accae5494ce7d6df3697cf0dd8ee
