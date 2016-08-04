@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Thu, 04 Aug 2016 12:56:16 -0000
-Message-Id: <160433692200.22617.2081611058292704740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Thu, 04 Aug 2016 13:05:02 -0000
+Message-Id: <160433692207.22617.8913630301594806968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/topic/unmap_cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 9c8876f0f352a521032186476843440f5b463368
+  - ref: refs/heads/master
+    old: 33420f8abd836e1892e141fe2384089f636f5fa9
+    new: cb14c6290ca1b0d2e065de0e73d80d8d92d858a1
