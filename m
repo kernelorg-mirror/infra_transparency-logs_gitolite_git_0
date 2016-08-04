@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Thu, 04 Aug 2016 10:03:47 -0000
-Message-Id: <160433691978.22617.10624035646675253264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
+Date: Thu, 04 Aug 2016 10:10:00 -0000
+Message-Id: <160433691990.22617.7261517718556939992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/firmware
 changes:
+  - ref: refs/heads/apl
+    old: 1dc99be22222fbf88adc98d85f8ffb7529c6c4e3
+    new: 6bc2c609988823744d1a45d33ee370c8310ec305
+  - ref: refs/heads/kbl
+    old: 11e3390b4fac69b50a5f88861d295fd94e51ba6c
+    new: 6bc2c609988823744d1a45d33ee370c8310ec305
   - ref: refs/heads/master
-    old: 0e06f5c0deeef0332a5da2ecb8f1fcf3e024d958
-    new: f0936155f2204720655aefbc2f17c25a2c80a59e
-  - ref: refs/tags/media/v4.8-5
-    old: 0000000000000000000000000000000000000000
-    new: ec1fd001911f2074509e2336fe76f995c6289a4e
+    old: 1dc99be22222fbf88adc98d85f8ffb7529c6c4e3
+    new: 6bc2c609988823744d1a45d33ee370c8310ec305
+  - ref: refs/heads/skl
+    old: 1dc99be22222fbf88adc98d85f8ffb7529c6c4e3
+    new: 6bc2c609988823744d1a45d33ee370c8310ec305
