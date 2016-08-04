@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 04 Aug 2016 14:50:02 -0000
-Message-Id: <160433692260.22617.9811371175207343589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Thu, 04 Aug 2016 15:09:59 -0000
+Message-Id: <160433692267.22617.3123152953799459783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/for-linus
-    old: 6316338a94b2319abe9d3790eb9cdc56ef81ac1a
-    new: 06203e6a2d066ea826206ede6e7db7ec5dfbb048
-  - ref: refs/heads/master
-    old: bf0f500bd0199aab613eb0ecb3412edd5472740d
-    new: c1ece76719205690f4b448460d9b85c130e8021b
+  - ref: refs/heads/for-linus-4.8-merged
+    old: d3a4137661931316e8d71df2946405c30d8306e3
+    new: fada2827467e57b5970ff69c3818a682372039d3
