@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 04 Aug 2016 10:30:17 -0000
-Message-Id: <160433692021.22617.15197754357746830128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 04 Aug 2016 10:30:41 -0000
+Message-Id: <160433692031.22617.9014915805317096466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 2c497d328840c8cf6d915675fd6168ff616517d3
-    new: 05b483010e3e274571059d75e781a5d77859a4dd
+  - ref: refs/heads/devfreq-event-next
+    old: 8f4ddcab080c2935796e7f8d729dc1a2c8a7624c
+    new: f5369c1fb2b91415af2bd9f67e9e36c3b7698ff1
