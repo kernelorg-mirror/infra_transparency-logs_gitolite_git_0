@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Thu, 04 Aug 2016 10:32:48 -0000
-Message-Id: <160433692056.22617.499743543843455498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 04 Aug 2016 10:33:28 -0000
+Message-Id: <160433692067.22617.17290320017492541566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/skl
-    old: 6bc2c609988823744d1a45d33ee370c8310ec305
-    new: c170c8d95794d6aedbaeea44674daaa96baf04f7
+  - ref: refs/heads/devfreq-event-next
+    old: f5369c1fb2b91415af2bd9f67e9e36c3b7698ff1
+    new: fb5eda42bfa85e809cc9a1fd2b57163d920e39dd
