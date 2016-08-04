@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Thu, 04 Aug 2016 15:11:51 -0000
-Message-Id: <160433692275.22617.3360174298870589917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 04 Aug 2016 15:17:20 -0000
+Message-Id: <160433692284.22617.6617073813222248167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/for-linus-4.8
-    old: 023a824f04754a4ed5efc16ee8e41bb932878b0b
-    new: 42049bf60db4c01e0432fc861463dcd3208c0d93
+  - ref: refs/heads/f2fs-dev
+    old: f7f2ff7c75f5b86666b3d809111bfdb3a23496de
+    new: 985eb11a8b391a49f9efbd7d8d63b5a3c9288d61
