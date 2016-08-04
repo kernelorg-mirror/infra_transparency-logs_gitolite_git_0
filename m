@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Thu, 04 Aug 2016 10:10:00 -0000
-Message-Id: <160433691990.22617.7261517718556939992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Thu, 04 Aug 2016 10:23:46 -0000
+Message-Id: <160433692001.22617.10708727662410386268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/apl
-    old: 1dc99be22222fbf88adc98d85f8ffb7529c6c4e3
-    new: 6bc2c609988823744d1a45d33ee370c8310ec305
-  - ref: refs/heads/kbl
-    old: 11e3390b4fac69b50a5f88861d295fd94e51ba6c
-    new: 6bc2c609988823744d1a45d33ee370c8310ec305
-  - ref: refs/heads/master
-    old: 1dc99be22222fbf88adc98d85f8ffb7529c6c4e3
-    new: 6bc2c609988823744d1a45d33ee370c8310ec305
-  - ref: refs/heads/skl
-    old: 1dc99be22222fbf88adc98d85f8ffb7529c6c4e3
-    new: 6bc2c609988823744d1a45d33ee370c8310ec305
+  - ref: refs/heads/net-next-ipsec-offload-api2
+    old: 59e893ea1a9d4c5388db110dc0a8c4afe05c2283
+    new: 3a4a5d78a0851eddc7418c96619df6c10844633b
