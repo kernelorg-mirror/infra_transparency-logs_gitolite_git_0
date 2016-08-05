@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 05 Aug 2016 05:07:31 -0000
-Message-Id: <160433692642.22617.7482640668739021467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Fri, 05 Aug 2016 06:03:13 -0000
+Message-Id: <160433692649.22617.15571647501094760353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0054f91eec439a98be5c2c6140946fc58cd74a69
-    new: d7e1f5f19701d248256c5fd8b97dbb6abc333e52
-  - ref: refs/heads/master
-    old: 0054f91eec439a98be5c2c6140946fc58cd74a69
-    new: d7e1f5f19701d248256c5fd8b97dbb6abc333e52
-  - ref: refs/tags/v4.7.0
-    old: 0000000000000000000000000000000000000000
-    new: 6db5bec913a2bcaea7cfc49ad4bc6b124f530363
+  - ref: refs/heads/busfreq-next
+    old: 48ba38facb4024c92b5a10cc15b1a5150310d949
+    new: 144621f02cbb3b2a473d590a5d4caf8afda75ccb
