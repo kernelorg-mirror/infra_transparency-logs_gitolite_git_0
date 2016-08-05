@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Fri, 05 Aug 2016 16:53:46 -0000
-Message-Id: <160433693161.22617.10960584879367073408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Fri, 05 Aug 2016 16:55:27 -0000
+Message-Id: <160433693172.22617.5892161158500573980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/for-kbuild-bot/current-stable
-    old: 52897c7e37d3ae251651cb851d7354b08065e78e
-    new: 024071cd4a7df6aea16bdbcd52eb2eb7d09d2aa8
-  - ref: refs/heads/for-kbuild-bot/prepare-release
-    old: 52897c7e37d3ae251651cb851d7354b08065e78e
-    new: 024071cd4a7df6aea16bdbcd52eb2eb7d09d2aa8
+  - ref: refs/heads/cgroup-v2-cpu
+    old: eba9e0ca99d3ac3d22f26f4ffd7be9eae2e2702a
+    new: a08f88fa7e38fc38fc8d8876caee879bc9878c48
