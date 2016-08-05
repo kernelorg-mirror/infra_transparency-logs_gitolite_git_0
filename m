@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Fri, 05 Aug 2016 15:31:52 -0000
-Message-Id: <160433693044.22617.6270715942083548169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Fri, 05 Aug 2016 15:33:52 -0000
+Message-Id: <160433693054.22617.1845851282143787492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: 6bc2c609988823744d1a45d33ee370c8310ec305
-    new: c170c8d95794d6aedbaeea44674daaa96baf04f7
+  - ref: refs/tags/pwm/for-4.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: e7c998cc3f5d307a9da2ff23bca9ad4c6e0692a9
