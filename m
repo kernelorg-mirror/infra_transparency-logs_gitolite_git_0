@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 05 Aug 2016 12:08:47 -0000
-Message-Id: <160433692788.22617.7274012360352137974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 05 Aug 2016 12:09:18 -0000
+Message-Id: <160433692794.22617.4232537698177464341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,26 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/dwc
+  - ref: refs/heads/fix/qcom-smd
     old: 0000000000000000000000000000000000000000
-    new: 8bb9d4991657fc79874076b89f96601e6b32319a
-  - ref: refs/heads/topic/hdmi
+    new: c488f0071eacd10a290df4fb34bbdeb4eb8e7888
+  - ref: refs/heads/topic/qcom-smd
     old: 0000000000000000000000000000000000000000
-    new: db838d6a8a14d9910d5fc288aadab8c518de0913
-  - ref: refs/heads/topic/of-bool
-    old: 0000000000000000000000000000000000000000
-    new: 7ac2a2432bbba0c3a5cf9848c768ff3c6c8a976c
-  - ref: refs/heads/topic/rockchip
-    old: 0000000000000000000000000000000000000000
-    new: 8d76fc5c68316fa772c624b7d695de24741fda1a
-  - ref: refs/heads/topic/rockchp
-    old: 0000000000000000000000000000000000000000
-    new: e7ca8fcd15049b1e48ae2ef1434a68a51ef0ead5
-  - ref: refs/heads/topic/simple
-    old: 0000000000000000000000000000000000000000
-    new: c9a235da8a61cf9af7653fca341ded0881a64eca
-  - ref: refs/heads/topic/topology
-    old: 0000000000000000000000000000000000000000
-    new: caa80ebdc00b0580174f804c96a1268c7f5eac1b
+    new: a485f5fc8c8e631c32c65e5ee2bb5719400435d6
