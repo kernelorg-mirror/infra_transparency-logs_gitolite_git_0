@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sat, 06 Aug 2016 17:44:38 -0000
-Message-Id: <160433693644.22617.6692470809445312791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Sun, 07 Aug 2016 00:41:30 -0000
+Message-Id: <160433693654.22617.11218007129193842695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/linux-3.18.y-queue
-    old: 0d1097ae44c2566bb8c9eacccd795c456d08c8a5
-    new: f5bba514aff9bb5a7f2ea8e918d8c53684fb6195
+  - ref: refs/heads/pu
+    old: 83f959a9c3f7fab4b881c16ed951230dd3844985
+    new: a5f831b92622a191c9bd0863a369cd1157d54b23
