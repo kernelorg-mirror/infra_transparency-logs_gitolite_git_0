@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Sun, 07 Aug 2016 17:02:00 -0000
-Message-Id: <160433693862.22617.9745593646781765543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Sun, 07 Aug 2016 18:21:47 -0000
+Message-Id: <160433693873.22617.4956135909359531795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/perf/c2c_109
-    old: 0000000000000000000000000000000000000000
-    new: f2ffed9b41927013a7513b3de7c9ee32a762f33a
+  - ref: refs/heads/master
+    old: 22bea680b250fb198b289f0b14c2e69182f4f00d
+    new: 59f24c2c0885518d759af27bd5f73a5f11b63205
