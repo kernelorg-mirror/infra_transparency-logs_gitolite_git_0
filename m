@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
-Date: Mon, 08 Aug 2016 14:44:41 -0000
-Message-Id: <160433695244.22617.85310292616668160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 08 Aug 2016 14:46:02 -0000
+Message-Id: <160433695255.22617.9148465221973542800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: demarchi
-repo: pub/scm/utils/kernel/kmod/kmod
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
   - ref: refs/heads/master
-    old: 65a885df5f6f15222b44fd695c5eaca17e837a14
-    new: 53d3a99cccf08016eff0351884e7e86a658dffd6
+    old: 18017cbdd76bf949665232473f9a87610dcd8867
+    new: 7452b79e28af55672d4739f52983e7a4a5fb8cc0
