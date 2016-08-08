@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Mon, 08 Aug 2016 04:28:59 -0000
-Message-Id: <160433694200.22617.9112727061385679816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Mon, 08 Aug 2016 04:31:48 -0000
+Message-Id: <160433694207.22617.1148811773681915109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/net-next-ipsec-offload-api2
-    old: a9207b93c04f5d5506bcb4ccba09e1816866f948
-    new: 29c63096da3822145ae744811cea483ae737810a
+  - ref: refs/heads/master
+    old: 59f24c2c0885518d759af27bd5f73a5f11b63205
+    new: 18017cbdd76bf949665232473f9a87610dcd8867
