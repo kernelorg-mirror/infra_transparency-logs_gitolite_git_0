@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Mon, 08 Aug 2016 16:24:22 -0000
-Message-Id: <160433695385.22617.8809246565562406130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Mon, 08 Aug 2016 16:25:14 -0000
+Message-Id: <160433695392.22617.596052227923553060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/master
-    old: 09b6f5af46ee33441caaa3a63e15e7ffea939d28
-    new: 562f463a2a10b761cef121fdd4957e575f9ff3d6
+  - ref: refs/heads/might-rebase/x86-fix-non-popcnt-hweight
+    old: 931cff2b11306ba540e604da5a67b0ca49774170
+    new: 14ee0075890740d40b1a0f6ed4029c83bd3b9488
