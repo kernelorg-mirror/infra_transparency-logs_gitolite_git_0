@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 08 Aug 2016 14:21:21 -0000
-Message-Id: <160433695146.22617.3667973982813980406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 08 Aug 2016 14:22:21 -0000
+Message-Id: <160433695156.22617.9280054543049281717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/next
-    old: 7616ac70d1bb4f2e9d25c1a82d283f3368a7b632
-    new: 29b4817d4018df78086157ea3a55c1d9424a7cfc
+  - ref: refs/heads/master
+    old: ac33baed548398aa9f1bf724e4ae9e50a4fb8161
+    new: c75ef1465ba0f03d38afa1ea17ba54610fc1eb4d
