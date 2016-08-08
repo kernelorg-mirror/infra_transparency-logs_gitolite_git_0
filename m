@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Mon, 08 Aug 2016 15:00:50 -0000
-Message-Id: <160433695276.22617.1690942957360092325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 08 Aug 2016 15:02:03 -0000
+Message-Id: <160433695287.22617.12426106645885224283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 02184c60eba8491ea574cd17b8ba766c86d468f2
-    new: 29b4817d4018df78086157ea3a55c1d9424a7cfc
-  - ref: refs/heads/might-rebase/x86-fix-non-popcnt-hweight
-    old: 0000000000000000000000000000000000000000
-    new: 931cff2b11306ba540e604da5a67b0ca49774170
+  - ref: refs/heads/for-linus
+    old: 42829ac2f7e9f7117b6795a31bbe1747d914b72b
+    new: e19f83f6b3900cdd19809359c6ba8e09ffa9824f
+  - ref: refs/heads/for-next
+    old: 5e4fb0e3d7e1ab9ec9f5ad9e201aecb77485c957
+    new: 7def6d917c26cb5237dfb69d1f486c8360ecb16a
