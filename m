@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 08 Aug 2016 04:01:46 -0000
-Message-Id: <160433694192.22617.4331409896359142893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Mon, 08 Aug 2016 04:28:59 -0000
+Message-Id: <160433694200.22617.9112727061385679816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/for-next
-    old: a67adb32d9413fc6277851994481b9d400128c1c
-    new: a08d6288915c1339ce0c1752097c0f148c0d7d9b
+  - ref: refs/heads/net-next-ipsec-offload-api2
+    old: a9207b93c04f5d5506bcb4ccba09e1816866f948
+    new: 29c63096da3822145ae744811cea483ae737810a
