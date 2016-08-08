@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 08 Aug 2016 14:57:19 -0000
-Message-Id: <160433695265.22617.1907006007934612306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Mon, 08 Aug 2016 15:00:50 -0000
+Message-Id: <160433695276.22617.1690942957360092325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/topic/da7218
+  - ref: refs/heads/master
+    old: 02184c60eba8491ea574cd17b8ba766c86d468f2
+    new: 29b4817d4018df78086157ea3a55c1d9424a7cfc
+  - ref: refs/heads/might-rebase/x86-fix-non-popcnt-hweight
     old: 0000000000000000000000000000000000000000
-    new: 72dce368926167811c10ef094deba524e1ca274f
-  - ref: refs/heads/topic/platform-drvdata
-    old: 0000000000000000000000000000000000000000
-    new: 3d4006cd50289d7626639488c3a6449574cceee7
+    new: 931cff2b11306ba540e604da5a67b0ca49774170
