@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/tz1090
-Date: Tue, 09 Aug 2016 21:53:48 -0000
-Message-Id: <160433697630.22617.16206651593633044207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 09 Aug 2016 21:55:04 -0000
+Message-Id: <160433697641.22617.13475078128439787923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/tz1090
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/__about__
-    old: 0000000000000000000000000000000000000000
-    new: f51f8fdf662e907fcc8481c76adbe6fc7c872f47
+  - ref: refs/heads/master
+    old: a5d0dc810abf3d6b241777467ee1d6efb02575fc
+    new: 254a49d5139a70828d652ef4faec40763993e403
