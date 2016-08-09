@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 09 Aug 2016 17:13:27 -0000
-Message-Id: <160433697193.22617.14556905112385105891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Tue, 09 Aug 2016 17:19:16 -0000
+Message-Id: <160433697203.22617.11744662534578057388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
-  - ref: refs/heads/for-linus
-    old: 29b4817d4018df78086157ea3a55c1d9424a7cfc
-    new: 8b078c603249239f597dc395ac182667c8e0af9c
+  - ref: refs/heads/master
+    old: 81aca5cee7e6028d74fd0f6142fff40dcb7ba20d
+    new: 2b3795805c8d1bd8873b046508777fa6e9a5c83d
