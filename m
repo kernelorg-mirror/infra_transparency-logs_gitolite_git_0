@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 09 Aug 2016 00:59:52 -0000
-Message-Id: <160433696051.22617.2104997779395074730@gitolite.kernel.org>
+Date: Tue, 09 Aug 2016 00:59:55 -0000
+Message-Id: <160433696061.22617.9445865392690334293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/for-next/gcc-plugin-infrastructure
+  - ref: refs/tags/gcc-plugin-infrastructure-v4.8-rc2
     old: 0000000000000000000000000000000000000000
-    new: caefd8c9a9fb06811e07bf3571e5d4450846b16a
+    new: a3fbd9cff4e417c7a6a1195099cbf1a22d79178a
