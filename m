@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 09 Aug 2016 12:05:17 -0000
-Message-Id: <160433696623.22617.11734196487017300494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 09 Aug 2016 12:44:03 -0000
+Message-Id: <160433696630.22617.12823598051284821795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/rtc-next
-    old: 29b4817d4018df78086157ea3a55c1d9424a7cfc
-    new: 251327f9216a659c31fbfe779f76b50eedf99436
+  - ref: refs/tags/renesas-next-20160809-v4.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b5f276433f962e3132479d3389e19b7005825111
+  - ref: refs/tags/renesas-devel-20160809-v4.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b334ccf87020ad64a80aa55671fdb6ab961f4d0d
