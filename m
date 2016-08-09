@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 09 Aug 2016 19:52:55 -0000
-Message-Id: <160433697419.22617.15353885243015480999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 09 Aug 2016 19:56:14 -0000
+Message-Id: <160433697426.22617.3628352151264659570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/strings/usb_alloc_urb
-    old: 0dee5e6bfde198a6785dd0169f38f5ce2a722ea3
-    new: fd5863fde598b8648a57386dae8e3b511340a786
+  - ref: refs/heads/master
+    old: 1fe323aa1b2390a0c57fb0b06a782f128d49094c
+    new: 8971d8e5b297ef85f7b3ea5d3e9ed5c94eb779b8
