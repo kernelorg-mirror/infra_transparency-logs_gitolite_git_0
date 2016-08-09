@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Tue, 09 Aug 2016 10:51:06 -0000
-Message-Id: <160433696584.22617.5817207209943285362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 09 Aug 2016 10:56:01 -0000
+Message-Id: <160433696595.22617.4545358427657193972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/next
-    old: be5f3d5a37b7a7491f1391e9924eb4576beedb41
-    new: 302c675f2c1f6a2426709695d6dfe8683cfc7bab
+  - ref: refs/heads/master
+    old: 0f95e2ffc58f5d32a90eb1051d17aeebc21cf91d
+    new: 47856204146ba6fd0f198dbb23c4ed7ad1c3fd99
