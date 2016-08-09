@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 09 Aug 2016 13:53:12 -0000
-Message-Id: <160433696928.22617.10815633637676707211@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 09 Aug 2016 13:59:42 -0000
+Message-Id: <160433696939.22617.8154437687666315276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/trace-v4.8-2
-    old: 5ea93e12ea21aac8a2ff5fb85cb06d9d460b85f9
-    new: a57eb193097d7dc3a02fe032bdf70e34b768a17b
+  - ref: refs/heads/usb-testing
+    old: 833415a3e781a26fe480a34d45086bdb4fe1e4c0
+    new: 3cc7e7b7872ebd0f200b5450f5471bc3700de141
