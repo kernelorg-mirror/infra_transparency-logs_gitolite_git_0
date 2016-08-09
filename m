@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 09 Aug 2016 21:42:16 -0000
-Message-Id: <160433697535.22617.3107584959061014771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag-legacy
+Date: Tue, 09 Aug 2016 21:42:20 -0000
+Message-Id: <160433697545.22617.185977652057759141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag-legacy
 changes:
-  - ref: refs/heads/sched/core
-    old: 748c7201e622d1c24abb4f85072d2e74d12f295f
-    new: 81abf2525827b29839a78fd55ab0699f033c41a5
+  - ref: refs/heads/__about__
+    old: 0000000000000000000000000000000000000000
+    new: 4c5e2cd2c4720851206c78da946ecddca93cdc84
