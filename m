@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Tue, 09 Aug 2016 18:56:49 -0000
-Message-Id: <160433697352.22617.6893356203759558142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
+Date: Tue, 09 Aug 2016 19:01:45 -0000
+Message-Id: <160433697362.22617.13360920092660422159@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/kexec-tools
 changes:
-  - ref: refs/tags/v3.18.39
-    old: 0000000000000000000000000000000000000000
-    new: d989018d6bd67a902a932010e60963c550b0039e
-  - ref: refs/tags/v4.1.30
-    old: 0000000000000000000000000000000000000000
-    new: 78e52ab44599c3a16449079d7c4b9afaac7e3ef9
+  - ref: refs/heads/master
+    old: b81bde6dd2a460b9e07ffcf5bd2574256aa6b7d7
+    new: f9193904af5112eb6d5408659c41f973af6cc987
