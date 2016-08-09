@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Tue, 09 Aug 2016 20:12:11 -0000
-Message-Id: <160433697448.22617.7118015203001875303@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 09 Aug 2016 20:13:02 -0000
+Message-Id: <160433697455.22617.9749872235418782015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 78fee0b6846f27872321338db6afe280f059ae99
-    new: a21aae3bb15a1d08040bdcf5a73504c0da9f5080
+  - ref: refs/heads/strings/i2c
+    old: 5ec33c9b3522720fee49993b48ede703f59fb891
+    new: b2eaf5ed5709d0bd3e681584ffd5f20256a403c6
