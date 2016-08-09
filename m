@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 09 Aug 2016 06:57:30 -0000
-Message-Id: <160433696317.22617.2082400499218722837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 09 Aug 2016 06:59:21 -0000
+Message-Id: <160433696328.22617.13017477535840850165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/topic/hda-link-time
-    old: 0000000000000000000000000000000000000000
-    new: bfcba288b97f10c22fb84f0898ebfb6b468b80ea
+  - ref: refs/heads/master
+    old: 6a492b0f23d28e1f946cdf08e54617484400dafb
+    new: 6cdaf03f8c23fcbfe7d4fa6876e114193bb6b632
