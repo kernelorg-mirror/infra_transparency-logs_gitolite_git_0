@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Wed, 10 Aug 2016 19:05:22 -0000
-Message-Id: <160433698670.22617.11062174048687418745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 10 Aug 2016 19:46:50 -0000
+Message-Id: <160433698677.22617.10557698166568862249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/for-next
-    old: 6710e594f71ccaad8101bc64321152af7cd9ea28
-    new: 33e465ce7cb30b71c113a26f36d293b545a28e12
-  - ref: refs/heads/master
-    old: e65805251f2db69c9f67ed8062ab82526be5a374
-    new: 81abf2525827b29839a78fd55ab0699f033c41a5
-  - ref: refs/heads/for-4.9
-    old: 0000000000000000000000000000000000000000
-    new: 33e465ce7cb30b71c113a26f36d293b545a28e12
+  - ref: refs/heads/devel
+    old: 1a695a905c18548062509178b98bc91e67510864
+    new: 29b4817d4018df78086157ea3a55c1d9424a7cfc
