@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Wed, 10 Aug 2016 10:57:46 -0000
-Message-Id: <160433698214.22617.11930212107708005638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 10 Aug 2016 11:10:35 -0000
+Message-Id: <160433698221.22617.18247760076277107375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-next
-    old: d7e1f5f19701d248256c5fd8b97dbb6abc333e52
-    new: 9694212f2325b75fb4a69246809447e110cb51e4
+  - ref: refs/heads/testing/fixes
+    old: fc8204fef88123484d32185af791aafa707cc675
+    new: aaf7bcba665baab2c1ea9bfe3d3fdde5d1d988de
