@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 10 Aug 2016 08:39:18 -0000
-Message-Id: <160433697965.22617.12959356895302053770@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 10 Aug 2016 08:43:32 -0000
+Message-Id: <160433697975.22617.6789023211661515251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/ib-mfd-gpio-v4.9
-    old: 0000000000000000000000000000000000000000
-    new: f8b0c6392b06216f1ac6dc7983e1f79d5dab3f2b
+  - ref: refs/heads/dt-for-v4.9
+    old: 228d5a93288ff177d34750d5071938cb8b9617bc
+    new: 8bec0842ba2bb1b3bd954a1ef50f426b8f09c84f
