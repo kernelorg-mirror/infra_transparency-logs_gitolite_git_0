@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Wed, 10 Aug 2016 06:06:58 -0000
-Message-Id: <160433697857.22617.16259031476926879039@gitolite.kernel.org>
+Date: Wed, 10 Aug 2016 06:07:32 -0000
+Message-Id: <160433697869.22617.17733320744522766670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: nsekhar
 repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/master
-    old: 844d6e5912df504daf00b3eeaa88977b6be2d2ec
-    new: 88a650cb93c0b950c1ab224eeeadd826be94a645
+  - ref: refs/heads/v4.9/dts
+    old: 0000000000000000000000000000000000000000
+    new: 44524a010a55fc523e1d901613d5ee213cb79b97
+  - ref: refs/heads/v4.9/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 78d3534c755768e46f80bed21520e72a4f910787
