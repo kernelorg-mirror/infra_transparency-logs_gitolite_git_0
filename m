@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 10 Aug 2016 09:57:47 -0000
-Message-Id: <160433698136.22617.2844317894963354506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 10 Aug 2016 09:59:22 -0000
+Message-Id: <160433698146.22617.3618270209230076556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-v4.8/dts-exynos5410-odroid-xu
-    old: b8bd7e23bb0be762c39510497c931066dc62e62f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: e5d7fadc9bff6b21faf85fa7c7af7358f56ccf17
+    new: 6d9b879392b4f8401e3af4f7aab93b4dd71fe46f
