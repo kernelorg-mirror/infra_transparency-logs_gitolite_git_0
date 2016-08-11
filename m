@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 11 Aug 2016 14:52:19 -0000
-Message-Id: <160433699486.22617.8198165108543475939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 11 Aug 2016 14:53:15 -0000
+Message-Id: <160433699497.22617.3688778519368228573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/master
-    old: 6cdaf03f8c23fcbfe7d4fa6876e114193bb6b632
-    new: a27356ed92749d591aa43e01b261b3b92fba7154
+  - ref: refs/tags/mmotm-2016-08-04-15-53
+    old: 0000000000000000000000000000000000000000
+    new: 5c69ac8f98203eb277bd1ad3f6f97b22c547cc8f
