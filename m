@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 12 Aug 2016 07:11:32 -0000
-Message-Id: <160433700143.22617.14409413116630082235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 12 Aug 2016 07:23:04 -0000
+Message-Id: <160433700153.22617.16439920257619849025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: 6916fb3b10b3cbe3b1f9f5b680675f53e4e299eb
-    new: 1625f4529957738be7d87cf157e107b8fb9d23b9
+  - ref: refs/heads/for-next
+    old: fbc482ae78c6168d0b7855fda1b47618af4c9b4c
+    new: 33aa5e6381a158491eec7f5529ad99634a749e4e
