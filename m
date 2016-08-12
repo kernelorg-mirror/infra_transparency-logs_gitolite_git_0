@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 12 Aug 2016 13:01:31 -0000
-Message-Id: <160433700526.22617.11035799153384381407@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Fri, 12 Aug 2016 13:08:38 -0000
+Message-Id: <160433700537.22617.10570752495452106113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/perf/c2c_201
-    old: 0000000000000000000000000000000000000000
-    new: 39a4f42216076befc0f1d6a2a2118a4806ebd9aa
+  - ref: refs/heads/master
+    old: a59fc496c1772ab2c5772ed9ae1b055dfde703fc
+    new: 30964b4a45eedf244bf7a47a971e9da6087597a1
