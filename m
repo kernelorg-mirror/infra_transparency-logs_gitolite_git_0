@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Fri, 12 Aug 2016 10:30:24 -0000
-Message-Id: <160433700410.22617.18046179153936960425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 12 Aug 2016 10:34:08 -0000
+Message-Id: <160433700417.22617.11150742114362069286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/apl
-    old: c170c8d95794d6aedbaeea44674daaa96baf04f7
-    new: 92b8db544104bf8f4fa8b5b2bea2f3681ed2e713
-  - ref: refs/heads/kbl
-    old: c170c8d95794d6aedbaeea44674daaa96baf04f7
-    new: 81633e91528f1c8f6f7e44b670b3ed65b9248320
+  - ref: refs/heads/RHEL-7
+    old: 10e6bf0e43c4ccde7850d5a8f6ff337af835dc38
+    new: a5769342ff0a4c85604365dc1365e11799c7273a
