@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josh/linux
-Date: Fri, 12 Aug 2016 03:30:50 -0000
-Message-Id: <160433700065.22617.5452442465980484438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 12 Aug 2016 03:47:12 -0000
+Message-Id: <160433700072.22617.3017465764601642506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josh
-repo: pub/scm/linux/kernel/git/josh/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/git-series/tiny/x86-config-fix-choice-warning
-    old: 125f51341c99b501b3cf793a053f4f2de7727212
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ib-extcon-phy-4.9
+    old: 0000000000000000000000000000000000000000
+    new: 2164188d57f8862f1b69e2c5b7c0585f01077bee
