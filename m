@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Sat, 13 Aug 2016 07:13:18 -0000
-Message-Id: <160433701244.22617.17335275507095374643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 13 Aug 2016 07:57:33 -0000
+Message-Id: <160433701251.22617.11483540749717964697@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/20160812-linker-table-v4
-    old: 0000000000000000000000000000000000000000
-    new: ae2d8b37a597855f6716862df9065fd6c7073ce0
+  - ref: refs/heads/master
+    old: 0d7bce60a19fd5313bfa6e7daa39cb8f7f4a9378
+    new: c75167b7fc4b336968f0882144ef60c0804fab7e
