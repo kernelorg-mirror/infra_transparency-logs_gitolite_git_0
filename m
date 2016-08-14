@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 14 Aug 2016 08:45:00 -0000
-Message-Id: <160433701555.22617.14203034908384504062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 14 Aug 2016 10:26:08 -0000
+Message-Id: <160433701563.22617.2371830954608176402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/kvm-arm64/timer-check-level
-    old: 0000000000000000000000000000000000000000
-    new: 0d176f49d702150662fbb1c6fc96afc53d7b51e8
+  - ref: refs/heads/master
+    old: c75167b7fc4b336968f0882144ef60c0804fab7e
+    new: d24687dc77b035d1641cf6f918998f571e56abd4
