@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 14 Aug 2016 05:32:20 -0000
-Message-Id: <160433701547.22617.16786629560208261652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 14 Aug 2016 08:45:00 -0000
+Message-Id: <160433701555.22617.14203034908384504062@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/hwmon
-    old: 29b4817d4018df78086157ea3a55c1d9424a7cfc
-    new: 4a008c002133aba0276cbc5d116bbb774aaf1b0d
+  - ref: refs/heads/kvm-arm64/timer-check-level
+    old: 0000000000000000000000000000000000000000
+    new: 0d176f49d702150662fbb1c6fc96afc53d7b51e8
