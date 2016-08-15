@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 15 Aug 2016 08:04:07 -0000
-Message-Id: <160433702012.22617.15202327494468425039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 15 Aug 2016 08:08:37 -0000
+Message-Id: <160433702019.22617.17117206638538055588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/kvm-arm64/vgic-v3-apr0
-    old: a5e822f5298c0c71671025d71581916b19a109d4
-    new: 093422ccbcec82398bacecff1b5f62910f2e7661
+  - ref: refs/heads/master
+    old: 95be9ad76344db225b6ccba50db1f5d775ec883d
+    new: d6f1efcc3a8c57db9bdce9f3d032db23a9d084ad
