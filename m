@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 15 Aug 2016 12:28:28 -0000
-Message-Id: <160433702321.22617.7723962685495062962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Mon, 15 Aug 2016 12:41:49 -0000
+Message-Id: <160433702328.22617.12846263323723575493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/next
-    old: 29b4817d4018df78086157ea3a55c1d9424a7cfc
-    new: 694d0d0bb2030d2e36df73e2d23d5770511dbc8d
+  - ref: refs/heads/master
+    old: 30964b4a45eedf244bf7a47a971e9da6087597a1
+    new: 3da08b529046e0a2112dde1e8abe7c17a465de6d
