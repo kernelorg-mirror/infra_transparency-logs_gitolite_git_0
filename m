@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
 Date: Mon, 15 Aug 2016 21:15:57 -0000
-Message-Id: <160433703571.22617.2034569246316215188@gitolite.kernel.org>
+Message-Id: <160433703582.22617.13278279282644801119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: d5f1ae871de66a6b90ea05542fbeb81e2ce09f34
+  - ref: refs/heads/v4.1-rt
+    old: 19f31cf0a5e2c6c52d7b0ca781121d774a103041
+    new: f6642cfdad460d807fe5dd76ac28b565571289ab
