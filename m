@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-htmldocs
-Date: Mon, 15 Aug 2016 22:50:16 -0000
-Message-Id: <160433703736.22617.17458191810928270771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 15 Aug 2016 22:57:27 -0000
+Message-Id: <160433703745.22617.2352447361058730724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-htmldocs
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: aa8a984722addcd9968a01acd09036637fa1b29e
-    new: 5135a484ff70ed64cd455eadb0c26855ba89c0e5
+  - ref: refs/heads/next
+    old: 8dfdd2a8426b71bf85b400d5226c4c6e0fa21781
+    new: b732ace40a1d5ea643ee9c28116e829ae950fe8f
