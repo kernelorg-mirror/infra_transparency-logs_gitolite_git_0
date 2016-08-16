@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 16 Aug 2016 07:08:05 -0000
-Message-Id: <160433704090.22617.168936522214282231@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 16 Aug 2016 07:14:18 -0000
+Message-Id: <160433704100.22617.11571367837939304416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/apq8060-dragonboard-kxsd9
-    old: fac12666bb86b99d5e5fd92dd705214d80bd1dde
-    new: 05042982c1f693dc58ce718d7ddaef22c836e7e1
+  - ref: refs/heads/extcon-test
+    old: 9ccd30bc21e407ffd1818751d248784c96df4e0e
+    new: 69ba8443652d45e77822dba5b237aaac4fd6639d
