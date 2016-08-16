@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Tue, 16 Aug 2016 15:44:18 -0000
-Message-Id: <160433704905.22617.1981626141328003879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 16 Aug 2016 15:45:16 -0000
+Message-Id: <160433704918.22617.2293142557825640899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/might-rebase/net-sched-qdiscs
-    old: e22ed8db986f94ddac0da0974a4a8b670fba8eeb
-    new: 39e6390a50335e88e1bd566f3a5d2f1b09272896
+  - ref: refs/tags/omap-for-v4.8/fixes-rc2
+    old: 0000000000000000000000000000000000000000
+    new: ac3a6ec4153bd5f3ae15f0fcdde94a8f2549227a
