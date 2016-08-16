@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Tue, 16 Aug 2016 08:21:12 -0000
-Message-Id: <160433704319.22617.15799853950181581498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/iw
+Date: Tue, 16 Aug 2016 08:22:50 -0000
+Message-Id: <160433704327.22617.9009493537839430434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/iw
 changes:
-  - ref: refs/heads/apq8060-dragonboard-kxsd9
-    old: 05042982c1f693dc58ce718d7ddaef22c836e7e1
-    new: 51dbaaf167420197cf4407c988b2a213328ec960
+  - ref: refs/heads/master
+    old: 432b5ae2c87eb112464891e86b1306425f93dbfd
+    new: 9ad3cc243c7f436a2acee30530adb067f65dfc0c
