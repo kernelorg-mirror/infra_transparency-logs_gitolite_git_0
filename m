@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Tue, 16 Aug 2016 06:52:06 -0000
-Message-Id: <160433704081.22617.270247910965359427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Tue, 16 Aug 2016 07:08:05 -0000
+Message-Id: <160433704090.22617.168936522214282231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/master
-    old: 7f305afaf30363fa3fb8cc08a1e13093a53f791f
-    new: 0f3cce5ec5b6b4648e9d1087bbf63231a27d30ec
+  - ref: refs/heads/apq8060-dragonboard-kxsd9
+    old: fac12666bb86b99d5e5fd92dd705214d80bd1dde
+    new: 05042982c1f693dc58ce718d7ddaef22c836e7e1
