@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Tue, 16 Aug 2016 16:15:50 -0000
-Message-Id: <160433704953.22617.11072004303473295491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Tue, 16 Aug 2016 16:26:11 -0000
+Message-Id: <160433704962.22617.13846158118564221866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: jforbes
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/might-rebase/net-sched-qdiscs
-    old: 39e6390a50335e88e1bd566f3a5d2f1b09272896
-    new: 60b3487ad7fad232f9e89973fee409c33a1f65a1
+  - ref: refs/heads/master
+    old: f3aff5a4cde27cca20a5b61f4472f5f9cfe14499
+    new: cdb10a897ca156a6b1ddb4fd2dadac56bce450f1
