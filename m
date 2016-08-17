@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 17 Aug 2016 13:44:49 -0000
-Message-Id: <160433706085.22617.5326283598366062094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lliubbo/linux-xen
+Date: Wed, 17 Aug 2016 13:52:41 -0000
+Message-Id: <160433706097.22617.7499338251086971037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: lliubbo
+repo: pub/scm/linux/kernel/git/lliubbo/linux-xen
 changes:
-  - ref: refs/heads/for-chris-4.8
-    old: 0df4b8861b28ed2baa93d60e1a50d0593a41ec94
-    new: 56ee3f62c2c78b2ec541283d39208683e8ce385f
+  - ref: refs/tags/v4.8-rc2-blkfront-fix
+    old: 2d468ee56a044bc6ad42c493179092f8cfd85f4d
+    new: 0000000000000000000000000000000000000000
