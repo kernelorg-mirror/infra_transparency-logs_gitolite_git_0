@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Wed, 17 Aug 2016 20:54:53 -0000
-Message-Id: <160433706457.22617.9380344272882290120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 17 Aug 2016 21:00:17 -0000
+Message-Id: <160433706468.22617.1465874723340677854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 7e33b093318cd9281e3df3572ed64b57e12ba642
-    new: 08c0466b11b79107740226052a27279034eb3768
+  - ref: refs/heads/pci/host-designware
+    old: c95adce50c80254c1a9031dba0bbd8ca29abfece
+    new: 977ebbdef4e92a76288a2767361a5fe5ddbe775f
