@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 17 Aug 2016 11:25:20 -0000
-Message-Id: <160433705682.22617.17157015339994365308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 17 Aug 2016 11:30:26 -0000
+Message-Id: <160433705692.22617.17565571578425025565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 118253a593bd1c57de2d1193df1ccffe1abe745b
-    new: 3ec60b92d3bae719cf3a8b6e522af07ad3d1cc5b
+  - ref: refs/heads/topic/r8a7796-sdhi
+    old: 0000000000000000000000000000000000000000
+    new: 9d96a9ec26d343b61b33bcc9a73fdb0dc4e06ee2
