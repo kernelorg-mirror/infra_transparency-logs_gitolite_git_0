@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
-Date: Wed, 17 Aug 2016 13:02:59 -0000
-Message-Id: <160433705968.22617.14872499292145417463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Wed, 17 Aug 2016 13:05:45 -0000
+Message-Id: <160433705975.22617.1688567852626537364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-hsi
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
   - ref: refs/tags/v2.6.11
     old: 5dc01c595e6c6ec9ccda4f6f69c131c0dd945f8c
