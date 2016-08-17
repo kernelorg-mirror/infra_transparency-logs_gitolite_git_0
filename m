@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
-Date: Wed, 17 Aug 2016 17:49:49 -0000
-Message-Id: <160433706415.22617.4329248205992016030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 17 Aug 2016 19:14:00 -0000
+Message-Id: <160433706426.22617.15368260340026363178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: b5e3b6144f298643bab11bc1ec66645481576455
-    new: 0fc0b836f35911caf0b4e910a26bc26b5440b008
+  - ref: refs/heads/master
+    old: 3ec60b92d3bae719cf3a8b6e522af07ad3d1cc5b
+    new: 5ff132c07aa155d759ab3da946c86351313d3020
