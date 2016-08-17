@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Wed, 17 Aug 2016 23:21:04 -0000
-Message-Id: <160433706618.22617.11668947193660338787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 17 Aug 2016 23:34:06 -0000
+Message-Id: <160433706630.22617.5333704274643157655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 8c539d23d0f4a2ee5f452407123cb1801a15a1d8
-    new: 92e47ba8839bacc185db89f3b11cd8036193e6a9
+    old: 268ef4b78ca48de269dbdaaab0c7a33e853ab2fd
+    new: d2d371ae5dd6af9a6a3d7f50b753627c42868409
