@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 17 Aug 2016 13:17:25 -0000
-Message-Id: <160433705995.22617.11165121850711597878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 17 Aug 2016 13:21:36 -0000
+Message-Id: <160433706005.22617.6612774226759430214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-chris-4.8
-    old: cef19c389a2df63b918a5ffeea0a16992dc9ff1a
-    new: 0df4b8861b28ed2baa93d60e1a50d0593a41ec94
+  - ref: refs/heads/f25
+    old: b2f0fd86473979b53a403a3b63317c5353829d72
+    new: ba8d67eb078ac14c47e301e3b2d4ef02bd967747
+  - ref: refs/tags/kernel-4.8.0-0.rc2.git1.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: ba8d67eb078ac14c47e301e3b2d4ef02bd967747
