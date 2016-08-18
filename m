@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
-Date: Thu, 18 Aug 2016 18:26:29 -0000
-Message-Id: <160433708276.22617.819149616780864421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Thu, 18 Aug 2016 18:36:31 -0000
+Message-Id: <160433708283.22617.16248305800054661529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/kexec-tools
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
   - ref: refs/heads/master
-    old: eae5be995a31659b474e87246cb4aeec2f6ffa40
-    new: 4bf5d3da9409cdf229e729317586147dbb65ec17
+    old: a1560dd7a47f983419760aa7f6a481e3b910b54b
+    new: 184ca823481c99dadd7d946e5afd4bb921eab30d
