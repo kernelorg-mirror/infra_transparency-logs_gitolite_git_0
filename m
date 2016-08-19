@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 19 Aug 2016 20:45:03 -0000
-Message-Id: <160433709949.22617.14152852993085679169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 19 Aug 2016 20:50:02 -0000
+Message-Id: <160433709955.22617.14092988169852097131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/rawhide
-    old: 5b7a634c0e7d5c2c51f195f75a82351a59b226bc
-    new: 392f9c3c0faa9c0c8ceb49193838d6dcc9005cd0
-  - ref: refs/tags/kernel-4.8.0-0.rc2.git3.1.fc26
-    old: 0000000000000000000000000000000000000000
-    new: 392f9c3c0faa9c0c8ceb49193838d6dcc9005cd0
+  - ref: refs/heads/for-linus
+    old: c9d8fa6d30f1660d3effc4b652c8ad1879efd565
+    new: cbaaf6ef0e9fba6d842d4df07d3afaf1996b2181
