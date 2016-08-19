@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Fri, 19 Aug 2016 12:17:14 -0000
-Message-Id: <160433709379.22617.9425703476324060177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 19 Aug 2016 13:15:04 -0000
+Message-Id: <160433709388.22617.12896800051825325257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/next
-    old: 8ce3bd9f9576134860d40409fc8bf0c5138e0a47
-    new: e6c508e1d1022087e2b713681120b720fa04b568
+  - ref: refs/tags/phy-for-4.8-rc
+    old: 0000000000000000000000000000000000000000
+    new: f53612a17da202a11c33e95be76ae5a93d3bae30
