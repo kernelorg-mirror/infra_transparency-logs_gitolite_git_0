@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 19 Aug 2016 08:50:37 -0000
-Message-Id: <160433709244.22617.4519080565725110253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/pacrunner
+Date: Fri, 19 Aug 2016 08:59:14 -0000
+Message-Id: <160433709251.22617.1435225209115635012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: holtmann
+repo: pub/scm/network/connman/pacrunner
 changes:
-  - ref: refs/heads/irq/irqchip-4.8-rc3
-    old: ccd9432a5c85f35df7b491a1b701560d247466a5
-    new: 7611da865c1060b2a7c87a15de663a59035747f8
+  - ref: refs/heads/master
+    old: f7227339b6515c44d2d84facd425ea6f71c5b206
+    new: 2755217122c4c570cbd953a5846e6cb63df46c3a
