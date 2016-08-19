@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 19 Aug 2016 21:50:02 -0000
-Message-Id: <160433709997.22617.7963147132204114933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 19 Aug 2016 22:43:17 -0000
+Message-Id: <160433710007.22617.14334745095529716637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: 3408fef7448ce7d3c926978ee1a511e7707bffba
-    new: 6040e57658eee6eb1315a26119101ca832d1f854
+  - ref: refs/heads/for-next
+    old: a8ab311ee00f283c0f4407f280b59ea02b14ff7e
+    new: 0000000000000000000000000000000000000000
