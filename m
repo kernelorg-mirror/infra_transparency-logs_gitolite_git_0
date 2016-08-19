@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Fri, 19 Aug 2016 16:19:34 -0000
-Message-Id: <160433709740.22617.2738120147741331657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/konrad/xen
+Date: Fri, 19 Aug 2016 16:38:43 -0000
+Message-Id: <160433709748.22617.9683724812359709709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: konrad
+repo: pub/scm/linux/kernel/git/konrad/xen
 changes:
-  - ref: refs/heads/master
-    old: 18558cae0272f8fd9647e69d3fec1565a7949865
-    new: 3408fef7448ce7d3c926978ee1a511e7707bffba
+  - ref: refs/heads/devel/for-linus-4.8
+    old: 0000000000000000000000000000000000000000
+    new: 5209635f23786fb88cf0ce77719da8acda63bf65
+  - ref: refs/heads/stable/for-jens-4.4-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 4e876c2bd37fbb5c37a4554a79cf979d486f0e82
