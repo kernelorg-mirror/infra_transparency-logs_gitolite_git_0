@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
-Date: Sun, 21 Aug 2016 13:47:36 -0000
-Message-Id: <160433710747.22617.9494245499441546990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Sun, 21 Aug 2016 13:48:30 -0000
+Message-Id: <160433710755.22617.7824820217542825847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rzhang
-repo: pub/scm/linux/kernel/git/rzhang/linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/release
-    old: f27ba7d8850c7d2e33ed7738e4b4c155eedc56ba
-    new: 081cd3aa90715ddfc642bfa85bd4cf04b561a2f2
+  - ref: refs/heads/exynos-clk
+    old: dd205e034448f3c93d405fb53cb7a5075d4c5f2e
+    new: 6df5ec2b0f3b78d92560264a43a32dadaf3274e7
