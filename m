@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sun, 21 Aug 2016 06:47:13 -0000
-Message-Id: <160433710672.22617.11239405904831681096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Sun, 21 Aug 2016 07:09:01 -0000
+Message-Id: <160433710679.22617.476454287831689080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/x86/vmap_stack
-    old: a81de5e16134480cc93596945601f19e1ace7723
-    new: 3dbfe430ef650bb275d7210b4b563d61b08794d9
+  - ref: refs/heads/master
+    old: 8715059c44fad4ad49abaf491f513b29cc319b10
+    new: fc95b05160acc23e201b1b152e60baccaa902c8c
