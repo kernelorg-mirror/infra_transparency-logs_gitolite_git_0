@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sun, 21 Aug 2016 13:51:32 -0000
-Message-Id: <160433710769.22617.4812863421521060261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Sun, 21 Aug 2016 13:54:01 -0000
+Message-Id: <160433710778.22617.8372304969733703748@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/linux-3.18.y-queue
-    old: 6e0f6268e3d1095a1800da36261d40ac53a7100c
-    new: bd2dccf9dab854598013bdd0220f391f5bd18d9c
+  - ref: refs/heads/exynos-clk
+    old: dd482b2b3e0fe7bf9288aa25fc5097e6487ef1f4
+    new: f3b5c65e5fc722529daf55165e94abacc8d2c438
