@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 22 Aug 2016 05:20:13 -0000
-Message-Id: <160433711141.22617.7957192649785460707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/linux-stable
+Date: Mon, 22 Aug 2016 05:32:55 -0000
+Message-Id: <160433711149.22617.16958042470856944661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: wtarreau
+repo: pub/scm/linux/kernel/git/wtarreau/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 94b33aa81c8d47ffcefd06856beed3aeea4648cb
-    new: d18b09e429ad4520272dcdcd8faa01aabc171fd0
-  - ref: refs/tags/next-20160822
-    old: 0000000000000000000000000000000000000000
-    new: c10c39156e3786ee34227463c90f27170eb2f1e5
-  - ref: refs/tags/v4.8-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ea79b5025467abc3c0441103b29f89c5ee81f174
+  - ref: refs/heads/linux-3.10.y-queue
+    old: f238b07f6e57d21f167e1f6abeb4c910a8e76c13
+    new: ed99800c9aa8a48ea5d8bf242a4b1f73a5435b25
