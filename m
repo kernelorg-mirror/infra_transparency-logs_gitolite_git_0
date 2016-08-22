@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 22 Aug 2016 18:00:43 -0000
-Message-Id: <160433712005.22617.9108522388517265552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 22 Aug 2016 18:00:36 -0000
+Message-Id: <160433712014.22617.6361434226531515610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/arc-4.8-rc4-fixes
-    old: c485d9f018b3949bd88c30379212f5de65e843c6
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus
+    old: 5aed635ffcc19332137092b00c399ff0a1d8fed1
+    new: 0e257abda151492994a29e8bbf7d65d479c2f589
+  - ref: refs/heads/for-next
+    old: 35814301abc0b63816bca85809c37fef90b42826
+    new: 3379999a44ffbe016f6a6e4b5af6ee3422ee8777
