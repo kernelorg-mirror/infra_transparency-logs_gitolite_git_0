@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/linux-stable
-Date: Mon, 22 Aug 2016 05:32:55 -0000
-Message-Id: <160433711149.22617.16958042470856944661@gitolite.kernel.org>
+Date: Mon, 22 Aug 2016 05:48:28 -0000
+Message-Id: <160433711156.22617.5122896716799216157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: wtarreau
 repo: pub/scm/linux/kernel/git/wtarreau/linux-stable
 changes:
   - ref: refs/heads/linux-3.10.y-queue
-    old: f238b07f6e57d21f167e1f6abeb4c910a8e76c13
-    new: ed99800c9aa8a48ea5d8bf242a4b1f73a5435b25
+    old: ed99800c9aa8a48ea5d8bf242a4b1f73a5435b25
+    new: 7f25a391e5d1689ef9b2b4eb354ba0e69562f7d4
