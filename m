@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 22 Aug 2016 09:46:41 -0000
-Message-Id: <160433711470.22617.5683209127799505403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 22 Aug 2016 09:54:12 -0000
+Message-Id: <160433711478.22617.16732236608893609276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 2567c4eae1f31492b0f547409e035b9b0501326f
-    new: a5e57336451d1ad75c24b9f7e60825f12f117ee0
+  - ref: refs/heads/busfreq-next
+    old: 60812f06734212aa307a691c4dc50a60c6736122
+    new: 4121724b48e81c727e37eb14105a9757b864cdb0
