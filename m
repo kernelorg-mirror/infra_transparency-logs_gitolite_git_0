@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Tue, 23 Aug 2016 15:28:06 -0000
-Message-Id: <160433712945.22617.8549060345918507433@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Tue, 23 Aug 2016 16:12:05 -0000
+Message-Id: <160433712956.22617.12974623742918428677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/integration-4.8
-    old: a9b72129dc6e654b97ce4a8467f6313ecb5f5f69
-    new: 8c9eb223550534fee257875cd3c8e428380d60de
+  - ref: refs/heads/intel
+    old: dfd6c0e0508fbd5b22e00df05e73ac41db8ace7a
+    new: 40fd62af93ea721ede4af0b3001b811ad72147a0
