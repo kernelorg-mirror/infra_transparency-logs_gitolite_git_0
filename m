@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 24 Aug 2016 08:20:51 -0000
-Message-Id: <160433713883.22617.4699548267116577136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Wed, 24 Aug 2016 09:06:16 -0000
+Message-Id: <160433713890.22617.7889686317263589318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/topic/salvator-x-hdmi-prototype-2016-08-23-v4.8-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b4bbeecd36a48d81f656b1e378abf5ae13412d54
+  - ref: refs/heads/hp_queue
+    old: 13a8310bac19c29b5066ba5cb23fa44de4d979e8
+    new: e8dcc1fc427ba7bdd63afeda08ae0a7d04773e97
+  - ref: refs/heads/linux-next
+    old: d18b09e429ad4520272dcdcd8faa01aabc171fd0
+    new: 0e055ad9508f467c37db85cd67f896f689724f22
