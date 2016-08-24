@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Wed, 24 Aug 2016 20:59:06 -0000
-Message-Id: <160433714704.22617.10415981309491869225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Wed, 24 Aug 2016 21:13:25 -0000
+Message-Id: <160433714712.22617.7614233984702126025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/k.o/for-4.8-rc
-    old: 3c199b4523c92dc5df027eeeffa657e2ccf453ab
-    new: 716b076ba4b273f5f85c97448c5110c6d21e73e6
-  - ref: refs/tags/for-linus
-    old: 3ef6ebd9adab47831948b1cdfe08555738e8ec92
-    new: e4ff19504c2f07ce9ea915586678206c4868aae3
+  - ref: refs/heads/next
+    old: 2338b2382891ce9e6de203d156d77432c8fd12ce
+    new: 3a084aaf40d3898679a48d19dac63e45ecde4cc7
+  - ref: refs/heads/pu
+    old: 8f730213bad3eb1f62d3f9958ad930d5fa2f079e
+    new: de362156bbfb1841532a516c21f558183e1b9325
