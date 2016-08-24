@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 24 Aug 2016 22:04:52 -0000
-Message-Id: <160433714747.22617.16293567817213432542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 24 Aug 2016 22:20:13 -0000
+Message-Id: <160433714754.22617.3581693842423830363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/serial-bus-serio
-    old: 0000000000000000000000000000000000000000
-    new: 7e4c32539f1b0b2920493b7d5298068e659c31b9
+  - ref: refs/heads/for-next
+    old: cf15a18820b34059602cc9f445c69589446089b1
+    new: 80fd8abc3200f32a5c77de9cdaf7629eb51db79d
+  - ref: refs/heads/v4.8-clk/fixes
+    old: 4608d96fb491125657fd8183a35921e4d4e27bc8
+    new: a45f9d41c9dd2c28e38b9b88f69c39bc63807de9
