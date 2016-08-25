@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Thu, 25 Aug 2016 00:49:53 -0000
-Message-Id: <160433714859.22617.11593039670328829503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 25 Aug 2016 01:55:22 -0000
+Message-Id: <160433714867.22617.17828572054394986241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/clk-fixes
-    old: e0cb1b84163720ec67ff0e54397fd3f57ad4a4dd
-    new: af7c388a9c2e5fdd36da6eaaa35fb86fb8aefd0b
-  - ref: refs/heads/clk-next
-    old: 49abf69fb9372805b962707ceb3dfb913e9f54e5
-    new: a196d9ee289afe4ee917c8ff8175f7055dca4626
+  - ref: refs/heads/dm-4.8
+    old: 9e7d9367e6a29e4cac85aa6df199f760dfa39c8a
+    new: 9c5a559d9495bba6e5b6c5ee4e8e2f2b71088684
+  - ref: refs/tags/v4.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: ea79b5025467abc3c0441103b29f89c5ee81f174
