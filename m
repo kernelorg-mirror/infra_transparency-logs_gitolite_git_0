@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 26 Aug 2016 05:35:28 -0000
-Message-Id: <160433715787.22617.12276820082344302914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 26 Aug 2016 05:42:51 -0000
+Message-Id: <160433715795.22617.8535748159153828504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: dgc
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/v4.9-exynos5433-tm2-v2
-    old: 0000000000000000000000000000000000000000
-    new: 84e4ab7154f8beba5f6bc8840d8c38ff557de4a8
+  - ref: refs/heads/for-next
+    old: c563396a89c99458c89ca94a3ccd2fb05abdd6bc
+    new: b64af2c48220c85674a8334a229bf236fb949364
+  - ref: refs/heads/master
+    old: d7e1f5f19701d248256c5fd8b97dbb6abc333e52
+    new: b64af2c48220c85674a8334a229bf236fb949364
