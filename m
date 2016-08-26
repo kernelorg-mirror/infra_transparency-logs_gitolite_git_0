@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 26 Aug 2016 19:07:01 -0000
-Message-Id: <160433716442.22617.17870585705067946699@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Fri, 26 Aug 2016 19:27:54 -0000
+Message-Id: <160433716453.22617.7018624116425629162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/tty-flags
-    old: 61c6778bf5278fa0751fe29276aae1567e588827
-    new: 381fce604a6bd173b9cd8e911c66053176c91b0f
+  - ref: refs/heads/for-linus
+    old: 5c93f56f770e69c4cf2dbaebecd6bcca205949f9
+    new: 079d37df3397d48aab0f014986c1b0a1ca6256aa
