@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 26 Aug 2016 19:35:17 -0000
-Message-Id: <160433716474.22617.3274479211680557654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Fri, 26 Aug 2016 19:42:29 -0000
+Message-Id: <160433716482.22617.6368338377684020783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 21a116351d419410033633fefd485684b768a8ea
-    new: 247f2be06fb36c63dfcc2b1f50d845cd53774f93
+  - ref: refs/heads/hp_preview
+    old: 0000000000000000000000000000000000000000
+    new: d4402ba927a43e449372faee161e0c106727cd1b
