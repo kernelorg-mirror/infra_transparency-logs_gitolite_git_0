@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 26 Aug 2016 08:35:40 -0000
-Message-Id: <160433715855.22617.2623264770820580028@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 26 Aug 2016 09:18:38 -0000
+Message-Id: <160433715862.22617.1769010879415980969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/oom-playground
+  - ref: refs/heads/perf/c2c_204
     old: 0000000000000000000000000000000000000000
-    new: 9f09c5f15e97743d1c7e4bab7fe72d021486d21e
+    new: 8a602ab2f5f5887be761f285d5fcdd03ab884c81
