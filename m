@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 28 Aug 2016 15:48:09 -0000
-Message-Id: <160433717148.22617.2109447856654928655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sun, 28 Aug 2016 15:51:14 -0000
+Message-Id: <160433717156.22617.9473769516356910966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/v4.8-rockchip-clk-fixes1
-    old: 0000000000000000000000000000000000000000
-    new: e94ae9f6167204e6d27e09c7eead2d1fe4a94f0f
+  - ref: refs/heads/f2fs-dev
+    old: bb1b55a9e7592908da0e1c64fffa345eeeb74263
+    new: a0b0b1ae361382146fc2620d56f697fbf115d32b
