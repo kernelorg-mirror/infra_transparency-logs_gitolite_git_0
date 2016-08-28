@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 28 Aug 2016 12:13:16 -0000
-Message-Id: <160433717051.22617.13064585859429253951@gitolite.kernel.org>
+Date: Sun, 28 Aug 2016 12:14:29 -0000
+Message-Id: <160433717060.22617.16035165327149881168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/efi-urgent-for-linus
-    old: 6862e6ad95e984991a6ceec592cf67831658f928
-    new: 2e63ad4bd5dd583871e6602f9d398b9322d358d9
+  - ref: refs/heads/perf-urgent-for-linus
+    old: 71e7bc2bab77e64882c031c2af943c3256c1adb0
+    new: 8b6a3fe8fab97716990a3abde1a01fb5a34552a3
