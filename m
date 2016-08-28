@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 28 Aug 2016 12:29:53 -0000
-Message-Id: <160433717069.22617.86472695814012267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sun, 28 Aug 2016 14:01:43 -0000
+Message-Id: <160433717079.22617.14772556529052928144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/efi-urgent-for-linus
-    old: 2e63ad4bd5dd583871e6602f9d398b9322d358d9
-    new: fa8410b355251fd30341662a40ac6b22d3e38468
+  - ref: refs/heads/f2fs-dev
+    old: 68c5dcbba452dfc7bc00b80f57cf726218a99c5d
+    new: bb1b55a9e7592908da0e1c64fffa345eeeb74263
