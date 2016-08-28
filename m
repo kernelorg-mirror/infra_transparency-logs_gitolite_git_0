@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sun, 28 Aug 2016 07:46:24 -0000
-Message-Id: <160433716929.22617.8299276599521690824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sun, 28 Aug 2016 08:23:29 -0000
+Message-Id: <160433716939.22617.8376528879109630211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/topic/fixes-for-4.8
-    old: 0000000000000000000000000000000000000000
-    new: ee0b649ecb7a19af7b4db617d12b63813395b24b
+  - ref: refs/heads/x86/vmap_stack
+    old: f6053e8a4a7d0719b6df443949d17c2c6592a0f6
+    new: ab7fa92a5e5de9addcf797e325dcff0f11766224
