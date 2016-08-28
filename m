@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 28 Aug 2016 14:01:43 -0000
-Message-Id: <160433717079.22617.14772556529052928144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Sun, 28 Aug 2016 14:25:25 -0000
+Message-Id: <160433717090.22617.10091135894692153205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 68c5dcbba452dfc7bc00b80f57cf726218a99c5d
-    new: bb1b55a9e7592908da0e1c64fffa345eeeb74263
+  - ref: refs/heads/master
+    old: f31494bd05b06b0cdb4da6aebe92eaafab970df6
+    new: 5e608a027082ae426e100a582031e0ff40becc83
+  - ref: refs/tags/v4.8-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 427b3a97331fba24e493cf2b9ed8c0e9748296f8
+  - ref: refs/tags/v4.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: ea79b5025467abc3c0441103b29f89c5ee81f174
