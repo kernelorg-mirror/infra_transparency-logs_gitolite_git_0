@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Sun, 28 Aug 2016 07:31:29 -0000
-Message-Id: <160433716923.22617.16583772241771477368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Sun, 28 Aug 2016 07:46:24 -0000
+Message-Id: <160433716929.22617.8299276599521690824@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/v4.9-exynos5433-tm2-v2
-    old: 84e4ab7154f8beba5f6bc8840d8c38ff557de4a8
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fixes-for-4.8
+    old: 0000000000000000000000000000000000000000
+    new: ee0b649ecb7a19af7b4db617d12b63813395b24b
