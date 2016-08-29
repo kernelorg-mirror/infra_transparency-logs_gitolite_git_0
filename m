@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Mon, 29 Aug 2016 16:18:37 -0000
-Message-Id: <160433717877.22617.14551348164261816830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Mon, 29 Aug 2016 16:30:56 -0000
+Message-Id: <160433717884.22617.344688934848192201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/dataplane
-    old: 98883da80c08a3012d7565b29c789da2ce9119a8
-    new: ff11b84fcb211e0094848b4adcafb6535aa03640
+  - ref: refs/heads/for-next
+    old: fc8eb78e230aedfe919773adfaeec8dbef7e88b7
+    new: c396dd8881db4d2ce08f747e0a8d94a39dd24d5f
