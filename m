@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 29 Aug 2016 19:41:07 -0000
-Message-Id: <160433718158.22617.12497572693327968470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 29 Aug 2016 19:46:52 -0000
+Message-Id: <160433718169.22617.11705704146226775615@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: 375ac4fa5dadae06241741c05f5a657c98eefc03
-    new: 865f7302a50df4d6a3e4a86210e329b79737a31b
+  - ref: refs/heads/next-restore-kexec
+    old: 3efff361b769968f011bea7ca86fed5f4f611ab0
+    new: 7cbe6f4fc139241a088d56522a0389f85f3b5435
