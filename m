@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 30 Aug 2016 21:09:42 -0000
-Message-Id: <160433719409.22617.5849197840804550100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 30 Aug 2016 21:14:39 -0000
+Message-Id: <160433719419.22617.2083978668754130899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: d4509431aaf4bc02100d1de33784d6a70ee99e2d
-    new: d213a2198556b3188ea924bc9d5326e27af7c95e
-  - ref: refs/heads/master
-    old: fa8410b355251fd30341662a40ac6b22d3e38468
-    new: 3eab887a55424fc2c27553b7bfe32330df83f7b8
+  - ref: refs/heads/dm-4.8
+    old: 9c5a559d9495bba6e5b6c5ee4e8e2f2b71088684
+    new: e1aa7caa06b1d27a3d461512707bd277294f2c25
