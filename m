@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 30 Aug 2016 22:02:21 -0000
-Message-Id: <160433719522.22617.11654953926595574435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Tue, 30 Aug 2016 22:06:43 -0000
+Message-Id: <160433719534.22617.10537485523763346711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/dt/next
-    old: e973f4ec130ac0eefb9e69b5139ed8a2768250aa
-    new: 44071f6eb83bc1f43b0df77066ba014708a83d17
+  - ref: refs/tags/uniphier-soc-v4.9
+    old: 0000000000000000000000000000000000000000
+    new: bac6d3c6c3caa386c4d57024017e30bead5b7a74
