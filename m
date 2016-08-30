@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 30 Aug 2016 21:07:26 -0000
-Message-Id: <160433719399.22617.14345379820482765607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Tue, 30 Aug 2016 21:09:42 -0000
+Message-Id: <160433719409.22617.5849197840804550100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/topic/sdr104-v5
-    old: aae3c5c237642c75546201f8b9675889108e699d
-    new: f90c8801403b687e59bbbf61ea157aa79b6805a7
-  - ref: refs/heads/topic/sdr104-v5+sdhi-dma-v3
-    old: d9679a356935d8216bb5242fd4c77a58c4361a56
-    new: 1b033ed175dcc49953d17aded678c4b604aa1015
+  - ref: refs/heads/i2c/for-next
+    old: d4509431aaf4bc02100d1de33784d6a70ee99e2d
+    new: d213a2198556b3188ea924bc9d5326e27af7c95e
+  - ref: refs/heads/master
+    old: fa8410b355251fd30341662a40ac6b22d3e38468
+    new: 3eab887a55424fc2c27553b7bfe32330df83f7b8
