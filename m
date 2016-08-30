@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 30 Aug 2016 15:09:57 -0000
-Message-Id: <160433719089.22617.1926623912040960826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Tue, 30 Aug 2016 15:37:06 -0000
+Message-Id: <160433719100.22617.13252018372242449512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/rxrpc-rewrite
-    old: 45025bceef17ed5d5ed3006b63c85cf289f79dc8
-    new: 3f2d1c22370a5e873ef7ba745c6e4d47fb84cd50
-  - ref: refs/tags/rxrpc-rewrite-20160830-1
-    old: 0000000000000000000000000000000000000000
-    new: ba7e58f4c564ae363b116034afd2435ab03f888b
-  - ref: refs/tags/rxrpc-rewrite-20160830-2
-    old: 0000000000000000000000000000000000000000
-    new: 33cf573fdf828c0829ee392d6fe49e78168a141f
+  - ref: refs/heads/master
+    old: 3812f926ecdbef3c4fc1b6121f2d3474c308e592
+    new: 69b19649c8a0c11a2639e6db928a4201ad25283d
