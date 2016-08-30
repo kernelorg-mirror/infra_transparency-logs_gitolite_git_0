@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Tue, 30 Aug 2016 00:11:13 -0000
-Message-Id: <160433718397.22617.9463633525038348692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 30 Aug 2016 00:11:20 -0000
+Message-Id: <160433718410.22617.17350012358167200074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: c8cd368148fc719d656ae208c899375b2b82419c
-    new: 66b43eef432d6884ac6fb6f9cb82fecab3157076
+  - ref: refs/heads/nvme/power
+    old: c8fd2b546adce8aa618aec8a23432b79035016e4
+    new: a6cdda1ca40e55d004a13ec96bc785da7f0ff18c
