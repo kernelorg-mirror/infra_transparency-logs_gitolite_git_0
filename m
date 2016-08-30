@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Tue, 30 Aug 2016 11:27:54 -0000
-Message-Id: <160433718860.22617.6111094611780219273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 30 Aug 2016 11:30:11 -0000
+Message-Id: <160433718867.22617.5217926151013379840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: f4bc5caa4aa1cdc04a2e3a5e462f86ff1f502bb3
-    new: 76f8c0e17edc6eba43f84952e5a87c7f50f69370
-  - ref: refs/tags/iwlwifi-next-for-kalle-2016-08-30-2
-    old: 0000000000000000000000000000000000000000
-    new: 3b1c23f4555f2a226b8440be6a908c597c5313b2
+  - ref: refs/heads/imx/dt64
+    old: 2983e625bf2af422a6f55febb784fe34df834322
+    new: d5c8b122860580734dd712c08a4d6420cc927213
+  - ref: refs/heads/imx/fixes
+    old: f7d3586f2dbe330a84f8d0d02c39ddb3fbde67d3
+    new: 8aade778f787305fdbfd3c1d54e6b583601b5902
