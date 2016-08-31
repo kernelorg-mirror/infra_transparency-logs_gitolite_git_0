@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 31 Aug 2016 15:16:13 -0000
-Message-Id: <160433720892.22617.12635333914617863916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 31 Aug 2016 15:17:24 -0000
+Message-Id: <160433720902.22617.2902349919883245737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/mm-reclaim-contention-v1r2
-    old: 35545b7df3defe917be6dbcf6638c01ba8fe7809
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 16d56963e832339fc2dff6a4afce14138fb61932
+    new: 93ba73fed31d0ec96489fedaeef1a1c402f9c8e4
