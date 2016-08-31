@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 31 Aug 2016 12:44:15 -0000
-Message-Id: <160433720451.22617.1616686230643459357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Wed, 31 Aug 2016 12:46:00 -0000
+Message-Id: <160433720464.22617.11043177530629237503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/mm-reclaim-contention-v1r2
-    old: 0000000000000000000000000000000000000000
-    new: 35545b7df3defe917be6dbcf6638c01ba8fe7809
+  - ref: refs/heads/master
+    old: 694d0d0bb2030d2e36df73e2d23d5770511dbc8d
+    new: 3eab887a55424fc2c27553b7bfe32330df83f7b8
