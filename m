@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Wed, 31 Aug 2016 04:37:41 -0000
-Message-Id: <160433719782.22617.13749065605980725450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 31 Aug 2016 04:45:10 -0000
+Message-Id: <160433719793.22617.12622275369374532366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-next
-    old: a6104b1e1846273d52b9230d700939fef0a9da80
-    new: d67e8b385fac90c100fb65b9534616769cd3f9b8
+  - ref: refs/heads/topic/cppi
+    old: 0000000000000000000000000000000000000000
+    new: 670fc2a87013c3733868094c3ea115250398f2ea
