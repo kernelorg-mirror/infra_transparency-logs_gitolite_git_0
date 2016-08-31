@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 31 Aug 2016 19:49:59 -0000
-Message-Id: <160433721132.22617.6089733855849882650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Wed, 31 Aug 2016 20:00:26 -0000
+Message-Id: <160433721140.22617.14570937975452365433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/tags/M2
+  - ref: refs/heads/mm-reclaim-contention-v1r6
     old: 0000000000000000000000000000000000000000
-    new: 32c3f499bc2cbf8ae05151b4dce83acc4befa2cc
+    new: b68d1f49b46ca43d3cf2916e732b4fa400ae5303
