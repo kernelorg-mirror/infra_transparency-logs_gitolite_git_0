@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 31 Aug 2016 16:20:47 -0000
-Message-Id: <160433721009.22617.13488897169760049784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Wed, 31 Aug 2016 16:23:13 -0000
+Message-Id: <160433721017.22617.5191172760493838772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/v4.9-shared/clkids
-    old: 0000000000000000000000000000000000000000
-    new: 7fbdfcd68783679f35fa99df948258cb3e828cd1
+  - ref: refs/heads/rtc-next
+    old: 6c6aba9e898582f289b4b93ecc0b991ab3caab31
+    new: 1bc40cb1ccbc7e33622a1fd2a8a37f311e64d4fc
