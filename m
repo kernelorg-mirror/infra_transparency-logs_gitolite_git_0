@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 31 Aug 2016 10:10:16 -0000
-Message-Id: <160433720168.22617.993514741577231327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 31 Aug 2016 10:38:10 -0000
+Message-Id: <160433720177.22617.10436208429329287637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/v4.8-rc4
-    old: 0000000000000000000000000000000000000000
-    new: bc6679d273e0527adc36c295f71360be4feb40b5
+  - ref: refs/heads/char-misc-testing
+    old: 069b188f43d9a44422eb35a8f95533d2c44ad315
+    new: f26787b88fb6a20f3e2048d8d8b7094e68d58913
