@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 31 Aug 2016 07:20:10 -0000
-Message-Id: <160433719997.22617.4708183883906970400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 31 Aug 2016 07:24:25 -0000
+Message-Id: <160433720007.22617.5617326266376204620@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/ti/4.4-pull
-    old: 6d2f56d153335fc1fae4f146f2946ca8df3913c1
-    new: 67011ced0df8be013e633bdfdb7d6ee21a038ef1
+  - ref: refs/heads/staging-testing
+    old: 3b1d75332ea7e397d8127b8d39d1f59ed60e49d2
+    new: b91796e86b30ffa8e01f4b06f7a81e724c760b6d
