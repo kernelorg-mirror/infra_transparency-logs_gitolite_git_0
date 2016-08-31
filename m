@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 31 Aug 2016 15:29:08 -0000
-Message-Id: <160433720942.22617.12125991768694944133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Wed, 31 Aug 2016 15:31:14 -0000
+Message-Id: <160433720950.22617.10338977290418297486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/v3.10-rt
-    old: 1df43a742d5375abf819762126f484afe674dbda
-    new: 8cea6a134068e9a9f1bd0fe03ae3988b28d38e8a
+  - ref: refs/heads/f2fs-dev
+    old: d0a99556e327c11ad1002cdeff05cf8bfc3d91b6
+    new: 315de58c6d5a58e334740231604b284b6383e32d
