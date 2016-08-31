@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 31 Aug 2016 06:53:12 -0000
-Message-Id: <160433719920.22617.14779863725706435908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 31 Aug 2016 07:06:31 -0000
+Message-Id: <160433719929.22617.15794847811000669794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/renesas/topic/i2c_sdhi_maintenance
-    old: ef9c4e7430f619afee4b5feb5dc93ada9adbe65e
-    new: 91d6e42f0ba217c5d26d88648a18022f573d75de
+  - ref: refs/heads/testing/next
+    old: 263505d33d1ab11059006b9f93d6c699d197aa5c
+    new: 46954144068df43057c56596c5326dc944cecceb
