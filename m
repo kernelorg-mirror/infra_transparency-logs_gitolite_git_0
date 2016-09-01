@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 01 Sep 2016 16:37:25 -0000
-Message-Id: <160433722983.22617.1679901863703973369@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 01 Sep 2016 16:41:29 -0000
+Message-Id: <160433722992.22617.5875482466573282457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20160901
-    old: 0000000000000000000000000000000000000000
-    new: da68ec715cf5820fc9786b1bb0bd8ad3a4de2539
+  - ref: refs/heads/master
+    old: 0357c262725a22cddcc2601a8e0d7cf77b317bd3
+    new: 4e9a68b81aeb26d745683c78a7cf1f79fdab2521
