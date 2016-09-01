@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 01 Sep 2016 11:29:49 -0000
-Message-Id: <160433722419.22617.18043783582772507289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 01 Sep 2016 11:30:25 -0000
+Message-Id: <160433722429.22617.7654859221470866758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/f25
-    old: 7db434548d406bfc6167de26c90826cf318960ce
-    new: b2901f35d27b31c440a24be1872c2149e8775a17
-  - ref: refs/tags/kernel-4.8.0-0.rc4.git2.1.fc25
-    old: 0000000000000000000000000000000000000000
-    new: b2901f35d27b31c440a24be1872c2149e8775a17
+  - ref: refs/heads/master
+    old: b059152245e778c5526e198a99f0475c8fc26506
+    new: 86a1679860babbacd61fc1e8c0c0f43641d5860d
+  - ref: refs/heads/v4.9-clk/next
+    old: a4f182bf81f18f91f1aef6289fcdfa6a2ac51b99
+    new: 1d9a1838d745305d744a15eec9cb641ec260b543
