@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/kexec-tools
-Date: Thu, 01 Sep 2016 21:34:59 -0000
-Message-Id: <160433723363.22617.17807799830861653101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 01 Sep 2016 21:51:24 -0000
+Message-Id: <160433723374.22617.12533845097433691825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/kexec-tools
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-merge-arm64-v5
-    old: 0000000000000000000000000000000000000000
-    new: 26a67f5fa8ecf7d76c908a5e0d8ee8bf4f9cb578
+  - ref: refs/heads/perf/core
+    old: 6243b9dc4c991fe8bdc53a0e029908aef3ddb101
+    new: b0128d26303c97128a17bee5bb0fa69fbc45b12e
