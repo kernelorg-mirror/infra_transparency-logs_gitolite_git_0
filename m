@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
-Date: Thu, 01 Sep 2016 19:00:29 -0000
-Message-Id: <160433723112.22617.9529496751742427585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 01 Sep 2016 19:06:17 -0000
+Message-Id: <160433723120.22617.16098891411225467963@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/linux/kernel/git/jes/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/rtl8xxxu-devel
-    old: 8dd6ef4f0f72593d972301d29fcd0801f0cdb55d
-    new: ec2f9c501e5f94538e604efc1499659d17eb9880
+  - ref: refs/heads/tty-testing
+    old: 41d98b5da92f8b7bd11885e7c4797197b5f3e2c3
+    new: 8232884e2dfa606edef66b2c889d4d2ebe042cb8
