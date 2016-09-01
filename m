@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 01 Sep 2016 16:10:05 -0000
-Message-Id: <160433722890.22617.14044619630333485589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Thu, 01 Sep 2016 16:10:48 -0000
+Message-Id: <160433722898.22617.1993685514984668297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/dm-4.8
-    old: 8868b9d9ffaee2a0611de46e9935d6a9f00b88dc
-    new: f81dd162f6db4c5d004dd3e2abfeea5422f66ad8
+  - ref: refs/heads/master
+    old: cc28aad1e6d4f1a5b9e2ba79342bd7fb769a8df3
+    new: 3cad6e5f2576cdf903311e964efa2cced1b24c6c
