@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Thu, 01 Sep 2016 14:48:46 -0000
-Message-Id: <160433722602.22617.5494084790653486402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 01 Sep 2016 14:58:04 -0000
+Message-Id: <160433722608.22617.2476616913591804311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: 2b2daa031606778ef37c7e69944308b4fad57ae6
-    new: 34c3ece4bfe5d52ec2b0f4eda47df884bac3ee0a
+  - ref: refs/heads/dm-4.8
+    old: edd1ea2a8a2549e4fe58e817d539445729491ecf
+    new: 8868b9d9ffaee2a0611de46e9935d6a9f00b88dc
