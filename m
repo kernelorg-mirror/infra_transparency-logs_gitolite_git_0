@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 01 Sep 2016 14:06:32 -0000
-Message-Id: <160433722574.22617.17291131259241631966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 01 Sep 2016 14:06:41 -0000
+Message-Id: <160433722581.22617.5444866174218318142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/next
-    old: 29b4817d4018df78086157ea3a55c1d9424a7cfc
-    new: 503104ad2dc479902f61dfb94e38165d11b68243
+  - ref: refs/heads/for-next
+    old: 6fa4fc2e18d7a9d2a06e6cf7be39fe6b299e210a
+    new: 3b5dd3a49496220b35af83c96e3d2ff5716550ae
