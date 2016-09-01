@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 01 Sep 2016 14:58:10 -0000
-Message-Id: <160433722615.22617.8788832942982366713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Thu, 01 Sep 2016 15:03:25 -0000
+Message-Id: <160433722622.22617.15513143892117671593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/dm-4.9
+  - ref: refs/heads/sti-dt-for-v4.9-2
     old: 0000000000000000000000000000000000000000
-    new: 5d73e9ac951ef5d3f8a1af82bab2ac3c5175b1e9
+    new: 9bdc1b65873d733855828903a4c3ba634f6fdc70
+  - ref: refs/tags/sti-dt-for-v4.9-2
+    old: 0000000000000000000000000000000000000000
+    new: 9e79fea189f0ebb3a86b285aa75da0e850ca9124
