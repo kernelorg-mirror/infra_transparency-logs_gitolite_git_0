@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Thu, 01 Sep 2016 15:39:35 -0000
-Message-Id: <160433722716.22617.5934941040391290979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 01 Sep 2016 15:39:46 -0000
+Message-Id: <160433722724.22617.17667606186154792451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/omap-for-v4.9/defconfig-signed
-    old: 0000000000000000000000000000000000000000
-    new: d41d76fb81b2504d2a53f3fd50ea1aac3c105237
+  - ref: refs/heads/staging-testing
+    old: c2bbedf01fe7a9901828911c7a2d8c27f48a5f16
+    new: 9924e5de313eb3348a6896b67ea930e92a408936
