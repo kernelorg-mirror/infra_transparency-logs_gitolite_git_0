@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 02 Sep 2016 10:27:04 -0000
-Message-Id: <160433723855.22617.4073694112913588550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 02 Sep 2016 10:26:59 -0000
+Message-Id: <160433723863.22617.12519223390030188074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/topic/sdr104-v6
-    old: 0000000000000000000000000000000000000000
-    new: 7bef24b84aa4652c390732a5c7be2dbf19c5a53e
+  - ref: refs/heads/overlayfs-next
+    old: f200ea288c78526210e3786e09569cb9debe29ed
+    new: 39345f37f131ec2750374a8d67f8bb9c55fe4a1e
