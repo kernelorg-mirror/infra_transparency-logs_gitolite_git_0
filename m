@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 02 Sep 2016 15:22:06 -0000
-Message-Id: <160433724492.22617.11431371510881959361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 02 Sep 2016 15:22:47 -0000
+Message-Id: <160433724500.22617.3896689587693461554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/linux-4.7.y
-    old: 84fae3f89282ce86a0c0da30e35fe66dbcadda6f
-    new: 9fe3ef8ce3a550559f8a3afe417da32692fcd574
+  - ref: refs/heads/v4.9-armsoc/dts64
+    old: 9eb4f3c45027d086a4953e78db6566c36953b9f7
+    new: b7ee3b2742f34d9b8404f35ad008361a2d234990
