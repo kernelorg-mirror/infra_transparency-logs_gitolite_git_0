@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
-Date: Fri, 02 Sep 2016 12:14:26 -0000
-Message-Id: <160433724005.22617.9713918292236047769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 02 Sep 2016 12:18:56 -0000
+Message-Id: <160433724012.22617.1919524790676074081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/lkp-tests
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 1a9e7ef612299d58137f9e5b468ddf943877b12a
-    new: 9d9b86987deec3f01c2e7d480b0f1b6dbc1cba79
+  - ref: refs/heads/f25
+    old: b2901f35d27b31c440a24be1872c2149e8775a17
+    new: 49bf42490cbe6372d9044322f98ec2ed26f74e79
+  - ref: refs/tags/kernel-4.8.0-0.rc4.git3.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: 49bf42490cbe6372d9044322f98ec2ed26f74e79
