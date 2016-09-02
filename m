@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Fri, 02 Sep 2016 01:45:38 -0000
-Message-Id: <160433723631.22617.5579056103283717461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 02 Sep 2016 01:55:27 -0000
+Message-Id: <160433723640.22617.3811962008486352173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 7088e1af7f5c396fa52304364a576104293c4286
-    new: bab9058f2048514bb8db75712a9aca3833f92bb8
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 2780cb9a7c1bd8e7cd8d25d990d8ce0a741f8570
+    new: 429da4a412488e7484778b04cb77df8d5d88298d
