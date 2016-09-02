@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dash/dash
-Date: Fri, 02 Sep 2016 14:13:03 -0000
-Message-Id: <160433724375.22617.4655835682139396673@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 02 Sep 2016 14:14:16 -0000
+Message-Id: <160433724386.22617.1098632165023281512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/utils/dash/dash
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 17a5f24e0a8ec22f74399764db30d97ae310f3c6
-    new: 4cf38c1ccd0c41715633c1b724c30e9c235099d1
+  - ref: refs/heads/for-next
+    old: d375f055e38a7c741e32ed188c4134aa028e19ff
+    new: d5d34981eac4fe882bc9eb4473605931a20fcdc9
