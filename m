@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Fri, 02 Sep 2016 13:57:44 -0000
-Message-Id: <160433724313.22617.8276530889446425805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Fri, 02 Sep 2016 13:59:23 -0000
+Message-Id: <160433724323.22617.6283173558912252916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/sched/urgent
-    old: 0557250f7cea78e22ba5987bc55fc1ebbc9f772f
-    new: 63024a0947091e0a20bafa33ccccb685ae33c275
+  - ref: refs/heads/master
+    old: 694d0d0bb2030d2e36df73e2d23d5770511dbc8d
+    new: 3eab887a55424fc2c27553b7bfe32330df83f7b8
