@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Fri, 02 Sep 2016 10:33:03 -0000
-Message-Id: <160433723880.22617.16406624235449941613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 02 Sep 2016 10:36:03 -0000
+Message-Id: <160433723889.22617.9821442756154929138@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/test/compile
+  - ref: refs/heads/topic/sdr104-v6+sdhi-dma-v3
     old: 0000000000000000000000000000000000000000
-    new: 2d0f464333aa73d557b31ba57445bfc09b7f24b4
+    new: 4f3d462dbc605be346cdd228dde4b4b1c8b90f1f
