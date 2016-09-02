@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 02 Sep 2016 22:10:33 -0000
-Message-Id: <160433725009.22617.985586061024010546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 02 Sep 2016 22:44:19 -0000
+Message-Id: <160433725020.22617.17808459006444813915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pci/host-rockchip-wip
-    old: 3624321a286b888f055869a781884326bc213ffa
-    new: 597df993b9c112d1abcd49c3093266fee872f4cc
+  - ref: refs/heads/master
+    old: 15301a570754c7af60335d094dd2d1808b0641a5
+    new: 0ddc9e5a112489e1703143ad75b44fc57f9ac25a
