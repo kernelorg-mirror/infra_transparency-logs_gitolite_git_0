@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 02 Sep 2016 21:37:52 -0000
-Message-Id: <160433724960.22617.9140265866500060654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Fri, 02 Sep 2016 21:51:52 -0000
+Message-Id: <160433724973.22617.17801430325280411812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/pci/host-rockchip-wip
-    old: a70ccae5d373979646351256db4576204dbfd1ae
-    new: 3624321a286b888f055869a781884326bc213ffa
+  - ref: refs/heads/for-linus
+    old: acddc72015e5bc8f640b02d38b36afd7841c9c14
+    new: 85bd4528b88838a26b078ee3895c3cf3ad95b03c
