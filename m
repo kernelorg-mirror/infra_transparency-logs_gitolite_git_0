@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sat, 03 Sep 2016 20:29:37 -0000
-Message-Id: <160433725727.22617.17052533298019461764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sat, 03 Sep 2016 21:53:54 -0000
+Message-Id: <160433725734.22617.6273401295653758507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 528d369ce69c44466b61d67a3a48e42d89aa6827
-    new: 2f7856b5f4ea5b37b4d1de0d44c93b19b08e6ec3
+  - ref: refs/heads/libnvdimm-pending
+    old: 81bdb7c0c3c75e2e3c0c3122518ea63c0ad339e8
+    new: 908712f9de7059871826f3a13d0357465135c983
