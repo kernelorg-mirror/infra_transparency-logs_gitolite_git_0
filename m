@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Sat, 03 Sep 2016 12:16:16 -0000
-Message-Id: <160433725530.22617.18399102414349097859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Sat, 03 Sep 2016 12:43:24 -0000
+Message-Id: <160433725536.22617.17093814626022182378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/perf/c2c
-    old: 0000000000000000000000000000000000000000
-    new: 16eee5025c38a85c2525ae3d2a0307edc8e7e0e7
+  - ref: refs/heads/for-linus-4.8
+    old: 28a235931b56d4e7bdd51f6733daf95f2b269da8
+    new: cb887083d084d74421ae7bb18acca40568da791f
