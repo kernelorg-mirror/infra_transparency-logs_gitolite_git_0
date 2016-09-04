@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 04 Sep 2016 00:32:39 -0000
-Message-Id: <160433725748.22617.16934053209495240552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sun, 04 Sep 2016 04:56:26 -0000
+Message-Id: <160433725757.22617.3835377287189463918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/master
-    old: 4b30b6d126ca8b23b319f5329570f6855736a095
-    new: 28e68154c5e2793123b248d38cf17b34dcb16d87
+    old: cbac502be227c668b55a87ba3e193721ede2ae67
+    new: 5e43063bdd4389d0c9163187ff1d6a277d3721a4
