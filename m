@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 05 Sep 2016 13:08:29 -0000
-Message-Id: <160433727177.22617.11536316252157914526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Mon, 05 Sep 2016 13:10:34 -0000
+Message-Id: <160433727187.22617.9826296253357807002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 4b3419fcc214f29e98c91a93b11ffdb5354fdf6a
-    new: c691004343ae4f36c861c91add690fe855f8cdcd
+  - ref: refs/heads/sti-dt-for-v4.9-2
+    old: fa16d96c5d5658582ee19a74d39016f8ade69929
+    new: 9680414f7622689c88e0e0239a5cc0bd1e8e5ae8
