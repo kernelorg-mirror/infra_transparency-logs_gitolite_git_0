@@ -1,28 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 05 Sep 2016 11:35:57 -0000
-Message-Id: <160433726954.22617.4263682198088062593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 05 Sep 2016 11:38:16 -0000
+Message-Id: <160433726964.22617.14175225912420158661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/acpi
-    old: 5331d9cab32ef640b4cd38a43b0858874fbb7168
-    new: c6935931c1894ff857616ff8549b61236a19148f
-  - ref: refs/heads/bleeding-edge
-    old: 05eb53caa024cb2271da1573b2318b8cf02b12a5
-    new: 4b3419fcc214f29e98c91a93b11ffdb5354fdf6a
-  - ref: refs/heads/linux-next
-    old: 05eb53caa024cb2271da1573b2318b8cf02b12a5
-    new: 4b3419fcc214f29e98c91a93b11ffdb5354fdf6a
-  - ref: refs/heads/master
-    old: 3eab887a55424fc2c27553b7bfe32330df83f7b8
-    new: c6935931c1894ff857616ff8549b61236a19148f
-  - ref: refs/heads/pm
-    old: b654c62e7734cdcd507a5751cd940077be2ad373
-    new: c6935931c1894ff857616ff8549b61236a19148f
+  - ref: refs/heads/for-4.9/drivers
+    old: e63ed23775362a6e1a867dc2f75ebbf4e3a8d4d2
+    new: 8f258e1fa92de8dc32200d1bd55ffb2841a2bdd3
+  - ref: refs/heads/for-next
+    old: 697c55fb09b18e7f318702cb4ef5b1f6a9375832
+    new: 1834240fa16b50d79dcac0397cd520cbccdd3acd
