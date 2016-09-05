@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Mon, 05 Sep 2016 11:38:16 -0000
-Message-Id: <160433726964.22617.14175225912420158661@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 05 Sep 2016 11:48:34 -0000
+Message-Id: <160433726975.22617.12245143159762487641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-4.9/drivers
-    old: e63ed23775362a6e1a867dc2f75ebbf4e3a8d4d2
-    new: 8f258e1fa92de8dc32200d1bd55ffb2841a2bdd3
-  - ref: refs/heads/for-next
-    old: 697c55fb09b18e7f318702cb4ef5b1f6a9375832
-    new: 1834240fa16b50d79dcac0397cd520cbccdd3acd
+  - ref: refs/heads/perf/core
+    old: 2cc538412a1ca103923ec400a339a5b3833e0280
+    new: c9bbdd4830ab06288bb1d8c00ed8c8c6e80e377a
+  - ref: refs/heads/sched/core
+    old: a1eb1411b4e4251db02179e39d234c2ee5192c72
+    new: 4fa8d299b43a91f871f6d5b00dd5ab33d43bbc2c
