@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 05 Sep 2016 08:47:58 -0000
-Message-Id: <160433726618.22617.15895317062128252335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 05 Sep 2016 08:49:49 -0000
+Message-Id: <160433726628.22617.14588768395989674542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: d30bfe8b8eb7725603e6af5005f7b6774f856857
-    new: 9d004a6aa452fd23d8885f7abdde27bb51fbceba
+  - ref: refs/heads/topic/sdr104-v6+r8a7796
+    old: 13b88a46e7e89c3d446bf986acc9251d72819ca7
+    new: 0825e713103ed0255b763f7e410fae2defc39aba
