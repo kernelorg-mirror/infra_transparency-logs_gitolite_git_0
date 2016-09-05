@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 05 Sep 2016 13:21:16 -0000
-Message-Id: <160433727250.22617.5481401628584801157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Mon, 05 Sep 2016 13:22:05 -0000
+Message-Id: <160433727258.22617.17420886536630938237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/master
-    old: 9d004a6aa452fd23d8885f7abdde27bb51fbceba
-    new: 4083bb2c0f01f783cd362cf784da35e4349aac7d
+  - ref: refs/heads/for-kernelci
+    old: 4ba16f1256bd13efa2f3179ff1f4ab16a4ad3c7f
+    new: c6935931c1894ff857616ff8549b61236a19148f
