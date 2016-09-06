@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 06 Sep 2016 11:45:42 -0000
-Message-Id: <160433728261.22617.4097445439880125776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Tue, 06 Sep 2016 11:49:05 -0000
+Message-Id: <160433728273.22617.3583587357119546415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/tags/regulator-fix-v4.8-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3bf99559551ac199182e9e939d402812188ee94c
+  - ref: refs/heads/sti-dt-for-v4.9-2
+    old: 9680414f7622689c88e0e0239a5cc0bd1e8e5ae8
+    new: 994834bc7e185d3bb8a21aabd29dd302fd719016
