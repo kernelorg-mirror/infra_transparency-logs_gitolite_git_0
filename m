@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 06 Sep 2016 10:39:28 -0000
-Message-Id: <160433728137.22617.18085626879941517806@gitolite.kernel.org>
+Date: Tue, 06 Sep 2016 11:01:57 -0000
+Message-Id: <160433728149.22617.9374449787503698665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: kzak
 repo: pub/scm/utils/util-linux/util-linux
 changes:
   - ref: refs/heads/master
-    old: 6cd398642be7d63ea62e488d5cd4b8ecbf88544f
-    new: 4f07ff4041de76fa6acfefac06c500aea710f290
+    old: 4f07ff4041de76fa6acfefac06c500aea710f290
+    new: a2b8ad291f599230c72886a811d455531402458f
