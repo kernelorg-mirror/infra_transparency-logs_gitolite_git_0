@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 06 Sep 2016 15:15:35 -0000
-Message-Id: <160433728466.22617.11739751075292904933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Tue, 06 Sep 2016 15:19:35 -0000
+Message-Id: <160433728477.22617.1743735181403716637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/smp/hotplug
-    old: 3c1627e999e45e292d5d7ea3751ed86a6383ee2c
-    new: 712251665c8b6ff95fd27876338c2543d8fb5bc8
+  - ref: refs/heads/master
+    old: a9d5337a2ba475a1d219bb68fe5a16d6f96509ec
+    new: 094cd60471525cee6e60b9feed7f144792dad465
