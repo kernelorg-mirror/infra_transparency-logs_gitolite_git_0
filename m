@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 06 Sep 2016 13:05:07 -0000
-Message-Id: <160433728349.22617.5934304976881205730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Tue, 06 Sep 2016 13:32:27 -0000
+Message-Id: <160433728360.22617.4048648447973650630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/tags/v4.9-rockchip-clk1
+  - ref: refs/tags/regmap-fix-v4.8-rc5
     old: 0000000000000000000000000000000000000000
-    new: e92f98af10003f6181a6b0ff4a0adf34f51cbf01
+    new: 3d0ad3929659452046e96ddcd704dbd005ec1873
