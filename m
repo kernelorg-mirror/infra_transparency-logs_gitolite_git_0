@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Wed, 07 Sep 2016 08:01:34 -0000
-Message-Id: <160433729275.22617.8148018715053079722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
+Date: Wed, 07 Sep 2016 08:17:07 -0000
+Message-Id: <160433729285.22617.18085901673026131899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: wagi
+repo: pub/scm/linux/kernel/git/wagi/linux
 changes:
-  - ref: refs/heads/dm-integrity
-    old: 0fb966f76311bd5688ec72eea7d786cfca6123fc
-    new: b1ecb754f0f5733f8a4450d6df36c52733cfa497
+  - ref: refs/heads/firmware_async-6
+    old: 0000000000000000000000000000000000000000
+    new: f56b3a264f13af1e83264a45cacca012003e447e
