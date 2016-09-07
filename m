@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 07 Sep 2016 13:13:37 -0000
-Message-Id: <160433729570.22617.14082837814090717187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 07 Sep 2016 13:18:19 -0000
+Message-Id: <160433729578.22617.3784372687847903487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
   - ref: refs/heads/master
-    old: 1f1c3eb8439694b654f51860e5f3ccd6bb56aa24
-    new: 46fd3520d89e4b56658bca8ea8cfc1e8e2021db0
+    old: 10faa8c0d6c3b22466f97713a9533824a2ea1c57
+    new: 71f89917ff96c03191b19c2bb8cd587b61004e62
