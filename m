@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 07 Sep 2016 07:40:39 -0000
-Message-Id: <160433729204.22617.7996649316086388571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Wed, 07 Sep 2016 07:43:01 -0000
+Message-Id: <160433729215.22617.16495028613223286947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/wip-integrity
-    old: c6257a0d14c6b329fa0459762c29cd98fa19eaa0
-    new: 4d00857d1cadcc852d61be8c040b08d27c08af09
+  - ref: refs/heads/master
+    old: bc4dee5aa72723632a1f83fd0d3720066c93b433
+    new: d060e0f603a4156087813d221d818bb39ec91429
