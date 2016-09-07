@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 07 Sep 2016 07:38:50 -0000
-Message-Id: <160433729180.22617.18178966975692869231@gitolite.kernel.org>
+Date: Wed, 07 Sep 2016 07:39:41 -0000
+Message-Id: <160433729190.22617.16844125740750199547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
   - ref: refs/tags/renesas-soc-for-v4.9
-    old: 8176d1297f7fe5fd6ce8827546ee12c4689b87f2
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 80dcd7c6101b418020354443c142d163e01a98e1
