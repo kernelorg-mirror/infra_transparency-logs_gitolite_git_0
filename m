@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 07 Sep 2016 15:21:53 -0000
-Message-Id: <160433729667.22617.10739812044164848444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 07 Sep 2016 15:30:36 -0000
+Message-Id: <160433729679.22617.15469858290560316378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/pci
-    old: a3eb0d5f8e5fc2c4b2b86b0f95ad7cce71505b24
-    new: 24725095411e057d500ee50aa4a7195933cab60b
+  - ref: refs/heads/dave-drm-fixes
+    old: 36e9d08b58f44c3a02974c405ccaaa6ecfaf05b8
+    new: 603f2c9f45c6620afd65b60ec084c1ea7c36b2ec
