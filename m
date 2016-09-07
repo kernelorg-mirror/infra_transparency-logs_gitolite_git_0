@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Wed, 07 Sep 2016 16:33:09 -0000
-Message-Id: <160433729796.22617.10522951337478408348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Wed, 07 Sep 2016 16:47:34 -0000
+Message-Id: <160433729804.22617.11726637102509442948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/20160906-firmware_class
+  - ref: refs/heads/acpi/iort-smmu-v5
     old: 0000000000000000000000000000000000000000
-    new: 7563b845cdaeb35dd778eae535a1b8248201bee7
+    new: 58c79fc8fda2cd59d43e35d4ad22c0b0ee83dd27
