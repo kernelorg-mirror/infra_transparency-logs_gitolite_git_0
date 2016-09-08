@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 08 Sep 2016 11:31:52 -0000
-Message-Id: <160433731127.22617.11826979280089217788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 08 Sep 2016 11:41:46 -0000
+Message-Id: <160433731136.22617.3485476366390252906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/topic/sdr104-v6+r8a7791,4
-    old: 890ad051fb06505faf14db8442783496147ceb72
-    new: a8f4320d921b4e1295e8e1c73f5ca4bad2efa0bc
+  - ref: refs/heads/next
+    old: 5cee77740bccdf683a1992cb8122d4c73b9b0031
+    new: b0eb91ae630a4f2771790e306bb4df323127a397
