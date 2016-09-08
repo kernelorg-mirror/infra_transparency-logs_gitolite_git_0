@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Thu, 08 Sep 2016 09:50:56 -0000
-Message-Id: <160433730913.22617.17403471406357318059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Thu, 08 Sep 2016 09:54:26 -0000
+Message-Id: <160433730924.22617.6152871724047568650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/unstable/iort-smmu-v5
-    old: 58c79fc8fda2cd59d43e35d4ad22c0b0ee83dd27
-    new: 98dbb795c2dc29615d2dfb78e91f7abac1728bd4
+  - ref: refs/heads/greybus-test
+    old: 3574630f06a98ad19017bbc5e9cdd1d7b13016fb
+    new: f8a5d9cb5ba54ee2dd8e66f2198e62dd99b26a7b
