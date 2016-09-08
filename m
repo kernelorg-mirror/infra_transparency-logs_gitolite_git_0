@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 08 Sep 2016 13:04:30 -0000
-Message-Id: <160433731299.22617.2683491670830372390@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 08 Sep 2016 13:09:54 -0000
+Message-Id: <160433731307.22617.9417433577658612467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/wip-integrity
-    old: 02a3751a61726501490c5ff678d47aa1da895aaa
-    new: d6110337005439e56e9968a5bd008d65389f342f
+  - ref: refs/tags/v4.9-rockchip-drivers1
+    old: 0000000000000000000000000000000000000000
+    new: 5f9e7ac15e8351b4835906205084b267f19311eb
