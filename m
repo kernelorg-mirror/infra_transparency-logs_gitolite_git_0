@@ -1,55 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
-Date: Thu, 08 Sep 2016 08:39:08 -0000
-Message-Id: <160433730774.22617.8760225400265580387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Thu, 08 Sep 2016 08:40:12 -0000
+Message-Id: <160433730782.22617.4611372477945548573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/linux/kernel/git/jdelvare/staging
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/tags/quark-for-mfd-151026
-    old: 0000000000000000000000000000000000000000
-    new: 40d8edc9bf056ea83e50152a4ccd33048d26ccde
-  - ref: refs/tags/v4.7
-    old: 0000000000000000000000000000000000000000
-    new: 5563368c573d2a245d14737b9ff32dcdee4126dc
-  - ref: refs/tags/v4.7-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2fa60a513cc5f5007310895202d1cf708610d2ee
-  - ref: refs/tags/v4.7-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f4b955c0f6674ed5294eef53b3d79801f0bfc466
-  - ref: refs/tags/v4.7-rc3
-    old: 0000000000000000000000000000000000000000
-    new: a0b42bf4b0397d9cec150ac1d353f028d7b45e60
-  - ref: refs/tags/v4.7-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 4c3cf21c98a95873f3f6a267ee48527d255a84f7
-  - ref: refs/tags/v4.7-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 284561c2e0216e12c426ea1db27b2a30189e729c
-  - ref: refs/tags/v4.7-rc6
-    old: 0000000000000000000000000000000000000000
-    new: b659fd7eb2387752f2742c9690b0146cd5188d63
-  - ref: refs/tags/v4.7-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 2a8653d68222a365505e2bc7413aa8a340cfc199
-  - ref: refs/tags/v4.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b7d4dff9dcaabd98371bbc6d4f171bf8712f2724
-  - ref: refs/tags/v4.8-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 427b3a97331fba24e493cf2b9ed8c0e9748296f8
-  - ref: refs/tags/v4.8-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ea79b5025467abc3c0441103b29f89c5ee81f174
-  - ref: refs/tags/v4.8-rc4
-    old: 0000000000000000000000000000000000000000
-    new: bc6679d273e0527adc36c295f71360be4feb40b5
-  - ref: refs/tags/v4.8-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d03ec7f4fa91aab68d1744ca8be5be98e2e03b11
+  - ref: refs/heads/master
+    old: 094cd60471525cee6e60b9feed7f144792dad465
+    new: d48a77185262faea209a848926d0f660014dbef8
