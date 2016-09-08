@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 08 Sep 2016 11:21:54 -0000
-Message-Id: <160433731111.22617.1884652781684995873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 08 Sep 2016 11:27:05 -0000
+Message-Id: <160433731119.22617.979850514461117232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/renesas/vsp1/uds
-    old: e9d7d43ee85d17e5396d5bac3ea30ae72f323dd0
-    new: 39a14a21cf2a882dce9d28eb522434eea8e794f9
+  - ref: refs/heads/topic/sdr104-v6+r8a7791,4
+    old: 15f5d70efd4724183791f7b8033bc8aa303a3202
+    new: 890ad051fb06505faf14db8442783496147ceb72
