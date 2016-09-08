@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Thu, 08 Sep 2016 13:42:27 -0000
-Message-Id: <160433731425.22617.12027574607245273203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Thu, 08 Sep 2016 13:48:49 -0000
+Message-Id: <160433731435.22617.3740281054338036124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/next
-    old: e1b3b95d24825c7d1c03de3a4590561e47794105
-    new: 15ab5499bd837b1d70287da747dc3d9762ab320a
+  - ref: refs/heads/greybus-test
+    old: 6bc0a150a92ecb30fc1afdc8f23504767dd3f063
+    new: 6e23e7796bb0884e1b45be53501ae768c6e307b6
