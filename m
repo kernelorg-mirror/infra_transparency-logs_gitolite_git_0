@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Thu, 08 Sep 2016 12:02:45 -0000
-Message-Id: <160433731173.22617.1056955552732463417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 08 Sep 2016 12:05:44 -0000
+Message-Id: <160433731180.22617.15572914886668653051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 0cda69dd7cd64fdd54bdf584b5d6ba53767ba422
-    new: 2a27f514a47d39c50aaa5c07831ab35178955d47
+  - ref: refs/heads/timers/core
+    old: 979515c5645830465739254abc1b1648ada41518
+    new: 950d8381d915ee293a5b57f91e59dd8115684af1
