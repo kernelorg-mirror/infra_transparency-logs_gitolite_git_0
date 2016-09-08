@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/kvm-mips
-Date: Thu, 08 Sep 2016 16:18:26 -0000
-Message-Id: <160433731642.22617.16559499409728679336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 08 Sep 2016 16:20:37 -0000
+Message-Id: <160433731654.22617.6393437254635023363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/kvm-mips
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/staging/4.6/mips/features/v1
-    old: 632a3a5385a078f1003aa339bb9cf017233c40a2
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/staging-testing
+    old: 9c2edd8b5bcb36ec6c890dd85f8fd13034aaa43e
+    new: b1fa6d8acb50c8e90f50fb262e5d4b7d478592bf
