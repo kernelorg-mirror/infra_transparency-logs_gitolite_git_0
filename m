@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 08 Sep 2016 09:11:11 -0000
-Message-Id: <160433730820.22617.13152048720971332281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Thu, 08 Sep 2016 09:24:30 -0000
+Message-Id: <160433730830.22617.401240693775680478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/fixes
-    old: 78a3e8889b4b6b99775ed954696ff3e017f5d19b
-    new: f077aaf0754bcba0fffdbd925bc12f09cd1e38aa
-  - ref: refs/heads/test
-    old: c6935931c1894ff857616ff8549b61236a19148f
-    new: 10a733773aa1488ade1eddce6003ce548fc39869
+  - ref: refs/heads/for-4.9/drivers
+    old: 72842162a514bb95d33c31c9faf1f3d78a9057b9
+    new: 2fbc487df6e6927bc0a0092f86d4d15961e070de
+  - ref: refs/heads/for-next
+    old: 141e84f708cab7db838b8434de4ad58bbf2f1e63
+    new: dc8e6e1e8f2d2719dd396708b0f56d8b73c9ea52
