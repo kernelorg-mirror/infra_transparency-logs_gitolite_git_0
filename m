@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 08 Sep 2016 13:48:49 -0000
-Message-Id: <160433731435.22617.3740281054338036124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 08 Sep 2016 13:51:46 -0000
+Message-Id: <160433731443.22617.13454889486388615514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/greybus-test
-    old: 6bc0a150a92ecb30fc1afdc8f23504767dd3f063
-    new: 6e23e7796bb0884e1b45be53501ae768c6e307b6
+  - ref: refs/heads/auto-latest
+    old: 4c3ac4be0e863952d6ddc7b9abc28ba341550c19
+    new: 36cb898c1c611bb87674c9141b0a6b4aba87f70b
