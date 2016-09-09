@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeffm/linux-btrfs
-Date: Fri, 09 Sep 2016 03:23:11 -0000
-Message-Id: <160433732278.22617.12342965678677213867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Fri, 09 Sep 2016 03:54:24 -0000
+Message-Id: <160433732289.22617.4266645990905686881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeffm
-repo: pub/scm/linux/kernel/git/jeffm/linux-btrfs
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/btrfs-testing/kdave/misc-4.9/root-fsinfo-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 75ab3fe15ddc8b4ebcefcb41d0a62f1bea3e4609
+  - ref: refs/heads/libnvdimm-for-next
+    old: 76fc6ae2b620f40c86f8463c2cea0830fa1a1d4b
+    new: 010666b8edc36822dcdfa043cacab31c8b402634
