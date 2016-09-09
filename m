@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 09 Sep 2016 18:44:16 -0000
-Message-Id: <160433733788.22617.6631744253136770944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 09 Sep 2016 18:51:57 -0000
+Message-Id: <160433733794.22617.17747185835044142401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/arm64/ti-stack-split
-    old: 0000000000000000000000000000000000000000
-    new: 7e281964969e19df1bd22d7ec050816eb499f9b8
+  - ref: refs/heads/master
+    old: 711bef65e91d2a06730bf8c64bb00ecab48815a1
+    new: e45eeb43e67669f130c270a325383769d5fd73e2
