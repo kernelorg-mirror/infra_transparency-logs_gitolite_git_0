@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Fri, 09 Sep 2016 09:21:15 -0000
-Message-Id: <160433732541.22617.5298386252486262743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Fri, 09 Sep 2016 09:45:00 -0000
+Message-Id: <160433732549.22617.3791688572672576587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/ci-for-usb-stable
-    old: c4e94174983a86c935be1537a73e496b778b0287
-    new: 6f3c4fb6d05e63c9c6d8968302491c3a5457be61
+  - ref: refs/heads/mm-reclaim-contention-v1r25
+    old: 0000000000000000000000000000000000000000
+    new: 32191d79551d9f4451e96ab9dec2136e7ac8cbd3
