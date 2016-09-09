@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 09 Sep 2016 20:35:53 -0000
-Message-Id: <160433734518.22617.5264965459242915080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 09 Sep 2016 20:42:21 -0000
+Message-Id: <160433734527.22617.9965034536177010958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/yama/tip
-    old: 5edb56491d4812c42175980759da53388e5d86f5
-    new: c4a6c70f93638821519047ba751b0145f7a9f90b
+  - ref: refs/heads/for-next
+    old: cce9ba105a8c6550384088e5a839e13e788da681
+    new: a0869b8c905ce9f72bc76e68f75f9f7899773df0
