@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 09 Sep 2016 11:54:56 -0000
-Message-Id: <160433732862.22617.6393323336853628363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
+Date: Fri, 09 Sep 2016 11:55:08 -0000
+Message-Id: <160433732872.22617.1626630194850810074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: wagi
+repo: pub/scm/linux/kernel/git/wagi/linux
 changes:
-  - ref: refs/tags/powerpc-4.8-5
-    old: 0000000000000000000000000000000000000000
-    new: b125145d0894c0fee651fe95509d2250b4dde50c
+  - ref: refs/heads/firmware_async-7
+    old: c3e8d64e162196c9b27d8c2b563ad0f0de0c9875
+    new: 2adf32d3b5f89f0ce22e059ab7e23a502b12268c
