@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 09 Sep 2016 19:30:21 -0000
-Message-Id: <160433733876.22617.324803567688546267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 09 Sep 2016 19:37:36 -0000
+Message-Id: <160433733889.22617.16579804737220125324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-next
-    old: 67236d66e348fc4183e7341da190e6ce2a666215
-    new: 73b72470894dbfbfa8d4ede9876cd71cd61ecd98
+  - ref: refs/heads/master
+    old: d060e0f603a4156087813d221d818bb39ec91429
+    new: 711bef65e91d2a06730bf8c64bb00ecab48815a1
+  - ref: refs/heads/gpio-charger
+    old: 0000000000000000000000000000000000000000
+    new: ffec63a377541c511a60ca299bd1d04c7683d608
