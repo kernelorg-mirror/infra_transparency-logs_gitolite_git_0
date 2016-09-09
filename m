@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Fri, 09 Sep 2016 16:15:05 -0000
-Message-Id: <160433733608.22617.13593398364437113463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Fri, 09 Sep 2016 16:24:52 -0000
+Message-Id: <160433733619.22617.3698685664733803263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/libnvdimm-fixes
-    old: 5b86a4273ab8c8e025ab31aa06127c01734c56be
-    new: 2a7261381c5ee56a58784717502ec143075420cf
+  - ref: refs/heads/master
+    old: 5cb0837912eda5e778e0092de445f4d44d357f46
+    new: ecc8bebe29f5c36e3b7b37f52946f318654a29cb
