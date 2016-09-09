@@ -1,31 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 09 Sep 2016 09:47:09 -0000
-Message-Id: <160433732596.22617.2580611308048923676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Fri, 09 Sep 2016 09:50:34 -0000
+Message-Id: <160433732606.22617.16172710361783365125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/fix/lock
-    old: 764f21665a12e99f03124b4c8de722cdbff92213
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/maintainers
-    old: 2e365a703ea60de617287354ae63bf677e406feb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/put
-    old: 2932c287108e2987454449b8214eae6db066da85
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pxa2xx
-    old: b70cd2de0ea85f5ab51a1d01893cba6415011b9d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/sh-msiof
-    old: c3ccf357c3d75bd2924e049b6a991f7c0c111068
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/timeout
-    old: d0716dde375eb6bff332763bb2137302120d263d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/usb-ci-v4.8-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 313d8f29eabf83085e549c1eef817292eeb9e3f0
