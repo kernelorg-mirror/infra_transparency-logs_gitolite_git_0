@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Mon, 12 Sep 2016 14:40:11 -0000
-Message-Id: <160433737666.22617.688207624002061101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 12 Sep 2016 14:45:45 -0000
+Message-Id: <160433737679.22617.15927937646713298245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/unstable/iort-smmu-v5
-    old: 98dbb795c2dc29615d2dfb78e91f7abac1728bd4
-    new: c146af138ace0d11413f9eda225e252845034f56
+  - ref: refs/heads/usb-next
+    old: fc9104d5d7172d2cb6c672abeb964242aa735b34
+    new: 6406c3d226374c28d452b11db3b5ac241ce26191
