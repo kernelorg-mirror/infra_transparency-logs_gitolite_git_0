@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 12 Sep 2016 17:05:50 -0000
-Message-Id: <160433738107.22617.16425631942408349119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Mon, 12 Sep 2016 17:06:16 -0000
+Message-Id: <160433738122.22617.12135110743750945381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/master
-    old: cad9d20784e9b31f0fa8eb82b4ae5dad633b560d
-    new: da499f8f5385c181e29978fdaab15a58de185302
-  - ref: refs/tags/v4.8-rc4
+  - ref: refs/tags/linux-3.10.103
     old: 0000000000000000000000000000000000000000
-    new: bc6679d273e0527adc36c295f71360be4feb40b5
-  - ref: refs/tags/v4.8-rc5
+    new: bbe72674f1b8904de97c39c7a1bafd1afc03de2c
+  - ref: refs/tags/linux-3.12.63
     old: 0000000000000000000000000000000000000000
-    new: d03ec7f4fa91aab68d1744ca8be5be98e2e03b11
-  - ref: refs/tags/v4.8-rc6
+    new: 850818a8b343852d955895fb702f4dced3b90c3a
+  - ref: refs/tags/linux-3.2.82
     old: 0000000000000000000000000000000000000000
-    new: b77977e498a9cf49f86103b34f8f90d8b02bca0f
+    new: 49b6a2da849f8c3b6b7d7e241f28f022acd90191
