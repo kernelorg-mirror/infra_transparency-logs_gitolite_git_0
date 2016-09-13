@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 13 Sep 2016 14:11:14 -0000
-Message-Id: <160433739717.22617.15455197761763277723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/will/linux
+Date: Tue, 13 Sep 2016 14:17:57 -0000
+Message-Id: <160433739725.22617.2672534845095984379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: will
+repo: pub/scm/linux/kernel/git/will/linux
 changes:
-  - ref: refs/heads/samsung/dt
-    old: 0000000000000000000000000000000000000000
-    new: 05b01dd936b46f2c3cfbb10bc89c0ec79c745e5d
+  - ref: refs/heads/iommu/devel
+    old: f8365b2ecdfff28ce7252de1bf8198c88b798d95
+    new: 90eb9073b9287fdc4fd7e0dec76e682c68bd045a
