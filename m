@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Tue, 13 Sep 2016 15:57:37 -0000
-Message-Id: <160433740132.22617.16660839611780314845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 13 Sep 2016 15:58:34 -0000
+Message-Id: <160433740142.22617.1294395196881251302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/dataplane
-    old: 38b4f55a6ede36946bdbe46a79cc3f7b7fba3fe1
-    new: c4d953b908cb09bbb5e7b373602c5b622068c672
+  - ref: refs/heads/next/dt
+    old: 3eab887a55424fc2c27553b7bfe32330df83f7b8
+    new: 327c2c1562c9bfe001e4e773c05d9cd731a4883e
