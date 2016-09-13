@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 13 Sep 2016 20:20:32 -0000
-Message-Id: <160433740493.22617.17021809225425197138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 13 Sep 2016 20:20:52 -0000
+Message-Id: <160433740504.22617.17899689563914798116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/pci
-    old: d074f9c60a562734e4bacc2fc89e45c39062d3d6
-    new: 97eb78baaa6167fca5fdc4be700fe4070c5c9659
-  - ref: refs/tags/for_autotest
-    old: 6192d67cb709f812fcfc9a7108bf8e269836dc66
-    new: 6e157e76db5479836ce3a4611fae2670f07ff7d6
-  - ref: refs/tags/for_autotest_next
-    old: 6192d67cb709f812fcfc9a7108bf8e269836dc66
-    new: 6e157e76db5479836ce3a4611fae2670f07ff7d6
-  - ref: refs/tags/for_upstream
-    old: 6192d67cb709f812fcfc9a7108bf8e269836dc66
-    new: 6e157e76db5479836ce3a4611fae2670f07ff7d6
+  - ref: refs/tags/perf-core-for-mingo-20160913
+    old: 0000000000000000000000000000000000000000
+    new: a06d4ab8cf0a51b6b82a4d85af523a1c1b709cf6
