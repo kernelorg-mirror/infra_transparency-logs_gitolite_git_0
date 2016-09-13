@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Tue, 13 Sep 2016 04:41:08 -0000
-Message-Id: <160433738945.22617.16955925717246483255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 13 Sep 2016 05:15:30 -0000
+Message-Id: <160433738957.22617.1443540712164493022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 90235dc19e5ccd85ad17ebbf51041770e87540a0
-    new: aad9e5ba243336d2b133e7fa9aace1a51d6fdae6
+  - ref: refs/heads/extcon-next-v4.9
+    old: bb708408d343692c5ea7f49c2338b2f3e6862c7a
+    new: 0000000000000000000000000000000000000000
