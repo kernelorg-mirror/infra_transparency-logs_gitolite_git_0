@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 13 Sep 2016 12:03:46 -0000
-Message-Id: <160433739391.22617.12340484555094602437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Tue, 13 Sep 2016 12:09:33 -0000
+Message-Id: <160433739398.22617.6571640439494056747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 1306cbaf4ee943836866eb51fb9ed3c41ebc4565
-    new: 4e768c3d79ff328e70e7c037cd663223ba5806c7
+  - ref: refs/heads/master
+    old: c6935931c1894ff857616ff8549b61236a19148f
+    new: 98ac9a608dc79ba8a20cee77fe959a6dfccdaa63
+  - ref: refs/heads/next
+    old: c6935931c1894ff857616ff8549b61236a19148f
+    new: e1c0d66fcb179a1737b3d5cc11c6e37bcabbd861
+  - ref: refs/heads/test
+    old: 10a733773aa1488ade1eddce6003ce548fc39869
+    new: e1c0d66fcb179a1737b3d5cc11c6e37bcabbd861
