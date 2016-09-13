@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 13 Sep 2016 10:07:56 -0000
-Message-Id: <160433739232.22617.18037936797557913708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 13 Sep 2016 10:08:50 -0000
+Message-Id: <160433739243.22617.4283954005486100691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/vsp1/partition
-    old: 8dff3bbbdca27916f152aeb6f945dd8999a21bb5
-    new: 2810b66658873b8ef9ffb4dcf28ce6ba24d1a592
+  - ref: refs/heads/dev-queue
+    old: 7f752be585c1a0c84be824110b365b3d75f467bc
+    new: 630ce5f9720395a2052aa944e5653bc831ea69e4
