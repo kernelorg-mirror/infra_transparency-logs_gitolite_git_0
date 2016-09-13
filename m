@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 13 Sep 2016 22:39:02 -0000
-Message-Id: <160433740629.22617.2509069307006244456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 13 Sep 2016 22:40:20 -0000
+Message-Id: <160433740637.22617.8534144345795540023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/rxrpc-rewrite
-    old: 9f29677841898f9ff35d167e43e596fbe6c3bf98
-    new: 75b54cb57ca34cbe7a87c6ac757c55360a624590
-  - ref: refs/tags/rxrpc-rewrite-20160913-2
-    old: 87aba8ef018acc634ce5f4560b200ca6e4f23131
-    new: 916e9183c64008b02e994e33e869d456ac087a87
+  - ref: refs/heads/for-next
+    old: 91dda79fa02ce3e124af9822a438333f8d7ef604
+    new: 06643a21f4a7a490de46529b48c408d5956e1d12
