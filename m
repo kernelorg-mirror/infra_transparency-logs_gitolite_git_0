@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Wed, 14 Sep 2016 20:37:59 -0000
-Message-Id: <160433742631.22617.11683517272665651317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 14 Sep 2016 20:52:39 -0000
+Message-Id: <160433742646.22617.6202466264219875205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/perf/intel-json-files-9
+  - ref: refs/heads/clk-zte
     old: 0000000000000000000000000000000000000000
-    new: 3b5cc52789140b40cbe565370a0c3dab6b0af800
+    new: f31a3433ab5bae61f7626f45536a3e2b7a8f5a45
