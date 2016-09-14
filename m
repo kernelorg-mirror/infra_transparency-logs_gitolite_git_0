@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 14 Sep 2016 12:40:34 -0000
-Message-Id: <160433741292.22617.10287960571984526255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 14 Sep 2016 12:49:35 -0000
+Message-Id: <160433741302.22617.15236685209295036736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/devel
-    old: 23b4ed2680761593e7718257588279e5d59fc6a9
-    new: 3049d1343f0d05700475a967ab06fa5256890850
+  - ref: refs/heads/master
+    old: 044fe0edd36db997f5fac9ccd36de86afe6b6b0d
+    new: 6a76969d6ea91004838f5afac2836fa69bcd7371
