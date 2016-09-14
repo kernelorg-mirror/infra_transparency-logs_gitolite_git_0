@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Wed, 14 Sep 2016 21:27:17 -0000
-Message-Id: <160433742744.22617.17250136355680312904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 14 Sep 2016 21:57:07 -0000
+Message-Id: <160433742758.22617.176797520195383300@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/vhe-optimize-rfc
-    old: 0464e2177fdad5d3b5772777662e1e432a8a2f0d
-    new: ab82675279ca53be2251014b4c0bd156e87dc373
+  - ref: refs/heads/keystone/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 81b1f69e0185b1e9053ae5ce3948967ccaa29bba
