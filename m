@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Wed, 14 Sep 2016 11:43:12 -0000
-Message-Id: <160433741196.22617.7554316811106270072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 14 Sep 2016 11:45:29 -0000
+Message-Id: <160433741203.22617.16899049713379801168@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/sti-dt-fixes-for-v4.8-rcs-2
-    old: 4723fa84352e18dbb316f275d823cfa82db2522d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/next
+    old: 5e6c88d28ccbe72bedee1fbf4f9fea4764208598
+    new: e6be244a83211f3a9daaf5e29ee97fe0bf1efe5a
