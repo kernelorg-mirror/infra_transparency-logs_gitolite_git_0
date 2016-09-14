@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Wed, 14 Sep 2016 09:38:30 -0000
-Message-Id: <160433741130.22617.567593861457675568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 14 Sep 2016 09:53:06 -0000
+Message-Id: <160433741138.22617.15828322267762677120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/tags/sti-dt-fixes-for-v4.8-rcs-2
-    old: 0000000000000000000000000000000000000000
-    new: 4723fa84352e18dbb316f275d823cfa82db2522d
+  - ref: refs/heads/master
+    old: c82fe8682b742005086fd28b8681521f09747e9f
+    new: c48f2b2613ad400d72bc9d7b84d4ae328cb3d1b7
