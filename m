@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Wed, 14 Sep 2016 13:48:49 -0000
-Message-Id: <160433741404.22617.12233780907735613988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 14 Sep 2016 14:19:45 -0000
+Message-Id: <160433741420.22617.13203549480385373612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dvrabel
-repo: pub/scm/linux/kernel/git/xen/tip
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/for-linus-4.8b-rc6-tag
+  - ref: refs/tags/irqchip-4.9-1
     old: 0000000000000000000000000000000000000000
-    new: a10b9b3f9fc4b41ece5d06677c6d01db00ee06aa
+    new: dd9833ab9e74246515f78b7da82b7adb04d97265
