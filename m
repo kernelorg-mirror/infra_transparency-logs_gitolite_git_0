@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Thu, 15 Sep 2016 12:47:38 -0000
-Message-Id: <160433743762.22617.8827241222910295190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 15 Sep 2016 12:53:20 -0000
+Message-Id: <160433743773.22617.14304702255215669005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/phy-for-4.9-updated_v1
-    old: 0000000000000000000000000000000000000000
-    new: 18489b8de84e2869baea7f9254c21d94588341df
+  - ref: refs/heads/master
+    old: 1b94ec589e2d1c3f84998c34fd8b64292654d6dc
+    new: 3aa056ca200dddc725d9e8ca5666ba229025d5aa
