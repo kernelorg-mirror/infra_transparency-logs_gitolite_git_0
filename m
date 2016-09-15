@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 15 Sep 2016 14:46:54 -0000
-Message-Id: <160433743996.22617.4382778077188975262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 15 Sep 2016 14:47:07 -0000
+Message-Id: <160433744007.22617.13087135016010392759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
   - ref: refs/heads/master
-    old: f60fa2a7bbf779d16fd97482de221225c839d265
-    new: ec53c832ee90b86414ca243d0e6fdbb9cf5e413b
+    old: e7665eff25aaeafb985328b3f81d8b22e7b51020
+    new: 772b1a5e143544c97d50ff1de42851bb9c6c08c7
