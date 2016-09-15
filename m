@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 15 Sep 2016 02:34:42 -0000
-Message-Id: <160433743132.22617.10568078877912621714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 15 Sep 2016 04:11:54 -0000
+Message-Id: <160433743143.22617.3060267046892950861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/next-restore-kexec.with-ima-checksum
-    old: 0000000000000000000000000000000000000000
-    new: 457accb4eeac30afb5e5cb9c30c1eb2145d0a655
+  - ref: refs/heads/next
+    old: 8ccc7d6bad84bebf1f1a6364d1fa04d3d7b575f6
+    new: a39f44faa8c7d84dff7d1fc0bc851c6499f94d7b
