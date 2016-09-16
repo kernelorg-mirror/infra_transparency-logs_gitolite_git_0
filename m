@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Fri, 16 Sep 2016 18:14:45 -0000
-Message-Id: <160433745773.22617.5482292140264279610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Fri, 16 Sep 2016 18:35:10 -0000
+Message-Id: <160433745784.22617.8914656342595079419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/nvme/power
-    old: 258c26fd0fc6b398b13388bcdc02c91492bd7a92
-    new: 538ae90b5f3de2e8855af4005f11aae2cbc09eee
+  - ref: refs/heads/master
+    old: 59a0467297b323f7a0ad6c0282f12696554653ff
+    new: 6a5df837379f5406aee3a546a5f5703198b4bd93
