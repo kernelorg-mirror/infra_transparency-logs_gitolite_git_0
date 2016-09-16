@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Fri, 16 Sep 2016 07:56:12 -0000
-Message-Id: <160433744927.22617.5894907390482824281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 16 Sep 2016 07:59:57 -0000
+Message-Id: <160433744938.22617.1356615376100963283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-v4.9/dt-pinctrl-macros
-    old: 0000000000000000000000000000000000000000
-    new: 93024cef09c8899067969d556b4f519efa7508ca
+  - ref: refs/heads/staging-testing
+    old: baa30626a9473efe4004512a0507645a6832cb1b
+    new: e30ed33d197ccabfb7b46a6b1354a2fdfb546c8f
