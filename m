@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 16 Sep 2016 12:44:19 -0000
-Message-Id: <160433745331.22617.6873063158393591003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Fri, 16 Sep 2016 12:46:40 -0000
+Message-Id: <160433745341.22617.7947346733301992794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/f24
-    old: 0fdddd4c6e611f70273214dd5375f27a4116420a
-    new: f3cecaa8bed41bf60ff580ede4d7f8858132741b
-  - ref: refs/tags/kernel-4.7.4-200.fc24
+  - ref: refs/tags/mac80211-for-davem-2016-09-16
     old: 0000000000000000000000000000000000000000
-    new: f3cecaa8bed41bf60ff580ede4d7f8858132741b
+    new: 4c67644fa8949cd4bc54874de3fc63883962918f
