@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Fri, 16 Sep 2016 17:23:34 -0000
-Message-Id: <160433745684.22617.153671906405943958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 16 Sep 2016 17:24:34 -0000
+Message-Id: <160433745694.22617.13659069967703790115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/rdt-cat-resplit
-    old: 0000000000000000000000000000000000000000
-    new: de52d07818f288228123f769a67e35aab061a53b
+  - ref: refs/heads/for-next
+    old: 46e860f76804f86ac6062e9bb0d6dbea47f23899
+    new: c5a905d3122a501c014b1ba679d3a6d21f2b5c7b
+  - ref: refs/heads/master
+    old: 5a0789cb036c98acfc1c1968da53225babb16c78
+    new: fc8550b69f38b2e4ca69d34ff202b7e003a1c512
