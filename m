@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Sat, 17 Sep 2016 14:00:12 -0000
-Message-Id: <160433746041.22617.17969325387206344863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Sat, 17 Sep 2016 14:08:58 -0000
+Message-Id: <160433746051.22617.12029038894924536248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
   - ref: refs/heads/master
-    old: cce94483e47e8e3d74cf4475dea33f9fd4b6ad9f
-    new: 4496195ddd75c4ad57b783739414e69b7d79843e
+    old: a0714125d11bcf21599b08b25fdaf384c0db6712
+    new: db64c5fa590b5d82ac0d5ec39bc498f95094e66b
