@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 18 Sep 2016 15:36:51 -0000
-Message-Id: <160433746757.22617.5350385473102476856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Sun, 18 Sep 2016 16:08:36 -0000
+Message-Id: <160433746763.22617.11279978281095607069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 0f584e5d2647db4e016172fb8f63f6c257d80c6b
-    new: 25da8cced9736138830d34aae99a11eba0f963dd
+  - ref: refs/tags/samsung-drivers-4.9-2
+    old: 0000000000000000000000000000000000000000
+    new: 576e3963088f9cbb168291874399ae4d96c67d47
