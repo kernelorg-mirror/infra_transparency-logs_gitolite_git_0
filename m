@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 18 Sep 2016 22:52:28 -0000
-Message-Id: <160433746893.22617.10818084626452159633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Sun, 18 Sep 2016 23:33:21 -0000
+Message-Id: <160433746906.22617.671114806876692578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/hwmon-next
-    old: dc8b73ebe543f53ec78507a9d0d37073773f6157
-    new: 7ce4190c4ca466ccd609845b97dce665317aee2a
+  - ref: refs/tags/wt-2016-09-18
+    old: 0000000000000000000000000000000000000000
+    new: 1f6650954e60e2a2802d1d21ba8e02fc3f878287
