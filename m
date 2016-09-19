@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 19 Sep 2016 20:34:51 -0000
-Message-Id: <160433748906.22617.13513657576401025483@gitolite.kernel.org>
+Date: Mon, 19 Sep 2016 20:35:49 -0000
+Message-Id: <160433748914.22617.18275437826403449497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/zte/soc
+  - ref: refs/heads/zte/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 12496aea0887fc067ad9ba0aa28798317f47a1e0
+    new: ba1f4d81707ab30dd342024dfa2cf50bb8003ece
