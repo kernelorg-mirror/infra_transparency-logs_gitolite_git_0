@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 19 Sep 2016 14:15:57 -0000
-Message-Id: <160433748083.22617.14902486356739942318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Mon, 19 Sep 2016 14:18:40 -0000
+Message-Id: <160433748095.22617.17868440970591238440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/integration-4.8
-    old: c9740540dbc3e0977cf5974573d8c374b8165284
-    new: a2be4066ca0b3a1fdb09054fbaec2226559ff096
+  - ref: refs/heads/x86/amd
+    old: 368d06cd536ecace3a904ae2e6e42771636d52aa
+    new: c3db901c54466a9c135d1e6e95fec452e8a42666
