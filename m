@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 19 Sep 2016 12:33:07 -0000
-Message-Id: <160433747942.22617.3708128787729694902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 19 Sep 2016 12:38:43 -0000
+Message-Id: <160433747953.22617.4111574748788148438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-next
-    old: c4b7e04e4a942c8204e472cdd42b7a6148c5eedb
-    new: dec216616437fb702b632c02f31db92f9991f572
-  - ref: refs/heads/for-4.9/kye-uclogic-waltop-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 3202bb7fb021e81dc988735a8b5f42f82aa912f3
+  - ref: refs/heads/renesas/topic/sdhi-8bit-emmc
+    old: 9eaf0e179ad52ee2f5f14cb9f51864f9d691c8e7
+    new: aada2ec8b2e1e36b04478bcd260f046d2d46152d
