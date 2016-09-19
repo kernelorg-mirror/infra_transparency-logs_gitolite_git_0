@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Mon, 19 Sep 2016 15:43:42 -0000
-Message-Id: <160433748363.22617.5474502603490182893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 19 Sep 2016 15:45:25 -0000
+Message-Id: <160433748371.22617.17597320083486137076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/davinci/v4.8/integ
+  - ref: refs/heads/omap/dt-2
     old: 0000000000000000000000000000000000000000
-    new: 4413993c57a99a5eeebbb7b750563207172e6f89
+    new: a2a2b8215621536a7620e31f36bede81bb86680b
