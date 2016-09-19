@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Mon, 19 Sep 2016 11:01:29 -0000
-Message-Id: <160433747707.22617.17155279174138570721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Mon, 19 Sep 2016 11:03:26 -0000
+Message-Id: <160433747719.22617.8116506896388297090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/pending
-    old: b555c012c77eb3fd5cf5024906bb88372524b1b5
-    new: 5cc7acb37a8ac8862b4556b4827c71b5dba0c162
+  - ref: refs/heads/master
+    old: 1fb81e09d487656aa23f2acb1232c7f56b4c2367
+    new: b588479358ce26f32138e0f0a7ab0678f8e3e601
