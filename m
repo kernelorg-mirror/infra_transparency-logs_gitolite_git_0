@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 19 Sep 2016 15:45:25 -0000
-Message-Id: <160433748371.22617.17597320083486137076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 19 Sep 2016 15:46:10 -0000
+Message-Id: <160433748378.22617.16881095575259405955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/omap/dt-2
-    old: 0000000000000000000000000000000000000000
-    new: a2a2b8215621536a7620e31f36bede81bb86680b
+  - ref: refs/heads/master
+    old: 6e1ce3c3451291142a57c4f3f6f999a29fb5b3bc
+    new: 7ac327318e09a53e3df431dfd3f664dac7aba4df
