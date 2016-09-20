@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Tue, 20 Sep 2016 08:04:04 -0000
-Message-Id: <160433749536.22617.17043288288531596299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Tue, 20 Sep 2016 08:07:17 -0000
+Message-Id: <160433749547.22617.16395829292458718991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/j1939
-    old: e2c9c97de8c7470d18507299b8c3c09d2302ffe4
-    new: fddc023c49cba0e69c2ee75170d4d2a6ba842d0f
+  - ref: refs/heads/net-next-ipsec-offload-api3
+    old: 0000000000000000000000000000000000000000
+    new: 7379bfef3218db9391756d640690c226f66153e8
