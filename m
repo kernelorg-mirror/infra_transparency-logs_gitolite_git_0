@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 20 Sep 2016 14:44:19 -0000
-Message-Id: <160433750190.22617.3535910868959302170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Tue, 20 Sep 2016 14:44:29 -0000
+Message-Id: <160433750198.22617.3586736359630911153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/imx/legacy
-    old: 0000000000000000000000000000000000000000
-    new: 23fe1fd01c1e065907fdcd5cbfd35c02e5a418a2
+  - ref: refs/tags/efi-next
+    old: e94268372af9fe68bcb84892402b42813fca07e3
+    new: 5f10e329d510891fc7c3b9f1cfb06a0acd5ee14f
