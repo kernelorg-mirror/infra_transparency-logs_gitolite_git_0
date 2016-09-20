@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 20 Sep 2016 08:29:14 -0000
-Message-Id: <160433749597.22617.17434079789051324522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 20 Sep 2016 08:38:16 -0000
+Message-Id: <160433749607.22617.4951189982871513489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/tags/v4.8-rc7
+  - ref: refs/heads/for-4.10
     old: 0000000000000000000000000000000000000000
-    new: ca855d9962cdcdccbfee79f734dec82d92576d9a
+    new: 5b892e2e3ea476fc8065e7a0119a4af0fb397dea
