@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Wed, 21 Sep 2016 08:31:34 -0000
-Message-Id: <160433751067.22617.16166923005295491808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Wed, 21 Sep 2016 08:34:29 -0000
+Message-Id: <160433751074.22617.11083263441893242804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: cd690069bc126d462314de487f6a56cc2e2ea0bc
-    new: c079cd0e70adc7c99a8bdb11a22e28feab21cde7
+  - ref: refs/tags/linux-can-fixes-for-4.8-20160921
+    old: 0000000000000000000000000000000000000000
+    new: 7a4e559de3ac87410526a25f1fdaf6099a1303d5
