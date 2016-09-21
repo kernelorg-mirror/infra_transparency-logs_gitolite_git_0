@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Wed, 21 Sep 2016 08:44:52 -0000
-Message-Id: <160433751095.22617.8755446264632270393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Wed, 21 Sep 2016 08:55:19 -0000
+Message-Id: <160433751102.22617.15903909742547696097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/master
-    old: 6f2a80276364f24734eb6b6d0fe1798598aeab90
-    new: 2d7a892626b5616a00d27a40fa23d70d5e618269
+  - ref: refs/tags/sunxi-dt-for-4.9-3
+    old: 0000000000000000000000000000000000000000
+    new: 814557a433ef71671d08d5a064cf5b768f1eb9b9
