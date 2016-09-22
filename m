@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Thu, 22 Sep 2016 17:32:15 -0000
-Message-Id: <160433753228.22617.7167022449202266887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 22 Sep 2016 17:37:49 -0000
+Message-Id: <160433753238.22617.18437917980924344426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/testing
-    old: ac45e57f15903747ccd5a14cebfbd673ebcbdd6f
-    new: d77d2b075b5c0f8e9d2d351b028762b60821e564
+  - ref: refs/heads/linux-4.7.y
+    old: 16edd405fe814980a43ea16931d00c88b847ff5d
+    new: 4bfd0a4f904fcd722965c746784e41d0e54fb113
