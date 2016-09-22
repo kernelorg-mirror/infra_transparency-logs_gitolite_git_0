@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 22 Sep 2016 18:18:56 -0000
-Message-Id: <160433753267.22617.100086397082647197@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 22 Sep 2016 18:27:56 -0000
+Message-Id: <160433753276.22617.13830592608816921935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 9395452b4aab7bc2475ef8935b4a4fb99d778d70
-    new: 331dcf421c34d227784d07943eb01e4023a42b0a
-  - ref: refs/heads/i2c/for-next
-    old: fd0f514448a919151586f8eef17243b7295bc9af
-    new: ad289a115713ab447572cf145672340c160d9e21
-  - ref: refs/heads/master
-    old: 9395452b4aab7bc2475ef8935b4a4fb99d778d70
-    new: 3be7988674ab33565700a37b210f502563d932e6
+  - ref: refs/heads/testing
+    old: d77d2b075b5c0f8e9d2d351b028762b60821e564
+    new: 44c5ba96ec1083b7694a88fd99c3012213314b82
