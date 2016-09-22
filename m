@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 22 Sep 2016 14:38:34 -0000
-Message-Id: <160433752827.22617.8558397918307658728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 22 Sep 2016 14:38:43 -0000
+Message-Id: <160433752834.22617.9866857009428385346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 080fe0b790ad438fc1b61621dac37c1964ce7f35
-    new: 3bf6215a1b30db7df6083c708caab3fe1a8e8abe
+  - ref: refs/heads/next
+    old: 5d947a1447f98eede0778f6f59a8fe03f0c53caf
+    new: 6134993789b76d85102d68a286b8b82cb53b52cb
