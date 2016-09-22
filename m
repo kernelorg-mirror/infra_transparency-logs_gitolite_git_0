@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Thu, 22 Sep 2016 21:32:30 -0000
-Message-Id: <160433753484.22617.1555459408609367312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Thu, 22 Sep 2016 22:00:01 -0000
+Message-Id: <160433753492.22617.14271442812111618472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/vhe-optimize-rfc
-    old: 7bc966c7e88e928015e808550c9c79bb2ad78609
-    new: ed5536d10ce79f3f1d077700c7a44710c46e8a96
+  - ref: refs/heads/master
+    old: b5036cd4ed3173ab8cdbc85e2ba74acf46bafb51
+    new: 7e32b44361abc77fbc01f2b97b045c405b2583e5
