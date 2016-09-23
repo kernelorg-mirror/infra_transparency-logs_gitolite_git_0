@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 23 Sep 2016 12:31:41 -0000
-Message-Id: <160433754284.22617.6406269941654281512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 23 Sep 2016 12:39:34 -0000
+Message-Id: <160433754292.22617.11666941545839719662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: a3b91e82f269f4663d36b7878d0c430621415080
-    new: 0d71eb9c4bed2949fd09759e8eb0071702eaa1e7
+  - ref: refs/heads/devel
+    old: 0e4011ebbc1bee52fd65b1cba5da6fddbd588377
+    new: 2cd228858d449878d405649d8dce7882faf741e2
+  - ref: refs/heads/ib-move-htc-egpio
+    old: 453e24a83829897e4ad20be0632a915671ed119d
+    new: 545a4badb3af1c34f670b3c5e419288c159d3563
