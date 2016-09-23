@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Fri, 23 Sep 2016 22:01:22 -0000
-Message-Id: <160433754984.22617.9163357335157692383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
+Date: Fri, 23 Sep 2016 22:01:25 -0000
+Message-Id: <160433754995.22617.17008105536125958974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
 changes:
-  - ref: refs/heads/sched/tracepoints
-    old: 0000000000000000000000000000000000000000
-    new: 8f2c7eb03a4c6b8ad5ffe5ce5922911790e4d1d9
+  - ref: refs/heads/virt-server
+    old: 776abf82937fe77cdfd60901c0449bc5082e43a4
+    new: 46d6250c286923d04eab0492093f69d1c7d4088f
