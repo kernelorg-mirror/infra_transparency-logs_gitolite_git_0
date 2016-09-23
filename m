@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Fri, 23 Sep 2016 22:02:21 -0000
-Message-Id: <160433755015.22617.17525745439225214755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 23 Sep 2016 22:21:17 -0000
+Message-Id: <160433755026.22617.4792577346621609491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/pci
-    old: a86ec0ca7d6022f58e80a6b637bc0670a8efb601
-    new: fb9f592623b0f9bb82a88d68d7921fb581918ef5
-  - ref: refs/tags/for_autotest
-    old: 933ac09b9c7d11926b17ed02166fa07ae99ed84a
-    new: 54ac3a59c5e18f19709d7a4739fa7e5506ab7ba9
-  - ref: refs/tags/for_autotest_next
-    old: 933ac09b9c7d11926b17ed02166fa07ae99ed84a
-    new: 54ac3a59c5e18f19709d7a4739fa7e5506ab7ba9
-  - ref: refs/tags/for_upstream
-    old: 933ac09b9c7d11926b17ed02166fa07ae99ed84a
-    new: 54ac3a59c5e18f19709d7a4739fa7e5506ab7ba9
+  - ref: refs/heads/for-next
+    old: e47305af57d7eedc10b4720e604d669b10c69e3b
+    new: 8c44f4bf44cca5245e89ed8b5b4c85cb73703921
