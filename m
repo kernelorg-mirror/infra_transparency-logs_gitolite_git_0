@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Fri, 23 Sep 2016 09:51:45 -0000
-Message-Id: <160433754061.22617.11174219202411784820@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Fri, 23 Sep 2016 09:57:18 -0000
+Message-Id: <160433754071.22617.9965920262648917424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/tags/ib-move-htc-gpio-mfd
-    old: 685d9f95dd63d58837ebd296cf6afbbe08b36791
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm64/ti-stack-split
+    old: 852a88ba223a29311c41f46547518837ee203c6f
+    new: b74106831a584ffd427825a4024731786611689b
