@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 23 Sep 2016 18:55:34 -0000
-Message-Id: <160433754768.22617.13804523211595950579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Fri, 23 Sep 2016 19:04:15 -0000
+Message-Id: <160433754778.22617.8260029091966681916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/for-next
-    old: 213b067ce314f9d7e72307c7036ba3cd285b80da
-    new: 2ed6afdee798658fe3c33b50c4a79d1bde45f1d8
+  - ref: refs/heads/for-linus-4.8
+    old: b7f3c7d345f72240055efcdf4111fb2e0d01be99
+    new: 325c50e3cebb9208009083e841550f98a863bfa0
