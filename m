@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 24 Sep 2016 19:00:51 -0000
-Message-Id: <160433755432.22617.4225598222442744518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 24 Sep 2016 19:08:07 -0000
+Message-Id: <160433755440.22617.12869630770152907149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: fb8be2382689f14b2cda80f3729bf117b70fa353
-    new: ce50b74722ef7b0422476124f472282488fff754
+  - ref: refs/heads/x86/platform
+    old: 58cbbee2391ce3876e6eee80a4f2a7f025859c52
+    new: 65f7422288cd19c4a9202c4ac7a9cca673b9b2ea
