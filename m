@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 24 Sep 2016 03:50:57 -0000
-Message-Id: <160433755189.22617.2322526732301307170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sat, 24 Sep 2016 04:44:25 -0000
+Message-Id: <160433755197.22617.10951693903814762737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/work.splice_read
-    old: 78f017701b8a354685d48aadf74a97e8b8084ec5
-    new: 378e7d859b8b3e0f8bcd925b80af2dd56230566a
+  - ref: refs/heads/master
+    old: acf91ec384dd4c7c2c88cbaa2e0374e537123c1f
+    new: 056506944a58814e5767d55ef6389aa2ab06908c
