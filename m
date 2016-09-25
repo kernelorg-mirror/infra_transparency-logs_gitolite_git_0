@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Sun, 25 Sep 2016 05:59:01 -0000
-Message-Id: <160433755652.22617.6673299326269715048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Sun, 25 Sep 2016 05:59:14 -0000
+Message-Id: <160433755664.22617.6093581292549257368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,29 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/email
+  - ref: refs/heads/topic/bcm
+    old: 71b8f350a4f03730f3024bfa7dc2414904a21bcb
+    new: cc20a38612dbc87dc7396affc9758e3bfbe92340
+  - ref: refs/heads/topic/fsl-espi
+    old: 81abc2ecac838da89076fe9e0e5892ed83bf1ab2
+    new: 604042af7697314fffb16e266fd7d5ad488439cc
+  - ref: refs/heads/fix/lock
     old: 0000000000000000000000000000000000000000
-    new: cea8aa3a93d1734816e1e3f7b118e1dddf3f4aaa
-  - ref: refs/heads/fix/qcom-smd
+    new: 764f21665a12e99f03124b4c8de722cdbff92213
+  - ref: refs/heads/fix/maintainers
     old: 0000000000000000000000000000000000000000
-    new: c488f0071eacd10a290df4fb34bbdeb4eb8e7888
-  - ref: refs/heads/fix/tps65910
+    new: 2e365a703ea60de617287354ae63bf677e406feb
+  - ref: refs/heads/fix/put
     old: 0000000000000000000000000000000000000000
-    new: 8f9165c981fed187bb483de84caf9adf835aefda
-  - ref: refs/heads/topic/load
+    new: 2932c287108e2987454449b8214eae6db066da85
+  - ref: refs/heads/fix/pxa2xx
     old: 0000000000000000000000000000000000000000
-    new: 577766175c40d4f425be47b9e70d80238e53f996
+    new: b70cd2de0ea85f5ab51a1d01893cba6415011b9d
+  - ref: refs/heads/fix/sh-msiof
+    old: 0000000000000000000000000000000000000000
+    new: c3ccf357c3d75bd2924e049b6a991f7c0c111068
+  - ref: refs/heads/fix/timeout
+    old: 0000000000000000000000000000000000000000
+    new: d0716dde375eb6bff332763bb2137302120d263d
