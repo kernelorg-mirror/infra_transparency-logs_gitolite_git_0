@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 26 Sep 2016 13:14:53 -0000
-Message-Id: <160433756842.22617.13856065195621843755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 26 Sep 2016 13:36:23 -0000
+Message-Id: <160433756848.22617.8705848457232589605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 7e5d1fd5639fe83fcecbd2f11ed282b4dc763433
-    new: f02aa07f60c1b39638427b287309d04c25af426b
-  - ref: refs/heads/pm
-    old: 778935778c3b88e5152a88765850009006ef2e32
-    new: 08895a8b6b06ed2323cd97a36ee40a116b3db8ed
+  - ref: refs/heads/for-next
+    old: 7d266ea45974bdfabf2c2779677e52b2dc53f31d
+    new: c846c49202423a5ea3f481c4b94c36d2ab96cdd4
+  - ref: refs/heads/for-4.9/sony
+    old: 0000000000000000000000000000000000000000
+    new: c4425c8f26aad2b49c5959fad277c9d109fb8ca3
