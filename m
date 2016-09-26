@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Mon, 26 Sep 2016 20:48:49 -0000
-Message-Id: <160433757209.22617.16892380625364543689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 26 Sep 2016 21:05:58 -0000
+Message-Id: <160433757217.22617.5142156161567911481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: aegl
-repo: pub/scm/linux/kernel/git/aegl/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/rdt-cat-resplit
+  - ref: refs/heads/topic/intel
+    old: 88b456b0f4a2a4c10c141a7d83113a8ce2164463
+    new: 43c02ede76a60de38504f4f4fd6042f677be093a
+  - ref: refs/heads/topic/inte
     old: 0000000000000000000000000000000000000000
-    new: 8c8c7287f0c8e96fabdaa323f22b24125a50c56e
+    new: 29b4817d4018df78086157ea3a55c1d9424a7cfc
