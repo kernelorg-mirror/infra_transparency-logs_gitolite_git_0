@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 26 Sep 2016 18:59:29 -0000
-Message-Id: <160433757101.22617.16534870185539289037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 26 Sep 2016 19:06:16 -0000
+Message-Id: <160433757110.22617.8050052968396016249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/dev-test
-    old: 334b1d7befdc418a27e61196d4c660c1caea8ff6
-    new: d246b8c332543c08a7e2ed86f335aa1034ae9aeb
+  - ref: refs/heads/master
+    old: 9255657a8738d836c878fd921feea2477451eaea
+    new: 10f9f02187aa8393713053d9fad01c59dfdc4f39
+  - ref: refs/tags/ath-201609261828
+    old: 0000000000000000000000000000000000000000
+    new: 10f9f02187aa8393713053d9fad01c59dfdc4f39
