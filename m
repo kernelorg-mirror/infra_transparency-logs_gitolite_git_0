@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Tue, 27 Sep 2016 01:35:17 -0000
-Message-Id: <160433757446.22617.8456415135788000826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 27 Sep 2016 02:41:55 -0000
+Message-Id: <160433757453.22617.6600206477022208191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/master
-    old: a59be4939c13d907a17b190ee6baa01515300a29
-    new: 45fd440a956112c78dc3b602e3a618f22f495db2
+  - ref: refs/heads/pu
+    old: 0f36c00052b69da350f64da64d60dfe925ee779e
+    new: bd23f32d897a483f85d2b8a5977eb78cacad35fa
