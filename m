@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Wed, 28 Sep 2016 01:29:43 -0000
-Message-Id: <160433758549.22617.17483516373193163930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 28 Sep 2016 01:33:06 -0000
+Message-Id: <160433758560.22617.8825300133624384984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 45fd440a956112c78dc3b602e3a618f22f495db2
-    new: 6d1832c9e64bc464d08c62bbd082ba06986476cb
+  - ref: refs/heads/for-next
+    old: 3baf32898e1c88792fa7cadc88f601833bdae3da
+    new: 736562fca77886a66f215010d3f2a9968374d727
