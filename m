@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Wed, 28 Sep 2016 13:38:45 -0000
-Message-Id: <160433759268.22617.6752231197219626040@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Wed, 28 Sep 2016 13:38:49 -0000
+Message-Id: <160433759275.22617.3293756139437855012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/master
-    old: ffd74aca44b70a2564da86e8878c1dd296009ffb
-    new: 15b95a15950238eff4d7f24be1716086eea67835
+  - ref: refs/heads/mm-reduce-waitqueue-v1r1
+    old: 0000000000000000000000000000000000000000
+    new: 7dfd9d30b69c10842397971642048defb352bf61
