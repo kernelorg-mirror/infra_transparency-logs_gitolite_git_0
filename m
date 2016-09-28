@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 28 Sep 2016 23:16:42 -0000
-Message-Id: <160433759629.22617.15035222861930283143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 28 Sep 2016 23:18:10 -0000
+Message-Id: <160433759636.22617.981964572766948112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/x86/vmap_stack
-    old: ba4fc08e8d13189b2e82faa980aa30ccc200fa22
-    new: 4563c75dfae3c6724416b4f91c2ed8bc97965ac3
+  - ref: refs/heads/dev-queue
+    old: c0cf6d2df0c649985f57407f4a842fc757190b8c
+    new: 12831a9cef5ecd5b0a40cb4882f6fd61873edd2d
