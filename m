@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 28 Sep 2016 12:20:18 -0000
-Message-Id: <160433759216.22617.8116250909334275577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Wed, 28 Sep 2016 12:37:25 -0000
+Message-Id: <160433759223.22617.11274515349668598024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/v3.18-rt-rebase
-    old: 70585f4b66006a83ba1db2d6f0a40dab50bbae7d
-    new: 667ab215c55ccfe261113661693ca6e68e9025d3
+  - ref: refs/heads/master
+    old: 4620a06e4b3c5d076feb9a42ab43dce77c385358
+    new: 8ab293e3a1376574e11f9059c09cc0db212546cb
