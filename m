@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
-Date: Thu, 29 Sep 2016 15:41:45 -0000
-Message-Id: <160433760253.22617.4788323932763637216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 29 Sep 2016 15:59:57 -0000
+Message-Id: <160433760265.22617.14894544735908329408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/work.xattr
-    old: b17032a1d55835017b80d9dae808d83c6b34ac33
-    new: 6412735246678c13163a370692534fce51951562
+  - ref: refs/heads/master
+    old: 54c9068ff2f9e3469e67a8cb862c247cb5d70221
+    new: 3079ccad458c5f676111535aa2c25d9a5d6d2af6
