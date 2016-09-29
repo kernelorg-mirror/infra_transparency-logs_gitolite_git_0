@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 29 Sep 2016 15:59:57 -0000
-Message-Id: <160433760265.22617.14894544735908329408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 29 Sep 2016 16:20:37 -0000
+Message-Id: <160433760277.22617.16049652187649533789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 54c9068ff2f9e3469e67a8cb862c247cb5d70221
-    new: 3079ccad458c5f676111535aa2c25d9a5d6d2af6
+  - ref: refs/heads/for-next
+    old: 8da08ca03b73593d5299893bf29fc08569c3fb5f
+    new: 3383c5c395386ac8e258b1a324c72ce850b84a9e
