@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Thu, 29 Sep 2016 19:11:18 -0000
-Message-Id: <160433760490.22617.4334758739790117973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 29 Sep 2016 19:15:13 -0000
+Message-Id: <160433760499.22617.3474095781775295681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/x86/fixes
-    old: 4826249001bf7029fd1cc1f8666d234aa1fefe96
-    new: ea647033d357d9ce2ad2bbde5a631045f5052fb6
+  - ref: refs/heads/queue
+    old: 3d9cd95f90b2987ef95182a4340a9150e06c4253
+    new: 0f2716b0ffb19ef3e8650d8dfd85b3e94315b2ac
