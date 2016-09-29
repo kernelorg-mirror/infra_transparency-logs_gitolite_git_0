@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
-Date: Thu, 29 Sep 2016 21:10:17 -0000
-Message-Id: <160433760537.22617.6669627753504234735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 29 Sep 2016 21:59:08 -0000
+Message-Id: <160433760544.22617.2507801104081797735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zwisler
-repo: pub/scm/linux/kernel/git/zwisler/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/dax_pmd_v4
+  - ref: refs/heads/tmp.perf/hostprog
     old: 0000000000000000000000000000000000000000
-    new: 42ddf1cd4bf57a956a97dfb33f289931e8582883
+    new: 4e7aaf32af81974f3ed36e9f3ca2df13f6f8e5c4
