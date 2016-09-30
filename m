@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 30 Sep 2016 10:43:10 -0000
-Message-Id: <160433761029.22617.5966604599604245924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 30 Sep 2016 11:12:40 -0000
+Message-Id: <160433761036.22617.14331937892155221274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/x86/asm
-    old: 907241dccb4ce5d9413cf3c030b32b0cfc184914
-    new: 1ef55be16ed69538f89e0a6508be5e62fdc9851c
+  - ref: refs/heads/overlayfs-next
+    old: 6a45b3628ce4dcf7498b39c87d475bab6e2a9b24
+    new: 48ec73194ff7d73d77f53e3b009c640307e12573
