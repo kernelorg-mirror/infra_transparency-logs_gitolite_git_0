@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 30 Sep 2016 13:45:47 -0000
-Message-Id: <160433761147.22617.16169001755684096859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Fri, 30 Sep 2016 14:10:44 -0000
+Message-Id: <160433761156.22617.16619485788933279082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/tags/arm64-upstream
-    old: ea9ce2488f3f1434e320a9a18adb321c481c9274
-    new: f3467a1a62b027f1d98ac0c19ce10021096dec33
+  - ref: refs/heads/master
+    old: 3a53731df7e2a6e238274d13aa8d4826f78030f9
+    new: bb42f2d13ffcd0baed7547b37d05add51fcd50e1
