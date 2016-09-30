@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 30 Sep 2016 12:37:33 -0000
-Message-Id: <160433761123.22617.4598058539774930719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 30 Sep 2016 12:58:18 -0000
+Message-Id: <160433761132.22617.14900409480116069548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/mm-reduce-waitqueue-v1r2
-    old: 0000000000000000000000000000000000000000
-    new: a02175149174c58514a9cbca38bb7c9fa2f9304f
+  - ref: refs/heads/overlayfs-next
+    old: 48ec73194ff7d73d77f53e3b009c640307e12573
+    new: 019d6c3d126979e2bffcd4b7f908a853dd1d3281
