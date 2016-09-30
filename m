@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Fri, 30 Sep 2016 08:28:22 -0000
-Message-Id: <160433760947.22617.9123533876729732148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Fri, 30 Sep 2016 08:29:39 -0000
+Message-Id: <160433760955.22617.3379864460000417552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ralf
-repo: pub/scm/linux/kernel/git/ralf/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/tags/linux-4.8-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 315c09bea80ddb8428092cb35d8715c7f1ed99ca
+  - ref: refs/heads/for-4.9
+    old: dcd3ea81f572fba57d18e91743a525a9787c1f6e
+    new: 1ce788d24268a33513d832d9030ceab93f1c2ce2
+  - ref: refs/heads/for-next
+    old: 6568bba8c0e3f89f723074d6db75c2e502a370e3
+    new: df073d9e6a7d886c210d89a0ccba02dd422a3e85
