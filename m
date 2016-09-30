@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Fri, 30 Sep 2016 12:08:35 -0000
-Message-Id: <160433761085.22617.5881821679926915480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 30 Sep 2016 12:22:03 -0000
+Message-Id: <160433761095.22617.1689454147754394313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/empty-fences
-    old: c1b99e495f8952d78eaba0b1361f099216b8dd08
-    new: e6db5fd321c5eba4688d8ad4fb6a22109e910dff
+  - ref: refs/heads/f25
+    old: a05312091f7a33fa2ce23c55d165fb997a62535b
+    new: e19ad890e8112b87889d2d4faa966b8c85e79382
+  - ref: refs/tags/kernel-4.8.0-0.rc8.git2.1.fc25
+    old: 0000000000000000000000000000000000000000
+    new: e19ad890e8112b87889d2d4faa966b8c85e79382
