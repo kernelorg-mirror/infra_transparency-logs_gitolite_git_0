@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Sat, 01 Oct 2016 01:09:35 -0000
-Message-Id: <160433762217.22617.18232241031537767114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sat, 01 Oct 2016 01:12:46 -0000
+Message-Id: <160433762228.22617.6207441449610029996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/pu
-    old: 2038bd476e0eaa5d14ee9c74dc23eba0c93042d5
-    new: 9ab9a7fe0dd2c61bce831db22258295f10f62db2
+  - ref: refs/heads/libnvdimm-pending
+    old: c778a9538ca1d17788f6edf9095d33eadf6d37a7
+    new: a5cb719746fa3c0a705ef770a04f589cbed90755
