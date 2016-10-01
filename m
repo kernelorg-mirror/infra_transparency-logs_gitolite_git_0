@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Sat, 01 Oct 2016 05:35:25 -0000
-Message-Id: <160433762264.22617.15568513156560140352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
+Date: Sat, 01 Oct 2016 06:22:43 -0000
+Message-Id: <160433762277.22617.13582562296104113119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux
 changes:
-  - ref: refs/heads/xattr
-    old: 67ac39ae83e7795632487947cbcffd3042259690
-    new: 703c73629f93464ce210f5ad92d0c1fb95bfbadf
+  - ref: refs/heads/work.xattr
+    old: 6412735246678c13163a370692534fce51951562
+    new: acac9e294af97c0ca37888811a2a1f9e8c090896
