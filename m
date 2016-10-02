@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Sun, 02 Oct 2016 20:17:15 -0000
-Message-Id: <160433762841.22617.13534286371245203641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/4.8-rt-patches
+Date: Sun, 02 Oct 2016 21:27:52 -0000
+Message-Id: <160433762849.22617.15523801177578011986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/4.8-rt-patches
 changes:
-  - ref: refs/heads/staging-next
-    old: 23bf40424a0f641ca7ff4225add4aa592086bdd5
-    new: fc1e2c8ea85e109acf09e74789e9b852f6eed251
+  - ref: refs/heads/master
+    old: d49aeccce0b815b40558fd65ac3087675a0d7a4f
+    new: 59c07bdfb403bc4bf6585ef8d8526a9d8c57ebf2
