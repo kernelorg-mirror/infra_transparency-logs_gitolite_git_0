@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 03 Oct 2016 18:54:51 -0000
-Message-Id: <160433764447.22617.16903811580819851605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 03 Oct 2016 19:16:43 -0000
+Message-Id: <160433764454.22617.4017949548891748575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/dm-4.10
-    old: b575d749d1c393c4fd94facd46d1428ee9cfba85
-    new: fb89d77be2140d10441bc972630128043dae611e
+  - ref: refs/tags/arc-4.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b88823b90041c0a35bf46133ed08d89e74b6b510
