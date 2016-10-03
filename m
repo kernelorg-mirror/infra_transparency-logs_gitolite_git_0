@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 03 Oct 2016 10:47:12 -0000
-Message-Id: <160433764014.22617.13554023270355974069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 03 Oct 2016 10:47:56 -0000
+Message-Id: <160433764026.22617.149728620984043461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/auto-latest
-    old: 5e5044957ca683695447a66cd250eddf63aa4016
-    new: 67223e218177a38e352c95d26df5afbabc3e37a7
+  - ref: refs/tags/driver-core-4.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 337c47110cecb7ec8ff1f6f8771a06509953d414
