@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 03 Oct 2016 17:10:04 -0000
-Message-Id: <160433764387.22617.1211073963308913953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Mon, 03 Oct 2016 17:15:48 -0000
+Message-Id: <160433764398.22617.16132164430200059351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/smp-hotplug-for-linus
-    old: 4fae16dffb812f0e0d98a0b2b0856ca48ca63e6c
-    new: 0bf71e4d02ffec8ab9a6adecca61d3eed74fc99d
+  - ref: refs/heads/master
+    old: da499f8f5385c181e29978fdaab15a58de185302
+    new: c8d2bc9bc39ebea8437fd974fdbc21847bb897a3
