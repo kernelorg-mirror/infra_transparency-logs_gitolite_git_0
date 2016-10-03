@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 02 Oct 2016 23:35:18 -0000
-Message-Id: <160433762887.22617.7210786312986561937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Mon, 03 Oct 2016 00:02:13 -0000
+Message-Id: <160433762896.22617.3806948045639983653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/heads/master
-    old: be67d60ba944bdd38571b79bdcd506e34c0f16c1
-    new: c8d2bc9bc39ebea8437fd974fdbc21847bb897a3
-  - ref: refs/tags/v4.8
-    old: 0000000000000000000000000000000000000000
-    new: ddf6b1a7de691080a203e6ce1dff4331e1770825
+  - ref: refs/heads/for-next
+    old: 2e405cda91cabd80538ee6780f25204bb0938588
+    new: 155cd433b516506df065866f3d974661f6473572
+  - ref: refs/heads/iomap-4.9-dax
+    old: 25f4e70291a309749a93b30ffa58d2eac9f200f8
+    new: d5bfccdf38d094f2b15fae8b361d7bd47f2509d6
+  - ref: refs/heads/xfs-4.9-misc-fixes-1
+    old: 5694fe9aadbb26874d2791de1db6ac08aa1b4c14
+    new: 0d5b0cf246a3227d811e7bf55d756b273408e414
