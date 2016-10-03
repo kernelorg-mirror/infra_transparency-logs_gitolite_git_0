@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 03 Oct 2016 04:59:54 -0000
-Message-Id: <160433763233.22617.9337336071474986183@gitolite.kernel.org>
+Date: Mon, 03 Oct 2016 05:00:02 -0000
+Message-Id: <160433763240.22617.15762699150673965000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/kspp/gcc-plugin/constify
-    old: 9b67c590eadc12d078a8a73b62feededd48c8587
-    new: 83d14582bcaac252fb71830d96d98663c692d1f2
+  - ref: refs/heads/kspp/hardened-atomic
+    old: 0000000000000000000000000000000000000000
+    new: 5c55aa3031ae7595458d64746a2d7c55a2ef522c
