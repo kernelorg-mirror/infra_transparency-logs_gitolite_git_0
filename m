@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Mon, 03 Oct 2016 09:09:02 -0000
-Message-Id: <160433763872.22617.7773096536242608262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 03 Oct 2016 09:13:47 -0000
+Message-Id: <160433763881.22617.17804240403240622797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-next
-    old: 4680a7ee5db27772af40d83393fa0fb955b745b7
-    new: 63401ccdb2ca08ae76909f6588a3f3348bc3555d
+  - ref: refs/heads/master
+    old: 37301faa01cd8fc2d4375b29c233c0f0f095409e
+    new: 88b60f0bdee6a4379d5579918eec919bec94089f
