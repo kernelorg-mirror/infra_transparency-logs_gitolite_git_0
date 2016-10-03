@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 03 Oct 2016 09:57:24 -0000
-Message-Id: <160433763944.22617.4125730968040266300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Mon, 03 Oct 2016 10:00:29 -0000
+Message-Id: <160433763951.22617.13318438272578487752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/x86-timers-for-linus
-    old: c48ec42d6eae08f55685ab660f0743ed33b9f22a
-    new: 6baf3d61821f5b38f27b4e9f044ad4d1e8f3d14f
+  - ref: refs/heads/master
+    old: b1f2beb87bb034bb209773807994279f90cace78
+    new: c8d2bc9bc39ebea8437fd974fdbc21847bb897a3
