@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Mon, 03 Oct 2016 18:18:20 -0000
-Message-Id: <160433764434.22617.9056679769057407872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 03 Oct 2016 18:37:52 -0000
+Message-Id: <160433764441.22617.18109892588612877572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/vhe-optimize-rfc
-    old: bb652b7394a57cac5860ad1169266f51682f1382
-    new: 1cf8c1f629936718aa50703bbe740d697725aebf
+  - ref: refs/heads/dm-4.10
+    old: fff53d9c71174eb425e78dcf11ad2b439678d412
+    new: b575d749d1c393c4fd94facd46d1428ee9cfba85
