@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 03 Oct 2016 10:47:56 -0000
-Message-Id: <160433764026.22617.149728620984043461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Mon, 03 Oct 2016 10:49:11 -0000
+Message-Id: <160433764034.22617.10522404035236747820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/tags/driver-core-4.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 337c47110cecb7ec8ff1f6f8771a06509953d414
+  - ref: refs/heads/stable-3.12-queue
+    old: 2e9f201da63e83205973e093bd58c3ede6c8d862
+    new: e8c1b1fd226ac2339122efd5629a3b0d83188f5f
