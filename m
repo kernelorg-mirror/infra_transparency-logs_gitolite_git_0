@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 03 Oct 2016 07:09:40 -0000
-Message-Id: <160433763641.22617.4586572958726369943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Mon, 03 Oct 2016 07:21:11 -0000
+Message-Id: <160433763648.22617.5618228853831088570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/mm-pkeys-for-linus
-    old: 0d47638f80a02b15869f1fe1fc09e5bf996750fd
-    new: ba6d018e3d2f6a0fad58a668cadf66b2d1f80f59
+  - ref: refs/heads/for-linus
+    old: 55f1cf83d5cf885c75267269729805852039c834
+    new: 9a2950fe9cb6882063181673846953d44f32cc3a
