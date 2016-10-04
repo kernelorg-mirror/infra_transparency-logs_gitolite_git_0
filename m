@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 04 Oct 2016 15:18:41 -0000
-Message-Id: <160433766152.22617.2611083708210087821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 04 Oct 2016 15:33:31 -0000
+Message-Id: <160433766161.22617.5725102571821917047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/ath-next
-    old: b93015057e31933e1ab600290e014779efe5b5a3
-    new: ebee76f7fa46851775942624fe6c7b80559a408a
-  - ref: refs/heads/ath-qca
-    old: e8f5b99a648111fdeab012a4507fbc2aaa7ad15d
-    new: 3b39ea29cfb81613b92b85b0da2e22e2ccfc712a
+  - ref: refs/heads/rxrpc-rewrite
+    old: 405dea1debeb9956684de342903bba9ddd52f1cb
+    new: 7a5a634b4b223dbdfd59c436a68e4ea356f2c8e3
+  - ref: refs/tags/rxrpc-rewrite-20161004
+    old: 0000000000000000000000000000000000000000
+    new: be8de3a033e7d17f8512b83d26c83755476b24d9
