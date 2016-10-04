@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Tue, 04 Oct 2016 17:21:04 -0000
-Message-Id: <160433766309.22617.13967270859908046762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 04 Oct 2016 17:23:49 -0000
+Message-Id: <160433766316.22617.9238533002263192926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/intel
-    old: cb0fe2a65af9aeaba2471ec4ba4be5a493f24942
-    new: 4330a195558f2e1a4832b148b7f958270702e691
+  - ref: refs/heads/pci/host-rockchip
+    old: 277743ef616defc870d101f9cf9d3488aba1c1b6
+    new: ca1989084054e64da25662e1f974f77312083eb3
