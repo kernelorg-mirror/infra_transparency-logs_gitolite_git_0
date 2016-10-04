@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 04 Oct 2016 17:50:02 -0000
-Message-Id: <160433766330.22617.6466327424096944686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Tue, 04 Oct 2016 18:12:31 -0000
+Message-Id: <160433766337.22617.13331625350837062434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/wb-buf-throttle-v4.6
-    old: 175257204ac04bbd5b0edbb4f6984db41f1bfeac
-    new: 3293f91f443d6e551c4ff010d66ac44ea1836955
-  - ref: refs/heads/wb-buf-throttle-v4.7
-    old: 76c04c3129e7885ac47e2bd496200a93cf90cfcf
-    new: 549b05dff8024504c9065da62b7a39c01fc9f0ea
+  - ref: refs/heads/master
+    old: 6a5df837379f5406aee3a546a5f5703198b4bd93
+    new: 766a1ea227353fa3c14f4333fc616754ab3ef06d
