@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 04 Oct 2016 13:04:41 -0000
-Message-Id: <160433765906.22617.14263212624352376467@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 04 Oct 2016 13:22:56 -0000
+Message-Id: <160433765912.22617.7833818243593566894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/topic/gen3-latest
-    old: 9a0326e94cf82424f6e207f793057ebab855167b
-    new: 748fb81f8206064d70c495f33f64bdc044d0bf18
+  - ref: refs/heads/f24
+    old: ed489c02ce42cfd5807fcc4f82782af9eb36f03d
+    new: f5bbaa3c3730207a6cc76d62c6a51ed3e9f0a5fa
+  - ref: refs/tags/kernel-4.7.6-200.fc24
+    old: 0000000000000000000000000000000000000000
+    new: f5bbaa3c3730207a6cc76d62c6a51ed3e9f0a5fa
