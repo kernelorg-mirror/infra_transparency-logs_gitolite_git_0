@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Tue, 04 Oct 2016 19:50:35 -0000
-Message-Id: <160433766412.22617.16451495948147348793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Tue, 04 Oct 2016 19:50:59 -0000
+Message-Id: <160433766419.22617.17671324940227941334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/tags/for-linus-4.9-ofs1
-    old: 0000000000000000000000000000000000000000
-    new: 81d3a3d31ce05d5664f8420558a545ff78076c7e
+  - ref: refs/heads/linux-4.7.y
+    old: f849d45b3247ff5fdb5bee25e120559ea5970d2d
+    new: 8b9c5d16c45d46ea7cdf044c3ba8ebd6057316d5
