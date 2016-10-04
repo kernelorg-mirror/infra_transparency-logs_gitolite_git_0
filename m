@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 04 Oct 2016 16:50:02 -0000
-Message-Id: <160433766270.22617.6739379595598824809@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Tue, 04 Oct 2016 17:08:13 -0000
+Message-Id: <160433766280.22617.13179831069474132708@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: krzk
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/wb-buf-throttle
-    old: 21c990f3ab1d3324ad3152cb94f86e6e0772b73c
-    new: f3ab7c555b8184626ae19550cfc6aac817b1a87c
+  - ref: refs/heads/master
+    old: 961df71553879bfd9910ae4cac4a55f013a74c0b
+    new: ab4bd31b8da6ae0d3055a907ad51a4f315dc4544
