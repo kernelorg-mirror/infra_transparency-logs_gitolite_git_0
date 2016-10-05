@@ -1,88 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 05 Oct 2016 11:47:18 -0000
-Message-Id: <160433767082.22617.3305121966331740031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 05 Oct 2016 12:03:05 -0000
+Message-Id: <160433767091.22617.11013664035033972301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/fix/spidev
-    old: 0278b34bf15f8d8a609595b15909cd8622dd64ca
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm
-    old: cc20a38612dbc87dc7396affc9758e3bfbe92340
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 323117ab60156d5ef021eeef260c4e7e0a7f520e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dma
-    old: b1b8153cf0aeeb7ae6d4f012b8beb2dcfc92c68a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw
-    old: 3aef463222eaf1ca505629e93a0b64e4040a4472
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: 6999aeabbb703a81a204cb6f9f8f151759a99ac4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-espi
-    old: 604042af7697314fffb16e266fd7d5ad488439cc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: 446576f9ea5308c671eafb1cdc2a977b406c1dc5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/jcore
-    old: f75529fd712cb147a81925c58cf260346eae5da3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/loopback
-    old: dc34b89a8c611946bfa18ddc322d355e97811f01
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/meson
-    old: 2f58ea64bd8931bd7709732fe0a96e0bfb44a00b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/msg-size
-    old: 5090cc6ae2f79ee779e5faf7c8a28edf42b7d738
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/octeon
-    old: 568852b7002414c81084f07c7e39e897229d3b6f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pic32-sqi
-    old: a3cfea0448905581c4dfc087342f5142793bcb66
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: 089bd46d8bc1fe5a28351e82e4adcaa5a40121b5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qup
-    old: 9d04d8bc4c18765f6a1f7b632fffe47b4578fb26
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rspi
-    old: aeb8f8cb1537450e99f7d8f1a1d84d55b0fc6b26
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sc18is602
-    old: 76cce7e3a582e3a86becaa086f24277829e1e0f5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: 6ffc84dd1590a7af837a23c8d2c405eaa0a7faef
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev-test
-    old: 8736f8022e532a3c1d8873aac78e1113c6ffc3b9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/st-ssc4
-    old: 42531686639d6a3fe49518f2baca3f7256708242
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ti-qspi
-    old: 5720ec0a6d2605930934f3f154b048e8be3d8a40
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tools
-    old: 2a4635ea1d39affd8bc9d33b062b03f33c910889
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/txx9
-    old: 1ae4ec1415a98328b693db588f30d02bb3ca73aa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/xlp
-    old: 097d06192caf6db29ff6b8a9117cfaf7a514821f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.9-1
+    old: 0000000000000000000000000000000000000000
+    new: 31cac12a5ec2463165d0db23e0712588cb0d8f38
