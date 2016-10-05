@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 05 Oct 2016 15:52:10 -0000
-Message-Id: <160433767423.22617.12967606049998956389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Wed, 05 Oct 2016 15:53:06 -0000
+Message-Id: <160433767432.22617.676834606989768912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/dm-4.10
-    old: 215228946e82512b3915a47396207f5986b21a8e
-    new: 60b6f969c6fcde98331eaa83f28e163be0ea4ebc
+  - ref: refs/heads/for-4.9
+    old: 5b939dc21cba1882a7df31e0e9a8cdca255ac200
+    new: 9b7396624a7b503220d85428654634b60762f2b0
+  - ref: refs/heads/for-next
+    old: 5b939dc21cba1882a7df31e0e9a8cdca255ac200
+    new: 9b7396624a7b503220d85428654634b60762f2b0
