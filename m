@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 05 Oct 2016 10:49:17 -0000
-Message-Id: <160433766984.22617.6279789792732500102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Wed, 05 Oct 2016 10:49:31 -0000
+Message-Id: <160433766991.22617.12464877989951268540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pflykt
-repo: pub/scm/network/connman/connman
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
   - ref: refs/heads/master
-    old: fee1e4fec7a78480e5a4d7b8c5d43e679c148829
-    new: 01cdf74bdb9327c96256d7df6d97f99d4b69ed9c
+    old: 0ce97733feb1f96acd22ae01e0c7921b23f1c9ae
+    new: 81f4d96f3d6368dc4e5edf7e3cb9d19bb4d00c4f
