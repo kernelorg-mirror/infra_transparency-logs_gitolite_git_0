@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 05 Oct 2016 13:16:18 -0000
-Message-Id: <160433767190.22617.14462431909745905384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Wed, 05 Oct 2016 13:19:36 -0000
+Message-Id: <160433767199.22617.13990912739580982080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/auto-latest
-    old: 2d7c4200d407703893fa8462e255505828d5aa76
-    new: 83691a4136147db35777d9d96e21351ad13912a9
+  - ref: refs/tags/devicetree-for-4.9
+    old: 0000000000000000000000000000000000000000
+    new: 8c0bb5bbeb5a498500529a2ca6b516b8c5553c83
