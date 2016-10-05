@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Wed, 05 Oct 2016 10:49:31 -0000
-Message-Id: <160433766991.22617.12464877989951268540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/pacrunner
+Date: Wed, 05 Oct 2016 10:52:03 -0000
+Message-Id: <160433766999.22617.11945753523479573947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: pflykt
+repo: pub/scm/network/connman/pacrunner
 changes:
   - ref: refs/heads/master
-    old: 0ce97733feb1f96acd22ae01e0c7921b23f1c9ae
-    new: 81f4d96f3d6368dc4e5edf7e3cb9d19bb4d00c4f
+    old: f0a56d8233f9a926074bfa312978735fa47ef008
+    new: c45028b940392bf17f27b88ae8ac2a70156e9a0e
