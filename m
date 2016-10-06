@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/aegl/linux
-Date: Thu, 06 Oct 2016 23:45:59 -0000
-Message-Id: <160433769390.22617.17363012803692843253@gitolite.kernel.org>
+Date: Thu, 06 Oct 2016 23:46:23 -0000
+Message-Id: <160433769399.22617.17789084337508512027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: aegl
 repo: pub/scm/linux/kernel/git/aegl/linux
 changes:
   - ref: refs/heads/rdt-cat-resplit
-    old: 982e49d645fd63a03e8e9375589537359b6a7076
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 550d10c062b6efc0d2e99a7966d0882e043526a1
