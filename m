@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ppwaskie/softirq-debug
-Date: Thu, 06 Oct 2016 01:35:57 -0000
-Message-Id: <160433767979.22617.11503063366958185793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 06 Oct 2016 01:42:03 -0000
+Message-Id: <160433767988.22617.3646601697966745505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ppwaskie
-repo: pub/scm/linux/kernel/git/ppwaskie/softirq-debug
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/master
-    old: 36f90b0a2ddd60823fe193a85e60ff1906c2a9b3
-    new: a6930aaee06755d1bdcfd943fbf614e4d92bb0c7
+  - ref: refs/heads/v3.12-rt
+    old: 627b1727879f54adb8d88a1599439fb073e33f2b
+    new: 9e9bb146e1cc72cabbcb1097bf0e0ae58e96862e
