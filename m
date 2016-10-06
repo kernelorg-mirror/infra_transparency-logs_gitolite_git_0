@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Thu, 06 Oct 2016 20:23:51 -0000
-Message-Id: <160433769283.22617.6181512209135975834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 06 Oct 2016 21:18:34 -0000
+Message-Id: <160433769291.22617.13628837025164240988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/k.o/for-4.9-good
-    old: ced08a56c9b0274d01876181d76095182fdd4c34
-    new: 20d9ba40ad05818b281969ff50eb54d0f17ff899
-  - ref: refs/tags/for-linus
-    old: 3a84a95c910ae11187458cd5fd826f64936f9dcc
-    new: 9033b659ff9afb4c7fbb76bc562cf8ef6f0a14da
-  - ref: refs/tags/for-next
-    old: 58f1a742db0a63283a299c3c0f1400c9f0fbb11b
-    new: 82bf2d6e9d16ec32f0c913e96593d0e3967eceae
+  - ref: refs/tags/for-f2fs-4.9
+    old: 0000000000000000000000000000000000000000
+    new: 404d6bf54a4919671364ab6758a20e2e11ef7f05
