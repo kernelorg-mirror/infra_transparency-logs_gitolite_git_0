@@ -1,43 +1,52 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Fri, 07 Oct 2016 21:03:21 -0000
-Message-Id: <160433770604.22617.3187111556530183472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+Date: Fri, 07 Oct 2016 21:29:23 -0000
+Message-Id: <160433770615.22617.10052910243440392802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/k.o/for-4.8-1-topics/cxgb4
-    old: 59c68ac31e15ad09d2cb04734e3c8c544a95f8d4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-1-topics/fw-version
-    old: 939b6ca873e7bbef4b26a1cffacf1a1bf2f3f362
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-1-topics/i40iw
-    old: da5c138185006a6e92ea804046543e2ed1401229
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-1-topics/misc
-    old: ab15c95a17b3fe8c0e01bb7ce1dd0b657598eb61
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-1-topics/mlx5
-    old: 321a9e3ebccb5e6b61bd4efbb98ae259c6b8609b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-1-topics/rxe
-    old: 8700e3e7c4857d28ebaa824509934556da0b3e76
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-2-topics/hfi1
-    old: 0636e9ab8355c82ff7e9d6bb8aa2ded834b1f88d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-2-topics/sge-limit
-    old: e6d66e3eb65f8b083d827f6864e70b8dcea9d9bb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-combined
-    old: a266e76d8419690eaa626a1ccbb1aad04f8d6d13
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/k.o/for-4.8-rc-topics/misc-fixes
-    old: 07c72d7d54d138eb2ca37709a5a3d55fbcc01536
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/linux-3.10.y
+    old: 92113349fc2c6110254641c409d82cfc4df2ce5e
+    new: 4f777f3fe6318d8e05d439e4839fd8c82e7b2576
+  - ref: refs/tags/4.9-rc1-3.10
+    old: 0000000000000000000000000000000000000000
+    new: 4f777f3fe6318d8e05d439e4839fd8c82e7b2576
+  - ref: refs/tags/for-f2fs-4.9
+    old: 0000000000000000000000000000000000000000
+    new: edeb0114b7ee84b70088db712deec09242b036e1
+  - ref: refs/tags/v4.7
+    old: 0000000000000000000000000000000000000000
+    new: 5563368c573d2a245d14737b9ff32dcdee4126dc
+  - ref: refs/tags/v4.8
+    old: 0000000000000000000000000000000000000000
+    new: ddf6b1a7de691080a203e6ce1dff4331e1770825
+  - ref: refs/tags/v4.8-rc1
+    old: 0000000000000000000000000000000000000000
+    new: b7d4dff9dcaabd98371bbc6d4f171bf8712f2724
+  - ref: refs/tags/v4.8-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 427b3a97331fba24e493cf2b9ed8c0e9748296f8
+  - ref: refs/tags/v4.8-rc3
+    old: 0000000000000000000000000000000000000000
+    new: ea79b5025467abc3c0441103b29f89c5ee81f174
+  - ref: refs/tags/v4.8-rc4
+    old: 0000000000000000000000000000000000000000
+    new: bc6679d273e0527adc36c295f71360be4feb40b5
+  - ref: refs/tags/v4.8-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d03ec7f4fa91aab68d1744ca8be5be98e2e03b11
+  - ref: refs/tags/v4.8-rc6
+    old: 0000000000000000000000000000000000000000
+    new: b77977e498a9cf49f86103b34f8f90d8b02bca0f
+  - ref: refs/tags/v4.8-rc7
+    old: 0000000000000000000000000000000000000000
+    new: ca855d9962cdcdccbfee79f734dec82d92576d9a
+  - ref: refs/tags/v4.8-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 3f184b22bf0241b43cc46b16d5ede18ea2a5eef8
