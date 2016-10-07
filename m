@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 07 Oct 2016 18:21:10 -0000
-Message-Id: <160433770475.22617.6978842336531715082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
+Date: Fri, 07 Oct 2016 18:39:47 -0000
+Message-Id: <160433770484.22617.102385781153975413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: dledford
+repo: pub/scm/linux/kernel/git/dledford/rdma
 changes:
-  - ref: refs/heads/pci/host-layerscape
-    old: 060c78cf5cd4180d1a04b09d39ae72f939cee435
-    new: d0cc02ac6aaf97e8771ae1f2e528782f0f505727
+  - ref: refs/heads/master
+    old: 8d370595811e13378243832006f8c52bbc9cca5e
+    new: c23112e0395a89c8a52cd955442240de7fba46aa
+  - ref: refs/tags/for-linus
+    old: 9033b659ff9afb4c7fbb76bc562cf8ef6f0a14da
+    new: 2bbe0481d3d8e7f9e6b471ee77963cdf2cae5fa8
+  - ref: refs/tags/for-next
+    old: 82bf2d6e9d16ec32f0c913e96593d0e3967eceae
+    new: e2c08c8f50b9adf7085225ea7fdd54f726eb24e7
+  - ref: refs/heads/k.o/for-4.9-2
+    old: 0000000000000000000000000000000000000000
+    new: f9bacbedfb5a69c4665a85965e4c9b94546f4ce0
