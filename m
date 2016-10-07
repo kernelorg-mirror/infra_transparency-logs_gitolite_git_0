@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 07 Oct 2016 06:52:29 -0000
-Message-Id: <160433769879.22617.4249790171503562459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 07 Oct 2016 07:22:42 -0000
+Message-Id: <160433769889.22617.2351914757978292409@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/devfreq-test
-    old: 3477d168ba61c5b0ca42d3d4642f3463609a5417
-    new: 9ff4cb20fbbdd0481086bcbd93afa706f5ae9725
+  - ref: refs/heads/perf/c2c_v5
+    old: 96579d6bd485edb2f938d7d9135704da19ee30f7
+    new: 0000000000000000000000000000000000000000
