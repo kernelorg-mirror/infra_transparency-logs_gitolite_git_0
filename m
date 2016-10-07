@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 07 Oct 2016 12:20:15 -0000
-Message-Id: <160433770092.22617.12123593186774809513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Fri, 07 Oct 2016 12:24:40 -0000
+Message-Id: <160433770100.22617.8127000801823930025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/master
-    old: c8d2bc9bc39ebea8437fd974fdbc21847bb897a3
-    new: 6218590bcb452c3da7517d02b588d4d0a8628f73
+  - ref: refs/tags/v4.8.1-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 751ba0a0c5b024d88f8a76bd732f66d9c8936f04
