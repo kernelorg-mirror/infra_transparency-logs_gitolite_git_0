@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 07 Oct 2016 17:35:19 -0000
-Message-Id: <160433770445.22617.6930023675771463652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 07 Oct 2016 18:04:45 -0000
+Message-Id: <160433770454.22617.2816695255034852244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/vsp1/wpf-wb
-    old: 9d8d576cac40a50c7d20bd4b118510f1cfefb0f0
-    new: cf802782513caf5ec9142925dcba7826a1127b63
+  - ref: refs/heads/master
+    old: 4dfddf503670d8def0fddb497e628130fc4522a8
+    new: c23112e0395a89c8a52cd955442240de7fba46aa
