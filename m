@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 07 Oct 2016 14:43:13 -0000
-Message-Id: <160433770259.22617.8530307657934667627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Fri, 07 Oct 2016 14:46:51 -0000
+Message-Id: <160433770266.22617.5205944477480483679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/staging-testing
-    old: a6930aaee06755d1bdcfd943fbf614e4d92bb0c7
-    new: 3477d168ba61c5b0ca42d3d4642f3463609a5417
+  - ref: refs/heads/v4.10/dt64
+    old: 3be95ea8477dda8ad78b97aadb9c6a8fae1438c9
+    new: 51f5692151d006e52779d95f533793053a0df771
