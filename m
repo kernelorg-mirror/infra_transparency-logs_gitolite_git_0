@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Fri, 07 Oct 2016 08:11:08 -0000
-Message-Id: <160433769985.22617.4433726942152803003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 07 Oct 2016 08:17:25 -0000
+Message-Id: <160433769994.22617.8054079989947111624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-linus
-    old: be69f70e6395a4ba9c178b2531433547e1955195
-    new: 2992ef29ae01af998399d55ed7c692a2505fb8af
+  - ref: refs/heads/dwc3-changes-for-v4.10
+    old: 662bfece58f77f3da6b85e4a926b3c0d2864f706
+    new: 1b5a30339fe869c28f53a01c0e2818a018ef4f4d
