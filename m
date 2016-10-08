@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Sat, 08 Oct 2016 08:39:11 -0000
-Message-Id: <160433770905.22617.10226006617131791766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Sat, 08 Oct 2016 08:41:22 -0000
+Message-Id: <160433770916.22617.5502695639378001374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/ci-for-usb-stable
-    old: 6f3c4fb6d05e63c9c6d8968302491c3a5457be61
-    new: 6b7f456e67a1723354f3ccbd10e4e47a56bc7b06
+  - ref: refs/heads/richacl-wip
+    old: c3240886b14d7007c526b238a9542adfc99f0b21
+    new: f4ba3b1cec20e62c9a1a77dea55d57f7e00f2e9c
