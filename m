@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sat, 08 Oct 2016 16:10:35 -0000
-Message-Id: <160433771171.22617.18002505127442303933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 08 Oct 2016 16:21:25 -0000
+Message-Id: <160433771178.22617.10916611958942951679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 5742ffe372376cf0bb947bed4f8c2e554afbdbc6
-    new: 73bc83bd5f41b8e3c65239d8aafb9a1ef3e0eff7
+  - ref: refs/heads/work.misc
+    old: 47be61845c775643f1aa4d2a54343549f943c94c
+    new: e55f1d1d13e7f1c364672d667d78fd1f640ab9f9
