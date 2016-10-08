@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 08 Oct 2016 02:50:01 -0000
-Message-Id: <160433770827.22617.6789832839894374933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 08 Oct 2016 03:02:30 -0000
+Message-Id: <160433770834.22617.9873885762129368278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 513a4befae06c4469abfb836e8f71977de58c636
-    new: d1f5323370fceaed43a7ee38f4c7bfc7e70f28d0
+  - ref: refs/heads/pci/host-rockchip
+    old: b1843a5ae6785638e1050e4cd076dc9bf2c65fa2
+    new: 9ee0b3804d06348a79119d5e49428165de62f808
