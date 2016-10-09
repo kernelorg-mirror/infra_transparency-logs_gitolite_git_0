@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 09 Oct 2016 08:16:25 -0000
-Message-Id: <160433771345.22617.5099915192405602020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Sun, 09 Oct 2016 08:36:29 -0000
+Message-Id: <160433771352.22617.9853317700558344410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 9e158b4775a52eaea86ed3e188f201024c83dcb9
+  - ref: refs/heads/j1939
+    old: f8aedb3e9184d642978fd99eeb1ed386f41d4503
+    new: 4858e184c44490e30397db68d974363c815ab5c2
