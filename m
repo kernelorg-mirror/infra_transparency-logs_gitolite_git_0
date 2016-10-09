@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 09 Oct 2016 16:33:02 -0000
-Message-Id: <160433771903.22617.14517245014850832108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sun, 09 Oct 2016 16:57:25 -0000
+Message-Id: <160433771914.22617.2297303476307936581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 73bc83bd5f41b8e3c65239d8aafb9a1ef3e0eff7
-    new: 043ca2224cf229d69f016d4c145bc82d1542dac2
+  - ref: refs/heads/acpi
+    old: 8c4b172123c08a7138ee01675c130c83f9c1117c
+    new: 72d39926f098b0c4ad95e1461595a8d6d403c14d
+  - ref: refs/heads/bleeding-edge
+    old: c55f070e3d337153e391091b42172826c47d0824
+    new: 58477476477b817994e74c72319e09e99c378121
+  - ref: refs/heads/linux-next
+    old: c55f070e3d337153e391091b42172826c47d0824
+    new: 72a9cdd083005900f15934e8568f1ac43a6bb755
+  - ref: refs/heads/master
+    old: 08895a8b6b06ed2323cd97a36ee40a116b3db8ed
+    new: 72a9cdd083005900f15934e8568f1ac43a6bb755
+  - ref: refs/heads/pm
+    old: 993eb0aeae0ff895e234cf94d1a86170584194e9
+    new: 72ec94560d7ee1d3a61d5904fd9a5bf68bf3b11a
