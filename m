@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 10 Oct 2016 12:46:07 -0000
-Message-Id: <160433772505.22617.3476463558328789213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 10 Oct 2016 13:14:03 -0000
+Message-Id: <160433772513.22617.17007994982414465161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/for-next
-    old: 6bcf3f63394b9c4f133e4499349d786d7f531473
-    new: 6d475e0b39801a000f6e0f174f2b816c70ff869d
+  - ref: refs/heads/next
+    old: a67cd5482f37a255b9990ddb942aa7009dcba12f
+    new: f59c668c0b898bbeba7179cd34e38a53e2f86c42
