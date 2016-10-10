@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Mon, 10 Oct 2016 13:14:03 -0000
-Message-Id: <160433772513.22617.17007994982414465161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 10 Oct 2016 13:24:04 -0000
+Message-Id: <160433772524.22617.11371630454335487077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/next
-    old: a67cd5482f37a255b9990ddb942aa7009dcba12f
-    new: f59c668c0b898bbeba7179cd34e38a53e2f86c42
+  - ref: refs/heads/master
+    old: c8d2bc9bc39ebea8437fd974fdbc21847bb897a3
+    new: 24532f768121b07b16178ffb40442ece43365cbd
