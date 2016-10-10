@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/linux-stable
-Date: Mon, 10 Oct 2016 21:56:26 -0000
-Message-Id: <160433773122.22617.13254964097870223272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Mon, 10 Oct 2016 22:01:02 -0000
+Message-Id: <160433773133.22617.9574815636244645808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/linux-stable
+user: sfr
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
-  - ref: refs/tags/v3.10.102
-    old: 0000000000000000000000000000000000000000
-    new: 2f576ef339ff99b49dc806c94d7665f0739b8311
-  - ref: refs/tags/v3.10.103
-    old: 0000000000000000000000000000000000000000
-    new: 977ffef4e66000bb509bf3f8b493a67e6b43b0f2
+  - ref: refs/heads/master
+    old: a6930aaee06755d1bdcfd943fbf614e4d92bb0c7
+    new: 30066ce675d3af350bc5a53858991c0b518dda00
+  - ref: refs/remotes/origin/master
+    old: a6930aaee06755d1bdcfd943fbf614e4d92bb0c7
+    new: 30066ce675d3af350bc5a53858991c0b518dda00
