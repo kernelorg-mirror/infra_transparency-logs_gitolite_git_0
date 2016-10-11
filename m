@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 11 Oct 2016 22:04:56 -0000
-Message-Id: <160433774029.22617.7318193735571793202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 11 Oct 2016 22:21:45 -0000
+Message-Id: <160433774036.22617.3742517828765569532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: d619275cfad893e37e8c59e5c9e0bc5ca4946b82
-    new: d23ae82785f99927331e358d2c0deac5e53f2df1
+  - ref: refs/heads/4.10/scsi-queue
+    old: 0000000000000000000000000000000000000000
+    new: 6ccf12801d0150bea2cfa5026532d7ad9e3fb0ca
