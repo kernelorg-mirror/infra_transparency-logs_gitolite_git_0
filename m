@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Tue, 11 Oct 2016 18:43:24 -0000
-Message-Id: <160433773864.22617.9132900708907741427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 11 Oct 2016 18:48:38 -0000
+Message-Id: <160433773873.22617.13273415501695331447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/testing
-    old: 38f7d80a9fa48e09d77bc875e0715973b7eec26e
-    new: 8fca52317f648661448411c161c065f27ec25898
+  - ref: refs/heads/next
+    old: bdf530984d10b6b88b10a6d03057409a3f1c6897
+    new: 3d0bc16d114ec2ac5d314ef7c7526736e93dff8b
