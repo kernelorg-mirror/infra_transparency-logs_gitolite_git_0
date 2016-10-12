@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Wed, 12 Oct 2016 13:19:19 -0000
-Message-Id: <160433774793.22617.11088438685068197803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Wed, 12 Oct 2016 13:20:54 -0000
+Message-Id: <160433774800.22617.17086092409400190234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/staging-testing
-    old: ad4ca7a5aff17fd3a1a2e25260168c6beae54275
-    new: 058faa393f7eb0108f3b680558bb3872954e1867
+  - ref: refs/tags/v4.8.1
+    old: 0000000000000000000000000000000000000000
+    new: 90307ea1e4459ce698c0617fd2af1178f86d912b
