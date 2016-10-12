@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 12 Oct 2016 20:53:48 -0000
-Message-Id: <160433775112.22617.5520338542695361145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 12 Oct 2016 21:26:44 -0000
+Message-Id: <160433775118.22617.3453420718949690398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/to-build
-    old: 85184740541c2b80b72ebfa46cfe065ec1d1058f
-    new: b0a8f2c6d232f3f8463955e5927c56dd057495b1
+  - ref: refs/heads/for-chris-4.9
+    old: 0000000000000000000000000000000000000000
+    new: d5e84fd8d0634d056248b67463b42f6c85896a19
