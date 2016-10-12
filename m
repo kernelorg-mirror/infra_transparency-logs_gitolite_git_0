@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Wed, 12 Oct 2016 20:11:36 -0000
-Message-Id: <160433775098.22617.93662529153346313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 12 Oct 2016 20:48:17 -0000
+Message-Id: <160433775105.22617.4135207906498507391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/vhe-optimize-rfc-timer-fun
-    old: 0000000000000000000000000000000000000000
-    new: 161242dfab98471e87e064b93677245e635f700c
+  - ref: refs/heads/queue
+    old: 074179ae141a5c3ac2f5c43f0aadd38ebcdeaf58
+    new: 8f76a050a8d6cc9985f42d4065e48061e61fe953
