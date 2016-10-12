@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Wed, 12 Oct 2016 12:39:39 -0000
-Message-Id: <160433774710.22617.16943116316649583971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Wed, 12 Oct 2016 12:41:23 -0000
+Message-Id: <160433774718.22617.5939277371398030502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/wt-2016-10-12
-    old: 0000000000000000000000000000000000000000
-    new: 51430a0a170cdd1b623080e0accfb2860114a654
+  - ref: refs/heads/staging-testing
+    old: 7b376bec22cd308dac8b714af00d23861058bc53
+    new: f948f37bf6d466f007ac532539b0705bc398ce7c
