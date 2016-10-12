@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Wed, 12 Oct 2016 19:06:10 -0000
-Message-Id: <160433775056.22617.2165631088108400001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/libtwin
+Date: Wed, 12 Oct 2016 19:37:08 -0000
+Message-Id: <160433775063.22617.297601898489174379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/libtwin
 changes:
   - ref: refs/heads/master
-    old: ead32b2278b1f5187a2b32707956290898f0f363
-    new: 8b50a360c607591cd783183829b2f549e7dfee42
+    old: 270023f50ffcd8ade087ddd6dff1881645382d0e
+    new: e6560dfb4737b7c2d12ab7d397930b379e604543
