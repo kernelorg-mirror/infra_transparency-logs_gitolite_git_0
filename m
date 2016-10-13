@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Thu, 13 Oct 2016 06:35:48 -0000
-Message-Id: <160433775416.22617.7331656017648970128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 13 Oct 2016 07:04:12 -0000
+Message-Id: <160433775424.22617.7860770668689332361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/net-next-ipsec-offload-api3
-    old: 1c5966e4687d113f2e1ea3b520e8336400c2b018
-    new: 261f538e230307089d117b136fd5d38df5cb0129
+  - ref: refs/heads/staging-testing
+    old: d2af2f9de3d120251847d00dea08418b8fde1b0e
+    new: c2d37f0c4e7d579efedeac562c0dc28ea231fa09
