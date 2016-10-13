@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Thu, 13 Oct 2016 16:18:41 -0000
-Message-Id: <160433776029.22617.17583675434356327495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 13 Oct 2016 16:21:08 -0000
+Message-Id: <160433776036.22617.14648553578275958939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/4.9-rc1-4.2
-    old: 0000000000000000000000000000000000000000
-    new: ee79e8fb5aab2e327972d0fe333746e418fa71e7
+  - ref: refs/heads/queue
+    old: c1eefecd7cb8e5a782c1131917c49eb79f041ee0
+    new: 08d45862ee43b275a3f7fa7aa84efea2f1d5246e
