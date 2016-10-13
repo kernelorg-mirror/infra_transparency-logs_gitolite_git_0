@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Thu, 13 Oct 2016 11:15:58 -0000
-Message-Id: <160433775565.22617.3403498461858544224@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 13 Oct 2016 11:20:18 -0000
+Message-Id: <160433775573.22617.1118275412652961438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 7647c775497f8c0f5841051377fba8cbb495c275
-    new: ffc860be91930f52f14193f9ee4166931e2e8fab
+  - ref: refs/heads/to-build
+    old: b0a8f2c6d232f3f8463955e5927c56dd057495b1
+    new: 346c22ea9cb8d0ee331c73529b205414e43a4655
