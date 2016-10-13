@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ethtool/ethtool
-Date: Thu, 13 Oct 2016 13:20:01 -0000
-Message-Id: <160433775661.22617.1210382585038948150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 13 Oct 2016 13:35:11 -0000
+Message-Id: <160433775672.22617.3976736298323123880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linville
-repo: pub/scm/network/ethtool/ethtool
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/show
-    old: da36adf72a7ab3b17adcf66f49750169f006f075
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/dwc3-changes-for-v4.10
+    old: e157ece9d681f277cbdcf9146f73e1f74cbeeefe
+    new: 1f922a902a21d5cee32082be18bbfbf1d46137e4
