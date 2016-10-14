@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Fri, 14 Oct 2016 14:16:46 -0000
-Message-Id: <160433776839.22617.1720907806201957768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 14 Oct 2016 14:22:23 -0000
+Message-Id: <160433776845.22617.4200770118964097110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-usb-next
-    old: ad3ea656a5a328f34214b6fb7adc3c699ed362c4
-    new: f1bc2bd083a6c1e6fffe4d5f64201c2c3c5b28cb
+  - ref: refs/heads/master
+    old: a220445f9f4382c36a53d8ef3e08165fa27f7e2c
+    new: 059f01410822b9a37fac0f4da8c2202c2d39e7a5
