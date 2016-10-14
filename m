@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Fri, 14 Oct 2016 12:42:30 -0000
-Message-Id: <160433776721.22617.6389030340266898685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 14 Oct 2016 12:41:41 -0000
+Message-Id: <160433776731.22617.10847390947778715117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/tags/metag-for-v4.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 4fb438d51d5adc16dfbb2dbe668ed5013b4c2b52
+  - ref: refs/tags/efi-urgent
+    old: 7bfa5c842b99218927d5f7febbe5770a7ed5f49b
+    new: 32f5e2f29c2d6d1342466fde8ad047083694f3be
