@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 14 Oct 2016 10:49:27 -0000
-Message-Id: <160433776569.22617.17799886320580681414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 14 Oct 2016 10:55:07 -0000
+Message-Id: <160433776579.22617.10343735620388682410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/dwc3-changes-for-v4.10
-    old: 1f922a902a21d5cee32082be18bbfbf1d46137e4
-    new: c468503e5fbc79912a17c4f970e23c016421f822
+  - ref: refs/heads/master
+    old: ca8b1e32a9871cd1bd0d12d006daa2478b3f02de
+    new: 5d73bc3fe440dd56ff00103d894e484caa893d1a
