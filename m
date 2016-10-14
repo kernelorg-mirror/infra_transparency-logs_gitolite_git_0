@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 14 Oct 2016 06:11:44 -0000
-Message-Id: <160433776359.22617.14573217981420336565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Fri, 14 Oct 2016 06:42:23 -0000
+Message-Id: <160433776366.22617.5147554295263706731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/tags/scsi-misc
-    old: 77cce9e1ce9cc5c02402c97946834d21c8aabb35
-    new: 1d9be544907302c5b40495d6b0ab890fbf7ec6f6
+  - ref: refs/heads/bsp/v3.10.31-ltsi/rcar-gen2-1.9.9
+    old: 0000000000000000000000000000000000000000
+    new: 235125d065d0b648fc1b2c466952d71724504e7c
+  - ref: refs/tags/rcar-gen2/v1.9.9
+    old: 0000000000000000000000000000000000000000
+    new: 6587bd4766c4b4567366408098a629ff894957ac
