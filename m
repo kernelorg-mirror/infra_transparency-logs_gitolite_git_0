@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 14 Oct 2016 00:43:51 -0000
-Message-Id: <160433776215.22617.2203327905080064547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 14 Oct 2016 00:44:10 -0000
+Message-Id: <160433776222.22617.9304332688148791981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/tmp
-    old: 1938801e32ac0d45f8c2ff53db03f02db61e29ba
-    new: 73655693e6857357d82fc354cb216917893b7711
+  - ref: refs/heads/master
+    old: 1b830996c1603225a96e233c3b09bf2b12607d78
+    new: 687d911466774808ed4926edadb20cc4f0153bed
