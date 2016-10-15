@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sat, 15 Oct 2016 09:03:36 -0000
-Message-Id: <160433777395.22617.3793405934209040939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Sat, 15 Oct 2016 09:57:19 -0000
+Message-Id: <160433777406.22617.5218998685466670492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/sound-fix-4.9-rc1
+  - ref: refs/tags/perf-urgent-for-mingo-20161015
     old: 0000000000000000000000000000000000000000
-    new: 78f0b52d2c4fec2c4970833e363a3e6f5be092b4
+    new: 32f3e436fe000717cba43b995c5de5e533fb4156
