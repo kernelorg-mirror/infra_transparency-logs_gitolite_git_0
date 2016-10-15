@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Sat, 15 Oct 2016 09:58:44 -0000
-Message-Id: <160433777417.22617.8597159570855483375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Sat, 15 Oct 2016 10:35:07 -0000
+Message-Id: <160433777427.22617.12126713353800632675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 6887dc6236a0bbd88f10b63026f42cb2bbbfaec3
-    new: 1720f80e93b95303ad8874d73c0c8bd5566fb48f
+  - ref: refs/heads/vhe-optimize-rfc-timer-fun
+    old: 161242dfab98471e87e064b93677245e635f700c
+    new: ccda7772ceb9d2e4fc6625ee28c1ecb50179b010
