@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sun, 16 Oct 2016 16:41:00 -0000
-Message-Id: <160433778129.22617.5931923877531602090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Sun, 16 Oct 2016 16:58:04 -0000
+Message-Id: <160433778138.22617.16539535660511787432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/for-next
-    old: ea24fc2674ef8cf4277008f899335f48d808b4e0
-    new: 1001354ca34179f3db924eb66672442a173147dc
+  - ref: refs/heads/master
+    old: ab4bd31b8da6ae0d3055a907ad51a4f315dc4544
+    new: 9d12b828157a2a3cb4b973050a0ab92e2c587834
