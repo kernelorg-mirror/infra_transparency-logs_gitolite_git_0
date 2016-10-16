@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Sun, 16 Oct 2016 17:42:04 -0000
-Message-Id: <160433778165.22617.11656234502219561492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Sun, 16 Oct 2016 19:26:35 -0000
+Message-Id: <160433778176.22617.1979673564010839471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/master
-    old: cc2052d33ea7e4d680832a3679b453c421246632
-    new: 88909947e2e2376bf58cc2d9327a06dc65521ab5
+  - ref: refs/heads/rtc-next
+    old: 1cd713762e4cd5378a488fd6eaa7507bf030a832
+    new: 1001354ca34179f3db924eb66672442a173147dc
