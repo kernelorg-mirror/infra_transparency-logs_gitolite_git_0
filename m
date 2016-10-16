@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sun, 16 Oct 2016 17:15:05 -0000
-Message-Id: <160433778154.22617.6067914581214613919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Sun, 16 Oct 2016 17:42:04 -0000
+Message-Id: <160433778165.22617.11656234502219561492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/x86/vmap_stack
-    old: ed1bfc92952778b1e9e60aab590cdc82806bed8d
-    new: 4169224b6858d1cf149f1a73f8a03603fa19076d
+  - ref: refs/heads/master
+    old: cc2052d33ea7e4d680832a3679b453c421246632
+    new: 88909947e2e2376bf58cc2d9327a06dc65521ab5
