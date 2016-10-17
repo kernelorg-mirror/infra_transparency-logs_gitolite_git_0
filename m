@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Mon, 17 Oct 2016 19:31:53 -0000
-Message-Id: <160433779969.22617.2032723056726912393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Mon, 17 Oct 2016 20:04:32 -0000
+Message-Id: <160433779979.22617.2848662334819435742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/tags/firewire-update
-    old: 0000000000000000000000000000000000000000
-    new: 4696c7a6d38e03d3616875910aa3644721a75461
+  - ref: refs/heads/vhe-optimize-rfc-timer-fun
+    old: 2b63431edeca850437db2b53ff8159c7a7e05af2
+    new: 06cca4b6b4b695c60f762b0bda13166f0b7ed40a
