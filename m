@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 17 Oct 2016 10:15:44 -0000
-Message-Id: <160433779037.22617.8547353488037801952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 17 Oct 2016 10:16:10 -0000
+Message-Id: <160433779047.22617.387383076913513106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/v4.8
-    old: 0000000000000000000000000000000000000000
-    new: ddf6b1a7de691080a203e6ce1dff4331e1770825
-  - ref: refs/tags/v4.8-rc6
-    old: 0000000000000000000000000000000000000000
-    new: b77977e498a9cf49f86103b34f8f90d8b02bca0f
-  - ref: refs/tags/v4.8-rc7
-    old: 0000000000000000000000000000000000000000
-    new: ca855d9962cdcdccbfee79f734dec82d92576d9a
-  - ref: refs/tags/v4.8-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 3f184b22bf0241b43cc46b16d5ede18ea2a5eef8
-  - ref: refs/tags/v4.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 27eb48d13e6981d9ada2c74f50a364a4414f73b9
+  - ref: refs/heads/testing/next
+    old: 95b65878c04ee3ff9abc91f669a770cddeb63d96
+    new: 4b5903bf1da09f3cf96b32c1042b33cc9836a359
