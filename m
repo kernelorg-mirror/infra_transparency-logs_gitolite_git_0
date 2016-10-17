@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Mon, 17 Oct 2016 12:27:12 -0000
-Message-Id: <160433779166.22617.1567974334806298194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 17 Oct 2016 12:29:10 -0000
+Message-Id: <160433779174.22617.15696845340549465500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 7409334b871fada6993dcabc319e481aa40b0d44
-    new: 660afec25f4150df9a3246ff5798244fc7ed2209
+  - ref: refs/heads/staging-next
+    old: 08f2a14c97133d7b2b3c3c27d1a528a7adac69f1
+    new: 26f64a6ba149949f40c04502f81b1011d9d9184f
