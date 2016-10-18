@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 18 Oct 2016 13:01:49 -0000
-Message-Id: <160433781037.22617.8607356748886324777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Tue, 18 Oct 2016 13:35:07 -0000
+Message-Id: <160433781044.22617.11070829701897576436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/for-franklin
+  - ref: refs/heads/acpi/iort-smmu-v6
     old: 0000000000000000000000000000000000000000
-    new: ffb4c82f55497ca37bac1dcf4710d9eefd695920
+    new: 94ab5310be2c85a2b31a00ce4cda44f3509969ed
