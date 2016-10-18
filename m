@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 18 Oct 2016 13:48:18 -0000
-Message-Id: <160433781082.22617.256324275999112924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Tue, 18 Oct 2016 13:52:28 -0000
+Message-Id: <160433781089.22617.13864663187767311178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/topic/packet_pacing
-    old: 2a274a40e66920b6c4b36b9c4ec953d44d9facc1
-    new: 5fac293989b862f7d79a65cf8d297d8201ef6a4e
-  - ref: refs/heads/topic/xrq
-    old: 76458d8e8596d80014829f7633da7fad74be3d10
-    new: fc499b65471044cdc827e51e9305e76d1877afeb
+  - ref: refs/heads/acpi/iort-smmu-v6
+    old: 94ab5310be2c85a2b31a00ce4cda44f3509969ed
+    new: a9a88ac41cb4f48267bfc9ecd0513b5306778084
