@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 18 Oct 2016 10:55:51 -0000
-Message-Id: <160433780787.22617.9031221711630735963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 18 Oct 2016 10:55:59 -0000
+Message-Id: <160433780795.22617.18221047714552844622@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/perf-urgent-for-linus
-    old: c68306ce20ad03ce655a367fc33ad06e12bb87a6
-    new: 0130669966bf337b616d559d5405614c0a4ae313
+  - ref: refs/heads/master
+    old: 3ee370a0932deb9541aea852b3b7872a986f4811
+    new: 9533cef1b742ada04867c73723153aa13480504c
