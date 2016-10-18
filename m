@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Tue, 18 Oct 2016 22:20:58 -0000
-Message-Id: <160433782084.22617.7350120984529871799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Tue, 18 Oct 2016 22:33:22 -0000
+Message-Id: <160433782094.22617.9656453950396926508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/dev
-    old: 390fe587b1b843270bbf7f1e35ac08c8a48d03a1
-    new: 6e7c503a8048b700b4d252e41db2d4dd144ae3c8
+  - ref: refs/heads/master
+    old: 26e8fd6fc4acf28712726a3ce12df43723b65408
+    new: bac53fea3a271e0f8f8bf289d5a3de011110562a
+  - ref: refs/tags/v143
+    old: 0000000000000000000000000000000000000000
+    new: bac53fea3a271e0f8f8bf289d5a3de011110562a
