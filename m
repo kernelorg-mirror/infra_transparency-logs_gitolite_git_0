@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Tue, 18 Oct 2016 14:29:11 -0000
-Message-Id: <160433781212.22617.5369217100234450843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 18 Oct 2016 14:29:28 -0000
+Message-Id: <160433781224.22617.10817294311881653769@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/efi/efi
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/efi-next
-    old: 5f10e329d510891fc7c3b9f1cfb06a0acd5ee14f
-    new: d6416d638a3b6dd41bbc4a5bc2fd9cac315e6aa2
+  - ref: refs/heads/master
+    old: 6bc80629eefc3731f5881092bed610d994e05763
+    new: 1826277802d83b47d77e6a3e876aec07777aa271
