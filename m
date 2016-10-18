@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Tue, 18 Oct 2016 13:52:28 -0000
-Message-Id: <160433781089.22617.13864663187767311178@gitolite.kernel.org>
+Date: Tue, 18 Oct 2016 13:53:01 -0000
+Message-Id: <160433781100.22617.597093605281988628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: lpieralisi
 repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/acpi/iort-smmu-v6
-    old: 94ab5310be2c85a2b31a00ce4cda44f3509969ed
-    new: a9a88ac41cb4f48267bfc9ecd0513b5306778084
+  - ref: refs/heads/master
+    old: 694d0d0bb2030d2e36df73e2d23d5770511dbc8d
+    new: 27eb48d13e6981d9ada2c74f50a364a4414f73b9
