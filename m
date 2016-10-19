@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-n900
-Date: Wed, 19 Oct 2016 08:14:22 -0000
-Message-Id: <160433782404.22617.13422404483091382558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Wed, 19 Oct 2016 08:24:25 -0000
+Message-Id: <160433782414.22617.5492091785659074931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-n900
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/mini-v4.2
-    old: f1376b91c1c765cf041235c14ac44c04d56fd2a9
-    new: 2ab0e3771ac87743b831aea6edf062012152e808
+  - ref: refs/heads/for-usb-next
+    old: f1bc2bd083a6c1e6fffe4d5f64201c2c3c5b28cb
+    new: 6052caf21bb55103e9ede3883bc10c39322e5ede
