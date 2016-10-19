@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 19 Oct 2016 11:17:17 -0000
-Message-Id: <160433782627.22617.9672116695909182192@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 19 Oct 2016 11:18:44 -0000
+Message-Id: <160433782634.22617.17446492372898403000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 1a1891d762d6e64daf07b5be4817e3fbb29e3c59
+  - ref: refs/heads/topic/odp
+    old: 8f05dc95263a8eced317ca388b7758808fae8477
+    new: 0000000000000000000000000000000000000000
