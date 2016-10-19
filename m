@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 19 Oct 2016 13:44:38 -0000
-Message-Id: <160433782939.22617.12865997107019684346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Wed, 19 Oct 2016 13:51:58 -0000
+Message-Id: <160433782946.22617.3485836774610966597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/next
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 7809cd2ce6abd4f431e4b14e6b1276a7cc842ac4
+  - ref: refs/tags/linux-4.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 9512ec3cb90ae9e333861253018890c02970738e
