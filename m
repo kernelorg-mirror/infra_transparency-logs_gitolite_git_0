@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 19 Oct 2016 13:26:03 -0000
-Message-Id: <160433782895.22617.7268888385476004173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 19 Oct 2016 13:28:27 -0000
+Message-Id: <160433782904.22617.10367181366293906456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: c0462796464219fed0fbc1e8b2b93eb6751769f5
-    new: fa860a1751e388385a7f249dd3f24a6c76db0ba9
+  - ref: refs/heads/master
+    old: 3b40e9dc938d782590dd85f222cee2cf7dc82dab
+    new: 8f204b4e23454d257cfed15b18e05d5632a51450
