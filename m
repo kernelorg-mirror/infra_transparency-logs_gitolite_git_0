@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-n900
-Date: Wed, 19 Oct 2016 09:04:56 -0000
-Message-Id: <160433782445.22617.7796956690519636269@gitolite.kernel.org>
+Date: Wed, 19 Oct 2016 09:15:14 -0000
+Message-Id: <160433782452.22617.17235077150515761979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pavel
 repo: pub/scm/linux/kernel/git/pavel/linux-n900
 changes:
-  - ref: refs/heads/mini-v4.3
+  - ref: refs/heads/bt-2-v4.9
     old: 0000000000000000000000000000000000000000
-    new: b795bcb59836aa2d00612f9d9a60e48e0c57bae3
+    new: c845526d3d427f8816e8b6f1eed2bd1cc55025ec
