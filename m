@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 19 Oct 2016 06:46:18 -0000
-Message-Id: <160433782342.22617.15086744768949308434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 19 Oct 2016 06:55:28 -0000
+Message-Id: <160433782348.22617.7731741997886950000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/rtc-fixes
-    old: 38a7a73e8ed0fa9e8cd99bb62463afbdcd23429b
-    new: a3a0673b9db6fad2a3f7874c34e4b5cbc5fa01c6
+  - ref: refs/heads/topic/packet_pacing
+    old: 5fac293989b862f7d79a65cf8d297d8201ef6a4e
+    new: 786fe64f36d5117e380ab422d079c3c7f84dc8de
