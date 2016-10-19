@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 19 Oct 2016 03:19:56 -0000
-Message-Id: <160433782222.22617.5858919811866219750@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Wed, 19 Oct 2016 03:31:33 -0000
+Message-Id: <160433782231.22617.4315247517274086214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.10_dts
-    old: 0000000000000000000000000000000000000000
-    new: c96f5919e6b0d132aa9afe9f1adc872fc107d5bb
+  - ref: refs/heads/for-next
+    old: 1d72706f0485b58e151b5a7584c4c65d66670587
+    new: 93f7c27b4dc56f144b954424031baae0f6a0e808
