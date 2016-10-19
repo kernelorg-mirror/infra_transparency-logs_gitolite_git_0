@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 19 Oct 2016 14:10:14 -0000
-Message-Id: <160433782963.22617.4850566026166024344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux
+Date: Wed, 19 Oct 2016 14:19:10 -0000
+Message-Id: <160433782973.22617.15260925143065675511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: wagi
+repo: pub/scm/linux/kernel/git/wagi/linux
 changes:
-  - ref: refs/heads/master
-    old: e3b3656ca63e23b5755183718df36fb9ff518b02
-    new: 1a1891d762d6e64daf07b5be4817e3fbb29e3c59
+  - ref: refs/heads/firmware_async-8
+    old: 35ad8f9ded70add68b02174c8abaaf9cecbbd496
+    new: e16ab41e69af53661fb0de19ae69d1fea8e70aff
