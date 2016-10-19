@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 19 Oct 2016 11:36:26 -0000
-Message-Id: <160433782665.22617.11320707419628067015@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 19 Oct 2016 11:37:02 -0000
+Message-Id: <160433782672.22617.14348620096916840744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/vsp1/wpf-wb
-    old: 8d8769666137bdd6097ab8a06cac635b9df1b159
-    new: 4cb5b93ed738278b304b8910a04e687b977115f3
+  - ref: refs/heads/arm64-efi-debuglink
+    old: 2f9ec80e0d21d26105253c535ec96adc5f9b4829
+    new: 87dc698238abd57078c8699a8ab672c27dfd424e
