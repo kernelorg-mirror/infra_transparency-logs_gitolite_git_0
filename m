@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 19 Oct 2016 19:53:16 -0000
-Message-Id: <160433783668.22617.2456805669684063248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Wed, 19 Oct 2016 20:22:26 -0000
+Message-Id: <160433783678.22617.680890497854766237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/v4.4-rt-rebase
-    old: 63d88e8dd94f450387df2dc8c7f66b971cdef8f6
-    new: ae30f2190756ffabc414a4c92053d43c6b0acf94
+  - ref: refs/heads/vhe-optimize-rfc-timer-fun
+    old: 735cfbf7e2e980b9692b4c95670cf26275785b17
+    new: 50d85a553347cafe7deccd123e0b1b6ad73b648e
