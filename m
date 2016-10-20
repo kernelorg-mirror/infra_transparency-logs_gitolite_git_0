@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Thu, 20 Oct 2016 15:40:36 -0000
-Message-Id: <160433784980.22617.14239180340457353959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Thu, 20 Oct 2016 15:41:49 -0000
+Message-Id: <160433784989.22617.17974079653281728365@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/rtc-fixes
-    old: a3a0673b9db6fad2a3f7874c34e4b5cbc5fa01c6
-    new: 368e21aebe9535c1643b272aaa9819298a6bc3e5
+  - ref: refs/heads/nokia-bluetooth-dev
+    old: d00949702b2ede31022c4acd7b48650c370626b9
+    new: 212aa8bf14d15e765878c6e1ddad99154bde5e78
