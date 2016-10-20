@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Thu, 20 Oct 2016 13:59:58 -0000
-Message-Id: <160433784608.22617.17310566684398166538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Thu, 20 Oct 2016 14:02:03 -0000
+Message-Id: <160433784618.22617.13967119621247861277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/sti-dt-for-4.10
-    old: 6b99f423304440772e2c37bab763c919c01f3d6d
-    new: 04c978756c433ed65890eb540afe68ca08370654
+  - ref: refs/heads/nokia-bluetooth-dev
+    old: 422eb49634b7686e1f611177e988bda045013411
+    new: d00949702b2ede31022c4acd7b48650c370626b9
