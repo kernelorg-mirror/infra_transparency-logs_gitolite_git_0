@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Thu, 20 Oct 2016 15:30:49 -0000
-Message-Id: <160433784896.22617.6470866517835014672@gitolite.kernel.org>
+Date: Thu, 20 Oct 2016 15:33:48 -0000
+Message-Id: <160433784905.22617.89440093187136835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: abelloni
 repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
   - ref: refs/heads/at91-dt
-    old: e46f48ad86f4483dfaa5947a7b7dbd4a63b0398a
-    new: 54475c8d78003d834ccb835bbe37357855b6ab4c
+    old: 54475c8d78003d834ccb835bbe37357855b6ab4c
+    new: 8dadb931ef2cb2acf33daf0737c83159915391a9
