@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Thu, 20 Oct 2016 23:37:43 -0000
-Message-Id: <160433785545.22617.10931445082811216203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 20 Oct 2016 23:51:24 -0000
+Message-Id: <160433785554.22617.12727762716364577853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/keyctl-restrict
-    old: 4373d551d03725cf1a274a186b4d2c591c278132
-    new: 671fee711a5c1bc9d0578ba9c22da84b01c3cc52
+  - ref: refs/heads/master
+    old: 7b1536ef0aa0392da7c90cede82e5eacc0f25da3
+    new: 9e58c5dc4be31f8cf3ff62d96f91c97af6f9d58e
