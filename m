@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 20 Oct 2016 14:24:28 -0000
-Message-Id: <160433784698.22617.6451821883004048588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Thu, 20 Oct 2016 14:24:59 -0000
+Message-Id: <160433784706.22617.14723824808788424826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/master
-    old: 4e7e8c1ff5cd54d623b9e6e9bac569a144196002
-    new: 6e5944630e235d0af6c6b98f86f232449c91d530
+  - ref: refs/tags/sti-dt-for-4.10
+    old: 0000000000000000000000000000000000000000
+    new: b4380fd8d4ac386554578ed7162d07f39b8ba2f1
