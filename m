@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 20 Oct 2016 12:47:00 -0000
-Message-Id: <160433784554.22617.14286661099806713540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Thu, 20 Oct 2016 13:21:24 -0000
+Message-Id: <160433784561.22617.145672510160605012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/master
-    old: ddfcfdf1992c22af8336950b44e594592b34d6c9
-    new: 4a7b55ee7e5c4e8ba650915fc81c48ae317a5dec
+  - ref: refs/heads/nokia-bluetooth-dev
+    old: 7668cebf4917addc88328f2ca26e85a2b6ed7a01
+    new: 422eb49634b7686e1f611177e988bda045013411
