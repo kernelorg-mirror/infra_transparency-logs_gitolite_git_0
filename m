@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 20 Oct 2016 12:11:37 -0000
-Message-Id: <160433784488.22617.638136699358682796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Thu, 20 Oct 2016 12:15:29 -0000
+Message-Id: <160433784498.22617.11265578145432406310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 7f9e33ca1e749009e825603d3ac0e49cf11863dc
-    new: a3ee8f9cb8843502a187400319f2e163ff7e262c
+    old: de7ab164dd0aa68100c290f355b858900193e004
+    new: ddfcfdf1992c22af8336950b44e594592b34d6c9
