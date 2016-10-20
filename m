@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 20 Oct 2016 10:04:25 -0000
-Message-Id: <160433784338.22617.14260129888044801786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 20 Oct 2016 10:05:50 -0000
+Message-Id: <160433784349.22617.671186254546088010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/testing/queue
-    old: 0000000000000000000000000000000000000000
-    new: 4eea7859727e1ca32973f4c6b314420cfee132c0
+  - ref: refs/heads/ti/4.4-pull
+    old: 905bda561d59cb40025fabd7fdf3062e68b60040
+    new: cf218c795cbfb31ca3e634c75fdff1b860023b2b
