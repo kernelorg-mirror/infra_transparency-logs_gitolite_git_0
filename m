@@ -1,16 +1,64 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 20 Oct 2016 20:31:07 -0000
-Message-Id: <160433785392.22617.2360544576361135933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 20 Oct 2016 20:44:56 -0000
+Message-Id: <160433785398.22617.18065599611084550442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/master
-    old: 40062bfd3227f8f1654c0bf60b89e99b6268e212
-    new: a4695fe19cca9b746cb4d34bfcce75ca35fcc3c9
+  - ref: refs/heads/v3.18-rt-rebase
+    old: 667ab215c55ccfe261113661693ca6e68e9025d3
+    new: 12066d6d8c9d06999305f20cbd2a37fd9c065990
+  - ref: refs/tags/v3.18.43
+    old: 0000000000000000000000000000000000000000
+    new: 00faee6d94d4f28425d2a9f77fd433ee4c5207c0
+  - ref: refs/tags/v3.18.43-rt46
+    old: 0000000000000000000000000000000000000000
+    new: 319f67dd9af835c5850463a5011ce0277d82e38f
+  - ref: refs/tags/v3.18.43-rt46-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 0e59d912cda72fa2cdac4472eff17fe240323e17
+  - ref: refs/tags/v4.1.34
+    old: 0000000000000000000000000000000000000000
+    new: c4f698d8654bd1b606ebbead8db9e7afbe25c205
+  - ref: refs/tags/v4.1.34-rt39
+    old: 0000000000000000000000000000000000000000
+    new: f075868b5014dc9ccb8f0af9147422ab15063ca7
+  - ref: refs/tags/v4.1.34-rt39-rebase
+    old: 0000000000000000000000000000000000000000
+    new: eff710e901474e71e4d1523e8800c4844c4be5a9
+  - ref: refs/tags/v4.4.24
+    old: 0000000000000000000000000000000000000000
+    new: c9038d25712481aba7a8880f30fcaef0ae1f342a
+  - ref: refs/tags/v4.4.24-rt34
+    old: 0000000000000000000000000000000000000000
+    new: c4c1386721db95a116bcd93073a9291517de2540
+  - ref: refs/tags/v4.4.25
+    old: 0000000000000000000000000000000000000000
+    new: af0a407b048c399daf34f951cfd846c93447422e
+  - ref: refs/tags/v4.4.25-rt35
+    old: 0000000000000000000000000000000000000000
+    new: dfe39a30f94ba195fd48ae36b2cac2b8a6b3bf0f
+  - ref: refs/tags/v4.4.25-rt35-rebase
+    old: 0000000000000000000000000000000000000000
+    new: ba2956c215a523fd1b0b73938bddc672416f0900
+  - ref: refs/tags/v4.7.7
+    old: 0000000000000000000000000000000000000000
+    new: 3ac3bc80aa460ed5de57c6d0182993fc86843f0c
+  - ref: refs/tags/v4.7.8
+    old: 0000000000000000000000000000000000000000
+    new: f799113fb79cfd5fa8d88288d82986c97892eaae
+  - ref: refs/tags/v4.8.1
+    old: 0000000000000000000000000000000000000000
+    new: da444ce86e79c4409306675d21785951f8b811b4
+  - ref: refs/tags/v4.8.2
+    old: 0000000000000000000000000000000000000000
+    new: be52abd6ce328131dab0d2497ea2d4ad2d2828b0
+  - ref: refs/tags/v4.9-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 27eb48d13e6981d9ada2c74f50a364a4414f73b9
