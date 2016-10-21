@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Fri, 21 Oct 2016 15:06:56 -0000
-Message-Id: <160433786400.22617.11046690363199901554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 21 Oct 2016 15:07:08 -0000
+Message-Id: <160433786406.22617.17737058431339577049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/sti-defconfig-for-4.10-round2
-    old: 0000000000000000000000000000000000000000
-    new: 57dae748959d0abae2b382ccee68621a82f827c8
+  - ref: refs/heads/for-linus
+    old: 15480f3ab7a8b5333e170d7168ce8a1012cc735e
+    new: 02a1b8f4167eac709d269341f7c3c340984c28a6
