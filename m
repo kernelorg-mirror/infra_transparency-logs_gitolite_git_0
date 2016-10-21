@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 21 Oct 2016 15:12:18 -0000
-Message-Id: <160433786413.22617.8754290647986306662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 21 Oct 2016 15:27:49 -0000
+Message-Id: <160433786421.22617.9815253287524564810@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/pci-v4.9-fixes-1
-    old: 0000000000000000000000000000000000000000
-    new: 244f9a598a5b999234229ccb4d095cb97529bc5b
+  - ref: refs/heads/master
+    old: 9e58c5dc4be31f8cf3ff62d96f91c97af6f9d58e
+    new: e8f0a89cd7591c5d4eb7c77833af865b4db356b7
