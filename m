@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Fri, 21 Oct 2016 21:36:22 -0000
-Message-Id: <160433786839.22617.18208246987757491569@gitolite.kernel.org>
+Date: Fri, 21 Oct 2016 21:41:49 -0000
+Message-Id: <160433786847.22617.9349615825547099188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: tytso
 repo: pub/scm/fs/ext2/xfstests-bld
 changes:
   - ref: refs/heads/master
-    old: 6b4a7ec540df6ab3fce619b1ff876d23cfac78a1
-    new: 3a52c7f2066943359b81b9311da9418f9e15ff00
+    old: 3a52c7f2066943359b81b9311da9418f9e15ff00
+    new: 5f92174deb5ce48dec186f0ca48bdb5c17fadb9a
