@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 21 Oct 2016 00:42:33 -0000
-Message-Id: <160433785600.22617.14092581045495736573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 21 Oct 2016 01:21:20 -0000
+Message-Id: <160433785607.22617.4020171625439696643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 2ed54359edfe3307eaf71859242f8fdc7e648e22
-    new: e8ccdb3da6b6817b7cfaee29cc94fba259687faa
+  - ref: refs/heads/for-curr
+    old: 3da43104d3187184d7417569cb3360511229f761
+    new: ac5cc0fa9867aa2f37af64c22844b60b09d060cf
