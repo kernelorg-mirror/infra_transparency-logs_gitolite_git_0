@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Thu, 20 Oct 2016 23:58:24 -0000
-Message-Id: <160433785571.22617.5843118168186459031@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 21 Oct 2016 00:22:59 -0000
+Message-Id: <160433785579.22617.18186673164048703125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/ell-key-crypto
-    old: c9ed44019313c0907c8f01a4822e764cceb2c201
-    new: 4a1f134754eb0862d4a7cfa9517732cab9d91b36
+  - ref: refs/heads/f23
+    old: f75fb1e94c0b82be8f421e9d8c92dbdc06f865f6
+    new: 9346655daacaf70d2b2cae7cd9d13a445d784bda
+  - ref: refs/tags/kernel-4.7.9-100.fc23
+    old: 0000000000000000000000000000000000000000
+    new: 9346655daacaf70d2b2cae7cd9d13a445d784bda
