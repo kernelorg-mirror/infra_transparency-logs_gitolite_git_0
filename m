@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 21 Oct 2016 13:51:08 -0000
-Message-Id: <160433786327.22617.5136645616060668695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 21 Oct 2016 14:15:31 -0000
+Message-Id: <160433786334.22617.6986857685600892778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/imx/dt64
-    old: e5f51a623a5d6dd24779e5136cf923611b032453
-    new: b20ca2af125a2bf9c8dd7cc7241b878a346692f1
+  - ref: refs/heads/for-usb-next
+    old: 6052caf21bb55103e9ede3883bc10c39322e5ede
+    new: f43de2c056f627f19f050686a8daf61b8938879f
