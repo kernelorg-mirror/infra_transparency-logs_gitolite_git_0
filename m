@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 21 Oct 2016 00:24:06 -0000
-Message-Id: <160433785593.22617.2152343923359678144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 21 Oct 2016 00:42:33 -0000
+Message-Id: <160433785600.22617.14092581045495736573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/f25
-    old: 068ebc1693c51511cbe2ebe41f52bbd7e59bcbcc
-    new: 820550d53348c3315d612b0982501087392e12f8
-  - ref: refs/tags/kernel-4.8.3-300.fc25
-    old: 0000000000000000000000000000000000000000
-    new: 820550d53348c3315d612b0982501087392e12f8
+  - ref: refs/heads/bleeding-edge
+    old: 2ed54359edfe3307eaf71859242f8fdc7e648e22
+    new: e8ccdb3da6b6817b7cfaee29cc94fba259687faa
