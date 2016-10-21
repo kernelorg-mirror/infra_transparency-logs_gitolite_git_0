@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Fri, 21 Oct 2016 21:15:30 -0000
-Message-Id: <160433786818.22617.3405605976696680931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 21 Oct 2016 21:33:27 -0000
+Message-Id: <160433786829.22617.15926098182270397744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/nokia-bluetooth-dev
-    old: a42a7c3041825a909a45a66fe013ee2ef278ade6
-    new: d207fc08f15507a89ddad59e36d07ac235d13d4b
+  - ref: refs/heads/for-next
+    old: 0114ffc8518542a16a3c9f74de4562bd91a7160f
+    new: 8a3339648bb5aef95650878fa943cd5d5ae39a93
+  - ref: refs/heads/v4.10-armsoc/dts32
+    old: cbab82029c87b92c30ee1effb777c312c468fc0b
+    new: c959ab8be2332aef1a13ea624a0bfa995cfa583c
