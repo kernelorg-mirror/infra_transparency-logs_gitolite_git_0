@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 21 Oct 2016 12:10:14 -0000
-Message-Id: <160433786171.22617.11716290891019086442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Fri, 21 Oct 2016 12:19:48 -0000
+Message-Id: <160433786181.22617.11931995503072892088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/master
-    old: d22f7f7c1ee428c6f3d427b1c8b569af45527d01
-    new: e1164591f7927402af8d73d340e75dbfeb06a288
+  - ref: refs/heads/sti-dt-for-4.10-round2
+    old: fd166a3e0534de98f44f3b1d3fdd221e855c449e
+    new: f2cd06fd3ad88172fc76c47cb47b54b08033b488
