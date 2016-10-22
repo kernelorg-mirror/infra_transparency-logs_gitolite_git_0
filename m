@@ -1,16 +1,49 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Sat, 22 Oct 2016 03:24:24 -0000
-Message-Id: <160433787024.22617.16454824841275286262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 22 Oct 2016 07:35:33 -0000
+Message-Id: <160433787034.22617.12498147172843696149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/nokia-bluetooth-dev
-    old: d207fc08f15507a89ddad59e36d07ac235d13d4b
-    new: b2a2fce91b70a64fc888b9035fa258806777cc35
+  - ref: refs/heads/master
+    old: 34734395c875e41cdef12d2d5370c75ad622d4b1
+    new: 71d7383491311aa68a17028305f89368e8570e16
+  - ref: refs/heads/v1_7_x
+    old: 35ab06c61c9462a5b45c0b0a6b09ab559fa9ff25
+    new: 274c417e56fa1a16319360804bc3c3662d3f908a
+  - ref: refs/keep-around/34734395c875e41cdef12d2d5370c75ad622d4b1
+    old: 0000000000000000000000000000000000000000
+    new: 34734395c875e41cdef12d2d5370c75ad622d4b1
+  - ref: refs/keep-around/45fa8e724f59bc995c599b112eaddb6a96b234bb
+    old: 0000000000000000000000000000000000000000
+    new: 45fa8e724f59bc995c599b112eaddb6a96b234bb
+  - ref: refs/keep-around/b2a6e338b541588ae58b65f8a9249aedc537297b
+    old: 0000000000000000000000000000000000000000
+    new: b2a6e338b541588ae58b65f8a9249aedc537297b
+  - ref: refs/keep-around/eff973e662993a7f205380c99aa3c468655af0eb
+    old: 0000000000000000000000000000000000000000
+    new: eff973e662993a7f205380c99aa3c468655af0eb
+  - ref: refs/merge-requests/10/head
+    old: 0000000000000000000000000000000000000000
+    new: eff973e662993a7f205380c99aa3c468655af0eb
+  - ref: refs/merge-requests/11/head
+    old: 0000000000000000000000000000000000000000
+    new: b2a6e338b541588ae58b65f8a9249aedc537297b
+  - ref: refs/tmp/3052a027a4d35968fcf5572de9da9632/head
+    old: 0000000000000000000000000000000000000000
+    new: b2a6e338b541588ae58b65f8a9249aedc537297b
+  - ref: refs/tmp/8e0dca3d61d10b6e4451d0f703910c94/head
+    old: 0000000000000000000000000000000000000000
+    new: 34734395c875e41cdef12d2d5370c75ad622d4b1
+  - ref: refs/tmp/d92ac755df6ab2d10c7db358340aecde/head
+    old: 0000000000000000000000000000000000000000
+    new: b2a6e338b541588ae58b65f8a9249aedc537297b
+  - ref: refs/tmp/de26a5a9d58a554f8c7d740d28478b3c/head
+    old: 0000000000000000000000000000000000000000
+    new: eff973e662993a7f205380c99aa3c468655af0eb
