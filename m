@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Sat, 22 Oct 2016 19:39:00 -0000
-Message-Id: <160433787478.22617.9635594144715539001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
+Date: Sat, 22 Oct 2016 20:13:08 -0000
+Message-Id: <160433787489.22617.2520276713801301764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: mmarek
+repo: pub/scm/linux/kernel/git/mmarek/kbuild
 changes:
-  - ref: refs/heads/master
-    old: acbea9a0f7bda8b3d15aba20f211c32628556f2e
-    new: 206bee144e2b7e3190677ffbf4f231dd2e728f5c
+  - ref: refs/heads/rc-fixes
+    old: d3e2773c4ede5c62d2a92dae20e3a09b1ca55b6e
+    new: 989cea5c14be024e879c0055dc6d033680a52610
