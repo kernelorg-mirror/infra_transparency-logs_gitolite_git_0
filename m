@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Sat, 22 Oct 2016 09:26:48 -0000
-Message-Id: <160433787098.22617.3178447277058108427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 22 Oct 2016 09:31:08 -0000
+Message-Id: <160433787108.22617.12782323841090015865@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/soc64-fixes
-    old: bf8af9078883a1fe2f0b6a4c0008ebab5f432277
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86/urgent
+    old: c8061485a0d7569a865a3cc3c63347b0f42b3765
+    new: ff8560512b8d4b7ca3ef4fd69166634ac30b2525
