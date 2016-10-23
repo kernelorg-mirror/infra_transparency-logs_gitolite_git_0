@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-n900
-Date: Sun, 23 Oct 2016 18:33:40 -0000
-Message-Id: <160433787672.22617.11980550668797515623@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 23 Oct 2016 18:38:10 -0000
+Message-Id: <160433787680.22617.6499149766570250797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-n900
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/camera-v4.9
-    old: 75c3c24d10eb7c0c103f113f24216a9765963722
-    new: 70ecc7fd59886c5426b250e3a220d90af8d0e5e9
+  - ref: refs/heads/testing
+    old: 9fd8798cec604008cb99b30b56409123f833e82e
+    new: 30df2d1879ff65af7b269ee94e9c7fc276b54105
