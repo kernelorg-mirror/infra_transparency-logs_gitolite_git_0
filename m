@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sun, 23 Oct 2016 14:07:33 -0000
-Message-Id: <160433787633.22617.11211243976125707460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Sun, 23 Oct 2016 14:34:04 -0000
+Message-Id: <160433787641.22617.12092305498267871202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: mricon
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/imx/dt
-    old: bb728d662bed0fe91b152550e640cb3f6caa972c
-    new: a1adac9f9cd6b03c0e659d553454ef2e0810e66f
-  - ref: refs/heads/imx/fixes
-    old: f065e9e4addd75c21bb976bb2558648bf4f61de6
-    new: 6a34e0e6b49f50d2626c15ed75b76031f12bd637
-  - ref: refs/heads/imx/soc
-    old: d64299daf44c7ff57120a379ceb4907f19bbf041
-    new: e76bdfd7403aae582461901955d0136381e34435
+  - ref: refs/heads/master
+    old: 99503ab6df5690ad653bf9256444df3bf1887a4a
+    new: c9b1c0e131184ba9637dd124d9518e2aa2122d76
+  - ref: refs/tags/v2016-10-23-01
+    old: 0000000000000000000000000000000000000000
+    new: c9b1c0e131184ba9637dd124d9518e2aa2122d76
