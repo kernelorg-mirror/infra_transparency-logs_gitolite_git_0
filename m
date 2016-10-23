@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Sun, 23 Oct 2016 10:38:07 -0000
-Message-Id: <160433787604.22617.3454392797820596909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-n900
+Date: Sun, 23 Oct 2016 10:42:43 -0000
+Message-Id: <160433787611.22617.8097673724583620840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: pavel
+repo: pub/scm/linux/kernel/git/pavel/linux-n900
 changes:
-  - ref: refs/heads/devel
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 3ac31931d24619b8a39113fa1e62479fdfb62663
-  - ref: refs/heads/fixes
-    old: c538b9436751a0be2e1246b48353bc23156bdbcc
-    new: 773820cf32d6aefd41e8b353525237f9c35b744e
-  - ref: refs/heads/ib-sx150x
-    old: 0000000000000000000000000000000000000000
-    new: 848a50d9566f99bcd40927f89967ceacaa8a5b7d
+  - ref: refs/heads/camera-v4.9
+    old: cc48346e3d99b17d3eb76218a4bf761c7220daaa
+    new: 75c3c24d10eb7c0c103f113f24216a9765963722
