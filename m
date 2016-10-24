@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Mon, 24 Oct 2016 22:30:32 -0000
-Message-Id: <160433789628.22617.2029304153302732489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Mon, 24 Oct 2016 22:33:16 -0000
+Message-Id: <160433789639.22617.14924849989933202756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/ci-next
-    old: 90f6b9ac1e009990c4db8da0877f2e9ebc36c2d5
-    new: 216cd02cfef0bb617333b1004c1580b7d34c5149
+  - ref: refs/heads/for-next
+    old: c4ff74e10769a663d21f0ed692c5c956555587a6
+    new: e980cc74735ac2c08c7e108092a2e7d9d392e704
