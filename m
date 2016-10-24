@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 24 Oct 2016 19:13:59 -0000
-Message-Id: <160433789488.22617.1582026021404428766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 24 Oct 2016 19:18:50 -0000
+Message-Id: <160433789499.22617.10409894600724877267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
+    old: 206bee144e2b7e3190677ffbf4f231dd2e728f5c
+    new: ccd29841c3799c68ed90eb050661ffeccea78c9b
