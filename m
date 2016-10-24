@@ -1,40 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Mon, 24 Oct 2016 06:06:09 -0000
-Message-Id: <160433787938.22617.8371726446367533486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Mon, 24 Oct 2016 06:52:35 -0000
+Message-Id: <160433787952.22617.125469777316723890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/cf
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
-  - ref: refs/heads/cfmmu
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
-  - ref: refs/heads/for-linus
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
-  - ref: refs/heads/for-next
-    old: 99b77e134c3ba3f8ab5f8190b8f40c977992b31e
-    new: baa6ae0f015b14f6c19e1e076b17b288e2d3cebc
-  - ref: refs/heads/i2c
-    old: 93608a3e0c34d124abe49c109f31ad67e4322a40
-    new: b121ff35027ba0fb6ea1b35ffc20017b57177673
+  - ref: refs/heads/devel
+    old: 7b543f4521c1a5f08b1420cfda6cf849fef9fb43
+    new: 18f917d9dfee7f7db2e238f7c6273cf428d3e7c4
+  - ref: refs/heads/fixes
+    old: 91f1551a746f62937957fa1bff4165e1b7a45337
+    new: d71cf15b865bdd45925f7b094d169aaabd705145
   - ref: refs/heads/master
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
-  - ref: refs/remotes/origin/HEAD
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
-  - ref: refs/remotes/origin/master
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
-  - ref: refs/tags/v4.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f068b3f31cc8acb6e37785d15170dd9e95c7d161
+    old: f33085a462c0443b515c5048624e6598b36047ae
+    new: c3f8f7fa8b19e274e7eb99dee428ad3a9b2ad8eb
