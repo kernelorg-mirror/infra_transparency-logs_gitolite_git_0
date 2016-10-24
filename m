@@ -1,16 +1,97 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 24 Oct 2016 17:44:44 -0000
-Message-Id: <160433789245.22617.11979634793241480910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 24 Oct 2016 18:00:36 -0000
+Message-Id: <160433789256.22617.13878778794579145596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/usb-next
-    old: 1001354ca34179f3db924eb66672442a173147dc
-    new: 6110c425d98b7ed036bba3670e635a9363dd072e
+  - ref: refs/heads/fix/intel
+    old: c3474e211576fc88ddd1f3e8ce3b06a2051438e7
+    new: 6d13f62d931ba638e54ba56f3a7dd3080ffb485a
+  - ref: refs/heads/topic/arizona
+    old: 90554f2e2d53f80fb6200e277d5a20884531e945
+    new: ae1ea48c5c5998c5730cebaa2374ab02ad4d7d4f
+  - ref: refs/heads/topic/intel
+    old: a31b466f9541048fd00e0d2d282091c5693d79d0
+    new: d5bc18c148fd3d3ab7cbd3d976f7e27226f74dd8
+  - ref: refs/heads/topic/rt5663
+    old: 7e7e76bd5693dc940dfea7df9e7b58655f0eae00
+    new: 73444723b2b5b53ca2759daeecda90c9c7fa3629
+  - ref: refs/heads/topic/wm9712
+    old: 7e845e76e656967366be04646d80d815e8704914
+    new: 0d895e14dff0af1838ca79a82f2c0cee7b8bf7ef
+  - ref: refs/heads/fix/pxa
+    old: 0000000000000000000000000000000000000000
+    new: 5229f1f4a4585f503a0683575bf38d9a1d2c1982
+  - ref: refs/heads/fix/rt298
+    old: 0000000000000000000000000000000000000000
+    new: f515c3834a4adf8b33f0e7215d434410b1687164
+  - ref: refs/heads/topic/atmel
+    old: 0000000000000000000000000000000000000000
+    new: 28549313da65cc8711401ee5466c526bd67de5f1
+  - ref: refs/heads/topic/bitfield
+    old: 0000000000000000000000000000000000000000
+    new: 39b2238e2c4b5a34f53871902458a87729c88ae6
+  - ref: refs/heads/topic/component
+    old: 0000000000000000000000000000000000000000
+    new: 57619b4c9393b8886da90f4ebf29c9f9fe1d07cf
+  - ref: refs/heads/topic/const
+    old: 0000000000000000000000000000000000000000
+    new: ddba7fa4cfd16b10adcbe24fa1d3b7de470af863
+  - ref: refs/heads/topic/davinci
+    old: 0000000000000000000000000000000000000000
+    new: a545f5d859c7988ab61850395a4565bfe507dc0a
+  - ref: refs/heads/topic/es8328
+    old: 0000000000000000000000000000000000000000
+    new: 5841ce10154e40151dd82eedf3e22e588d87c18b
+  - ref: refs/heads/topic/pxa
+    old: 0000000000000000000000000000000000000000
+    new: 3f7fab0d7c61efaeee68b17e6ddc8069922d20aa
+  - ref: refs/heads/topic/qcom
+    old: 0000000000000000000000000000000000000000
+    new: 251fc7a58eca13e4af385cc6458b5533596ddb10
+  - ref: refs/heads/topic/rcar
+    old: 0000000000000000000000000000000000000000
+    new: be78cea151afe1fc9d880bf2a3db0bd2deb8c62a
+  - ref: refs/heads/topic/rk808
+    old: 0000000000000000000000000000000000000000
+    new: bf8e27621effb49da525fb92a1f192db685d39bd
+  - ref: refs/heads/topic/rockchip
+    old: 0000000000000000000000000000000000000000
+    new: 705e9994a437bbdaf655612f3526e3567db56bdd
+  - ref: refs/heads/topic/rt298
+    old: 0000000000000000000000000000000000000000
+    new: 1001354ca34179f3db924eb66672442a173147dc
+  - ref: refs/heads/topic/rt5640
+    old: 0000000000000000000000000000000000000000
+    new: 25fb7062484a219174baab0761e06bbfd8fa3b07
+  - ref: refs/heads/topic/rt5660
+    old: 0000000000000000000000000000000000000000
+    new: d01580c394f58dff234a03f0f2f32c051a556f15
+  - ref: refs/heads/topic/rt5670
+    old: 0000000000000000000000000000000000000000
+    new: a5d93da13c8671f6453ae273cbf1d5c61b897a33
+  - ref: refs/heads/topic/samsung
+    old: 0000000000000000000000000000000000000000
+    new: 5faf071d08ddd1c1be66deaa93a09ccf43f5b538
+  - ref: refs/heads/topic/tegra
+    old: 0000000000000000000000000000000000000000
+    new: 8a7a282b780154c2669ce7d4f47a15bf3d287d49
+  - ref: refs/heads/topic/wm8580
+    old: 0000000000000000000000000000000000000000
+    new: 028f5a5bc85378317099be47995269d1027b0309
+  - ref: refs/heads/topic/wm8753
+    old: 0000000000000000000000000000000000000000
+    new: 68b24a20cbf0a9fb691031506ff7ea1e7b210a2c
+  - ref: refs/heads/topic/wm9705
+    old: 0000000000000000000000000000000000000000
+    new: d41a5b4a08607c4219654bbe9b382944cd92eec7
+  - ref: refs/heads/topic/wm9713
+    old: 0000000000000000000000000000000000000000
+    new: 50d12367811a26dd8d5f7090d5578c3edecb795d
