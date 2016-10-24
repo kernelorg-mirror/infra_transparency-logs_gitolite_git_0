@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 24 Oct 2016 08:55:58 -0000
-Message-Id: <160433788187.22617.10301362827266382400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Mon, 24 Oct 2016 08:58:20 -0000
+Message-Id: <160433788195.22617.1306817914060793102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/zte/dt64
-    old: 2e673c7dc37a51f1c1cdabee22615916cbe0fc27
-    new: 392ce382743b847eded4b40990de4e78a5eb494d
+  - ref: refs/heads/for-kbuild-bot/current-stable
+    old: 03df69e636860f44873c1f7e1c216f9a8eb7ee65
+    new: b793e040baab70aa00ef3ac534545dc4ae726d57
+  - ref: refs/heads/for-kbuild-bot/prepare-release
+    old: 03df69e636860f44873c1f7e1c216f9a8eb7ee65
+    new: b793e040baab70aa00ef3ac534545dc4ae726d57
