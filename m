@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 24 Oct 2016 09:04:36 -0000
-Message-Id: <160433788216.22617.6699307819211666884@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Mon, 24 Oct 2016 09:09:00 -0000
+Message-Id: <160433788223.22617.16752519835593769742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 8310c9d1a64b718108312c38df47d17190d69bb4
-    new: 6b5fbb417d6a6f57ae2f6663b2c7247e68da7502
+  - ref: refs/heads/usb-linus
+    old: 126d26f66d9890a69158812a6caa248c05359daa
+    new: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
