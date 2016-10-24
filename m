@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 24 Oct 2016 19:50:02 -0000
-Message-Id: <160433789511.22617.2285154812393521042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Mon, 24 Oct 2016 20:34:02 -0000
+Message-Id: <160433789522.22617.139002079896339631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: b4a1278c78bc939b3e29c3ad21ceaa636b0ca8c8
-    new: 423221d1745b53656db896bd34646d09d620c759
+  - ref: refs/tags/clk-fixes-for-linus
+    old: c2d3dec5bc7bc6bee300e8fb56c7059a75b72a16
+    new: 59a24638199556fec97dc84a40d5eee10c2d7f93
