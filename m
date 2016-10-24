@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 24 Oct 2016 14:09:25 -0000
-Message-Id: <160433788843.22617.1106693963077390219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rteval
+Date: Mon, 24 Oct 2016 14:21:45 -0000
+Message-Id: <160433788854.22617.7571859889116351930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: clrkwllms
+repo: pub/scm/linux/kernel/git/clrkwllms/rteval
 changes:
-  - ref: refs/heads/perf/core
-    old: b9f4a93640ccf217a73ff54280cdf8ce711fbbd3
-    new: 04b553ad7dc347eabd3cb4705932272453175a80
+  - ref: refs/heads/v2/master
+    old: 39fdf04680352433f58d4a2eaa7a2635eda48f28
+    new: fdd69c434f2654702e5c3cac26fc1476ad5c18fd
