@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clrkwllms/rteval
-Date: Mon, 24 Oct 2016 12:47:53 -0000
-Message-Id: <160433788536.22617.3349215641879132416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 24 Oct 2016 12:57:10 -0000
+Message-Id: <160433788546.22617.10589295945183496718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: clrkwllms
-repo: pub/scm/linux/kernel/git/clrkwllms/rteval
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/v2.0/master
-    old: 0000000000000000000000000000000000000000
-    new: 39fdf04680352433f58d4a2eaa7a2635eda48f28
+  - ref: refs/heads/genl
+    old: 84cb76e42d4eddc83fd6a4b5e306e3ef23b486cf
+    new: 9d667dea61a0f7e5d337b52eaaf2b5471425aefc
