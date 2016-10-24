@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Mon, 24 Oct 2016 15:46:53 -0000
-Message-Id: <160433789073.22617.12539856030234329062@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 24 Oct 2016 15:48:20 -0000
+Message-Id: <160433789080.22617.15694274584265707410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/usb-next
-    old: 6b7271d2536abd6f87fbc5ddd22c42dd1ffe360d
-    new: a98b69002a1656f1d50e24d6c189a66a5f55f783
+  - ref: refs/tags/perf-core-for-mingo-20161024
+    old: 0000000000000000000000000000000000000000
+    new: 4e76438d4e1bc709c56091234251aab5fa77e1fa
