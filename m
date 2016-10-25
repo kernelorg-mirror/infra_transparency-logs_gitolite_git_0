@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 25 Oct 2016 02:14:19 -0000
-Message-Id: <160433789761.22617.12314578256476080420@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Tue, 25 Oct 2016 02:19:30 -0000
+Message-Id: <160433789770.22617.6825331735157782128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for-next
-    old: 1dbd3303d3b137c340d1f1036e00e39327942d99
-    new: e5eccc2d6b599dcb1f182d1a4b31e9f0f6effef1
+  - ref: refs/heads/master
+    old: 223c892e6f3944f49fdead78455e6c31d80254d3
+    new: 695e73a22866ac798bdc5140de697ae7039196fe
