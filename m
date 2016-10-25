@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 25 Oct 2016 09:10:18 -0000
-Message-Id: <160433790097.22617.15631453899606275152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 25 Oct 2016 09:12:50 -0000
+Message-Id: <160433790108.22617.13274981832502803434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/next
-    old: 2a688788ba1dd1dc905c24bf5b617aefdff4a68b
-    new: e6bc54e2d9d168daf3d6e99fed05099732190472
+  - ref: refs/heads/fixes-togreg
+    old: c19ce915ec6841953ff1d8cddf92088b7852c7c4
+    new: e866dd8aab76b6a0ee8428491e65fa5c83a6ae5a
