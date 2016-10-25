@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Tue, 25 Oct 2016 15:43:26 -0000
-Message-Id: <160433790546.22617.11473612185024691460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/linux
+Date: Tue, 25 Oct 2016 15:53:23 -0000
+Message-Id: <160433790553.22617.15281356252585193115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/linux
 changes:
-  - ref: refs/heads/for-4.9-fixes
-    old: a478b097474cd9f2268ab1beaca74ff09e652b9b
-    new: 0ce57f8af1782fd12d3a81872a4ab97244989802
-  - ref: refs/heads/for-next
-    old: 8a338d9d067894fe2eb5201085ffaedf4a35ad2d
-    new: 19f14deb00b304ce71bbcbbb6021fd10232a7d5a
+  - ref: refs/heads/i2c-dt/v4.8-probe-converision-v6
+    old: 0000000000000000000000000000000000000000
+    new: a80ba18e8ee1986b2465b79beb66d2eb6ea72c7b
