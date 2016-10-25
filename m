@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Tue, 25 Oct 2016 13:28:41 -0000
-Message-Id: <160433790399.22617.17957624754063663964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 25 Oct 2016 13:37:44 -0000
+Message-Id: <160433790410.22617.5964190747204090012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
   - ref: refs/heads/master
-    old: 9111ccab0bb42d93d9f2b84c9089b5790e763056
-    new: 72246052a958587ffc23ef708190b14cd6865d6d
+    old: c3f8f7fa8b19e274e7eb99dee428ad3a9b2ad8eb
+    new: 9fe68cad6e74967b88d0c6aeca7d9cd6b6e91942
