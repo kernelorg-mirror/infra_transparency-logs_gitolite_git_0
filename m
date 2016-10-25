@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Tue, 25 Oct 2016 16:01:33 -0000
-Message-Id: <160433790622.22617.2579306151029148102@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 25 Oct 2016 16:03:29 -0000
+Message-Id: <160433790633.22617.16236559180715628354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/master
-    old: 72246052a958587ffc23ef708190b14cd6865d6d
-    new: 5731572b2ac23eb410732110b93425b5bb7f27dd
+  - ref: refs/heads/socfpga_for_next_v4.10_defconfig
+    old: b112f8e8293f3d7c77bc65c60205c9858ffc13aa
+    new: f767c22c1f2564c85a176b4064bb395273bab906
