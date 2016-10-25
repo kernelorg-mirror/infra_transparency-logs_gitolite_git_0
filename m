@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 25 Oct 2016 07:53:25 -0000
-Message-Id: <160433789966.22617.15053310358977462107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 25 Oct 2016 07:56:05 -0000
+Message-Id: <160433789977.22617.8440353741958066965@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/v4.9-rc2-dts
-    old: 0000000000000000000000000000000000000000
-    new: 63960b18b7b4911dab916fb4c19ce57c23345d45
+  - ref: refs/heads/staging-testing
+    old: a6ec5bb812fdaab5e2b7e73d4527c7cc477448a2
+    new: 5123e93e193951249ff10b4c382e678b95433721
