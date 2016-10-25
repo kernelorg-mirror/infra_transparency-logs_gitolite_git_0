@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 25 Oct 2016 16:03:29 -0000
-Message-Id: <160433790633.22617.16236559180715628354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Tue, 25 Oct 2016 16:20:54 -0000
+Message-Id: <160433790644.22617.12730991263016447464@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.10_defconfig
-    old: b112f8e8293f3d7c77bc65c60205c9858ffc13aa
-    new: f767c22c1f2564c85a176b4064bb395273bab906
+  - ref: refs/heads/testing
+    old: 49b9137a6002a06f7e44e59ece9b34fd1e4fca4c
+    new: 9e2e2c8350394d3aaff8475eab4a939a1cb2822e
