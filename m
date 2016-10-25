@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 25 Oct 2016 14:52:50 -0000
-Message-Id: <160433790492.22617.12094399263381405501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 25 Oct 2016 14:55:14 -0000
+Message-Id: <160433790500.22617.11851885639471079573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: db449e059d574fa1ee9def66ef169b8c0be4b965
-    new: 82e8ddacb4ac9221835d5d1c2930cb5a5a0a8440
+  - ref: refs/heads/timers/urgent
+    old: 593876838826914a7e4e05fbbcb728be6fbc4d89
+    new: 6bad6bccf2d717f652d37e63cf261eaa23466009
