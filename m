@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 25 Oct 2016 12:40:01 -0000
-Message-Id: <160433790380.22617.11478816461928387065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Tue, 25 Oct 2016 13:23:43 -0000
+Message-Id: <160433790391.22617.953918895879152110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/staging-next
-    old: 49b9137a6002a06f7e44e59ece9b34fd1e4fca4c
-    new: 54dc7ed37d390f75e31a323defe30424835490c7
+  - ref: refs/heads/sunxi/clk-for-4.10
+    old: 438edb7adffe4815fdc5a5282b1d9a9d308e30dc
+    new: 2beaa601c849e72683a2dd0fe6fd77763f19f051
+  - ref: refs/heads/sunxi/dt-for-4.10
+    old: 37d25a40b8118599d0f80d02163d4786a287f3ec
+    new: e9968f1fde55500e7d97d9ea3f5c98e95b18451e
+  - ref: refs/heads/sunxi/for-next
+    old: c1c6ff67e56baee3f79a1fcdac754989392547b2
+    new: 3896002338d5c698b7a8a0e765d43550225d0557
+  - ref: refs/heads/sunxi/fixes-for-4.9
+    old: 0000000000000000000000000000000000000000
+    new: b7f865ede20c87073216f77fe97f6fc56666e3da
