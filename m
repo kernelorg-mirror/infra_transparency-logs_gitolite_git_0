@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Tue, 25 Oct 2016 19:14:33 -0000
-Message-Id: <160433790928.22617.6147686500067108531@gitolite.kernel.org>
+Date: Tue, 25 Oct 2016 19:15:16 -0000
+Message-Id: <160433790939.22617.10000169193691661491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: hubcap
 repo: pub/scm/linux/kernel/git/hubcap/linux
 changes:
-  - ref: refs/heads/for-next
-    old: f60fbdbf41c802e45c03e02ef824772c539ac965
-    new: 804b1737d71253f01621d2a37a0dce6279a2d440
+  - ref: refs/tags/for-linus-4.9-rc2-ofs-1
+    old: 0000000000000000000000000000000000000000
+    new: 717541cd08dcf4d7b0d4fe83431f2e908fd3a612
