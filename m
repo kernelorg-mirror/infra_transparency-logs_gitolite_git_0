@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
-Date: Wed, 26 Oct 2016 15:40:07 -0000
-Message-Id: <160433791967.22617.11109159208634981251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Wed, 26 Oct 2016 16:10:01 -0000
+Message-Id: <160433791975.22617.9185559251471174985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/smp/hotplug
-    old: d6da68a9a45d95f5b92ff60f5dcb355b90596f6f
-    new: 93dcfeedd3e4bf606718e4738f249fe399998dae
+  - ref: refs/heads/master
+    old: 8e2bca513efc5deccb11cb90bad3c0891c4929e3
+    new: 52a94085618472abf768aa32c5ebe22336433fa5
