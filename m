@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Wed, 26 Oct 2016 00:34:58 -0000
-Message-Id: <160433791062.22617.16656161712753734745@gitolite.kernel.org>
+Date: Wed, 26 Oct 2016 00:35:08 -0000
+Message-Id: <160433791069.22617.856413226987934426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: pi3orama
 repo: pub/scm/linux/kernel/git/pi3orama/linux
 changes:
   - ref: refs/heads/perf/clang
-    old: 907335127845d637e633c3fdef92a44261870121
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: ad4d3f8b63107f6c45600cdc57b6481e9aca6893
