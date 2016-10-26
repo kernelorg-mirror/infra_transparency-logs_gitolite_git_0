@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Wed, 26 Oct 2016 00:35:08 -0000
-Message-Id: <160433791069.22617.856413226987934426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Wed, 26 Oct 2016 00:46:42 -0000
+Message-Id: <160433791077.22617.2707382955437639148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/perf/clang
-    old: 0000000000000000000000000000000000000000
-    new: ad4d3f8b63107f6c45600cdc57b6481e9aca6893
+  - ref: refs/heads/for-curr
+    old: 9868c77a82f7fc1ec447e26fe485e7270e851c1c
+    new: e2192b253de8902b6cfdbe91229afda129a528e3
