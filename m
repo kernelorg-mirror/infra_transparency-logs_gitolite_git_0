@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Wed, 26 Oct 2016 17:59:48 -0000
-Message-Id: <160433792184.22617.17095216823418751327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Wed, 26 Oct 2016 18:00:29 -0000
+Message-Id: <160433792195.22617.15897069413224879360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/v4.10/cleanup
-    old: fa919c70947d61e680b97455ae8d9af5bcab61fe
-    new: fc89017c83b77dd50da2ce893184483a7718f353
-  - ref: refs/heads/v4.10/dt
-    old: 1c078cd7540d6f3689c629dd85517aa15792ad60
-    new: 3346181374b34816409dcf4a0c03a6f509d55290
+  - ref: refs/heads/v4.8.x
+    old: a77ef5ee412cfff4523b78d789ebc125c0df4461
+    new: 0000000000000000000000000000000000000000
