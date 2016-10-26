@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Wed, 26 Oct 2016 17:20:18 -0000
-Message-Id: <160433792075.22617.14124224990622204738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 26 Oct 2016 17:23:09 -0000
+Message-Id: <160433792086.22617.1252283285050292281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 849c498766060a16aad5b0e0d03206726e7d2fa4
-    new: a236441bb69723032db94128761a469030c3fe6d
+  - ref: refs/heads/dev-queue
+    old: ade2a26d667fe3a1f14e9322e50f416416c3ae18
+    new: affedd28c11e80a0dc513b69fdb5d1d405934c2c
