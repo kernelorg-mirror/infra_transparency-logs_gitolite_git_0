@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Thu, 27 Oct 2016 16:11:22 -0000
-Message-Id: <160433793174.22617.2529828788601420389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 27 Oct 2016 16:45:27 -0000
+Message-Id: <160433793185.22617.16461409475953524356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/master
-    old: a236441bb69723032db94128761a469030c3fe6d
-    new: a74ad5e660a9ee1d071665e7e8ad822784a2dc7f
+  - ref: refs/heads/for-testing
+    old: 725abcb5b52006da9bbeef9339b4b749f5be48b9
+    new: a00c017d254f9f2ff536cdddcab37113d8bec132
