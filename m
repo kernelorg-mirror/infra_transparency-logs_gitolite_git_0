@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
-Date: Thu, 27 Oct 2016 09:22:08 -0000
-Message-Id: <160433792806.22617.9872626523064269039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Thu, 27 Oct 2016 10:16:45 -0000
+Message-Id: <160433792813.22617.10272725720972130091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jth
-repo: pub/scm/linux/kernel/git/jth/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/fc-bsg-rewrite-v4
-    old: 0000000000000000000000000000000000000000
-    new: 7539fcf7b21012c6cabd0ad3d6857b5069724bf3
+  - ref: refs/heads/smp/hotplug
+    old: 83401a1e8b9d3e7a9b452ad7d6b39be9e71b7c42
+    new: 350313ca148c02616561af594e1c2c5ddea6e70f
