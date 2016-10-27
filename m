@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 27 Oct 2016 23:42:03 -0000
-Message-Id: <160433793672.22617.654100805967509494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Thu, 27 Oct 2016 23:45:10 -0000
+Message-Id: <160433793684.22617.14332827480172655765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/tags/dm-4.9-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 28e272b4a3f2fe862c202df3f11d265d1c79332c
-  - ref: refs/tags/v4.8
-    old: 0000000000000000000000000000000000000000
-    new: ddf6b1a7de691080a203e6ce1dff4331e1770825
+  - ref: refs/heads/userfault
+    old: 4108bbe5af50bcbe12f22aad2db10f5a1296143d
+    new: 3684545c6509a49f522474765009443688f987f6
