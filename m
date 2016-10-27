@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Thu, 27 Oct 2016 15:32:57 -0000
-Message-Id: <160433793078.22617.10428810786395566025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Thu, 27 Oct 2016 15:40:48 -0000
+Message-Id: <160433793088.22617.12245386737012151584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/master
-    old: 6edf10173a1feb1078f2fc8c655baf9614e83493
-    new: 3f8247c8c480ab8677f8d580717ce8709457dbd9
+  - ref: refs/heads/smp/hotplug
+    old: 59a5a14d75c02b1fb1d9be90c0fe576d6e833faa
+    new: a340db7d5086e8bf06ca0a4d5224e2ba76424ab6
