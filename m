@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 27 Oct 2016 15:50:02 -0000
-Message-Id: <160433793135.22617.10570269374664349682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Thu, 27 Oct 2016 15:49:57 -0000
+Message-Id: <160433793143.22617.12798663320665647728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/wb-buf-throttle
-    old: 893cd3df015396d5583013d43136fb5932e51d4e
-    new: 6b12734b55f5db5919ef7203d9148ac143f6cef3
+  - ref: refs/heads/misc
+    old: e193bb6837dfbbebf15123becc09f93499658c70
+    new: 1dee227da70e2f91bba51a3671d09be0f0231bfc
