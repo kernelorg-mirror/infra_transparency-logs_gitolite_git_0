@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Fri, 28 Oct 2016 09:47:48 -0000
-Message-Id: <160433794326.22617.3484914978036459497@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 28 Oct 2016 09:48:44 -0000
+Message-Id: <160433794337.22617.13441884399633193935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: pflykt
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/v4.10/soc
-    old: 5b8232adbc056e7ee11679f10bb15abca79ef397
-    new: 76237522bfc30812ae0c60cc6e91690cd7d4e849
+  - ref: refs/heads/master
+    old: 8ae3ba7ba60bb82d5656f2e17caf5697ba22ae14
+    new: 48a759fb4c2219227755eb6efeabf47f1f76fd78
