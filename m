@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Fri, 28 Oct 2016 10:16:31 -0000
-Message-Id: <160433794395.22617.17504754723858025128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 28 Oct 2016 10:20:42 -0000
+Message-Id: <160433794402.22617.15068478874815902927@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/net-next-ipsec-offload-api4
-    old: 0000000000000000000000000000000000000000
-    new: 124f7192ed77af4ac3967da93d4acf485085465a
+  - ref: refs/tags/arm64-fixes
+    old: fe98e6312aa3a7204e1fe1a23c28f0bed76693be
+    new: afeda6e1bad8a5c484813b3c3f3675934a01c09e
