@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 28 Oct 2016 18:10:48 -0000
-Message-Id: <160433795145.22617.673468866929903267@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 28 Oct 2016 18:17:32 -0000
+Message-Id: <160433795152.22617.3499487791033064820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/arm64/ti-stack-split
-    old: 8f52872bb0adbb104e8fa0fdfb4d97a6e1f9e9f2
-    new: 3202b8a3928ec9187849e7be77720b0df0e89b27
+  - ref: refs/heads/master
+    old: 922521b84d9ae3e358c6c4bc07ec7bfad93a3f8e
+    new: 98619949f87296690779cbf1f85267ec32df38f8
