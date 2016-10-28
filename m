@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Fri, 28 Oct 2016 09:03:23 -0000
-Message-Id: <160433794255.22617.12919051498136251363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 28 Oct 2016 09:03:56 -0000
+Message-Id: <160433794266.22617.15251554401179749969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/v4.10/defconfig
-    old: 29902a7066806e550f49062e096aeb65d14acebd
-    new: 31564041870a92770bb4ad5db8c4e684a45f73a7
+  - ref: refs/tags/v4.9-rockchip-clkfixes1
+    old: 0000000000000000000000000000000000000000
+    new: 5aac81085fd591ca2490ccdb84bbb0f8e564a5f3
