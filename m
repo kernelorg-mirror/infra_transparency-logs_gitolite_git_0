@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 28 Oct 2016 15:15:40 -0000
-Message-Id: <160433794852.22617.1266464482813719832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Fri, 28 Oct 2016 15:26:57 -0000
+Message-Id: <160433794862.22617.6956806397010713264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/irq/gic-4.10
-    old: 7fbbb0e73ef46f16069cf258ba54c9ebb0292c58
-    new: ef5bdf03e91daa0e34ab0187d9e8eef72884b744
+  - ref: refs/heads/for-next
+    old: ce99dd5fd5f600f9f4f0d37bb8847c1cb7c6e4fc
+    new: 2e41414828bb0b066bde2f156cfa848c38531edf
