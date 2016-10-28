@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 28 Oct 2016 15:41:22 -0000
-Message-Id: <160433794888.22617.2284656739560752498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Fri, 28 Oct 2016 15:50:02 -0000
+Message-Id: <160433794898.22617.3439448863973258009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: 4227f6b8477c4808986d5809a2072fedf909cf9d
-    new: 918c086c8495b24da9a39a8ad539351d719c308b
+  - ref: refs/heads/for-4.10/block
+    old: 2552e3f878c2b43b41d7728a328821d8220c28da
+    new: 87374179c535a98337569904727aa02f960fe79e
+  - ref: refs/heads/for-next
+    old: 3f30bf7b574da1ebc8c04d3124180beb04a22c45
+    new: c8441a0cd2e00cee35b8a457bdaab29357f9bf5d
