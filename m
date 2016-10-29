@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Sat, 29 Oct 2016 18:15:48 -0000
-Message-Id: <160433795865.22617.18072057458383621772@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sat, 29 Oct 2016 18:17:26 -0000
+Message-Id: <160433795876.22617.9235038935600297837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-linus
-    old: 02bc7f164d845acff1b9cbb1183e85fd6f1537e6
-    new: be70faa1c58a2bee9da0a0de5495ab9351eeac23
-  - ref: refs/heads/for-next
-    old: dfbac252531dd6b7f157fb81b1dd9dcf8dabeff3
-    new: bc7dbadda28957dc134bfa8a0311055749e058c1
+  - ref: refs/tags/juno/dt
+    old: a936a6edf371fb08b2fb0adddc307d8179009434
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/qcom/drivers-2
+    old: d045a8f187d243e0c282315bfe9dd64dc45fbdf2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/samsung/soc-3
+    old: 31c3fa3cc4e9b47544faf9125295cf56294a8793
+    new: 0000000000000000000000000000000000000000
