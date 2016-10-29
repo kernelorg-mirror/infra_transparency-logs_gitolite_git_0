@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 29 Oct 2016 02:30:26 -0000
-Message-Id: <160433795557.22617.6842843967082464512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Sat, 29 Oct 2016 05:06:23 -0000
+Message-Id: <160433795568.22617.5647063668182887154@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/auto-latest
-    old: 2b312dc16cba2a34090ae4d4195cb4de61270c44
-    new: 01cc0bdfcdbdd271919e7e05dc5564d86c6ba2c9
-  - ref: refs/heads/master
-    old: 514724e07d4d94c4435feed1dde3a71c7587c484
-    new: 01cc0bdfcdbdd271919e7e05dc5564d86c6ba2c9
+  - ref: refs/heads/for-next
+    old: 85deaf8862edced8157e2309e35e28b3a71aef4a
+    new: 242c284473884e72c8fc60018149be86ec47a9f4
