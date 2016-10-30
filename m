@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 30 Oct 2016 05:14:42 -0000
-Message-Id: <160433796441.22617.2060496071167570947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Sun, 30 Oct 2016 07:12:26 -0000
+Message-Id: <160433796452.22617.8802137396001602851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 33d4232374897d9b36dda6ffd4ed21ff4d7215ad
-    new: 2b60893397b7f2b554a85b63b734803b98a01ab5
+  - ref: refs/tags/wireless-drivers-for-davem-2016-10-30
+    old: 0000000000000000000000000000000000000000
+    new: 4e2c46353d999695070c78011f96f25039d28c01
