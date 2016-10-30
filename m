@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/qemu/amit/migration
-Date: Sun, 30 Oct 2016 10:40:19 -0000
-Message-Id: <160433796678.22617.16403992891033165487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sun, 30 Oct 2016 10:40:20 -0000
+Message-Id: <160433796687.22617.17438953176019648764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: amit
-repo: pub/scm/virt/qemu/amit/migration
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/migration-for-2.8
-    old: 0000000000000000000000000000000000000000
-    new: c40802f127e91d0586af4697b520dc53b78c82d3
+  - ref: refs/heads/usb-next
+    old: c0891284a74abd4127c743c75d4af2b2cbc7f1fa
+    new: b65fba3d87216bfe6ae9bc77be5eb6eabb6514a4
