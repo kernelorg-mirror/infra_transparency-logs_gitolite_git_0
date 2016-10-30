@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sun, 30 Oct 2016 13:03:40 -0000
-Message-Id: <160433796860.22617.9087710511869866858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Sun, 30 Oct 2016 13:43:14 -0000
+Message-Id: <160433796868.22617.9737050404712307013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/extcon-next
-    old: 67fafcf82c3ed0ac1350dee1bf05b0220f88e8bd
-    new: 56182a830cbfd46f3a9a654359f9b134e4c2e9f8
+  - ref: refs/heads/v4.10/integ
+    old: 4e1478c5d8cc7c79f6016f4eda0345ff8027c823
+    new: 0000000000000000000000000000000000000000
