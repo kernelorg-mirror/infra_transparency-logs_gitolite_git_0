@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 30 Oct 2016 12:14:32 -0000
-Message-Id: <160433796852.22617.9082273244707661474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Sun, 30 Oct 2016 13:03:40 -0000
+Message-Id: <160433796860.22617.9087710511869866858@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/ib-iio-mfd-4.9rc1-testing
-    old: 0000000000000000000000000000000000000000
-    new: 3cc2caa9d87a7b7d615c27ec5fe246b78ce2c84a
+  - ref: refs/heads/extcon-next
+    old: 67fafcf82c3ed0ac1350dee1bf05b0220f88e8bd
+    new: 56182a830cbfd46f3a9a654359f9b134e4c2e9f8
