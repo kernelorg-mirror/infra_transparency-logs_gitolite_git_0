@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Mon, 31 Oct 2016 11:54:33 -0000
-Message-Id: <160433797471.22617.13737020352700752754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 31 Oct 2016 12:00:15 -0000
+Message-Id: <160433797482.22617.14430643059160027604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/master
-    old: 16ef0843f2122deaf9845833ae73f60c67862aa4
-    new: efef020df5b257085831106847d318c93d46531c
+    old: 0524b5b9acae18792677c8116f75cdd81c0e0966
+    new: ddd5c503e8bc0a2b332bd75e3a56ea968f3fdf4f
