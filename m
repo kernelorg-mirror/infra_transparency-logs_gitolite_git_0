@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 31 Oct 2016 19:50:02 -0000
-Message-Id: <160433798095.22617.12354590974031533619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Mon, 31 Oct 2016 19:50:39 -0000
+Message-Id: <160433798106.22617.10610522148274629359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/master
-    old: 2a26d99b251b8625d27aed14e97fc10707a3a81f
-    new: 0c183d92b20b5c84ca655b45ef57b3318b83eb9e
+  - ref: refs/heads/linux-4.8.y
+    old: cb5d016a9dd33c3131efff555d43095caf51f69e
+    new: 5d506f2133aa81e4a65130c148409512c8f51d7c
+  - ref: refs/heads/linux-4.8.y-rt
+    old: b6df234dff5b673cdcb5149bca51cf00b3e36c04
+    new: 2107e4938cdeb0ca55e4087e6f856c4c66b5460a
+  - ref: refs/heads/linux-4.8.y-rt-patches
+    old: 3736188f60e006392918de3b181841ce49f5658d
+    new: d2c367e680dfca620a985c6b63e4ac4f67c96a2a
