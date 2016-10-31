@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 31 Oct 2016 05:47:34 -0000
-Message-Id: <160433797271.22617.3200287819613063286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 31 Oct 2016 07:57:50 -0000
+Message-Id: <160433797278.22617.316324145752269566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/v4.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 27eb48d13e6981d9ada2c74f50a364a4414f73b9
-  - ref: refs/tags/v4.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f068b3f31cc8acb6e37785d15170dd9e95c7d161
-  - ref: refs/tags/v4.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 44525af32f277001a751a51d59de12c5a733814f
+  - ref: refs/heads/i2c/for-current
+    old: 533169d164c6b4c8571d0d48779f6ff6be593d72
+    new: a909d3e636995ba7c349e2ca5dbb528154d4ac30
+  - ref: refs/heads/i2c/for-next
+    old: 533169d164c6b4c8571d0d48779f6ff6be593d72
+    new: a909d3e636995ba7c349e2ca5dbb528154d4ac30
+  - ref: refs/heads/master
+    old: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
+    new: a909d3e636995ba7c349e2ca5dbb528154d4ac30
