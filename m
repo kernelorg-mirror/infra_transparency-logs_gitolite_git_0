@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 01 Nov 2016 12:45:48 -0000
-Message-Id: <160433799462.22617.5282935837325895262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 01 Nov 2016 13:02:44 -0000
+Message-Id: <160433799470.22617.6085208093248101196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/vsp1/wpf-wb-v2
-    old: 0000000000000000000000000000000000000000
-    new: cbed2c7e6d2d3b963342a44da1bde4a5b19ea2b0
+  - ref: refs/heads/master
+    old: db0afb54648e42e764aae6ee94dafaa581b13497
+    new: 65ba6523ea29129e1bf077814599d87eee031d8a
