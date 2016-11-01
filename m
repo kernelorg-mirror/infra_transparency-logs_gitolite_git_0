@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Tue, 01 Nov 2016 00:13:37 -0000
-Message-Id: <160433799116.22617.2989487904755812382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 01 Nov 2016 00:47:04 -0000
+Message-Id: <160433799125.22617.3039060182696712536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/for-curr
-    old: 82f1c0adf64256b8e79ab4869b13f930f12416e0
-    new: 8f6d9eb2a3f38f1acd04efa0aeb8b81f5373c923
+  - ref: refs/heads/master
+    old: d7db7a882debaffc78f91aabedee973aa1f73390
+    new: 89277a7d0ed49344be44e5383e56b10a1203f0c3
