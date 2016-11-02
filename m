@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 02 Nov 2016 16:52:31 -0000
-Message-Id: <160433800592.22617.11755736097657814418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Wed, 02 Nov 2016 17:02:19 -0000
+Message-Id: <160433800599.22617.15475270672743670461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/dt-yaml-v2
-    old: 0000000000000000000000000000000000000000
-    new: b6a396d9fc601c909089336b96b4a1655280847a
+  - ref: refs/heads/for-curr
+    old: f188e3b1b0d230105d88ed931053d3e906dbe41a
+    new: d7e8cb0768896c736f007ca32264af16f26941f0
