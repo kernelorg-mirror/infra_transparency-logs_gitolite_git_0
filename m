@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 02 Nov 2016 22:35:06 -0000
-Message-Id: <160433801097.22617.9956450219205425447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Wed, 02 Nov 2016 22:36:14 -0000
+Message-Id: <160433801104.22617.4948088234554312005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/clk-next
-    old: a4315592e8bb89469ca110a89448446e6c72e3ea
-    new: 3bd31cdc4aa673f5b5227bc25aba8d8ace61e594
+  - ref: refs/heads/master
+    old: 44549e8f5eea4e0a41b487b63e616cb089922b99
+    new: 1001354ca34179f3db924eb66672442a173147dc
