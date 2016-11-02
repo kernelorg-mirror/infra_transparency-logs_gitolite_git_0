@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Wed, 02 Nov 2016 22:36:14 -0000
-Message-Id: <160433801104.22617.4948088234554312005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 02 Nov 2016 22:42:57 -0000
+Message-Id: <160433801112.22617.13145952923352264830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 44549e8f5eea4e0a41b487b63e616cb089922b99
-    new: 1001354ca34179f3db924eb66672442a173147dc
+    old: cae673403539ac36cdbba1ac0075996d3815ac08
+    new: bc2396b4f73aabbbb3e7f0717e35153904de298a
