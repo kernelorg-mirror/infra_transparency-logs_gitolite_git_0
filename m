@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 02 Nov 2016 10:41:43 -0000
-Message-Id: <160433800334.22617.1845910865477559893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Wed, 02 Nov 2016 12:50:11 -0000
+Message-Id: <160433800344.22617.17625924181329903956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/testing/queue-rc
-    old: b66d7df4736690f2e462939817d3e365defe7e1b
-    new: 2692dfe088299c1d5ffd7e5c88661e025c04d1b2
+  - ref: refs/heads/master
+    old: ec44ed1d9d02d8be8d220074ecd68d32aa01047a
+    new: bd98b884475e66a6a92a8efa0fed1b37576f4366
