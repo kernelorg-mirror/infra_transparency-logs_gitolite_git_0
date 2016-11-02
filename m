@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 02 Nov 2016 21:26:14 -0000
-Message-Id: <160433800958.22617.2970177511745948975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 02 Nov 2016 21:38:46 -0000
+Message-Id: <160433800968.22617.16146831673432875291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.10_defconfig
-    old: f767c22c1f2564c85a176b4064bb395273bab906
-    new: 37a7b3e263353f1d8aa41290331040493681c63d
+  - ref: refs/heads/master
+    old: 17527d4570a027e2646c5ef5481154b4469118c6
+    new: b47c82102eab6240857e5b320a500ea6dbd510d3
