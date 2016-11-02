@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 02 Nov 2016 18:39:06 -0000
-Message-Id: <160433800711.22617.4563532378727816475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Wed, 02 Nov 2016 18:46:33 -0000
+Message-Id: <160433800718.22617.14174142882166164828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/for-next
-    old: 91c450b47e9bbce1554b4b94631bc7bfa7bfd13a
-    new: 6eca86e8c84cbf44f8fa16839af58e31332a4273
-  - ref: refs/heads/next/dt
-    old: 4cf986348522f4a0e9a24d13f371178e600d417d
-    new: 46dcf0ff0de35da881dcf69d86de3f61ebc2393f
+  - ref: refs/heads/master
+    old: 76bb108eba9757eda7e9904e08adafd553e627a1
+    new: 87578e60bcb45b2c59d0b8cc04018a2107a5da39
