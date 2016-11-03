@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 03 Nov 2016 10:38:06 -0000
-Message-Id: <160433801300.22617.3406822417362310175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 03 Nov 2016 11:16:10 -0000
+Message-Id: <160433801308.22617.8931369408291522626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/vsp1/wpf-wb-v2
-    old: d8d9e3220458dbdb169d52228340ac3b62483dc3
-    new: 7ce3d143d5c287e5786b3471c32112363bcbdca2
+  - ref: refs/tags/davinci-fixes-for-v4.9
+    old: 0000000000000000000000000000000000000000
+    new: 137227b7365d91b9ce5dd0dcba1610da7600a41c
