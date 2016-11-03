@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 03 Nov 2016 18:50:02 -0000
-Message-Id: <160433801823.22617.9559517443843772163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 03 Nov 2016 18:50:13 -0000
+Message-Id: <160433801834.22617.6809851493290126914@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/for-4.10/wb-buf-throttle
-    old: 803044a64fc85b9e38ac0a86aa86eb16bf5641fc
-    new: d22ed42b669b272f49978200aa48cbb39a3223cb
+  - ref: refs/heads/next-powerpc-kexec-file-load
+    old: 0000000000000000000000000000000000000000
+    new: 0766503591a397c3ba1740ba52ec44b38f1cd37a
