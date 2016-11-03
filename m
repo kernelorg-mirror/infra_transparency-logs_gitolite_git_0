@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 03 Nov 2016 17:28:57 -0000
-Message-Id: <160433801710.22617.3143733758656623800@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 03 Nov 2016 17:50:02 -0000
+Message-Id: <160433801720.22617.16095374597312748834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-linus
-    old: f2fe1e60c77e45b7703ccb824f7c1dd85cda0227
-    new: 3397f016b8ccde85ee757089457d0fe8df268eba
-  - ref: refs/heads/for-next
-    old: bc17b05f3f1e06fd5ed99d714e8dcc87f4c6c7ad
-    new: eb1c11f6cfa9ba1f5248765c9b6a9ec1e7a99a06
+  - ref: refs/heads/for-4.10/dio
+    old: 34d6fa7ba576753a5174535ca23aa1a94be5516d
+    new: 8b93dba247ca5456db8b8f6d9d0b2ff283010078
