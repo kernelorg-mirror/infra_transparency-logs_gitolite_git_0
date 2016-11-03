@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Thu, 03 Nov 2016 22:33:07 -0000
-Message-Id: <160433802128.22617.16126857284989696972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Thu, 03 Nov 2016 23:09:30 -0000
+Message-Id: <160433802136.22617.16913937853125438581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/k.o/for-4.10
-    old: a909d3e636995ba7c349e2ca5dbb528154d4ac30
-    new: e37a79e5d4cac3831fac3d4afbf2461f56b4b7bd
-  - ref: refs/tags/for-next
-    old: 2010d39d4126b2218caeca6f73a27fbee784fc55
-    new: e740157498748598d4c074eb191c21f65d10bc9a
-  - ref: refs/heads/k.o/for-4.10-topics/mlx5-shared
+  - ref: refs/tags/linux-4.4.30
     old: 0000000000000000000000000000000000000000
-    new: e37a79e5d4cac3831fac3d4afbf2461f56b4b7bd
+    new: 7d0b0952d30e4a099262518e2a69efc6aee36b4f
