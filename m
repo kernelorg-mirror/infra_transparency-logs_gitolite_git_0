@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 03 Nov 2016 17:01:29 -0000
-Message-Id: <160433801677.22617.11539088601176338214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 03 Nov 2016 17:25:52 -0000
+Message-Id: <160433801688.22617.4766351088322877136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-curr
-    old: d7e8cb0768896c736f007ca32264af16f26941f0
-    new: 5e2e05c0c678b835e7a3cb4ff7bf664014ba4e27
+  - ref: refs/heads/topic/intel
+    old: f999d1fd69ede11012a872cbdba33bd9c9c2e386
+    new: a83e3b4c4454ecdc473cf09aa1c9d1705623c4cc
+  - ref: refs/heads/topic/sunxi
+    old: ae73b34f66f629ab1986673e8e069342c09e3168
+    new: 2f2a3462bc15e9613412ca186bf8a6611afa66c7
