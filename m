@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 03 Nov 2016 18:30:09 -0000
-Message-Id: <160433801802.22617.4729097428218439175@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Thu, 03 Nov 2016 18:45:44 -0000
+Message-Id: <160433801813.22617.1988187201442814027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: 2d73fb35fe80b3891afce2243a13d42207c12624
-    new: 2352c3f819de4b93c1d64756e8d57e22d4691dfe
+  - ref: refs/heads/next-fixes
+    old: 8ab510745e7a3b72de898236a0e814afd535cd7c
+    new: 6656556a8cab4dd3ab3e8eb540c965a203fc0af4
