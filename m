@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 04 Nov 2016 18:40:03 -0000
-Message-Id: <160433802770.22617.9398761434961429910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 04 Nov 2016 18:44:36 -0000
+Message-Id: <160433802777.22617.15720981848094464445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/asoc-fix-v4.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: b51cc5e1ceb10b32982a4857d5a036f8816b9f77
+  - ref: refs/heads/master
+    old: 5976c5f45c40588b90dda173ded9010917f8f45e
+    new: 0d53072aa42b3cdc340a0d483febd14f2d68da52
