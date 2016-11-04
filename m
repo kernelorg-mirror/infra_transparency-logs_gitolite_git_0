@@ -1,25 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 04 Nov 2016 04:50:02 -0000
-Message-Id: <160433802182.22617.3680996292760420170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Fri, 04 Nov 2016 06:01:05 -0000
+Message-Id: <160433802190.22617.14730200092849828280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/for-4.10/block
-    old: 46f3cc176210b2db5db89d9c0e62796cad7e3cdc
-    new: 600271d9000027c013c01be87cbb90a5a18c5c3f
-  - ref: refs/heads/for-4.10/wb-buf-throttle
-    old: 829dd386e16640729f84c41bb4c215cd5e477dbd
-    new: 45de85cfaac4f82f2809cbcceea89b6ba7d1e977
-  - ref: refs/heads/for-next
-    old: 190bf794eac0e74f258205e8e72cd04f15ab2e79
-    new: 625f6affdb02556a3fad88ab8a54e62d552e6a6a
-  - ref: refs/heads/master
-    old: 0c183d92b20b5c84ca655b45ef57b3318b83eb9e
-    new: 577f12c07e4edd54730dc559a9c7bc44d22bf7dc
+  - ref: refs/tags/davinci-for-v4.10/cleanup
+    old: 0000000000000000000000000000000000000000
+    new: d1f190315b725fa6ed2b146d329bca5fd6b3da80
+  - ref: refs/tags/davinci-for-v4.10/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 4815925088f18062f1ad7a97fea16dc7293bd07b
+  - ref: refs/tags/davinci-for-v4.10/dt
+    old: 0000000000000000000000000000000000000000
+    new: 472d6ab78c753e93bd50a27557c4957e4e7bc3df
+  - ref: refs/tags/davinci-for-v4.10/soc
+    old: 0000000000000000000000000000000000000000
+    new: 654a54ed227463acfbf5848b26299b5faeb6f7a4
