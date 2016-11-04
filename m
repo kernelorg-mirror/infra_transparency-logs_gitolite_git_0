@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 04 Nov 2016 17:38:08 -0000
-Message-Id: <160433802659.22617.11439105238931004643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 04 Nov 2016 17:40:31 -0000
+Message-Id: <160433802666.22617.17785996642714830734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/mmc-v4.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 3d70e35a161e4f346a5f31dd9578159f6e813580
-  - ref: refs/tags/v4.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 44525af32f277001a751a51d59de12c5a733814f
+  - ref: refs/heads/for-linus
+    old: 61e0dcffc8a2a22777b3be1f57cad15dfd949917
+    new: f72563be8f5e20efca70212127a0f062dd06c5f3
+  - ref: refs/heads/for-next
+    old: 7671cefd38ce605e7f1b6dfc56ede7392721b94f
+    new: 8e6e05c49355d54e2401641f090f27472db7f183
