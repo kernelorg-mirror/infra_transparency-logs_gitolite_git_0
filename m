@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 04 Nov 2016 22:52:09 -0000
-Message-Id: <160433803046.22617.8628741973040962896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 04 Nov 2016 22:57:30 -0000
+Message-Id: <160433803054.22617.1389873074061746809@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/rtc-next
-    old: 8b6102534cef64624caca7eb0a15e83f5ab9864c
-    new: c05229a893e79dc992abe0e561d7da0e3e84e1d8
+  - ref: refs/heads/dev-test
+    old: f18fa489d10bb327be297b8e21cef0cd85a828bd
+    new: dc6d7531079154b8cfe5aabf775ef1183111a115
