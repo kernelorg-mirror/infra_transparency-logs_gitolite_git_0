@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 04 Nov 2016 18:21:06 -0000
-Message-Id: <160433802710.22617.10157894542782282458@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 04 Nov 2016 18:22:14 -0000
+Message-Id: <160433802721.22617.507758185766968491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: c8ea0395ff3bd5f0fd3c3aa69b383b2d1231e9fd
-    new: d42c79701a3ee5c38fbbc82f98a140420bd40134
+  - ref: refs/heads/for-linus
+    old: f72563be8f5e20efca70212127a0f062dd06c5f3
+    new: f69be4fd9b002b8b09016345f2b41ca32ad66ddc
+  - ref: refs/heads/for-next
+    old: 8e6e05c49355d54e2401641f090f27472db7f183
+    new: ff6e603063489d3ffc4fc469821d879b8f6fa8e4
