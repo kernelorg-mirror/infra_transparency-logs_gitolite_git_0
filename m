@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Fri, 04 Nov 2016 18:22:44 -0000
-Message-Id: <160433802731.22617.16120535986781987347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 04 Nov 2016 18:27:57 -0000
+Message-Id: <160433802740.22617.7306917759274459660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/for-next
-    old: dfa6571e8b1865c4513536ae3f301f1e1176c3ad
-    new: 121c4e997cee3727f29bd3f583b15aab63fe3b08
-  - ref: refs/tags/for-linus
-    old: 1d7e47b950aa31e5049601afa29f942aa19c6b5d
-    new: 5cc10d13650d9e15c4b5eb9d547c72b5e78f597a
+  - ref: refs/tags/vsp1/pa-improvements/v1
+    old: 0000000000000000000000000000000000000000
+    new: ffe0249848844bb395291e28e01733f42db18053
