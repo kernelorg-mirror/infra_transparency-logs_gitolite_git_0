@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 05 Nov 2016 15:54:02 -0000
-Message-Id: <160433803471.22617.9039826823796298922@gitolite.kernel.org>
+Date: Sat, 05 Nov 2016 15:55:13 -0000
+Message-Id: <160433803480.22617.5964377245645660952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/core-urgent-for-linus
-    old: 56fb2d6eb63acd48b50437b415b6f7d2fcffe75d
-    new: 405c0759712f57b680f66aee9c55cd06ad1cbdef
+  - ref: refs/heads/sched-urgent-for-linus
+    old: f5d6d2da0d9098a4aa0ebcc187aa0fc167045d6b
+    new: 8243d5597793b5e85143c9a935e1b971c59740a9
