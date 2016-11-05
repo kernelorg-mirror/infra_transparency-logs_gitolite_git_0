@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 05 Nov 2016 23:25:15 -0000
-Message-Id: <160433803610.22617.15309996326744127976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 05 Nov 2016 23:50:05 -0000
+Message-Id: <160433803621.22617.3886025239724997862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/master
-    old: ffbcbfca846ed117e3d4009acfbf1e1590c56b2f
-    new: bc33b0ca11e3df467777a4fa7639ba488c9d4911
-  - ref: refs/tags/v4.9-rc4
-    old: 0000000000000000000000000000000000000000
-    new: f0b8a0182b2f3a7139d8d041e06bc11c1ba6e912
+  - ref: refs/heads/for-4.10/block
+    old: 600271d9000027c013c01be87cbb90a5a18c5c3f
+    new: d278d4a8892f13b6a9eb6102b356402f0e062324
+  - ref: refs/heads/for-4.10/wb-buf-throttle
+    old: 62daf8c37020b77f80bf355036717b80459a9670
+    new: c0a26e1993c794fa4dc3fc60db060fe70688607a
+  - ref: refs/heads/for-next
+    old: 625f6affdb02556a3fad88ab8a54e62d552e6a6a
+    new: 69d7307676fd2d8cd8557a7ce601c362c1a68a97
