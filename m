@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 06 Nov 2016 15:15:41 -0000
-Message-Id: <160433803809.22617.2777402872855440079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 06 Nov 2016 15:39:29 -0000
+Message-Id: <160433803816.22617.7431191464909659564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 04c53711398a51b1efa8f2c56e8c989f91a884ac
-    new: 7244b404f0072b79bdbb7d63f19cda0473f0ba97
+  - ref: refs/tags/hwmon-for-linus-v4.9-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 94013b030ea3333bb22ba042feb84b95332d79eb
