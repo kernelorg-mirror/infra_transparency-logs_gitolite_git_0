@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sun, 06 Nov 2016 23:40:13 -0000
-Message-Id: <160433803963.22617.740410989838123622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sun, 06 Nov 2016 23:54:30 -0000
+Message-Id: <160433803970.22617.10559135834756443595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/akiyks.2016.11.05a
-    old: 0000000000000000000000000000000000000000
-    new: 5bb4eeda218adaa76aeb3912a911fa298ee03405
+  - ref: refs/heads/exynos-drm-fixes
+    old: 1b3cd4654387ffb7d0adf6029f8b8025231eb0d5
+    new: 0a966276af83069b2d9ecfff5052a4fcceec1690
