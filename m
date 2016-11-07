@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Mon, 07 Nov 2016 16:53:22 -0000
-Message-Id: <160433805353.22617.14516085188305028416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Mon, 07 Nov 2016 17:26:27 -0000
+Message-Id: <160433805361.22617.13673104057727746225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/master
-    old: 44766d1f1f1f2f1bbbd628b76254fa08c1abbf06
-    new: 924a669a1bcb46a9090231269270b9f2f0a6daa6
+  - ref: refs/heads/smp/hotplug
+    old: e26ac481a484f4ea4458a2074d6e545055a4331a
+    new: c82c3be5f0d3edb7dff73364c40870aead31eaac
