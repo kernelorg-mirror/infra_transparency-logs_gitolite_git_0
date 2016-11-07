@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 07 Nov 2016 10:49:50 -0000
-Message-Id: <160433804733.22617.12021661297253862352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 07 Nov 2016 10:52:37 -0000
+Message-Id: <160433804744.22617.841058508548537436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/char-misc-next
-    old: f2303f709fda0f3c212272195519a447a59af675
-    new: 3372592a140db69fd63837e81f048ab4abf8111e
+  - ref: refs/heads/d_time
+    old: d793e15bf286eb4423f414a82f93ad111fd692fb
+    new: fca5ec6a738156e4f6d32075052706c0c6fde865
