@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 07 Nov 2016 08:19:17 -0000
-Message-Id: <160433804306.22617.1413940399993859190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Mon, 07 Nov 2016 08:19:43 -0000
+Message-Id: <160433804312.22617.5140209154482378212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/staging-testing
-    old: c2b6028fd10617252c679b21b41204c531347a00
-    new: 7970b9e6a524fc978a4c3013ca14efcfe37b84e3
+  - ref: refs/heads/master
+    old: e345e27417db00a9e754ca0ca14b2ec87d0552f7
+    new: ec271d6c298839916009474a9736728c77d959f1
