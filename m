@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 07 Nov 2016 03:11:42 -0000
-Message-Id: <160433804241.22617.16610840447932880766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 07 Nov 2016 03:19:01 -0000
+Message-Id: <160433804251.22617.910227791915643048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/ps3-queue
-    old: f0edcbfd917d66292dddc8a2072627e6b98e3143
-    new: 0aa4f7394faa5f17de42b045272e8c41b92b44b8
+  - ref: refs/heads/master
+    old: 9811d1e376fd0a1700a5d1c36a4695c89dd67c5f
+    new: 94edc86bf13f270a0ce08bf61caf5f464057a474
