@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 07 Nov 2016 12:38:25 -0000
-Message-Id: <160433804947.22617.13717457580844750936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Mon, 07 Nov 2016 12:39:34 -0000
+Message-Id: <160433804955.22617.14652548257667704192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/efi/efi
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/master
-    old: ab5b0602493790ac599a290e1ae99ddc52e668c0
-    new: 3e0fa59ef7178090348f8da623381809cc866506
+  - ref: refs/heads/for-linus-4.10
+    old: 0000000000000000000000000000000000000000
+    new: bc33b0ca11e3df467777a4fa7639ba488c9d4911
