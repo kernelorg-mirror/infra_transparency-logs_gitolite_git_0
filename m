@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Mon, 07 Nov 2016 12:24:34 -0000
-Message-Id: <160433804878.22617.13577441675942340619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Mon, 07 Nov 2016 12:31:54 -0000
+Message-Id: <160433804886.22617.17214230363683154789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: 0db98910a11c12a454eac4c8e86dc7a7bbc764a4
-    new: 86f0904004540b63664b2707ad782d788b2112e4
+  - ref: refs/heads/fixes
+    old: 3a667e3ff78ae81afc49343c753864cc1ede2f77
+    new: f91346e8b5f46aaf12f1df26e87140584ffd1b3f
