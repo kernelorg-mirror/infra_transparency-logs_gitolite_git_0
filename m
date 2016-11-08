@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mtk/keyutils
-Date: Tue, 08 Nov 2016 12:02:11 -0000
-Message-Id: <160433806033.22617.11293814462731743180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 08 Nov 2016 12:30:53 -0000
+Message-Id: <160433806042.22617.7682954637971023440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/linux/kernel/git/mtk/keyutils
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/mtk_fixes
-    old: 0000000000000000000000000000000000000000
-    new: 3a08c2963f81d7d6b5e20a7f28a4ae345e82f0ba
+  - ref: refs/heads/master
+    old: 8a1e377e55f2dca5c689926313beeaa8ac2adb22
+    new: c1f4c2b28c11f6d042d15100b36a4ebba07c48b2
