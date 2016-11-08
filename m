@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 08 Nov 2016 18:09:26 -0000
-Message-Id: <160433806252.22617.9822204481424848173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 08 Nov 2016 18:19:44 -0000
+Message-Id: <160433806260.22617.12045502482418272331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: b58ec8b5824717875b844a9e8cc62fc6eb5fd289
-    new: e3a00f68e426df24a5fb98956a1bd1b23943aa1e
+  - ref: refs/tags/samsung-defconfig-4.10
+    old: 0000000000000000000000000000000000000000
+    new: d879288df77befa6f6d6d06a21d41d20b19ba4fd
+  - ref: refs/tags/samsung-dt-4.10
+    old: 0000000000000000000000000000000000000000
+    new: 50969f051147ce93d0a86e90a9ef74fdf0725100
+  - ref: refs/tags/samsung-dt64-4.10
+    old: 0000000000000000000000000000000000000000
+    new: 954c41ef10788b6f2a127188dbcee0af421f3789
