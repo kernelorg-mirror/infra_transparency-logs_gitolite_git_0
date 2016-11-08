@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Tue, 08 Nov 2016 13:04:06 -0000
-Message-Id: <160433806057.22617.16489300875273520505@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 08 Nov 2016 13:09:07 -0000
+Message-Id: <160433806064.22617.8840311770349430594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/led_brightness_pollpri
-    old: 0000000000000000000000000000000000000000
-    new: 883d32ce3385b23a87e1bdc1ff3ced4969221602
+  - ref: refs/heads/master
+    old: 5db5b78c7cdab18201178b6269883555f5cd4dd0
+    new: ba8f381e1218dfd5acf74b004dc99018101a6a0d
