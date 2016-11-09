@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Wed, 09 Nov 2016 16:49:34 -0000
-Message-Id: <160433807497.22617.2022170329265833814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 09 Nov 2016 17:41:21 -0000
+Message-Id: <160433807504.22617.4333000702813096614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-4.10
-    old: 4e647d960c510e0d5cd700058fb8ddd529c390ee
-    new: b986723c4c937033957ef0971e54effd02afb451
-  - ref: refs/heads/for-next
-    old: a9d72eeb1308ac36f198d2703a7a92e0b7d3812d
-    new: c05b7b88dd3cc84c70088bfa362b0f5468705648
+  - ref: refs/heads/rcu/dev
+    old: d011087a040244f4f924af79030fadbfa85eda63
+    new: 7bbb80d5f612e7f0ffc826b11d292a3616150b34
+  - ref: refs/heads/rcu/next
+    old: d011087a040244f4f924af79030fadbfa85eda63
+    new: 7bbb80d5f612e7f0ffc826b11d292a3616150b34
+  - ref: refs/heads/dev.2016.11.02c
+    old: 0000000000000000000000000000000000000000
+    new: d011087a040244f4f924af79030fadbfa85eda63
