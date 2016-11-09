@@ -1,25 +1,40 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 09 Nov 2016 14:28:04 -0000
-Message-Id: <160433807310.22617.11179524338648372667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 09 Nov 2016 14:57:39 -0000
+Message-Id: <160433807318.22617.10240741369467307324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: f9e4dfbd058cbfc407f4860ae13d0df9eea4aabc
-    new: db8b073d569efcab2c9d2d8c42ad4125ed877c25
-  - ref: refs/heads/master
-    old: bc33b0ca11e3df467777a4fa7639ba488c9d4911
-    new: e3a00f68e426df24a5fb98956a1bd1b23943aa1e
-  - ref: refs/heads/v4.10-armsoc/dts32
-    old: 04a6e5e83a37cdcc45bf53970b03f6a8e58e3462
-    new: 6a8883d614c7bede1075a4850139daa9723c291e
-  - ref: refs/heads/v4.10-armsoc/dts64
-    old: 0d326927f9d77ed3da39a8c2da6ad8470f05002f
-    new: c49590691f3819bb6be3f77938ef39038eb76643
+  - ref: refs/heads/fix/qcom
+    old: 94201798dbce1cfd242407f1f422819a735c838f
+    new: 3b89e4b77ef9c2f985964fab17032db98f074ed0
+  - ref: refs/heads/topic/fsl
+    old: e1b790a8720192e1cfdd46a9b20d0f56de99c73d
+    new: b3af6d3f966a86cc556f5048fe6fff4e8cf567bc
+  - ref: refs/heads/topic/qcom
+    old: ba9b8c42cff5aaf78229260c5622d6b699683e28
+    new: b4f89a0cce0d579fda6c1f6db72202c6bf2ae95f
+  - ref: refs/heads/topic/sunxi
+    old: 300a18d13f7eaec789e79dc45bce026e098b45da
+    new: 9aead156c0665a362c8b007b51fe3396fea4d346
+  - ref: refs/heads/topic/topology
+    old: 6ff67ccafdf4c782489de1ccc47e1ec8d8480b63
+    new: 17e593e32cebd0d79c7317d35b7e3b022fdfcefa
+  - ref: refs/heads/fix/topology
+    old: 0000000000000000000000000000000000000000
+    new: 1001354ca34179f3db924eb66672442a173147dc
+  - ref: refs/heads/topic/core
+    old: 0000000000000000000000000000000000000000
+    new: 06859fca4368c407d4acccf3948b8b825db5e569
+  - ref: refs/heads/topic/cs42l42
+    old: 0000000000000000000000000000000000000000
+    new: da16c55793539a8c83c81240984915ce6d0140fe
+  - ref: refs/heads/topic/wm8978
+    old: 0000000000000000000000000000000000000000
+    new: fbd972d7f4a60677f6fbe558dc23e4029dc2d45d
