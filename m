@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 10 Nov 2016 22:20:30 -0000
-Message-Id: <160433809527.22617.17391293261272620665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/test/repo1
+Date: Thu, 10 Nov 2016 22:22:24 -0000
+Message-Id: <160433809534.22617.678295038247047800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/test/repo1
 changes:
-  - ref: refs/heads/next
-    old: 940249ebe384606125ddb6dbefe2e98b5d2a68a3
-    new: a56e2edf8baba7899bf3f6af88519d7a883f2e60
+  - ref: refs/heads/master
+    old: 0000000000000000000000000000000000000000
+    new: d3e08c087a7bf68f4f46779ca222b171a3396730
