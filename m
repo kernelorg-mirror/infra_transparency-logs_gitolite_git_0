@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 10 Nov 2016 12:15:03 -0000
-Message-Id: <160433808653.22617.7840375778204485409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 10 Nov 2016 12:17:08 -0000
+Message-Id: <160433808661.22617.2747261877072744685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/next-restore-kexec
-    old: f00928fc2d91cf4cf3354018d4be56eea966b275
-    new: 39a323c11cd31295fd657edea5cc291b82f3590c
+  - ref: refs/heads/usb-testing
+    old: 11f107f708fd853bf48d5b0f8bb886e42fa009e3
+    new: bb2d387c4d90f5b400b94a0fcb5aaef31dfc0789
