@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Thu, 10 Nov 2016 17:14:04 -0000
-Message-Id: <160433809178.22617.14895198437977548748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 10 Nov 2016 17:14:20 -0000
+Message-Id: <160433809185.22617.13628579878190447848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/pte-bugfix
-    old: 21ab76644ebf68fe1ddc8d5539e6aa3c3d1bfd7a
-    new: d8a5d8aa78f9e353c83b71aa1db0344ff2c34098
+  - ref: refs/heads/topic/restize-docs
+    old: 35741d75110910ce0c10bfffde93aa1d023f0dfd
+    new: 576b0ca2c1b0c404fdfdc6d843aa72d57e38ae4d
