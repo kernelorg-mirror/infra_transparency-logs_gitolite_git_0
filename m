@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 10 Nov 2016 20:11:58 -0000
-Message-Id: <160433809370.22617.12329366451394619080@gitolite.kernel.org>
+Date: Thu, 10 Nov 2016 20:12:42 -0000
+Message-Id: <160433809381.22617.9385618925931322051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
   - ref: refs/heads/pci/hotplug
-    old: 0000000000000000000000000000000000000000
-    new: cd47cca05582ca6bdf7c77cee708c120ffb72f49
+    old: cd47cca05582ca6bdf7c77cee708c120ffb72f49
+    new: 0308809930e0b63220452fb5b5b17b39a9b66987
