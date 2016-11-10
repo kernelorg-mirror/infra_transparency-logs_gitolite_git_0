@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 10 Nov 2016 07:49:42 -0000
-Message-Id: <160433808368.22617.2475562143325842129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wfg/lkp-tests
+Date: Thu, 10 Nov 2016 07:50:11 -0000
+Message-Id: <160433808376.22617.3637144356308423008@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: wfg
+repo: pub/scm/linux/kernel/git/wfg/lkp-tests
 changes:
-  - ref: refs/heads/topic/fixes-ipoib-4.9
-    old: 0000000000000000000000000000000000000000
-    new: c7f3c53abc3a946e7fc22f9684f7b51b237ed677
+  - ref: refs/heads/master
+    old: fb40ab97ae1b393be9d3adc5622dec2c0bfcd49e
+    new: 4cf09148d5069aba47a8346fa25743b7efdf56fc
