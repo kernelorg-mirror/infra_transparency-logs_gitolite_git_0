@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 10 Nov 2016 14:51:11 -0000
-Message-Id: <160433808863.22617.3223732556582665796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesper/artpec
+Date: Thu, 10 Nov 2016 14:51:42 -0000
+Message-Id: <160433808873.22617.8294430277325949395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jesper
+repo: pub/scm/linux/kernel/git/jesper/artpec
 changes:
-  - ref: refs/heads/for-4.9-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 3ed73b672c8707cab47ef0caf5d0c2a377ad70f2
+  - ref: refs/heads/for-linux-arm
+    old: cc8fb9ddb1a00b8c9a232c20a78dfc60023e35b8
+    new: fa5541fc806771a108cd2a48245a229f1ba539ea
