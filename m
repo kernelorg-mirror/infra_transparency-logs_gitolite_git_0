@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Thu, 10 Nov 2016 17:31:30 -0000
-Message-Id: <160433809247.22617.8906356842468991866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
+Date: Thu, 10 Nov 2016 17:37:45 -0000
+Message-Id: <160433809256.22617.7711042502262044686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-3.2.y-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 264091ba03878011bd0fc013328613a77047eed4
-    new: 9f8ab80e5833f35a35a2bc03299a0a19dfa89cb6
+  - ref: refs/heads/master
+    old: 88458cec9274296071a06966c38345490739cfbc
+    new: 5edeaf4fc4c60ea9edddca011693019c50f2c4a3
