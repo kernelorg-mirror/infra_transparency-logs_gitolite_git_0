@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 10 Nov 2016 14:39:45 -0000
-Message-Id: <160433808845.22617.9690183260154821836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jesper/artpec
+Date: Thu, 10 Nov 2016 14:43:40 -0000
+Message-Id: <160433808854.22617.15803903881257324791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: jesper
+repo: pub/scm/linux/kernel/git/jesper/artpec
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 71aeebff2c1153037fb900e17e1accb0f7812f36
-    new: fcd35857d66201b28b3ab158258e88ca7749fcb7
+  - ref: refs/heads/for-linux-arm
+    old: 0000000000000000000000000000000000000000
+    new: cc8fb9ddb1a00b8c9a232c20a78dfc60023e35b8
