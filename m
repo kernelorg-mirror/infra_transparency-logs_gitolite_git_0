@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 10 Nov 2016 13:55:13 -0000
-Message-Id: <160433808767.22617.1203590024101798700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 10 Nov 2016 14:03:57 -0000
+Message-Id: <160433808778.22617.5912109808374545841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/tty-testing
-    old: 68832b20c92affcbe739ff1f6343516d8b824223
-    new: 0a940b0d252bb8616bb36a254f6a3273f007c3f3
+  - ref: refs/heads/rawhide
+    old: 61ed65de82a8015e1016ee9a47c5ca864d125576
+    new: 11f213af41ca38727c13b73bf7cf44ee6bbb95de
+  - ref: refs/tags/kernel-4.9.0-0.rc4.git2.1.fc26
+    old: 0000000000000000000000000000000000000000
+    new: 11f213af41ca38727c13b73bf7cf44ee6bbb95de
