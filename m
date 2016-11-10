@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesper/artpec
-Date: Thu, 10 Nov 2016 15:00:15 -0000
-Message-Id: <160433808908.22617.12413187006197347120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Thu, 10 Nov 2016 15:24:50 -0000
+Message-Id: <160433808915.22617.15617969204317152164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesper
-repo: pub/scm/linux/kernel/git/jesper/artpec
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/tags/artpec-for-4.10
-    old: 0000000000000000000000000000000000000000
-    new: abc7b0cf657ab08a4727d509242fd622be4b5231
+  - ref: refs/heads/usb-next
+    old: 11f107f708fd853bf48d5b0f8bb886e42fa009e3
+    new: bb2d387c4d90f5b400b94a0fcb5aaef31dfc0789
