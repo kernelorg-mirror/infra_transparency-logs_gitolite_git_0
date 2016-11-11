@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Fri, 11 Nov 2016 11:04:13 -0000
-Message-Id: <160433810160.22617.9549354131658767715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 11 Nov 2016 11:15:23 -0000
+Message-Id: <160433810168.22617.10268256484260398626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: b454c10e53caf5d5e8dafb6ff485dd46e5500830
-    new: 76c50adf18530671b03bcdff88cd6efe168efbe5
+  - ref: refs/heads/testing/next
+    old: 2350dde80b6d1edb2e07ada2bb4748a81b1c7997
+    new: 09391e48e580b08475c8742b74f69bde7d6fa1f9
