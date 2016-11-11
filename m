@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Fri, 11 Nov 2016 15:38:24 -0000
-Message-Id: <160433810297.22617.7816744939416788823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 11 Nov 2016 15:39:53 -0000
+Message-Id: <160433810304.22617.8821480043070155819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/perf-hists-hierarchy-fixes-for-mingo-20161111
-    old: 0000000000000000000000000000000000000000
-    new: 0f8c02cf70fd62cb68ad0b2bc1ebd10d9acc153e
+  - ref: refs/heads/features
+    old: 847e0700121bdd7109f21a74992f0bdc3712b872
+    new: 1914608db9e8974ac9f53efdcf0f00f331f4c0e8
+  - ref: refs/heads/master
+    old: b58ec8b5824717875b844a9e8cc62fc6eb5fd289
+    new: 27bcd37e0240bbe33f0efe244b5aad52104115b3
