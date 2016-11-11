@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 11 Nov 2016 16:01:21 -0000
-Message-Id: <160433810377.22617.16743685926108985457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 11 Nov 2016 16:02:59 -0000
+Message-Id: <160433810385.22617.516649222954623485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/fsl-espi
-    old: 8f3086d2a9c1104f42d2d0247ef52b01c6d898d8
-    new: 8263cb33c8636e4b333d97ef5995a2b484ea48ea
+  - ref: refs/heads/for-linus
+    old: a876656fba198ba7d80900fdb3861219e29aea9a
+    new: 41cca422fc2c3658d762b1e6de23cc9f165ee0a8
+  - ref: refs/heads/for-next
+    old: 4c51849507af8c097aed157db859992432974325
+    new: 3618cb03e7aeed01767392dcd2ff7f737ff49d12
