@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Fri, 11 Nov 2016 15:29:48 -0000
-Message-Id: <160433810281.22617.1495738103252517299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Fri, 11 Nov 2016 15:38:05 -0000
+Message-Id: <160433810288.22617.11356551787775759979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
   - ref: refs/heads/master
-    old: 08d31c1c7ca5a6bb4e6485fa118c552c938e9efb
-    new: 04329d1e772d28cbbb4dcfbc89ffa41dbc802ca1
+    old: eac751f1e0493b5736ff84ef0ca64017545f24bf
+    new: e35d1451f59e35c8bb03172749c331426d65c22f
