@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 11 Nov 2016 18:34:08 -0000
-Message-Id: <160433810575.22617.3112439721603880090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 11 Nov 2016 19:01:19 -0000
+Message-Id: <160433810585.22617.17763495228077101613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/pci-v4.9-fixes-3
+  - ref: refs/tags/arc-4.9-rc5
     old: 0000000000000000000000000000000000000000
-    new: c67622a24d7aa601d2c99c762e3af241d98d3073
+    new: ad0766efbec93a860b07ebad936f9ff8a262784c
