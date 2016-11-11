@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-utils
-Date: Fri, 11 Nov 2016 00:45:56 -0000
-Message-Id: <160433809786.22617.6172911093435916268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 11 Nov 2016 00:47:45 -0000
+Message-Id: <160433809794.22617.17430236423281805075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-utils
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 75cbcb3954444866700e63e7a61a7a4154d0a22d
-    new: 3343a3172e1ae6161a64837866447e06cabf6aca
+  - ref: refs/heads/rawhide
+    old: 11f213af41ca38727c13b73bf7cf44ee6bbb95de
+    new: 11558779732032c0683814c3daedcda0c12c5880
+  - ref: refs/tags/kernel-4.9.0-0.rc4.git3.1.fc26
+    old: 0000000000000000000000000000000000000000
+    new: 11558779732032c0683814c3daedcda0c12c5880
