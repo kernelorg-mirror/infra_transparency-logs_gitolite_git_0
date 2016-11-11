@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Fri, 11 Nov 2016 01:16:14 -0000
-Message-Id: <160433809868.22617.3343947270567412653@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Fri, 11 Nov 2016 01:39:09 -0000
+Message-Id: <160433809876.22617.210757421903606344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/v4.10-armsoc/drivers
-    old: e4c8cd82d5e1146590611c393001d846535bac5b
-    new: dabc0259db63338f0e64107cc92b2241f98a3284
-  - ref: refs/heads/v4.9-armsoc/drivers-fixes
-    old: 38dbb09a9bf4d0f304316b433beb747c9c2bd57f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: b34819bc0e054c7eb8054d763ae9ead4f2c5443a
+    new: feff999dc0ac23eaa18a932a661a7b004ef577b3
