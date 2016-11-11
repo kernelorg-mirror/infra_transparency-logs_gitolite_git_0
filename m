@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 11 Nov 2016 03:58:38 -0000
-Message-Id: <160433809913.22617.9002706049999001321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 11 Nov 2016 03:59:11 -0000
+Message-Id: <160433809924.22617.573471256470141238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: 6e637d6fd565ecb6da0026a9835a3e75bf409784
-    new: 37634f05ef07078398e88d5d21ed8efa853471a0
-  - ref: refs/tags/next-20161111
-    old: 0000000000000000000000000000000000000000
-    new: 9556d83d22d58e8dbb18388a29bfb62141aabecc
+  - ref: refs/heads/pte-bugfix
+    old: 31fe679c3db081df040916065d3a5889ddd797d3
+    new: 830ca5495798b53f5e8b500f46c42d63688ca2a6
