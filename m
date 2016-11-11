@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 11 Nov 2016 11:15:23 -0000
-Message-Id: <160433810168.22617.10268256484260398626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Fri, 11 Nov 2016 11:19:00 -0000
+Message-Id: <160433810176.22617.17272417655508215984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/testing/next
-    old: 2350dde80b6d1edb2e07ada2bb4748a81b1c7997
-    new: 09391e48e580b08475c8742b74f69bde7d6fa1f9
+  - ref: refs/heads/master
+    old: 9fe68cad6e74967b88d0c6aeca7d9cd6b6e91942
+    new: 27bcd37e0240bbe33f0efe244b5aad52104115b3
