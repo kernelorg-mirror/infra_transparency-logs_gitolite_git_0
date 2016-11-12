@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Sat, 12 Nov 2016 10:05:34 -0000
-Message-Id: <160433811040.22617.14251413408935610536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Sat, 12 Nov 2016 10:11:51 -0000
+Message-Id: <160433811049.22617.7451515266517707393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/for-linus
-    old: 41cca422fc2c3658d762b1e6de23cc9f165ee0a8
-    new: ba8fdd6874224de823992eed1c5924bd06606593
-  - ref: refs/heads/for-next
-    old: 3618cb03e7aeed01767392dcd2ff7f737ff49d12
-    new: 745db4258c12e4a0133b2b3b26c441cc5f18a9c5
+  - ref: refs/heads/next
+    old: 9c69dd864ff9d3949e0b232c9edbb760ea7aba87
+    new: 219615f198d6ccc76ad5beb93adccef106a4e459
