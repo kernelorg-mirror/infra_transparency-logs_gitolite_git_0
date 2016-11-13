@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 13 Nov 2016 20:00:38 -0000
-Message-Id: <160433812034.22617.6957926075524177292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sun, 13 Nov 2016 20:35:21 -0000
+Message-Id: <160433812045.22617.1418299788808397875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/iio-for-4.10c
+  - ref: refs/heads/f24
+    old: b42dc7b3adf3cd46985ab859dc38b8b6742e7285
+    new: fb98b2ca598a848bbffd54e74a9b1d60c2d0e745
+  - ref: refs/tags/kernel-4.8.7-200.fc24
     old: 0000000000000000000000000000000000000000
-    new: 843c6f69369d135759b96a55e7e3e271f32a8580
+    new: fb98b2ca598a848bbffd54e74a9b1d60c2d0e745
