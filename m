@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Sun, 13 Nov 2016 21:43:15 -0000
-Message-Id: <160433812088.22617.3907747674722100952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Sun, 13 Nov 2016 21:49:47 -0000
+Message-Id: <160433812099.22617.4912921641236663532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 56a62e2218f544258bd1796889a42f4516ccd04a
-    new: eb1a6bdc28268afa964e4c9f3399961dff9fd691
+  - ref: refs/heads/next
+    old: 07d9a380680d1c0eb51ef87ff2eab5c994949e69
+    new: eafb7b9d01a7001ff8e9624e7dcb706844f981b3
