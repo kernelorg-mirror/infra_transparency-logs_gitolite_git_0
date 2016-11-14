@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Mon, 14 Nov 2016 01:17:05 -0000
-Message-Id: <160433812233.22617.15909550035620722435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Mon, 14 Nov 2016 01:58:00 -0000
+Message-Id: <160433812243.22617.2727758420296811681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/modules-linus
-    old: bc33b0ca11e3df467777a4fa7639ba488c9d4911
-    new: a25f0944ba9b1d8a6813fd6f1a86f1bd59ac25a6
+  - ref: refs/tags/usb-ci-v4.9-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 85fb1ab54a308be4bafb87c025e4073ff3da31d8
