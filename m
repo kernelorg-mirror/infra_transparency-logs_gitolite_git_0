@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 14 Nov 2016 18:54:51 -0000
-Message-Id: <160433813673.22617.1200656475580331802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 14 Nov 2016 18:55:01 -0000
+Message-Id: <160433813682.22617.644505501194659933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 90e493d7d51c791a2adc2de962cbd5000f1b7460
-    new: c73e8833bec5a8ed4f55db0ca964cc1e998656df
+  - ref: refs/tags/rtc-4.10-2
+    old: 0000000000000000000000000000000000000000
+    new: ddfa4e2dbc3e4dd072e79b8b84b39e904f394194
