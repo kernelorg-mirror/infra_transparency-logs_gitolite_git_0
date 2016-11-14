@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Mon, 14 Nov 2016 19:00:35 -0000
-Message-Id: <160433813712.22617.9916308227218111721@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 14 Nov 2016 19:05:19 -0000
+Message-Id: <160433813723.22617.3038146197597759139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/userfault
-    old: 134d7b2621fdb7e7acb5cedf53607d80162baeeb
-    new: bbb68336dcfac76b6a74b39617e4195c28adb7b6
+  - ref: refs/heads/rcardu/hdmi/uli
+    old: 0000000000000000000000000000000000000000
+    new: b57a183945be0c0ea9b656f15d389ca5b62c6790
