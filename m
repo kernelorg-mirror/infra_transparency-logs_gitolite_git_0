@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 14 Nov 2016 08:52:28 -0000
-Message-Id: <160433812681.22617.15333868149439259540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Mon, 14 Nov 2016 08:53:36 -0000
+Message-Id: <160433812691.22617.14704595612138246379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/testing/next
-    old: 09391e48e580b08475c8742b74f69bde7d6fa1f9
-    new: 60ad8ecc5dfbe1d447926b9ade38fd240777fa10
+  - ref: refs/tags/backport/v4.9-rc3/snapshot-to-next-20161028-flattened
+    old: 0000000000000000000000000000000000000000
+    new: 96c59a081655ed026d59f5914290da284a0a8508
