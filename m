@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 14 Nov 2016 13:54:04 -0000
-Message-Id: <160433813032.22617.5787043163203161237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Mon, 14 Nov 2016 13:58:23 -0000
+Message-Id: <160433813039.22617.775024696140235053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/topic/fsl-espi
-    old: 8263cb33c8636e4b333d97ef5995a2b484ea48ea
-    new: 278c48d2ab2c2f803a7ac501b67b14aa7e73e771
+  - ref: refs/heads/master
+    old: 811e443e4399212d054f01806d459ede08c27b0b
+    new: 22cb73cb5e02c74dba9b524db8e3c247f9c5c146
