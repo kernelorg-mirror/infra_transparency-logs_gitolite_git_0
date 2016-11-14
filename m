@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Mon, 14 Nov 2016 11:45:03 -0000
-Message-Id: <160433812866.22617.10626546608864748469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 14 Nov 2016 11:51:05 -0000
+Message-Id: <160433812877.22617.5985863914470913052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: jh
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/davinci-for-v4.10/drivers
-    old: 0000000000000000000000000000000000000000
-    new: 82d6eaaeef4265fd85eb5010e72c8c61f6ec5d43
+  - ref: refs/heads/master
+    old: f2483bbfd8e78522ceb8cc803c410e508e66655d
+    new: 4a8c33b1f76edf2dfe33b9956014cc2746ae71d8
