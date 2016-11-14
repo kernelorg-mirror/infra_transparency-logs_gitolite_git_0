@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 14 Nov 2016 10:34:27 -0000
-Message-Id: <160433812790.22617.9805085907714232990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 14 Nov 2016 10:42:58 -0000
+Message-Id: <160433812798.22617.921021725396748728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/next
-    old: 0099b7701f5296a758d9e6b945ec96f96847cc2f
-    new: 2988509dd8a0e9c2b64192a46ec2fe8211af6d3c
-  - ref: refs/heads/queue
-    old: 0f2716b0ffb19ef3e8650d8dfd85b3e94315b2ac
-    new: 2988509dd8a0e9c2b64192a46ec2fe8211af6d3c
+  - ref: refs/heads/devel
+    old: 14d3c0b4c4d019a0a924fc0e9ab7d6552a14b50a
+    new: 2299858e3167df734ebd583fca9cd1d87f542ce9
+  - ref: refs/tags/renesas-devel-20161114-v4.9-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 10de56cb017a6af5fb1de9bebc949b5428d298b0
+  - ref: refs/tags/v4.9-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9d4d32609e7bb04693ab7bf313cd5856b5298c1f
