@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Tue, 15 Nov 2016 10:17:40 -0000
-Message-Id: <160433814749.22617.13280797390627516287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 15 Nov 2016 10:28:15 -0000
+Message-Id: <160433814759.22617.4091413395370213064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/acpi/iort-smmu-v8
-    old: ff7cb4345ce1f07d9b780e9fd30cdaa8fa336737
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 64c25ba78c259d95d1679dfe3bd34eecc500c0c8
+    new: d56df12ccd510e9daf59301a46b9e7a715a2f846
