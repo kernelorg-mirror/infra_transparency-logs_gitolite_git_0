@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 15 Nov 2016 01:33:54 -0000
-Message-Id: <160433814265.22617.17976444246702842077@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Tue, 15 Nov 2016 02:34:58 -0000
+Message-Id: <160433814276.22617.12556338371741054461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/perf-core-for-mingo-20161114
+  - ref: refs/tags/imx-fixes-4.9-2
     old: 0000000000000000000000000000000000000000
-    new: 224b1b987316b67953568c38663a9d808fd831c7
+    new: 9ee3cfbf0b92ef2cdf8e1a9f18ecb421e2663845
