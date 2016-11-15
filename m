@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 15 Nov 2016 18:53:15 -0000
-Message-Id: <160433815576.22617.8760121491400008993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 15 Nov 2016 18:53:23 -0000
+Message-Id: <160433815588.22617.10567999596652026352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/max77620
+  - ref: refs/heads/fix/atmel
+    old: 9610620078a3900e7fad82de620ce809fd29ba60
+    new: 39fe33f98b64501f5816f743c052215e7f66700b
+  - ref: refs/heads/topic/atmel
     old: 0000000000000000000000000000000000000000
-    new: 9a40cb0cb8b55ecfdcd3cec1381bcc46ec488588
-  - ref: refs/heads/topic/max77629
+    new: b52b3484eec593a4fe75a68e57f0ade52b55ed8f
+  - ref: refs/heads/topic/ti-qspi
     old: 0000000000000000000000000000000000000000
-    new: 1001354ca34179f3db924eb66672442a173147dc
+    new: d06a3507fe7cfd85a296d2c1fe367dd850e9595f
