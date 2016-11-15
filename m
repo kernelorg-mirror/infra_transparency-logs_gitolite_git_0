@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Tue, 15 Nov 2016 20:58:03 -0000
-Message-Id: <160433815841.22617.4567755907431751136@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 15 Nov 2016 21:00:54 -0000
+Message-Id: <160433815849.22617.17067068452540554214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/sunxi-dt-late-for-4.10
-    old: 0000000000000000000000000000000000000000
-    new: 45a1b29a329f3e22a42fc0f505015f85ecfe5ffb
-  - ref: refs/heads/sunxi/dt-late-for-4.10
-    old: 0000000000000000000000000000000000000000
-    new: 1d20ba07ea57ae227a925302b42221df5b830f2b
+  - ref: refs/heads/for-next/pstore
+    old: b4ec231a8fa09f9f131f0d82cbff2f26faacc954
+    new: e7f53357145a3380d91d5ee9a498ffbfe821be1e
