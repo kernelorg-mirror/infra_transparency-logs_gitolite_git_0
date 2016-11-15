@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 15 Nov 2016 13:54:46 -0000
-Message-Id: <160433814968.22617.8970199615976259143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Tue, 15 Nov 2016 14:15:36 -0000
+Message-Id: <160433814976.22617.12654924690120158146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/next-for-geert
-    old: 40679a9951ab2c6f58a72e9ff7e050f2670290bf
-    new: abfb05b37c1eaa6f36fcce158085ff75fe070072
+  - ref: refs/tags/soc-for-4.10-1
+    old: 0000000000000000000000000000000000000000
+    new: 284c2ec2ea9fc02c6f11f57d6d8a5aed753856d9
