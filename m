@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 15 Nov 2016 03:46:33 -0000
-Message-Id: <160433814329.22617.31083311529446751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 15 Nov 2016 04:04:13 -0000
+Message-Id: <160433814340.22617.7353254230200979864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/imx-fix-nc-4.10
-    old: 0000000000000000000000000000000000000000
-    new: 27601d8027c784579733c85e693cdd2369038755
+  - ref: refs/heads/master
+    old: ac571de999e14b87890cb960ad6f03fbdde6abc8
+    new: e76d21c40bd6c67fd4e2c1540d77e113df962b4d
