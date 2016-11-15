@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 15 Nov 2016 02:54:02 -0000
-Message-Id: <160433814298.22617.17638511565918166512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 15 Nov 2016 03:06:05 -0000
+Message-Id: <160433814309.22617.4544602534337475479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/imx-clk-4.10
-    old: 0000000000000000000000000000000000000000
-    new: b1c4e8ac3410ac498582f780caef684da3827dc0
+  - ref: refs/heads/master
+    old: ee2bd216e1fa9fa980e6ac702e5973d157c40c48
+    new: e76d21c40bd6c67fd4e2c1540d77e113df962b4d
