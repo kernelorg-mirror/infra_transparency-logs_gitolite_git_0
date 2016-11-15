@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 15 Nov 2016 18:36:04 -0000
-Message-Id: <160433815504.22617.18230883492543710090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 15 Nov 2016 18:38:25 -0000
+Message-Id: <160433815512.22617.15247145529325379533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: bc33b0ca11e3df467777a4fa7639ba488c9d4911
-    new: ee2bd216e1fa9fa980e6ac702e5973d157c40c48
+  - ref: refs/tags/omap-for-v4.10/dt-signed
+    old: 0000000000000000000000000000000000000000
+    new: 55fb2b6cea4693612117ec28c3cb9d0b9c09d90c
