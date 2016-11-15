@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 15 Nov 2016 08:57:03 -0000
-Message-Id: <160433814625.22617.6983416353453513745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Tue, 15 Nov 2016 08:58:23 -0000
+Message-Id: <160433814635.22617.8718236115334339793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/master
-    old: 8df2544761c0af4358653dde65dbc1975e763665
-    new: ccec9bd1be36b8ccc85b1324a6fa7b5e427bd6d0
+  - ref: refs/tags/ipvs-for-v4.10
+    old: 0000000000000000000000000000000000000000
+    new: 8d8e20e2d7bba8c50e64e0eca1cb83956f468e49
