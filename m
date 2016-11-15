@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 15 Nov 2016 13:24:54 -0000
-Message-Id: <160433814920.22617.15253772335663570481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 15 Nov 2016 13:26:45 -0000
+Message-Id: <160433814929.22617.2074058713632799852@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/for-4.10/udraw-ps3
-    old: 0edffe655a52d7ce7c093212bc0cce6576084a8e
-    new: 9c5dcd723171ad96f9e25ebf69514b74577cade7
-  - ref: refs/heads/for-next
-    old: f0064b2efedd3f2eb6a69b0bca90ca5df981097f
-    new: 63e82bdfdf7e12b2feb34485f6617b6681a613bc
+  - ref: refs/heads/queue-rc
+    old: 0000000000000000000000000000000000000000
+    new: e76d21c40bd6c67fd4e2c1540d77e113df962b4d
