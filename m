@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Wed, 16 Nov 2016 08:07:19 -0000
-Message-Id: <160433816470.22617.12804771926222850057@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 16 Nov 2016 08:29:20 -0000
+Message-Id: <160433816478.22617.6286989556173909969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/rc-fixes
-    old: cc6acc11cad1eb1ae39707a3a6e4a97fafbeeabd
-    new: c6a385539175ebc603da53aafb7753d39089f32e
+  - ref: refs/heads/timers/core
+    old: 4b7e9cf9c84b09adc428e0433cd376b91f9c52a7
+    new: baa73d9e478ff32d62f3f9422822b59dd9a95a21
