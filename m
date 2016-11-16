@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Wed, 16 Nov 2016 04:05:16 -0000
-Message-Id: <160433816377.22617.4034195130986806532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Wed, 16 Nov 2016 04:09:12 -0000
+Message-Id: <160433816387.22617.13883621639388761571@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: boqun
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/ci-next
-    old: 22240bf2e1b8143bd0b068e2e1bec67dd0208ed6
-    new: 99dec0bcecc24315c6b94b99460a484ac83c764d
+  - ref: refs/heads/master
+    old: 5d5ff093d37b1a3d564e63e640bedb5dd3eb1fc2
+    new: bbc32c5385bbb7c1503442756734ad82f5e140a4
