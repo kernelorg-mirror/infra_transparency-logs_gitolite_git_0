@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 16 Nov 2016 12:19:49 -0000
-Message-Id: <160433816846.22617.1126974424271143054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 16 Nov 2016 12:20:36 -0000
+Message-Id: <160433816854.22617.8249839796704065021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/dev-queue
-    old: a0ed35c63c9b447e6046a6a6e5dac90060e6b2a9
-    new: 9e450b98a30ef682c98cf876b3dbb2eaa1d4bb79
+  - ref: refs/tags/mfd-fixes-4.9
+    old: 0000000000000000000000000000000000000000
+    new: 266185f377297d107da294684daa30fa2f8e8149
