@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 17 Nov 2016 15:34:54 -0000
-Message-Id: <160433819187.22617.8041740072380254493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 17 Nov 2016 15:39:20 -0000
+Message-Id: <160433819197.22617.17146711777179122212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/for-chris-4.10
-    old: 4706a27242c7393b2c09a2ef7637c2445a8f8e30
-    new: 76abe62965308e5437f88bccf332a9ee5d6fd066
+  - ref: refs/heads/master
+    old: 9a1a1c08dc285df9460a2b1b3de2bca129ebc6e2
+    new: 18f47f5e4737d5466a0e2774349bbb58d5512676
