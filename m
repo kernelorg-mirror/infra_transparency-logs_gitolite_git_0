@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Thu, 17 Nov 2016 20:12:53 -0000
-Message-Id: <160433819589.22617.13785524444538459223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+Date: Thu, 17 Nov 2016 20:24:31 -0000
+Message-Id: <160433819599.22617.821184727870254660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: cmetcalf
+repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
 changes:
-  - ref: refs/heads/mq-async-run
-    old: e8972b40e87d96206090c6078506d55c6446360e
-    new: ce6754caf2da2e343418a2d65846e3be4c539b81
+  - ref: refs/heads/stable
+    old: 0404a99d482fd47ded3d7dbc96dc04090a8336d1
+    new: 0596bad0c43f0c1d2441d1469a135d2c0374278f
