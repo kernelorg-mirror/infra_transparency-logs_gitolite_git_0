@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Thu, 17 Nov 2016 03:27:08 -0000
-Message-Id: <160433818126.22617.2126209655299955284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 17 Nov 2016 03:50:02 -0000
+Message-Id: <160433818137.22617.5764662319919780501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/sysfs_rework
-    old: 1b2ceec62d19ab9e09e647d9d58b0ea3e749472e
-    new: afdc0a959000f5ffbaf5980b457803854bbeed24
+  - ref: refs/heads/for-4.10/hch-dio
+    old: f28e75e618e578b6763dfc7bb44df88619bfdbdf
+    new: ff2476b072ed84bf0d8a259c046c1563bafc8988
