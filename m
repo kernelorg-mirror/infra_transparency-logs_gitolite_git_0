@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Thu, 17 Nov 2016 17:34:10 -0000
-Message-Id: <160433819414.22617.14696363800211058182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Thu, 17 Nov 2016 17:46:29 -0000
+Message-Id: <160433819424.22617.1757011654270533959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/master
-    old: 2d8a6e2caa2e9a0850f4aa9d90b1abef920d94ab
-    new: 70187b09f94e2fe964e9197e0f2f9bb5e2d71946
+  - ref: refs/heads/cputime/nsecs-v2
+    old: 0000000000000000000000000000000000000000
+    new: cf109941db5da247569ee99a6effe00f62537082
