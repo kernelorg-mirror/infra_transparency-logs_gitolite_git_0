@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 17 Nov 2016 14:29:48 -0000
-Message-Id: <160433818992.22617.12938836086842730516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
+Date: Thu, 17 Nov 2016 14:43:09 -0000
+Message-Id: <160433818999.22617.5164776970713665404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-cip
 changes:
-  - ref: refs/heads/build_test
-    old: b9e088ab4b046ea6e49cfb5671efb1ae7d4717db
-    new: 95a1768f643cbd89d7af23650f5bc3fe0720c5a8
+  - ref: refs/heads/linux-4.4.y-cip
+    old: 3afd8362fabd167bb04f79501f21dd67aa9cb99f
+    new: 887b692a469f9a9a666654e607103f5204ac5eb7
