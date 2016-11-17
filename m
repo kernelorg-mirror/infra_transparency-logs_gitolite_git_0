@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 17 Nov 2016 13:01:26 -0000
-Message-Id: <160433818773.22617.6880403498230877832@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Thu, 17 Nov 2016 13:08:04 -0000
+Message-Id: <160433818780.22617.4568927086517351715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/tags/renesas-drivers2-for-v4.10
-    old: 0000000000000000000000000000000000000000
-    new: d78abd4d2c1200751e2b064bd19bb44ffcb6660f
+  - ref: refs/heads/for-linus-4.10
+    old: 1ea55e8078a4fede5c21ea195d4e96091240a6ad
+    new: f97df70b1c879f764f88b25b0e67b03a5213968a
