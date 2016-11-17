@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 17 Nov 2016 14:02:44 -0000
-Message-Id: <160433818957.22617.3369234527595104821@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 17 Nov 2016 14:06:09 -0000
+Message-Id: <160433818966.22617.5256266444832137632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/testing/next
-    old: ce46366129cf28fc09b799c58da092f45a481433
-    new: 17764b8a85d91df8d2a5bedeaacc3b7e12cb46ad
+  - ref: refs/tags/renesas-dt2-for-v4.10
+    old: 44f65ff130eae88f760a9b03233cf1f74b45aabc
+    new: 0000000000000000000000000000000000000000
