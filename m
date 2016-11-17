@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 17 Nov 2016 17:18:50 -0000
-Message-Id: <160433819393.22617.3409691800120573282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Thu, 17 Nov 2016 17:32:24 -0000
+Message-Id: <160433819404.22617.14888866348527003334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/master
-    old: fac96cc9f8679e31a244f98bed5983fe220e295c
-    new: dadbb0aa363bf1233f75cab23977add69d197e23
-  - ref: refs/heads/next
-    old: fac96cc9f8679e31a244f98bed5983fe220e295c
-    new: dadbb0aa363bf1233f75cab23977add69d197e23
+  - ref: refs/heads/review-2016-11-18
+    old: 0000000000000000000000000000000000000000
+    new: a2fe43fb9bd586ed1eb0ee95635dc77c7c53c01c
