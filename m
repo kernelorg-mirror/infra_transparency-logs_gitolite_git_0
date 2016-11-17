@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 16 Nov 2016 22:57:12 -0000
-Message-Id: <160433817939.22617.675742137716546966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 17 Nov 2016 00:14:14 -0000
+Message-Id: <160433817948.22617.1587885837992309432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/keys-lockdown
-    old: ea21b6a76b6e0744c062f44f30c379c16a472461
-    new: f68f8ee96f6339141583d0b92b97ececfac67dcc
+  - ref: refs/heads/x86/cpufeature
+    old: 47bdf3378d62a627cfb8a54e1180c08d67078b61
+    new: a8d9df5a509a232a959e4ef2e281f7ecd77810d6
