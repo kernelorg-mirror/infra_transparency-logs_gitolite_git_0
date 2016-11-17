@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 17 Nov 2016 09:45:32 -0000
-Message-Id: <160433818486.22617.17567035709021680732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 17 Nov 2016 09:45:49 -0000
+Message-Id: <160433818496.22617.393059186796612974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/master
-    old: 3566c5222cac046dbc24a92dfd0247de2d4d8e24
-    new: 8fd2fc8618192d6b2bbd3523e5b212ab7e9f0268
+  - ref: refs/heads/next
+    old: 9758edab6672cfe761d5faf052f1dbe73030006e
+    new: 13d6dc00af3a07b53e7894dc9645bcceeb5eb781
+  - ref: refs/heads/topic/st_fdma
+    old: 6d066389d598b3c3818c3c841179c2f95bbfe702
+    new: 3d6b3715fb5d4b7321a9ebd664991be2ed8f5f7b
