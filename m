@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 17 Nov 2016 17:06:33 -0000
-Message-Id: <160433819340.22617.9962696260165880365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Thu, 17 Nov 2016 17:06:54 -0000
+Message-Id: <160433819348.22617.6562180600909258807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/master
-    old: bb07fafaec70183f1dcd3d4a1459abbc409753e2
-    new: d30d9ccbfac7cf9a12a088d57aaf0891732e2bca
+  - ref: refs/tags/v4.9-rc4
+    old: 0000000000000000000000000000000000000000
+    new: f0b8a0182b2f3a7139d8d041e06bc11c1ba6e912
+  - ref: refs/tags/v4.9-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9d4d32609e7bb04693ab7bf313cd5856b5298c1f
