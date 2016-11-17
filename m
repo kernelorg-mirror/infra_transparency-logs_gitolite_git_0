@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 17 Nov 2016 22:45:36 -0000
-Message-Id: <160433819723.22617.17259258014210191282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 17 Nov 2016 22:49:49 -0000
+Message-Id: <160433819733.22617.3207038282800153682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/for-chris-4.10
-    old: 76abe62965308e5437f88bccf332a9ee5d6fd066
-    new: 2ff370869843d7179f5b3a349fa9056486eb65aa
+  - ref: refs/heads/for-testing
+    old: 05a77c210d41052feae0ee6057e0b010b4b0a4c6
+    new: e67b116d39e1c757b60f677ad5118c603eac11dc
