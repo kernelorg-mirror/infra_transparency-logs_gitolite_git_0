@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 18 Nov 2016 16:12:58 -0000
-Message-Id: <160433820955.22617.6997723572665574017@gitolite.kernel.org>
+Date: Fri, 18 Nov 2016 16:14:26 -0000
+Message-Id: <160433820964.22617.14802417236042134396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,24 +11,33 @@ service: git-receive-pack
 user: thierry.reding
 repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/for-4.10/arm64/dt
-    old: 653226cca50a65d9899899a42d89aa74c43c95cf
-    new: cc13b4fa4ac780cec6c21b64a39ab2950e95e8f6
-  - ref: refs/heads/for-4.10/clk
-    old: 7cbfb16e2cd190e083273f778d59bfda38157797
-    new: b548679b370182f429d9e9def724cf242004b09e
-  - ref: refs/heads/for-4.10/firmware
-    old: 7321dc0b0cf0970f623391ca163cc2d832067a50
-    new: b704ed8095ee91af5f3f7343bb3be23aae1cb26d
-  - ref: refs/heads/for-4.10/i2c
-    old: 724aa4658fce0a29511f54c7158061876c963b26
-    new: a99cb06fb392e6b4e7e9912dc9cad4a485192c09
-  - ref: refs/heads/for-4.10/mailbox
-    old: 1ce5b7612d50b53eef16ff93529961ed411818fb
-    new: 68050eb6c611527232fe5574c7306e97e47499ef
-  - ref: refs/heads/for-4.10/reset
-    old: dcffc7914fc0dfaf25b914c6b2998333a5ed69de
-    new: dc606c5205536a828c17bd96f06559dafaf75fb7
-  - ref: refs/heads/for-next
-    old: 9490982db38c1277eb34b0cb3b499f8cb29bfb3a
-    new: d50be6685ffee4cd15aed5c4c69c23ba471b39a6
+  - ref: refs/tags/tegra-for-4.10-mailbox
+    old: 0000000000000000000000000000000000000000
+    new: c8c73d820e6c9041cc56aef91c264633ab699766
+  - ref: refs/tags/tegra-for-4.10-firmware
+    old: 0000000000000000000000000000000000000000
+    new: 0b8a0e7a7868b49a638a93ec97c42ba3fccc7e84
+  - ref: refs/tags/tegra-for-4.10-reset
+    old: 0000000000000000000000000000000000000000
+    new: fdfaddf2c954fcc4e8815a7cdd5664fb601ee03d
+  - ref: refs/tags/tegra-for-4.10-bus
+    old: 0000000000000000000000000000000000000000
+    new: 73b61a2b807225233743c4fba53ede011d3a9d17
+  - ref: refs/tags/tegra-for-4.10-soc
+    old: 0000000000000000000000000000000000000000
+    new: 20330fa11aaea71bba09c1a4f73754e90ab68697
+  - ref: refs/tags/tegra-for-4.10-dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: 11cba77ab5c2c8cdaf95fd5f2de887b3f24a8ca8
+  - ref: refs/tags/tegra-for-4.10-arm-dt
+    old: 0000000000000000000000000000000000000000
+    new: 3850e14552d8ad695ad76e203532e78568d760f8
+  - ref: refs/tags/tegra-for-4.10-arm-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 78393b76ac69bf2a0303bcf9a1548954919d4a3d
+  - ref: refs/tags/tegra-for-4.10-arm64-dt
+    old: 0000000000000000000000000000000000000000
+    new: ba701dfaebadd506d241d31f2ca6dc3642725354
+  - ref: refs/tags/tegra-for-4.10-arm64-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 0ea5813b27146e36269f4e0e23b2ab871749b255
