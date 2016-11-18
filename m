@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Fri, 18 Nov 2016 10:14:11 -0000
-Message-Id: <160433820398.22617.17279976489427684850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 18 Nov 2016 10:17:12 -0000
+Message-Id: <160433820408.22617.15702938392088472807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/tags/v4.4.33
-    old: 0000000000000000000000000000000000000000
-    new: 371281340f039eb616503f657a30d6542718b013
-  - ref: refs/tags/v4.8.9
-    old: 0000000000000000000000000000000000000000
-    new: 2c4e5a5bb34a59fc49dac62ed311d6e6ce6d9b84
+  - ref: refs/heads/for-chris-4.10
+    old: 2ff370869843d7179f5b3a349fa9056486eb65aa
+    new: c91d8b904cfea76ca3a2110ca151ae78cb4edca1
