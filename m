@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Fri, 18 Nov 2016 09:07:58 -0000
-Message-Id: <160433820259.22617.10956793455092974243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Fri, 18 Nov 2016 09:04:26 -0000
+Message-Id: <160433820275.22617.3432366972727190046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/fences
-    old: 4744c7199c1416fba3a1a57452509130b7e1d3f4
-    new: ac16bf52bbf4bc77f7d5fe01daf9cf8a5e3b4808
+  - ref: refs/heads/master
+    old: 7f92083eb58f85ea114d97f65fcbe22be5b0468d
+    new: 330e832abda923df06a4ca6d3faac6e9c1b42548
