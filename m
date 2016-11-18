@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 18 Nov 2016 15:07:11 -0000
-Message-Id: <160433820880.22617.17806210068957888347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Fri, 18 Nov 2016 15:07:45 -0000
+Message-Id: <160433820888.22617.16711497075195808477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/usb-testing
-    old: 37be66767e3cae4fd16e064d8bb7f9f72bf5c045
-    new: ae4d814bf1f2b0b7a37b3c30970d6974911f1377
+  - ref: refs/heads/fix-change_hat
+    old: 682858cd9b865b9de75f989f2f81dea1d6bc7a02
+    new: 4bc60a7f780acb6eb5b71360ab04e29ecd282bda
