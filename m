@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Fri, 18 Nov 2016 08:38:34 -0000
-Message-Id: <160433820199.22617.16985966680125380361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Fri, 18 Nov 2016 08:57:49 -0000
+Message-Id: <160433820215.22617.16167391697791084985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/devel
-    old: 2cbcb518f003dc28bf23023e12a447d4bf566718
-    new: ce23d6152b7b6798a7a6a26f24ca3fbad0aa4031
-  - ref: refs/heads/master
-    old: 27bcd37e0240bbe33f0efe244b5aad52104115b3
-    new: 623898671c8eb05639e746e6d84cffa281616438
-  - ref: refs/heads/next_master
-    old: 37634f05ef07078398e88d5d21ed8efa853471a0
-    new: e3b16de6a58e005a1dcc6109483371c069387d76
+  - ref: refs/heads/dax
+    old: 60d16d48d2c6fd36e859af33e529d8b73762b04f
+    new: b537d3dfba9e4ec0e6fa2718f4a87c47db47fa29
