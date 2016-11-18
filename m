@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/stm
-Date: Fri, 18 Nov 2016 15:27:23 -0000
-Message-Id: <160433820902.22617.2030061559299368764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 18 Nov 2016 15:28:09 -0000
+Message-Id: <160433820908.22617.15415695924992895617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/stm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/stm-for-greg-20161118
-    old: 0000000000000000000000000000000000000000
-    new: f10c9ea1b75e183c6dfe69e22ab05400b396c0fc
+  - ref: refs/heads/omap-for-v4.10/dt
+    old: a291b6b3d287592da72d463e5e141a2a60e8ee04
+    new: 50e95b6b854cf4c996d3b91ef3f19d779a2a7020
