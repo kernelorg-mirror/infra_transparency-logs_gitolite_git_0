@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 18 Nov 2016 13:23:23 -0000
-Message-Id: <160433820707.22617.14521854396804538241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Fri, 18 Nov 2016 13:23:36 -0000
+Message-Id: <160433820714.22617.6801189909011895655@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/fixes
-    old: f91346e8b5f46aaf12f1df26e87140584ffd1b3f
-    new: a25f0944ba9b1d8a6813fd6f1a86f1bd59ac25a6
+  - ref: refs/tags/v4.9-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 9d4d32609e7bb04693ab7bf313cd5856b5298c1f
