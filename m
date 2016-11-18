@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 18 Nov 2016 14:53:58 -0000
-Message-Id: <160433820859.22617.9575794322503776233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Fri, 18 Nov 2016 15:05:40 -0000
+Message-Id: <160433820869.22617.9316975209499309234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/usb-linus
-    old: 268200bcafe4741db27667a42e5165a02800fb02
-    new: c0da038d7afed2892346fdb9601e4fefee13a800
+  - ref: refs/heads/smp/hotplug
+    old: c0fa3798fe15dde2410a3a13d4b2a6c25798d5ee
+    new: 65567eb32b8b06328ba367621c7f4405e645a043
