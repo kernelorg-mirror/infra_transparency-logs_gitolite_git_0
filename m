@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 18 Nov 2016 01:08:46 -0000
-Message-Id: <160433819905.22617.15946248291453418770@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 18 Nov 2016 01:12:09 -0000
+Message-Id: <160433819916.22617.2708206904687811194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/exynos5433-tm2-for-v4.10
-    old: 71d4be88cad7601f417702861893de604ae23111
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/pm
+    old: ccdb6be9ec6580ef69f68949ebe26e0fb58a6fb0
+    new: 68db9bc814362e7f24371c27d12a4f34477d9356
