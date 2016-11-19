@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 19 Nov 2016 20:23:31 -0000
-Message-Id: <160433822177.22617.15504726496809405139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Sat, 19 Nov 2016 20:41:48 -0000
+Message-Id: <160433822185.22617.8869368037189754027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/hwmon
-    old: 38d8ed65092ed22f52a95f397855cace0260e110
-    new: 3a48da651047da522d348cfb347c75433a9ba040
-  - ref: refs/heads/hwmon-next
-    old: c2d95c252f6596549841e5d0cb3dab8efaea4c5b
-    new: 97a575762b7030410dcae00db311fbf349bff7a8
+  - ref: refs/heads/for-next
+    old: d56df12ccd510e9daf59301a46b9e7a715a2f846
+    new: 64c25ba78c259d95d1679dfe3bd34eecc500c0c8
