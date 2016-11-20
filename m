@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 20 Nov 2016 02:20:55 -0000
-Message-Id: <160433822531.22617.967482316264201837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Sun, 20 Nov 2016 02:21:08 -0000
+Message-Id: <160433822539.22617.745630772889957224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/ext4_for_stable
-    old: bfd624a1ce30dd0505913be5337cafd0ce42a295
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/armsoc-fixes
+    old: f23788a5e22f447f49aa2fdf1b8dd6cacd79abb1
+    new: d53b5989dbcea2e285542dca11c82c8c0328a0ea
