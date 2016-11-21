@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 21 Nov 2016 15:54:16 -0000
-Message-Id: <160433824175.22617.9835263724386345074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 21 Nov 2016 16:03:46 -0000
+Message-Id: <160433824183.22617.703310535547636720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 46215b60e15f49926187d84fd80ea920df9daa47
-    new: 50947d38881d3e7f28adde4ade71c4b3d12e6de2
+  - ref: refs/tags/socfpga_dts_for_v4.10_part_3
+    old: 0000000000000000000000000000000000000000
+    new: 4cff6b9472a32cbfe2cfc5b680a29ab1fef3ea13
