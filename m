@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Mon, 21 Nov 2016 16:09:49 -0000
-Message-Id: <160433824207.22617.11468440325412412342@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Mon, 21 Nov 2016 16:23:29 -0000
+Message-Id: <160433824215.22617.6216624657835387555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/tags/socfpga_updates_for_v4.10
-    old: 0000000000000000000000000000000000000000
-    new: 7c030e1c9c03a329142c7b724dd7b50aec46e016
+  - ref: refs/heads/rtl8xxxu-devel
+    old: 06ab9b09eb7ff3ec41481a6520b4d5471da29776
+    new: 0f5c158ad7d14d260b7de5999961825d9bc209b6
