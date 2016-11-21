@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Mon, 21 Nov 2016 15:20:32 -0000
-Message-Id: <160433824118.22617.6514010297078720827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 21 Nov 2016 15:29:44 -0000
+Message-Id: <160433824127.22617.10961280703826948896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/mm-pagealloc-highorder-percpu-v1r16
-    old: 0000000000000000000000000000000000000000
-    new: 44704328758489f955a76dcd6b069cc39c327840
+  - ref: refs/heads/master
+    old: 9853a55ef1bb66d7411136046060bbfb69c714fa
+    new: 51b9a31c42edcd089f5b229633477ab5128faf03
