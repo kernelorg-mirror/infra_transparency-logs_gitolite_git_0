@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 21 Nov 2016 09:08:15 -0000
-Message-Id: <160433823235.22617.3904530987375478347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 21 Nov 2016 09:10:07 -0000
+Message-Id: <160433823241.22617.18416288314677945624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/v4.4.34
+  - ref: refs/heads/next-for-geert
     old: 0000000000000000000000000000000000000000
-    new: e5ce59be347a09acf5eca83276bf41f6ad3cc031
+    new: 5468337e9c1eee37c9447cc2b2e7efe359f58d1f
