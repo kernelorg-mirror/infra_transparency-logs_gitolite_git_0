@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 21 Nov 2016 14:46:49 -0000
-Message-Id: <160433824054.22617.15876037973340176348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Mon, 21 Nov 2016 14:49:36 -0000
+Message-Id: <160433824065.22617.71222443739294218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/usb-next
-    old: ae4d814bf1f2b0b7a37b3c30970d6974911f1377
-    new: 1aba579f3cf51fd0fe0b4d46cc13823fd1200acb
+  - ref: refs/heads/linus
+    old: a8348bca2944d397a528772f5c0ccb47a8b58af4
+    new: 5db0bf563afda8f90d71c31659fd9498f048a7cf
