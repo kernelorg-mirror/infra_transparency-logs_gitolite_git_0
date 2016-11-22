@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 22 Nov 2016 20:20:13 -0000
-Message-Id: <160433825903.22617.5539106075883500084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 22 Nov 2016 20:42:53 -0000
+Message-Id: <160433825912.22617.9733161894157878666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/vsp1/suspend_resume_debug
-    old: 0000000000000000000000000000000000000000
-    new: f15450c8479d03851137dc8e900a6bad72baa9ca
+  - ref: refs/heads/for-next
+    old: f3e6f1e7a7e6e4da65174ff6e57a7ce2158362f0
+    new: f84df2a6f268de584a201e8911384a2d244876e3
