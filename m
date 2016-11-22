@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Tue, 22 Nov 2016 09:05:13 -0000
-Message-Id: <160433825160.22617.13284400553567110087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 22 Nov 2016 09:10:20 -0000
+Message-Id: <160433825171.22617.2489780836279461153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/redirect
-    old: 8cf815b7755196630defdd31f21752a5c7c85a9c
-    new: 7f4c584fb46b5e9b10b813888d5e236415176fd1
+  - ref: refs/heads/master
+    old: 9c763584b7c8911106bb77af7e648bef09af9d80
+    new: 3b404a519815b9820f73f1ecf404e5546c9270ba
