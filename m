@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
-Date: Tue, 22 Nov 2016 14:57:13 -0000
-Message-Id: <160433825459.22617.14323139800224509549@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 22 Nov 2016 14:59:58 -0000
+Message-Id: <160433825470.22617.14877643600636535083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/mripard/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/sunxi-clk-fixes-for-4.9-2
-    old: 0000000000000000000000000000000000000000
-    new: 1382d86b4a823fa56b7bcb26731d59046f6644af
+  - ref: refs/heads/master
+    old: e796f49d826aadb856981c751efc086c6ce11a77
+    new: 2903372695eb33568bc13a02b3e91da1fe6fe855
