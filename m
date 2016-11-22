@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Tue, 22 Nov 2016 01:45:22 -0000
-Message-Id: <160433824841.22617.4461358527190925119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 22 Nov 2016 02:12:15 -0000
+Message-Id: <160433824848.22617.15229911367518675277@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/clk-fixes-for-linus
-    old: f05276789494854350e0620bd43f72bd90b1eea1
-    new: dfea2d7dfabcc5cba6287246b1f5e37d73a68026
+  - ref: refs/heads/dev-queue
+    old: df03575b2a35892aa63e49a245acba342923f448
+    new: 4488a26a197c7caa2211ed0fb10f7f962fefe27d
