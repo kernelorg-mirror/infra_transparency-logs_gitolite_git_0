@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Tue, 22 Nov 2016 16:03:13 -0000
-Message-Id: <160433825546.22617.7872131766349260722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Tue, 22 Nov 2016 16:08:23 -0000
+Message-Id: <160433825553.22617.17497326565780253954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
   - ref: refs/heads/master
-    old: 52c2c401b46264e983878be7a07e20ab28a530b4
-    new: 627b5df8a2321c9e4e9b6876fa21620b146d1d8e
+    old: 08ba5e5e533732546b64764231406dd6151342c1
+    new: e7d7dc0e0e7ab68f1845e11b7574d83ac8015e0e
