@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 22 Nov 2016 17:28:56 -0000
-Message-Id: <160433825743.22617.15080254810624015553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Tue, 22 Nov 2016 17:36:15 -0000
+Message-Id: <160433825751.22617.5336173817302641051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/for-linus
-    old: ff6a9fb1dce0ce72dbe08f01ea96980a6634ea71
-    new: 307682d5599c63caf3e4b91e166f541719687794
-  - ref: refs/heads/for-next
-    old: 40303aca7a265703c7b456bd3dd038830e961d77
-    new: d362f0c871f21aa30dd18ea3a81deac815158c00
+  - ref: refs/heads/scsi/bnx2
+    old: 53bf913da8e1218c6172a4520fda4892f24f43d1
+    new: 27c7fd2f405e6da9fba8445a94957f13b7144cfe
