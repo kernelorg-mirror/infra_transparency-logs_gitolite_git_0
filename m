@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Tue, 22 Nov 2016 11:36:56 -0000
-Message-Id: <160433825276.22617.12221601122390790085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
+Date: Tue, 22 Nov 2016 12:16:35 -0000
+Message-Id: <160433825283.22617.811451710007051327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: ralf
+repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 7a43906f5cbfb74712af168988455e350707e310
-    new: 9e5f68842276672a05737c23e407250f776cbf35
+  - ref: refs/heads/master
+    old: 765cd2146e43c4f578a15479f37a96d99ee949ac
+    new: e26030954f47c77e09a7f4adc23bf8d9e697bf01
