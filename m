@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 22 Nov 2016 22:20:31 -0000
-Message-Id: <160433826026.22617.13667384780006781111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 22 Nov 2016 22:26:24 -0000
+Message-Id: <160433826041.22617.2855162850170965847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/fixes
-    old: 5b614729f166ca6bd98af0622e4f2fec897fb572
-    new: 23b98e4b5fc5efd1d5d5f018bc7f954cd119f538
+  - ref: refs/heads/devel
+    old: 3107d572349f3d45b531bff4243dc6f1b630dedc
+    new: 12b6476ca2d4596fe1611de84ec5da4b56e6f1c0
