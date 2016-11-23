@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 23 Nov 2016 22:31:32 -0000
-Message-Id: <160433827668.22617.18098944548978141164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Wed, 23 Nov 2016 22:33:55 -0000
+Message-Id: <160433827675.22617.9183788041717922757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/tags/clk-fixes-for-linus
-    old: dfea2d7dfabcc5cba6287246b1f5e37d73a68026
-    new: 7022dcce86ceb83c9c1783ab705355748005af6d
+  - ref: refs/heads/for-next
+    old: 44fccac4ff17371054f795f89e23f0b60bb516c1
+    new: 075eb5719d53e8bb4a406ad87e1de99319aa50f0
