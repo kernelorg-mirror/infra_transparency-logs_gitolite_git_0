@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 23 Nov 2016 22:08:32 -0000
-Message-Id: <160433827646.22617.8288385746309054992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 23 Nov 2016 22:19:27 -0000
+Message-Id: <160433827653.22617.6709147846416687670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/dm-4.10
-    old: 6175f4164d370cf598c5a1b124e3d04630b0ab7e
-    new: 41bad24223002eb1a9d1bb4d2b766e41a9cdf7c0
+  - ref: refs/tags/amlogic-dt64-2
+    old: 0000000000000000000000000000000000000000
+    new: 4552711fee37138a9b202ed9ca0ba140f1588271
