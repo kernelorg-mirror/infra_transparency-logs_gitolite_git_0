@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 23 Nov 2016 12:21:18 -0000
-Message-Id: <160433826704.22617.4752914273819402444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 23 Nov 2016 12:38:10 -0000
+Message-Id: <160433826718.22617.16671204951766308795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/rzg-clock-defs-tag1
-    old: 0000000000000000000000000000000000000000
-    new: 20a87d1dba04a0245c668b52a2d4893282ae0843
+  - ref: refs/heads/topic/uda1380
+    old: 4a5cf1320a9501261919cf96af300b1df3ad0210
+    new: 222e728ca29b5976accd1fc520a716d168ee2ca5
