@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 23 Nov 2016 09:59:07 -0000
-Message-Id: <160433826652.22617.12166162549481418401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Wed, 23 Nov 2016 10:19:38 -0000
+Message-Id: <160433826660.22617.9985236025698014364@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
-  - ref: refs/heads/for-chris-4.10
-    old: 11295c3a693f242ef401545f134e577a1606c1f2
-    new: 2a2a83de548f7afe2c27e51cbc9ff761cba2b61b
+  - ref: refs/heads/master
+    old: e7d7dc0e0e7ab68f1845e11b7574d83ac8015e0e
+    new: 8fb5fa5c9e538e3a5a08a1479c7c59d0e5d63d7a
