@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 23 Nov 2016 15:34:42 -0000
-Message-Id: <160433827034.22617.2149813377216242714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 23 Nov 2016 15:35:38 -0000
+Message-Id: <160433827043.22617.6047041204854367439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/tty-testing
-    old: 257aa08284d56efce25497837c2b7c2b26e12a50
-    new: b8106454733806b56c87493042da77b3b8b48d22
+  - ref: refs/heads/for-next
+    old: f971cc9aabc287120bbe7f3f1abe70c13e61ee94
+    new: 7d436400223bb46e9f88e6bba6f8d867acf0d82c
