@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 23 Nov 2016 15:10:06 -0000
-Message-Id: <160433827003.22617.10919472778260918435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Wed, 23 Nov 2016 15:27:10 -0000
+Message-Id: <160433827016.22617.3444649598102879206@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/master-pending
-    old: 37e93a54cce9f802cccee57762141caaaa67fdca
-    new: b8d9986de7191211a2c1eb2e837da7d0a5dcc4d8
-  - ref: refs/heads/pending
-    old: 446b380fb8bcaa6091f8c0446d16965b0daac84a
-    new: e87a7448cb32e65486dd5d444d9bc2e5544819f9
+  - ref: refs/heads/master
+    old: 766a1ea227353fa3c14f4333fc616754ab3ef06d
+    new: 135232204051808cf9317fe3589459994ba2413b
