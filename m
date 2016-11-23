@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 23 Nov 2016 01:41:37 -0000
-Message-Id: <160433826205.22617.1595356766685859640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 23 Nov 2016 01:59:47 -0000
+Message-Id: <160433826213.22617.7972656871997467545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/dev
-    old: 143968e81811c96ae1d84d9b9931972e2b200a39
-    new: 5ee3ae622fcd0a02cbe5969b9911e82a9e50e2a9
+  - ref: refs/heads/synaptics-rmi4
+    old: 792f497b22afd0563b94dd8fa129a05f762a2c25
+    new: c762cc68b6a12eedebefc156ea4838e54804e2eb
