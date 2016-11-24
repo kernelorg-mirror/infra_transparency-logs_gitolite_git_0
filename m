@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Thu, 24 Nov 2016 20:06:37 -0000
-Message-Id: <160433828811.22617.12398132195847968425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 24 Nov 2016 20:13:17 -0000
+Message-Id: <160433828818.22617.17451364930638501632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/fs/xfs/xfstests-dev
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master
-    old: e604301e2605a152d8438f60d893ff29ed65d637
-    new: 083ff5827b603f2d646d20a20086fa55aa89b1c1
+  - ref: refs/heads/testing
+    old: 9049531c91b4ed7948d7c8bf6e945f5da56fc501
+    new: 0e8d2b0f74c07e68d6fa6ea3113de5735d59d018
