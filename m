@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 24 Nov 2016 15:57:27 -0000
-Message-Id: <160433828587.22617.14914146643267367435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 24 Nov 2016 16:09:01 -0000
+Message-Id: <160433828596.22617.9642903619034434449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/overlayfs-rorw
-    old: c3f7262168faf7ee1fef08f8a98e63003a72abc8
-    new: faee60b2957bc6a9a8264b74276676529361a723
+  - ref: refs/heads/watchdog-next
+    old: f493f69fcd804cf8460abf4d9576e8fdd02c893a
+    new: 689aac7336b8742f7f4d94ea57a66d8c0fdc18a3
