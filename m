@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 24 Nov 2016 15:52:23 -0000
-Message-Id: <160433828576.22617.16037089357837292937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Thu, 24 Nov 2016 15:57:27 -0000
+Message-Id: <160433828587.22617.14914146643267367435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/arm-crct10dif
-    old: 0000000000000000000000000000000000000000
-    new: 78c1992543857e8a72834ade4acec72dcfd234ad
+  - ref: refs/heads/overlayfs-rorw
+    old: c3f7262168faf7ee1fef08f8a98e63003a72abc8
+    new: faee60b2957bc6a9a8264b74276676529361a723
