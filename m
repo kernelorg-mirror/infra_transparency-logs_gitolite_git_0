@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Thu, 24 Nov 2016 12:19:01 -0000
-Message-Id: <160433828279.22617.10338986691572049939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 24 Nov 2016 12:56:32 -0000
+Message-Id: <160433828290.22617.17513784710069969533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 4746d2cdaf5a87a15cf7217b34ccc0f4ce625faf
-    new: b875bb9081c73127fbdea07a8b293cdf5c670882
+  - ref: refs/heads/perf/core
+    old: a407b0678bc1c39d70af5fdbe6421c164b69a8c0
+    new: 47414424c53a70eceb0fc6e0a35a31a2b763d5b2
