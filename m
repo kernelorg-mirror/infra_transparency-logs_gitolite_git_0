@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 25 Nov 2016 01:06:58 -0000
-Message-Id: <160433828979.22617.12156698502761522668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Fri, 25 Nov 2016 01:23:22 -0000
+Message-Id: <160433828986.22617.655784864020022842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/linux-3.18.y-queue
-    old: a6846cfd266b48af1ee7c3c19d5cb60477ca4469
-    new: e45cc4194b96ede706205a7df824d85eb10a51eb
-  - ref: refs/heads/linux-4.1.y-queue
-    old: 9ca365c0c8bdd8552ec064f0e696600cf7ea66dd
-    new: 5de76856dbd2545c9f93a3a926e53c23975fbddb
+  - ref: refs/heads/for-linus
+    old: 3d40658c977769ce2138f286cf131537bf68bdfe
+    new: f5527fffff3f002b0a6b376163613b82f69de073
