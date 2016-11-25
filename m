@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 25 Nov 2016 09:58:01 -0000
-Message-Id: <160433829250.22617.748189807061959053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-edac
+Date: Fri, 25 Nov 2016 10:10:04 -0000
+Message-Id: <160433829257.22617.15750513186659807417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-edac
 changes:
-  - ref: refs/heads/draft_keys
-    old: 196c81f8725901208fb11e32ab0a0dc95534038c
-    new: 045af3cbb16b2a233e494203f1b6ed75d20ad02f
+  - ref: refs/heads/linux_next
+    old: 12f0721c5a70408e86257c5c99605cf743cd44c6
+    new: 32308b5f6ba963d349ed9bc6335bb2a8ae5300ac
