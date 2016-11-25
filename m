@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Fri, 25 Nov 2016 22:17:21 -0000
-Message-Id: <160433829760.22617.18428833979775117411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 25 Nov 2016 22:27:07 -0000
+Message-Id: <160433829770.22617.3243365899902465357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/hugeext4/v5
-    old: 0000000000000000000000000000000000000000
-    new: c32721059e4d5e1765efbf4818780b7b55e79aa9
+  - ref: refs/heads/i2c/for-current
+    old: 4d6d5f1d08d2138dc43b28966eb6200e3db2e623
+    new: 89119f08354b628548118cacd686a7700372ad19
+  - ref: refs/heads/i2c/for-next
+    old: 6c7ffda97ef6f4510ed82edb38981b3377b72cfb
+    new: 470f1b298ef2a00d6596a807ff7fbe7348d8de1d
