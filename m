@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sat, 26 Nov 2016 00:09:42 -0000
-Message-Id: <160433829831.22617.2248473499860941720@gitolite.kernel.org>
+Date: Sat, 26 Nov 2016 00:11:26 -0000
+Message-Id: <160433829840.22617.15040809892132902314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/config/v4.9-rc2-arm-configs-pata
+  - ref: refs/heads/mvebu/dt
     old: 0000000000000000000000000000000000000000
-    new: bc9c6cc857849ec0d83bd13c1812bae9345dc553
+    new: 2f7132852038deb8e364bee155f51cb477c8d2f4
