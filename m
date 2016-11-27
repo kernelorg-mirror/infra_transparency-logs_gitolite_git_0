@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 27 Nov 2016 18:51:19 -0000
-Message-Id: <160433830478.22617.428738702203642322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
+Date: Sun, 27 Nov 2016 19:00:23 -0000
+Message-Id: <160433830486.22617.15568683899903546175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: luto
+repo: pub/scm/utils/kernel/virtme/virtme
 changes:
   - ref: refs/heads/master
-    old: d84631b3252bbb2b76be17525f757c3e13d4bd3d
-    new: 2be50a325dc57cac91e807342f97d36cd16831da
+    old: 83c9e4e4c15a4f5f9876b927c257ce7307377623
+    new: 4adb4fb3601215d3e059d37c60111b857095160a
