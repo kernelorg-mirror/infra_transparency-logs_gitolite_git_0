@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sun, 27 Nov 2016 11:07:12 -0000
-Message-Id: <160433830414.22617.8545453462380864116@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Sun, 27 Nov 2016 12:25:14 -0000
+Message-Id: <160433830425.22617.1817989387659428946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
   - ref: refs/heads/master
-    old: 08e6d524312f5739e27566b25c0183d5e8a71926
-    new: d84631b3252bbb2b76be17525f757c3e13d4bd3d
+    old: 3ad0e83cf86bcaeb6ca3c37060a3ce866b25fb42
+    new: d8e435f3ab6fea2ea324dce72b51dd7761747523
