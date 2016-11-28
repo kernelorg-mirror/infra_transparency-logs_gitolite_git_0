@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Mon, 28 Nov 2016 10:34:07 -0000
-Message-Id: <160433831079.22617.17327804175867711446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 28 Nov 2016 10:58:59 -0000
+Message-Id: <160433831089.22617.5297549521138274631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/overlayfs-constino
-    old: 0000000000000000000000000000000000000000
-    new: 4c0cd7457f02fe71d78932b3c225e048bb4ae35b
+  - ref: refs/heads/master
+    old: 492285cb77941273a38f3c64e99a07ad04e3ef3d
+    new: 5769cc2b9e925d6c0c85964c20f6f76e3e84744a
