@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 28 Nov 2016 01:04:37 -0000
-Message-Id: <160433830590.22617.3487659208289882207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Mon, 28 Nov 2016 01:19:09 -0000
+Message-Id: <160433830598.22617.2571700683313132468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/master
-    old: c9bd28233b6d0d82ac3ba0215723be0a8262c39c
-    new: e824265d632629c3d2583d86b8a816e886a5136c
+  - ref: refs/tags/usb-ci-v4.10-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 877a75b09ab1f477713b54f991acaa40bc112317
