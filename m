@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 28 Nov 2016 16:25:55 -0000
-Message-Id: <160433831357.22617.16162770359690089701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 28 Nov 2016 16:33:44 -0000
+Message-Id: <160433831368.22617.6706264956526448849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 21e216f591bed97ec1adcda0e8b4b28ddf065433
-    new: 0f863ff1b388ad5b0f7d25decdbb6425b80f8059
+  - ref: refs/heads/smp/hotplug
+    old: 97023a53c5f907e061d6bfa90462e36541f0ae65
+    new: 9c6bafab03dec222237b6eb8b5adf5c18ec76264
