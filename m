@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
-Date: Mon, 28 Nov 2016 20:09:03 -0000
-Message-Id: <160433831648.22617.13964803547525091023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 28 Nov 2016 20:10:30 -0000
+Message-Id: <160433831657.22617.5571129208997837864@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/abandoned/gfs2-icache
-    old: 0000000000000000000000000000000000000000
-    new: c2746e9426326dc88f4409cc51654e4369965cbc
+  - ref: refs/heads/master
+    old: 4490001029012539937ff02778fe6180613fa949
+    new: 33362fc2da18068bc99b35ccd942112b928dfc07
