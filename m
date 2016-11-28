@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Mon, 28 Nov 2016 20:09:06 -0000
-Message-Id: <160433831638.22617.4831705870901554917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux
+Date: Mon, 28 Nov 2016 20:09:03 -0000
+Message-Id: <160433831648.22617.13964803547525091023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux
 changes:
-  - ref: refs/tags/amlogic-dt64-2-v2
+  - ref: refs/heads/abandoned/gfs2-icache
     old: 0000000000000000000000000000000000000000
-    new: 4030e7286cec13b82dd482d59d89d4982b2d3ac1
+    new: c2746e9426326dc88f4409cc51654e4369965cbc
