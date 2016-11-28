@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 28 Nov 2016 02:50:01 -0000
-Message-Id: <160433830653.22617.950635533612037593@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Mon, 28 Nov 2016 04:16:24 -0000
+Message-Id: <160433830663.22617.2302941902307745027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
   - ref: refs/heads/master
-    old: d8e435f3ab6fea2ea324dce72b51dd7761747523
-    new: e5517c2a5a49ed5e99047008629f1cd60246ea0e
+    old: ea10f953878feea45ccdae846dbd3382e79e7f7e
+    new: 8f70ac39801d9bb388e2aaebbc9fe9d2a438a151
