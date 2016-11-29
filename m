@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 29 Nov 2016 17:34:14 -0000
-Message-Id: <160433833049.22617.9063971320082339560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 29 Nov 2016 17:37:11 -0000
+Message-Id: <160433833060.22617.16703493759496714558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 79f4d1a9cd373c2d0e101e1fd002dcf7a07f21e3
-    new: a2d638791d153d23a2bc5a4906c4b8e93f6972c3
+  - ref: refs/heads/4.10/scsi-queue
+    old: 99ff8b162a4a51b77faaad29528ca58b3909214d
+    new: 2349b533167315199b00b15db891ddc45b2c909d
