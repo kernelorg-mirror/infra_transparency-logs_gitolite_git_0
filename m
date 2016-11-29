@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 29 Nov 2016 03:10:54 -0000
-Message-Id: <160433832133.22617.75578284838140870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 29 Nov 2016 04:13:38 -0000
+Message-Id: <160433832141.22617.15025978553732680215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for-linus
-    old: 942ba9dc133d82e4ce8cb006e7111aa1b3dcaec7
-    new: 5c279b1003f9070b29d9e1e4da7b61126c5a46bb
-  - ref: refs/heads/next
-    old: 2b224de1b6112f30cd57cb62343099146851afef
-    new: 8c6c43dbdee6dfc6e618f82c96d84ade0ee99f0d
+  - ref: refs/heads/pci/virtualization
+    old: 111b6ed4a9c36803389fd5d71ffbab46794f798d
+    new: ec83e0cd8157941e5c897a15935f8cb6534e961d
