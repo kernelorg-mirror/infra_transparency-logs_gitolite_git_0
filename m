@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 29 Nov 2016 18:26:16 -0000
-Message-Id: <160433833116.22617.594227056009638247@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jes/linux
+Date: Tue, 29 Nov 2016 18:28:38 -0000
+Message-Id: <160433833124.22617.18293910655545529795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jes
+repo: pub/scm/linux/kernel/git/jes/linux
 changes:
-  - ref: refs/heads/x86/timers
-    old: 950e7481b09cd3f426a9322b0f35139224660c0d
-    new: cc4db26899dcd0e6ff0448c77abd8eb61b1a1333
+  - ref: refs/heads/rtl8xxxu-devel
+    old: 59391a96dc731ff87f824d03c81bb2a9668ef66a
+    new: f9cb81ab52818a3202b607dfc6e9a9700242c967
