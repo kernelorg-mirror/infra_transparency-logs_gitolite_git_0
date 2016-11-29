@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 29 Nov 2016 09:31:45 -0000
-Message-Id: <160433832318.22617.1450032108961336934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 29 Nov 2016 09:46:18 -0000
+Message-Id: <160433832327.22617.12096204787174067986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: a25f0944ba9b1d8a6813fd6f1a86f1bd59ac25a6
-    new: e5517c2a5a49ed5e99047008629f1cd60246ea0e
+  - ref: refs/heads/overlayfs-next
+    old: 7f4c584fb46b5e9b10b813888d5e236415176fd1
+    new: 74ab61e77c237f3fcbdffffea352acb1c3713977
