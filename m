@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmarek/kbuild
-Date: Tue, 29 Nov 2016 21:25:46 -0000
-Message-Id: <160433833563.22617.17176923439849456151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sergeh/man-pages
+Date: Tue, 29 Nov 2016 21:27:33 -0000
+Message-Id: <160433833574.22617.3127057614936467899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmarek
-repo: pub/scm/linux/kernel/git/mmarek/kbuild
+user: sergeh
+repo: pub/scm/linux/kernel/git/sergeh/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: fbcbee25745d38610f327260589875e53944d837
-    new: 8549430410ed678732816c057f4c279641800ac8
+  - ref: refs/heads/2016-11-29/nscaps
+    old: 0000000000000000000000000000000000000000
+    new: 62578b7cb2e0cbb100d1b29000de5657e9d998c4
