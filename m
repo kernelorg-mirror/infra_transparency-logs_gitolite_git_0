@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
-Date: Tue, 29 Nov 2016 09:53:04 -0000
-Message-Id: <160433832344.22617.17659333426205572018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 29 Nov 2016 09:58:10 -0000
+Message-Id: <160433832352.22617.7144788978606316243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/smp/hotplug
-    old: 0a81b6e3e69629ce85afb865dca6fb58045c0bf9
-    new: 46d766ebaf52b29f5a4473e308e5850b259caa38
+  - ref: refs/heads/for-next
+    old: cee0122de3a850d3d66d8346a20e3d2a0146b4a0
+    new: 4158288a6024ca76cfe2bac244df1ce14b2025a9
