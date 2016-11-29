@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 29 Nov 2016 15:57:57 -0000
-Message-Id: <160433832859.22617.5808795769915840226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 29 Nov 2016 16:09:55 -0000
+Message-Id: <160433832866.22617.10245640905722638584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/updates
-    old: 47fbce5b4213655455c57b34a4ab741c84353859
-    new: 643b8e4d86f8b1a62cf5cd9ea221e9bc0d531d18
-  - ref: refs/heads/iommu/devel
-    old: 13f6024797017d45e4d2351863c0005e796d7772
-    new: 177428fb737e3d6fb2ba6728c3212307b024300d
+  - ref: refs/heads/master
+    old: fed304837f60b626f6198663990e76e506f89063
+    new: 1c4284c19b11a8ba44870c8081b40c23a582d5cb
