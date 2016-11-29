@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 29 Nov 2016 22:28:01 -0000
-Message-Id: <160433833645.22617.4583375444625078811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Tue, 29 Nov 2016 22:28:30 -0000
+Message-Id: <160433833656.22617.16386883759421321669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 822b25afdda3bfb84e0ec96683f1b1f3a057a065
-    new: f2bcd7a81470787c4ef1d22bb457c7a562b31137
+  - ref: refs/heads/master
+    old: 42d902d9db0874933d23b9735d76427b0ee23828
+    new: e22fe3ae15901d723aa6a0d319cd18564156c50b
