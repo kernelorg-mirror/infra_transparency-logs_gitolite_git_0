@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Wed, 30 Nov 2016 13:17:47 -0000
-Message-Id: <160433834536.22617.17618133596281942105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 30 Nov 2016 13:22:23 -0000
+Message-Id: <160433834547.22617.16380759256769521471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 585b5fa63da92b2d46d5c1735a5c46e9a1486bbe
-    new: 81126d1a8bc23c72a13c05c4308dc6951afc3b45
+  - ref: refs/heads/drm/du/hdmi
+    old: 3b861290ecb8770bcc21e4f11f3c0648fb5cf13c
+    new: 5c8fc1e7425918c51287080dc4c146d8601de471
