@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Wed, 30 Nov 2016 21:49:33 -0000
-Message-Id: <160433835642.22617.5207537340874500296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 30 Nov 2016 21:57:01 -0000
+Message-Id: <160433835652.22617.2397892539372361574@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/20161130-linker-tables-v5
+  - ref: refs/heads/qcom/drivers-3
     old: 0000000000000000000000000000000000000000
-    new: b807a8cbdb6c304966f93b78079f351578f0d193
+    new: ed19b86e817c5f30d557042f2e8ab68dc93940d4
