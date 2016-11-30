@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Wed, 30 Nov 2016 01:26:18 -0000
-Message-Id: <160433833828.22617.7119804371069072706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 30 Nov 2016 01:35:15 -0000
+Message-Id: <160433833836.22617.16060269216662566909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/20161117-linker-tables-v5-try2
-    old: 0000000000000000000000000000000000000000
-    new: c14a5f6965856d5ef3225245a5a18f101dd68a45
+  - ref: refs/heads/master
+    old: a0b44eea372b449ef9744fb1d90491cc063289b8
+    new: ffac0e967f20b7637936dbaa21df08c55f672604
