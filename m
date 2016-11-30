@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Wed, 30 Nov 2016 02:33:41 -0000
-Message-Id: <160433833907.22617.14839891072100303969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 30 Nov 2016 03:19:40 -0000
+Message-Id: <160433833915.22617.13406527665573912447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: a6846cfd266b48af1ee7c3c19d5cb60477ca4469
-    new: ac3d826bef907afe35f80ecccbcdd57223df4b88
-  - ref: refs/tags/v3.18.45
-    old: 0000000000000000000000000000000000000000
-    new: bde7c1f5d7aa5e151912322da091103d0f283eed
+  - ref: refs/heads/for-linus
+    old: 5c279b1003f9070b29d9e1e4da7b61126c5a46bb
+    new: bd2c6636cc59c4626a04d9918953a107f88eaff9
+  - ref: refs/heads/next
+    old: 8c6c43dbdee6dfc6e618f82c96d84ade0ee99f0d
+    new: a9439a5b774f810e3c128d4f3eb269ab700fef8f
+  - ref: refs/heads/topic/omap
+    old: 0741b819246029a7e53b8edcc5693debd7c00c8f
+    new: 08c824e87ea05f989a9768a365f0fc70bcd25298
