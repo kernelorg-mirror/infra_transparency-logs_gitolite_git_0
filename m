@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 30 Nov 2016 17:12:34 -0000
-Message-Id: <160433835127.22617.17701612601985964411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 30 Nov 2016 17:16:20 -0000
+Message-Id: <160433835135.22617.11216324006471275784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 8edd641e179e239c418dec259f492cdae1a9c005
-    new: 1be977c048b503e832ad3c19cea3b3550899da2a
+  - ref: refs/heads/fix/intel
+    old: a823a17981a73faa115bc0f7eda0190763075e2c
+    new: 6648eb8666af7681e6ff3830ca715e8255f17078
+  - ref: refs/heads/topic/rt5670
+    old: c8c6f0d81de67198522e3f31142986c27d3cba81
+    new: d25280060835e1b2b84c242905da8334ab15c5b4
+  - ref: refs/heads/topic/dapm-pin
+    old: 0000000000000000000000000000000000000000
+    new: 1b4d9c22191583ef1fb7433417b2ceb2a608d887
