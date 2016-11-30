@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 30 Nov 2016 21:22:27 -0000
-Message-Id: <160433835583.22617.14858742962565843620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Wed, 30 Nov 2016 21:23:21 -0000
+Message-Id: <160433835590.22617.12164710897304650578@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/broadcom/defconfig
+  - ref: refs/heads/test
     old: 0000000000000000000000000000000000000000
-    new: 33c037c51be5df857ae563f7fc551dc6e746d9de
+    new: b36585a0a3c169612f3105139464a2da1d3ecc03
