@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Wed, 30 Nov 2016 03:19:40 -0000
-Message-Id: <160433833915.22617.13406527665573912447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Wed, 30 Nov 2016 04:01:44 -0000
+Message-Id: <160433833924.22617.9694703323095283811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/for-linus
-    old: 5c279b1003f9070b29d9e1e4da7b61126c5a46bb
-    new: bd2c6636cc59c4626a04d9918953a107f88eaff9
-  - ref: refs/heads/next
-    old: 8c6c43dbdee6dfc6e618f82c96d84ade0ee99f0d
-    new: a9439a5b774f810e3c128d4f3eb269ab700fef8f
-  - ref: refs/heads/topic/omap
-    old: 0741b819246029a7e53b8edcc5693debd7c00c8f
-    new: 08c824e87ea05f989a9768a365f0fc70bcd25298
+  - ref: refs/heads/akpm
+    old: 232aaedcd7d85639e749bdf17d61999cbc55390c
+    new: 936d659b2e30bcd705f1fa1d025909d94dee4d6b
+  - ref: refs/heads/akpm-base
+    old: 5c905ee22797f6921317864517ed6855eb457de7
+    new: 8375913f32f3e6f5bbdb18bd36046a07bbfb7654
+  - ref: refs/heads/master
+    old: 4030ddad30d69fa041f57a2b742d69889b91e93b
+    new: 59ab0083490c8a871b51e893bae5806e55901d7e
+  - ref: refs/heads/stable
+    old: e5517c2a5a49ed5e99047008629f1cd60246ea0e
+    new: 22d3d4fbbd5892af78285bc263fbc3d3e111d5b8
+  - ref: refs/tags/next-20161130
+    old: 0000000000000000000000000000000000000000
+    new: c79b48c62f9ed760d3b70b7245db078bd59d6f59
