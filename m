@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 30 Nov 2016 20:26:44 -0000
-Message-Id: <160433835558.22617.7186364628473293339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 30 Nov 2016 20:28:08 -0000
+Message-Id: <160433835565.22617.15797029368571903258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/rtc-next
-    old: 72d3d79f8da9b17e1f47db567b8def0f9674555c
-    new: 1c02cbfec5c7754cb16456fcb26592a20781cdff
+  - ref: refs/heads/drm/du/hdmi
+    old: 7d0e158f80b7987d058d06bedf4b1d05564f41e9
+    new: da3fd79280eb797ddf6493402e616d279201960f
