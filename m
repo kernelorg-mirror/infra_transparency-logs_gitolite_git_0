@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 30 Nov 2016 16:10:47 -0000
-Message-Id: <160433834982.22617.11635605141647192468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 30 Nov 2016 16:11:21 -0000
+Message-Id: <160433834990.22617.12312028757573105849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-chris-4.10
-    old: 8d9eddad19467b008e0c881bc3133d7da94b7ec1
-    new: ec125cfb7ae2157af3dd45dd8abe823e3e233eec
+  - ref: refs/heads/rcu/dev
+    old: 0fabf6d573c7d95f3f3d7b3f1f52d6ebe178aa0d
+    new: 0517076efd82217c14f9ce0a65f496aa309d52a0
+  - ref: refs/heads/rcu/next
+    old: 0fabf6d573c7d95f3f3d7b3f1f52d6ebe178aa0d
+    new: 0517076efd82217c14f9ce0a65f496aa309d52a0
