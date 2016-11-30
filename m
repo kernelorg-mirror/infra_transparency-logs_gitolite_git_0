@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Wed, 30 Nov 2016 14:37:22 -0000
-Message-Id: <160433834689.22617.18403965368306951212@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 30 Nov 2016 14:43:53 -0000
+Message-Id: <160433834697.22617.9159585030527454099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 3c37d678907cad7f656ff2d3f1d7d9781cf90b58
-    new: 946cb48082b0bbff0bb96b3f816d0327bf409d79
+  - ref: refs/heads/dev.2016.11.29e
+    old: 0000000000000000000000000000000000000000
+    new: d7100358d066cd7d64301a2da161390e9f4aa63f
