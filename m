@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 30 Nov 2016 16:11:21 -0000
-Message-Id: <160433834990.22617.12312028757573105849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 30 Nov 2016 16:20:27 -0000
+Message-Id: <160433834996.22617.4932252291896745674@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 0fabf6d573c7d95f3f3d7b3f1f52d6ebe178aa0d
-    new: 0517076efd82217c14f9ce0a65f496aa309d52a0
-  - ref: refs/heads/rcu/next
-    old: 0fabf6d573c7d95f3f3d7b3f1f52d6ebe178aa0d
-    new: 0517076efd82217c14f9ce0a65f496aa309d52a0
+  - ref: refs/heads/efi-lock-down
+    old: ec2c36623656603e61e4c0766185004827ca043a
+    new: 4fbdbd27529fa5d9173d67f5bdb5fb11c683bacd
+  - ref: refs/tags/efi-lock-down-20161125
+    old: 0000000000000000000000000000000000000000
+    new: 604f798262b1b40f8a3729ecb025d2ed55b8b451
