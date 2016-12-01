@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 01 Dec 2016 04:21:38 -0000
-Message-Id: <160433836878.22617.9531076394850691402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 01 Dec 2016 04:57:21 -0000
+Message-Id: <160433836889.22617.17747608265110204462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 6513ae48330f2d8d32ccfffbfbb4811d560c33ce
-    new: 4a3b939cfc454b1284e9d74cd6c278091f925464
+    old: bd9e1883eeefa8ae4f8256cd45033c8e6604c227
+    new: f21698095bb1a888fd904272d86cd3a01606294f
