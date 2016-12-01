@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 01 Dec 2016 09:49:33 -0000
-Message-Id: <160433837075.22617.8529493116454799066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Thu, 01 Dec 2016 09:53:53 -0000
+Message-Id: <160433837086.22617.11522361770483733055@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/clk-renesas-for-v4.11
-    old: 0a20acfb8f41add5a4c009308d707fe80aa12d1f
-    new: bb71141cf5565b6c90cc961f15a041b89d929c2c
-  - ref: refs/heads/sh-pfc-for-v4.11
-    old: 3e35ea241d9c1d38e53f3b15229a9c9563253b5c
-    new: e2ab2d2650b28894190eae6a1a02519f8f900071
+  - ref: refs/heads/overlayfs-next
+    old: f5b9f1e5ee46633a543a2f8f480b00fce52796fd
+    new: 230366f3cf58dd5dc1c9a86e166c8108403870ba
+  - ref: refs/heads/overlayfs-rorw
+    old: 20e19a5daf11f00889791e79bfa19bc42b3f7e22
+    new: f46b9eb1edb86f97bc1eb1b1849182a5888d52d7
