@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 01 Dec 2016 13:24:46 -0000
-Message-Id: <160433837268.22617.9965443932258762079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 01 Dec 2016 13:29:03 -0000
+Message-Id: <160433837279.22617.17759010342670772638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/ti/4.4-pull
-    old: bc97caabc4c70f818f84ae0e3466513055c01ded
-    new: 58179de7e2b9ffcd2910016279bd57936bbefc74
+  - ref: refs/heads/xhci-cleanup
+    old: 11affc1700a460f289a6ac90ae4821429799f28a
+    new: daced155589c469712756c8ec7c2762b1340985f
