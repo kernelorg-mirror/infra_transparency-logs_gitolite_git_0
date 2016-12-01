@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 01 Dec 2016 10:31:15 -0000
-Message-Id: <160433837133.22617.17977113836313623168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Thu, 01 Dec 2016 10:34:34 -0000
+Message-Id: <160433837143.22617.14481876604291778739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/xhci-cleanup
-    old: 38beb2ab3c1cae49a455476705449ce072258295
-    new: 0bd0469ca4429375b76171d6fffac56f5f151e02
+  - ref: refs/heads/net-next-ipsec-offload-api5
+    old: df2b27d95410c73fa8c3d539d6f8999fcd5d4b17
+    new: 6551394a164a7cf5d789066226834b9463a3cf27
