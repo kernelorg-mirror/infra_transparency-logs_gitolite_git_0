@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-edac
-Date: Thu, 01 Dec 2016 11:50:01 -0000
-Message-Id: <160433837212.22617.18882618742606752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Thu, 01 Dec 2016 11:53:07 -0000
+Message-Id: <160433837219.22617.247738898045137926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-edac
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/linux_next
-    old: dce5d2c614c83cdd9550b32ec77b5f6468f7535b
-    new: 5f21dbd4823fa0e74d7251ea5b04d66307f49af1
+  - ref: refs/heads/for-mfd-next
+    old: b56ded9282ab3f8b7ec2fc40f615554db6e815a0
+    new: 93559191e71bc0f862638b0a9644d4592452a5db
