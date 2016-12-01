@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 01 Dec 2016 09:54:20 -0000
-Message-Id: <160433837095.22617.16136236512272167339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 01 Dec 2016 09:59:05 -0000
+Message-Id: <160433837106.22617.4237479112310101787@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/overlayfs-constino
-    old: d0d0513ba0f17a37fde68544f0574a854587d68d
-    new: 1ef7e5f5301693d1aa166d7a6350e00708c51b7f
+  - ref: refs/heads/drm/du/hdmi-runtimepm
+    old: 0000000000000000000000000000000000000000
+    new: 842d7f22d8c44fa9915f90e2e01e4b24b4bc77e9
