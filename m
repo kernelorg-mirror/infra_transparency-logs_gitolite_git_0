@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 01 Dec 2016 23:50:02 -0000
-Message-Id: <160433837969.22617.12302597647569592650@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/misc-tests
+Date: Fri, 02 Dec 2016 00:06:07 -0000
+Message-Id: <160433837978.22617.9378097313690179004@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: luto
+repo: pub/scm/linux/kernel/git/luto/misc-tests
 changes:
-  - ref: refs/heads/for-4.11/blk-mq-legacy-sched
-    old: 0000000000000000000000000000000000000000
-    new: 9485fb9023406b314535206b1a1c3b9afe4f1b20
+  - ref: refs/heads/master
+    old: d1342d248f3685dba7dfd305750571a1df214ee5
+    new: c2313490ee0c7e97c7c815242852982bb94a85fb
