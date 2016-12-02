@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 02 Dec 2016 18:50:02 -0000
-Message-Id: <160433838957.22617.15155424395940695518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 02 Dec 2016 18:53:46 -0000
+Message-Id: <160433838968.22617.8280226560668960266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-4.11/blk-mq-legacy-sched
-    old: c5d96d8dbdd5776c5728b94358fa8725382e09fc
-    new: c8e526afbba6cc674891ab2be6cacb1df96e1010
+  - ref: refs/heads/master
+    old: 9bd813da24cd49d749911d7fdc0e9ae9a673d746
+    new: 8c4799ac799665065f9bf1364fd71bf4f7dc6a4a
