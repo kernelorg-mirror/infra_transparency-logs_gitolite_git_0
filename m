@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 04 Dec 2016 06:35:05 -0000
-Message-Id: <160433839820.22617.9497668390832636732@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sun, 04 Dec 2016 08:57:38 -0000
+Message-Id: <160433839827.22617.12342123458416470425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 083ff5827b603f2d646d20a20086fa55aa89b1c1
-    new: adcc60c6bf6aa10eb54309b712c1359bb4216eb4
+  - ref: refs/heads/arm-crc-v2
+    old: 0000000000000000000000000000000000000000
+    new: 94febcba81234ec5935d5d731c97dba0281d40ae
