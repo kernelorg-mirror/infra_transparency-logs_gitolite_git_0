@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 04 Dec 2016 14:14:43 -0000
-Message-Id: <160433839947.22617.16631157795839139108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Sun, 04 Dec 2016 14:39:59 -0000
+Message-Id: <160433839956.22617.1148593873187321303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: eguan
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: b05ce7d8ed9d8f8cd3dcbc2e73c6c0698543c545
-    new: 42fcc6ecbc9d04a743f1a4e9145744487dcbe4f8
+  - ref: refs/heads/master
+    old: cedbce21fa80a526f65e83e69dcc379d719092ed
+    new: 276b7ca4fd90f6332e69d0cf9a3eac08e2f5d424
