@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sun, 04 Dec 2016 12:07:16 -0000
-Message-Id: <160433839899.22617.4801016345874680317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sun, 04 Dec 2016 12:58:58 -0000
+Message-Id: <160433839908.22617.11881215277379406248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: e5517c2a5a49ed5e99047008629f1cd60246ea0e
-    new: 0cb65c83304a341b9d09678448d7c8b550689531
+  - ref: refs/heads/perf/fixes_4
+    old: 6a6f6c8c0e37e840eb9f54b511d05d5a953ba7dc
+    new: 0000000000000000000000000000000000000000
