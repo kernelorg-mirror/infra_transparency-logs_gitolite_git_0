@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Mon, 05 Dec 2016 14:02:33 -0000
-Message-Id: <160433840659.22617.4303582331582635381@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Mon, 05 Dec 2016 14:09:02 -0000
+Message-Id: <160433840667.22617.1647555362592971267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 46e96a6fa61f320840888ab3b23df3623eff0691
-    new: b1363291202c8acfd387c0d02d88b704158a62b8
+  - ref: refs/heads/usb-testing
+    old: 66c79319f838df744b062a73c3dcdfd2156b7da7
+    new: b282a118eb4ecb5d32eb022f4bed929531d9925b
