@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 05 Dec 2016 12:09:38 -0000
-Message-Id: <160433840443.22617.6802455715788367082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 05 Dec 2016 12:09:56 -0000
+Message-Id: <160433840453.22617.13131393133393108806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/core
-    old: 109c75afa1cf7c08015f19e354bed581f29f7a94
-    new: b2661e983f5b55d4895673bd5eafa14b1e7c8881
-  - ref: refs/heads/topic/error
-    old: 1b5b42216469b05ef4b5916cb40b127dfab1da88
-    new: 30103b5b6432a51c3822a26dc340e35d91237f39
-  - ref: refs/heads/fix/core
+  - ref: refs/heads/topic/fsl-lpspi
+    old: b88a0deaaf97e394aa63818486b16dbc37273d6d
+    new: d989eed20791534dc624c7b29568b263c67a286f
+  - ref: refs/heads/topic/pxa2xx
     old: 0000000000000000000000000000000000000000
-    new: 1001354ca34179f3db924eb66672442a173147dc
+    new: 6906b0ec5cdef784102e7699807df140eeaba133
