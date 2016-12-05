@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 05 Dec 2016 14:02:20 -0000
-Message-Id: <160433840648.22617.7765590276559095408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 05 Dec 2016 14:02:33 -0000
+Message-Id: <160433840659.22617.4303582331582635381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: cd74da957ba2d03787ede1c22bbb183d9c728aad
-    new: 64df1148876e35e81e91195e01c8197edc66fcc5
+  - ref: refs/heads/master
+    old: 46e96a6fa61f320840888ab3b23df3623eff0691
+    new: b1363291202c8acfd387c0d02d88b704158a62b8
