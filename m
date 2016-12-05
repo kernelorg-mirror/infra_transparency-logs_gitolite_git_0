@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 05 Dec 2016 12:13:01 -0000
-Message-Id: <160433840481.22617.2809040251234047756@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 05 Dec 2016 12:21:31 -0000
+Message-Id: <160433840488.22617.2080610206200482750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: 870edd7a2d0ec5ada9c3183857282e62146e56c5
-    new: 3e6c7602da9f42e090c3b4fcdfac4e7ffbc83580
-  - ref: refs/tags/for-linus
-    old: 183a6b788ce37c1afb42d13597b45c5fd4ddd379
-    new: 730ca711273778e125b368efeca9311b11e62b89
+  - ref: refs/heads/devel
+    old: 5e8c74e0eacab781df1eb1583e7a779a08777d05
+    new: 4ba3cf84fbb0ea3cd3d07a406d92f628280c1e3c
+  - ref: refs/tags/renesas-devel-20161205-v4.9-rc8
+    old: 0000000000000000000000000000000000000000
+    new: bbf364cbe4e1be1fa1460bdbb8562904e4ad76d2
+  - ref: refs/tags/v4.9-rc8
+    old: 0000000000000000000000000000000000000000
+    new: a9b7e3f1eada90250a6b2ab2ef3e0a846cb16831
