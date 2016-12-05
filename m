@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Mon, 05 Dec 2016 22:53:17 -0000
-Message-Id: <160433841383.22617.14218897818104634023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 05 Dec 2016 22:56:47 -0000
+Message-Id: <160433841390.22617.4696437055085092110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/v4.10/integ
-    old: 0000000000000000000000000000000000000000
-    new: 08372dd4b91d751aeea1d2bd62b3180bfd2b2006
+  - ref: refs/heads/x86/boot-backport
+    old: e0022be5c4b69b8e5281ea0712a3059e89c0130f
+    new: 0000000000000000000000000000000000000000
