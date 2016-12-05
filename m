@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Mon, 05 Dec 2016 01:07:31 -0000
-Message-Id: <160433840119.22617.11582599479838399802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Mon, 05 Dec 2016 02:19:45 -0000
+Message-Id: <160433840129.22617.1237426914454570757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/for_4.10/net-next/rds
-    old: 0000000000000000000000000000000000000000
-    new: 35b76a2744f63f936a8b2e5c306d47618883144b
+  - ref: refs/heads/master
+    old: 43c4f67c966deb1478dc9acbf66ab547287d530f
+    new: 3e5de27e940d00d8d504dfb96625fb654f641509
+  - ref: refs/heads/next
+    old: c02e0349d7e9eec8a6414840dd34b8d26e0c047b
+    new: ff45000fcb56b5b0f1a14a865d3541746d838a0a
+  - ref: refs/heads/test
+    old: a51efb7de5d0ea00add935ea21913c7d7acf0368
+    new: ff45000fcb56b5b0f1a14a865d3541746d838a0a
