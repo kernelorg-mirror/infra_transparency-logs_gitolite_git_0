@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 06 Dec 2016 02:58:06 -0000
-Message-Id: <160433841616.22617.4223595520627578925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Tue, 06 Dec 2016 03:04:16 -0000
+Message-Id: <160433841624.22617.6877784676508093751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/for-next
-    old: e3cb0e47b9233a42f8c5865ad748666b6bbbc12f
-    new: 84a261ff76544a7968e184eac4213b24e8bbd81a
+  - ref: refs/heads/perf/timehist-idle-v1
+    old: 0000000000000000000000000000000000000000
+    new: 3bd548aab52773236eab91aba16f409b40e9b0eb
