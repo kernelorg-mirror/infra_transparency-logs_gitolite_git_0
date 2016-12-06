@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/marex/linux-2.6
-Date: Tue, 06 Dec 2016 02:12:35 -0000
-Message-Id: <160433841586.22617.2102389231724338223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Tue, 06 Dec 2016 02:17:43 -0000
+Message-Id: <160433841593.22617.17681288415977912815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: marex
-repo: pub/scm/linux/kernel/git/marex/linux-2.6
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/drm-next/mxsfb
+  - ref: refs/heads/vtime/acc
     old: 0000000000000000000000000000000000000000
-    new: 45d59d704080cc0c914b7cff24ccf19f12b9ce23
+    new: ee6c393b212193bc01818c7cf4ae9cba3f469f00
