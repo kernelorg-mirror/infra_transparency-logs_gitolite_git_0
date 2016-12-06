@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 06 Dec 2016 13:50:21 -0000
-Message-Id: <160433842069.22617.13126402134842095300@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 06 Dec 2016 13:55:23 -0000
+Message-Id: <160433842078.22617.18240202771104130077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/next
-    old: ffcb09f27f46ea21305c7846de1fd3b76e4e6a6f
-    new: 57d1da871b85c3a79e070d5cfc5ccb554ed839c4
+  - ref: refs/heads/perf/core
+    old: 34c4a42791bbc455e65a15d12dcd0b6b3c52ad13
+    new: a29d0b03701991b52de50c078842c3c0129c7fa4
