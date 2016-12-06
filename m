@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Tue, 06 Dec 2016 11:02:50 -0000
-Message-Id: <160433841920.22617.17476304300573353542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 06 Dec 2016 11:07:57 -0000
+Message-Id: <160433841930.22617.8473670215341812411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 230366f3cf58dd5dc1c9a86e166c8108403870ba
-    new: 0e7e8fd1c78dd148e6f21746b058ae500a8c7951
+  - ref: refs/heads/arm64/standalone.h
+    old: 559f97365362ed9e96f594200020379df46630d8
+    new: 393cace454bc170b5a006fe0f27e5e315213a4c6
