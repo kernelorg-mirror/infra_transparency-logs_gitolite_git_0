@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Tue, 06 Dec 2016 17:27:27 -0000
-Message-Id: <160433842535.22617.15403411364329177703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 06 Dec 2016 17:35:08 -0000
+Message-Id: <160433842543.22617.15372111866809515433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/dm-integrity
-    old: ee96ce0308dc81965936a30adc50fd2a01d7841f
-    new: 82e4b2a3325c3e0238c8fb718c6a698f6351dc78
+  - ref: refs/heads/master
+    old: 10d20bd25e06b220b1d816228b036e367215dc60
+    new: bc3913a5378cd0ddefd1dfec6917cc12eb23a946
