@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 07 Dec 2016 18:42:56 -0000
-Message-Id: <160433843885.22617.4125269359361966006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 07 Dec 2016 18:44:25 -0000
+Message-Id: <160433843893.22617.17767572266611887234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/perf-urgent-for-linus
-    old: 033ac60c7f21f9996a0fab2fd04f334afbf77b33
-    new: 8fc31ce8896fc3cea1d79688c8ff950ad4e73afe
+  - ref: refs/heads/master
+    old: a1f5315ce4e1700e65255c617561aa7d8f09a729
+    new: 25e3e84b183a2c25b1e8303f815a6aa5bf78358a
