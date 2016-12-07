@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
-Date: Wed, 07 Dec 2016 14:14:17 -0000
-Message-Id: <160433843554.22617.2172271242085471051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 07 Dec 2016 14:28:13 -0000
+Message-Id: <160433843561.22617.9546550845174449148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/mfleming/efi
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: c99747f45ea976fac542766cf5b18faaff730221
-    new: da4ee7a04d5b3dfa3d0c5bf9795d33ee05a8f9c4
+  - ref: refs/heads/devel
+    old: 3a037cf0767fa3bef990f1528fa0b3ae07be9b04
+    new: 866fc798ec891961599fb2cd17bf229c4581f6b2
