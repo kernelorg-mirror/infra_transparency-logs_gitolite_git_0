@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Wed, 07 Dec 2016 12:54:33 -0000
-Message-Id: <160433843447.22617.8933264709005333839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 07 Dec 2016 12:58:03 -0000
+Message-Id: <160433843456.22617.4150954391212226893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/efi-secure-boot
-    old: 81bf6e151b5bc5270666d57070999b0c3e41308a
-    new: eada0243f0b8fc21588a21c564187219dee03e3c
-  - ref: refs/tags/efi-secure-boot-20161207-2
-    old: 0000000000000000000000000000000000000000
-    new: d9baf3160a14d27caebe9886ec9dc5e4667783ed
+  - ref: refs/heads/testing
+    old: 2258d927a691ddd2ab585adb17ea9f96e89d0638
+    new: d4aea20d889e05575bb331a3dadf176176f7d631
