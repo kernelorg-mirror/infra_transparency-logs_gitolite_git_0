@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Wed, 07 Dec 2016 15:03:08 -0000
-Message-Id: <160433843591.22617.17535061011605530311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 07 Dec 2016 15:04:17 -0000
+Message-Id: <160433843600.22617.939417630285412650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/devel
-    old: 866fc798ec891961599fb2cd17bf229c4581f6b2
-    new: f821444508743a3e56320d0cb2b8c4603637660c
+  - ref: refs/heads/efi-lock-down
+    old: 4fbdbd27529fa5d9173d67f5bdb5fb11c683bacd
+    new: b194ef869ff73a87e39d24e97ce4a2a46a26641f
+  - ref: refs/heads/hwparam
+    old: ced7d344b53b5a89e35135d51459e93feb49f59e
+    new: 3b3d8a76b6ef40e9d4fbd11008217c285cb10de0
