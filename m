@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Wed, 07 Dec 2016 16:23:26 -0000
-Message-Id: <160433843708.22617.8027107791745910105@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 07 Dec 2016 16:31:01 -0000
+Message-Id: <160433843715.22617.16489756444517836796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 3c473979c7873bfab64c7d60a65b70a504bf1b19
-    new: 6aa1f1b3becf09bd92f05b66f7cdc7b62be629d7
+  - ref: refs/heads/pci/ecam
+    old: 772d256b97a46bf534b2cdea5edfafaf2f26e4b0
+    new: 5d06f9125ec00215fa59b789491fdd51186a4ee1
