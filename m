@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 07 Dec 2016 00:50:03 -0000
-Message-Id: <160433842841.22617.3232246923550636903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Wed, 07 Dec 2016 01:02:04 -0000
+Message-Id: <160433842850.22617.17073200208586938174@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: bwh
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/blk-mq-sched
-    old: 84c827170946cbcc9b611d219f250ce5da55d3a8
-    new: 1c4c06549e89f24a20edda4a72550b795e4b1e78
+  - ref: refs/heads/master
+    old: 91ddce492dc0a6a718396e0c79101087134f622d
+    new: 4b9559fb0565f582a21a4070a81a3b6a7d77610b
