@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/scripts-gdb
-Date: Thu, 08 Dec 2016 12:34:52 -0000
-Message-Id: <160433844529.22617.3186670279937694584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 08 Dec 2016 12:45:49 -0000
+Message-Id: <160433844540.22617.14160473917404167065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/scripts-gdb
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/master
-    old: 47ef4ad2684d380dd6d596140fb79395115c3950
-    new: 318c8932ddec5c1c26a4af0f3c053784841c598e
+  - ref: refs/heads/xhci-cleanup
+    old: 15bc81f9134deb9ad31e30031f6ab631e244bb32
+    new: bec384fc66a85c6fb52a6f4528417451332418e5
