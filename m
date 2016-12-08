@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 08 Dec 2016 13:04:01 -0000
-Message-Id: <160433844551.22617.706886711649051937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 08 Dec 2016 13:22:17 -0000
+Message-Id: <160433844562.22617.13680515850319235328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/arm-chacha20-neon
-    old: 14dddc593c86fee91cf05bc3a3c026193831e02f
-    new: 457e879a7de7208bd473a59a9b49eb26ab068e95
+  - ref: refs/tags/for-chris-4.10-cleanups-tag
+    old: 0000000000000000000000000000000000000000
+    new: 88521c28123eadfc261a25515387790d36af98bb
