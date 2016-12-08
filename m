@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 08 Dec 2016 12:31:26 -0000
-Message-Id: <160433844518.22617.13064310133495490664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/scripts-gdb
+Date: Thu, 08 Dec 2016 12:34:52 -0000
+Message-Id: <160433844529.22617.3186670279937694584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/scripts-gdb
 changes:
-  - ref: refs/heads/next
-    old: 6b11e70bb72c5bfbd7d1544518d26d4b1100aae1
-    new: ba1d0cf0714dfbed53c387e5869fa351c7cc29c1
+  - ref: refs/heads/master
+    old: 47ef4ad2684d380dd6d596140fb79395115c3950
+    new: 318c8932ddec5c1c26a4af0f3c053784841c598e
