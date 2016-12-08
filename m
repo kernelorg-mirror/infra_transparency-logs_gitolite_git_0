@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Thu, 08 Dec 2016 12:07:38 -0000
-Message-Id: <160433844452.22617.8986127568533029294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 08 Dec 2016 12:13:16 -0000
+Message-Id: <160433844463.22617.10451144408442610503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/tags/omapdrm-4.10-fixes
-    old: 0000000000000000000000000000000000000000
-    new: d5c79a2d825844e63e81d1f9743231fb2b793e05
+  - ref: refs/heads/master
+    old: 48a992727d82cb7db076fa15d372178743b1f4cd
+    new: 678b5c6b22fed89a13d5b2267f423069a9b11c80
