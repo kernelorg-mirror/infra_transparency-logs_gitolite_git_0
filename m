@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Thu, 08 Dec 2016 12:18:13 -0000
-Message-Id: <160433844507.22617.4032377973321516311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Thu, 08 Dec 2016 12:31:26 -0000
+Message-Id: <160433844518.22617.13064310133495490664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/dm-integrity
-    old: d25b967a66bb985961b41c2ba5a0b8f09ccccdf2
-    new: d87e055746c414b5b3ea17799ee07f8516903092
+  - ref: refs/heads/next
+    old: 6b11e70bb72c5bfbd7d1544518d26d4b1100aae1
+    new: ba1d0cf0714dfbed53c387e5869fa351c7cc29c1
