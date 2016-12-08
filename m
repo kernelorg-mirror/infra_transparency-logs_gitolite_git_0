@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Thu, 08 Dec 2016 15:11:26 -0000
-Message-Id: <160433844657.22617.10855642106386491915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Thu, 08 Dec 2016 15:17:29 -0000
+Message-Id: <160433844665.22617.6721311424628467542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/master
-    old: 8f679ed88f8860206edddff725e2749b4cdbb0e8
-    new: 5fccd64aa44829f87997e3342698ef98862adffd
+  - ref: refs/heads/for-next
+    old: 476080a79367b950cb860ccf8a3a53fd24f6cccc
+    new: 94b0f3d623a0a1685038d491a7c391ccb31eccbf
