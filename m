@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 08 Dec 2016 04:22:25 -0000
-Message-Id: <160433844260.22617.7445062535189671107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Thu, 08 Dec 2016 05:47:27 -0000
+Message-Id: <160433844266.22617.1152304456450712849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/heads/master
-    old: 7677a1fb120607c6a4cdde89a8eb7cf1c5eceebb
-    new: 6c6ea1d83636135d7c22887d750882a402900dc7
-  - ref: refs/tags/next-20161208
-    old: 0000000000000000000000000000000000000000
-    new: 49c66f9f289cb02121f4415ae77d3b3aa5071e8b
+  - ref: refs/heads/for-kernelci
+    old: 164ad6c0c6a5200eae99a7ac23554f33542f465b
+    new: 1e9d9b66d04fd8b4cd4eace459b19c71b4fb86fc
