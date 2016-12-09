@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Fri, 09 Dec 2016 09:54:49 -0000
-Message-Id: <160433845574.22617.618668417863177575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 09 Dec 2016 09:56:26 -0000
+Message-Id: <160433845580.22617.17126177559317125194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/tags/usb-serial-4.10-rc1-2
-    old: 0000000000000000000000000000000000000000
-    new: 17a974921b49d5e6e59b3dd7c449d367287fb4c1
+  - ref: refs/heads/sh-pfc-for-v4.11
+    old: be62ec312ebc7454c02ba84360b7bf174fc0c482
+    new: abd8eec6091baaa6466768af01cc2ddcc8daa480
