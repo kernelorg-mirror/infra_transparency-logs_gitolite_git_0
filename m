@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 09 Dec 2016 16:17:50 -0000
-Message-Id: <160433845968.22617.14944775223536139847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
+Date: Fri, 09 Dec 2016 16:23:09 -0000
+Message-Id: <160433845975.22617.12374669884972398100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux
 changes:
-  - ref: refs/heads/linux-4.8.y
-    old: 90a7ba301e2b85259a78e2ba59be81cc47a40f2a
-    new: 2d3d93845739e0d0a40f7340a4300c608c35f525
+  - ref: refs/heads/for_4.10/net-next/rds_v3
+    old: 0000000000000000000000000000000000000000
+    new: e225c32747a49deb89ad09691f9655284afd7921
