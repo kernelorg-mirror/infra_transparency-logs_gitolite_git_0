@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Fri, 09 Dec 2016 13:59:47 -0000
-Message-Id: <160433845816.22617.16854857234540725363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 09 Dec 2016 14:23:19 -0000
+Message-Id: <160433845824.22617.6908294335163578654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/dm-integrity
-    old: d87e055746c414b5b3ea17799ee07f8516903092
-    new: 699c84a41fc8d6024ef78caaab8bd13d30707adc
+  - ref: refs/heads/master
+    old: 3a354a71df55786eec4b8bd9828a7c1d43c01ed9
+    new: c64b4d9e8dc3e36672061f39a9dba19ad0fb1ef1
