@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sun, 11 Dec 2016 21:37:30 -0000
-Message-Id: <160433847124.22617.10451817897134579962@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Sun, 11 Dec 2016 22:02:44 -0000
+Message-Id: <160433847135.22617.15093844359852917526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/arm64-aes-neonbs
-    old: 0000000000000000000000000000000000000000
-    new: b3aeb3680c79ef05bdce16a3f652fdd9dd1533eb
+  - ref: refs/heads/master
+    old: 810ac7b7558d7830e72d8dbf34b851fce39e08b0
+    new: 69973b830859bc6529a7a0468ba0d80ee5117826
