@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 12 Dec 2016 22:40:14 -0000
-Message-Id: <160433849093.22617.14002172966071222542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 12 Dec 2016 22:46:20 -0000
+Message-Id: <160433849106.22617.6246379959672202298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 96d663ad34f1def5c41a8fe656c15d5c312dffe2
-    new: a79f17bf3bfa20b83424c2301de092bdcfbaaea4
+  - ref: refs/heads/bleeding-edge
+    old: f0fce108d91e53576b787cd3bab5ec3f61d56495
+    new: 7ef1b17da57a61406f2931451880b03a722261b2
