@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Mon, 12 Dec 2016 20:17:44 -0000
-Message-Id: <160433848846.22617.10442517089498465669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Mon, 12 Dec 2016 20:25:30 -0000
+Message-Id: <160433848854.22617.15621203918724057651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/dev-test
-    old: e8768a998d1be863f72f177416543b3877633e3a
-    new: d466dea52f3c2db596726d218b31573df8e7b310
+  - ref: refs/heads/for-linus
+    old: 3a8db79889ce16930aff19b818f5b09651bb7644
+    new: 26c1ec2fe410ba861f15ebbfc9f44f907a41b6ff
