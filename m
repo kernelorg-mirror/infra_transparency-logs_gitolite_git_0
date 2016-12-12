@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 12 Dec 2016 06:48:26 -0000
-Message-Id: <160433847369.22617.10637794032888580442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Mon, 12 Dec 2016 07:03:39 -0000
+Message-Id: <160433847381.22617.2446444516978260728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/core-rcu-for-linus
-    old: 2d8fbcd13ea1d0be3a7ea5f20c3a5b44b592e79c
-    new: af91a81131aee3e233a977632a23b839857a327b
+  - ref: refs/heads/master
+    old: a37102dcd7ec71f6f6a00b1ad770c3bde3af3c18
+    new: 69973b830859bc6529a7a0468ba0d80ee5117826
