@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Mon, 12 Dec 2016 08:07:21 -0000
-Message-Id: <160433847535.22617.14134483057931154153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 12 Dec 2016 08:08:01 -0000
+Message-Id: <160433847542.22617.4188333508432566926@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 844d36ae807d2f24b612abfcde85cb0dedc6ac62
-    new: 1e344e03a84418be570ee97570d7c0a8726c9e62
+  - ref: refs/heads/locking-core-for-linus
+    old: 08645077b7f9f7824dbaf1959b0e014a894c8acc
+    new: 11f254dbb3a2e3f0d8552d0dd37f4faa432b6b16
