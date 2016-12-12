@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 12 Dec 2016 15:48:11 -0000
-Message-Id: <160433848348.22617.8736608641388681822@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Mon, 12 Dec 2016 15:49:02 -0000
+Message-Id: <160433848355.22617.4046632519801452113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/pci/pm
-    old: 68db9bc814362e7f24371c27d12a4f34477d9356
-    new: c931225480aeabc6f867f2c1dea3738b3e1622a4
+  - ref: refs/heads/master
+    old: 9b836702bf86e46149d771527ae844f90efb66c8
+    new: 2090ee88807dfd45ce4beead151258cf27f57e17
