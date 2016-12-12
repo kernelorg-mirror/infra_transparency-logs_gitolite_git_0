@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Mon, 12 Dec 2016 11:48:47 -0000
-Message-Id: <160433847992.22617.15332761049453387237@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 12 Dec 2016 11:59:57 -0000
+Message-Id: <160433848004.22617.13535579753443507854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/edac_for_4.10
-    old: 0000000000000000000000000000000000000000
-    new: 4c8a6f7db0bcfb5f216347bfddfc27ba8121748b
+  - ref: refs/heads/fix/zte
+    old: 1001354ca34179f3db924eb66672442a173147dc
+    new: 0000000000000000000000000000000000000000
