@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 12 Dec 2016 12:43:23 -0000
-Message-Id: <160433848111.22617.11193001779920429157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Mon, 12 Dec 2016 13:48:31 -0000
+Message-Id: <160433848121.22617.1674638576982155338@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/master
-    old: a37102dcd7ec71f6f6a00b1ad770c3bde3af3c18
-    new: 69973b830859bc6529a7a0468ba0d80ee5117826
+  - ref: refs/heads/for-usb-linus
+    old: 1bfd7630c30e42234a2bbdaac1cb2a54a698867f
+    new: 28d338fd07ad6290090adf4ebcb27b3c63985d4b
