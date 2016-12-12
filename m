@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 12 Dec 2016 08:08:01 -0000
-Message-Id: <160433847542.22617.4188333508432566926@gitolite.kernel.org>
+Date: Mon, 12 Dec 2016 08:18:07 -0000
+Message-Id: <160433847549.22617.6435009742605381283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/locking-core-for-linus
-    old: 08645077b7f9f7824dbaf1959b0e014a894c8acc
-    new: 11f254dbb3a2e3f0d8552d0dd37f4faa432b6b16
+  - ref: refs/heads/mm-pat-for-linus
+    old: f6e45661f9be546811b62b2b01f32f4bf0c436c0
+    new: 308a047c3f6b61cc4007c0051fe420197ea58f86
