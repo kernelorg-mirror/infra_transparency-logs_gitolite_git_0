@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Mon, 12 Dec 2016 15:06:35 -0000
-Message-Id: <160433848216.22617.13912928996814420430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 12 Dec 2016 15:08:44 -0000
+Message-Id: <160433848226.22617.1752788010190915465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/mmc-v4.10
+  - ref: refs/heads/renesas/topic/sdhi-hs200
     old: 0000000000000000000000000000000000000000
-    new: 56df863e7c66f0687f97b7536804c2591c80b378
-  - ref: refs/tags/v4.9
-    old: 0000000000000000000000000000000000000000
-    new: b05b1307892247c76ad6dc3f59921736279a347b
+    new: 9f9bc225f2ada33944f95d928a9a9190b7497e33
