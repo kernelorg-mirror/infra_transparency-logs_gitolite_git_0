@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 12 Dec 2016 06:37:24 -0000
-Message-Id: <160433847335.22617.14913300477957193766@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 12 Dec 2016 06:46:59 -0000
+Message-Id: <160433847346.22617.11886672311085068271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 4a71e4389b1f8bbf02f43522c234143fd571dcb8
-    new: b11a0cf861d7de4cd5f7596e02cfdb6ee09ea1f4
-  - ref: refs/tags/next-20161212
-    old: 0000000000000000000000000000000000000000
-    new: 413c8c7a8bca82ccd652f20759d4cf99f49a7ef1
-  - ref: refs/tags/v4.9
-    old: 0000000000000000000000000000000000000000
-    new: b05b1307892247c76ad6dc3f59921736279a347b
+  - ref: refs/heads/locking/core
+    old: f4ec57b632fe15ed7a355099cb96ed4b647416de
+    new: 11f254dbb3a2e3f0d8552d0dd37f4faa432b6b16
+  - ref: refs/heads/perf/core
+    old: 080c25914e6db40c5d7606d22fd592ae3d8c3e59
+    new: b0c1ef52959582144bbea9a2b37db7f4c9e399f7
+  - ref: refs/heads/sched/core
+    old: 8fb9dcbdc3619741c10c573199d804161c34c89a
+    new: 6b94780e45c17b83e3e75f8aaca5a328db583c74
