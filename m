@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
-Date: Mon, 12 Dec 2016 18:32:42 -0000
-Message-Id: <160433848599.22617.13070179416575390353@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 12 Dec 2016 18:33:26 -0000
+Message-Id: <160433848609.22617.3137820509297389953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/percpu
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: 1a1891d762d6e64daf07b5be4817e3fbb29e3c59
-    new: 8fa3b6f9392bf6d90cb7b908e07bd90166639f0a
+  - ref: refs/heads/crypto
+    old: a14c4fe1bcd68066de112622675a8ee7181a7fc6
+    new: 8d2f6ad7e7f295c6b25d1dce6099e6b2bdf2a7b2
