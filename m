@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Tue, 13 Dec 2016 14:31:58 -0000
-Message-Id: <160433850078.22617.1245193280671957213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mtk/keyutils
+Date: Tue, 13 Dec 2016 14:35:42 -0000
+Message-Id: <160433850085.22617.13987495976568230231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: mtk
+repo: pub/scm/linux/kernel/git/mtk/keyutils
 changes:
-  - ref: refs/heads/next
-    old: c461265679ce934c26339897bba2ff5c2120262f
-    new: 22f6592b23ef8a0c09283bcb13087340721e1154
+  - ref: refs/heads/mtk_fixes
+    old: 3a08c2963f81d7d6b5e20a7f28a4ae345e82f0ba
+    new: 0000000000000000000000000000000000000000
