@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 13 Dec 2016 14:23:51 -0000
-Message-Id: <160433850071.22617.8848900772306594960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 13 Dec 2016 14:31:58 -0000
+Message-Id: <160433850078.22617.1245193280671957213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/arm64-aes-neonbs
-    old: 9676e5eae68a66ce3d63ff985211fc84b8bacd2f
-    new: c2e90df089134fa74b33602fab0bc0357cbf854a
+  - ref: refs/heads/next
+    old: c461265679ce934c26339897bba2ff5c2120262f
+    new: 22f6592b23ef8a0c09283bcb13087340721e1154
