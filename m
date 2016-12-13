@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 13 Dec 2016 15:28:45 -0000
-Message-Id: <160433850238.22617.6387933438242732092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Tue, 13 Dec 2016 15:30:56 -0000
+Message-Id: <160433850249.22617.11536584774481318374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/master
-    old: fea29229f3dc1d22c00f5e6eb9559e04041d60f1
-    new: 2cd36be5ff5249a442f391e0316cf31b4521e2ee
+  - ref: refs/heads/for-next
+    old: 94b0f3d623a0a1685038d491a7c391ccb31eccbf
+    new: 744606c76c4a3a73eb34d21f265013426426c4b5
