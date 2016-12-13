@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 13 Dec 2016 15:39:30 -0000
-Message-Id: <160433850280.22617.14083264019728883201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lftan/nios2
+Date: Tue, 13 Dec 2016 15:43:10 -0000
+Message-Id: <160433850289.22617.2718688799703082430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: lftan
+repo: pub/scm/linux/kernel/git/lftan/nios2
 changes:
-  - ref: refs/heads/master
-    old: 8fa3b6f9392bf6d90cb7b908e07bd90166639f0a
-    new: a220871be66f99d8957c693cf22ec67ecbd9c23a
+  - ref: refs/tags/nios2-v4.10-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 037cbee06f5ae612152e906f7c3c230a02f6502e
