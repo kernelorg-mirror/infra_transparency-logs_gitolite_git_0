@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 13 Dec 2016 02:34:05 -0000
-Message-Id: <160433849523.22617.17137958072288035434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
+Date: Tue, 13 Dec 2016 03:20:56 -0000
+Message-Id: <160433849529.22617.2043863646202185280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: rzhang
+repo: pub/scm/linux/kernel/git/rzhang/linux
 changes:
-  - ref: refs/heads/crypto
-    old: 8d2f6ad7e7f295c6b25d1dce6099e6b2bdf2a7b2
-    new: f87b45688cd0f7b4f4947505768b17fdb62a5a67
+  - ref: refs/heads/next
+    old: 9245ac20d829dd3af164eb0e04d72d53939e88dd
+    new: 0faf7dd5a947006978b549dfe29a01b710becf4a
