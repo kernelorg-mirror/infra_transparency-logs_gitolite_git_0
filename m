@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 13 Dec 2016 08:31:41 -0000
-Message-Id: <160433849648.22617.1714162585616145626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 13 Dec 2016 08:34:08 -0000
+Message-Id: <160433849656.22617.2707215438476055658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/fbdev-4.10
-    old: 0000000000000000000000000000000000000000
-    new: 5ca4a04c306b5caf5c8a397c51f5c7bd9abf833f
+  - ref: refs/heads/master
+    old: ff1203e5c20214961d3c43b64b46bac76877f796
+    new: 330e88474e795278afdbdcc7abab81a4a0e0b9ef
