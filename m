@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 14 Dec 2016 00:42:33 -0000
-Message-Id: <160433851139.22617.15763089319682898061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 14 Dec 2016 00:42:39 -0000
+Message-Id: <160433851146.22617.13382898682436317011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: a47b7c1ee0ff8bbb40731f3236cb7e6e02b49e44
-    new: 02cf5abb4d9e4cae16344a1c81c8ba806dd4a62a
+  - ref: refs/heads/socfpga_for_next_v4.11_dts_part1
+    old: 0000000000000000000000000000000000000000
+    new: 3e8df958d24f91206e9ada5377323b811366c48f
