@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Wed, 14 Dec 2016 09:19:42 -0000
-Message-Id: <160433851484.22617.14046776500197626638@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Wed, 14 Dec 2016 09:25:48 -0000
+Message-Id: <160433851491.22617.1154860228311686211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
   - ref: refs/heads/for-linus
-    old: 380cc42d5a6c98f3ac7ec196b32d79168293501f
-    new: ea4b640c39d86008e17d614ee596f57e9f0cf4b9
+    old: 2992ef29ae01af998399d55ed7c692a2505fb8af
+    new: 59024954a1e7e26b62680e1f2b5725249a6c09f7
