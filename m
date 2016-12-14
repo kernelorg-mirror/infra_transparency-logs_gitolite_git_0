@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Wed, 14 Dec 2016 21:10:51 -0000
-Message-Id: <160433852238.22617.5012301735866674943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 14 Dec 2016 21:11:25 -0000
+Message-Id: <160433852248.22617.2540472321628367461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/tags/test-tag
-    old: 1a66a4f4cbcee4462125ee54341458447757598c
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/4.10/scsi-fixes
+    old: 0000000000000000000000000000000000000000
+    new: d2a145252c52792bc59e4767b486b26c430af4bb
