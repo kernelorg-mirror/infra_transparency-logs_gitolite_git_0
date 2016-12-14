@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 14 Dec 2016 00:42:39 -0000
-Message-Id: <160433851146.22617.13382898682436317011@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Wed, 14 Dec 2016 00:42:50 -0000
+Message-Id: <160433851153.22617.4086707564612635137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/socfpga_for_next_v4.11_dts_part1
+  - ref: refs/heads/for-4.10-rc
     old: 0000000000000000000000000000000000000000
-    new: 3e8df958d24f91206e9ada5377323b811366c48f
+    new: 1eb32280a81463b6e1e38e2d261710e0d7fd5dcf
