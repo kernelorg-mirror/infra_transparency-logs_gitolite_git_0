@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 14 Dec 2016 10:18:13 -0000
-Message-Id: <160433851540.22617.14893864522827792636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Wed, 14 Dec 2016 10:38:41 -0000
+Message-Id: <160433851547.22617.18357579508188984453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/tags/v4.9
-    old: 0000000000000000000000000000000000000000
-    new: b05b1307892247c76ad6dc3f59921736279a347b
-  - ref: refs/tags/v4.9-rc8
-    old: 0000000000000000000000000000000000000000
-    new: a9b7e3f1eada90250a6b2ab2ef3e0a846cb16831
+  - ref: refs/heads/master
+    old: 04b46fbdea5e31ffd745a34fa61269a69ba9f47a
+    new: 18e615ad87bce9125ef3990377a4a946ec0f21f3
