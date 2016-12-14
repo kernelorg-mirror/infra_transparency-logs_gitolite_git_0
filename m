@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Wed, 14 Dec 2016 00:42:50 -0000
-Message-Id: <160433851153.22617.4086707564612635137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Wed, 14 Dec 2016 00:44:18 -0000
+Message-Id: <160433851159.22617.6118792065968878502@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/for-4.10-rc
-    old: 0000000000000000000000000000000000000000
-    new: 1eb32280a81463b6e1e38e2d261710e0d7fd5dcf
+  - ref: refs/heads/master
+    old: 1ecec39e7ef3860d3dee2345272015863691e296
+    new: 8a92bad968b614e853719897d1e5bd81e841d1ce
