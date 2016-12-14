@@ -1,97 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 14 Dec 2016 14:30:33 -0000
-Message-Id: <160433851871.22617.16629577161101069633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Wed, 14 Dec 2016 14:37:12 -0000
+Message-Id: <160433851881.22617.4241120249597309995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/fix/atmel
-    old: 39fe33f98b64501f5816f743c052215e7f66700b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/mvbeu
-    old: 7243e0b20729d372e97763617a7a9c89f29b33e1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/spidev
-    old: e634b76caf830e802731e3491b24726883d1be98
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/armada
-    old: 5762ab71eb24a8393a167361510d7ca5e18c99f9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ath79
-    old: d7a32394e734a004126b454cf747befb626b93ac
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: 768f3d9d80d28c0d2d3cb5774f220c04d4d3c6d8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/axi
-    old: 01affe239c642c2c6fccfcc97a8cf661e1ae07b4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 8eee6b9dd30d5b20a4c31886057a68bb6a2736c9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/delay
-    old: 8244bd3ab405a1268223a282b32d28031f7e16fe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dma
-    old: 8dd4a0163e7315d196e54780591b7426fa78e1fa
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw
-    old: 80b444e57948ea4bd5a89fb1f8c404ddab6c1973
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: ccf7d8ee3d6eb600338a184e9a192ec1d5aee924
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-espi
-    old: 7e2ef003302cc797917ce0a2a32cffb4af42c99e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-lpspi
-    old: d989eed20791534dc624c7b29568b263c67a286f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: 32df9ff2b88f9b3ef0865837cd6a39c957dab875
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/jcore
-    old: aa12c1ab8bb21c9e83bcc92eb75928170f24e666
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/mvbeu
-    old: 7243e0b20729d372e97763617a7a9c89f29b33e1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap
-    old: 2e9c079cccedbe0d47265ca0c8121c8c66ebb241
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/orion
-    old: 73482910587444c5600c9d6851ec056fc2ad38c0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: 6906b0ec5cdef784102e7699807df140eeaba133
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rcar
-    old: eb51cffa743de5c78cfbf44f576b0f1eccc784f4
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rspi
-    old: db30083813b559e98e10ae26bd09d3dc69be7fb7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: b099b1319d581243402d8dc56b4237d9928d00ca
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev
-    old: 144235ea752b4d56d66fe03bb6b7fae7e0032404
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sunxi
-    old: 10565dfd35488c45826201b4ce28597d6b5de3dd
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ti-qspi
-    old: d06a3507fe7cfd85a296d2c1fe367dd850e9595f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/topcliff-pch
-    old: 9677e7dd1c799d1720d242d0aa0aee8490637eae
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/xlp
-    old: b87c701b660f60cdb50a8613161b1037535e09b0
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-linus-4.10
+    old: 7c4c71ac8a72aea595f4cc7e09c2bcc61929c4ac
+    new: 2939e1a86f758b55cdba73e29397dd3d94df13bc
