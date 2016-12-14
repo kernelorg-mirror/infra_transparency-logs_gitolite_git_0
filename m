@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 14 Dec 2016 18:07:48 -0000
-Message-Id: <160433852049.22617.3178546107887841069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
+Date: Wed, 14 Dec 2016 18:13:53 -0000
+Message-Id: <160433852057.22617.2705163307352890618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/patches
 changes:
-  - ref: refs/heads/testing/queue-next
-    old: 813ef455329ce4f7db04e5e898c39ac452e3f53b
-    new: 69973b830859bc6529a7a0468ba0d80ee5117826
-  - ref: refs/heads/testing/queue-rc
-    old: b98d7e31a43ebf2038eaa91e19815dbe5b361eb8
-    new: 69973b830859bc6529a7a0468ba0d80ee5117826
+  - ref: refs/heads/master
+    old: 946cb48082b0bbff0bb96b3f816d0327bf409d79
+    new: 6680ebc7a39c4a9661004adb6c8f4abc98fa6322
