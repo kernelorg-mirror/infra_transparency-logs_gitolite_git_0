@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 15 Dec 2016 17:50:01 -0000
-Message-Id: <160433853179.22617.2487139136807263646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Thu, 15 Dec 2016 17:55:35 -0000
+Message-Id: <160433853186.22617.17453548167178723014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/blk-mq-sched
-    old: f1f0a5d0ea0fd398a8c2c3c766d99ef7b5438417
-    new: 6fe67cd321f48e876dc07d8894838d1595016e12
   - ref: refs/heads/master
-    old: a57cb1c1d7974c62a5c80f7869e35b492ace12cd
-    new: 5cc60aeedf315a7513f92e98314e86d515b986d1
+    old: 94d853b2ea818c5e31e61c089e87e5e19e7c5a17
+    new: 7874ccf63000eed1635112b55854f3a532de4f63
+  - ref: refs/tags/v145
+    old: 0000000000000000000000000000000000000000
+    new: 7874ccf63000eed1635112b55854f3a532de4f63
