@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 15 Dec 2016 14:44:06 -0000
-Message-Id: <160433852972.22617.10833261718775606394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 15 Dec 2016 14:57:19 -0000
+Message-Id: <160433852979.22617.17205253986547389050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/arm64-sve-crypto
+  - ref: refs/heads/kvm-arm/soft-restart
     old: 0000000000000000000000000000000000000000
-    new: c5d26b777b63fbfa74d6d59a8beb0c133e8498bf
+    new: 099ab2e31b076604295862e2e72126660e4a3edf
