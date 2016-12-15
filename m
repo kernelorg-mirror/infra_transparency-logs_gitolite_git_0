@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Thu, 15 Dec 2016 02:25:39 -0000
-Message-Id: <160433852467.22617.8728647839492948562@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/linux-xfs
+Date: Thu, 15 Dec 2016 03:15:11 -0000
+Message-Id: <160433852476.22617.1072556645792681210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/linux-xfs
 changes:
-  - ref: refs/tags/modules-for-v4.10
+  - ref: refs/tags/xfs-for-linus-4.10-rc1
     old: 0000000000000000000000000000000000000000
-    new: 8c00c850c8a88311da3e302d3010a489db2d35f1
+    new: fed5f706696ce01f667d55be44e2fdc9355fa874
