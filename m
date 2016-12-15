@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Thu, 15 Dec 2016 10:41:50 -0000
-Message-Id: <160433852713.22617.8907611949729164462@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Thu, 15 Dec 2016 10:42:32 -0000
+Message-Id: <160433852720.22617.4428191997647842119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/tags/media/v4.10-1
-    old: 182e711f67da14a3b343f604ecb822d7583dce20
-    new: 20f2bbe3310ce78d84b0a5b0530d69fe3906ed70
+  - ref: refs/tags/pwm/for-4.10
+    old: 17fc1218ed9076bb0cf8dcbe4d1d550dcb13a64c
+    new: 0000000000000000000000000000000000000000
