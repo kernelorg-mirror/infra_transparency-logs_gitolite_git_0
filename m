@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 15 Dec 2016 20:29:54 -0000
-Message-Id: <160433853302.22617.14687423065095940647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Thu, 15 Dec 2016 20:31:52 -0000
+Message-Id: <160433853310.22617.18228481706436624654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/usermode_ro
-    old: 0c199c2ff6cf664cc84f57dfa9c3812dfeb3f70f
-    new: bf676ba03e0a911f14c454fed499e5114c792809
+  - ref: refs/tags/linux-kselftest-4.10-rc1-update
+    old: 0000000000000000000000000000000000000000
+    new: 765d19b47ada18831dce9c61432d0ee2010f3990
