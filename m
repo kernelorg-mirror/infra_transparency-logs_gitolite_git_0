@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-edac
-Date: Fri, 16 Dec 2016 11:42:38 -0000
-Message-Id: <160433853688.22617.5218185480869596902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 16 Dec 2016 11:48:28 -0000
+Message-Id: <160433853698.22617.11801830809618123819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-edac
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux_next
-    old: 83c6465f446e297c0230322d766c83d367be6d03
-    new: 9cae24b7b113cf6da0ccb3aa0d862daec9f3d9e7
+  - ref: refs/heads/master
+    old: 87df5f18a4104cbd343b3bd805ce372e4eef22ce
+    new: 88b9b9511ab8ad2071a3cd6e86058bfd006171cb
