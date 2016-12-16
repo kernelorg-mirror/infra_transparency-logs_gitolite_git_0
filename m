@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Fri, 16 Dec 2016 09:04:19 -0000
-Message-Id: <160433853634.22617.8824802788876541000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 16 Dec 2016 10:31:11 -0000
+Message-Id: <160433853645.22617.18160516426462320819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/20161216-kmod-test-driver
-    old: 0000000000000000000000000000000000000000
-    new: 9556e4ef0af0cdfa5123e063edb201651e1b5615
+  - ref: refs/heads/master
+    old: e1d2d7740e199d6d3a6dfc6d9884984d08b25ea7
+    new: 9ca2e0c114590749c0ddb9f029798908da6b829c
