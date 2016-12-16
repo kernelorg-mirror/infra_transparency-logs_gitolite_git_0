@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Fri, 16 Dec 2016 21:13:57 -0000
-Message-Id: <160433854385.22617.323071539243197108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Fri, 16 Dec 2016 21:32:56 -0000
+Message-Id: <160433854393.22617.2800042013263225971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/for_autotest
-    old: 56978c351e76e46dfd454173f0959a434f76360b
-    new: c35d8847e5c4474a522b49ee95d53117c2cd40c3
-  - ref: refs/tags/for_autotest_next
-    old: 56978c351e76e46dfd454173f0959a434f76360b
-    new: c35d8847e5c4474a522b49ee95d53117c2cd40c3
-  - ref: refs/tags/for_upstream
-    old: 56978c351e76e46dfd454173f0959a434f76360b
-    new: c35d8847e5c4474a522b49ee95d53117c2cd40c3
+  - ref: refs/heads/for-next
+    old: 225c4443ef3b44ccccb511d6f71cdb3ab32d4ec7
+    new: 3dc71e4834df1f9e4f8e957786d2fc119399f640
