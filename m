@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 16 Dec 2016 12:31:36 -0000
-Message-Id: <160433853770.22617.16368894366785629232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Fri, 16 Dec 2016 12:31:48 -0000
+Message-Id: <160433853779.22617.6107649531919528433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/hdmi-codec
+  - ref: refs/heads/fix/armada
+    old: f6f0083cca66e673cca6fa26b52b107b5570081d
+    new: 42cd4ed888393b2bc8ddfd277aa2d0ec0c7e0259
+  - ref: refs/heads/topic/armada
     old: 0000000000000000000000000000000000000000
-    new: 9e4d59ada4d602e78eee9fb5f898ce61fdddb446
-  - ref: refs/heads/topic/da7218
-    old: 0000000000000000000000000000000000000000
-    new: ac29a8f41740186aee601de99c729530e37ca77c
+    new: 0cc059abac0dc687dc714f3ec2c8d8a134132f56
