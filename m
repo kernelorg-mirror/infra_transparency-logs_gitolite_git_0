@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
-Date: Fri, 16 Dec 2016 14:11:46 -0000
-Message-Id: <160433853923.22617.12795337918393263858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Fri, 16 Dec 2016 14:16:01 -0000
+Message-Id: <160433853931.22617.18031589128228305050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/uml
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/for-linus-4.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: f88f0bdfc32f3d1e2fd03ec8a7f7b456df4db725
+  - ref: refs/heads/master
+    old: ca1edf67528197b8c24a250955ebe0516ce06006
+    new: e4791fb5943813ca9e75fbf7f9f1ab0d3d87618a
