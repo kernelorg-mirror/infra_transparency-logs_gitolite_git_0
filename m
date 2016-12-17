@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sat, 17 Dec 2016 13:32:35 -0000
-Message-Id: <160433854897.22617.9878088743058475755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Sat, 17 Dec 2016 14:47:09 -0000
+Message-Id: <160433854908.22617.2473267872224923471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/draft_2_keys
-    old: 8a6efa74c2192c36618d4dba11acdc0cf156eb7d
-    new: a25318863dd6a9c288789745e9eaa49789aa364a
+  - ref: refs/heads/for-next-next
+    old: b247ac844486af1185ca0b121eec6e1d9ae03eb1
+    new: 14dc6416e8df7be8eceed9dd09b85b81eaaa8249
