@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Sat, 17 Dec 2016 15:00:38 -0000
-Message-Id: <160433854945.22617.10092485570931812181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Sat, 17 Dec 2016 15:03:44 -0000
+Message-Id: <160433854957.22617.9609325493453293830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/devfreq-test
-    old: 8c76da039fbb9bf081e9013baf2086ff3fc3f544
-    new: f47515b9738071c41bd219a554e3cc61a8b60546
+  - ref: refs/heads/for-next-next
+    old: a6504c11ec302f18c45ffe3f0611af1840b112f7
+    new: 7f9c7c6802379ba12dd2b3d0b94c9605a4649c61
