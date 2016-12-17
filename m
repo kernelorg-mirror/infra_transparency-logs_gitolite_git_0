@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bvanassche/linux
-Date: Sat, 17 Dec 2016 16:31:52 -0000
-Message-Id: <160433855048.22617.4248794890455949109@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 17 Dec 2016 16:42:31 -0000
+Message-Id: <160433855054.22617.17571814871878408692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bvanassche
-repo: pub/scm/linux/kernel/git/bvanassche/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/scsi-target-for-v4.10
-    old: 0000000000000000000000000000000000000000
-    new: 83337e544323a8bd7492994d64af339175ac7107
+  - ref: refs/heads/master
+    old: 0eb6984f70005e792917d9e51142a57f79b32c91
+    new: 616f6b40236fb9fdfc5267e2e945e16b7448b641
