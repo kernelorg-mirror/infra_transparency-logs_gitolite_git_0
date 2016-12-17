@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 17 Dec 2016 16:22:08 -0000
-Message-Id: <160433855041.22617.15046071231440126099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bvanassche/linux
+Date: Sat, 17 Dec 2016 16:31:52 -0000
+Message-Id: <160433855048.22617.4248794890455949109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: bvanassche
+repo: pub/scm/linux/kernel/git/bvanassche/linux
 changes:
-  - ref: refs/heads/master
-    old: 88b9b9511ab8ad2071a3cd6e86058bfd006171cb
-    new: 108aa91ea6f794da11208ebc5dffbf8609dc9733
+  - ref: refs/heads/scsi-target-for-v4.10
+    old: 0000000000000000000000000000000000000000
+    new: 83337e544323a8bd7492994d64af339175ac7107
