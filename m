@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 16 Dec 2016 23:50:02 -0000
-Message-Id: <160433854589.22617.13675841822764406096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Sat, 17 Dec 2016 00:07:08 -0000
+Message-Id: <160433854602.22617.2855638203033520490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/blk-mq-sched
-    old: 007b398aada490a320bb1306e7daf97631b1f832
-    new: c69015e760f2bf7894f541fb2125667415630b45
+  - ref: refs/heads/dave-drm-fixes
+    old: ab7cd8d83e5dba13027de66f1b008b08b30b71a4
+    new: 4e4f3e984954143fb0b8e5035df7ff22dd07bb6a
