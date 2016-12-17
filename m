@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sat, 17 Dec 2016 17:57:26 -0000
-Message-Id: <160433855106.22617.1795202040053981856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 17 Dec 2016 18:26:08 -0000
+Message-Id: <160433855116.22617.853188556265307156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/notes-cgroup-bpf
-    old: 0000000000000000000000000000000000000000
-    new: e9ee021c7cc8b170e1547a7f9cce8cf81dc8bfa5
+  - ref: refs/heads/i2c/for-4.10
+    old: 6eb89ef029fe22aee518a9dc75b9ee5d6ef9b3fe
+    new: 0000000000000000000000000000000000000000
