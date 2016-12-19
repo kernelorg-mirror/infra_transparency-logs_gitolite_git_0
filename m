@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Mon, 19 Dec 2016 14:51:01 -0000
-Message-Id: <160433856247.22617.12180990263337761554@gitolite.kernel.org>
+Date: Mon, 19 Dec 2016 14:51:06 -0000
+Message-Id: <160433856259.22617.7391697184490827813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: peterz
 repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/locking/futex
+  - ref: refs/heads/sched/tracepoints
     old: 0000000000000000000000000000000000000000
-    new: 62717edc34a8f65d609bb6f34b2e84957f3a9ca6
+    new: ffc7dc8d838c6403a550021e4f28a737334d80a7
