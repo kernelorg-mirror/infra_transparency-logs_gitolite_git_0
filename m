@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Mon, 19 Dec 2016 17:15:08 -0000
-Message-Id: <160433856371.22617.17599570575002903745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Mon, 19 Dec 2016 18:32:30 -0000
+Message-Id: <160433856379.22617.9569975831950232624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
   - ref: refs/heads/master
-    old: da6f10aeece922cecab5da78da41ad64fa499f54
-    new: f07aea37170cf610e1db8707f700a1280fbbf03d
+    old: 5f142210bf4db0956e9131fc4b3b9c67e98cdb31
+    new: f302d491b247d34607688f04690d1203c2c4feb4
