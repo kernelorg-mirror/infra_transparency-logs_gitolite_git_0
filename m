@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
-Date: Mon, 19 Dec 2016 06:41:32 -0000
-Message-Id: <160433855673.22617.11932314004477081448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 19 Dec 2016 08:22:35 -0000
+Message-Id: <160433855683.22617.7417342957908574137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vapier
-repo: pub/scm/linux/kernel/git/vapier/blackfin
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/headers
-    old: 4f352dac5953e0484f93e70c273d71795ca9bf8b
-    new: f6177e64d0a6ee3c47c3f94d499803c5db6fc8da
+  - ref: refs/heads/extcon-next
+    old: 669ae5dabe7af6638e7f16b461e6d4a2288534c1
+    new: 6f9f3e51326a83c3a2c1b93d3d9b3dc3e3c659ac
