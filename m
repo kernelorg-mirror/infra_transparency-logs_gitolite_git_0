@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 19 Dec 2016 02:36:46 -0000
-Message-Id: <160433855610.22617.14777774823314761950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 19 Dec 2016 02:46:15 -0000
+Message-Id: <160433855620.22617.2792085952681426639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: bf579a3afa46c74b7e89930974ba119d4c76bab2
-    new: 44f9151a72af77d63d463512ce8c2bda9f2807a7
-  - ref: refs/tags/next-20161219
-    old: 0000000000000000000000000000000000000000
-    new: 6d802471948a594db75ffc9c63c3d2691b43689f
+  - ref: refs/heads/for-curr
+    old: 7badf6fefca8278e749e82411fdb98b123cca50e
+    new: 983eeba7d2a854b540bd25c9e2311778408d9730
