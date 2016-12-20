@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 20 Dec 2016 08:04:03 -0000
-Message-Id: <160433856657.22617.4076022126076612171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 20 Dec 2016 08:17:32 -0000
+Message-Id: <160433856667.22617.12527528421493453477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/auto-latest
-    old: 55e874f7b6aba6c69a1228ee6772b8427a5a4c8d
-    new: 1a1ba09ae7f19d288394310479dcefa1da12afda
   - ref: refs/heads/master
-    old: 244bf7406f8e554f6a456a47cce021f785b8f636
-    new: 1a1ba09ae7f19d288394310479dcefa1da12afda
+    old: 1e344e03a84418be570ee97570d7c0a8726c9e62
+    new: 69291dbef14f02b5b97d44220412b02a9fa7b5eb
+  - ref: refs/tags/v2.0.14
+    old: 0000000000000000000000000000000000000000
+    new: cc3e16a3727ac87ce840323b6d84ca3115b3bd37
