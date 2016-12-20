@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 20 Dec 2016 17:25:23 -0000
-Message-Id: <160433857227.22617.12466225086944361030@gitolite.kernel.org>
+Date: Tue, 20 Dec 2016 17:29:23 -0000
+Message-Id: <160433857237.22617.2526344464240961493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: maz
 repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
   - ref: refs/heads/kvm-arm64/gicv4-wip
-    old: c17ef896e50d0ad89796990279d86f97063fc244
-    new: 9231cdcf847cdae66d28f98a984c9ab5904746bc
+    old: 9231cdcf847cdae66d28f98a984c9ab5904746bc
+    new: 1bca4673c546185e9812e8479900eca8a3ca9c33
