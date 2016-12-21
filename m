@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Wed, 21 Dec 2016 09:30:08 -0000
-Message-Id: <160433857873.22617.15922348819456395812@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Wed, 21 Dec 2016 09:30:27 -0000
+Message-Id: <160433857881.22617.6599821173817207233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/heads/nhk15-clcd-arm-soc
-    old: 17470b7da11c137267c74ff0d2d4cca56f595c60
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/skl_fw_dld_optmz
+    old: 0000000000000000000000000000000000000000
+    new: 5ed65316a1f3119964ae3cb62765dc4ba0598d98
