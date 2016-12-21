@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Wed, 21 Dec 2016 04:13:20 -0000
-Message-Id: <160433857732.22617.12927449391975271329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Wed, 21 Dec 2016 04:30:00 -0000
+Message-Id: <160433857739.22617.1885434141813484264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/for-next
-    old: a87319c8cfa1513db08b81ba837683cf47d7dbed
-    new: 65b4f302b7a1ddc14684ffbf8690227a67362586
+  - ref: refs/heads/20161221-linker-tables-v5
+    old: 0000000000000000000000000000000000000000
+    new: 2ac2f6fe60ade89f6d89a5473077f1be7f1e2daf
