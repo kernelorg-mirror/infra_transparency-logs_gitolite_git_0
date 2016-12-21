@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 21 Dec 2016 14:27:07 -0000
-Message-Id: <160433857996.22617.18439160584932641376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 21 Dec 2016 14:30:19 -0000
+Message-Id: <160433858007.22617.3240581503306011494@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/queue-rc
-    old: 394ce9b924c40bfa031e53fba8c653c97d96f4f6
-    new: 2630580b37e73ec23e9a2e6a36cfb4db68ea3f69
+  - ref: refs/heads/ath-current
+    old: d4166b8b33650d9dc89715c9540ba0f261490d4d
+    new: d1f1c0e289e1bc46cd6873ba6dd6c627f459e7fa
