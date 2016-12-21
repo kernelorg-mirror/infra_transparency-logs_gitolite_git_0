@@ -1,52 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Wed, 21 Dec 2016 09:33:24 -0000
-Message-Id: <160433857901.22617.14865323112004003927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 21 Dec 2016 09:53:08 -0000
+Message-Id: <160433857908.22617.3704793681382112827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v4.8
-    old: 0000000000000000000000000000000000000000
-    new: ddf6b1a7de691080a203e6ce1dff4331e1770825
-  - ref: refs/tags/v4.8-rc6
-    old: 0000000000000000000000000000000000000000
-    new: b77977e498a9cf49f86103b34f8f90d8b02bca0f
-  - ref: refs/tags/v4.8-rc7
-    old: 0000000000000000000000000000000000000000
-    new: ca855d9962cdcdccbfee79f734dec82d92576d9a
-  - ref: refs/tags/v4.8-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 3f184b22bf0241b43cc46b16d5ede18ea2a5eef8
-  - ref: refs/tags/v4.9
-    old: 0000000000000000000000000000000000000000
-    new: b05b1307892247c76ad6dc3f59921736279a347b
-  - ref: refs/tags/v4.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 27eb48d13e6981d9ada2c74f50a364a4414f73b9
-  - ref: refs/tags/v4.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f068b3f31cc8acb6e37785d15170dd9e95c7d161
-  - ref: refs/tags/v4.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 44525af32f277001a751a51d59de12c5a733814f
-  - ref: refs/tags/v4.9-rc4
-    old: 0000000000000000000000000000000000000000
-    new: f0b8a0182b2f3a7139d8d041e06bc11c1ba6e912
-  - ref: refs/tags/v4.9-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 9d4d32609e7bb04693ab7bf313cd5856b5298c1f
-  - ref: refs/tags/v4.9-rc6
-    old: 0000000000000000000000000000000000000000
-    new: edc31677f4f97b582fbc53659337dddb210a22fa
-  - ref: refs/tags/v4.9-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 512983f23bc1346e6dbaf0b899257332659d9f5d
-  - ref: refs/tags/v4.9-rc8
-    old: 0000000000000000000000000000000000000000
-    new: a9b7e3f1eada90250a6b2ab2ef3e0a846cb16831
+  - ref: refs/heads/x86/urgent
+    old: 9120cf4fd9ae77245ce9137869bcbd16575cc633
+    new: 8877ebdd3f9a3ffc84c4b67562d257c5f553bc49
