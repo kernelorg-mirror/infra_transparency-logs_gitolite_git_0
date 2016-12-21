@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 21 Dec 2016 07:42:55 -0000
-Message-Id: <160433857811.22617.7604919417755429905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Wed, 21 Dec 2016 07:44:32 -0000
+Message-Id: <160433857822.22617.10010411825540272085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/devfreq-test
-    old: 8851e989ccaf0ee23a4278724227e879f8752625
-    new: 3bb0dc33b25dcffda417e7baee1dd17b03cd25e3
+  - ref: refs/heads/fixes
+    old: 15520111500c33a012aeec28ece8c5f2dcbf6b5e
+    new: e85baa8868b016513c0f5738362402495b1a66a5
