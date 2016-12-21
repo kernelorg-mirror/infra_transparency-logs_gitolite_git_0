@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 21 Dec 2016 07:53:26 -0000
-Message-Id: <160433857837.22617.14177640949771539648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 21 Dec 2016 07:55:26 -0000
+Message-Id: <160433857844.22617.7684663759846487265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/mmc-v4.10-3
-    old: 0000000000000000000000000000000000000000
-    new: c9f26caab398ff7639fe0c49239203a30df7f446
+  - ref: refs/heads/extcon-test
+    old: 4a6b298076c9d24c07401e2247e24616259a8f7b
+    new: 443905bf202b255d1d8292b1aa3986281825512e
