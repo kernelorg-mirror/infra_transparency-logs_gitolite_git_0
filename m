@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 21 Dec 2016 02:50:02 -0000
-Message-Id: <160433857648.22617.1604336267076385428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-documentation
+Date: Wed, 21 Dec 2016 02:58:46 -0000
+Message-Id: <160433857659.22617.10684612685010126554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: djwong
+repo: pub/scm/fs/xfs/xfs-documentation
 changes:
-  - ref: refs/heads/master
-    old: b0b3a37b908b5906524c11f3ca12cd7c9d4adc1c
-    new: ba6d973f78eb62ffebb32f6ef3334fc9a3b33d22
+  - ref: refs/heads/for-next
+    old: 0000000000000000000000000000000000000000
+    new: 3daf5c693465b19ea690cfc8d121582a7a93cc0b
