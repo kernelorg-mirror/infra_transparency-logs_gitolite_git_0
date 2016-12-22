@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 22 Dec 2016 15:14:55 -0000
-Message-Id: <160433858600.22617.5709287660287862995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-schedutils/python-schedutils
+Date: Thu, 22 Dec 2016 15:28:01 -0000
+Message-Id: <160433858608.22617.898901879088395127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: jkastner
+repo: pub/scm/libs/python/python-schedutils/python-schedutils
 changes:
-  - ref: refs/heads/timeout_race_fixes
-    old: ee4eb91973e420d78b7bede69fca568050290cd9
-    new: e9261b72419a5209d47715fe86f16e2df254dab4
+  - ref: refs/heads/master
+    old: d9a67c628eefe5f570a781a4efab309545607267
+    new: d7ee5d51d6a6bd6a79f569049873cb802c6e15fd
