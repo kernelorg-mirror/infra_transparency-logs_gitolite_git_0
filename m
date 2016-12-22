@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 22 Dec 2016 02:23:43 -0000
-Message-Id: <160433858395.22617.11667074250096997983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Thu, 22 Dec 2016 05:12:08 -0000
+Message-Id: <160433858402.22617.4932962790429015034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: e4efff91e4fbca94f72577e87031c7cf4bfa796d
-    new: 49358776a0a64bb2ea6301d12381659a8e3388ae
-  - ref: refs/tags/next-20161222
-    old: 0000000000000000000000000000000000000000
-    new: 488f83c85e4683116dddbc22447a9607e8e0c907
+  - ref: refs/heads/for-next
+    old: ebd6aa8b28878528f07fb1bf6c06a55600f3f783
+    new: c89be81f59eff914f8c6331e4928d3d38c6e6571
