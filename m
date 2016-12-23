@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Fri, 23 Dec 2016 16:25:05 -0000
-Message-Id: <160433859280.22617.5476604268148719116@gitolite.kernel.org>
+Date: Fri, 23 Dec 2016 16:25:31 -0000
+Message-Id: <160433859288.22617.10223742177646643845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,39 +11,6 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/tags/v4.9
-    old: 0000000000000000000000000000000000000000
-    new: b05b1307892247c76ad6dc3f59921736279a347b
-  - ref: refs/tags/v4.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 27eb48d13e6981d9ada2c74f50a364a4414f73b9
-  - ref: refs/tags/v4.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f068b3f31cc8acb6e37785d15170dd9e95c7d161
-  - ref: refs/tags/v4.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 44525af32f277001a751a51d59de12c5a733814f
-  - ref: refs/tags/v4.9-rc4
-    old: 0000000000000000000000000000000000000000
-    new: f0b8a0182b2f3a7139d8d041e06bc11c1ba6e912
-  - ref: refs/tags/v4.9-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 9d4d32609e7bb04693ab7bf313cd5856b5298c1f
-  - ref: refs/tags/v4.9-rc6
-    old: 0000000000000000000000000000000000000000
-    new: edc31677f4f97b582fbc53659337dddb210a22fa
-  - ref: refs/tags/v4.9-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 512983f23bc1346e6dbaf0b899257332659d9f5d
-  - ref: refs/tags/v4.9-rc8
-    old: 0000000000000000000000000000000000000000
-    new: a9b7e3f1eada90250a6b2ab2ef3e0a846cb16831
-  - ref: refs/tags/v4.9-rt1
-    old: 0000000000000000000000000000000000000000
-    new: adc946067b40a87829c541c37874e265f458e57b
-  - ref: refs/tags/v4.9-rt1-patches
-    old: 0000000000000000000000000000000000000000
-    new: 4b4aa7b46c7e90426b1658601bb36f897ff9fba4
-  - ref: refs/tags/v4.9-rt1-rebase
-    old: 0000000000000000000000000000000000000000
-    new: d020a797fe396ff0c158ea2ddc1ee33e23a042c7
+  - ref: refs/heads/master
+    old: c8d2bc9bc39ebea8437fd974fdbc21847bb897a3
+    new: 69973b830859bc6529a7a0468ba0d80ee5117826
