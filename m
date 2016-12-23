@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Fri, 23 Dec 2016 14:32:54 -0000
-Message-Id: <160433859163.22617.18378868768143680228@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 23 Dec 2016 15:01:35 -0000
+Message-Id: <160433859170.22617.9306998861663555389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 8fa3b6f9392bf6d90cb7b908e07bd90166639f0a
-    new: ba6d973f78eb62ffebb32f6ef3334fc9a3b33d22
+  - ref: refs/heads/rawhide
+    old: 151f77d4f77c01208c47736e3b0aad58fc72ec8a
+    new: a11529891b1ff2d1f679ff6dab227c051d8bda9b
+  - ref: refs/tags/kernel-4.10.0-0.rc0.git8.1.fc26
+    old: 0000000000000000000000000000000000000000
+    new: a11529891b1ff2d1f679ff6dab227c051d8bda9b
