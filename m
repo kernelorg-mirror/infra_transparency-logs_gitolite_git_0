@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sun, 25 Dec 2016 19:38:24 -0000
-Message-Id: <160433860248.22617.5028544568826785694@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 25 Dec 2016 21:38:39 -0000
+Message-Id: <160433860259.22617.16928087523821860035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/topic/uar_4k
-    old: 6dd6926d06fa38084bf6cb88f38ca586028b525d
-    new: b1a597c3f598fb9c43dd36f7397f02aff123edbd
+  - ref: refs/heads/master
+    old: 50f6584e4c626b8fa39edb66f33fec27bab3996c
+    new: 7c0f6ba682b9c7632072ffbedf8d328c8f3c42ba
