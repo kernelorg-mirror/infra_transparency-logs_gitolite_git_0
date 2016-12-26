@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Mon, 26 Dec 2016 00:28:48 -0000
-Message-Id: <160433860322.22617.10160380714714279280@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 26 Dec 2016 01:48:23 -0000
+Message-Id: <160433860333.22617.4257741854832107729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/tags/v4.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
+  - ref: refs/heads/master
+    old: b23a7abcd1cb64db1f5f9ea94aa203aaf84bce37
+    new: 7a88986c60f7faf4a41febfe9ab027f909bc0396
