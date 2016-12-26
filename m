@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rui/linux
-Date: Mon, 26 Dec 2016 15:17:46 -0000
-Message-Id: <160433860705.22617.16027136288360795850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 26 Dec 2016 15:37:00 -0000
+Message-Id: <160433860713.22617.16920653590878934000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rui
-repo: pub/scm/linux/kernel/git/rui/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/irperf-v1
-    old: 0000000000000000000000000000000000000000
-    new: 78319bcdebaa0edaad1ece20313ed8493afaa4d2
+  - ref: refs/heads/for-next
+    old: 69973b830859bc6529a7a0468ba0d80ee5117826
+    new: 0000000000000000000000000000000000000000
