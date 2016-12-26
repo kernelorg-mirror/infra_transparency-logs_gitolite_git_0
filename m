@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Mon, 26 Dec 2016 02:39:16 -0000
-Message-Id: <160433860354.22617.914920262658541632@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 26 Dec 2016 02:40:09 -0000
+Message-Id: <160433860364.22617.17467980870461462287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/pwrseq-lib
-    old: 284f898fe1c6ea79103391c1b1384694567732c2
-    new: 614ab0a6a91d2698f9c51cc06242a2efe2e301e2
+  - ref: refs/heads/for-next-next
+    old: 6c85fd5ace92aa6582355251987904033d5fa743
+    new: c6a59f704f369173d4a31304cb5166b3a004bda9
