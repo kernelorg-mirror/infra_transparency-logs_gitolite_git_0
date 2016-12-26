@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rui/linux
-Date: Mon, 26 Dec 2016 14:49:24 -0000
-Message-Id: <160433860634.22617.11200011458465972734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 26 Dec 2016 14:53:17 -0000
+Message-Id: <160433860641.22617.15985887746237308015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rui
-repo: pub/scm/linux/kernel/git/rui/linux
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/perf-upstream-v7
-    old: 0000000000000000000000000000000000000000
-    new: 7f52ac7a126c29065017a13626bbbe1c8ab81c78
+  - ref: refs/heads/queue-rc
+    old: cd237f46c77028e10b6105b44aacd2cc984eb5c9
+    new: da4a221bbd084d62c6b6834138ccfe51a8e72e52
