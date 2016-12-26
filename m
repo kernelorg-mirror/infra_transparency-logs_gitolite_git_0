@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 26 Dec 2016 02:10:36 -0000
-Message-Id: <160433860343.22617.221313681816097581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Mon, 26 Dec 2016 02:39:16 -0000
+Message-Id: <160433860354.22617.914920262658541632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/tags/v4.10-rc1-dts
-    old: 0000000000000000000000000000000000000000
-    new: b39b0cc426545145e9cbc3476febc19f5a2cf6f0
+  - ref: refs/heads/pwrseq-lib
+    old: 284f898fe1c6ea79103391c1b1384694567732c2
+    new: 614ab0a6a91d2698f9c51cc06242a2efe2e301e2
