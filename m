@@ -1,70 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/ide
-Date: Mon, 26 Dec 2016 16:46:35 -0000
-Message-Id: <160433860869.22617.11032429765739422662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 26 Dec 2016 18:04:47 -0000
+Message-Id: <160433860879.22617.4769857175426425886@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/ide
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/v4.10-rc1
+  - ref: refs/heads/arm64-fix
     old: 0000000000000000000000000000000000000000
-    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
-  - ref: refs/tags/v4.8
-    old: 0000000000000000000000000000000000000000
-    new: ddf6b1a7de691080a203e6ce1dff4331e1770825
-  - ref: refs/tags/v4.8-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b7d4dff9dcaabd98371bbc6d4f171bf8712f2724
-  - ref: refs/tags/v4.8-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 427b3a97331fba24e493cf2b9ed8c0e9748296f8
-  - ref: refs/tags/v4.8-rc3
-    old: 0000000000000000000000000000000000000000
-    new: ea79b5025467abc3c0441103b29f89c5ee81f174
-  - ref: refs/tags/v4.8-rc4
-    old: 0000000000000000000000000000000000000000
-    new: bc6679d273e0527adc36c295f71360be4feb40b5
-  - ref: refs/tags/v4.8-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d03ec7f4fa91aab68d1744ca8be5be98e2e03b11
-  - ref: refs/tags/v4.8-rc6
-    old: 0000000000000000000000000000000000000000
-    new: b77977e498a9cf49f86103b34f8f90d8b02bca0f
-  - ref: refs/tags/v4.8-rc7
-    old: 0000000000000000000000000000000000000000
-    new: ca855d9962cdcdccbfee79f734dec82d92576d9a
-  - ref: refs/tags/v4.8-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 3f184b22bf0241b43cc46b16d5ede18ea2a5eef8
-  - ref: refs/tags/v4.9
-    old: 0000000000000000000000000000000000000000
-    new: b05b1307892247c76ad6dc3f59921736279a347b
-  - ref: refs/tags/v4.9-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 27eb48d13e6981d9ada2c74f50a364a4414f73b9
-  - ref: refs/tags/v4.9-rc2
-    old: 0000000000000000000000000000000000000000
-    new: f068b3f31cc8acb6e37785d15170dd9e95c7d161
-  - ref: refs/tags/v4.9-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 44525af32f277001a751a51d59de12c5a733814f
-  - ref: refs/tags/v4.9-rc4
-    old: 0000000000000000000000000000000000000000
-    new: f0b8a0182b2f3a7139d8d041e06bc11c1ba6e912
-  - ref: refs/tags/v4.9-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 9d4d32609e7bb04693ab7bf313cd5856b5298c1f
-  - ref: refs/tags/v4.9-rc6
-    old: 0000000000000000000000000000000000000000
-    new: edc31677f4f97b582fbc53659337dddb210a22fa
-  - ref: refs/tags/v4.9-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 512983f23bc1346e6dbaf0b899257332659d9f5d
-  - ref: refs/tags/v4.9-rc8
-    old: 0000000000000000000000000000000000000000
-    new: a9b7e3f1eada90250a6b2ab2ef3e0a846cb16831
+    new: 119911b482f973c800235e2079a3165d35434769
