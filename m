@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 26 Dec 2016 10:55:27 -0000
-Message-Id: <160433860515.22617.6668013798076509244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 26 Dec 2016 11:16:20 -0000
+Message-Id: <160433860523.22617.1799915917301015683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: 52bce91165e5f2db422b2b972e83d389e5e4725c
-    new: 7ce7d89f48834cefece7804d38fc5d85382edf77
+  - ref: refs/heads/devfreq-test
+    old: 419d63bed62e234d23b3d21b02199ade3cf4c833
+    new: e3d367da802c1bc316ba6408aac0fa2185e4e581
