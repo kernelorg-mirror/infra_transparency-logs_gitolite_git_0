@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Tue, 27 Dec 2016 21:16:49 -0000
-Message-Id: <160433862081.22617.17008337476810785947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 27 Dec 2016 21:17:10 -0000
+Message-Id: <160433862088.22617.2342465020671770431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/dev-queue
-    old: 4fae250b6cf6eaa58d9aec24eee352c2f6366cae
-    new: a9fa0dc4069494abe4eff5f3db6d490bdc9481e1
+  - ref: refs/heads/hwmon
+    old: 7ce7d89f48834cefece7804d38fc5d85382edf77
+    new: 0dad3a3014a0b9e72521ff44f17e0054f43dcdea
+  - ref: refs/heads/master
+    old: 7ce7d89f48834cefece7804d38fc5d85382edf77
+    new: 0dad3a3014a0b9e72521ff44f17e0054f43dcdea
