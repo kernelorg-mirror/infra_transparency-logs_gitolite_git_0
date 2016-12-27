@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 27 Dec 2016 08:53:28 -0000
-Message-Id: <160433861124.22617.10414559054431675229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Tue, 27 Dec 2016 09:23:14 -0000
+Message-Id: <160433861135.22617.501294529872865551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/master
-    old: bc32c62633943b9185bd7e8e335b9b5b0a2aeddf
-    new: baecfd79dc9618fc2da1e174dd77c1eddeb69605
+  - ref: refs/heads/rtc-next
+    old: d3e5925902dc0f639efc3641e07fca2bd7af5441
+    new: 7ce7d89f48834cefece7804d38fc5d85382edf77
