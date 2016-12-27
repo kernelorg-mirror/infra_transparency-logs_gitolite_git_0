@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 27 Dec 2016 12:18:08 -0000
-Message-Id: <160433861331.22617.16156145182512107422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 27 Dec 2016 12:19:49 -0000
+Message-Id: <160433861342.22617.10304805747883971509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 018be02a5c4607faa7a85ec37dd89d7889cd995a
-    new: 9d887e444fa59198e6c5b54d253e8f63fe08a808
+  - ref: refs/heads/extcon-next
+    old: 8991e47baea41606782810b50c4ce1966dbc75a4
+    new: 2cf863ece612cf72ef2ae058103b55d6e877e921
