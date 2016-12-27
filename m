@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 27 Dec 2016 11:14:12 -0000
-Message-Id: <160433861262.22617.12478215600991727623@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 27 Dec 2016 11:15:59 -0000
+Message-Id: <160433861271.22617.16105354956337085593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/topic/shared-for-4.11
-    old: 0000000000000000000000000000000000000000
-    new: 5aedbf1590ebeda8eef954be0cd1c6da04a3f912
+  - ref: refs/heads/testing/fixes
+    old: 17063c4ca47eddeae66575373fbd3dc91b6ebd6d
+    new: 65b69dd6c28068d5247a9124b923ccba3202adfb
