@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Tue, 27 Dec 2016 17:59:50 -0000
-Message-Id: <160433861989.22617.17745154948467649912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 27 Dec 2016 18:23:20 -0000
+Message-Id: <160433861996.22617.13464056062160239660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: c44ef859ceff45db1c72f9ccbfae96843c4b1501
-    new: 1db175428ee374489448361213e9c3b749d14900
+  - ref: refs/heads/omap-for-v4.10/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 9a6b6f75d9daa892ae8f6e5ed6ae0ab49b9586cb
