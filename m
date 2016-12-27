@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 27 Dec 2016 12:13:58 -0000
-Message-Id: <160433861322.22617.12912802009509208310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 27 Dec 2016 12:18:08 -0000
+Message-Id: <160433861331.22617.16156145182512107422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/exynos5433-tm2-busfreqfor-v4.11
-    old: 0000000000000000000000000000000000000000
-    new: af551ecf694d66608cb7712e12ee3006993c4d6e
+  - ref: refs/heads/testing/fixes
+    old: 018be02a5c4607faa7a85ec37dd89d7889cd995a
+    new: 9d887e444fa59198e6c5b54d253e8f63fe08a808
