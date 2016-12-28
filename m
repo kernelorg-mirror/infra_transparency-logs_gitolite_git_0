@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 28 Dec 2016 14:03:38 -0000
-Message-Id: <160433887490.22617.9758554445825819035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Wed, 28 Dec 2016 14:02:08 -0000
+Message-Id: <160433887501.22617.2764587799348882252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/tags/b4.6.0-rc6-for-upstream-next-perf-2016-05-28_11-51-31
-    old: e83559bae900dfcf4e40a04c7c4b71ec44f79647
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: fb91a661d99f460f2ea4c7f23ed47f56863ca1d1
+    new: 5386e5d1f8b7305e447b781f7ac02649f7a4d055
