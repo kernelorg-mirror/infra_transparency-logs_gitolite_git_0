@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 28 Dec 2016 16:14:37 -0000
-Message-Id: <160433903219.22617.10609700812774115081@gitolite.kernel.org>
+Date: Wed, 28 Dec 2016 16:14:42 -0000
+Message-Id: <160433903230.22617.12488089650097878269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: saeed
 repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/nfs-for-2.6.39
-    old: 78abc6c8ef17b84bb2999f6d583ce6532639391e
+  - ref: refs/tags/nfs-for-3.0
+    old: 6408a730558fa866f0b9ae6d2089124c44aecdcb
     new: 0000000000000000000000000000000000000000
