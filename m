@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 28 Dec 2016 15:39:25 -0000
-Message-Id: <160433898779.22617.11119720433966234646@gitolite.kernel.org>
+Date: Wed, 28 Dec 2016 15:39:30 -0000
+Message-Id: <160433898786.22617.1940411027172256316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: saeed
 repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/config-dbg-vm-2015-02-04_11-12-27
-    old: 7a3d48330abb2740cf110e5995f018909e76eeeb
+  - ref: refs/tags/config-dbg-vm-2015-02-04_12-39-58
+    old: f2d5053ec7016a3069932473a174df28d9cae095
     new: 0000000000000000000000000000000000000000
