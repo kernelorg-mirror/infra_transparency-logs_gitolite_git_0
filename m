@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Thu, 29 Dec 2016 14:43:23 -0000
-Message-Id: <160433905169.22617.9081863128297840199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 29 Dec 2016 14:43:34 -0000
+Message-Id: <160433905179.22617.7792320763837860690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-next
-    old: 305335b9079426e4619de175ea8d35c669426567
-    new: aec71e2fb6f7ea8558d66f7eb685adf920f960e7
+  - ref: refs/heads/master
+    old: 6b003c7c852e593d35e5ea325cb1dd785d94da97
+    new: 8ac01744e2bf6a9490906b4ca7567c2b3dd19e2f
+  - ref: refs/tags/ath-201612291425
+    old: 0000000000000000000000000000000000000000
+    new: 8ac01744e2bf6a9490906b4ca7567c2b3dd19e2f
