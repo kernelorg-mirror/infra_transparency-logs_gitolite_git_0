@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Thu, 29 Dec 2016 14:56:52 -0000
-Message-Id: <160433905215.22617.2688994823348487227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Thu, 29 Dec 2016 16:08:11 -0000
+Message-Id: <160433905222.22617.480672674685382989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 28d338fd07ad6290090adf4ebcb27b3c63985d4b
-    new: 612a7c330b62c67d40bfec97c93349e9fd135565
+  - ref: refs/heads/master
+    old: 35448275f6577483f2a5f98db27f28bd3257ddb5
+    new: 915ca9807717762e288ded3eba0fe5fc82a2ddcd
