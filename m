@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 29 Dec 2016 08:36:25 -0000
-Message-Id: <160433904947.22617.5886226499805790942@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 29 Dec 2016 08:37:33 -0000
+Message-Id: <160433904957.22617.13765639722785794964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: 50e42287450170593b2678f35be15f9d6c7090ac
-    new: b093a8cccde5f8879137d56dc925aa24c6865e9e
+  - ref: refs/heads/rdma-rc
+    old: 2fca52d7d7db6b979f4ae55102df3954c845c510
+    new: 7ce7d89f48834cefece7804d38fc5d85382edf77
+  - ref: refs/heads/topic/mlx5-fixes-for-4.11
+    old: 0000000000000000000000000000000000000000
+    new: 78fae01283368be041dfba9eed38b96d96e1d55c
