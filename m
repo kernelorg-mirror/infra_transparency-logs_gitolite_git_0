@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 29 Dec 2016 01:08:17 -0000
-Message-Id: <160433904831.22617.8258164183511379133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Thu, 29 Dec 2016 01:08:23 -0000
+Message-Id: <160433904841.22617.5230534693475350573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/devel
-    old: f821444508743a3e56320d0cb2b8c4603637660c
-    new: 3bfd44306c65d073008b9ca8f062249f35576b61
-  - ref: refs/heads/fixes
-    old: a25f0944ba9b1d8a6813fd6f1a86f1bd59ac25a6
-    new: 62cf0ff7f72f7ad2e91100fedba08de5738419e0
-  - ref: refs/heads/master
-    old: 2caceb3294a78c389b462e7e236a4e744a53a474
-    new: 0dad3a3014a0b9e72521ff44f17e0054f43dcdea
+  - ref: refs/tags/v4.10-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
+  - ref: refs/tags/v4.9
+    old: 0000000000000000000000000000000000000000
+    new: b05b1307892247c76ad6dc3f59921736279a347b
+  - ref: refs/tags/v4.9-rc8
+    old: 0000000000000000000000000000000000000000
+    new: a9b7e3f1eada90250a6b2ab2ef3e0a846cb16831
