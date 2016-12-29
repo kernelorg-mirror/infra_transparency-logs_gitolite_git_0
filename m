@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 29 Dec 2016 08:47:38 -0000
-Message-Id: <160433904980.22617.17815123897246755273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 29 Dec 2016 08:55:29 -0000
+Message-Id: <160433904988.22617.16056488664107581562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/queue-next
-    old: f35d872ff348228cbabf5c56013d459812265239
-    new: cd3c91f69b9465b95a3daf9ba322a8ea05aa4413
+  - ref: refs/heads/linus
+    old: 8759fec4af222f338d08f8f1a7ad6a77ca6cb301
+    new: 02608e02fbec04fccf2eb0cc8d8082f65c0a4286
