@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 29 Dec 2016 20:05:20 -0000
-Message-Id: <160433905461.22617.16998573120319815194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 29 Dec 2016 20:13:13 -0000
+Message-Id: <160433905469.22617.9298364624860556334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/fixes
-    old: 62cf0ff7f72f7ad2e91100fedba08de5738419e0
-    new: f24d311f92b516a8aadef5056424ccabb4068e7b
-  - ref: refs/heads/for-next
-    old: f821444508743a3e56320d0cb2b8c4603637660c
-    new: a6d8e5114696538537573023fa60463d4001ef55
+  - ref: refs/heads/master
+    old: 5e4585315b0eb3876f16e85217e9380f37f0dd2c
+    new: bfd2e4b8734d34632f00391994b89c558dcb7d4e
