@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 30 Dec 2016 15:18:37 -0000
-Message-Id: <160433905968.22617.2906134410633776783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Fri, 30 Dec 2016 15:26:33 -0000
+Message-Id: <160433905975.22617.155141579909397946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/samsung-clk-test
+  - ref: refs/heads/mm-pagealloc-bulk-allocator-noirq-v1r4
     old: 0000000000000000000000000000000000000000
-    new: 7ce7d89f48834cefece7804d38fc5d85382edf77
+    new: bc7e1851eebd4205817725f483dbb1628f1aa3f2
