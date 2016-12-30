@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Fri, 30 Dec 2016 12:16:57 -0000
-Message-Id: <160433905807.22617.3122973638699230302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Fri, 30 Dec 2016 12:26:45 -0000
+Message-Id: <160433905817.22617.1361837509780693671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
   - ref: refs/heads/master
-    old: 5386e5d1f8b7305e447b781f7ac02649f7a4d055
-    new: c821f6ab2e47946f35ee2f30781c5185e5d07f65
+    old: 7ce7d89f48834cefece7804d38fc5d85382edf77
+    new: b4b8664d291ac1998e0f0bcdc96b6397f0fe68b3
+  - ref: refs/heads/v4.11-armsoc/dts32
+    old: 3be57f09d4a7486c886be95e045c0a3146643a09
+    new: 58b5cb1602b2595d08f3980e0065af4ef0a63855
