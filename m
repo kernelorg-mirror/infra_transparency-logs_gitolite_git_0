@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 30 Dec 2016 12:09:42 -0000
-Message-Id: <160433905792.22617.4961225705216922450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Fri, 30 Dec 2016 12:16:10 -0000
+Message-Id: <160433905799.22617.6148218253973899265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/devfreq-test
-    old: 6b9897f13187bd0f93b07f7110b1129c964d71b5
-    new: 6f3423d605d3977396894b2b3f710e5aaf631421
+  - ref: refs/heads/master
+    old: 22b68b93ae2506bd56ee3bf232a51bc8ab955b56
+    new: 570b90fa230b8021f51a67fab2245fe8df6fe37d
