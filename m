@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 30 Dec 2016 09:43:22 -0000
-Message-Id: <160433905731.22617.15489866357821584786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Fri, 30 Dec 2016 10:40:23 -0000
+Message-Id: <160433905742.22617.13084790740068676612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/master-pending
-    old: d65fda90606bb2ae202a03bfd3b26e8f39afc650
-    new: f3b7d94d870e2d6581aba34e8beefea535a9d4d5
-  - ref: refs/heads/pending
-    old: fb11ffa64f9dca93ce3fedee57b89908cf4de16d
-    new: 78ef0836f6b55d9a2f91269860dd956f82434cd2
+  - ref: refs/heads/testing
+    old: f8611c00d9abcf964a288a3f8f13dd18ff4f6512
+    new: c7bff8902dd583bd5de325eb48dc643ecaa0bb35
