@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sat, 31 Dec 2016 08:26:51 -0000
-Message-Id: <160433906188.22617.10991041341391503377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 31 Dec 2016 12:52:20 -0000
+Message-Id: <160433906196.22617.16723704054545025753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: 7ee1d97c799bb4e83eba98b931a6d30ba43603eb
-    new: 06557299a5edf443df8acf8b54340b3af9072dfc
+  - ref: refs/heads/v4.11-clk/next
+    old: 0000000000000000000000000000000000000000
+    new: 2a02df18b77edc759769ddd18a585ef836bec6e8
