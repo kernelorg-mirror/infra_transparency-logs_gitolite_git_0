@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 31 Dec 2016 20:53:11 -0000
-Message-Id: <160433906266.22617.16250781392084993274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sat, 31 Dec 2016 23:37:27 -0000
+Message-Id: <160433906273.22617.6959677483508879859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 711263319a1efef163d0672583776630a0f859e7
-    new: d86fb75a78e80482a9bbc4cd88c43651f8fde47d
+  - ref: refs/heads/for-linus
+    old: faf0dcebd7b387187f29ff811d47df465ea4c9f9
+    new: 2ecc5eb25f8e515dfee5663a1c7fe24848d86508
