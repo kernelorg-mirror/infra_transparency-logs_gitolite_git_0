@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 01 Jan 2017 20:56:43 -0000
-Message-Id: <160433907319.22617.3166421138263458065@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Sun, 01 Jan 2017 21:10:24 -0000
+Message-Id: <160433907329.22617.17127646453552895490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/mlx5-odp-for-4.11
-    old: 0000000000000000000000000000000000000000
-    new: f8393d9ca00cc717da362fe6bb7e3d15cbb5b157
+  - ref: refs/heads/for-next
+    old: 364ac45655f10217d3fadc013347fde49f870f39
+    new: 4fe4d09cfd117657fbb53091ceb26586ee9222e1
