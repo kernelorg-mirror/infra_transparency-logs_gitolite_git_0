@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 02 Jan 2017 14:34:21 -0000
-Message-Id: <160433908810.22617.14449044063812694415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 02 Jan 2017 14:37:37 -0000
+Message-Id: <160433908820.22617.12009545208971779754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/queue-next
-    old: 9b89fb5771e13fe0f386772c461fd24d8a2023e6
-    new: 45923c4e1f9867aa32ffd923afcf122aceeabd7c
+  - ref: refs/tags/mac80211-for-davem-2017-01-02
+    old: 0000000000000000000000000000000000000000
+    new: a97633709fc175ac3a705182b9ab8f3dcf0b081a
