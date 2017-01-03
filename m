@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Tue, 03 Jan 2017 21:43:08 -0000
-Message-Id: <160433911080.22617.3143908589501527427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 03 Jan 2017 22:31:12 -0000
+Message-Id: <160433911087.22617.14781659782287050188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/dev
-    old: 238d1d0f79f619d75c2cc741d6770fb0986aef24
-    new: 0f64df30124018de92c7f22a044b975da8dd52cc
+  - ref: refs/heads/master
+    old: c36d0fcfa41fb5e55a128f3440a6720df8afe63d
+    new: f73b7511244e33e5a225f30f5495ef72a21b2f57
