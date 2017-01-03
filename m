@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 03 Jan 2017 08:33:51 -0000
-Message-Id: <160433909441.22617.6476303902432428443@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 03 Jan 2017 08:37:09 -0000
+Message-Id: <160433909448.22617.13846624317095476758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/tags/v4.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
-  - ref: refs/tags/v4.10-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaa30079ff1896aa415b0fd5b153fccc11ac570e
+  - ref: refs/heads/topic/shared-for-4.11
+    old: 9932fb016adfc0bda60604105975d071435f611e
+    new: 953f35b8d93c914945fdbd4085ed42c46e98d0d9
