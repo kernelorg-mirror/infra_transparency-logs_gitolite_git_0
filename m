@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 03 Jan 2017 17:11:30 -0000
-Message-Id: <160433910481.22617.14729014079452022920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 03 Jan 2017 17:28:07 -0000
+Message-Id: <160433910490.22617.4618105139760504535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 747311bd9cb82c02bfa4622054b5142a71a6c8ec
-    new: 1684f7fd9047c7405264f462f76e1135c563ec33
+  - ref: refs/heads/staging-next
+    old: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
+    new: 6b8b810f2c9a11e65bcd7674b1593cda503a7a6b
