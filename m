@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 03 Jan 2017 09:28:02 -0000
-Message-Id: <160433909476.22617.678642756982137364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 03 Jan 2017 09:56:49 -0000
+Message-Id: <160433909485.22617.14716413604131431765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 7ce7d89f48834cefece7804d38fc5d85382edf77
-    new: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
+  - ref: refs/heads/kvm-arm64/gicv4-wip
+    old: 4288e4a23ce7f9fade5fbc05f4abc9d67a8be277
+    new: ff003d7a3416337cc037320bfd175aaee79f05ae
