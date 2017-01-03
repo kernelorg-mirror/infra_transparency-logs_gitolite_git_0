@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
-Date: Tue, 03 Jan 2017 17:31:20 -0000
-Message-Id: <160433910508.22617.17860852090920799696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 03 Jan 2017 17:32:23 -0000
+Message-Id: <160433910516.22617.17745573530244035019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: e3fe71d0a592064adf1bfde81193b23df03c3469
-    new: b2ff532cb2969cebef2a711c6d9cee80e0ccfa21
+  - ref: refs/heads/ib-mfd-mtd-4.11
+    old: 0000000000000000000000000000000000000000
+    new: 87eb832ae9748fab00588b98c2e33e89de065438
