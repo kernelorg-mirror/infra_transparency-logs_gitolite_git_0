@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 03 Jan 2017 12:31:58 -0000
-Message-Id: <160433909633.22617.5768245494328496922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 03 Jan 2017 12:32:58 -0000
+Message-Id: <160433909641.22617.3044977197535235296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/samsung-clk-test
-    old: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
-    new: 07a6b9ad3562feb1cb1370a34c654320ad0661e0
+  - ref: refs/heads/xhci-cleanup
+    old: 0577de82648aab4ad150290460c13632ab868acd
+    new: c8babb6087fbce9ec0416c8a432a77464965c11f
