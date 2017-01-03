@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 03 Jan 2017 18:57:49 -0000
-Message-Id: <160433910647.22617.16967279722340813311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 03 Jan 2017 19:01:50 -0000
+Message-Id: <160433910654.22617.9139672187034232993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: b0f51a2527564cf79bf8696894f5b44a93b73727
-    new: 8646ab5bddb734643236786bd8f2c9b08ac18cb3
+  - ref: refs/heads/crypto_sha_cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 11457b9db5669198ac41e2659b33c0450e87dbac
