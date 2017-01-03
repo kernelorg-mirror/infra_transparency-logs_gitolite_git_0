@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 03 Jan 2017 04:54:24 -0000
-Message-Id: <160433909282.22617.8930700937073307041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Tue, 03 Jan 2017 06:34:25 -0000
+Message-Id: <160433909289.22617.8411540292653077046@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/master
-    old: 84ede50b623fb45c4c026c80d0abf8cc5193f041
-    new: 533d7e3a9f5815bc73d0ccb4ef7587be98d647a1
-  - ref: refs/tags/next-20170103
-    old: 0000000000000000000000000000000000000000
-    new: b4daba172a4bdd300657fa5d7c040271aba35e06
-  - ref: refs/tags/v4.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
-  - ref: refs/tags/v4.10-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaa30079ff1896aa415b0fd5b153fccc11ac570e
+  - ref: refs/heads/pwrseq-lib
+    old: 614ab0a6a91d2698f9c51cc06242a2efe2e301e2
+    new: 855d40bd81bb1043423569f80a4d3aecb476bf3b
