@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Tue, 03 Jan 2017 13:58:16 -0000
-Message-Id: <160433909790.22617.6041319261505148533@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 03 Jan 2017 13:58:26 -0000
+Message-Id: <160433909800.22617.9744288676084958282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 8f18e4d03ed8fa5e4a300c94550533bd8ce4ff9a
-    new: 949a358418aae397d7cf1622aa6515eca766b9e7
+  - ref: refs/heads/staging-testing
+    old: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
+    new: 2fd2434c3f47da8f861b3ce43b6b2d3eb2b55ac6
