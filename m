@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 04 Jan 2017 04:30:52 -0000
-Message-Id: <160433911435.22617.17720391212659456759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Wed, 04 Jan 2017 04:36:02 -0000
+Message-Id: <160433911445.22617.15785908925268376653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/samsung-clk-test
-    old: 07a6b9ad3562feb1cb1370a34c654320ad0661e0
-    new: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
+  - ref: refs/heads/xfs-4.10-misc-fixes-5
+    old: 721a0edfbe1f302b93274ce75e0d62843ca63e0d
+    new: d46fc2d1459e8c318cbd2dcb077476ac77214c1c
+  - ref: refs/tags/xfs-for-linus-4.10-rc3
+    old: 89000e0639c1cc6d3d40abab3ad4938d130cb70f
+    new: 40efcedd61e062a23d17ae610abe3a1af17bd6bf
