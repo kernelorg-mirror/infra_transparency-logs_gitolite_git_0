@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Wed, 04 Jan 2017 11:37:31 -0000
-Message-Id: <160433911865.22617.9947496786539829628@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Wed, 04 Jan 2017 12:06:13 -0000
+Message-Id: <160433911877.22617.11811727145982037494@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/master
-    old: 0a0a8d6b0e88d947d7ab3198b325e31f677bebc2
-    new: 1365e547c6bb6b6b137bc40a189675503baa037b
+  - ref: refs/tags/davinci-fixes-for-v4.10
+    old: 0000000000000000000000000000000000000000
+    new: 1fc5aaefb869c86f1310da7f7a27b8edbe026364
