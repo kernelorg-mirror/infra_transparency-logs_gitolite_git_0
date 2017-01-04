@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Wed, 04 Jan 2017 04:47:26 -0000
-Message-Id: <160433911480.22617.2601653347431581169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 04 Jan 2017 05:02:29 -0000
+Message-Id: <160433911492.22617.9085878387455868543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/for-testing
-    old: ff8bd032cad998ab49e29b34b2d9d3f7c69fff68
-    new: 18f926730151caca11e0f567c9f123c0dd50047b
+  - ref: refs/heads/linux-next
+    old: f9751a60f17eb09e1d1bd036daaddc3ea3a8bed6
+    new: 0b47a6bd1150f4846b1d61925a4cc5a96593a541
