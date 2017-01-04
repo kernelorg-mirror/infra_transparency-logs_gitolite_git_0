@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 04 Jan 2017 02:12:42 -0000
-Message-Id: <160433911271.22617.13285907256714966680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 04 Jan 2017 02:32:01 -0000
+Message-Id: <160433911278.22617.5799906773779195776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/devfreq-test
-    old: 2603ff9a3d545b1b004ddac42dceaf21353e4384
-    new: fc9748e68cdafa0294324014c2fdfe39b6e8b091
+  - ref: refs/heads/socfpga_for_next_v4.11_defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 4fdf18242408cc0b32b3a1a06510376bf609fa60
