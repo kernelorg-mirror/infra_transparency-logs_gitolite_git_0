@@ -1,61 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 04 Jan 2017 20:55:16 -0000
-Message-Id: <160433912710.22617.16938541529819349566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 04 Jan 2017 20:57:07 -0000
+Message-Id: <160433912720.22617.3970275085614840651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/v3.12-rt-rebase
-    old: 9bce5d7ebaeb22888550e2b72e748264307cc8ec
-    new: a507cb4a63c22ee268b01ed9833062a189b39c3e
-  - ref: refs/tags/v3.12.69
-    old: 0000000000000000000000000000000000000000
-    new: e402c2f0daf6579a854ba0bdff8f2c79fdf089fc
-  - ref: refs/tags/v3.12.69-rt92
-    old: 0000000000000000000000000000000000000000
-    new: 6970212f2c3be25e6973f65f687389e46d2e6d26
-  - ref: refs/tags/v3.12.69-rt92-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 0c1a12bc2cd15b4f3702c44d52710f3e62a0e59b
-  - ref: refs/tags/v3.18.46
-    old: 0000000000000000000000000000000000000000
-    new: 265d92480a092ae5a59e454dbee5f7801cc23a4d
-  - ref: refs/tags/v3.18.46-rt50
-    old: 0000000000000000000000000000000000000000
-    new: bdb6a495ba54796ab993f5b3c19ab8209a2780c7
-  - ref: refs/tags/v3.18.46-rt50-rebase
-    old: 0000000000000000000000000000000000000000
-    new: df293a1453d692636dfc5c5cf1ac6774fa096729
-  - ref: refs/tags/v4.1.37
-    old: 0000000000000000000000000000000000000000
-    new: 084cccaf69e419b9cb94920d2f71c9adfde0bdca
-  - ref: refs/tags/v4.1.37-rt43
-    old: 0000000000000000000000000000000000000000
-    new: 16116fa199d0004faccbf620d93d26347ca00219
-  - ref: refs/tags/v4.1.37-rt43-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 11046b35aafe5d072efdd804d774e4768f0a9b3d
-  - ref: refs/tags/v4.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
-  - ref: refs/tags/v4.10-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaa30079ff1896aa415b0fd5b153fccc11ac570e
-  - ref: refs/tags/v4.4.39
-    old: 0000000000000000000000000000000000000000
-    new: 62d147156660c48e632da872df975aa1c4c8e0a0
-  - ref: refs/tags/v4.4.39-rt50
-    old: 0000000000000000000000000000000000000000
-    new: bb82ec655f6a98bfc3bcf1be48fcb916f6ef99cd
-  - ref: refs/tags/v4.4.39-rt50-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 840ae6d6693c97efb5358f0af146ba22feba10b9
-  - ref: refs/tags/v4.8.15
-    old: 0000000000000000000000000000000000000000
-    new: 1553da43c6a908d24ae2dd269dcc43e9cd226d70
+  - ref: refs/heads/dev-queue
+    old: 57b7bce93044e774850b2542ccec67ec21a44dde
+    new: fa4977eded107b315a267f066d3770bb5d04dc0c
