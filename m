@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
-Date: Wed, 04 Jan 2017 17:10:11 -0000
-Message-Id: <160433912177.22617.14083421140008337687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 04 Jan 2017 17:19:28 -0000
+Message-Id: <160433912185.22617.16466891391983192112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atull
-repo: pub/scm/linux/kernel/git/atull/linux-fpga
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/fpga-for-greg-20170104
+  - ref: refs/tags/perf-urgent-for-mingo-4.10-20170104
     old: 0000000000000000000000000000000000000000
-    new: a99d9e8a15bef22ac3a8463f2fedd145286c35fc
+    new: 26f86839d31e5217ac49378d29072b5b22cef82a
