@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 05 Jan 2017 13:41:05 -0000
-Message-Id: <160433913413.22617.6003401334523043079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 05 Jan 2017 13:56:56 -0000
+Message-Id: <160433913425.22617.16402041626492610602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/v4.11-armsoc/drivers
-    old: 0000000000000000000000000000000000000000
-    new: e9284603d857c3bf9e0c598251cd9370b7227550
+  - ref: refs/heads/rdma-next
+    old: 110a951cdcf457c02f24ed61f5a16e08ada8b86d
+    new: 402c09a341c2e908b3fdd1f04d974ea23e9d262c
