@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 05 Jan 2017 08:11:21 -0000
-Message-Id: <160433913072.22617.5371107393905764534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 05 Jan 2017 08:12:48 -0000
+Message-Id: <160433913079.22617.15516754473212650520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 5d8c57f42e2ed9a2e3a19a89c76966be5bea1a43
-    new: 2ac4ca979b95407a8afb29dcf8d5be493d1d78bb
+  - ref: refs/heads/master
+    old: e129b13402b0440e715c794bbc47e14a40f72e75
+    new: bca2bab560e9ace7caed4d02c30d7bfb7bc5c6a5
+  - ref: refs/merge-requests/14/head
+    old: 0000000000000000000000000000000000000000
+    new: f1fed0fb465a8c7d1b3f29380871134f9c4e3113
