@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 05 Jan 2017 08:12:48 -0000
-Message-Id: <160433913079.22617.15516754473212650520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 05 Jan 2017 08:17:55 -0000
+Message-Id: <160433913087.22617.2285898900637609654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: e129b13402b0440e715c794bbc47e14a40f72e75
-    new: bca2bab560e9ace7caed4d02c30d7bfb7bc5c6a5
-  - ref: refs/merge-requests/14/head
-    old: 0000000000000000000000000000000000000000
-    new: f1fed0fb465a8c7d1b3f29380871134f9c4e3113
+  - ref: refs/heads/topic/mlx5-fixes-for-4.11
+    old: 67ab46f7c642877be18c48481e5087b148d54d1f
+    new: 37cfff40568ca78ae195e587bee0fa0b04582479
