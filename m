@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 05 Jan 2017 13:29:57 -0000
-Message-Id: <160433913378.22617.6014230654325670478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 05 Jan 2017 13:32:19 -0000
+Message-Id: <160433913389.22617.17777207367361016067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/for-4.10/upstream-fixes
-    old: 143fca77cce906d35f7a60ccef648e888df589f2
-    new: 08f9572671c8047e7234cbf150869aa3c3d59a97
-  - ref: refs/heads/for-next
-    old: d0dbfbe26b0c1ea28a144180a0b6ef5da0951274
-    new: 9377a6e0dff05c90db0901d0296aba5262a28c67
+  - ref: refs/heads/v4.11-shared/pdids
+    old: 0000000000000000000000000000000000000000
+    new: 9540480b71f5aa85f445554849e63d4103c959b8
