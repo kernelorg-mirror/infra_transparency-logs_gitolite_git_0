@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 05 Jan 2017 17:27:46 -0000
-Message-Id: <160433913798.22617.7424662654851208504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Thu, 05 Jan 2017 17:30:07 -0000
+Message-Id: <160433913805.22617.12181215074153146207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/master
-    old: 5bba8b3acee1bf1359470a82cac030942018405a
-    new: 9258468e828cfe1c31b977635994003fe388398e
+  - ref: refs/heads/perf/core
+    old: e7aa8c2eb11ba69b1b69099c3c7bd6be3087b0ba
+    new: 9eacdf7a8ec6e9a21e7b8f9422d060976c8a6307
