@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 05 Jan 2017 11:59:26 -0000
-Message-Id: <160433913288.22617.3033792482474497637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 05 Jan 2017 12:06:40 -0000
+Message-Id: <160433913300.22617.14765632840804602854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: 5ec71dd7f1b63da20fefebabf1e66cb530b9eb4d
-    new: 343884c87e5a928193796415280269e723f951c7
+  - ref: refs/heads/v4.11-shared/clkids
+    old: 0000000000000000000000000000000000000000
+    new: 6cc1aef0ad0daea0c6ba5432a8a6fe1c30661e4c
