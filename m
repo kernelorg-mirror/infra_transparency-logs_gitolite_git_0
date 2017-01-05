@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 05 Jan 2017 22:44:37 -0000
-Message-Id: <160433914426.22617.3555020914912562030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Thu, 05 Jan 2017 22:47:46 -0000
+Message-Id: <160433914435.22617.11763441589815137030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/for-next
-    old: 3ad9120a50b7b478091e0063bd17c90a0e8dcf5a
-    new: 95d851859a1b5359a6dcd745efdc485a878cbf9d
   - ref: refs/heads/master
-    old: 3ad9120a50b7b478091e0063bd17c90a0e8dcf5a
-    new: 95d851859a1b5359a6dcd745efdc485a878cbf9d
-  - ref: refs/tags/v4.9.0
-    old: 0000000000000000000000000000000000000000
-    new: 38ffce128679e67f8933a45e9701b67908de7423
+    old: 1f705b6bb8ea0a1cd2b94b22ecb2cd7e2f17e7e6
+    new: 91029c9823c7d32957c97f055e1d3a86f7ebe497
