@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 05 Jan 2017 09:11:23 -0000
-Message-Id: <160433913155.22617.14878663192996315763@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 05 Jan 2017 10:12:35 -0000
+Message-Id: <160433913164.22617.14216968866381874840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/bluetooth/bluez
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 41693c5584d5e8e8bb02e185cf185536a0acaa25
-    new: 6f4988bd1e4446b32b9f42250a06d6749f56714c
+  - ref: refs/heads/fixes/4.10/vexpress
+    old: 368400e242dc04963ca5ff0b70654f1470344a0a
+    new: 0000000000000000000000000000000000000000
