@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Fri, 06 Jan 2017 16:05:54 -0000
-Message-Id: <160433915590.22617.2762859389972083363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Fri, 06 Jan 2017 16:05:49 -0000
+Message-Id: <160433915597.22617.5856871429631518595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/for-4.11
-    old: 0000000000000000000000000000000000000000
-    new: 89a33e89e6ab6106a408a28385113f8ef2017f56
+  - ref: refs/heads/serial-bus-v2
+    old: 614d9e970d7fb83cbdccb0a3c30559eeb19ca503
+    new: db5e4c6729b5b88b895c0dffd4b02c3225c09637
