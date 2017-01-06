@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 06 Jan 2017 14:55:59 -0000
-Message-Id: <160433915445.22617.1204185661356764245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 06 Jan 2017 14:56:20 -0000
+Message-Id: <160433915456.22617.15948600490542055505@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/iommu-fixes-v4.10-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 0bc7d22c6e1aff43b1d43b6bedc4f638a18a2c75
-  - ref: refs/tags/v4.10-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
-  - ref: refs/tags/v4.10-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaa30079ff1896aa415b0fd5b153fccc11ac570e
+  - ref: refs/heads/master
+    old: 8517e43ad73b8d4a9e560cf8cdef74cb7224a9ed
+    new: e31bf8bb220f46871bb309973ff03c3adc87762f
