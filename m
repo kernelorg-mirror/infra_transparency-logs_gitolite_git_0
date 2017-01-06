@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 06 Jan 2017 14:56:20 -0000
-Message-Id: <160433915456.22617.15948600490542055505@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 06 Jan 2017 14:57:47 -0000
+Message-Id: <160433915467.22617.17025017075941844894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
   - ref: refs/heads/master
-    old: 8517e43ad73b8d4a9e560cf8cdef74cb7224a9ed
-    new: e31bf8bb220f46871bb309973ff03c3adc87762f
+    old: c8b4ec8351d21da3299b045b37920e5cf5590793
+    new: 88ba6cae15e38f609aba4f3881e1c404c432596c
