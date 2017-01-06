@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 06 Jan 2017 16:51:14 -0000
-Message-Id: <160433915699.22617.9989803644915547654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Fri, 06 Jan 2017 17:00:49 -0000
+Message-Id: <160433915706.22617.5124704296704220230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/for-next
-    old: de2518201e526f4491e5856b9818f5c18684a6a7
-    new: 0c3d7ca395809f77e34ee9ad1cbe7112c43243dd
-  - ref: refs/heads/for-4.10-fixes
+  - ref: refs/tags/vsp1/bru-suspend-fixes-v4-v4.10-rc2
     old: 0000000000000000000000000000000000000000
-    new: e0edc8c546463f268d41d064d855bcff994c52fa
+    new: 89ff21ff3131353b517bc835a4842109cdcc4637
