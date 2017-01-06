@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 06 Jan 2017 17:18:18 -0000
-Message-Id: <160433915796.22617.10881941193100656149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 06 Jan 2017 17:39:54 -0000
+Message-Id: <160433915807.22617.16363391129583273379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: c08362366982f847cde009f765203886aeb79695
-    new: 5cf0d6f02b6649899ff5876f304b641a7d850c27
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 7022dcce86ceb83c9c1783ab705355748005af6d
+    new: 1059682bfabba186ea0f949a16af3b1377b1e483
