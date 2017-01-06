@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 06 Jan 2017 15:17:52 -0000
-Message-Id: <160433915547.22617.2902110634563318705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 06 Jan 2017 15:29:41 -0000
+Message-Id: <160433915554.22617.14100762171479075278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/vexpress-fixes-4.10
-    old: 844e4c5d7989297b95905084f6dbd16fb6bf632d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 042ec9e4f143b75b990051b1c8f3e384962d3a0a
+    new: a00b453a1e55ad8f68ece98169343d2747224c62
