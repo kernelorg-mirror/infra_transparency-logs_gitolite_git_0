@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Fri, 06 Jan 2017 10:56:46 -0000
-Message-Id: <160433915083.22617.8673186540911136103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 06 Jan 2017 11:04:52 -0000
+Message-Id: <160433915093.22617.3153018199037117078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/sti-dt-for-v4.10-rc
+  - ref: refs/tags/renesas-arm64-dt-for-v4.11
     old: 0000000000000000000000000000000000000000
-    new: 9c37bb29efb8da16046b9a33ca4d04fc54da9559
+    new: ce001f89e7a04251edf49b0f0f43e64ab8f82dbd
