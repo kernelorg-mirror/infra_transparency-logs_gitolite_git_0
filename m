@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 06 Jan 2017 15:16:46 -0000
-Message-Id: <160433915524.22617.5772325696204399660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 06 Jan 2017 15:17:22 -0000
+Message-Id: <160433915531.22617.5231887183068208392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 0de2788447b67891a31a156c0206fd159e4a8981
-    new: eca90a3b3226fcecb4b3bbf4b0b6ff72422674bc
+  - ref: refs/tags/scpi-fixes-4.10
+    old: 3ef823dc6ec556bf4abcc83dacb642adb6568b75
+    new: 0000000000000000000000000000000000000000
