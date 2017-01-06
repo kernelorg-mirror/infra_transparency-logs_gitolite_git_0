@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 06 Jan 2017 15:51:59 -0000
-Message-Id: <160433915583.22617.5212773223549408034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Fri, 06 Jan 2017 16:05:54 -0000
+Message-Id: <160433915590.22617.2762859389972083363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/master
-    old: 7fe815d93dd58413efc313585d45c3be1ff573fc
-    new: 7a74dff6225ef1df281dbb024b1d022f9cd300e1
+  - ref: refs/heads/for-4.11
+    old: 0000000000000000000000000000000000000000
+    new: 89a33e89e6ab6106a408a28385113f8ef2017f56
