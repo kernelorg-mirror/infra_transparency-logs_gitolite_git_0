@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 06 Jan 2017 15:15:02 -0000
-Message-Id: <160433915517.22617.16282999641181504678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Fri, 06 Jan 2017 15:16:46 -0000
+Message-Id: <160433915524.22617.5772325696204399660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/heads/cleanups/kvmalloc
-    old: f705cfa162629724994f5438f0c21f46840e2494
-    new: 351a752d1cd188fbe199f7a42094af72ee90fd63
+  - ref: refs/heads/for-next
+    old: 0de2788447b67891a31a156c0206fd159e4a8981
+    new: eca90a3b3226fcecb4b3bbf4b0b6ff72422674bc
