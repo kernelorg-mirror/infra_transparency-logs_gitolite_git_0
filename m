@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Fri, 06 Jan 2017 06:39:11 -0000
-Message-Id: <160433914740.22617.987899131553453378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 06 Jan 2017 06:43:00 -0000
+Message-Id: <160433914750.22617.12913206638454119005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/for-v4.11/pinctrl-macros
-    old: adc2a8a5eeec0cba865722036df8fd13f06ab789
-    new: a24669b75bc3fb17b337f5a939a456cb36e2a6d5
+  - ref: refs/heads/dev-test
+    old: a7a986e80c02fa5ed2d692f515a1448226ee9215
+    new: 19614325437546b768db477d066579be55166585
