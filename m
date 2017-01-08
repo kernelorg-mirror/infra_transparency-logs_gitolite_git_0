@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Sun, 08 Jan 2017 09:21:08 -0000
-Message-Id: <160433916861.22617.12666766732670544064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Sun, 08 Jan 2017 09:31:09 -0000
+Message-Id: <160433916869.22617.17968264920485643278@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/100GbE
-    old: 5e3d033ec175b3d0a8da2b1fc9aee8bc8acf3cfc
-    new: 111427f6eb5a5d9ce22f8a90780ac1c18113091a
+  - ref: refs/heads/topic/shared-for-4.11
+    old: 9f02e17b1c2976a62ba7bdd99530b437b31a454d
+    new: ca704520bd370758aec9d70afeeecc9d643fe132
+  - ref: refs/tags/mlx5-4kuar-for-4.11
+    old: 48a0ba32bcc9d794984716f5926eb2bdf2e4690c
+    new: cd48d8d049ed14c72c22f4e365bf1cfe139118c0
