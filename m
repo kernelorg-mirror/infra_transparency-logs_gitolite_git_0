@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 09 Jan 2017 01:10:29 -0000
-Message-Id: <160433917444.22617.57470376977707329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Mon, 09 Jan 2017 01:46:41 -0000
+Message-Id: <160433917453.22617.10073525417846186050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/tags/next-20161108
-    old: 92f903add19690d936f7e8a7326a4747029d6464
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 709f61a81df75617e8b3d103a018bd0e6e47f361
+    new: c2bcb4fa7a082bf73230e5df792a928c8ae4bca3
