@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
-Date: Mon, 09 Jan 2017 17:39:16 -0000
-Message-Id: <160433918891.22617.16299446963655326085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 09 Jan 2017 18:04:08 -0000
+Message-Id: <160433918902.22617.2537286097565717700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: b2ff532cb2969cebef2a711c6d9cee80e0ccfa21
-    new: a184c6afdf8989b3baea864e65cf9260c24d1cfc
+  - ref: refs/heads/crypto-arm-v4.11
+    old: 5393a1e80d6d0c267324d205b6d15be5e4270f9b
+    new: 8b1c8d82f21de0374bdcfff724c2ebf8888ccef7
