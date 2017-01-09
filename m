@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 09 Jan 2017 15:27:49 -0000
-Message-Id: <160433918724.22617.12940748386818004012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 09 Jan 2017 15:47:03 -0000
+Message-Id: <160433918734.22617.7860164467382144114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 23754c081d1b54f5eab2530541679289805cf6d0
-    new: b63f5e84826b3e1ae81e051a6a7c5a94b657aecb
+  - ref: refs/heads/ejt-cache-async-migration-take-999
+    old: 9ea37463ec0d4bfefdf45b50989d56b0b72a4983
+    new: 442499e6e1d3a8d969023d05df9e150c19eb28b8
