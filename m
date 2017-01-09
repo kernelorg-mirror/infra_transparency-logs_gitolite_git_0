@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 09 Jan 2017 20:01:13 -0000
-Message-Id: <160433919034.22617.9525314781928044603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 09 Jan 2017 20:01:52 -0000
+Message-Id: <160433919045.22617.16697790302726998058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,23 +9,20 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/component
-    old: 99b04f4c4051f71bc0665a66e11b8fbed17c8958
-    new: 322962384da9739a5000f58e5f69c7832c448e0d
-  - ref: refs/heads/topic/sunxi
-    old: 7762681a3ada5fca6017e75ea7f9cdac08fc50b9
-    new: 19426bdedb72b965db0ebf2106e95e9eeb3b5935
-  - ref: refs/heads/fix/dpcm
+  - ref: refs/heads/topic/bcm53xx
+    old: 78d759daceaf0a7058f37c4142bdca9948b6d987
+    new: e360e72e715f228e426edf0fc99ffa34027ab0ad
+  - ref: refs/heads/topic/fsl-lpspi
+    old: cc4a7ffe02c95f537541c91e9842e3710decae6e
+    new: 102ecc471b9d2f41f10c586f077a0d8e853335f8
+  - ref: refs/heads/fix/axi
     old: 0000000000000000000000000000000000000000
-    new: 9f169b9f52a4afccdab7a7d2311b0c53a78a1e6b
-  - ref: refs/heads/fix/rt5645
+    new: 9620ca90115d4bd700f05862d3b210a266a66efe
+  - ref: refs/heads/topic/dw
     old: 0000000000000000000000000000000000000000
-    new: 02c5c03283c52157d336abf5e44ffcda10579fbf
-  - ref: refs/heads/topic/dwc
+    new: e70002c80d4de20a5c61c16ecd4f40a48be3efcf
+  - ref: refs/heads/topic/s3c64xx
     old: 0000000000000000000000000000000000000000
-    new: e21ab17904ff5c56bd6d6d062824ca584a42d89f
-  - ref: refs/heads/topic/rt5645
-    old: 0000000000000000000000000000000000000000
-    new: da369d0ab58cb21371f84a144084a16df7800783
+    new: 3d63a47a380a873408dad10ca62bd8299b2208f1
