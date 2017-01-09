@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 09 Jan 2017 20:01:52 -0000
-Message-Id: <160433919045.22617.16697790302726998058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 09 Jan 2017 20:02:38 -0000
+Message-Id: <160433919055.22617.13402182774918682707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/topic/bcm53xx
-    old: 78d759daceaf0a7058f37c4142bdca9948b6d987
-    new: e360e72e715f228e426edf0fc99ffa34027ab0ad
-  - ref: refs/heads/topic/fsl-lpspi
-    old: cc4a7ffe02c95f537541c91e9842e3710decae6e
-    new: 102ecc471b9d2f41f10c586f077a0d8e853335f8
-  - ref: refs/heads/fix/axi
+  - ref: refs/tags/v4.10-rc3
     old: 0000000000000000000000000000000000000000
-    new: 9620ca90115d4bd700f05862d3b210a266a66efe
-  - ref: refs/heads/topic/dw
+    new: cb32faa36a6b317fffeb566758519a5d4aa09750
+  - ref: refs/tags/v4.4.41
     old: 0000000000000000000000000000000000000000
-    new: e70002c80d4de20a5c61c16ecd4f40a48be3efcf
-  - ref: refs/heads/topic/s3c64xx
+    new: 90a1700e3dafb923ce28ea714aace490c5ebf0d9
+  - ref: refs/tags/v4.8.17
     old: 0000000000000000000000000000000000000000
-    new: 3d63a47a380a873408dad10ca62bd8299b2208f1
+    new: b3650de890a6d9e88c42caeeb92ca6d7efcf2391
+  - ref: refs/tags/v4.9.2
+    old: 0000000000000000000000000000000000000000
+    new: d00dcc74769f9e0cd30e72a5ad5373b5dd302a9a
