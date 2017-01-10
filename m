@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 10 Jan 2017 17:52:47 -0000
-Message-Id: <160433920887.22617.12382125683593929743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Tue, 10 Jan 2017 18:00:27 -0000
+Message-Id: <160433920895.22617.5049623149044777584@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/heads/for-4.11
-    old: 7b4632f048415263669676dda20fd5d811c3d3e4
-    new: 20c56e595cd781b5305562c9bf8289d8d5e47c63
-  - ref: refs/heads/for-4.11-rdmacg
-    old: 9c1e67f941019907034d7e5584c891603cce2d8e
-    new: 7896dfb0a6180beb51bf34b32c9427984cb052c4
-  - ref: refs/heads/for-next
-    old: 9c1e67f941019907034d7e5584c891603cce2d8e
-    new: b7c87502eb58827fc8e7471c7243b6a7066ce312
+  - ref: refs/heads/sunxi/dt-for-4.11
+    old: 7ffef2a2ac05e030a2ff59e68ccba4a8461b5bbb
+    new: f2cb904f074bc7e90be475488872a82270e9bae7
+  - ref: refs/heads/sunxi/fixes-for-4.10
+    old: d2a0f34214974ff86275bc7266afb7d35d0fd9dc
+    new: 3116d37651d77125bf50f81f859b1278e02ccce6
