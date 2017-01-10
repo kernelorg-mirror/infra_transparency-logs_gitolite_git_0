@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 10 Jan 2017 08:19:01 -0000
-Message-Id: <160433919840.22617.388529494228912484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 10 Jan 2017 08:19:26 -0000
+Message-Id: <160433919848.22617.16191665794268638303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: 921282360b9c9bf34c75cd18bb90f298c4f4ebc8
-    new: 24ecfc7bdb0007e1391a54385fc1fe07893c9927
-  - ref: refs/heads/master
-    old: 0a4330f80cfe73b51967d7fd4d0387492d389c29
-    new: 4c65ff5e7d6f83eb206291d93cc819c81b70af14
+  - ref: refs/tags/renesas-next-20170104-v4.10-rc2
+    old: 0000000000000000000000000000000000000000
+    new: edadc8342b22e18c12dcc87979e16f04f6f15cdd
+  - ref: refs/tags/renesas-devel-20170104-v4.10-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 7617d152d09efc35acde44651cba61ada8be28ff
