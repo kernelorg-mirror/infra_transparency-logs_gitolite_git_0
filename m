@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Tue, 10 Jan 2017 11:15:02 -0000
-Message-Id: <160433920020.22617.17527340615223150956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 10 Jan 2017 11:17:22 -0000
+Message-Id: <160433920027.22617.17857526846938353370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/dt-for-v4.11
-    old: 0000000000000000000000000000000000000000
-    new: 8f9bafbb92c0308cf8d33536803c822e14bed4d7
+  - ref: refs/heads/next
+    old: 252747dd7c67e71527e2cf9ba63d4ed58b6dc580
+    new: 40d9766ee50108b0bd096901bab544eacb7a86aa
