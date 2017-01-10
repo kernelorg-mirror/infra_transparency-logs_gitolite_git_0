@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/vmbus-next
-Date: Tue, 10 Jan 2017 15:35:54 -0000
-Message-Id: <160433920541.22617.8215179105069584163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Tue, 10 Jan 2017 15:56:20 -0000
+Message-Id: <160433920549.22617.2203023602161475439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/vmbus-next
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: a121103c922847ba5010819a3f250f1f7fc84ab8
+  - ref: refs/heads/for-4.11
+    old: fb1b8b117531f217e7d332bdc5cbdf8ebb077ea5
+    new: a0c0b0e945cad4d6b2871469883fbbc316afcd44
+  - ref: refs/heads/for-next
+    old: b173cbc0e3649c97bfa2a83fe3cfa5d2a09a6661
+    new: e9f7899f5defd7d4c3b1f2a33abeb50c60568090
