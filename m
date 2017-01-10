@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 10 Jan 2017 19:32:28 -0000
-Message-Id: <160433921033.22617.17872221235910658444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 10 Jan 2017 19:41:13 -0000
+Message-Id: <160433921040.22617.1115193681035066849@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 5bd36a6f02522e62db8da67534e9779bdec41d27
-    new: de28c99d71d91251713b67c545fa05b2b5e0d232
+  - ref: refs/heads/watchdog-timer
+    old: c2e8030c62dcc98adc74a2b38ff89d593b4deef8
+    new: fb84a05837818c1e0db9f0f0f2c8c4e1a61c0264
