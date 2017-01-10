@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 10 Jan 2017 15:12:25 -0000
-Message-Id: <160433920443.22617.2675599397708334005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Tue, 10 Jan 2017 15:14:13 -0000
+Message-Id: <160433920453.22617.14753162515821099153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/tags/v4.10-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eaa30079ff1896aa415b0fd5b153fccc11ac570e
-  - ref: refs/tags/v4.10-rc3
-    old: 0000000000000000000000000000000000000000
-    new: cb32faa36a6b317fffeb566758519a5d4aa09750
+  - ref: refs/heads/ejt-cache-async-migration-take-999
+    old: 442499e6e1d3a8d969023d05df9e150c19eb28b8
+    new: 671a98572acb921d1c98deb788f5206d128e4494
