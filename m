@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Tue, 10 Jan 2017 12:19:02 -0000
-Message-Id: <160433920183.22617.8262396884557667091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 10 Jan 2017 12:27:12 -0000
+Message-Id: <160433920190.22617.13181133460605751163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/fix/mvbeu
     old: 0000000000000000000000000000000000000000
-    new: ab15e12960f12f8f9236c2d66c52fac8505f430c
+    new: d9fc6452af475bea2a3583ce087fbedaf9507194
+  - ref: refs/heads/topic/falcon
+    old: 0000000000000000000000000000000000000000
+    new: 9c6a3af003c06ef1efc5e243cdbab1be4cb90753
