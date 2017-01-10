@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Tue, 10 Jan 2017 08:26:06 -0000
-Message-Id: <160433919857.22617.834386188874412958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 10 Jan 2017 08:47:53 -0000
+Message-Id: <160433919864.22617.14937177112818182768@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/devfreq-test
-    old: 43fdc6c1d93b75699ffbfa0fc2c260bddfb77fdb
-    new: 22472b65c0896a0e07b0338da535f68140875126
+  - ref: refs/heads/for-next
+    old: 24ecfc7bdb0007e1391a54385fc1fe07893c9927
+    new: 921282360b9c9bf34c75cd18bb90f298c4f4ebc8
