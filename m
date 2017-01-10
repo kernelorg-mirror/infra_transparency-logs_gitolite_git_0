@@ -1,46 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Tue, 10 Jan 2017 03:31:12 -0000
-Message-Id: <160433919620.22617.13955216006996463041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 10 Jan 2017 03:54:50 -0000
+Message-Id: <160433919626.22617.2587397015269025061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/fixes
-    old: 1b9ec81258827001c869f003e0b8dd2ddc104717
-    new: 64cbff449a8ad11d72c2b437cb7412e70fc99654
-  - ref: refs/heads/for-next
-    old: 1b9ec81258827001c869f003e0b8dd2ddc104717
-    new: 82dc2a5d6a0dfe65a644ad7feb985cad5d1ff419
-  - ref: refs/heads/next/defconfig
+  - ref: refs/heads/akpm
+    old: fb584a47cd628b8f7471f109c3736902b76621d8
+    new: e4e10ec286b5a2492bbf52864f4f0b512b736c6b
+  - ref: refs/heads/akpm-base
+    old: 8f507919b0e84f52693cbbcda0c60d46f5fef78f
+    new: f71041e2c600882cbe4d4a8f8fdfe8de586796bf
+  - ref: refs/heads/master
+    old: c84d0bbe09ea83f9c502ed08f585204e3d241344
+    new: 7a399e4b4bf5368a43427bdc7541655702aced47
+  - ref: refs/heads/stable
+    old: 83280e90ef001f77a64e2ce59c25ab66e47ab1f0
+    new: bd5d7428f5e50cc10b98cf0abc13ccac391e1e33
+  - ref: refs/tags/next-20161010
+    old: 678636643efcb41bad2c6937b2d76254f96bbf10
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170110
     old: 0000000000000000000000000000000000000000
-    new: 0a8c771b95ca8a4811d2d23f96c29e987920b299
-  - ref: refs/heads/next/dt
+    new: e2de74d3657add81f29b7c941bedc0e5cbbd5aa7
+  - ref: refs/tags/v4.10-rc3
     old: 0000000000000000000000000000000000000000
-    new: baed3c599a8f837e4b267da5aec805f33c65a6cf
-  - ref: refs/heads/next/dt64
-    old: 0000000000000000000000000000000000000000
-    new: 7a7b1978b197162bca0854e60728423f9227ac3e
-  - ref: refs/heads/next/soc
-    old: 0000000000000000000000000000000000000000
-    new: 53f56d6e239afb4a30ac8adbd31297ab55b357c8
-  - ref: refs/heads/oxnas/dt
-    old: 0000000000000000000000000000000000000000
-    new: 0c5987d3e3c5bf7fb861230ee6d2a0f17a1dcd3b
-  - ref: refs/heads/renesas/dt
-    old: 0000000000000000000000000000000000000000
-    new: 654450baf2afba86cf328e1849ccac61ec4630af
-  - ref: refs/heads/renesas/dt64
-    old: 0000000000000000000000000000000000000000
-    new: b2b9443beee5017ebdb3f2be9ef472c73d260481
-  - ref: refs/heads/renesas/soc
-    old: 0000000000000000000000000000000000000000
-    new: 70def3e53694a65c5583fb5f411491a5074bab18
-  - ref: refs/heads/sunxi/generic-pinconf
-    old: 0000000000000000000000000000000000000000
-    new: 1edcd36fcb48fe841bcc62eda36c105037d9583c
+    new: cb32faa36a6b317fffeb566758519a5d4aa09750
