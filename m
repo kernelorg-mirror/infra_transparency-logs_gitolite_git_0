@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Wed, 11 Jan 2017 15:43:09 -0000
-Message-Id: <160433922127.22617.11615926688045483084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 11 Jan 2017 15:44:09 -0000
+Message-Id: <160433922137.22617.16687005292226643001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/ejt-cache-async-migration-take-999-v3
-    old: 0000000000000000000000000000000000000000
-    new: 0971d172207d2d264480e9e2af99d03543c6ef38
+  - ref: refs/heads/perf/urgent
+    old: 6d6daa20945f3f598e56e18d1f926c08754f5801
+    new: ad5013d5699d30ded0cdbbc68b93b2aa28222c6e
