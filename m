@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 11 Jan 2017 21:20:57 -0000
-Message-Id: <160433922793.22617.3277372774137564541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Wed, 11 Jan 2017 21:31:29 -0000
+Message-Id: <160433922799.22617.17536713940250669374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/pci/host-dra7xx
+  - ref: refs/heads/20170111-drvdata-v5
     old: 0000000000000000000000000000000000000000
-    new: 25072b6ee22bc47e58da3e3f72d4f4475177e647
+    new: 9ce44e23bfc9caf602433d87b9c6fc2bc1f1f992
