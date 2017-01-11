@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 11 Jan 2017 16:23:13 -0000
-Message-Id: <160433922283.22617.10037377260223790203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Wed, 11 Jan 2017 16:25:53 -0000
+Message-Id: <160433922293.22617.4658551636234526085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/rtc-next
-    old: d0125876ff380b0f1d4775c7e33d63dc26936b5c
-    new: 4c492eb022c2d43b24eb5098eb72ef939afb3218
+  - ref: refs/heads/for-testing
+    old: cd293bfacd57928627ef7da6194e0cbe24db3291
+    new: 97c3c940a2de876ccf0504cef1758964bc8b09ae
