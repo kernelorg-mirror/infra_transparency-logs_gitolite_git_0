@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 11 Jan 2017 14:26:39 -0000
-Message-Id: <160433921984.22617.7616586720357452858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 11 Jan 2017 14:38:47 -0000
+Message-Id: <160433921991.22617.14517839247924396501@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: edefca60f2c2449a872ecba62cc584a5bece6763
+  - ref: refs/heads/dave-drm-next
+    old: 2cf026ae85c42f253feb9f420d1b4bc99bd5503d
+    new: 282d0a35c8c42c3ac4dd86a7e408ed1b30db4897
