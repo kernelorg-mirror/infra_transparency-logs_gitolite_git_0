@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 11 Jan 2017 17:26:46 -0000
-Message-Id: <160433922394.22617.11901139902205713398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Wed, 11 Jan 2017 17:27:16 -0000
+Message-Id: <160433922401.22617.7413636998990992862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/tags/asoc-fix-v4.10-rc3
+  - ref: refs/heads/master
+    old: 2e5b91506218b1d09c5985fa8ccbc5fed4b319c0
+    new: 4e9aeed03f3d17fb92662ff656566b0afb2ec99f
+  - ref: refs/tags/v147
     old: 0000000000000000000000000000000000000000
-    new: b58d7fa7daa4d522b9d67357010c076c9c115326
+    new: 4e9aeed03f3d17fb92662ff656566b0afb2ec99f
