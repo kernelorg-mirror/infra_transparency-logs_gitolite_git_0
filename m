@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Wed, 11 Jan 2017 19:05:17 -0000
-Message-Id: <160433922543.22617.16975314086946985386@gitolite.kernel.org>
+Date: Wed, 11 Jan 2017 19:06:40 -0000
+Message-Id: <160433922551.22617.17834336123760058797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: andrea
 repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/master
-    old: 5b73b0e102b5f7c7108c16f5a2d74bdbfc4e0066
-    new: ce530bc705f5b0ff98bce21b7e6a31e6df9b569b
+  - ref: refs/heads/userfault
+    old: 6babf8da098ffdce42a81b70d068c81a3e56f306
+    new: fbafce04df7caef47d96ba8780d8810c4eee70f6
