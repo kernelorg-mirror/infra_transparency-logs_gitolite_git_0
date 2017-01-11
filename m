@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 11 Jan 2017 11:58:09 -0000
-Message-Id: <160433921824.22617.4369662936396904284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 11 Jan 2017 12:05:47 -0000
+Message-Id: <160433921832.22617.14048547172470594049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/vsp1/next
-    old: 702f89c2fdaeea26cff1da4d3b00442cd3a75fb3
-    new: 32f65548af168ac2c14a6bda50dae319ff12659d
+  - ref: refs/heads/master
+    old: b3b73b8e6df685ba61476b256f98eff1d650c199
+    new: 75cda62d9ca2cd3fab0412d438fcd1bfa0580b3d
