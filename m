@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 11 Jan 2017 12:52:26 -0000
-Message-Id: <160433921869.22617.4346168864884923308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 11 Jan 2017 13:00:46 -0000
+Message-Id: <160433921877.22617.13628542681787937761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/mlx5-dir-layout-reorg
-    old: 0000000000000000000000000000000000000000
-    new: 6cc163e982d126485a9c3a13b45e73640d8b3a62
+  - ref: refs/heads/perf/urgent
+    old: 6d6daa20945f3f598e56e18d1f926c08754f5801
+    new: ce5bc85431a7b34a7d95c8af98ad0886eb334709
