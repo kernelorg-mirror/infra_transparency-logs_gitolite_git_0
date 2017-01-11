@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Wed, 11 Jan 2017 15:39:30 -0000
-Message-Id: <160433922111.22617.17475169970176084688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 11 Jan 2017 15:40:15 -0000
+Message-Id: <160433922119.22617.17436201220388917009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/socfpga_dts_for_v4.11_part_1
-    old: 0000000000000000000000000000000000000000
-    new: 8176b15d9b3f6888fa1b271821ad394ca0719d09
+  - ref: refs/heads/for-linus
+    old: efca67406a77b5cdd7e05b5718c24af2ab4efd90
+    new: a9f7f37fda47737042d4c7c2b51aa31936219c0c
