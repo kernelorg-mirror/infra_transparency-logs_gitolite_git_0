@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Wed, 11 Jan 2017 14:18:32 -0000
-Message-Id: <160433921955.22617.12240629374579963185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 11 Jan 2017 14:25:46 -0000
+Message-Id: <160433921962.22617.11129055425568041439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 0a0a8d6b0e88d947d7ab3198b325e31f677bebc2
-    new: a505e58252715bbc18a0ee1abae23615fe2586db
+  - ref: refs/heads/dave-drm-fixes
+    old: 4a401ceeef7bf3bc55f5e913cbf19d6038cf83c6
+    new: 9afe69d5a9495f8b023017e4c328fa717e00f092
