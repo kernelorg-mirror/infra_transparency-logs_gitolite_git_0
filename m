@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 11 Jan 2017 16:58:37 -0000
-Message-Id: <160433922386.22617.16823662998603089787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 11 Jan 2017 17:26:46 -0000
+Message-Id: <160433922394.22617.11901139902205713398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/arm-cpu-feature
-    old: 7449858337acf554e21bac0432ce073841308828
-    new: b4f690e5099eebb4cb3a161c31d01f6805cdd7ba
+  - ref: refs/tags/asoc-fix-v4.10-rc3
+    old: 0000000000000000000000000000000000000000
+    new: b58d7fa7daa4d522b9d67357010c076c9c115326
