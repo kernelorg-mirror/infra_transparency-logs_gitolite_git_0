@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 12 Jan 2017 09:47:18 -0000
-Message-Id: <160433923276.22617.15276733652693999595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 12 Jan 2017 09:55:06 -0000
+Message-Id: <160433923287.22617.5809159082933384267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/topic/odp-ksm
-    old: 966a01dbd49d37a88089dea4053e47b4c6be1911
-    new: 21e6e0d14987fd7a90c76c746b7ec83cb8d98676
+  - ref: refs/heads/master
+    old: 24d7a56fb436440cf5fe20a696062559bd6b27e5
+    new: 8ecec9ff1c681d93533cd4008f6e08aba68da8ca
