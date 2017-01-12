@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 12 Jan 2017 22:51:59 -0000
-Message-Id: <160433924525.22617.7002009122988568099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 12 Jan 2017 23:22:46 -0000
+Message-Id: <160433924532.22617.15954248523785016917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/serial-bus-v3
-    old: f4414ac4ed7847b5eb2259881d7d8e1ea053da89
-    new: ab9508e524bec9ffb59029df868f32fe920662ac
+  - ref: refs/heads/master
+    old: e28ac1fc31299d826b5dbf1d67e74720a95cda48
+    new: 557ed56cc75e0a33c15ba438734a280bac23bd32
