@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 12 Jan 2017 13:19:43 -0000
-Message-Id: <160433923637.22617.4888512468248877838@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Thu, 12 Jan 2017 13:32:12 -0000
+Message-Id: <160433923650.22617.6687848411129939732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/perf/core
-    old: 675f52b23743f396c585fc9d135435be37f320d8
-    new: f913f3a655cb4c37129bb36c9f175071e1fbdc29
+  - ref: refs/heads/sti-dt-for-v4.11
+    old: 788d682d8611f46cc4e4c32cf2c5ff017f9175cb
+    new: ecafee92f37f74c4a1da6975923d4c4882699bba
