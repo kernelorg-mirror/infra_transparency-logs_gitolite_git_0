@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Thu, 12 Jan 2017 13:03:59 -0000
-Message-Id: <160433923615.22617.12030937198088296910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 12 Jan 2017 13:17:40 -0000
+Message-Id: <160433923624.22617.1367730851061250391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/ux500-dev-for-armsoc
-    old: 0000000000000000000000000000000000000000
-    new: b4df9c41b2bfbdb65705064ed3a692997db0d21b
+  - ref: refs/heads/master
+    old: 88ba6cae15e38f609aba4f3881e1c404c432596c
+    new: ba836a6f5ab1243ff5e08a941a2d1de8b31244e1
