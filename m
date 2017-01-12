@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 12 Jan 2017 01:28:10 -0000
-Message-Id: <160433922956.22617.3744977825019359399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 12 Jan 2017 02:52:31 -0000
+Message-Id: <160433922967.22617.2242471047970141332@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
   - ref: refs/heads/for-next
-    old: 84a4620cfe97c9d57e39b2369bfb77faff55063d
-    new: 0a417b8dc1f10b03e8f558b8a831f07ec4c23795
+    old: e839a448814584e73a79c1fa76caace2ef42e0ee
+    new: 178478921b6e5c7d59d2f94114855d0aed25384b
