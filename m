@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 12 Jan 2017 18:06:09 -0000
-Message-Id: <160433924099.22617.7876607462330311778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Thu, 12 Jan 2017 18:11:35 -0000
+Message-Id: <160433924106.22617.13266667155165211891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
-  - ref: refs/heads/integration-4.11
-    old: 3324f2a36d44bdb1d13c96570f9d0174358dde78
-    new: eb9299d99a287921f7264afb0a75a9137fa8b197
+  - ref: refs/heads/master
+    old: 5d31f27029768cac551fcdb1b6f9920c39247544
+    new: c93e5686f0407205f3925a1de9f5e2786c1d7aad
