@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 12 Jan 2017 23:39:38 -0000
-Message-Id: <160433924539.22617.5859225469611734502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 12 Jan 2017 23:43:11 -0000
+Message-Id: <160433924547.22617.11899405531993283371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/for-next/gcc-plugin/initify
-    old: dc05305ba42b74f38e8228a1f66d4704cd312013
-    new: 736174e807c0c28bda15508fcffa77e0db31b3c6
+  - ref: refs/heads/pu
+    old: e088b92fc2b5921d708cfdc443e49abb40a32a59
+    new: 35d2c9fcdc415ca3bd34844e0dde864a1e1c48d5
