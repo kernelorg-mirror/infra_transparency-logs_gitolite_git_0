@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 12 Jan 2017 14:53:01 -0000
-Message-Id: <160433923794.22617.8433932156188578857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 12 Jan 2017 15:22:11 -0000
+Message-Id: <160433923802.22617.15992933368522248335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/ejt-cache-async-migration-take-999-v3-4.10
-    old: c363f34e78b33a1fee1ed86d6e29cc32e292ecf4
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 608edabd4e00915c36c27af3b16b92264fc111c5
+    new: 18a3ed59d09cf81a6447aadf6931bf0c9ffec5e0
