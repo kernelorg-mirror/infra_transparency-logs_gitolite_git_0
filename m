@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Fri, 13 Jan 2017 01:39:11 -0000
-Message-Id: <160433924655.22617.3265366874759905641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Fri, 13 Jan 2017 01:39:43 -0000
+Message-Id: <160433924662.22617.3045035069884009985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/xen-pvcalls-9pfs
-    old: 1f7fd8ed3b713e426af578e0a7d8c45f920e644a
-    new: 54f7c6614ca62edbfd0cd8307d101364e2b7de09
+  - ref: refs/heads/master
+    old: 5ffbf4508cc7da4c1a0e53569228f6e4a17dca5b
+    new: 7f10090b9f2f254121fbd07cee3d2a9144532ae7
