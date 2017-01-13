@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 13 Jan 2017 14:36:21 -0000
-Message-Id: <160433925290.22617.10546925687348847395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 13 Jan 2017 14:37:43 -0000
+Message-Id: <160433925298.22617.12399681071341995692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/crypto-arm-v4.11
-    old: 315bab7afaa814a26c98ee7cdfa936f23cf12f19
-    new: 35a6179bdd7cb841ee0e06df9be0f158434d3c45
+  - ref: refs/heads/f25
+    old: 05824ce5aca902acb583741ec17f74f109dc32d6
+    new: 6a1aa5e95ab5cfe36a61b0d072809b6cf46b93da
+  - ref: refs/tags/kernel-4.9.3-200.fc25
+    old: 0000000000000000000000000000000000000000
+    new: 6a1aa5e95ab5cfe36a61b0d072809b6cf46b93da
