@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 13 Jan 2017 10:28:28 -0000
-Message-Id: <160433924955.22617.4490383380526046271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Fri, 13 Jan 2017 10:28:48 -0000
+Message-Id: <160433924962.22617.3775303376046847429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/tags/mac80211-next-for-davem-2017-01-13
-    old: 0000000000000000000000000000000000000000
-    new: db2d5bb5d1803b5aa6410f803db3056a0d65b5b7
+  - ref: refs/heads/mm-pagealloc-noirq-percpu-v2r1
+    old: 02a8fb20b7912e17cf79b100771a8ff02486299f
+    new: 0000000000000000000000000000000000000000
