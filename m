@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 13 Jan 2017 10:28:55 -0000
-Message-Id: <160433924968.22617.11844883793164927206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Fri, 13 Jan 2017 10:32:29 -0000
+Message-Id: <160433924975.22617.8274824545610664845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/mm-pagealloc-noirq-percpu-v2r2
-    old: 0000000000000000000000000000000000000000
-    new: 97d44ad9959040f4562fc2b4b963939d24455653
+  - ref: refs/heads/master
+    old: d2941df8fbd9708035d66d889ada4d3d160170ce
+    new: 43071d8fb3b7f589d72663c496a6880fb097533c
