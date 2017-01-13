@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
-Date: Fri, 13 Jan 2017 16:21:03 -0000
-Message-Id: <160433925445.22617.7248494042933800432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Fri, 13 Jan 2017 16:54:05 -0000
+Message-Id: <160433925452.22617.14089203705016311680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/fuse
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: a8a86d78d673b1c99fe9b0064739fde9e9774184
-    new: 210675270caa33253e4c33f3c5e657e7d6060812
-  - ref: refs/heads/for-next
-    old: a8a86d78d673b1c99fe9b0064739fde9e9774184
-    new: 210675270caa33253e4c33f3c5e657e7d6060812
+  - ref: refs/heads/rtc-next
+    old: 4e64350f42e2ce153bdffd9fe1741333f5a41e57
+    new: 45e21c4c3e6b79a4799c095a82e39318a0d9101c
