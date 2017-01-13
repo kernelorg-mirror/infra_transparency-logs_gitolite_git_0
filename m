@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/tpmdd
-Date: Fri, 13 Jan 2017 19:28:28 -0000
-Message-Id: <160433925608.22617.5668623677311230392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/vmbus-next
+Date: Fri, 13 Jan 2017 19:32:18 -0000
+Message-Id: <160433925615.22617.7692201867108471327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/tpmdd
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/vmbus-next
 changes:
-  - ref: refs/heads/tabrm3
-    old: 0000000000000000000000000000000000000000
-    new: 76462650707be28454313872fddf8bcefcd8e41b
+  - ref: refs/heads/master
+    old: a121103c922847ba5010819a3f250f1f7fc84ab8
+    new: c9483ca4fe3b796ff9c1c2d6cc772756b8195fc5
