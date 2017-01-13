@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 13 Jan 2017 14:44:59 -0000
-Message-Id: <160433925305.22617.757918600425305025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Fri, 13 Jan 2017 14:49:28 -0000
+Message-Id: <160433925312.22617.17914407488832233005@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/mm-pagealloc-noirq-percpu-v2r3
-    old: 0000000000000000000000000000000000000000
-    new: 4f9f721267994c7ca8a3a2a137103e3901123cc4
+  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
+    old: f56576057fba73da7fb3ea9ef2b259d92a62b289
+    new: bd2ca23170d79e39a5307dbf0e9385f7dc298789
