@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 13 Jan 2017 12:29:24 -0000
-Message-Id: <160433925100.22617.2351226477677695753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 13 Jan 2017 12:40:02 -0000
+Message-Id: <160433925107.22617.10750895184918023286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/crypto-arm-v4.11
-    old: 3de939efa8012961e0482347d8c8e3168915dc9e
-    new: f877caadf91f26f190dff5e1d3111a4e9cf6694d
+  - ref: refs/heads/master
+    old: 502dd53c864c26124146eb42eb9bbf5bb7b587b9
+    new: f8a4a0d4f2fd569252029bd004e24ee433b43fe8
