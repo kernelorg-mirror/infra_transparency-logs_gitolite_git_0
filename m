@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/vmbus-next
-Date: Fri, 13 Jan 2017 19:32:18 -0000
-Message-Id: <160433925615.22617.7692201867108471327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 13 Jan 2017 19:36:32 -0000
+Message-Id: <160433925623.22617.13159727470365905738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/vmbus-next
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: a121103c922847ba5010819a3f250f1f7fc84ab8
-    new: c9483ca4fe3b796ff9c1c2d6cc772756b8195fc5
+  - ref: refs/heads/perf/core
+    old: f913f3a655cb4c37129bb36c9f175071e1fbdc29
+    new: 19c5bc3822068a79cf8b3e93d14c31b6e486ab26
