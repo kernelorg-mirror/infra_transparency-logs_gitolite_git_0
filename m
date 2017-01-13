@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 13 Jan 2017 12:18:07 -0000
-Message-Id: <160433925083.22617.2660627348317896567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 13 Jan 2017 12:27:24 -0000
+Message-Id: <160433925093.22617.2589338557915882814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 5a143db8c4a28dab6423cb6197e9f1389da375f2
-    new: 70f46c1438bf8342578d2b34e465ab352ccae357
-  - ref: refs/tags/iwlwifi-for-kalle-2017-01-13
-    old: 0000000000000000000000000000000000000000
-    new: fd2d49e8518f90d4af6cf9702a008d9d0bbfd03f
+  - ref: refs/heads/arm-chacha20-neon
+    old: 8c548a3a7286a03e175721e9ddf1db05b435d499
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm64-aes-neonbs
+    old: c2e90df089134fa74b33602fab0bc0357cbf854a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/arm64-sha256
+    old: 42e2f73a4e8944a1b63e74f98661682c0bb33b0d
+    new: 0000000000000000000000000000000000000000
