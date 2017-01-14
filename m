@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Sat, 14 Jan 2017 18:36:57 -0000
-Message-Id: <160433926113.22617.10882851444700602@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Sat, 14 Jan 2017 19:35:39 -0000
+Message-Id: <160433926123.22617.10856376378022900379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/review-kmemcg-scalability
-    old: 4226a05a60a1904be931d5c4fd667e96df3e1dd5
-    new: 809fc6e5999195a52853d1c8ab0898f4984c0251
+  - ref: refs/heads/20170113-linker-tables-v7
+    old: 0000000000000000000000000000000000000000
+    new: 523218a701d84f642219125ea16dca8b167e00c6
