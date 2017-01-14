@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Sat, 14 Jan 2017 19:35:39 -0000
-Message-Id: <160433926123.22617.10856376378022900379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Sat, 14 Jan 2017 19:36:31 -0000
+Message-Id: <160433926134.22617.12586207468737669949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/20170113-linker-tables-v7
-    old: 0000000000000000000000000000000000000000
-    new: 523218a701d84f642219125ea16dca8b167e00c6
+  - ref: refs/heads/master
+    old: 2f4bd6f10dc27a0a36576378e92e52f17f7e736b
+    new: 91330be51a8f8a9dd02afcdd65fb596868a4e8d0
