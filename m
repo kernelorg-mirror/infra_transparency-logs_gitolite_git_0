@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Sat, 14 Jan 2017 15:13:47 -0000
-Message-Id: <160433926084.22617.786852531894755503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Sat, 14 Jan 2017 16:01:51 -0000
+Message-Id: <160433926093.22617.7895364387715347276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/tags/dmaengine-fix-4.10-rc4
+  - ref: refs/heads/next/batchg-experimental
     old: 0000000000000000000000000000000000000000
-    new: a383e2221314292dca7fab0d3aade90e3863eee4
+    new: b5733ea07f74683310f5d1d130bb7f56d7673e4e
