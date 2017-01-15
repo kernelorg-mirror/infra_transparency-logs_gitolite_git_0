@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 15 Jan 2017 07:22:33 -0000
-Message-Id: <160433926401.22617.598316116165766232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 15 Jan 2017 08:11:51 -0000
+Message-Id: <160433926408.22617.9066431078424824329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-next
+    old: f43e5407e4184ef0e5a31272f80ca893cb5ee24c
+    new: 41438f1314b0f6f4d94edc56bb5bc77138445bb3
   - ref: refs/heads/master
-    old: 1300cbc873b125a916e1a95fc6e3834b97a96666
-    new: 600b4b2bba42217cc5d18319b5b65b1ced798273
+    old: 475c963b62afc185d9889304c63013965032a8df
+    new: aedbcaeaf63fbe987f6b8c19298cd94aa539fcd0
