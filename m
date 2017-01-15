@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/konrad/swiotlb
-Date: Sun, 15 Jan 2017 17:38:56 -0000
-Message-Id: <160433926640.22617.13982981134082394464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Sun, 15 Jan 2017 18:52:36 -0000
+Message-Id: <160433926651.22617.4391521239116626593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: konrad
-repo: pub/scm/linux/kernel/git/konrad/swiotlb
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/linux-next
-    old: 7453c549f5f6485c0d79cad7844870dcc7d1b34d
-    new: 602d9858f07c72eab64f5f00e2fae55f9902cfbe
-  - ref: refs/heads/stable/for-linus-4.10
-    old: 7453c549f5f6485c0d79cad7844870dcc7d1b34d
-    new: 602d9858f07c72eab64f5f00e2fae55f9902cfbe
+  - ref: refs/heads/for-next
+    old: 3fe4a6dd012841c30a6d21c42e390947f8304480
+    new: 29043c6ccd49ce852fb438f2c5147f6a7f80fa97
