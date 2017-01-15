@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Sun, 15 Jan 2017 12:51:37 -0000
-Message-Id: <160433926586.22617.18153303631980265941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 15 Jan 2017 14:38:41 -0000
+Message-Id: <160433926597.22617.9994254222264743495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/20170113-linker-tables-v7-try2
-    old: 0000000000000000000000000000000000000000
-    new: 5f15de8f76dbab9b36c452dadff7a2ede4866a90
+  - ref: refs/heads/testing
+    old: e2eb179c0031b8cd172d8a7869451ff57184388b
+    new: 0bf1a2aac6c5ea30eca6d99791037a7b7abd8d76
