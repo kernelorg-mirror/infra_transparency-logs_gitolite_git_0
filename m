@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 16 Jan 2017 09:15:06 -0000
-Message-Id: <160433927319.22617.16857677785650117568@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 16 Jan 2017 09:19:32 -0000
+Message-Id: <160433927329.22617.15905283021761971382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 32856eea7bf75dfb99b955ada6e147f553a11366
-    new: efe357f4633a12ca89bdf9bbdd8aaf5a7a0cc3c0
+  - ref: refs/heads/exynos-drm-next
+    old: b75c37161b7f5ce8ba018f4b683e90935dadddb8
+    new: 8dc9c434a0b29806277e92950803c2a8e2cbf01e
