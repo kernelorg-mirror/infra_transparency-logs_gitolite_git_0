@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Mon, 16 Jan 2017 03:26:02 -0000
-Message-Id: <160433926973.22617.1017970058480798015@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 16 Jan 2017 03:32:11 -0000
+Message-Id: <160433926984.22617.18088061904676023676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: e16597d368253095d16e331ab07baf8b443d2254
-    new: 211faec98efbcf04c54d9318d34d026d469e3a06
+    old: 75f01a4c9cc291ff5cb28ca1216adb163b7a20ee
+    new: 1a717fcf8bbeadc0e94da66b2d1f1099faeaa89b
