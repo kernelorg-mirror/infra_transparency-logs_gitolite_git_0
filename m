@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Mon, 16 Jan 2017 15:38:38 -0000
-Message-Id: <160433927958.22617.4704481964145969930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Mon, 16 Jan 2017 15:39:13 -0000
+Message-Id: <160433927966.22617.15432528943641781788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: 6680ebc7a39c4a9661004adb6c8f4abc98fa6322
-    new: 137d9a2caad76b7ebfa137a3629e6ee2d77a006f
+  - ref: refs/tags/stm32-dt-for-v4.11-1
+    old: 0000000000000000000000000000000000000000
+    new: fe49e8a9693906885f984d8e90e94bdf842c8f7c
