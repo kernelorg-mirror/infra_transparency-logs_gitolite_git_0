@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
-Date: Mon, 16 Jan 2017 07:51:13 -0000
-Message-Id: <160433927212.22617.15057099595246477373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 16 Jan 2017 08:04:31 -0000
+Message-Id: <160433927222.22617.7751155232673716380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/for-upstream
-    old: 39385cb5f3274735b03ed1f8e7ff517b02a0beed
-    new: 8e38b7d4d71479b23b77f01cf0e5071610b8f357
+  - ref: refs/heads/master
+    old: f4d3935e4f4884ba80561db5549394afb8eef8f7
+    new: 49def1853334396f948dcb4cedb9347abb318df5
