@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 17 Jan 2017 14:55:59 -0000
-Message-Id: <160433929244.22617.7971974470687794871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Tue, 17 Jan 2017 14:59:14 -0000
+Message-Id: <160433929251.22617.11213735710511624383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 6f96d7eab40f17d1a96b96c5d34329b4438fcc56
-    new: ffd2217c7621cab3e89b4fd5e8388c96fc7b4b85
+  - ref: refs/heads/for-usb-next
+    old: 00a97e3fb4a548ee5e49faa65e122643aec8b3ae
+    new: c4708374d2041f37d1b28f44e390340abee5ae19
