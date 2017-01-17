@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 17 Jan 2017 16:46:38 -0000
-Message-Id: <160433929482.22617.2775106382047603114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Tue, 17 Jan 2017 16:47:40 -0000
+Message-Id: <160433929491.22617.8227666631787156838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: 49def1853334396f948dcb4cedb9347abb318df5
-    new: 1b1973ef9a6a951903c1d7701f0c420b27e77cf3
+  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
+    old: b1b272363d2dfe4bac5dfa8d7dc05be9ca934b1b
+    new: baad2731b5437a5b9b9d7e3804bf408fa24eac0a
