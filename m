@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bvanassche/linux
-Date: Tue, 17 Jan 2017 19:28:12 -0000
-Message-Id: <160433929798.22617.14158628954468174652@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/infiniband/libibverbs
+Date: Tue, 17 Jan 2017 19:43:48 -0000
+Message-Id: <160433929806.22617.6463474040693667841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bvanassche
-repo: pub/scm/linux/kernel/git/bvanassche/linux
+user: dledford
+repo: pub/scm/libs/infiniband/libibverbs
 changes:
-  - ref: refs/heads/for-next
-    old: 81670286f76a48553f48526edb4275a321c8ba7f
-    new: 300af14bdb28157090f0c6f89d244fda940082da
+  - ref: refs/heads/master
+    old: 3b3973377f0dbccb11323b86e267308052cc4458
+    new: 1a6ab7f4c4aa048e8cf0c6cbed5935181f660bd8
