@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Tue, 17 Jan 2017 23:48:51 -0000
-Message-Id: <160433930123.22617.3225836823706049719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 17 Jan 2017 23:57:26 -0000
+Message-Id: <160433930132.22617.13057690872481127678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/review-kmemcg-scalability
-    old: 1ae4ee4c0c0866d1abbab8caddcbe251f2b437bb
-    new: de31ae12d65c926ab8f7b6bf47702b47de94e25c
+  - ref: refs/heads/ftrace/core
+    old: d4d7ccc834fe2401084e01fb043ad70ac410b19d
+    new: d609bdecac28ccddea7b6d72e580dffb70e91ac6
