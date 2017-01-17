@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 17 Jan 2017 22:59:38 -0000
-Message-Id: <160433930049.22617.7406104346857807015@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 17 Jan 2017 23:00:08 -0000
+Message-Id: <160433930057.22617.12371760897979142618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: cb04b142b1f02f157ad4e7a4d7433cfae0835133
-    new: 8b5a738803d5356f5fcdb5d554788e66a3b911d5
+  - ref: refs/heads/wip-luks2
+    old: f732cde3f2cd79d97a721ac72e03743a39afccae
+    new: d2ed06d0ecf8fdbcb37f90fd17dddb4cc480430b
