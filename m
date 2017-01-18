@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 18 Jan 2017 06:46:41 -0000
-Message-Id: <160433930231.22617.8932726374652349758@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 18 Jan 2017 06:56:29 -0000
+Message-Id: <160433930239.22617.14876550785973878881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/for-next
-    old: bb272e8f306aa4b597f3a9f775f089262f38113b
-    new: cc792ff702e16040c25888647de92b818bd4835d
+  - ref: refs/heads/master
+    old: 726282aa6bbe627b3876afc27f88172e37b1d01d
+    new: eb758c8864d49f5786432ce38fd8a72bdbbd10cf
