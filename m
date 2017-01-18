@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Wed, 18 Jan 2017 14:41:12 -0000
-Message-Id: <160433930902.22617.12029021032506035695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Wed, 18 Jan 2017 14:41:44 -0000
+Message-Id: <160433930910.22617.7374720767027942445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
-  - ref: refs/heads/flexcan-maxmb
-    old: 0000000000000000000000000000000000000000
-    new: f99671cfd2c14135b03ab94695fb1a5b87bca40b
+  - ref: refs/heads/dm-integrity
+    old: a4af5c71fdb27db4a1a881feca6e05f7039c1fc5
+    new: e131f81dead5d3c231b0636d658322569f75d4a2
