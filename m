@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Wed, 18 Jan 2017 14:01:49 -0000
-Message-Id: <160433930751.22617.6422768551697896674@gitolite.kernel.org>
+Date: Wed, 18 Jan 2017 14:02:11 -0000
+Message-Id: <160433930757.22617.2258702955462035962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: padovan
 repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/in-fences-v4.6-rc1
-    old: 4edc2e794f50e9a64beee690440022f64b271b24
+  - ref: refs/heads/sync_test
+    old: abaa4561d44867a6076146fed7a70e9c9c9954a6
     new: 0000000000000000000000000000000000000000
