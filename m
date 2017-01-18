@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 18 Jan 2017 17:53:46 -0000
-Message-Id: <160433931138.22617.7808296096842580875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 18 Jan 2017 17:56:22 -0000
+Message-Id: <160433931146.22617.12567925639614147443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/input
-    old: 4be794dffaaed46cfcd05a92b5e6ffb0f2783923
-    new: f37b4816b5a0a822376fa935d13853400a1c0f50
+  - ref: refs/heads/kcrctab-reloc-v5
+    old: 0000000000000000000000000000000000000000
+    new: 6e7de3a6182fafc33e62c567a57954a831d08fad
