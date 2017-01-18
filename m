@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 18 Jan 2017 06:59:55 -0000
-Message-Id: <160433930247.22617.11477789437440242389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 18 Jan 2017 07:03:39 -0000
+Message-Id: <160433930255.22617.12584299657191308420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/next/devfreq-rpm
-    old: 11d509b8aff58e700added4d6960c9052c77ec88
-    new: bcd7296d83f200ae24f0da85a0cb16d7dbd25865
+  - ref: refs/heads/master
+    old: e427cd710b3e6f5128df4583292d22a3528f9139
+    new: d0521dc647e15f7066bc221e18b508264317642e
