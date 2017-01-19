@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Thu, 19 Jan 2017 06:11:43 -0000
-Message-Id: <160433931802.22617.6699596138774710425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Thu, 19 Jan 2017 07:46:04 -0000
+Message-Id: <160433931810.22617.13686769630150355661@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/intel
-    old: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
-    new: a5319f69c5aa36ce1f1c4256eba430af2b4102a5
+  - ref: refs/tags/for-linus-4.10-rc4-tag
+    old: 0000000000000000000000000000000000000000
+    new: 2d4d4c9c67274b9877fefc7c5424c3dd2d0cb341
