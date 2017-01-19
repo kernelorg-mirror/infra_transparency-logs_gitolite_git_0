@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Wed, 18 Jan 2017 23:52:06 -0000
-Message-Id: <160433931661.22617.3958875415506677914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 19 Jan 2017 00:13:15 -0000
+Message-Id: <160433931669.22617.7532133307189583978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-4.11/drivers
-    old: 9a8be0b9496a69ac30a2b2529104459d944d6d6c
-    new: b2ec9efc1f4fb1dc13a599db88019d5472deef9b
+  - ref: refs/heads/fixes
+    old: f7bcd4b6f6983d668b057dc166799716690423a4
+    new: e47a8b172972ef10246e72e9277d27e3119e35ab
   - ref: refs/heads/for-next
-    old: e9e4b2ce14cc3dcb1b74959f38f65cc10e729cee
-    new: e52d5f1c5221494cf5096917f5737809ce3c4aea
+    old: cd53ed64f89f2ebd9fc1ffeb5ae92f63cfb6e256
+    new: 1e06b03336b987e6b429c2338aec632d184e21e2
