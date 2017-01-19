@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 19 Jan 2017 02:29:05 -0000
-Message-Id: <160433931742.22617.11564498929853706581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 19 Jan 2017 03:39:17 -0000
+Message-Id: <160433931753.22617.17440875597518396243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
-    old: a65d4fd23b494436a432a253230184f15ed6e0c4
-    new: 348c8bed2f85467af9406ce41ee8c00a5e2674b4
+  - ref: refs/heads/nvme/power
+    old: 7ee938c8c5106e77ec9703fbd43826c6f6ea7f62
+    new: 2dc02a81a0630ef5e10e2c666750e65279b0c94d
