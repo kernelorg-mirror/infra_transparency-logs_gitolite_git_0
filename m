@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 19 Jan 2017 21:39:29 -0000
-Message-Id: <160433932945.22617.11286252743227827134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 19 Jan 2017 21:50:02 -0000
+Message-Id: <160433932955.22617.1518332735886824251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/next
-    old: 5766c95d0c8f7348d816e97602d5f8c78a4ad9d8
-    new: 464eca58c1f41861853bddb0fbd08d36b9ea4205
+  - ref: refs/heads/for-linus
+    old: 88a7503376f4f3bf303c809d1a389739e1205614
+    new: d61b7f972dab2a7d187c38254845546dfc8eed85
