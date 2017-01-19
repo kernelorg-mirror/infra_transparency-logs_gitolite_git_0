@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 19 Jan 2017 17:25:53 -0000
-Message-Id: <160433932664.22617.16455768021694485670@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Thu, 19 Jan 2017 17:34:04 -0000
+Message-Id: <160433932674.22617.11866833204412599265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/irq/gic-v2-dt
-    old: ecc6d1f94d05c3188e2e2fff0afd2067b7313888
-    new: 3e2f66d61c50a8f8baf9001cc19d511bf5d169ae
+  - ref: refs/heads/next
+    old: 3e91293ffccafe30daa7310526bbfbc287e0c0fd
+    new: 1e4c2830c36914feb7d03916e21f7c2e45dc2055
