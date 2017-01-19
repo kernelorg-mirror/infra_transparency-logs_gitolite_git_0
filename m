@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 19 Jan 2017 16:23:36 -0000
-Message-Id: <160433932594.22617.5843212299391429900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Thu, 19 Jan 2017 16:30:16 -0000
+Message-Id: <160433932601.22617.12654709097701804328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/tty-testing
-    old: 8c9faa556a37e62799fd22d7409386b1b8ddd4e7
-    new: c92d781f1a5ea19708b1e1e2b85a3fbd4a738b30
+  - ref: refs/heads/mm-vmscan-direct-shrink-slab-v1r1
+    old: 0000000000000000000000000000000000000000
+    new: 4305641279f5bfa77f8a42f8e42ac85d43410d56
