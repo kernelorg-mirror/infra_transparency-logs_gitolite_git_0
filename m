@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 20 Jan 2017 14:31:06 -0000
-Message-Id: <160433934098.22617.17033400047308436847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Fri, 20 Jan 2017 14:33:00 -0000
+Message-Id: <160433934108.22617.3888018357776189108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/tags/v4.10-rc3
+  - ref: refs/tags/stm32-dt-for-v4.11-1-v2
     old: 0000000000000000000000000000000000000000
-    new: cb32faa36a6b317fffeb566758519a5d4aa09750
-  - ref: refs/tags/v4.10-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b0131e43d2880f9bda208b0f17570f20280995e9
+    new: a87faa92edd371b779adfa672e632e51eb28f59b
