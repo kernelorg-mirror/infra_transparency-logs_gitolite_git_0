@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 20 Jan 2017 14:36:25 -0000
-Message-Id: <160433934143.22617.8526787284744319500@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Fri, 20 Jan 2017 14:36:32 -0000
+Message-Id: <160433934151.22617.13380321097241697636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/for-chris
-    old: 0000000000000000000000000000000000000000
-    new: 91298eec05cd8d4e828cf7ee5d4a6334f70cf69a
+  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
+    old: 0487cde8e2ed63c91ff6e629ddb9ce676d3ba7ab
+    new: 28562fd83844f3bfbed6ec9612cd696c5fc566c2
