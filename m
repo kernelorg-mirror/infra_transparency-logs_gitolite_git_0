@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Fri, 20 Jan 2017 11:23:08 -0000
-Message-Id: <160433933782.22617.591427956281147318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Fri, 20 Jan 2017 11:51:08 -0000
+Message-Id: <160433933790.22617.8096177138329766119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/for_next
-    old: ad4d05329df5e9825cac3132e12453a6c12915b8
-    new: 70f16cef06b5bf72d50b8016e1188995eddc073a
+  - ref: refs/heads/for-next
+    old: 51962a359cdcea82b298810e52953ec59ed74427
+    new: cb190af290329c281ed2fbaf41ce6e4686b69922
