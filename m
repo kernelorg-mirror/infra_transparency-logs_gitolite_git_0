@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 20 Jan 2017 12:33:34 -0000
-Message-Id: <160433933829.22617.8093440126801516036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 20 Jan 2017 12:48:35 -0000
+Message-Id: <160433933838.22617.16631727335786325975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/arch-timer/hisi-161010101
-    old: b11c1d5aeed0f3a8dadff97a08ed6103d528a665
-    new: 84175a10eb08a558b7c1c2711f5f3837b89ff367
+  - ref: refs/heads/master
+    old: bca2bab560e9ace7caed4d02c30d7bfb7bc5c6a5
+    new: a77c609c62a2637358ae90f85541205cab88b20b
