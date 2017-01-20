@@ -1,19 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 20 Jan 2017 14:18:02 -0000
-Message-Id: <160433934030.22617.13186742028556534080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Fri, 20 Jan 2017 14:24:41 -0000
+Message-Id: <160433934037.22617.17519834153996645374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/for-4.11/microsoft
-    old: 66e5c5ffc7a5e4d36d136ce4fd8bdb4e92ecec7b
-    new: d193c169149abb1c54e4e969e78600ae75141e36
-  - ref: refs/heads/for-next
-    old: cd1e4450d9b99af2359a01626b6dad0cb1a6d396
-    new: 91814b741b274c02439d428b498ba6faeed97f17
+  - ref: refs/heads/acked
+    old: 96fceae1205c887ed95899e80a3dafcb82d05cd5
+    new: c98e7b4c9df35afef99a285aaadafb733dcc3250
+  - ref: refs/heads/master
+    old: 5c65f9cafb02f1399213b16b2738b45797e99f95
+    new: 5517c09904fc524672227f4700ef34c944e6f0ed
+  - ref: refs/heads/v4.11/defconfig
+    old: 322128e90777543c6633f88f2251cf19ae77bbe7
+    new: 685db57ace04411387b33e607d6abde9763819e7
+  - ref: refs/heads/v4.11/dt
+    old: 3b6e9da8abc0f178a2d1f8d49909f29374a48dd8
+    new: 4302a38ef6f1ebdbdec886bcc7b2d27654e50aea
+  - ref: refs/heads/v4.11/soc
+    old: bbc4caed1fc05d6be3dcf46c66e3a2e0931499c6
+    new: 9159c36cc76517b2abead211a222fe4e03b2b36f
