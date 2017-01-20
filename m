@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 20 Jan 2017 16:27:55 -0000
-Message-Id: <160433934423.22617.14500845257101118960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Fri, 20 Jan 2017 16:34:36 -0000
+Message-Id: <160433934431.22617.18138853057072829847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/mm-vmscan-direct-shrink-slab-v1r2
-    old: 0000000000000000000000000000000000000000
-    new: fde679a4f4103fcf84dabd068be5e2af57159479
+  - ref: refs/heads/master
+    old: 7ce7d89f48834cefece7804d38fc5d85382edf77
+    new: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
