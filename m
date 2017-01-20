@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 20 Jan 2017 12:48:35 -0000
-Message-Id: <160433933838.22617.16631727335786325975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Fri, 20 Jan 2017 12:54:36 -0000
+Message-Id: <160433933849.22617.13695177259447931484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: bca2bab560e9ace7caed4d02c30d7bfb7bc5c6a5
-    new: a77c609c62a2637358ae90f85541205cab88b20b
+    old: e28d0efdab9e575632103f4792a42076471f8399
+    new: 96854fc876f2af24708cb759c4473c232e2e9aee
