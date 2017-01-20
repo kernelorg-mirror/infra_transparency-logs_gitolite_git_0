@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 20 Jan 2017 18:10:01 -0000
-Message-Id: <160433934813.22617.8867668704577816117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Fri, 20 Jan 2017 18:11:59 -0000
+Message-Id: <160433934820.22617.5195555649872092175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: a7dd347a67c0ee738dda3c421d82ce8414be8c38
-    new: d25b1b4922efb0c2ac15c4319c54162696acdc2b
+  - ref: refs/tags/samsung-drivers-soc-pmu-4.11
+    old: 279d9807f28c9b171ad91f494688c10b7731ed31
+    new: 0000000000000000000000000000000000000000
