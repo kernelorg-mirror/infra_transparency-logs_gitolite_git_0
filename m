@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 20 Jan 2017 13:58:08 -0000
-Message-Id: <160433934002.22617.17353105506549618654@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 20 Jan 2017 14:06:59 -0000
+Message-Id: <160433934009.22617.17778342384530198438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/usb-linus
-    old: 833674a45ec7506f67eca93d51741ba5bc9c93f9
-    new: 488dc164914ff5ce5e913abd32048d28fc0d06b8
+  - ref: refs/heads/rawhide
+    old: 7762503ad9939a66650135e81e8e99c8cfbfabe1
+    new: 539ba98dd2475ef248c924f6899f872f4c1db73a
+  - ref: refs/tags/kernel-4.10.0-0.rc4.git3.1.fc26
+    old: 0000000000000000000000000000000000000000
+    new: 539ba98dd2475ef248c924f6899f872f4c1db73a
