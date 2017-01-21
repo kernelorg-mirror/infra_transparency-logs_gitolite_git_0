@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 21 Jan 2017 07:05:24 -0000
-Message-Id: <160433935285.22617.741573253062246282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfstests-dev
+Date: Sat, 21 Jan 2017 07:06:36 -0000
+Message-Id: <160433935296.22617.12014735960791157716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfstests-dev
 changes:
-  - ref: refs/heads/master
-    old: 772b3a1295130495e188d7e3ad603105a17deaa1
-    new: e73e0a975fc609204bb768217be5a7c214bb77e8
+  - ref: refs/heads/djwong-devel
+    old: 840eb3ba834642a64059c3862ec05e32ad0431d5
+    new: 949963c54d9acc53c58e2cc6297367031bcbb996
