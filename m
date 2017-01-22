@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Sun, 22 Jan 2017 16:25:53 -0000
-Message-Id: <160433935917.22617.16049809767820309008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Sun, 22 Jan 2017 17:03:22 -0000
+Message-Id: <160433935926.22617.753568028502248668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/tags/wt-2017-01-22
+  - ref: refs/heads/cputime/nsecs-v3
     old: 0000000000000000000000000000000000000000
-    new: 2033c6dd60760446ff851249b37a23c0534cb6ed
+    new: 358818bd88b82c22bf3d45f82ba30ced534e3cd2
