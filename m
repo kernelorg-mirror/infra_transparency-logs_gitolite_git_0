@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 22 Jan 2017 19:42:30 -0000
-Message-Id: <160433935973.22617.4095505113821863393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Sun, 22 Jan 2017 19:59:57 -0000
+Message-Id: <160433935980.22617.9686766429829395714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/queue-next
-    old: edd50366b2dc71cbef5f09fea4143a906f9a9765
-    new: fc291ea030cd54c30eb130ee4f8586445e318c6b
+  - ref: refs/heads/master
+    old: 4d25795359dafa1322107863bb6a9bed17b4355e
+    new: 9b07d2ac1c6f4581afd82fc79f1c0ba6ca1424cd
