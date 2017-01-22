@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 22 Jan 2017 22:01:38 -0000
-Message-Id: <160433936067.22617.17140758867516742373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 22 Jan 2017 22:33:05 -0000
+Message-Id: <160433936077.22617.8211731111790439801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/tags/iio-for-4.11b
-    old: 6316e4e4c55bc09c5bff27083ea9fd671071161f
-    new: 7a9aa989334add356281627f36c2ede4913c5696
+  - ref: refs/heads/master
+    old: 2de8b4110c82c243530a68381a1c39a4fe05c14f
+    new: 2ea9c2362b562e227a944e0ae370c9868024884e
+  - ref: refs/heads/next
+    old: 2de8b4110c82c243530a68381a1c39a4fe05c14f
+    new: 2ea9c2362b562e227a944e0ae370c9868024884e
