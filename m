@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/minchan/linux
-Date: Mon, 23 Jan 2017 08:52:49 -0000
-Message-Id: <160433936417.22617.15119392479760539637@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 23 Jan 2017 08:55:17 -0000
+Message-Id: <160433936423.22617.4218227764991356683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: minchan
-repo: pub/scm/linux/kernel/git/minchan/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/zram/parallel-v3r5
-    old: 0000000000000000000000000000000000000000
-    new: 0e15d3059b4b605da05aef923b2c515374c178dd
+  - ref: refs/heads/m68k-queue
+    old: 5b5a344e3928813020f1592763ff1342e3114833
+    new: a8436e073bd158e5a7e0e6d428af8a3f873fac8f
