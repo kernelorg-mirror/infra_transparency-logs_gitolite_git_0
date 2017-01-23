@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 23 Jan 2017 12:26:32 -0000
-Message-Id: <160433936730.22617.16428402259505432708@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 23 Jan 2017 12:33:35 -0000
+Message-Id: <160433936740.22617.11115763889451533342@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/crypto-arm-v4.11
-    old: 7336b5d05095b5dcd11227dc5044e24fcc108816
-    new: f67007328b4749a2e0bd10bb32f5833fa0510267
+  - ref: refs/heads/dave-drm-fixes
+    old: 9afe69d5a9495f8b023017e4c328fa717e00f092
+    new: 932790109f62aa52bdb4bb62aa66653c0b51bc75
