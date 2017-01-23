@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Mon, 23 Jan 2017 22:53:31 -0000
-Message-Id: <160433937432.22617.13502975024162493826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Mon, 23 Jan 2017 23:10:54 -0000
+Message-Id: <160433937440.22617.5809206097527037268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/review-kmemcg-scalability
-    old: de31ae12d65c926ab8f7b6bf47702b47de94e25c
-    new: 176c5d019ece53f8877bb3eec5db70e6a81985da
+  - ref: refs/heads/for-linus
+    old: 93362fa47fe98b62e4a34ab408c4a418432e7939
+    new: 880a38547ff08715ce4f1daf9a4bb30c87676e68
