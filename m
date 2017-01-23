@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Mon, 23 Jan 2017 09:20:10 -0000
-Message-Id: <160433936528.22617.16003411638340700709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 23 Jan 2017 09:26:53 -0000
+Message-Id: <160433936535.22617.13746993350272423106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/fixes
-    old: e86738ac78c22956f1c787ebafefc83d43cab30a
-    new: e9748e0364fe82dc037d22900ff13a62d04518bf
-  - ref: refs/tags/v4.10-rc4
+  - ref: refs/tags/renesas-devel-20170117-v4.10-rc4
     old: 0000000000000000000000000000000000000000
-    new: b0131e43d2880f9bda208b0f17570f20280995e9
-  - ref: refs/tags/v4.10-rc5
+    new: 7892ecb6646e59b2af53261d56e33c27291ec04c
+  - ref: refs/tags/renesas-next-20170117-v4.10-rc2
     old: 0000000000000000000000000000000000000000
-    new: 01a49c26cbeb8c074c5e5ea212a67d92d62307dc
+    new: 503e7d26767711881a9b1e6b4b3997b892c227a4
