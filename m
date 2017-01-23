@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 23 Jan 2017 08:46:54 -0000
-Message-Id: <160433936402.22617.14707489447939948314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 23 Jan 2017 08:51:53 -0000
+Message-Id: <160433936409.22617.7996963148206392441@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/devel
-    old: ec326f938b02e2ee0c9d456fc5f3fb2ca8c124bf
-    new: 63971c51081a103f8a6bfe45995e96e4120b4f24
   - ref: refs/heads/master
-    old: 49def1853334396f948dcb4cedb9347abb318df5
-    new: 7a308bb3016f57e5be11a677d15b821536419d36
-  - ref: refs/heads/next_master
-    old: 38e4a8f0d62482f99c8a507687574aed702d540b
-    new: f9dd6f6cc63cda037c932c5bfcc159343ae33120
+    old: 46506bf5a4cfdcd3fd2fa4bfb405300194efc304
+    new: 639231ef8cbe1101f48d90d0b9b96e1963bb8822
