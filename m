@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Tue, 24 Jan 2017 11:15:39 -0000
-Message-Id: <160433938195.22617.10244489419485599620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Tue, 24 Jan 2017 12:10:42 -0000
+Message-Id: <160433938201.22617.14020339978330698834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/master
-    old: c9a39feadcd0e159cfde1af0feedf72fe901f5d8
-    new: 6284854c9d42e45ee2750a31321c92089e26fcac
+  - ref: refs/heads/devel
+    old: d067c539061665c99f988d2ad12cf94b46c085c8
+    new: 5fadcaeb8568e1e82bc9d95b3b61e1a9a45a181a
