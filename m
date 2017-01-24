@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Tue, 24 Jan 2017 15:38:35 -0000
-Message-Id: <160433938449.22617.5972482227232736969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 24 Jan 2017 15:42:22 -0000
+Message-Id: <160433938457.22617.15235138561953740403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/tags/omap-for-v4.11/drivers-signed
+  - ref: refs/tags/mmotm-2017-01-20-16-20
     old: 0000000000000000000000000000000000000000
-    new: 8c8b77246e128d499c44a67df04e33a581b0b65f
+    new: fc431a89cc8d68a48798825d939c4780b9d684ac
