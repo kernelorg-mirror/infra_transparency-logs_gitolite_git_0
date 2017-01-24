@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Tue, 24 Jan 2017 12:58:45 -0000
-Message-Id: <160433938308.22617.17789078927350948868@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Tue, 24 Jan 2017 13:29:10 -0000
+Message-Id: <160433938318.22617.1106964823270369155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
   - ref: refs/heads/master
-    old: 93b43fd137cd8865adf9978ab9870a344365d3af
-    new: 4078b76cac68e50ccf1f76a74e7d3d5788aec3fe
+    old: 9da19c0a6f49b5577b147053f2c3226a8ce97d4e
+    new: f63d8530b9b6a2d7e79b946e326e5a2197eb8f87
