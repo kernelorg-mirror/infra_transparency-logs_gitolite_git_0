@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 24 Jan 2017 08:25:53 -0000
-Message-Id: <160433937909.22617.8966803401350306886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 24 Jan 2017 08:41:25 -0000
+Message-Id: <160433937917.22617.17090428327977629511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/tags/v4.10-rc5-dts
-    old: 0000000000000000000000000000000000000000
-    new: a8ad0698c60879871f47ad083c3c697dcb7f57f5
+  - ref: refs/heads/locking/core
+    old: 4683d38ae8520b9a0c075cf7ef6bc2370f33cf97
+    new: fac5a7585529aa3e39243566c762b9c1a443168d
