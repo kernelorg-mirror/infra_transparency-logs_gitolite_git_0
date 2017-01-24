@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 24 Jan 2017 07:08:20 -0000
-Message-Id: <160433937815.22617.95907417237504104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 24 Jan 2017 07:29:42 -0000
+Message-Id: <160433937824.22617.9024558534408852265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/topic/raw-qp-query-enhance
-    old: 221de2d5eae7812f75204b5e3d54c33a0f272b58
-    new: 66352c30a211ff944b6008f2250a0ed3dddba6d9
+  - ref: refs/heads/master
+    old: 0cd916477fdaf03685cf4535f7822f2197cab766
+    new: 58dc7c1a78d37b8b8f6c2e66857231214d558a6c
