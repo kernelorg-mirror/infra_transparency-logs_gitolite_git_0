@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Tue, 24 Jan 2017 10:08:09 -0000
-Message-Id: <160433938105.22617.17907735470662761460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+Date: Tue, 24 Jan 2017 10:13:26 -0000
+Message-Id: <160433938116.22617.13030210223152187202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
 changes:
-  - ref: refs/heads/master
-    old: 0447c8f60b0f7db919ca6be2b9a4c6485caf152b
-    new: 1331b62c97217459780e040e8a66bb609f2acd20
+  - ref: refs/heads/fixes
+    old: db8318865e2c04dbe3d95089c7215b94a5b879b7
+    new: fd8e146de4837462b84a0cbf279bd73138f91991
