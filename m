@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 24 Jan 2017 09:01:44 -0000
-Message-Id: <160433938029.22617.14911814712930654098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 24 Jan 2017 09:35:52 -0000
+Message-Id: <160433938039.22617.12364991268586370376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/next
-    old: c9e4df8750e43b0b098b711fd8f1af843816d288
-    new: 2ed14a2aac8a1db5b5fbc05e1c7f69f88548341b
+  - ref: refs/heads/foo
+    old: b2debd2fdabfa066b941e010dd4bd5907cdeaa0f
+    new: d29ba6649c67a2b0ea09c932fc501641f5b62685
