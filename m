@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Tue, 24 Jan 2017 15:34:30 -0000
-Message-Id: <160433938439.22617.9270353264054510520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 24 Jan 2017 15:38:35 -0000
+Message-Id: <160433938449.22617.5972482227232736969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/mac80211-for-davem-2017-01-24
+  - ref: refs/tags/omap-for-v4.11/drivers-signed
     old: 0000000000000000000000000000000000000000
-    new: c7440cdefd7816616cd249693c3e250b821423db
+    new: 8c8b77246e128d499c44a67df04e33a581b0b65f
