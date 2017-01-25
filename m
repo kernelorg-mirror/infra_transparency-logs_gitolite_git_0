@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 25 Jan 2017 12:30:53 -0000
-Message-Id: <160433940163.22617.14724399780843541012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 25 Jan 2017 12:46:05 -0000
+Message-Id: <160433940175.22617.12829988688284792646@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 10e335ed42b3ef47273a48e9b165c437e51b0de1
-    new: 15856f525e670ad2628cb29e04e5a3da4cf59a50
-  - ref: refs/heads/linux-next
-    old: 10e335ed42b3ef47273a48e9b165c437e51b0de1
-    new: 15856f525e670ad2628cb29e04e5a3da4cf59a50
-  - ref: refs/heads/master
-    old: a121103c922847ba5010819a3f250f1f7fc84ab8
-    new: 7a308bb3016f57e5be11a677d15b821536419d36
+  - ref: refs/heads/clk-renesas-for-v4.11
+    old: 3efb80bfd15c8465cf0f1436dbc2c33fbe2efaea
+    new: 8ed9b94f327376e04e2ed826e59899ba03fd462f
