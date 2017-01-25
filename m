@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux
-Date: Wed, 25 Jan 2017 21:50:28 -0000
-Message-Id: <160433941254.22617.14662343865262586496@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 25 Jan 2017 21:54:23 -0000
+Message-Id: <160433941270.22617.10427464215193129954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/extable
-    old: 586270614c586b790f5061cad1df0081a4b59e53
-    new: 714c4789b8395eafae9f33bc005d124a57abf5dc
+  - ref: refs/heads/pci
+    old: 871ce58a7f2a8b9c3a8a93014164876b7506ca4e
+    new: c5b1c955962f3ffc003d277a84cb57b87f0f9116
+  - ref: refs/tags/for_autotest
+    old: 6926bafeeed618f58a64cbbe55b392b6edbbe666
+    new: 930fb7e84dca8d3534c17a2505d77b2c13e31bc1
+  - ref: refs/tags/for_autotest_next
+    old: 6926bafeeed618f58a64cbbe55b392b6edbbe666
+    new: 930fb7e84dca8d3534c17a2505d77b2c13e31bc1
+  - ref: refs/tags/for_upstream
+    old: 6926bafeeed618f58a64cbbe55b392b6edbbe666
+    new: 930fb7e84dca8d3534c17a2505d77b2c13e31bc1
