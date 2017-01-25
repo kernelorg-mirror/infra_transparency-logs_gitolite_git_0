@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Wed, 25 Jan 2017 09:16:33 -0000
-Message-Id: <160433939667.22617.3680765601480137025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 25 Jan 2017 09:29:09 -0000
+Message-Id: <160433939678.22617.1851679904186363045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/v4.9.1-rc1
+  - ref: refs/heads/s390mm
     old: 0000000000000000000000000000000000000000
-    new: 9fb97ae0fa6cc809fb60010f2e366d0002945190
+    new: f2d6456b6fc48bbd9bc0261af7ddbe5178c2a786
