@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 25 Jan 2017 11:15:43 -0000
-Message-Id: <160433940036.22617.11341807868783748054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 25 Jan 2017 11:20:37 -0000
+Message-Id: <160433940044.22617.12166846080652213973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/arm-efi-debuglink
-    old: 0000000000000000000000000000000000000000
-    new: e6794b4d1992d22100951a145cae119db5c7668a
+  - ref: refs/tags/kvm-s390-next-4.11-1
+    old: effdc8ed2b2674579f84f5557369ba4846a406ae
+    new: e54f2a6c35507a6d5f5e327e1b25a541292957e3
