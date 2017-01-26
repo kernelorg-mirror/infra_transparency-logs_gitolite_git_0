@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Thu, 26 Jan 2017 21:33:33 -0000
-Message-Id: <160433942986.22617.4469301514039947236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 26 Jan 2017 21:47:07 -0000
+Message-Id: <160433942997.22617.5278751582422288986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/tags/v1.97
-    old: 0000000000000000000000000000000000000000
-    new: 305c805caab36a27f5017b86010d86803d0b8d2d
+  - ref: refs/heads/next
+    old: c659af78eb7b7d7be40f23d9d97bde58eb1368ac
+    new: 710584b9daefe25a2b5dc2c6c10dbb00e1b3b451
