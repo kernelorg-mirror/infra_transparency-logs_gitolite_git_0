@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 26 Jan 2017 15:31:34 -0000
-Message-Id: <160433942293.22617.6864578665275274731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 26 Jan 2017 15:37:13 -0000
+Message-Id: <160433942303.22617.9103976923792686120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: d72ebd1eb855e56138e171475376d4c4e9defe79
-    new: b3c0d60ca4a4b182563c3d2f6f3b9dc8eaf6902a
+  - ref: refs/heads/crypto-arm-v4.11
+    old: 43576a15060c38f997b40166718c21156e4af8e0
+    new: 9988d2069bdfd81001a9337a05fc3695ebf5fdc8
