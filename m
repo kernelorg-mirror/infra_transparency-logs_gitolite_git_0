@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Thu, 26 Jan 2017 11:57:16 -0000
-Message-Id: <160433942056.22617.13909000843150967767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 26 Jan 2017 12:07:52 -0000
+Message-Id: <160433942063.22617.11110587666441677071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 666114db60a6ec4fc398d24f08d990c0f5476dec
-    new: cd46002ccc6134ec0d6fae8588e8a714dc55196f
+  - ref: refs/tags/ti-4.9-pull
+    old: f52058c4805229ebb6d8b3f59bda0d582d023c77
+    new: d6fec0e0eb4e0cd94b40dcf4fd2db0d47977ed5b
