@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Thu, 26 Jan 2017 20:08:19 -0000
-Message-Id: <160433942801.22617.14062460038454835214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 26 Jan 2017 20:19:21 -0000
+Message-Id: <160433942813.22617.9206421356756171185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/next/dt64
-    old: 6c992d35b8891646f838a8dc13ba042a1cc0cef0
-    new: 7547162ac351483df3641f64e99e10be329dd6a2
-  - ref: refs/heads/for-v4.11/drivers-soc-exynos-pmu-the-joy-never-ends
-    old: 0000000000000000000000000000000000000000
-    new: fa59aa70907b2e5c08f58d63ed7c1e5017e39301
+  - ref: refs/heads/for-next
+    old: 4e552c8cb5bc9137e67e035bab8df6dddbca7384
+    new: cbe99c538d1776009e8710755bb6e726f7fffa9b
