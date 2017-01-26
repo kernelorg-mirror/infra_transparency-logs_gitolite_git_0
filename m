@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Thu, 26 Jan 2017 18:20:00 -0000
-Message-Id: <160433942679.22617.18075670059961954313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 26 Jan 2017 19:00:39 -0000
+Message-Id: <160433942690.22617.3956450160574594444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-joerg/arm-smmu/updates
-    old: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
-    new: 3677a649a751c8f061ba379a98c369473ccac980
-  - ref: refs/heads/iommu/guest-msi
-    old: 0000000000000000000000000000000000000000
-    new: 5018c8d5ef0c172592eb98cf10e253d47b544ba8
+  - ref: refs/heads/master
+    old: 5b9d6b154a622d0481123c1b149afdf377264268
+    new: 27d807180ae0a9e50d90adf9b22573c21be904c2
