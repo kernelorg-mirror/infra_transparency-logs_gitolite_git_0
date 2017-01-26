@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 26 Jan 2017 18:00:52 -0000
-Message-Id: <160433942610.22617.9025106837284950054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 26 Jan 2017 18:01:10 -0000
+Message-Id: <160433942618.22617.8223766416470505935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
   - ref: refs/heads/for-next
-    old: 640764eb528baecc94f5a04ec417537f7134cf04
-    new: 514f7d5f893ff224da7dbca1ec3c4ee06b47e680
+    old: 493611ebd62673f39e2f52c2561182c558a21cb6
+    new: cf0bc3f54e5479e7c8ca1ec82f4016ea87ea28fe
