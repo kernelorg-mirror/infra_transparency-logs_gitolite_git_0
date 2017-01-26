@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 26 Jan 2017 16:00:14 -0000
-Message-Id: <160433942358.22617.17565566018003225641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 26 Jan 2017 16:03:27 -0000
+Message-Id: <160433942367.22617.10871139806504047544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/devel
-    old: 6596e59e63cd4c0c0b787ce8c1e8bdd1d957b16e
-    new: 38575edcabb4012cb79d02ba9e133cb31aad5137
-  - ref: refs/heads/fix-pci-mess
-    old: 0000000000000000000000000000000000000000
-    new: 301b417da05ae24140312263462aa58daa3275f5
+  - ref: refs/heads/for-next
+    old: e1a063f43a5e0435ecf8a2b6d42e10e20e8caf61
+    new: 287215e9c4664d8bc15140105a6ce2836722aa94
+  - ref: refs/heads/master
+    old: fa7fabce76b05786e93788a9867d469b76e32458
+    new: 75af8c5c2b7708c4a8441d894494bf830ac2a482
+  - ref: refs/heads/topic/intel-lpe-audio
+    old: 0369d6315bc2bc56da2a2b15c8074b889096a47e
+    new: eacc8dafa8d9e3dc8eee378ed030a6a447aa13c2
