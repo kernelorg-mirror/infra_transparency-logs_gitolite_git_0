@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-mpx
-Date: Thu, 26 Jan 2017 21:05:47 -0000
-Message-Id: <160433942942.22617.13725475336518114369@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 26 Jan 2017 21:28:00 -0000
+Message-Id: <160433942953.22617.6260795706860814221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-mpx
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/mawa-rfc-v001
-    old: 2c6fbc8c9ca96a2d5c165cc60fa58607a1a2ca87
-    new: a6c4f1bd7b71665bed0ffbd83912a808c16785fd
+  - ref: refs/heads/rcu/dev
+    old: 41e4b159d5161b69176dab7e57a303f10e397d33
+    new: caa7c8e34293d3a9f28b2c9e0482bc58b6645421
+  - ref: refs/heads/rcu/next
+    old: 41e4b159d5161b69176dab7e57a303f10e397d33
+    new: caa7c8e34293d3a9f28b2c9e0482bc58b6645421
