@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 26 Jan 2017 13:39:43 -0000
-Message-Id: <160433942086.22617.2374774859560921526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 26 Jan 2017 14:05:33 -0000
+Message-Id: <160433942093.22617.1621913531202787283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/pinctrl-v4.10-3
-    old: 0000000000000000000000000000000000000000
-    new: 0c85440fbe9fcd485b9a20a316fddc0c02d8dcc7
-  - ref: refs/tags/v4.10-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b0131e43d2880f9bda208b0f17570f20280995e9
-  - ref: refs/tags/v4.10-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 01a49c26cbeb8c074c5e5ea212a67d92d62307dc
+  - ref: refs/heads/master
+    old: 4548b683b78137f8eadeb312b94e20bb0d4a7141
+    new: 5b9d6b154a622d0481123c1b149afdf377264268
