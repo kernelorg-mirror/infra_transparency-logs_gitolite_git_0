@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Thu, 26 Jan 2017 20:19:21 -0000
-Message-Id: <160433942813.22617.9206421356756171185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 26 Jan 2017 20:24:56 -0000
+Message-Id: <160433942825.22617.5283754941047974805@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-next
-    old: 4e552c8cb5bc9137e67e035bab8df6dddbca7384
-    new: cbe99c538d1776009e8710755bb6e726f7fffa9b
+  - ref: refs/heads/master
+    old: 106e0deca1ac6ac627a10617fe77a95200cb01a7
+    new: 758c98e089389e90732fe45087fdee3177493a81
+  - ref: refs/tags/iwlwifi-next-for-kalle-2017-01-26
+    old: 0000000000000000000000000000000000000000
+    new: 021bc21efa80d8dd143c022207adf620250d97ce
