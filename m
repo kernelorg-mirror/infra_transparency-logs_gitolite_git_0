@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Fri, 27 Jan 2017 16:48:02 -0000
-Message-Id: <160433944291.22617.12402304733849455619@gitolite.kernel.org>
+Date: Fri, 27 Jan 2017 16:49:25 -0000
+Message-Id: <160433944300.22617.3640196514335404255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: pchotard
 repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/tag/sti-dt-for-v4.11-round2
+  - ref: refs/head/sti-dt-for-v4.11-round2
     old: 0000000000000000000000000000000000000000
     new: 0000000000000000000000000000000000000000
