@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Fri, 27 Jan 2017 16:43:20 -0000
-Message-Id: <160433944280.22617.15410116642038910669@gitolite.kernel.org>
+Date: Fri, 27 Jan 2017 16:48:02 -0000
+Message-Id: <160433944291.22617.12402304733849455619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
