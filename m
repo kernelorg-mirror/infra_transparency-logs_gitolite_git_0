@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 27 Jan 2017 22:19:25 -0000
-Message-Id: <160433944825.22617.2667157887536372459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 27 Jan 2017 22:21:40 -0000
+Message-Id: <160433944835.22617.17977086880349602457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/at91-ab-4.11-drivers2
+  - ref: refs/tags/arc-4.10-rc6
     old: 0000000000000000000000000000000000000000
-    new: f9b4148529127f7eb59cffd379a0564e620f6fce
+    new: 9915711ca762c07da8b23e0d8955ddc532529147
