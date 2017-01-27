@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 27 Jan 2017 09:10:04 -0000
-Message-Id: <160433943555.22617.2180098952645915205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 27 Jan 2017 09:10:07 -0000
+Message-Id: <160433943564.22617.5573970588069247042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/renesas-arm64-dt2-for-v4.11
-    old: 0000000000000000000000000000000000000000
-    new: aad8bb6075c69ed2f0486dffb17b56cb6ba04b70
+  - ref: refs/heads/dev-queue
+    old: 673ebf10c285472f8344a678596adae72e44cbd1
+    new: 042f830f695b39ae81440f94cae7ebd942ffaa82
