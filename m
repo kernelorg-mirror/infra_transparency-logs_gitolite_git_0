@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 27 Jan 2017 17:14:51 -0000
-Message-Id: <160433944462.22617.11650540870477734947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 27 Jan 2017 17:33:19 -0000
+Message-Id: <160433944469.22617.6432080707157342619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/queue
-    old: 6cd1eaf959a3c27612d13173f0530f4ab6a2ad11
-    new: d325da1dbe5de52f93d851f300f8376eb5876054
+  - ref: refs/heads/xfs-4.10-rc6-fixes
+    old: 87461879240c245337e3649ce92d2b0677a05ad8
+    new: e0d76fa4475ef2cf4b52d18588b8ce95153d021b
+  - ref: refs/tags/xfs-for-linus-4.10-rc6-5
+    old: 0000000000000000000000000000000000000000
+    new: bd7241c259529bd80614db4ec4f86cd38ac2626d
