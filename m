@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 27 Jan 2017 20:39:53 -0000
-Message-Id: <160433944633.22617.2317561015718190802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Fri, 27 Jan 2017 20:43:53 -0000
+Message-Id: <160433944641.22617.17210928153580338228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/master
-    old: 9d1d166f18f8f0f332573b8d2e28e5b3291f09c5
-    new: 2fb78e89405f4321b86274a0c24b30896dd50529
+  - ref: refs/tags/linux-can-fixes-for-4.10-20170127
+    old: 0000000000000000000000000000000000000000
+    new: 8454578c7f98d1be0c905b11d01b26df6c0750bb
