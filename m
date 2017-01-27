@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
-Date: Fri, 27 Jan 2017 19:22:45 -0000
-Message-Id: <160433944551.22617.9674645964212950898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 27 Jan 2017 19:39:44 -0000
+Message-Id: <160433944561.22617.15853034164815398859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/linux-btrfs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-linus-4.10
-    old: 0bf70aebf12d8fa0d06967b72ca4b257eb6adf06
-    new: 57b59ed2e5b91e958843609c7884794e29e6c4cb
+  - ref: refs/heads/staging-next
+    old: e7b56b14b87964c8caeb9e9ee7e823f578c0dc1e
+    new: 23b028c871e1131c96aa8c2bd8cc7e0d15f5efcd
