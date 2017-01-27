@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 27 Jan 2017 11:24:43 -0000
-Message-Id: <160433943790.22617.5658955266972103230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Fri, 27 Jan 2017 11:24:49 -0000
+Message-Id: <160433943797.22617.5272093307972205076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/tags/ti-4.9-pull
-    old: d6fec0e0eb4e0cd94b40dcf4fd2db0d47977ed5b
-    new: 51c134a321179bd052c0fce2993bd0f4a0a429ef
+  - ref: refs/heads/master
+    old: 106e0deca1ac6ac627a10617fe77a95200cb01a7
+    new: 0b9c1ac1936aa2abf0f8d50e00b53cab92e28fd3
