@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Fri, 27 Jan 2017 16:51:15 -0000
-Message-Id: <160433944316.22617.3858999529156969793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Fri, 27 Jan 2017 16:52:11 -0000
+Message-Id: <160433944324.22617.5618404832737515104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/head/sti-dt-for-v4.11-round2
-    old: 0000000000000000000000000000000000000000
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 1db3b627dfff5a6ab7a7af3259603eb0a10b45aa
+    new: 9208e04972f2c23bf45448991dd425cb14200d85
