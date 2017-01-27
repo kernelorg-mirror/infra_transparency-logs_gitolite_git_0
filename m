@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 27 Jan 2017 15:50:59 -0000
-Message-Id: <160433944107.22617.2653842567821559344@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Fri, 27 Jan 2017 15:52:00 -0000
+Message-Id: <160433944115.22617.11616163646560058720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/for-next
-    old: 73f9e92ed3d0673f1f26bdb41ffe73b331400475
-    new: 8729616aee44a66d187d17643c5278a816bac01f
+  - ref: refs/tags/v4.10-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2b3b80e8b9daba3e8e12f23f1acde4bd0ec88427
