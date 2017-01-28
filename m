@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Sat, 28 Jan 2017 17:21:30 -0000
-Message-Id: <160433945191.22617.14867590302082055120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 28 Jan 2017 17:24:18 -0000
+Message-Id: <160433945200.22617.14092546433274796764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/next
-    old: 0ceebc2087d5312c6e0b9cd97f90809bd60f642a
-    new: 1a9df0572f3a7098e269e7644077d4a452123de6
+  - ref: refs/heads/watchdog-next
+    old: 4099c9eb35c04bdf2b84287a1251e46cbdb79178
+    new: 2faae1364433776ed6dd74c815886e1dc7b4a71b
