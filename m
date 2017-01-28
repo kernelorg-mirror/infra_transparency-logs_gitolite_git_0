@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sat, 28 Jan 2017 12:00:02 -0000
-Message-Id: <160433945070.22617.5310194087547692858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sat, 28 Jan 2017 12:37:54 -0000
+Message-Id: <160433945081.22617.15883055383733259209@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/crypto-arm-v4.11
-    old: 052d2a78a1b54a571df3535719a8d6fe56208f99
-    new: 125e9dc1c932b4506401bbcb463d0192ad4a2dbb
+  - ref: refs/heads/master
+    old: 8485d738b418eb114335f279b3271b78c4409502
+    new: 519fc392af58d48203454da7d50d7c0bb6242dfc
