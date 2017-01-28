@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 28 Jan 2017 18:38:44 -0000
-Message-Id: <160433945280.22617.3184288581599331567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 28 Jan 2017 19:54:37 -0000
+Message-Id: <160433945291.22617.12752032239580066147@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/testing
-    old: 059c53b3232960cfd38cc46de0a7bedd642021f5
-    new: 28f17105c00d040057df6c70b83139795174c383
+  - ref: refs/heads/master
+    old: 1b1bc42c1692e9b62756323c675a44cb1a1f9dbd
+    new: d56a5ca366e785f463b4782f65daac883612a2b2
