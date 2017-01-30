@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Mon, 30 Jan 2017 09:24:20 -0000
-Message-Id: <160433946255.22617.12307082883563351492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 30 Jan 2017 09:31:06 -0000
+Message-Id: <160433946264.22617.9027030260540370267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/linux-can-fixes-for-4.10-20170127
-    old: 8454578c7f98d1be0c905b11d01b26df6c0750bb
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 4bbda01455040dc07239d6b12b3dc809f6618e3d
+    new: 028a319166ea0e006f370d254b0e89436fa48010
