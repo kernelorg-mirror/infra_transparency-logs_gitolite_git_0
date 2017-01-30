@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 30 Jan 2017 10:19:53 -0000
-Message-Id: <160433946382.22617.16576739922173516321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Mon, 30 Jan 2017 10:20:04 -0000
+Message-Id: <160433946392.22617.2856255762702553156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/tags/v4.10-rc6
-    old: 0000000000000000000000000000000000000000
-    new: a4ee79b7932655354695e1c449a95cccbe3d0679
+  - ref: refs/heads/next
+    old: d36eaa5e4871c83d8ab60320ef68e6be723d9c4c
+    new: a8c39dd77cb9fad0d0e5c5e6581851bdcbc1e6f6
