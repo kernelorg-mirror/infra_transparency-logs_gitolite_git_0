@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 30 Jan 2017 09:24:15 -0000
-Message-Id: <160433946246.22617.16826946083770482862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 30 Jan 2017 09:24:20 -0000
+Message-Id: <160433946255.22617.12307082883563351492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/tags/kernel-4.10.0-0.rc5.git2.1.fc26
-    old: 0000000000000000000000000000000000000000
-    new: 9403e594c3c6b4bbf81cf6c8397ffb5bea77c27f
+  - ref: refs/tags/linux-can-fixes-for-4.10-20170127
+    old: 8454578c7f98d1be0c905b11d01b26df6c0750bb
+    new: 0000000000000000000000000000000000000000
