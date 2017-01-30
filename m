@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 30 Jan 2017 18:51:59 -0000
-Message-Id: <160433947146.22617.1565076857855166397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 30 Jan 2017 18:54:13 -0000
+Message-Id: <160433947157.22617.18326505570916055424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/topic-ioc-setup-early
-    old: 8055a11ca4dfdd82fae0f599df4007d1500684de
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
+    old: 5fe73fcffc957e674bd1aef928237d83cff936bd
+    new: d8182d7555a54f00a35b922f995cb6342d45a2fd
