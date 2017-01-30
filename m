@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Mon, 30 Jan 2017 16:13:46 -0000
-Message-Id: <160433946852.22617.15805545838128949245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 30 Jan 2017 16:17:28 -0000
+Message-Id: <160433946859.22617.16155812487042591445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
-    old: 67cbf0072a141cc691f8c1218205fae92389bed8
-    new: 5fe73fcffc957e674bd1aef928237d83cff936bd
+  - ref: refs/heads/overlayfs-next
+    old: 4c7d0c9cb713a28b133b265d595de2a93ee09712
+    new: 97e147358bea318d144c1dfd7f96f087ef3dff2f
