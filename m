@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Mon, 30 Jan 2017 10:09:03 -0000
-Message-Id: <160433946346.22617.16389359287893438713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 30 Jan 2017 10:09:33 -0000
+Message-Id: <160433946353.22617.12955356429775702693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 950eabbd6ddedc1b08350b9169a6a51b130ebaaf
-    new: d1156b489fa734d1af763d6a07b1637c01bb0aed
+  - ref: refs/heads/next
+    old: 21cbe3cc8a48ff17059912e019fbde28ed54745a
+    new: 9817caf477b0b8ddc7dc0bcfef9d2c27806a4aa9
+  - ref: refs/heads/queue
+    old: 10f92c4c537794f4e2b5f545a8953790c5445d0f
+    new: 9817caf477b0b8ddc7dc0bcfef9d2c27806a4aa9
