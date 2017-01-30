@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Mon, 30 Jan 2017 20:06:55 -0000
-Message-Id: <160433947215.22617.851584904316891414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Mon, 30 Jan 2017 20:08:42 -0000
+Message-Id: <160433947222.22617.14444439183539006882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master
-    old: b0ff88b206a97877e34615e460dea07b890ad15a
-    new: f26bdcacda9929ce26e1ff0b31d8e13a750032f8
+  - ref: refs/heads/gemini
+    old: dd6e516630d7a7e9b6379ded06c4556182e39693
+    new: 9a47d8671a4fc4f905ba6886571de5540d9b9e47
