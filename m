@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 31 Jan 2017 21:17:13 -0000
-Message-Id: <160433949571.22617.17953583348693037119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 31 Jan 2017 21:18:18 -0000
+Message-Id: <160433949581.22617.701032421200751456@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,17 +9,98 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/topic/intel
-    old: 2191e4ef688ef0e99090696f0f347c60b0cf5a1e
-    new: 7bde09dfcf600e7a5c76a5325c6c3dfa60d08295
-  - ref: refs/heads/topic/mtk
+  - ref: refs/heads/topic/anatop
+    old: ca7734ad77b4ffb83a03c80b8d64d40c7ef49263
+    new: 524d339a9d6b9a600846d75ac8ea8a8280c498d9
+  - ref: refs/heads/topic/arizona
+    old: 98cf9965c09fc3fe6d8bd9760dba1dec53e387cc
+    new: 2773ead133b11dcac19f27948eb616ad34e7936f
+  - ref: refs/heads/topic/88pm800
     old: 0000000000000000000000000000000000000000
-    new: b1b9e0d3d98ebb1a228d9994b4c9dbac7215e2b9
-  - ref: refs/heads/topic/qcom
+    new: b9f19321287fd9adbc98541b3d9d4cd85de2f482
+  - ref: refs/heads/topic/88pm8607
     old: 0000000000000000000000000000000000000000
-    new: b6e643adfd68258e16babaf36353c9668384350f
-  - ref: refs/heads/topic/wm8741
+    new: 32cb5d30cf4948e74be3dda5fd85781bc8eb9d49
+  - ref: refs/heads/topic/aat2870
     old: 0000000000000000000000000000000000000000
-    new: c9b0bdc74735a5173cdce67f8a85f85c2e8bccee
+    new: 2abf29af907abef1ea6f71eb96a62b50d8b5dceb
+  - ref: refs/heads/topic/act8945a
+    old: 0000000000000000000000000000000000000000
+    new: 1ed1da3c10168a383b3c8c3e233c813bd034d6d9
+  - ref: refs/heads/topic/ad5938
+    old: 0000000000000000000000000000000000000000
+    new: bb24b9df7c2c75d1876ebcdcfe239fd76cf4e3e0
+  - ref: refs/heads/topic/as3711
+    old: 0000000000000000000000000000000000000000
+    new: ef306e44ce89c4518ec11ef9c0f2d3de48089245
+  - ref: refs/heads/topic/bcm590xx
+    old: 0000000000000000000000000000000000000000
+    new: 20f860c1604000e0969d9110a585dad3091a8a3c
+  - ref: refs/heads/topic/fan53555
+    old: 0000000000000000000000000000000000000000
+    new: 71880ab24723ff4efef1443b060adaf6efc1e144
+  - ref: refs/heads/topic/hi655x
+    old: 0000000000000000000000000000000000000000
+    new: dc83c94ae513250c91bb91d88afda660e8493bdc
+  - ref: refs/heads/topic/lp8755
+    old: 0000000000000000000000000000000000000000
+    new: c093c3a3db9d200461f3db52aadb611c87df357d
+  - ref: refs/heads/topic/ltc3676
+    old: 0000000000000000000000000000000000000000
+    new: f9e93acc14d1867176afaf3ab9bded914cd012f5
+  - ref: refs/heads/topic/max14577
+    old: 0000000000000000000000000000000000000000
+    new: 18c6c42c0fb42e28180541214910a8dd59b8df77
+  - ref: refs/heads/topic/max77620
+    old: 0000000000000000000000000000000000000000
+    new: 634dc7abc5f771cb8950b7228ee79e8b95608b08
+  - ref: refs/heads/topic/max77686
+    old: 0000000000000000000000000000000000000000
+    new: 404826cb39fbe33998bec6ce5e1d51812b81bcda
+  - ref: refs/heads/topic/max77693
+    old: 0000000000000000000000000000000000000000
+    new: b68f907835b81b8987829f75177da17ad19fee3e
+  - ref: refs/heads/topic/max77802
+    old: 0000000000000000000000000000000000000000
+    new: 0301987a89b25cc5fbcb5ea063fc068ef9c70268
+  - ref: refs/heads/topic/max8907
+    old: 0000000000000000000000000000000000000000
+    new: 88c9d47aa4f7ee9f086f6fcb7e7b6a59e3380462
+  - ref: refs/heads/topic/max8925
+    old: 0000000000000000000000000000000000000000
+    new: 85214c9a0ca82ee2ecad85c0a8256a59036e1b11
+  - ref: refs/heads/topic/max8952
+    old: 0000000000000000000000000000000000000000
+    new: 6e09f4af13b4ace286bd22cef19e1e6311cc9c56
+  - ref: refs/heads/topic/palmas
+    old: 0000000000000000000000000000000000000000
+    new: 0e5a768008f0b27d4cd75ed3d03794fe4672902b
+  - ref: refs/heads/topic/pbias
+    old: 0000000000000000000000000000000000000000
+    new: a180df71e7b3f40cc867accc41ac172ceda6c95a
+  - ref: refs/heads/topic/pcap
+    old: 0000000000000000000000000000000000000000
+    new: 00804e6af96b4072eafb25337936532738dd537f
+  - ref: refs/heads/topic/pcf50633
+    old: 0000000000000000000000000000000000000000
+    new: 0be794314add6249b72b700c16eb7fa973989b4d
+  - ref: refs/heads/topic/pfuze100
+    old: 0000000000000000000000000000000000000000
+    new: e5053853d8d7cd37275cc964bbc929e9e3c44c46
+  - ref: refs/heads/topic/pv88060
+    old: 0000000000000000000000000000000000000000
+    new: ea51874cb34dd8e25181603c91030e42e4428453
+  - ref: refs/heads/topic/pv88080
+    old: 0000000000000000000000000000000000000000
+    new: d4fdf5e14eb31652e3f1da40bfba7da1a9e92374
+  - ref: refs/heads/topic/pv88090
+    old: 0000000000000000000000000000000000000000
+    new: 36fe20c7cd2c8aafa2d1073f95a63b80a3d59f03
+  - ref: refs/heads/topic/rc5t583
+    old: 0000000000000000000000000000000000000000
+    new: fb74036b83c1da0e59fcbcc0636ea8d53892d315
+  - ref: refs/heads/topic/rn5t618
+    old: 0000000000000000000000000000000000000000
+    new: 243842b8813dc9631c41bd2a9e975073dce8f1cb
