@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Tue, 31 Jan 2017 14:52:33 -0000
-Message-Id: <160433948791.22617.12400481476399152441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Tue, 31 Jan 2017 14:53:56 -0000
+Message-Id: <160433948798.22617.3500783038460755857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/next
-    old: 2e6f524c8cea178ad6a365aa2772279c23b8a89f
-    new: 66452a2d5f8fb245de1af7bd88d20dceefa99636
-  - ref: refs/heads/x86/vt-d
-    old: 361a3ffb5f25cdd94d56e8a8bb5cda846952cf41
-    new: f7116e115acdd74bc75a4daf6492b11d43505125
+  - ref: refs/heads/pci
+    old: b16127353f6b5ccdbe1e61e48848a83a6d30e640
+    new: 08e53904f541e987e264e522b573920755c5a939
+  - ref: refs/tags/for_autotest
+    old: 47b41fdef3efe9b7dbe1a92862bf59d7d6ebfdc6
+    new: 845ec013cfeea747aa04af288e5d380d3f8fb006
+  - ref: refs/tags/for_autotest_next
+    old: 47b41fdef3efe9b7dbe1a92862bf59d7d6ebfdc6
+    new: 845ec013cfeea747aa04af288e5d380d3f8fb006
+  - ref: refs/tags/for_upstream
+    old: 47b41fdef3efe9b7dbe1a92862bf59d7d6ebfdc6
+    new: 845ec013cfeea747aa04af288e5d380d3f8fb006
