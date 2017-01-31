@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 31 Jan 2017 20:17:42 -0000
-Message-Id: <160433949457.22617.9476373272575336066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 31 Jan 2017 20:39:38 -0000
+Message-Id: <160433949467.22617.14834176679467333506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/pci
-    old: 08e53904f541e987e264e522b573920755c5a939
-    new: 4f81928e550032f758c9b5207e403b3671da0eed
-  - ref: refs/tags/for_autotest
-    old: 5845f047ff4c928e243b42d4de4c6a64507987d0
-    new: f9f0b47c6fb98af788a550a513a95493f87fe13f
-  - ref: refs/tags/for_autotest_next
-    old: 5845f047ff4c928e243b42d4de4c6a64507987d0
-    new: f9f0b47c6fb98af788a550a513a95493f87fe13f
-  - ref: refs/tags/for_upstream
-    old: 5845f047ff4c928e243b42d4de4c6a64507987d0
-    new: f9f0b47c6fb98af788a550a513a95493f87fe13f
+  - ref: refs/heads/for-next/gcc-plugin/initify
+    old: 736174e807c0c28bda15508fcffa77e0db31b3c6
+    new: cbef16017c7d5d71b54700562f6263209336773a
