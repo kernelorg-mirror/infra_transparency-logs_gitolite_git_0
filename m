@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 31 Jan 2017 22:49:00 -0000
-Message-Id: <160433949816.22617.15977874084318787041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/tpmdd
+Date: Tue, 31 Jan 2017 22:53:24 -0000
+Message-Id: <160433949823.22617.15371455388470594713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/tpmdd
 changes:
-  - ref: refs/tags/v4.11-rockchip-clk2
-    old: 0000000000000000000000000000000000000000
-    new: 8d2be4ef6ea89359f051cb099883681892263cc3
+  - ref: refs/heads/tabrm5
+    old: 77ef38a684208ed9503e4ee948bf81c9e8395451
+    new: 16100c0f24a29511e1d50267b717e6e0be2d5c25
