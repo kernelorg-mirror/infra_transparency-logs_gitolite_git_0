@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 31 Jan 2017 05:36:26 -0000
-Message-Id: <160433948020.22617.4240849387856146391@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Tue, 31 Jan 2017 06:33:26 -0000
+Message-Id: <160433948028.22617.17491540167876050662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 8b5349c72b104d6425fe3783faff7fe5907bbf9e
-    new: 62c7abd38d0e09a424d32395a271d77d44fbd1a5
+  - ref: refs/heads/devfreq-test
+    old: 78742e52ac47ddf2305ae2aaafba2b9ca461a3ed
+    new: bd4b0d843e4fc3d3c3c43790b398c3e42f55440d
