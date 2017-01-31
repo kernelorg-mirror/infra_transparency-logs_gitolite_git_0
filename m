@@ -1,79 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Tue, 31 Jan 2017 21:26:07 -0000
-Message-Id: <160433949686.22617.15377712979233861596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 31 Jan 2017 21:43:59 -0000
+Message-Id: <160433949693.22617.3880809504666912588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/ux500-cleanup-bundle
-    old: 417a155cd0cdf544b39059014938e125ff28f0fb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-core-v3.14
-    old: 7d18ff1eecae3d3f565cedda4785ea7a1dd49851
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-defconfig-armsoc
-    old: 88c85cbfc8ca17210179debee938bed3088f863a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-defconfig-armsoc2
-    old: d5c25f5611fda9dcbbaf88d138af3c3333669c7b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-defconfig-for-arm-soc
-    old: 99ada4f02819bc214424383252f8c7755b89abda
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-defconfig-v3.13-rcs
-    old: 28e9234934fbe790753a7ced0ca938c9dac74c2f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-dev-for-armsoc
-    old: b4df9c41b2bfbdb65705064ed3a692997db0d21b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-devicetree-2
-    old: ab32b0936424d310700cbe943c40a55266f87363
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-devicetree-for-v3.12-1
-    old: 9970b791ee9bde420961e990a45c0b76ffc3d8f1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-devicetree-v3.14-1
-    old: 844cbe0877b837d7a47b9cece14753bcb946b309
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-devicetree-v3.14-2
-    old: c3e6e9b9bd10e4ff51cf39ad742f43d78d7dcaa0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-devicetree-v3.16-1
-    old: 1cf3a6e4f1fd964b2086b941b2fe3af3daa50cc3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-dt-asoc-1
-    old: 1098cf3d38ca55fb47f7f7ab6f937c908a1b14c0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-dt-for-arm-soc
-    old: 26683a42a17dac3d49c966e6b8d954f0feb14844
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-dt-for-v3.13-2
-    old: 84592b951da4af11056f2cc8146fc1d34553c1fc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-dt-for-v3.13-3
-    old: 2cdb55a85e61fc664b01d476d2582060c9911b8e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-dt-v3.15-2
-    old: 935b8ef85fc9ae65a7b7aabcad764b68b616f68c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-fix-for-armsoc
-    old: 9dac35048c217f1ee2af734aad11fc2a19c7dcf7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-fixes-v3.12-1
-    old: 12f1f9b080e083c2d9f426d634b874e37d51fc5f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-fixes-v3.13-1
-    old: 5967de6dfe8a39faa6601eefaaaee7e6439576a3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-v4.2-1
-    old: e2f7cdf4c7cc661108e275c1d55e945b5a784c1f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/ux500-v4.2-dt
-    old: fd26a6d7cc23140a64cd369b1254bf2f42c03704
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: f18a8a0143b13954ed24d8355b3ba8a72db6aecb
+    new: 5b88339fac70e0c6821accc8d033ec2949b4c537
