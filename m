@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Tue, 31 Jan 2017 21:19:15 -0000
-Message-Id: <160433949623.22617.10327674519064166855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 31 Jan 2017 21:20:20 -0000
+Message-Id: <160433949633.22617.215697454799880219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/tags/v4.10-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b0131e43d2880f9bda208b0f17570f20280995e9
-  - ref: refs/tags/v4.10-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 01a49c26cbeb8c074c5e5ea212a67d92d62307dc
-  - ref: refs/tags/v4.10-rc6
-    old: 0000000000000000000000000000000000000000
-    new: a4ee79b7932655354695e1c449a95cccbe3d0679
+  - ref: refs/heads/topic/bcm-qspi
+    old: 279e4af7b4bebc6a5bf2d0e5b3209f3dcea94a19
+    new: 81ab52fd94f32aaa8a9c27b41934e4ae932ca106
+  - ref: refs/heads/topic/core
+    old: 31ae779421098e9a58a3f10e1e09b2c63f4514fa
+    new: 8324147f38019865b29d03baf28412d2ec0bd828
