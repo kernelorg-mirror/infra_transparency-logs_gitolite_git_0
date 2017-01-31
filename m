@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 31 Jan 2017 14:27:27 -0000
-Message-Id: <160433948777.22617.5875221048058987465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Tue, 31 Jan 2017 14:35:54 -0000
+Message-Id: <160433948784.22617.12263201200094219484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/tty-next
-    old: aa42db44f6705334c6130103492484ea3c7199b3
-    new: bc2be239feef9ac9fc8ad17adf7c03b353f6546f
+  - ref: refs/heads/serial-bus-v4-nokia-bt-v2
+    old: 0000000000000000000000000000000000000000
+    new: 1a83eeb97e0bb96d4177a893341fac3697804286
