@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 01 Feb 2017 02:50:36 -0000
-Message-Id: <160433953803.22617.9263471648068503282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 01 Feb 2017 03:44:05 -0000
+Message-Id: <160433953810.22617.12182924740170241770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/next
-    old: 07a77aadc4e8d1b51abd9043a39e79cef4aeac05
-    new: 20f482ab9e0f800d1e01ce748ebd382d085abe56
+  - ref: refs/tags/mkp-scsi-fixes
+    old: 41a1ae860ec27508152f4f49ec826d09c180ba1c
+    new: 206848c49ad19db1f28be770770ab2a0cc68f9a9
