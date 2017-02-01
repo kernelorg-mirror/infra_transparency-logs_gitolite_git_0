@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 01 Feb 2017 17:20:45 -0000
-Message-Id: <160433954592.22617.1411659562754497752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Wed, 01 Feb 2017 17:23:38 -0000
+Message-Id: <160433954602.22617.3221987511432702359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/topic/omap
-    old: 0000000000000000000000000000000000000000
-    new: 9834ffd1ecc3a401d0ce64c2d4235a726da6d4f9
+  - ref: refs/heads/stm32-dt-for-v4.11
+    old: a4e6964a78946bf3ce969d9fef5f201e0236f0ea
+    new: 390891d0baf82278a04835c8a62bb14dca98b96b
