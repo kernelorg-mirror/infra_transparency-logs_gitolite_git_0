@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 01 Feb 2017 10:11:00 -0000
-Message-Id: <160433954096.22617.16795341141696530337@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 01 Feb 2017 10:11:12 -0000
+Message-Id: <160433954103.22617.8041432472864668500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/topic/ipoib-ping
-    old: 9af43d119600a6ff6a4dcc9e4695e8ddd553a9a9
-    new: ce23e2149734476f46d3e0e7fa08d158f9b96252
+  - ref: refs/heads/for_testing
+    old: a5ff808c97ae2c31d8e98822b800134cdb293472
+    new: e785e9101970ae041fd25854bb4d2cb34a1a4474
