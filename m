@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Wed, 01 Feb 2017 10:57:08 -0000
-Message-Id: <160433954151.22617.12392704578508720749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 01 Feb 2017 11:09:15 -0000
+Message-Id: <160433954160.22617.1767705529093949406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/queue
-    old: 87500f24a10ff15fc5a6b84257d4670bbb7bddf5
-    new: 11710dec8a45084a3e0ad2f6da944c990fad23a4
+  - ref: refs/heads/master
+    old: 2ed5e5af2f9d5fb583ac1d36ba819f787bafbda6
+    new: c9194b99ae1825bdbafc701965442a47739ff0ad
