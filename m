@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 01 Feb 2017 12:12:19 -0000
-Message-Id: <160433954208.22617.15382779541233098041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 01 Feb 2017 12:13:08 -0000
+Message-Id: <160433954219.22617.2762438403669278245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/dave-drm-next
-    old: a5b2b6ebf34b20e70a2bdb5214c371744e7fa260
-    new: 18566acac18f5784347bc5fe636a26897d1c963b
+  - ref: refs/tags/perf-core-for-mingo-4.11-20170201
+    old: 0000000000000000000000000000000000000000
+    new: 6f03b168dbb2be133f2d5809e9f1a5962d945ee1
