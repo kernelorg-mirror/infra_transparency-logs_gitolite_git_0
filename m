@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 01 Feb 2017 13:08:20 -0000
-Message-Id: <160433954284.22617.7339547880196170689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 01 Feb 2017 13:12:47 -0000
+Message-Id: <160433954292.22617.13235637523700528723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-next
-    old: a51741ebe1315c88488ed35f942e95f427ea2d31
-    new: 0e923b128381aa88144e5cde62136eb6dd535d54
+  - ref: refs/heads/for-linus
+    old: b9dc6f65bc5e232d1c05fe34b5daadc7e8bbf1fb
+    new: e26bfebdfc0d212d366de9990a096665d5c0209a
