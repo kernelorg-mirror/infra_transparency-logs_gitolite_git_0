@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Wed, 01 Feb 2017 12:07:39 -0000
-Message-Id: <160433954197.22617.10684666502877334415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 01 Feb 2017 12:12:19 -0000
+Message-Id: <160433954208.22617.15382779541233098041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/irqs-to-user-v2
-    old: 0000000000000000000000000000000000000000
-    new: 56b27253917f1e9a9fe23987d1e4c15e4ac0e77c
+  - ref: refs/heads/dave-drm-next
+    old: a5b2b6ebf34b20e70a2bdb5214c371744e7fa260
+    new: 18566acac18f5784347bc5fe636a26897d1c963b
