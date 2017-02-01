@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Wed, 01 Feb 2017 13:44:45 -0000
-Message-Id: <160433954300.22617.174213931980465154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Wed, 01 Feb 2017 14:24:10 -0000
+Message-Id: <160433954310.22617.7878661107404971438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/master
-    old: b52386d041fac2dc6decf3a9e8e85385784a2de9
-    new: 5a57eb0741702fead3c8c988f16453e4d82d4cba
+  - ref: refs/heads/devel
+    old: 3d84fdb3f0b5367248b403b6d4da11e124eb71fa
+    new: 8794587bf66abd801bbe92cc8c0b7aacad821767
