@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 01 Feb 2017 11:42:20 -0000
-Message-Id: <160433954190.22617.1100984468727566193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Wed, 01 Feb 2017 12:07:39 -0000
+Message-Id: <160433954197.22617.10684666502877334415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: cc4c37d8ead99006c41b2598f9a1190ce9717dc6
-    new: aee82c6ec2d224b9a7d95c9700a71ce24ba78c5b
+  - ref: refs/heads/irqs-to-user-v2
+    old: 0000000000000000000000000000000000000000
+    new: 56b27253917f1e9a9fe23987d1e4c15e4ac0e77c
