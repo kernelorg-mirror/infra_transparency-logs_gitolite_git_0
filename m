@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Wed, 01 Feb 2017 18:42:55 -0000
-Message-Id: <160433954727.22617.17523401871957642229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Wed, 01 Feb 2017 18:49:52 -0000
+Message-Id: <160433954736.22617.11344656366325713353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/test
-    old: 49b0a9d98b0a68f1dcc1bab017d1bfd473234dd1
-    new: 66b663e6fcc117d346e7dd1092cc7ee14bd8ffea
+  - ref: refs/heads/dev
+    old: 2b3864b32403c2d8e4e90c72aaafcf6493f0e9ee
+    new: 224efa5c34a9d5fefe613f36e2a27bd0c7b58fa8
