@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Wed, 01 Feb 2017 12:35:32 -0000
-Message-Id: <160433954253.22617.7428198879484324371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lliubbo/linux
+Date: Wed, 01 Feb 2017 12:58:24 -0000
+Message-Id: <160433954262.22617.9942764400871407283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: lliubbo
+repo: pub/scm/linux/kernel/git/lliubbo/linux
 changes:
-  - ref: refs/tags/v3.12.70
-    old: 0000000000000000000000000000000000000000
-    new: 32b8f0dc51ef2075b33abcfdc1d3e3be91a730cf
+  - ref: refs/heads/master
+    old: 5cc60aeedf315a7513f92e98314e86d515b986d1
+    new: 566cf877a1fcb6d6dc0126b076aad062054c2637
