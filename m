@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Wed, 01 Feb 2017 20:06:28 -0000
-Message-Id: <160433954865.22617.9930092954432610361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Wed, 01 Feb 2017 20:13:36 -0000
+Message-Id: <160433954874.22617.8533815996425444507@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/gemini
-    old: 9a47d8671a4fc4f905ba6886571de5540d9b9e47
-    new: 4462d8d6a952c36947c918c98c734cc062e3f207
+  - ref: refs/heads/master
+    old: 3a9b4c11e8419f24a38cfef694455ee3d6045787
+    new: 5d048f53d3daf21d8e49b98c931c7d73f2abc669
