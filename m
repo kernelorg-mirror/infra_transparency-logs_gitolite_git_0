@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 02 Feb 2017 16:50:55 -0000
-Message-Id: <160433955700.22617.16155624586414243199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Thu, 02 Feb 2017 17:04:19 -0000
+Message-Id: <160433955712.22617.7562134824598528641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/topic/intel-lpe-audio-cleanup
-    old: 2c67faca23e541d9c277c85b3ee3a527f9251a62
-    new: 5bb92acdc3ce73af2be340e4d67e8f9731ed2d59
-  - ref: refs/heads/topic/intel-lpe-audio-dp
-    old: b1c01f4df20a6376fe6245644225ff9fe97c5f95
-    new: 8d22d1c5da8cf741ce903f08cc5b7137e5459c53
+  - ref: refs/tags/samsung-pinctrl-4.11
+    old: 0000000000000000000000000000000000000000
+    new: 68628f269c7cc2a015a95fe587e9093b10fb6182
