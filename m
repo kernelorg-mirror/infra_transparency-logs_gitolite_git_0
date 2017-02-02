@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 02 Feb 2017 09:27:30 -0000
-Message-Id: <160433955201.22617.4874014208425023622@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 02 Feb 2017 09:29:17 -0000
+Message-Id: <160433955208.22617.2906776032702921349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.12
-    old: f1f162736c300909731fb87db0a0bc352cbd49a9
-    new: 9336c2d207283ea33b01f1373424e3b1733b53d3
-  - ref: refs/heads/devel
-    old: 6879cb193c2bb574d1de8d212d978181edbda44e
-    new: 9a5eb9ca6d427626512189e974cf599b18a60e2c
-  - ref: refs/tags/renesas-devel-20170202-v4.10-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 0985054772af685e1952f33fd1aa6c40c9c05e5b
+  - ref: refs/heads/master-pending
+    old: d92d42fa9a4b018c6e2ab6f1f57ea0f2d431c1bf
+    new: e979bb50fd9ea2fff9b5b4ed68b037d50e22feee
+  - ref: refs/heads/pending
+    old: 574b9748892fa0fb17b1fb2df40ca86e1891cdd2
+    new: 8cc6d158e71ebba1f2e3391da436ae130528eb7c
