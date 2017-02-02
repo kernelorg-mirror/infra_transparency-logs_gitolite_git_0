@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 02 Feb 2017 12:48:56 -0000
-Message-Id: <160433955498.22617.2938666818647097201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 02 Feb 2017 13:07:33 -0000
+Message-Id: <160433955505.22617.9751877704552263566@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/la57/integration
-    old: 7630471786324f50d0e67021310c5dc627dc1cb8
-    new: 3d6b2e9bdc8dec00473003bc5808bb62865e53e9
+  - ref: refs/heads/master
+    old: 7a308bb3016f57e5be11a677d15b821536419d36
+    new: 6d04dfc8966019b8b0977b2cb942351f13d2b178
