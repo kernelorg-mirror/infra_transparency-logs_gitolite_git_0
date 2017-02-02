@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 02 Feb 2017 17:52:01 -0000
-Message-Id: <160433955818.22617.17931741258957936030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 02 Feb 2017 17:54:02 -0000
+Message-Id: <160433955825.22617.8018091103448125813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/integration-4.11
-    old: 2c84c8c406b81bae7bd3371a8a61832f0e2fd45c
-    new: 093393a578bea798aca4ae8c8da42c6a40c1b13d
+  - ref: refs/heads/master
+    old: f567b6e1321ce954a62097a383c3b740a4dfb16b
+    new: 4f0f8433d495dcae5e1e186de6c1e7a34e039ce5
