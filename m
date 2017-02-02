@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
-Date: Thu, 02 Feb 2017 10:34:12 -0000
-Message-Id: <160433955290.22617.16238684152315479009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 02 Feb 2017 10:49:29 -0000
+Message-Id: <160433955298.22617.9058298009482016760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/ethtool
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/dev-queue
-    old: f8440d549964a2e014297d41ec70a54c86dd46cd
-    new: fdd243854fb7c84a42ed3fdc661bfd70e02ea121
+  - ref: refs/tags/mmotm-2017-02-01-15-35
+    old: 0000000000000000000000000000000000000000
+    new: bc8b41638b6c6a21c4250a023b077b8ac6b79beb
