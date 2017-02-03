@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 03 Feb 2017 13:31:11 -0000
-Message-Id: <160433957212.22617.16034261080412528724@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 03 Feb 2017 13:35:05 -0000
+Message-Id: <160433957223.22617.3862685684631253449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next
-    old: aacee72061a352d52ef9d3854f8db3b86b93ea16
-    new: c548a1c175608e268f6495f3f82461303584d1c9
+  - ref: refs/heads/to-build
+    old: 1bc74cf06c1d41d646677d9b50b60cb5c9d7eb18
+    new: c53912b07a57aab04a4e8e2d13d67b47939a857e
