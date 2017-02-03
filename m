@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 03 Feb 2017 00:50:07 -0000
-Message-Id: <160433956287.22617.6916253497893334813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 03 Feb 2017 01:52:48 -0000
+Message-Id: <160433956298.22617.18166489628562178137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-4.11/next
-    old: 6ac93117ab009d3901ed5d3d0f79056eb5fc0afd
-    new: 0cacba6cf8252438f8166bd3fa1c3370dd28a769
-  - ref: refs/heads/for-next
-    old: 910b4c9c2faf10485e9d72df71a703a3f63b8c37
-    new: 5f8127b8db66e8b0aa6d9c0136c708c8ad6bb45c
+  - ref: refs/heads/ftrace/core
+    old: b9b0c831bed2682c2e3e9f5420fb6985549ef020
+    new: 092adb1121aec9e0dfa2d07bc160ae60831f4798
