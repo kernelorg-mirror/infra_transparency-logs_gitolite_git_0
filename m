@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 03 Feb 2017 21:02:39 -0000
-Message-Id: <160433958312.22617.614492906681850104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 03 Feb 2017 21:03:08 -0000
+Message-Id: <160433958320.22617.8469273907537416158@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/for-next
-    old: 749860ce242798fb090557a5a7868dee40af9268
-    new: 1064f874abc0d05eeed8993815f584d847b72486
+  - ref: refs/heads/pci/host-hisi
+    old: 331292f4477eb7878fd2cf31f93f50b55ce5118a
+    new: 0b49084072d647a6a22ab7baee509990f5fd1545
