@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Fri, 03 Feb 2017 21:04:46 -0000
-Message-Id: <160433958328.22617.16020789112946571979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 03 Feb 2017 21:08:51 -0000
+Message-Id: <160433958336.22617.18268854289756151409@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: 04102c76a779f1c4cec4f0fb51cacc360117b522
-    new: 9a2f47943781efddaa1b051a1b9d4745978ddb15
+  - ref: refs/heads/master
+    old: 3898fac1f488c76e0eef5b5267b4ba8112a82ac4
+    new: fb6113e688e0bf5bc3081d6ff02e8ad77fed3c7a
