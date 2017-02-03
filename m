@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Fri, 03 Feb 2017 13:46:22 -0000
-Message-Id: <160433957272.22617.8951776852792663427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Fri, 03 Feb 2017 14:09:06 -0000
+Message-Id: <160433957283.22617.14161245932379639624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-4.10/upstream-fixes
-    old: 8e9faa15469ed7c7467423db4c62aeed3ff4cae3
-    new: f3287a995ac3520b1afcf03932b9c405f502657c
-  - ref: refs/heads/for-next
-    old: 87bf6fdcdc122b9808886ddd1e86e2ae3b92e4be
-    new: 88128caee0fcca2e9f30da04908fe593e0f3472e
+  - ref: refs/heads/socfpga_for_next_v4.11_dts_updates_part2
+    old: 59d94d2ed45d598211feb52566e6a806d17f8a3f
+    new: cda1ade6a25c85d0a7cc2001a96b0b20f6bfd3f0
