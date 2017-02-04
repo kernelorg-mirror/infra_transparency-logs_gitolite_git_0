@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bvanassche/linux
-Date: Sat, 04 Feb 2017 00:46:12 -0000
-Message-Id: <160433958872.22617.17359791503658473432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Sat, 04 Feb 2017 00:51:39 -0000
+Message-Id: <160433958883.22617.17361830823368490157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bvanassche
-repo: pub/scm/linux/kernel/git/bvanassche/linux
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/for-next
-    old: e06fd3154941c1ebe3b06f743e90e3115083c26b
-    new: d5443f08f8d2a6bed7323ca37575c076917752c6
+  - ref: refs/heads/master
+    old: f70950bb97dfee565b4f1ba8701ddd86e7414c5e
+    new: cfa11588ad8b95b81b272e6fcec41b788455e8ec
+  - ref: refs/tags/v148
+    old: 0000000000000000000000000000000000000000
+    new: cfa11588ad8b95b81b272e6fcec41b788455e8ec
