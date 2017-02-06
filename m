@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Mon, 06 Feb 2017 23:12:27 -0000
-Message-Id: <160433961980.22617.1771625920271643503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 06 Feb 2017 23:13:51 -0000
+Message-Id: <160433961990.22617.13555775467239017688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/sparse-next
-    old: e2c8cb3414e82c384c8841834aac957d927a1043
-    new: de92703e076734b1ff60e04f926b1072c614abe6
+  - ref: refs/heads/master
+    old: d5adbfcd5f7bcc6fa58a41c5c5ada0e5c826ce2c
+    new: f7d6040aa45df6ffd9e891114125dc919f18b96b
