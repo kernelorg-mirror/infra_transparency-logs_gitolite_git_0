@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 06 Feb 2017 11:19:59 -0000
-Message-Id: <160433960750.22617.16060552295429309358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 06 Feb 2017 11:21:17 -0000
+Message-Id: <160433960760.22617.356594342500563134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/kvm-s390-next-4.11-2
-    old: 0000000000000000000000000000000000000000
-    new: c0d3a1903c6edd17fc401de6d41aff50145e230a
+  - ref: refs/heads/topic/intel-lpe-audio-cleanup
+    old: decb199cc8177cd024a7f3927f74d7cb1357ca58
+    new: e1b239f371c0c745542cb8108d085ec728e8a69c
