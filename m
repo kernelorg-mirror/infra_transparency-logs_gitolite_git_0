@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 06 Feb 2017 23:11:44 -0000
-Message-Id: <160433961969.22617.7354331508373962394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Mon, 06 Feb 2017 23:12:27 -0000
+Message-Id: <160433961980.22617.1771625920271643503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/tags/mlx5-updates-2017-01-31
-    old: ccfb1ad8a022b19a127b7123b78f26b8eb72a3a3
-    new: b83d58180e9d18a786d12df173c2218bd7c41c2e
+  - ref: refs/heads/sparse-next
+    old: e2c8cb3414e82c384c8841834aac957d927a1043
+    new: de92703e076734b1ff60e04f926b1072c614abe6
