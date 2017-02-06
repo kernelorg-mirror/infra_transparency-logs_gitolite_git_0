@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 06 Feb 2017 16:34:11 -0000
-Message-Id: <160433961311.22617.16492397912314575863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 06 Feb 2017 16:36:58 -0000
+Message-Id: <160433961322.22617.13629591134460267244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/fixes
-    old: 36e854c3b8e17db0e9ace2c603d492b71d53b5cd
-    new: a47b3fca62a34e5956fc9b61065083e9c055d50f
+  - ref: refs/heads/master
+    old: fcdc103dac5bdabddd626a4dfe7e5aa5673a61c4
+    new: 3bc32d0396d2a7214cb1d758df129bb781f7aa14
