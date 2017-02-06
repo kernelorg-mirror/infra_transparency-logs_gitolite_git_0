@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 06 Feb 2017 08:48:22 -0000
-Message-Id: <160433960498.22617.11449874642144447908@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Mon, 06 Feb 2017 08:54:40 -0000
+Message-Id: <160433960509.22617.17567913004224999213@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/tty-testing
-    old: e7286b17d4c9574877007f314c2d611484a4f044
-    new: 36523b6830fa468ae9e0335601aed475480b7dd3
+  - ref: refs/heads/pwrseq-lib
+    old: df8c5a1f17593a85420c495c0f09024f41ebb706
+    new: 06903db00af7968ff4960ab380c45a7788fee1d5
