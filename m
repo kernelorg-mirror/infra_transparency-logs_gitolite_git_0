@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Mon, 06 Feb 2017 21:24:33 -0000
-Message-Id: <160433961739.22617.12815292521054327579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.8.y
+Date: Mon, 06 Feb 2017 21:30:00 -0000
+Message-Id: <160433961750.22617.2615643330240326725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-4.8.y
 changes:
-  - ref: refs/heads/gemini
-    old: 4462d8d6a952c36947c918c98c734cc062e3f207
-    new: 735f50e521e788bc2c2ee69473a2237de6e7f9bc
+  - ref: refs/tags/v4.9.7
+    old: b29aed746752d059af90bfc9e489719fff536f6f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v4.9.8
+    old: 26654f6c92c764f2a818301af740e60ac816d0a4
+    new: 0000000000000000000000000000000000000000
