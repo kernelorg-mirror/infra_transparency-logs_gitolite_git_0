@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 07 Feb 2017 11:02:38 -0000
-Message-Id: <160433962628.22617.11244431224837478539@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 07 Feb 2017 11:21:00 -0000
+Message-Id: <160433962639.22617.16026453087109477259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 3f2821404a602ebf5a843f8a19f35e0154422891
-    new: fb908e059c5a47e9d4de94298016ceea6e381264
+  - ref: refs/heads/for-next
+    old: 5d81296b5e7849ba3bcc5bf430ffd37bf67ff7dc
+    new: 0780c59e726d020c5e4eca8fb5f8f6ea520c7adb
+  - ref: refs/heads/topic/intel-lpe-audio-cleanup
+    old: 732cf72416c4f4022d77b9dc9004263c9a9b1eff
+    new: 490ac1ef63713d46cc64b2f6956093768bc6f813
