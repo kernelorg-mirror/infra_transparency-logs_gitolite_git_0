@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Mon, 06 Feb 2017 23:51:45 -0000
-Message-Id: <160433962018.22617.3975707720459349769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 07 Feb 2017 00:34:51 -0000
+Message-Id: <160433962028.22617.8628770016661402408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/sparse-next
-    old: de92703e076734b1ff60e04f926b1072c614abe6
-    new: 8bd588f47eb2fe04845f8f429fa9a313c403d2cd
+  - ref: refs/tags/mkp-scsi-fixes
+    old: 206848c49ad19db1f28be770770ab2a0cc68f9a9
+    new: 6521dc97a801c863a3c4d40e9a71dc9fe1087883
