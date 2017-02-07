@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Tue, 07 Feb 2017 21:56:36 -0000
-Message-Id: <160433963807.22617.6959435870577239108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Tue, 07 Feb 2017 21:58:13 -0000
+Message-Id: <160433963814.22617.4117364463550396508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: jberg
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/gemini
-    old: 735f50e521e788bc2c2ee69473a2237de6e7f9bc
-    new: e3b72e6f6ce68fd548555808a5fbbe0658bfa36b
+  - ref: refs/heads/master
+    old: d608210468a7a5c081f52d9a8ab529e48b459af5
+    new: 1a4ad88c55cb81469da90d72f02f1cc15b63e335
