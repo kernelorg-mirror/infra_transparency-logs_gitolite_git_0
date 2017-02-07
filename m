@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Tue, 07 Feb 2017 13:05:11 -0000
-Message-Id: <160433962726.22617.2992432151969675255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 07 Feb 2017 13:06:52 -0000
+Message-Id: <160433962738.22617.5570328554422068684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-next/core
-    old: c0bfc549e96231e0ead4424de6e4933fde819d70
-    new: b7eed6ddaa71f1a9afe2ba481d69dea3af0e0755
+  - ref: refs/heads/topic/intel-lpe-audio-cleanup
+    old: 6057c9bf68de766ac45fb77a25042ad845ab7aee
+    new: 7748fa6220ead69c7262833df513cc7199554356
