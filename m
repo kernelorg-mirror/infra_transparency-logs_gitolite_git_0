@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 07 Feb 2017 11:21:00 -0000
-Message-Id: <160433962639.22617.16026453087109477259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 07 Feb 2017 11:23:08 -0000
+Message-Id: <160433962651.22617.4143661364352206726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: 5d81296b5e7849ba3bcc5bf430ffd37bf67ff7dc
-    new: 0780c59e726d020c5e4eca8fb5f8f6ea520c7adb
-  - ref: refs/heads/topic/intel-lpe-audio-cleanup
-    old: 732cf72416c4f4022d77b9dc9004263c9a9b1eff
-    new: 490ac1ef63713d46cc64b2f6956093768bc6f813
+  - ref: refs/heads/arm64-dt-for-v4.12
+    old: 9336c2d207283ea33b01f1373424e3b1733b53d3
+    new: 4e5395e33744637914a95273e83239338c511b61
+  - ref: refs/heads/devel
+    old: ebebd25b12fadbc413fe1fb8790b7128b82fba52
+    new: c3dac7b4b4e026f41e85f0fa7083a8f096441981
+  - ref: refs/tags/renesas-devel-20170207-v4.10-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 8917b06ea6a6b6dd184ae00753e55e9bd443a9d0
