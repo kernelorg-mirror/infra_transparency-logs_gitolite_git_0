@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Tue, 07 Feb 2017 19:33:22 -0000
-Message-Id: <160433963643.22617.15996434800756481203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 07 Feb 2017 19:40:52 -0000
+Message-Id: <160433963654.22617.6788473215816468972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/META
-    old: d89e71785f7db27d27220e7b012d550f3c8baa8d
-    new: 32a7c028980a32f555b111a588f318bdf7ad9349
+  - ref: refs/heads/crypto-dev
+    old: 63251d75258ea8729be4e52792e24812beb83277
+    new: cc0489d286b749887cc723d989355d7266c782dc
