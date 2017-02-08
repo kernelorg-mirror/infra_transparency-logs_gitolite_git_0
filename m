@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 08 Feb 2017 12:18:10 -0000
-Message-Id: <160433964370.22617.14975936714637054393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Wed, 08 Feb 2017 12:31:10 -0000
+Message-Id: <160433964381.22617.12113914105694797266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/master
-    old: 566cf877a1fcb6d6dc0126b076aad062054c2637
-    new: 926af6273fc683cd98cd0ce7bf0d04a02eed6742
+  - ref: refs/heads/for-backlight-next
+    old: 0c9501f823a40a061f755d3789c4705c9fe85f14
+    new: 80e5d455339ad15d0a5995c8b72d267ce1f70841
