@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 08 Feb 2017 06:46:03 -0000
-Message-Id: <160433963979.22617.6016481475748933532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Wed, 08 Feb 2017 07:18:23 -0000
+Message-Id: <160433963988.22617.11363357989513403235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/usb-testing
-    old: 7bddba775026d51dede9d726bd8158574c0ec5a6
-    new: f3c4c73704b2e1a66c74504721e0af403174fdd3
+  - ref: refs/heads/master
+    old: 3b9c97093d6e1067f4d24d2bff32f3dd24e0751e
+    new: 00d7bb1f4b0e3578c69c126fa6c50a7897c4524f
