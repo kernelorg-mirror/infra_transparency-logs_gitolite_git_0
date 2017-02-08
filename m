@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 08 Feb 2017 18:12:39 -0000
-Message-Id: <160433964902.22617.16840477836939513739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 08 Feb 2017 18:16:30 -0000
+Message-Id: <160433964909.22617.13338505950597831099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/pci-v4.10-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: 2a4a6da91648565f10761c879d4f2227c8cbbd6c
+  - ref: refs/heads/next
+    old: 1e4c2830c36914feb7d03916e21f7c2e45dc2055
+    new: 2195bff041486eb7fcceaf058acaedcd057efbdc
