@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Wed, 08 Feb 2017 13:20:45 -0000
-Message-Id: <160433964423.22617.885833463041072459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 08 Feb 2017 13:43:17 -0000
+Message-Id: <160433964434.22617.3124957932003119346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
-    old: 0e91b77060387275b6762c6688e3bddd1b808e2c
-    new: d9c23523ed98a3acaa0bfd8fef143595d6aa631d
+  - ref: refs/heads/irq/irqchip-4.11
+    old: 0cca66d37461635cf6523188bdbf651de77bde8f
+    new: 178b3223bc8dcac2a30274f5a36b25c94b81d46f
