@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 08 Feb 2017 14:38:57 -0000
-Message-Id: <160433964526.22617.14938930346723432203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 08 Feb 2017 14:43:16 -0000
+Message-Id: <160433964534.22617.10407917582253803423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/v3.18-rt
-    old: cd7973372c310ab7ed8cd4db79d96ec29fcf9a17
-    new: 88d4125bae8d9234c7a1c21b3b3ebb2dfea0c356
+  - ref: refs/heads/irq/irqchip-4.11
+    old: e3c484b183d3bbef0f0df527e10359163f0bb1db
+    new: f0e1d706e0b317033378c6084d2753b052e56395
