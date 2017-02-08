@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 08 Feb 2017 17:10:34 -0000
-Message-Id: <160433964837.22617.15056342471984203599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
+Date: Wed, 08 Feb 2017 17:50:21 -0000
+Message-Id: <160433964845.22617.2667570464407634619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: dledford
+repo: pub/scm/linux/kernel/git/dledford/rdma
 changes:
-  - ref: refs/heads/irq/irqchip-4.11
-    old: 5bc13c2cbeec776a2b724cb51bf11fbc30c23318
-    new: 34d677a90f0682a26327dbefc0db1cf81647e7bc
+  - ref: refs/heads/k.o/for-4.10-rc
+    old: b4cfe3971f6eab542dd7ecc398bfa1aeec889934
+    new: 646ebd4166ca00bdf682a36bd2e1c9a74d848ac6
+  - ref: refs/heads/master
+    old: 7a308bb3016f57e5be11a677d15b821536419d36
+    new: 926af6273fc683cd98cd0ce7bf0d04a02eed6742
+  - ref: refs/tags/for-linus
+    old: d0a55720c2bc8302fcc46985c7a52e9fa91fd043
+    new: 66224376c18ff6f55176ccb40c99a862311c5b6f
