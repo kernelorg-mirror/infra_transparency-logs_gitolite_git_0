@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 08 Feb 2017 11:37:53 -0000
-Message-Id: <160433964293.22617.11531670810732669918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 08 Feb 2017 11:41:16 -0000
+Message-Id: <160433964304.22617.1901349232160552494@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/tags/ib-mfd-input-v4.11
-    old: 0000000000000000000000000000000000000000
-    new: 2088824a6f76a4e9f2ffb9402eff6d7a53886564
+  - ref: refs/heads/arm-efi-head
+    old: 8e567bae2d292e70942524bcc20713323151dd1a
+    new: 89a036d0eacc4c9292b53323914d8b47aca09147
