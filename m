@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 08 Feb 2017 09:59:15 -0000
-Message-Id: <160433964185.22617.12159859112165898314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Wed, 08 Feb 2017 10:10:12 -0000
+Message-Id: <160433964192.22617.3947775076823845398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/next
-    old: 8f00067a0d867e6ca63e266098ea18cf1a0b5e72
-    new: 80fbd89cbd07287a7013006c14ddec923b7a4ff6
+  - ref: refs/tags/mmotm-2017-02-07-15-20
+    old: 0000000000000000000000000000000000000000
+    new: 0ce70995f5ec5d7a2ad8073a51ed0dea437d06d1
