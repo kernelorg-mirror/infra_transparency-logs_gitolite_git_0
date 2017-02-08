@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 08 Feb 2017 09:36:12 -0000
-Message-Id: <160433964170.22617.2426310032838827658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 08 Feb 2017 09:50:01 -0000
+Message-Id: <160433964178.22617.12757908469684757568@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/crypto-dev
-    old: 08917eee8682ac65cb0d4952ed84b22c921be94a
-    new: a4b7e8e6ade22f81e196b8693dfafbbc783f987f
+  - ref: refs/heads/kvm-ppc-next
+    old: 050f23390f6bdbfa7dd2800884d32490489851b7
+    new: a4a741a04814170358f470d7103f8b13ceb6fefc
