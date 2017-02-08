@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 08 Feb 2017 09:11:29 -0000
-Message-Id: <160433964162.22617.14053478630772791115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 08 Feb 2017 09:36:12 -0000
+Message-Id: <160433964170.22617.2426310032838827658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: bddb2afcb6c52a545f18fb9bcd4829828ebf4a3a
-    new: aad1e812eee31a0e075709c247577b0328a6deab
+  - ref: refs/heads/crypto-dev
+    old: 08917eee8682ac65cb0d4952ed84b22c921be94a
+    new: a4b7e8e6ade22f81e196b8693dfafbbc783f987f
