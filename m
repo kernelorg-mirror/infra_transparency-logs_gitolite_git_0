@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Thu, 09 Feb 2017 19:43:04 -0000
-Message-Id: <160433966724.22617.355116873391147292@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Thu, 09 Feb 2017 19:44:14 -0000
+Message-Id: <160433966737.22617.12541254433087883381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
   - ref: refs/heads/master
-    old: ea7ffac91c48919218469bc5a74470985a84da63
-    new: 3381f01048d41cdfcf290f39876d17b80cff0215
+    old: e78395334ba6034b53e21e09ce8a50c303d130a9
+    new: 19ba1eb15a2a9b7298d1d984043025ab9496fbfb
+  - ref: refs/heads/next
+    old: e78395334ba6034b53e21e09ce8a50c303d130a9
+    new: 19ba1eb15a2a9b7298d1d984043025ab9496fbfb
