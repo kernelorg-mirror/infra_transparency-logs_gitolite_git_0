@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 09 Feb 2017 17:18:28 -0000
-Message-Id: <160433966582.22617.14759705998688866008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 09 Feb 2017 17:33:03 -0000
+Message-Id: <160433966593.22617.6896903215847162918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: e13fe92bb58cf9b8f709ec18267ffc9e6ffeb016
-    new: bbb27fc33d44e7b8d96369810654df4ee1837566
-  - ref: refs/heads/i2c/for-next
-    old: f4d9f6fbbf57be3396a2076d3f0ad2048d5b93fc
-    new: fc51222d50708655ce8195b1ecce07ab5058df3b
-  - ref: refs/heads/master
-    old: 7a308bb3016f57e5be11a677d15b821536419d36
-    new: d966564fcdc19e13eb6ba1fbe6b8101070339c3d
+  - ref: refs/heads/rdma-next
+    old: 3ac89edc5b701f0db8cfde4817656e4ecc350dec
+    new: 37b93d66c8adcd7a12711be1dc60b4bd3a5b2e82
+  - ref: refs/heads/topic/mlx5-fixes-for-4.11
+    old: d3316fd04288c3593875e49fce1610bb2df3fec0
+    new: 3b79a0600fc0df3b149123d1ed6903d45a3188ed
