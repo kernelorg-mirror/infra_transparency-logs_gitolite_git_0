@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 09 Feb 2017 15:11:08 -0000
-Message-Id: <160433966345.22617.9853347792957164880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 09 Feb 2017 15:13:27 -0000
+Message-Id: <160433966356.22617.9363053625033925048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/topic/intel-lpe-audio-cleanup
-    old: 7691bdf643a7f08d5c348b9d48a81101765d35db
-    new: 93911582cf28836ca682ddb3ef7553c64af937ce
+  - ref: refs/heads/pci/host-hisi
+    old: 4e3538fb84dcba2de5d5b0990ced7f3f881fda1e
+    new: 94ea46343602ea2e0cd1b10211471789e1783c51
