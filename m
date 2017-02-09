@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Thu, 09 Feb 2017 22:06:11 -0000
-Message-Id: <160433966997.22617.14629537057587290489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 09 Feb 2017 22:10:16 -0000
+Message-Id: <160433967007.22617.6883091406947365720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/20170209-sysctl-uint-forced
-    old: 0000000000000000000000000000000000000000
-    new: 0f9bea57b533c69c5136534718250f3301b90620
+  - ref: refs/heads/master
+    old: 15c2e102412d95af4fe88e5b28b3eba124545bbf
+    new: 165f1cc0b5858b17cbb31312e861495f4500d9f0
