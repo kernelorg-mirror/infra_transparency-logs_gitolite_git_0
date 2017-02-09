@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Thu, 09 Feb 2017 14:51:09 -0000
-Message-Id: <160433966334.22617.11649571967388868080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 09 Feb 2017 15:11:08 -0000
+Message-Id: <160433966345.22617.9853347792957164880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/kvmarm-for-4.11
-    old: 0000000000000000000000000000000000000000
-    new: f465cb3d604c43b7979647f2e5ae2fa0858a4a4d
+  - ref: refs/heads/topic/intel-lpe-audio-cleanup
+    old: 7691bdf643a7f08d5c348b9d48a81101765d35db
+    new: 93911582cf28836ca682ddb3ef7553c64af937ce
