@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 09 Feb 2017 17:34:41 -0000
-Message-Id: <160433966605.22617.2635929247135737190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zwisler/xfstests-dev
+Date: Thu, 09 Feb 2017 17:45:51 -0000
+Message-Id: <160433966618.22617.17257783175488736003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: zwisler
+repo: pub/scm/linux/kernel/git/zwisler/xfstests-dev
 changes:
-  - ref: refs/heads/queue-next
-    old: ca4ef33ea59a256ac843087742e534725e88ff08
-    new: 2ee21ce36ef0d13e1c9ae2acf264c50c138ad61b
+  - ref: refs/heads/ext4_PMD_allocation
+    old: 0000000000000000000000000000000000000000
+    new: 2a3eb3e4d620d9c7943ea514b029189a99d56d76
