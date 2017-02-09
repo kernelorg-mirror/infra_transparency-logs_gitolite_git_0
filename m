@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 09 Feb 2017 19:53:06 -0000
-Message-Id: <160433966749.22617.16890478926615280332@gitolite.kernel.org>
+Date: Thu, 09 Feb 2017 19:54:01 -0000
+Message-Id: <160433966761.22617.4847552306626016658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
   - ref: refs/heads/for-linus/pstore
-    old: 74e630a7582e6b3cb39559d712a0049f08dea8a0
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 8672aed7bd865774257efd40929702759a869329
