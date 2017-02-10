@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 10 Feb 2017 19:18:04 -0000
-Message-Id: <160433968693.22617.6448980795137333306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Fri, 10 Feb 2017 19:24:13 -0000
+Message-Id: <160433968699.22617.14503122891161691804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/irq/core
-    old: 2b5e77308f3356faad640b24af6dc5aa7233eb2d
-    new: f435da416beaacc8934fc21820d9488269b39c98
+  - ref: refs/heads/nbd-pfmemalloc
+    old: 220584f84aab9bfb056c74b088c40e6879ffdab8
+    new: f3836a2f7688dcb6975dac3d8bbe69663679b2e6
