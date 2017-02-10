@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 10 Feb 2017 14:02:57 -0000
-Message-Id: <160433968006.22617.2480527116390048206@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Fri, 10 Feb 2017 14:03:31 -0000
+Message-Id: <160433968017.22617.12002634196533380751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/arm/perf/refactoring
-    old: 0bb086a33f408a65beb7d4f57008996d2d194271
-    new: 94858fc24bc7279316446f37bba190981476a554
+  - ref: refs/heads/for-linus-4.11
+    old: c0d197d55e8e8aeeea55f79bdf67e1c957bfa25d
+    new: fd8aa9095a95c02dcc35540a263267c29b8fda9d
