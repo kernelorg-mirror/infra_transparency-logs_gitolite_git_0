@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 10 Feb 2017 15:50:52 -0000
-Message-Id: <160433968273.22617.7806992142739281058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Fri, 10 Feb 2017 16:06:34 -0000
+Message-Id: <160433968285.22617.9034072105817338142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/master
-    old: 91cce31a8ecba7f7bf7aa5edfac6d07eb5751030
-    new: bd3457b8d956911167fe8739c220ad2dff6366a8
+  - ref: refs/heads/perf/diff-delta-abs-v2
+    old: 540d1f07dbd0ec001318d19d66ea7e67022a07bd
+    new: 41587962428e9379c8a43d4f7a0bc40f495db42f
