@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 10 Feb 2017 17:56:17 -0000
-Message-Id: <160433968485.22617.8649713428701357744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 10 Feb 2017 18:11:23 -0000
+Message-Id: <160433968495.22617.11495299178032906321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/kvm-arm64/fix-pmu-exceptions
-    old: 0000000000000000000000000000000000000000
-    new: 5b78be5cd366aee93d02667adb8301f03b8afb86
+  - ref: refs/heads/arm-efi-head
+    old: 89a036d0eacc4c9292b53323914d8b47aca09147
+    new: f6b2ac00f70d193f21877c7232f2a36aafc4513a
