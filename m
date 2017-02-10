@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Fri, 10 Feb 2017 08:55:41 -0000
-Message-Id: <160433967731.22617.26667793975271674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 10 Feb 2017 09:44:59 -0000
+Message-Id: <160433967739.22617.4697762408256798837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/pwrseq-lib
-    old: 493f012ad7980d655f20c74f25b5bf997dafbb93
-    new: 508cf9e338264a39c1be30dc4b9897e2b529b2f3
+  - ref: refs/heads/master
+    old: 926af6273fc683cd98cd0ce7bf0d04a02eed6742
+    new: 3d88460dbd285e7f32437b530d5bb7cb916142fa
