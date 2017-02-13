@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 13 Feb 2017 03:24:22 -0000
-Message-Id: <160433969907.22617.14823014533770221910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 13 Feb 2017 03:32:04 -0000
+Message-Id: <160433969916.22617.13204427961764325731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/v4.10-rc8-dts
-    old: 0000000000000000000000000000000000000000
-    new: 914286f9c4926dd426330acc92e360ac85c27235
+  - ref: refs/heads/master
+    old: 7c92d61eca453d5007669e4322dd8e469d443d04
+    new: a209509311905819dc75a9dff72f27cff8e35673
