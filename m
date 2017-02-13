@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 13 Feb 2017 18:00:10 -0000
-Message-Id: <160433970883.22617.1025226289485197195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 13 Feb 2017 18:04:56 -0000
+Message-Id: <160433970891.22617.1248838011977332466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/renesas/topic/sdhi-autocmd12-resp
-    old: 22b13c28ac6b92f3acf7a5a91575b9da004c853a
-    new: e203d38a0907e01a91ef0485307347ca857b346b
+  - ref: refs/heads/x86/urgent
+    old: 146fbb766934dc003fcbf755b519acef683576bf
+    new: 3ba5b5ea7dc3a10ef50819b43a9f8de2705f4eec
