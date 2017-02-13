@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 13 Feb 2017 13:28:14 -0000
-Message-Id: <160433970454.22617.1712243380229404436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 13 Feb 2017 13:42:33 -0000
+Message-Id: <160433970467.22617.14607109350802646954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/net-rc
-    old: 9ffbda9c6c9ecd766e169d9479a7368b19dd545a
-    new: 080c785ee7c3b1cd66415d25daec4b01e177b463
+  - ref: refs/heads/master
+    old: 3d88460dbd285e7f32437b530d5bb7cb916142fa
+    new: 7089db84e356562f8ba737c29e472cc42d530dbc
