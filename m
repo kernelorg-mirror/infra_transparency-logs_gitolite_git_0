@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 13 Feb 2017 14:02:01 -0000
-Message-Id: <160433970574.22617.4147093282440125396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 13 Feb 2017 14:02:21 -0000
+Message-Id: <160433970588.22617.5268703138766561771@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/queue-next
-    old: ba86578d79a613ae6efed6a44d687b5581c23323
-    new: 7a6a1fc59943e8eafd08f427d568203051612fb2
+  - ref: refs/heads/topic/ravb-rx-num-desc-v3
+    old: 0000000000000000000000000000000000000000
+    new: d66d159ffcae64e060ff4b30b232b3a781a54eb3
