@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Mon, 13 Feb 2017 12:19:27 -0000
-Message-Id: <160433970269.22617.15625554062458215423@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Mon, 13 Feb 2017 12:35:41 -0000
+Message-Id: <160433970282.22617.13316933727939005792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/fixes
-    old: 5cad24d835772f9f709971a8d6fcf12afe53b2a7
-    new: 7089db84e356562f8ba737c29e472cc42d530dbc
-  - ref: refs/tags/v4.10-rc8
-    old: 0000000000000000000000000000000000000000
-    new: f1bff1ad193c13715d0f6c8f5a3451a4798c5d62
+  - ref: refs/tags/mkp-scsi-queue
+    old: 2dec30ccf18acaac34db3f673fab45c3cf712afa
+    new: 24ce31e330122a11b8201bb90b59931751563e38
