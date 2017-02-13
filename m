@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Sun, 12 Feb 2017 22:56:15 -0000
-Message-Id: <160433969801.22617.17255841501483288251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
+Date: Mon, 13 Feb 2017 00:40:27 -0000
+Message-Id: <160433969809.22617.4736486982834820110@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: namhyung
+repo: pub/scm/linux/kernel/git/namhyung/linux-perf
 changes:
-  - ref: refs/heads/master
-    old: 83f66a6f08fa4004d6fb9d50c57735067bbbb405
-    new: d0d89493bff8b7c7bf580197a44a1d49c50395b3
-  - ref: refs/heads/next
-    old: 83f66a6f08fa4004d6fb9d50c57735067bbbb405
-    new: d0d89493bff8b7c7bf580197a44a1d49c50395b3
+  - ref: refs/heads/perf/diff-delta-abs-v3
+    old: 0000000000000000000000000000000000000000
+    new: dd1b019345f450ba8406fff10443a6b70b368b9c
