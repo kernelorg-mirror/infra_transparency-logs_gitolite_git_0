@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Mon, 13 Feb 2017 23:19:14 -0000
-Message-Id: <160433971494.22617.1976088729513645885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Mon, 13 Feb 2017 23:20:07 -0000
+Message-Id: <160433971505.22617.10133921869683488401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: 17a03944d4e79b66e4437663450189c7875ec0cd
-    new: fb5f37606f43dded65c968157dd330cf17cb3422
+    old: fc34ab12b98a78095e9b4bef951b89699136906a
+    new: 127112ffa830d98a0ec43f0347f13fb8d8edfd25
