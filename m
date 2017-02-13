@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Mon, 13 Feb 2017 15:05:31 -0000
-Message-Id: <160433970713.22617.7190822428292482308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 13 Feb 2017 15:05:39 -0000
+Message-Id: <160433970726.22617.6413173542655485024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/richacl-wip
-    old: 6d382782e33d294647c04cd58fabf0fd4f7f2a53
-    new: 9c7b05d9bd7233d6b4725a1626d5872a20152bcb
+  - ref: refs/heads/master
+    old: 3b03cc0783b03ddd668ff3f86419bc67d0664e89
+    new: caa137eea6927e6412c9cfe5cb3e20abb5575101
