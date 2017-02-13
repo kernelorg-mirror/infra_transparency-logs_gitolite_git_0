@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 13 Feb 2017 15:50:01 -0000
-Message-Id: <160433970790.22617.7507497424434765879@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 13 Feb 2017 16:03:34 -0000
+Message-Id: <160433970803.22617.9317881079967367433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 3d88460dbd285e7f32437b530d5bb7cb916142fa
-    new: 7089db84e356562f8ba737c29e472cc42d530dbc
+  - ref: refs/heads/topic/ravb-gigabit
+    old: 0000000000000000000000000000000000000000
+    new: 434fe0e99b1f7855e0b43ec7b90dd4566d9114c3
