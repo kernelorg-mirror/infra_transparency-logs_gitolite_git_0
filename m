@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 14 Feb 2017 22:33:12 -0000
-Message-Id: <160433972705.22617.6564155332430675316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 14 Feb 2017 22:53:54 -0000
+Message-Id: <160433972715.22617.8267149083966250392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/next-queue
-    old: 61d335dd27c67d656f114c091a46cf95cbeeb77c
-    new: 437f6671e5b261193b876e53db32e0510a8b0777
+  - ref: refs/heads/ftrace/core
+    old: 092adb1121aec9e0dfa2d07bc160ae60831f4798
+    new: d7ed05a1949e14388f54c20c46f62a9b1c55dd22
