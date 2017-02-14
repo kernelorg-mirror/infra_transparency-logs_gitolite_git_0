@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Tue, 14 Feb 2017 08:49:28 -0000
-Message-Id: <160433971871.22617.3437648482273251780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/iw
+Date: Tue, 14 Feb 2017 09:44:48 -0000
+Message-Id: <160433971879.22617.11107631479082702547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/iw
 changes:
   - ref: refs/heads/master
-    old: d5adbfcd5f7bcc6fa58a41c5c5ada0e5c826ce2c
-    new: 8b1b41ee74f9712c355d66dc105bbea663ae0afd
-  - ref: refs/tags/media/v4.10-4
-    old: 0000000000000000000000000000000000000000
-    new: 5d123cc08f8be931d677f243f3bad6f434ffe906
+    old: 4871fcf54bbdd09f277b01f6b3362c85d22a7d8d
+    new: 5ce1f6c7b379f2a794ebb0aeb82787b704dcee2c
