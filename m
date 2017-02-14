@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 14 Feb 2017 04:04:30 -0000
-Message-Id: <160433971691.22617.13511905849356509114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/marex/linux-2.6
+Date: Tue, 14 Feb 2017 04:36:49 -0000
+Message-Id: <160433971700.22617.14505669152902440940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: marex
+repo: pub/scm/linux/kernel/git/marex/linux-2.6
 changes:
-  - ref: refs/heads/master
-    old: 8f9000a565d01cb1f1688dc5dc32ac8026a7e993
-    new: 2194bd1080210c6e85ea262cda9ad0135b3f3c87
+  - ref: refs/heads/drm/fixes
+    old: 0000000000000000000000000000000000000000
+    new: d7a280f2cc3860b0783fac9e8c5c223b8bdaea5c
