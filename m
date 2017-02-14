@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 14 Feb 2017 16:29:33 -0000
-Message-Id: <160433972166.22617.249608372929882825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
+Date: Tue, 14 Feb 2017 16:38:45 -0000
+Message-Id: <160433972174.22617.9069255950190911812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: agross
+repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/heads/for-next
-    old: f71753c9191b1d6a10d5430e31fc0b05dcf39e89
-    new: f0ce4dcacb4ebb2a0d7583755754bbceccf89a8e
+  - ref: refs/tags/qcom-defconfig-fixes-for-4.10-rc8
+    old: 0000000000000000000000000000000000000000
+    new: ea3206d4d2fc2f5e8f5992e44a66b00c8a162646
