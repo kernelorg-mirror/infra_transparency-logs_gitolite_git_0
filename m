@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 14 Feb 2017 21:47:25 -0000
-Message-Id: <160433972640.22617.15585096284905398460@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 14 Feb 2017 21:50:09 -0000
+Message-Id: <160433972650.22617.6117430892182595069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/arm-efi-head
-    old: f6b2ac00f70d193f21877c7232f2a36aafc4513a
-    new: a822f8b1395d342ceb93d4fe21d107dfbd593165
+  - ref: refs/heads/master
+    old: 1bf960502e4c94425c3a3a985200834fb59839c6
+    new: 675d4d5c03d752edff3e1ef93c032a4eeb660552
