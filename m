@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Tue, 14 Feb 2017 01:01:44 -0000
-Message-Id: <160433971610.22617.6540294572999569296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 14 Feb 2017 01:42:48 -0000
+Message-Id: <160433971621.22617.6186816590444840265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/userfault
-    old: fbafce04df7caef47d96ba8780d8810c4eee70f6
-    new: 430b0759bbd772e69e01192158c1abe164d0f4c8
+  - ref: refs/heads/master
+    old: 1307a815a66ee647b08f5a95000896a76a62e659
+    new: 5a8d573ae43c7a666960945cdf3f0601d9ec18f2
