@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 14 Feb 2017 13:55:36 -0000
-Message-Id: <160433972010.22617.3251764912213805130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 14 Feb 2017 14:02:59 -0000
+Message-Id: <160433972021.22617.14824981624807722667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
-    old: 1875db71e6687c06d1ec8e60d4b95328919ebf1e
-    new: 2a33b00a09a73a20f7679f33bc035f5aa034eee5
+  - ref: refs/heads/for-4.11/wacom
+    old: e7deb1570a527d3c74be4e21a72b1b459605c501
+    new: a48324de6d4d41dd3974e18ee8cedac4c0dd503a
+  - ref: refs/heads/for-next
+    old: 075b896bb38f957d53206b542b12a75a8d63ac8d
+    new: e8559a07c42d3f73a9ecb64058817e7b42e5519e
