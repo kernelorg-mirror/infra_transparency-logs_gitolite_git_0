@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 14 Feb 2017 21:20:55 -0000
-Message-Id: <160433972619.22617.8309240726580950114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Tue, 14 Feb 2017 21:22:22 -0000
+Message-Id: <160433972629.22617.2300862232021081368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/arm64-no-rwx
-    old: b35fbd3c735e52f9d288173c615dd885378a647b
-    new: d15fccf56ad356a9044c08bcffd18146eadc89de
+  - ref: refs/heads/for-next
+    old: 5bb4624632c85a061ed99abcf0dfa67304bcaaab
+    new: fb3d769173d26268d7bf068094a599bb28b2ac63
