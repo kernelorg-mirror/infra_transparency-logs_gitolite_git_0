@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Tue, 14 Feb 2017 18:38:59 -0000
-Message-Id: <160433972402.22617.12774317993037634033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 14 Feb 2017 18:54:00 -0000
+Message-Id: <160433972408.22617.2164611371773254935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/for-next-dma_ops
-    old: 0000000000000000000000000000000000000000
-    new: 61f07bae6760f342ccbd8cccf157582ccd084ade
+  - ref: refs/heads/omap-for-v4.10/fixes
+    old: 1ea6af3216b092ec97129ac81bd95cf254c4b140
+    new: 179125085bd4ca70e8e028913193a93653bd12f7
