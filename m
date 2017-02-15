@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 15 Feb 2017 21:11:01 -0000
-Message-Id: <160433973984.22617.17094701296677528224@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jeffm/linux-btrfs
+Date: Wed, 15 Feb 2017 21:25:39 -0000
+Message-Id: <160433973996.22617.13344471162186837535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: jeffm
+repo: pub/scm/linux/kernel/git/jeffm/linux-btrfs
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/for-4.11
     old: 0000000000000000000000000000000000000000
-    new: 2452b94d227c711dea600c851e14977d50e2632c
+    new: bfe8e73697a804a6926b29006304d7bad3a43c16
