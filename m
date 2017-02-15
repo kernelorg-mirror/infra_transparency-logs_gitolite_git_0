@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 15 Feb 2017 16:37:32 -0000
-Message-Id: <160433973590.22617.12733397249750412992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 15 Feb 2017 16:44:11 -0000
+Message-Id: <160433973597.22617.4444325039643341294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/pci/msi
-    old: 948b7620c15411444167a62cfc14cdd4b0e44682
-    new: 5335577437e9905971f0c6f8f575cc8872ef138b
+  - ref: refs/heads/usb-next
+    old: d0c54f2f5be8ce90540256260066ce0bf4579e17
+    new: beabdc3cd3e3ef9a56b62ee0e0b0663edacd5264
