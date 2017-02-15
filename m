@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 15 Feb 2017 22:18:06 -0000
-Message-Id: <160433974047.22617.4303043521559606753@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Wed, 15 Feb 2017 22:43:18 -0000
+Message-Id: <160433974053.22617.7568070485363224834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/renesas/topic/sdhi-dma-sync
-    old: ddbb61fd9d23b4dfbd59e2207e6cb285dbde076f
-    new: 2ea4d49db87684a27026922b73119d9b69c46074
+  - ref: refs/heads/ejt-pulling-all-the-cache-work-together
+    old: 2a33b00a09a73a20f7679f33bc035f5aa034eee5
+    new: c56b7533ef09534fe9b7ef17b6c4e72f0c8beeea
