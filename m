@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Wed, 15 Feb 2017 19:29:49 -0000
-Message-Id: <160433973856.22617.7132709552887766553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 15 Feb 2017 19:37:57 -0000
+Message-Id: <160433973864.22617.10309862566315965097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/char-misc-next
-    old: 8d12f88257cd9039d9556585475deb46db055050
-    new: 6cf18e6927c0b224f972e3042fb85770d63cb9f8
+  - ref: refs/heads/master
+    old: d0d89493bff8b7c7bf580197a44a1d49c50395b3
+    new: b0c9d043d4ae95d898aa79b2d89226262de471fd
+  - ref: refs/heads/next
+    old: d0d89493bff8b7c7bf580197a44a1d49c50395b3
+    new: b0c9d043d4ae95d898aa79b2d89226262de471fd
