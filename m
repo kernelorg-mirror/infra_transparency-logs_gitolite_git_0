@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeffm/linux-btrfs
-Date: Wed, 15 Feb 2017 21:25:39 -0000
-Message-Id: <160433973996.22617.13344471162186837535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 15 Feb 2017 21:29:15 -0000
+Message-Id: <160433974007.22617.13007753805072128612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeffm
-repo: pub/scm/linux/kernel/git/jeffm/linux-btrfs
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-4.11
-    old: 0000000000000000000000000000000000000000
-    new: bfe8e73697a804a6926b29006304d7bad3a43c16
+  - ref: refs/heads/for-next
+    old: 3fe2cf7eb21ada0a9683b26c1ae309e7f5e90131
+    new: df56c3dbae0e6df0edcca2e778810a3d8c994f4e
+  - ref: refs/heads/topic/intel-lpe-audio
+    old: a5ad4a7381ee8ff2dcc629c29fab23f4bc9998ab
+    new: c4100aef3223e0affd8c94c3340d54c81a4022e5
