@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Thu, 16 Feb 2017 13:30:25 -0000
-Message-Id: <160433974614.22617.11508928390214182239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Thu, 16 Feb 2017 13:32:07 -0000
+Message-Id: <160433974623.22617.3993746223492941424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/tags/v4.10-rc6
+  - ref: refs/tags/wireless-drivers-next-for-davem-2017-02-16
     old: 0000000000000000000000000000000000000000
-    new: a4ee79b7932655354695e1c449a95cccbe3d0679
+    new: d16337735e5dbf79bae7b7e7fc7c60a6517213eb
