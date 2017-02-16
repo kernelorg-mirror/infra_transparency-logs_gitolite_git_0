@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 16 Feb 2017 15:07:32 -0000
-Message-Id: <160433974711.22617.619536479844867937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Thu, 16 Feb 2017 15:50:02 -0000
+Message-Id: <160433974721.22617.16989688980408314034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.12
-    old: 8bc75621387afa3cbd4db73192edd99146b81334
-    new: 0d2053ee8bc27781a01dcfd0b0c8fc3b5774832f
-  - ref: refs/heads/devel
-    old: fbd21ff737d85bfd57b4896e5ae2044f2895f422
-    new: f702006167c014a4aaeb6abc2b841ba69c25d48a
-  - ref: refs/tags/renesas-devel-20170216-v4.10-rc8
-    old: 0000000000000000000000000000000000000000
-    new: b236927c9094e5d171794a97edc3367fd6dd4ece
+  - ref: refs/heads/for-linus
+    old: eeeefd41843218c55a8782a6920f044d9bf6207a
+    new: 5d7f5ce15156af205e175e8fa5c669ba40bf0c5e
