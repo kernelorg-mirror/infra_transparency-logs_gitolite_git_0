@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 16 Feb 2017 16:32:41 -0000
-Message-Id: <160433974791.22617.3445755465803321431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 16 Feb 2017 16:33:01 -0000
+Message-Id: <160433974799.22617.6276057861059421122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/la57/v3
-    old: 2a9c1b2410d08d929c117cca6237b33cf5617c5c
-    new: ee49f1d6f49aca9fb5e0c852baaab69602261bf8
+  - ref: refs/heads/arm64-no-rwx
+    old: d15fccf56ad356a9044c08bcffd18146eadc89de
+    new: da228e769d0a1017ce0f5f74e5417e18789ce751
