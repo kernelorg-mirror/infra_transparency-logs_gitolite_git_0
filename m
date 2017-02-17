@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 17 Feb 2017 13:28:16 -0000
-Message-Id: <160433976235.22617.5950981206684806039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/pci-endpoint
+Date: Fri, 17 Feb 2017 13:39:11 -0000
+Message-Id: <160433976242.22617.17119159312181641690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/pci-endpoint
 changes:
-  - ref: refs/heads/master
-    old: 747ae0a96f1a78b35c5a3d93ad37a16655e16340
-    new: 0722f57bfae9abbc673b9dbe495c7da2f64676ea
+  - ref: refs/heads/next
+    old: a9569bd90301428298e0907efb3f076cc4999ca8
+    new: 6d2f6961f87ff768b9670a4e32ebb97f19d793a4
