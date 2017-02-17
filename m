@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Fri, 17 Feb 2017 09:31:29 -0000
-Message-Id: <160433976058.22617.8320267900231611158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
+Date: Fri, 17 Feb 2017 09:47:49 -0000
+Message-Id: <160433976066.22617.9818065454296814997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: mbroz
+repo: pub/scm/linux/kernel/git/mbroz/linux
 changes:
   - ref: refs/heads/master
-    old: 99d944bb2dc428822c078ea20d25a670b4faf2ce
-    new: 9dc56447177946aed26a1c71fd1667bf76ce01bd
+    old: 926af6273fc683cd98cd0ce7bf0d04a02eed6742
+    new: 0722f57bfae9abbc673b9dbe495c7da2f64676ea
