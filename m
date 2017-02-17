@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/pci-endpoint
-Date: Fri, 17 Feb 2017 13:39:11 -0000
-Message-Id: <160433976242.22617.17119159312181641690@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 17 Feb 2017 13:48:19 -0000
+Message-Id: <160433976249.22617.3698463841046761688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/pci-endpoint
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/next
-    old: a9569bd90301428298e0907efb3f076cc4999ca8
-    new: 6d2f6961f87ff768b9670a4e32ebb97f19d793a4
+  - ref: refs/heads/perf/core
+    old: 783147735336eea85da6933a6de2291727fb5b3c
+    new: 9c72fd0ff092526ea25c5a59d4a6ed94aeb4a66f
