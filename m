@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfstests-dev
-Date: Fri, 17 Feb 2017 19:21:56 -0000
-Message-Id: <160433976619.22617.11114204493234001317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Fri, 17 Feb 2017 19:23:29 -0000
+Message-Id: <160433976627.22617.1318132011788772826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfstests-dev
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: a9915de6628b1a695b07d1d5324076dbe31bcf9a
-    new: 7e4f7a370ca41469843a76735c928b4a52f8b3b5
+  - ref: refs/heads/integration-4.11
+    old: 0a511ba79d7152b5b3b6b54573511fbdeb014abb
+    new: 39353dc936ca1efa82befc06f9bf0cd4162b88a6
