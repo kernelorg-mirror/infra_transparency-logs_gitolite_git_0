@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 17 Feb 2017 16:19:36 -0000
-Message-Id: <160433976339.22617.15551987989849274281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 17 Feb 2017 16:25:28 -0000
+Message-Id: <160433976350.22617.8414107332463652639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 01f0f4253469e1b1e80bc84ae64728c294534836
-    new: 9fe9aa0b7334f65755fa6e9b20cb633a09fe76f7
+  - ref: refs/heads/dev.2017.02.09a
+    old: 0000000000000000000000000000000000000000
+    new: 17fbecdfb3844f4beaee7d46829f1210dbd68e7c
