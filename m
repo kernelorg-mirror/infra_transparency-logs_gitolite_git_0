@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Sat, 18 Feb 2017 14:13:49 -0000
-Message-Id: <160433977177.22617.1773788826573564269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Sat, 18 Feb 2017 15:32:35 -0000
+Message-Id: <160433977187.22617.14734095616917421272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/tags/v4.9.11
-    old: 0000000000000000000000000000000000000000
-    new: 7c1ba24ec97e457295425b97cb8581d8b6e0431a
+  - ref: refs/heads/master
+    old: 7d1bc114b01ce927d2b22a350c121bac3a1e8788
+    new: fabbaae37ee4fbb3bbbb070d056f268666735f8d
