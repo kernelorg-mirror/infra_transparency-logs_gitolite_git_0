@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sat, 18 Feb 2017 21:39:13 -0000
-Message-Id: <160433977370.22617.17060760127508818302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/marex/linux-2.6
+Date: Sat, 18 Feb 2017 22:23:37 -0000
+Message-Id: <160433977378.22617.13756948388091291576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: marex
+repo: pub/scm/linux/kernel/git/marex/linux-2.6
 changes:
-  - ref: refs/tags/fixes-for-linus
-    old: 641915d391742de5355a3068732405962d87d3a5
-    new: 129615f7f68cc6097508f28439bd734684ab82d0
+  - ref: refs/heads/drm/fixes
+    old: d7a280f2cc3860b0783fac9e8c5c223b8bdaea5c
+    new: c72a2ec8208b40683fbd2970684ffbf3a8c7d17e
