@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Sat, 18 Feb 2017 00:58:39 -0000
-Message-Id: <160433977002.22617.2338911232070718760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 18 Feb 2017 01:24:01 -0000
+Message-Id: <160433977013.22617.17624699097137265670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: 566e4f01530528e45361fc2050282e981bee82fa
-    new: c7016e9a73f1f8a8a21a8fdfc84f556fb8f14583
+  - ref: refs/heads/bleeding-edge
+    old: cae6ae8d19b6e9fde044787b3ac6613e35b29e0b
+    new: a9925f4fc34b048605f2df1c6c754a574a98a0de
+  - ref: refs/heads/linux-next
+    old: 64c41b5173b0bc53569e3cb39fbe22320aad00b1
+    new: 14a05f0baaf13a67047eb533b6e839aa4af4daf5
