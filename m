@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Mon, 20 Feb 2017 11:39:04 -0000
-Message-Id: <160433978487.22617.16392686789494639714@gitolite.kernel.org>
+Date: Mon, 20 Feb 2017 11:39:10 -0000
+Message-Id: <160433978494.22617.34205870942950190@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,12 @@ service: git-receive-pack
 user: martin
 repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/features
-    old: 1228f7befbf3280906e75f532a1700c7d3138117
-    new: d24b98e3a9c66b16ed029e1b2bcdf3c90e9d82d9
-  - ref: refs/heads/master
-    old: 34e00accf612bc5448ae709245c2b408edf39f46
-    new: c470abd4fde40ea6a0846a2beab642a578c0b8cd
+  - ref: refs/tags/v4.10
+    old: 0000000000000000000000000000000000000000
+    new: 850bc05248749f47b0c0a64af52cfe213bdec385
+  - ref: refs/tags/v4.10-rc7
+    old: 0000000000000000000000000000000000000000
+    new: d8c71924693d90834b2de38a061f5200b1dc6245
+  - ref: refs/tags/v4.10-rc8
+    old: 0000000000000000000000000000000000000000
+    new: f1bff1ad193c13715d0f6c8f5a3451a4798c5d62
