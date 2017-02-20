@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Mon, 20 Feb 2017 16:56:01 -0000
-Message-Id: <160433979100.22617.4917342392568121071@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Mon, 20 Feb 2017 16:56:43 -0000
+Message-Id: <160433979110.22617.6199211798935125272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/queue
-    old: a26d553400b30b6e0389f5c723c0fc6f7ea473da
-    new: 06ce521af9558814b8606c0476c54497cf83a653
+  - ref: refs/heads/net-next
+    old: 29926015eaf5d49eae9511a103877fdd4219f7b1
+    new: ae429903d79b3cdd73b5aacd39304dd4f788545b
