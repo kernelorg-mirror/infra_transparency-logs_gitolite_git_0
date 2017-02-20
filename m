@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Mon, 20 Feb 2017 10:47:58 -0000
-Message-Id: <160433978450.22617.14062336829606045249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 20 Feb 2017 11:00:54 -0000
+Message-Id: <160433978461.22617.316305017350895671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/chromeos-4.4__release/LinuxCore24
-    old: 1c8d3bd4ca86fa0dfb047dd393622345650a95f9
-    new: 7cd4b661c2bae16ab61793a803540ba525845278
+  - ref: refs/heads/x86-apic-for-linus
+    old: 5d07c2cc1962facb2f5d57b7b62987c213643724
+    new: 543113d2f4b5dd40d46a95502effe86b845dfe34
