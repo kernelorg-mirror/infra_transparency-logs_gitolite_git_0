@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 21 Feb 2017 16:02:31 -0000
-Message-Id: <160433980385.22617.17593704996387311495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Tue, 21 Feb 2017 16:17:29 -0000
+Message-Id: <160433980392.22617.8699735875934247556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-next/juno-fixes
-    old: 29b941cbd98744eb3584fa61aa606d36202ecd27
-    new: 7e6a69ee954caf8dd8c98f70c8ee894c8ebfdcf0
+  - ref: refs/heads/master
+    old: c470abd4fde40ea6a0846a2beab642a578c0b8cd
+    new: 9763dd6f8160dc9cc239fc2427c8173073204457
