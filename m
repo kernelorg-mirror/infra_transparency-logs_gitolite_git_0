@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 21 Feb 2017 16:17:29 -0000
-Message-Id: <160433980392.22617.8699735875934247556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Tue, 21 Feb 2017 16:35:40 -0000
+Message-Id: <160433980401.22617.8713814611671250918@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/master
-    old: c470abd4fde40ea6a0846a2beab642a578c0b8cd
-    new: 9763dd6f8160dc9cc239fc2427c8173073204457
+  - ref: refs/heads/rtc-next
+    old: b180cf8b0bce3e0e1eb9c5d78bfc9ef2559a0b22
+    new: 659bbfe9c6630957fcae5507aefbd2987544e4b4
