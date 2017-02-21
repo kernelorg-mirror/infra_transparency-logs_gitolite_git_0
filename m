@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 21 Feb 2017 20:23:35 -0000
-Message-Id: <160433980908.22617.13704346806611166581@gitolite.kernel.org>
+Date: Tue, 21 Feb 2017 20:34:04 -0000
+Message-Id: <160433980919.22617.7359314388144612108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: abelloni
 repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
   - ref: refs/heads/rtc-next
-    old: 5594e88a440bb75ce6e7fe045b254503420df6d8
-    new: 0500ce589aa7b5325af161d3c992ffb6be138ff9
+    old: 0500ce589aa7b5325af161d3c992ffb6be138ff9
+    new: 082edf0ab1e83fe42d98ea7b6c1a64a896efce70
