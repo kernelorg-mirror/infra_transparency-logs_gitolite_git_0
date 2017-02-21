@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Tue, 21 Feb 2017 18:56:00 -0000
-Message-Id: <160433980756.22617.6950562981493871690@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 21 Feb 2017 19:09:10 -0000
+Message-Id: <160433980769.22617.1052987697572873215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/tags/dmaengine-4.11-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c0ede92d6972b0bbacc6955dc7f1ac04269f55be
+  - ref: refs/heads/x86/kvm
+    old: af8238e8655cd8390428d6133ef8f5e3ce119d54
+    new: 533acb51135b232adf4ace6547669b69222a940d
