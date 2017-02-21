@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 21 Feb 2017 17:41:46 -0000
-Message-Id: <160433980613.22617.5577630713035507262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 21 Feb 2017 17:41:56 -0000
+Message-Id: <160433980625.22617.15876177210462278783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,128 +9,80 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/core
-    old: 3827b64dba27ebadb4faf51f2c91143e01ba1f6d
+  - ref: refs/heads/fix/pxa2xx
+    old: e18a80acd1365e91e3efcd69942d9073936cf851
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/debugfs
-    old: e42a46b6f52473661ad192f76a128a68fe301df4
+  - ref: refs/heads/fix/rspi
+    old: ad16d4a83ddc86151b4a6efe257ba74eb30f9f8e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/tps65086
-    old: 6308f1787fb85bc98b7241a08a9f7f33b47f8b61
+  - ref: refs/heads/fix/s3c64xx
+    old: 379f831a927817c130a62e3ca0082ae685557324
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/88pm800
-    old: b9f19321287fd9adbc98541b3d9d4cd85de2f482
+  - ref: refs/heads/topic/armada
+    old: e92f0051c0c65d7bee989884a233cfcd80303bdf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/88pm8607
-    old: 32cb5d30cf4948e74be3dda5fd85781bc8eb9d49
+  - ref: refs/heads/topic/ath79
+    old: 91829a9a25cc931b76b01aa091a52e0edd649a72
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/aat2870
-    old: 2abf29af907abef1ea6f71eb96a62b50d8b5dceb
+  - ref: refs/heads/topic/bcm-qspi
+    old: 973f7dd575891d0e67469861b47f43175553f30a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/act8945a
-    old: 1ed1da3c10168a383b3c8c3e233c813bd034d6d9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ad5938
-    old: bb24b9df7c2c75d1876ebcdcfe239fd76cf4e3e0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/anatop
-    old: ca7734ad77b4ffb83a03c80b8d64d40c7ef49263
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/arizona
-    old: 2773ead133b11dcac19f27948eb616ad34e7936f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/as3711
-    old: ef306e44ce89c4518ec11ef9c0f2d3de48089245
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm590xx
-    old: 20f860c1604000e0969d9110a585dad3091a8a3c
+  - ref: refs/heads/topic/bcm53xx
+    old: e360e72e715f228e426edf0fc99ffa34027ab0ad
     new: 0000000000000000000000000000000000000000
   - ref: refs/heads/topic/core
-    old: a4d7641fa797b523c0789d2fa55b0a3d53abc2fb
+    old: 8324147f38019865b29d03baf28412d2ec0bd828
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/cpcap
-    old: 0ad4c07edd413cb64abed217355d51af3649c5a3
+  - ref: refs/heads/topic/dma
+    old: 1ce24864bff40e11500a699789412115fdf244bf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fan53555
-    old: 71880ab24723ff4efef1443b060adaf6efc1e144
+  - ref: refs/heads/topic/dw
+    old: e70002c80d4de20a5c61c16ecd4f40a48be3efcf
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/gpio
-    old: 17db9f386632c9c9182a3318b89b742be08c1c2a
+  - ref: refs/heads/topic/ep93xx
+    old: 55f0cd3fb9c29c20fb94c47e28a9ec8cf704f8c2
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/hi655x
-    old: dc83c94ae513250c91bb91d88afda660e8493bdc
+  - ref: refs/heads/topic/falcon
+    old: 9c6a3af003c06ef1efc5e243cdbab1be4cb90753
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/lp8755
-    old: c093c3a3db9d200461f3db52aadb611c87df357d
+  - ref: refs/heads/topic/fsl-lpspi
+    old: 102ecc471b9d2f41f10c586f077a0d8e853335f8
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ltc3676
-    old: f9e93acc14d1867176afaf3ab9bded914cd012f5
+  - ref: refs/heads/topic/imx
+    old: 66459c5a50a787c474b734b586328f7111ab6df0
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max14577
-    old: 18c6c42c0fb42e28180541214910a8dd59b8df77
+  - ref: refs/heads/topic/lantiq-ssc
+    old: 30fb27239f987c53429f24297f5d46e28d0e16ed
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max77620
-    old: 634dc7abc5f771cb8950b7228ee79e8b95608b08
+  - ref: refs/heads/topic/mpc52xx
+    old: 9c4f0440ba8f3ad57bebb46cfa29a18333fe4860
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max77686
-    old: 404826cb39fbe33998bec6ce5e1d51812b81bcda
+  - ref: refs/heads/topic/ppc4xx
+    old: 797236f10a095a1742373bca5f284c5ec8afb446
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max77693
-    old: b68f907835b81b8987829f75177da17ad19fee3e
+  - ref: refs/heads/topic/pxa2xx
+    old: 64e02cb0bdfc7cef0a01e2ad4d567fdc0a74450e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max77802
-    old: 0301987a89b25cc5fbcb5ea063fc068ef9c70268
+  - ref: refs/heads/topic/rockchip
+    old: 23e291c2e4c84a40a4b3de8539dec95bfda214f1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max8907
-    old: 88c9d47aa4f7ee9f086f6fcb7e7b6a59e3380462
+  - ref: refs/heads/topic/rspi
+    old: ffcfae3823751c72b615b57f700e563667002d09
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max8925
-    old: 85214c9a0ca82ee2ecad85c0a8256a59036e1b11
+  - ref: refs/heads/topic/s3c64xx
+    old: 72bc7ae0633e2b580217d254114ac6650380b7f6
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/max8952
-    old: 6e09f4af13b4ace286bd22cef19e1e6311cc9c56
+  - ref: refs/heads/topic/sh-msiof
+    old: e7ad4a73364c21f40963a35631b285b60fa3198c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/palmas
-    old: 0e5a768008f0b27d4cd75ed3d03794fe4672902b
+  - ref: refs/heads/topic/slave
+    old: c2e51ac3d0542440d5b2b8b52ff2ad00751af4da
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pbias
-    old: a180df71e7b3f40cc867accc41ac172ceda6c95a
+  - ref: refs/heads/topic/ti-qspi
+    old: 7abfe04c47d97243a7aeeb8fe211a15687bff67f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pcap
-    old: 00804e6af96b4072eafb25337936532738dd537f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pcf50633
-    old: 0be794314add6249b72b700c16eb7fa973989b4d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pfuze100
-    old: e5053853d8d7cd37275cc964bbc929e9e3c44c46
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pv88060
-    old: ea51874cb34dd8e25181603c91030e42e4428453
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pv88080
-    old: d4fdf5e14eb31652e3f1da40bfba7da1a9e92374
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pv88090
-    old: 36fe20c7cd2c8aafa2d1073f95a63b80a3d59f03
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/qcom-smd
-    old: 14a1699225957328e4fb07db7e4751cc9d02ae11
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rc5t583
-    old: fb74036b83c1da0e59fcbcc0636ea8d53892d315
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rn5t618
-    old: 243842b8813dc9631c41bd2a9e975073dce8f1cb
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s2mpa01
-    old: 33f0698a52d9ebc089eccff7d2fc376974d7e7bf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/supplies
-    old: 66d228a2bf03b163ddaeca5f24f1ff89a84ad668
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tps65217
-    old: b4c2e158a1e1be38ce95366cf85b151fb6bd8e47
+  - ref: refs/heads/topic/topcliff-pch
+    old: 45e861a1c12cfd717b8e47103f1aaf2e34cc6688
     new: 0000000000000000000000000000000000000000
