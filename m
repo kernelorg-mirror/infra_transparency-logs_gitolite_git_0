@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 21 Feb 2017 15:20:29 -0000
-Message-Id: <160433980332.22617.17244665473324411493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux
+Date: Tue, 21 Feb 2017 15:29:55 -0000
+Message-Id: <160433980339.22617.7508237958892998260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux
 changes:
-  - ref: refs/heads/master
-    old: 6d04dfc8966019b8b0977b2cb942351f13d2b178
-    new: 2bfe01eff4307409b95859e860261d0907149b61
+  - ref: refs/tags/extable-for-linus
+    old: 0000000000000000000000000000000000000000
+    new: 0daf99ad75291b745905b0fc6f8e6fffec3490e4
