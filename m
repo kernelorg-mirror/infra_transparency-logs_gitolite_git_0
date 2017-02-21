@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux
-Date: Tue, 21 Feb 2017 15:29:55 -0000
-Message-Id: <160433980339.22617.7508237958892998260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 21 Feb 2017 15:34:47 -0000
+Message-Id: <160433980346.22617.17873430624773464680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/extable-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 0daf99ad75291b745905b0fc6f8e6fffec3490e4
+  - ref: refs/heads/perf/core
+    old: 68ba32352d51474d163d58e084b62a12bb610b21
+    new: 8a5897fec98e1f1fa045ccad87817eeb24579953
