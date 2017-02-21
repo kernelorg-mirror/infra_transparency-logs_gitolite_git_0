@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 21 Feb 2017 17:46:44 -0000
-Message-Id: <160433980648.22617.13247104971465521571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Tue, 21 Feb 2017 17:49:28 -0000
+Message-Id: <160433980659.22617.14545387322500992481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/heads/v4.12-clk/next
+  - ref: refs/heads/master
+    old: 5a81e6a171cdbd1fa8bc1fdd80c23d3d71816fac
+    new: 9763dd6f8160dc9cc239fc2427c8173073204457
+  - ref: refs/tags/media/v4.11-1
     old: 0000000000000000000000000000000000000000
-    new: 17f6444d977a87d102077e7cf0f117d67a1e2fb5
+    new: 5449e6203c7c551908158e60479717bfb2eaebfd
