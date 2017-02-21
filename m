@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Tue, 21 Feb 2017 01:32:14 -0000
-Message-Id: <160433979668.22617.4689968157098130964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 21 Feb 2017 01:36:18 -0000
+Message-Id: <160433979679.22617.14403525316891094684@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/9pfs-async-v5
-    old: 0000000000000000000000000000000000000000
-    new: 7594236471abc45f0dc3fd1934b24f08a4be19cf
+  - ref: refs/heads/master
+    old: c945d0227d86ddc3485290fa5da1a7d2c9b759de
+    new: 7aa7d608112baf63a0b1278955f9619427373807
