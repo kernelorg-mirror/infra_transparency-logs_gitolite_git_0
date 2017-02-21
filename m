@@ -1,88 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 21 Feb 2017 17:41:56 -0000
-Message-Id: <160433980625.22617.15876177210462278783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 21 Feb 2017 17:43:42 -0000
+Message-Id: <160433980636.22617.16659801563446156016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/fix/pxa2xx
-    old: e18a80acd1365e91e3efcd69942d9073936cf851
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rspi
-    old: ad16d4a83ddc86151b4a6efe257ba74eb30f9f8e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/s3c64xx
-    old: 379f831a927817c130a62e3ca0082ae685557324
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/armada
-    old: e92f0051c0c65d7bee989884a233cfcd80303bdf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ath79
-    old: 91829a9a25cc931b76b01aa091a52e0edd649a72
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm-qspi
-    old: 973f7dd575891d0e67469861b47f43175553f30a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm53xx
-    old: e360e72e715f228e426edf0fc99ffa34027ab0ad
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 8324147f38019865b29d03baf28412d2ec0bd828
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dma
-    old: 1ce24864bff40e11500a699789412115fdf244bf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw
-    old: e70002c80d4de20a5c61c16ecd4f40a48be3efcf
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ep93xx
-    old: 55f0cd3fb9c29c20fb94c47e28a9ec8cf704f8c2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/falcon
-    old: 9c6a3af003c06ef1efc5e243cdbab1be4cb90753
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-lpspi
-    old: 102ecc471b9d2f41f10c586f077a0d8e853335f8
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: 66459c5a50a787c474b734b586328f7111ab6df0
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/lantiq-ssc
-    old: 30fb27239f987c53429f24297f5d46e28d0e16ed
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/mpc52xx
-    old: 9c4f0440ba8f3ad57bebb46cfa29a18333fe4860
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ppc4xx
-    old: 797236f10a095a1742373bca5f284c5ec8afb446
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: 64e02cb0bdfc7cef0a01e2ad4d567fdc0a74450e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rockchip
-    old: 23e291c2e4c84a40a4b3de8539dec95bfda214f1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/rspi
-    old: ffcfae3823751c72b615b57f700e563667002d09
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: 72bc7ae0633e2b580217d254114ac6650380b7f6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: e7ad4a73364c21f40963a35631b285b60fa3198c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/slave
-    old: c2e51ac3d0542440d5b2b8b52ff2ad00751af4da
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ti-qspi
-    old: 7abfe04c47d97243a7aeeb8fe211a15687bff67f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/topcliff-pch
-    old: 45e861a1c12cfd717b8e47103f1aaf2e34cc6688
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: c470abd4fde40ea6a0846a2beab642a578c0b8cd
+    new: ce1bf97965abb7faaa98b6bd89201855159471c8
