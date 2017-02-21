@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Tue, 21 Feb 2017 17:49:28 -0000
-Message-Id: <160433980659.22617.14545387322500992481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 21 Feb 2017 17:52:04 -0000
+Message-Id: <160433980670.22617.17686410933480109535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: 5a81e6a171cdbd1fa8bc1fdd80c23d3d71816fac
-    new: 9763dd6f8160dc9cc239fc2427c8173073204457
-  - ref: refs/tags/media/v4.11-1
+  - ref: refs/heads/topic/bcm63xx
     old: 0000000000000000000000000000000000000000
-    new: 5449e6203c7c551908158e60479717bfb2eaebfd
+    new: 0135c03df914f0481c61f097c78d37cece84f330
+  - ref: refs/heads/topic/fsl-dspi
+    old: 0000000000000000000000000000000000000000
+    new: fbad6c24396b265d4e19cc78aef9b1c7e7e6de64
+  - ref: refs/heads/topic/lantiq
+    old: 0000000000000000000000000000000000000000
+    new: a5b0443c9bf42173f0847889d880a45de67e0f8f
+  - ref: refs/heads/topic/test
+    old: 0000000000000000000000000000000000000000
+    new: 57f22cd29cf1b4ff2aea8505eae2d3ed71ca5de4
