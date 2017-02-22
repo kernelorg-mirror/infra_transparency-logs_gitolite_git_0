@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
-Date: Wed, 22 Feb 2017 21:16:55 -0000
-Message-Id: <160433981959.22617.3304090173250832688@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 22 Feb 2017 21:20:21 -0000
+Message-Id: <160433981969.22617.3106111804950381288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vapier
-repo: pub/scm/linux/kernel/git/vapier/blackfin
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/headers
-    old: f6177e64d0a6ee3c47c3f94d499803c5db6fc8da
-    new: a1842c2ea8add14ed357ba2c9ff7c15331f32179
+  - ref: refs/heads/next
+    old: 5e48dc0aa4d9daf93e9bff2a274473623a134ec8
+    new: 3dbbaf200f532e01e56168b8339f2981f2cb1d67
