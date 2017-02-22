@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 22 Feb 2017 05:14:30 -0000
-Message-Id: <160433981368.22617.5660893191587856911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Wed, 22 Feb 2017 05:20:03 -0000
+Message-Id: <160433981376.22617.4018530364352222816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/tags/gcc-plugins-v4.11-rc1
+  - ref: refs/heads/genpd-cleanups
     old: 0000000000000000000000000000000000000000
-    new: 533c07f68f5d84f5283154fb695d7c4196d976bd
+    new: 77c9027046bc5364dc5712bf64034267df52cd23
