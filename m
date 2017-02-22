@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 22 Feb 2017 20:07:43 -0000
-Message-Id: <160433981896.22617.6322339582893796371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 22 Feb 2017 20:20:35 -0000
+Message-Id: <160433981904.22617.16061628461844040509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/topic/sof-v4.10
-    old: a6c93d882fa4e87f81fe6007ced52244d55860a1
-    new: 5d8e57ef450f115964d5af7396e05138d2785bb4
+  - ref: refs/heads/master
+    old: ca78d3173cff3503bcd15723b049757f75762d15
+    new: 37c85961c3f87f2141c84e53df31e59db072fd2e
