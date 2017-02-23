@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 23 Feb 2017 17:48:31 -0000
-Message-Id: <160433983279.22617.1035327927959750899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+Date: Thu, 23 Feb 2017 17:54:56 -0000
+Message-Id: <160433983290.22617.2121981779258629234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/arm/perf/acpi
-    old: e87be5fd01207f269dd9c427beb64a4646abb26e
-    new: 95a9b8bfe85a2df089e60c140299e21157629ec6
+  - ref: refs/heads/linux-4.4.y
+    old: 33f44e9f9c086f3e4767e7ebb17256e3b6da79db
+    new: 6cd8a154387ddc8025c93327e86cfbe690dd7035
