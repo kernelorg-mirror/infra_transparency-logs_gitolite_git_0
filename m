@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Thu, 23 Feb 2017 18:42:36 -0000
-Message-Id: <160433983315.22617.2279996238148622494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 23 Feb 2017 18:49:10 -0000
+Message-Id: <160433983323.22617.18285147095909232967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/dev
-    old: e9be2ac7c09cabcbbbb12b0869e49b7a715d6fb5
-    new: cab7076a185e1e27f6879325e4da762424c3f1c9
-  - ref: refs/heads/fscrypt
-    old: 6f69f0ed6136c302976f8e8f859b73d47f0c0c5c
-    new: cab7076a185e1e27f6879325e4da762424c3f1c9
-  - ref: refs/heads/origin
-    old: a121103c922847ba5010819a3f250f1f7fc84ab8
-    new: cab7076a185e1e27f6879325e4da762424c3f1c9
+  - ref: refs/heads/drm/du/vsp-race
+    old: 0000000000000000000000000000000000000000
+    new: dc4fc6acfcf1e0602ad3ac530d1c5088b4d18912
