@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 23 Feb 2017 20:12:46 -0000
-Message-Id: <160433983462.22617.16154460546225254205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 23 Feb 2017 20:14:14 -0000
+Message-Id: <160433983473.22617.8057478712513321908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/dm-4.12
-    old: 83560915cb36dca09740e7262065f56eadce0586
-    new: 2c55b97f2d664dda5fe75b9e3ec9f84f76c70a1b
+  - ref: refs/heads/master
+    old: 4dbcdd1532f89eef28f311169cf1187de8791c12
+    new: fb257aa8bc20418d8256467be27a86ffa1fecf17
