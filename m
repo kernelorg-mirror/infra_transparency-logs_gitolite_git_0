@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 23 Feb 2017 19:12:57 -0000
-Message-Id: <160433983340.22617.846886370133699992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 23 Feb 2017 19:29:41 -0000
+Message-Id: <160433983349.22617.698267609956645478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 28cbc335d272f293c4368abd4ac2e17e36805b79
-    new: 5bcbe22ca47da04cda3a858cef67f55b550c1d13
+  - ref: refs/heads/topic/asus-e100h-4.10
+    old: 0000000000000000000000000000000000000000
+    new: c86c0067e6111324a39f523c250c8b1089b1d822
