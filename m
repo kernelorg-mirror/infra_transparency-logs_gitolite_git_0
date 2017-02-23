@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 23 Feb 2017 10:07:09 -0000
-Message-Id: <160433982694.22617.17274226490055086284@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 23 Feb 2017 11:31:48 -0000
+Message-Id: <160433982701.22617.5425876948413591207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/tty-testing
-    old: d8a4995bcea168dfac8ee41c28c79109907e4fba
-    new: bc49a7831b1137ce1c2dda1c57e3631655f5d2ae
+  - ref: refs/heads/kvm-arm/soft-restart
+    old: 87e1ebc0d3ffccd30bb5d464f96e029100b516e6
+    new: 06c02d7fb85684d1b4f5084ed0d110d85d712946
