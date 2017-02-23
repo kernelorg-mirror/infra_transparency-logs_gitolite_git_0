@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 23 Feb 2017 09:50:01 -0000
-Message-Id: <160433982640.22617.4642766593106250720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 23 Feb 2017 09:50:41 -0000
+Message-Id: <160433982648.22617.15632008766903669619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/kvm-arm/soft-restart
-    old: faf2465a78d4a97428283f0f922f1e0537374430
-    new: 87e1ebc0d3ffccd30bb5d464f96e029100b516e6
+  - ref: refs/heads/since-4.10
+    old: 0000000000000000000000000000000000000000
+    new: f07a4955f3aa85a60a8db30e3a2a6e75182a8752
