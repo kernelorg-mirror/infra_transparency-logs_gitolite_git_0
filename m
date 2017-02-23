@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Thu, 23 Feb 2017 09:52:13 -0000
-Message-Id: <160433982664.22617.540924154643947352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Thu, 23 Feb 2017 10:06:31 -0000
+Message-Id: <160433982672.22617.7858776410142931104@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
   - ref: refs/heads/master
-    old: 69973b830859bc6529a7a0468ba0d80ee5117826
-    new: c470abd4fde40ea6a0846a2beab642a578c0b8cd
+    old: 49def1853334396f948dcb4cedb9347abb318df5
+    new: bc49a7831b1137ce1c2dda1c57e3631655f5d2ae
