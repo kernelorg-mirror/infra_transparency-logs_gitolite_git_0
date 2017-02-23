@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 23 Feb 2017 12:08:54 -0000
-Message-Id: <160433982721.22617.9466781711191057841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 23 Feb 2017 12:18:13 -0000
+Message-Id: <160433982727.22617.12364807152451413389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/i2c/for-4.11
-    old: e3ccc921b7d8fd1fcd10a00720e09823d8078666
-    new: 4c21541d8da17fbe94ecadbfc913d6dff3be7ca2
+  - ref: refs/heads/master
+    old: dcd36c436c9c1c5052be6bc2a9200e4e6dfbd267
+    new: 12cb3a1c4184f891d965d1f39f8cfcc9ef617647
