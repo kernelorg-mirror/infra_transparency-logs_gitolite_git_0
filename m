@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 23 Feb 2017 19:29:41 -0000
-Message-Id: <160433983349.22617.698267609956645478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 23 Feb 2017 19:40:27 -0000
+Message-Id: <160433983359.22617.10875580180536772109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/topic/asus-e100h-4.10
-    old: 0000000000000000000000000000000000000000
-    new: c86c0067e6111324a39f523c250c8b1089b1d822
+  - ref: refs/heads/dm-4.12
+    old: 8f61dfa4632647baf651432fe4f6c2c6ba0c5b25
+    new: e1b722b94cb7fee0969bf6380044534e2a6e1a4b
