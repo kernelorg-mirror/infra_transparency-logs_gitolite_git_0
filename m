@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Thu, 23 Feb 2017 14:05:00 -0000
-Message-Id: <160433982800.22617.9535669892913452990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/fuse
+Date: Thu, 23 Feb 2017 14:19:16 -0000
+Message-Id: <160433982809.22617.9816574629764152504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/fuse
 changes:
-  - ref: refs/heads/dm-4.12
-    old: e85eb9e3d4fbb83dd09259d04d4e455051f3031d
-    new: 313455029bc7a3dfabe80622eecdfc16172aef6c
+  - ref: refs/heads/for-linus
+    old: 84588a93d097bace24b9233930f82511d4f34210
+    new: 9a87ad3da905239413477ac0698734afc5cc30bd
+  - ref: refs/heads/for-next
+    old: 84588a93d097bace24b9233930f82511d4f34210
+    new: 9a87ad3da905239413477ac0698734afc5cc30bd
