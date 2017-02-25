@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Sat, 25 Feb 2017 20:21:13 -0000
-Message-Id: <160433985668.22617.6196385804854896586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 25 Feb 2017 20:27:34 -0000
+Message-Id: <160433985679.22617.4837539081063134261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/dev
-    old: 42e1dc6ef51b2cbf4905c12ebbe7f498b25a8497
-    new: ae75f0ca76d8ad07f9e902f0f9e46ec042acf47c
+  - ref: refs/heads/master
+    old: 9e314890292c0dd357eadef6a043704fa0b4c157
+    new: 6e5c8381d1db4c1cdd4b4e49d5f0d1255c2246fd
