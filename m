@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Sun, 26 Feb 2017 20:16:57 -0000
-Message-Id: <160433986171.22617.15138034051989425421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sun, 26 Feb 2017 20:45:21 -0000
+Message-Id: <160433986181.22617.17030117804070044345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/mm-pagealloc-opt-v3r9
-    old: 6874449f20399be25e601c4970489a5a43e70cee
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 8b1bb92bb6f6f5b05379c39f0e3bbf4f359e9298
+    new: 47d3a07528ecbbccf53bc4390d70b4e3d1c04fcf
