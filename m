@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Sun, 26 Feb 2017 10:40:35 -0000
-Message-Id: <160433985906.22617.7482294415653317405@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/marex/linux-2.6
+Date: Sun, 26 Feb 2017 12:39:27 -0000
+Message-Id: <160433985913.22617.9051424556092554723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: marex
+repo: pub/scm/linux/kernel/git/marex/linux-2.6
 changes:
-  - ref: refs/heads/release/LinuxCore27
-    old: 0000000000000000000000000000000000000000
-    new: 83efc9a19ee50b5e1ed093a128366684a7a40dba
+  - ref: refs/heads/drm/fixes
+    old: c72a2ec8208b40683fbd2970684ffbf3a8c7d17e
+    new: d83574b9f0494d8bc4f00704483c6f1d3cd3ce30
