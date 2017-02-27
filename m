@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Mon, 27 Feb 2017 11:18:13 -0000
-Message-Id: <160433986586.22617.11021094255122775088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Mon, 27 Feb 2017 11:18:22 -0000
+Message-Id: <160433986597.22617.2775611860235230930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
-  - ref: refs/heads/topic/sof-v4.10
-    old: 52fe4ab2739a090f99b0bacf96588758b8727237
-    new: 4a5167cce6e3b281f030af84a6cd4b9e6dd19011
+  - ref: refs/heads/master
+    old: d4705d6f8663907b55438aa05dec931a665d890d
+    new: ef8363ab413e0a53b32544a2ae20af03c1e009bf
