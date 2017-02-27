@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Mon, 27 Feb 2017 18:04:45 -0000
-Message-Id: <160433987044.22617.11842074537186973657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Mon, 27 Feb 2017 18:39:41 -0000
+Message-Id: <160433987051.22617.18294363246501345369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/master
-    old: 335ee0c31e98d9949ad6a6df64bfb152d820b1a8
-    new: 76246d0145517f2e908f07aaf65b7b7fe21c5f31
+  - ref: refs/heads/vhost
+    old: 79134d11d030b886106bf45a5638c1ccb1f0856c
+    new: 3bdcafcd50955d9aa8fe4beae0d0b9bea610ea0b
+  - ref: refs/tags/for_linus
+    old: 11ff579746cf245b05575ca586d9c512b3043b85
+    new: 3f32638e0d8b471bbffed352291a53a4c7444f40
