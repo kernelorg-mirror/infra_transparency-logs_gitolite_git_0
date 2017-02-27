@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Mon, 27 Feb 2017 11:18:22 -0000
-Message-Id: <160433986597.22617.2775611860235230930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 27 Feb 2017 11:20:41 -0000
+Message-Id: <160433986607.22617.11594144330017521236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 44b46d739d3546188eb59f11e6888d77ebfcc3c1
+    new: 29693efcea0f38cf40d0055d2401490a4f9bf8be
+  - ref: refs/heads/for-next
+    old: 44b46d739d3546188eb59f11e6888d77ebfcc3c1
+    new: 29693efcea0f38cf40d0055d2401490a4f9bf8be
   - ref: refs/heads/master
-    old: d4705d6f8663907b55438aa05dec931a665d890d
-    new: ef8363ab413e0a53b32544a2ae20af03c1e009bf
+    old: bdd7776710ae9d8e7d3c804a0ebb3807f3349c27
+    new: 221f2653632b07b06902454976a148ca601124d0
