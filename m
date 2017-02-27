@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Mon, 27 Feb 2017 10:32:45 -0000
-Message-Id: <160433986531.22617.17065193478511635871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Mon, 27 Feb 2017 10:32:13 -0000
+Message-Id: <160433986541.22617.14007601462471188617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
   - ref: refs/heads/master
-    old: f1ef09fde17f9b77ca1435a5b53a28b203afb81c
-    new: 54d989912fda10de859e381c0b24871cb9ce83c1
+    old: 12cb3a1c4184f891d965d1f39f8cfcc9ef617647
+    new: 89027579bc6c2febbcc9c2f9d5069adf71539e4b
