@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
-Date: Mon, 27 Feb 2017 21:19:04 -0000
-Message-Id: <160433987227.22617.12021715462557693930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.8
+Date: Mon, 27 Feb 2017 21:21:15 -0000
+Message-Id: <160433987234.22617.11214730493650420072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: andrea
-repo: pub/scm/linux/kernel/git/andrea/aa
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.8
 changes:
-  - ref: refs/heads/userfault
-    old: 3b155f6cf97582cd1796b7b2f7d1661bdfc06f8f
-    new: 66e5957f9d7a82a71d9a188a1d02209caf59134f
+  - ref: refs/heads/master
+    old: 5b46292e991ebf8bbadd390b6d897a35919edaf4
+    new: 82a8490e179af0d08c11a15a52803081dfcf1e07
+  - ref: refs/tags/v4.8.20
+    old: 0000000000000000000000000000000000000000
+    new: 82a8490e179af0d08c11a15a52803081dfcf1e07
