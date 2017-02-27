@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Mon, 27 Feb 2017 16:36:40 -0000
-Message-Id: <160433986997.22617.4397721066431185572@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Mon, 27 Feb 2017 16:44:58 -0000
+Message-Id: <160433987004.22617.16466412391583371372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/xen/tip
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/for-linus-4.11
-    old: c74fd80f2f41d05f350bb478151021f88551afe8
-    new: d825adb48cf9bf9e3f5cb1d927e2827f8c2abee4
+  - ref: refs/heads/master
+    old: 898ab5e9234ad7d12defb23143298596b644b23e
+    new: acc8caae0b5c8ec8e928bb2a60ddf1025207a446
