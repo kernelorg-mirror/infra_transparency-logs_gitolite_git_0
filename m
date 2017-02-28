@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 28 Feb 2017 14:07:36 -0000
-Message-Id: <160433987865.22617.14995590285353874149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 28 Feb 2017 14:10:22 -0000
+Message-Id: <160433987875.22617.663380683627099444@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/net-next-mlx4
-    old: 93bafe20f1e31f3b76fd054f5772924e9cbfdddc
-    new: 00f3548447b66cdad5a90028a0d040682f9b7a26
+  - ref: refs/heads/for-linus
+    old: 126cfa2f5e15ae2ca7f70be71b07e6cd8d2b44d1
+    new: 71321eb3f2d0df4e6c327e0b936eec4458a12054
+  - ref: refs/heads/for-next
+    old: 126cfa2f5e15ae2ca7f70be71b07e6cd8d2b44d1
+    new: 71321eb3f2d0df4e6c327e0b936eec4458a12054
+  - ref: refs/heads/master
+    old: 379124a57808b42c42975b631d06b79c7d143f74
+    new: 470efc8e4289c63b5aa9a20a695e75adc9ad0065
