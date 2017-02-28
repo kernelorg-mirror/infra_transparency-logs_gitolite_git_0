@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Tue, 28 Feb 2017 19:52:59 -0000
-Message-Id: <160433988143.22617.13422894317658361124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 28 Feb 2017 20:01:23 -0000
+Message-Id: <160433988151.22617.16866634837859408573@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-next
-    old: 2907ed0ca614c97dfc27b4b5c07ea72e3169259f
-    new: 3dda3236c1036c6e1ff15d0608bd67fe22794bd6
+  - ref: refs/heads/master
+    old: 9719dd1c10f25151a4ea25f43f47d29459d2d485
+    new: 1186d4c36365e5575e45e0596323008813dfc3ec
