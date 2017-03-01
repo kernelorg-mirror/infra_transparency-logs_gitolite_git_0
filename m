@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 01 Mar 2017 20:17:30 -0000
-Message-Id: <160433990043.22617.810004886006703956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Wed, 01 Mar 2017 20:34:02 -0000
+Message-Id: <160433990051.22617.10273775328150929266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/dev-queue
-    old: 024e0921a2e6f3fb445b00ad3c35509172e14877
-    new: 1360beda47a87f91a8e97f750009c0f4f8ac0c13
+  - ref: refs/heads/for-linus
+    old: 8712a5b807502e0772a5127ef6de4ff4a42edc21
+    new: 2022968aee0f3eb138ff4a300f37285139fa62a8
