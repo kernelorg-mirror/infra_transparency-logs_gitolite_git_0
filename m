@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 01 Mar 2017 00:51:32 -0000
-Message-Id: <160433989036.22617.5351374186489021945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 01 Mar 2017 00:55:31 -0000
+Message-Id: <160433989047.22617.8189644855732701178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/misc
-    old: 2559a1ef688f933835912c731bed2254146a9b04
-    new: 42a70abddd90374518057e989f5b7289b7b535d8
+  - ref: refs/tags/powerpc-4.11-2
+    old: 0000000000000000000000000000000000000000
+    new: 0636ffb0234af154954c854c65e68bb61dd9863b
