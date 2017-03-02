@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 02 Mar 2017 15:33:47 -0000
-Message-Id: <160433991112.22617.8309646298641578478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Thu, 02 Mar 2017 15:37:46 -0000
+Message-Id: <160433991123.22617.809845662686200360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/tags/dm-4.11-fixes
+  - ref: refs/heads/berr_limit
     old: 0000000000000000000000000000000000000000
-    new: 77217ba0bb0b49ea91e03e590a28d7c1ccc3aa05
-  - ref: refs/tags/v4.10
-    old: 0000000000000000000000000000000000000000
-    new: 850bc05248749f47b0c0a64af52cfe213bdec385
+    new: 0a227445d914bf291098f3ee8073cc6569869c5a
