@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Thu, 02 Mar 2017 19:45:13 -0000
-Message-Id: <160433991433.22617.8099265151145191995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 02 Mar 2017 19:46:38 -0000
+Message-Id: <160433991440.22617.5210522266364848600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/perf/uncore-lockless-pci-1
-    old: 0000000000000000000000000000000000000000
-    new: b901daa55f994ed531a5aa6cacd3b9ac8a43eb4a
+  - ref: refs/heads/testing
+    old: d89aa24585a5e350ec406fb4d11bf6968bfe0cf0
+    new: dc35fa5628ff2ffc1adfb7be4c415216252df0d5
