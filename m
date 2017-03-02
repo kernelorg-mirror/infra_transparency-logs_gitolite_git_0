@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Thu, 02 Mar 2017 12:05:27 -0000
-Message-Id: <160433990952.22617.13141935361876193887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 02 Mar 2017 12:31:22 -0000
+Message-Id: <160433990959.22617.6993898994536432610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/to-build
-    old: c03f8c36bb1353a3587924c7284356b7b45d750c
-    new: 471c1b912304ed82909cb2c24bf4c6dc4e38249f
+  - ref: refs/heads/for-linus
+    old: 1624db06c04312b33d32fac120c7de58a669692c
+    new: 653a7746fa2f5369985f5368ffc162b6510db6c8
