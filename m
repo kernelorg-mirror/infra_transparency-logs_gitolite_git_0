@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 02 Mar 2017 05:54:48 -0000
-Message-Id: <160433990659.22617.8601309822807605862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 02 Mar 2017 06:19:31 -0000
+Message-Id: <160433990670.22617.4737945563924540525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/dev
-    old: 900f736251c81886f3064c9d489c85eddee921b7
-    new: 4977ab6e92e267afe9d8f78438c3db330ca8434c
+  - ref: refs/tags/for_autotest
+    old: bcc6f5afdd80cddb3de069ddb10d0e3ace32a180
+    new: bd82d3decd4df8cd7db94a24a67af16ba86ab0b0
+  - ref: refs/tags/for_autotest_next
+    old: bcc6f5afdd80cddb3de069ddb10d0e3ace32a180
+    new: bd82d3decd4df8cd7db94a24a67af16ba86ab0b0
+  - ref: refs/tags/for_upstream
+    old: bcc6f5afdd80cddb3de069ddb10d0e3ace32a180
+    new: bd82d3decd4df8cd7db94a24a67af16ba86ab0b0
