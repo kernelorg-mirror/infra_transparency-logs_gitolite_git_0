@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 02 Mar 2017 06:19:31 -0000
-Message-Id: <160433990670.22617.4737945563924540525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 02 Mar 2017 06:41:07 -0000
+Message-Id: <160433990680.22617.13600855601596943060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/for_autotest
-    old: bcc6f5afdd80cddb3de069ddb10d0e3ace32a180
-    new: bd82d3decd4df8cd7db94a24a67af16ba86ab0b0
-  - ref: refs/tags/for_autotest_next
-    old: bcc6f5afdd80cddb3de069ddb10d0e3ace32a180
-    new: bd82d3decd4df8cd7db94a24a67af16ba86ab0b0
-  - ref: refs/tags/for_upstream
-    old: bcc6f5afdd80cddb3de069ddb10d0e3ace32a180
-    new: bd82d3decd4df8cd7db94a24a67af16ba86ab0b0
+  - ref: refs/heads/master
+    old: 0006b087abadd3661254c9379c64c7e55936161d
+    new: 44d9855f738a277113ad1645a9dbc2ca0da2506d
