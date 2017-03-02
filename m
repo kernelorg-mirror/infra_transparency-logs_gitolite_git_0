@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Thu, 02 Mar 2017 23:05:17 -0000
-Message-Id: <160433991612.22617.16674719563502530520@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Thu, 02 Mar 2017 23:39:34 -0000
+Message-Id: <160433991619.22617.2970288403189373333@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/htab_fix
-    old: 11a88855471db22ca0a27fd19788d157b8435f4a
-    new: 3e4bce8a79fbde0b6c458aba53ed488235d53c51
+  - ref: refs/heads/dm-4.12
+    old: b2fcefc8fd9e0fdfe607fae36ef6f1977aa9bf5a
+    new: f43557430f9aa45a74058bd618f6392c13c69c42
