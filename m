@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 02 Mar 2017 05:36:38 -0000
-Message-Id: <160433990639.22617.6652180385198629201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 02 Mar 2017 05:54:26 -0000
+Message-Id: <160433990649.22617.16139379756964851138@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/pci
-    old: d5376c4255d4140d6285c051a2e17076b99c626f
-    new: 077dd74239a99f6c1e77c5c1aa24cfc7f58cd20c
+  - ref: refs/heads/master
+    old: 53cd1ad1a68fd10f677445e04ed63aa9ce39b36b
+    new: 4977ab6e92e267afe9d8f78438c3db330ca8434c
