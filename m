@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Fri, 03 Mar 2017 16:52:03 -0000
-Message-Id: <160433992352.22617.8891590087353833547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
+Date: Fri, 03 Mar 2017 16:55:50 -0000
+Message-Id: <160433992360.22617.4366274222526263036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: pchotard
+repo: pub/scm/linux/kernel/git/pchotard/sti
 changes:
-  - ref: refs/heads/master
-    old: 29e09229d9f26129a39462fae0ddabc4d9533989
-    new: 25e94a997b324b5f167f56d56d7106d38b78c9de
+  - ref: refs/heads/sti-defconfig-for-4.12-round1
+    old: 0000000000000000000000000000000000000000
+    new: 3528ad8c553b59ca4ddbbcf2103c4d348e117788
