@@ -1,34 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Fri, 03 Mar 2017 21:52:57 -0000
-Message-Id: <160433992612.22617.10017642112687519023@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 03 Mar 2017 22:10:18 -0000
+Message-Id: <160433992619.22617.10746360131330265010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-integrator
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/v4.10
+  - ref: refs/heads/parisc-4.11-1
     old: 0000000000000000000000000000000000000000
-    new: 850bc05248749f47b0c0a64af52cfe213bdec385
-  - ref: refs/tags/v4.10-rc3
-    old: 0000000000000000000000000000000000000000
-    new: cb32faa36a6b317fffeb566758519a5d4aa09750
-  - ref: refs/tags/v4.10-rc4
-    old: 0000000000000000000000000000000000000000
-    new: b0131e43d2880f9bda208b0f17570f20280995e9
-  - ref: refs/tags/v4.10-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 01a49c26cbeb8c074c5e5ea212a67d92d62307dc
-  - ref: refs/tags/v4.10-rc6
-    old: 0000000000000000000000000000000000000000
-    new: a4ee79b7932655354695e1c449a95cccbe3d0679
-  - ref: refs/tags/v4.10-rc7
-    old: 0000000000000000000000000000000000000000
-    new: d8c71924693d90834b2de38a061f5200b1dc6245
-  - ref: refs/tags/v4.10-rc8
-    old: 0000000000000000000000000000000000000000
-    new: f1bff1ad193c13715d0f6c8f5a3451a4798c5d62
+    new: ef470a60e10eb12635d7b84c9502cea3028d44e8
