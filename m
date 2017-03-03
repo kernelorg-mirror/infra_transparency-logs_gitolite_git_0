@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 03 Mar 2017 15:53:27 -0000
-Message-Id: <160433992190.22617.9977707492817343362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 03 Mar 2017 15:53:47 -0000
+Message-Id: <160433992199.22617.3110771807691395552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/armsoc-late
-    old: 0000000000000000000000000000000000000000
-    new: d7fcbe0eb6d652c0b7c9494d2c041f18699e783f
+  - ref: refs/heads/queue
+    old: 841ee664bfe7c7cd20dd1203988ca27a5e969028
+    new: 6205484aebabf397a7e6f7369012aa24f32ac3ee
