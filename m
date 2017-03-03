@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Fri, 03 Mar 2017 11:50:30 -0000
-Message-Id: <160433991965.22617.5934666993359420823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Fri, 03 Mar 2017 12:06:27 -0000
+Message-Id: <160433991972.22617.16743187948631458513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 8c3bdeae0aea6ceefdf50c0582c1db1e4b112f79
-    new: e6b7fdc02b3beaa6d583b9fbb212f516fe1905f8
+  - ref: refs/heads/testing
+    old: 8db478dec7b24ebeb011c2d9ea49f993514f2016
+    new: 66ddb82129df66a94219844c509074adb4330a28
