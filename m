@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/website
-Date: Fri, 03 Mar 2017 10:45:42 -0000
-Message-Id: <160433991913.22617.7318436825816322406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
+Date: Fri, 03 Mar 2017 10:54:10 -0000
+Message-Id: <160433991925.22617.11931440670944898027@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/website
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-n900
 changes:
-  - ref: refs/heads/master
-    old: 95a9e15fa9e332e356295118fc1f49ba4eeef1c7
-    new: feb732f1784ee0f9e80a6e6db46b2955756647f0
+  - ref: refs/heads/n950-display-tony
+    old: 0000000000000000000000000000000000000000
+    new: 2925ca81be51a3cb9f1ba576d401c0978f023e29
