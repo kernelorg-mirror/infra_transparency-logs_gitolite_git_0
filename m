@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Fri, 03 Mar 2017 15:35:04 -0000
-Message-Id: <160433992162.22617.8468597393912206835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 03 Mar 2017 15:41:29 -0000
+Message-Id: <160433992169.22617.11767658588553888408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/j1939
-    old: 7efaff43d3c5ad0a12c5295b2c5c6bac2feaf6d6
-    new: d5281fb975a0b72bd01f5617f7ce38c23f33cf1c
+  - ref: refs/tags/linux-kselftest-4.11-rc1-urgent_fix
+    old: 0000000000000000000000000000000000000000
+    new: 1ca318f75ec5d30e732635691f6910744bbaca47
