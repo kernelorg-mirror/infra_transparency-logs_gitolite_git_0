@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 03 Mar 2017 15:50:02 -0000
-Message-Id: <160433992183.22617.10842311310416741718@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 03 Mar 2017 15:53:27 -0000
+Message-Id: <160433992190.22617.9977707492817343362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-linus-next
-    old: 6ae0516b8a50ece5d766be608a305707e0450060
-    new: f9585124f7c9d16077351c8d1ae3a0c94fce3b95
+  - ref: refs/tags/armsoc-late
+    old: 0000000000000000000000000000000000000000
+    new: d7fcbe0eb6d652c0b7c9494d2c041f18699e783f
