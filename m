@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Sun, 05 Mar 2017 15:02:00 -0000
-Message-Id: <160433993186.22617.14634200638898184396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 05 Mar 2017 15:14:48 -0000
+Message-Id: <160433993196.22617.1356921432969719272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/sparse-next
-    old: 62d3fe247be85ec05d0341b24d2a5721095cfcd0
-    new: 51274150656cd52e204a795117965c9a90e6ae8e
+  - ref: refs/heads/togreg
+    old: dc35fa5628ff2ffc1adfb7be4c415216252df0d5
+    new: 2df79e1bddc46ea6ce9746a171220c3f68e378da
