@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 06 Mar 2017 06:47:04 -0000
-Message-Id: <160433993905.22617.18197822102739591794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Mon, 06 Mar 2017 06:51:20 -0000
+Message-Id: <160433993913.22617.10663181293872605613@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/extcon-next
-    old: 1c44ab7533a2aad00ea9d929592d8f024bfd1ff2
-    new: 579ae3bb13697dcb9f8e8d04016e5df16077de3b
+  - ref: refs/heads/for-linus
+    old: c3a4ba794cfb85af19d846b8e4386982e3f636c8
+    new: 08b29049f731822efacf8fa79dcc747707d7e19a
