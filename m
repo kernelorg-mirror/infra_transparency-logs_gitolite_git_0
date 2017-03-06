@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 06 Mar 2017 16:01:00 -0000
-Message-Id: <160433995024.22617.11458705985222620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Mon, 06 Mar 2017 16:05:33 -0000
+Message-Id: <160433995031.22617.4330437985797167471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
-  - ref: refs/heads/arm-efi-head
-    old: 5afbde0ef44c3dc9c520e56b749fe435d0483a3f
-    new: 4df754f35ecb6fde9c23d0096b472e2673de970f
+  - ref: refs/heads/master
+    old: 0736bcc811a38e0ca3032033e09d75c6726ddf84
+    new: 52b6408eaaa9379d2da7cadcb8f799fa4a980dc8
