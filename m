@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Mon, 06 Mar 2017 03:59:40 -0000
-Message-Id: <160433993723.22617.11355053980442934846@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 06 Mar 2017 04:25:32 -0000
+Message-Id: <160433993732.22617.5760131130777091556@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
   - ref: refs/heads/master
-    old: 881012e443860c7662a7c53ea38f398d623f820c
-    new: c17a811c62ebdcb3ad6e7b5c9a0e0f64d5d64d8b
+    old: 4977ab6e92e267afe9d8f78438c3db330ca8434c
+    new: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
