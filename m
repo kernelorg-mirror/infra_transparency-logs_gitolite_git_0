@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 06 Mar 2017 13:40:07 -0000
-Message-Id: <160433994797.22617.10983597343801073088@gitolite.kernel.org>
+Date: Mon, 06 Mar 2017 13:41:58 -0000
+Message-Id: <160433994808.22617.10632631349914972824@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/ib-mvebu-98dx3236
-    old: d7ae8f8dee7f3f759e119335e2d8deb2683a8161
+  - ref: refs/heads/ib-pinctrl-genprops
+    old: 2956b5d94a76b596fa5057c2b3ca915cb27d7652
     new: 0000000000000000000000000000000000000000
