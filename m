@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pchotard/sti
-Date: Mon, 06 Mar 2017 12:58:13 -0000
-Message-Id: <160433994729.22617.10292654577003103481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 06 Mar 2017 13:00:23 -0000
+Message-Id: <160433994738.22617.12432758120228109930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pchotard
-repo: pub/scm/linux/kernel/git/pchotard/sti
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/sti-defconfig-for-4.12-round1
-    old: 3528ad8c553b59ca4ddbbcf2103c4d348e117788
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/staging-testing
+    old: 91b0faa50cc12b343a6e728a90f03517d9dc6740
+    new: 36b4894e4a03293f20a7e34e20336f2f05b546d1
