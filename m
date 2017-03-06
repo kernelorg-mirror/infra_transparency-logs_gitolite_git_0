@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 06 Mar 2017 04:48:30 -0000
-Message-Id: <160433993797.22617.6135941689379709887@gitolite.kernel.org>
+Date: Mon, 06 Mar 2017 04:48:54 -0000
+Message-Id: <160433993804.22617.11068427637463976329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: chanwoo
 repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/next/busfreq-exynos-mif
-    old: 4e60c5603cc45085f41cb2adc040c6111b2a0842
+  - ref: refs/heads/next/batchg-lib
+    old: 961fa8c14b153e3fe108132f419d48ac7d90e612
     new: 0000000000000000000000000000000000000000
