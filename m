@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 06 Mar 2017 16:21:09 -0000
-Message-Id: <160433995047.22617.8042947476513646018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Mon, 06 Mar 2017 16:33:14 -0000
+Message-Id: <160433995057.22617.13252533489346964396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/omap-for-v4.12/dt-droid4
-    old: 0000000000000000000000000000000000000000
-    new: d3551065b1e915b2640c96e2d92b71b9bdf489a9
+  - ref: refs/heads/master
+    old: fd7e9a88348472521d999434ee02f25735c7dadf
+    new: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
