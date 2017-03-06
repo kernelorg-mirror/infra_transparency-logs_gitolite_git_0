@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Sun, 05 Mar 2017 23:47:23 -0000
-Message-Id: <160433993482.22617.2598228961604553658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 06 Mar 2017 00:10:12 -0000
+Message-Id: <160433993490.22617.10185914724654823614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/mm-kswapd-simoop-v2r2
-    old: 0000000000000000000000000000000000000000
-    new: e411af51a0bda2fed75e7cca885eb85cd6301ba1
+  - ref: refs/heads/next
+    old: 61841be6358c03e864ad4c386c9a102edbba9cb8
+    new: ca97d939db114c8d1619e10a3b82af8615372dae
