@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 07 Mar 2017 10:03:37 -0000
-Message-Id: <160433996194.22617.11951375398265706697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 07 Mar 2017 10:23:53 -0000
+Message-Id: <160433996203.22617.12347475089515844305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/timers/urgent
-    old: 25b68a8f0ab13a98de02650208ec927796659898
-    new: fa3aa7a54fe6d3abf128f13cd4bbd40eaa48fed2
+  - ref: refs/heads/perf/fixes_4
+    old: fcd853be145f01859fba11b0f82f812aa95302e2
+    new: 0000000000000000000000000000000000000000
