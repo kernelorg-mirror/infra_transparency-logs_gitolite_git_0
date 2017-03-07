@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 07 Mar 2017 15:50:51 -0000
-Message-Id: <160433996703.22617.13124732978604594647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
+Date: Tue, 07 Mar 2017 15:50:59 -0000
+Message-Id: <160433996712.22617.602993731661606437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: agruen
+repo: pub/scm/linux/kernel/git/agruen/linux-richacl
 changes:
-  - ref: refs/heads/sparse-next
-    old: ab8076b83df8232f19a93d4bc1e6b6b8974faab3
-    new: 97ebb345943918a0688b62cbc9bf878de01ccba4
+  - ref: refs/heads/richacl-wip
+    old: b3a5d8874206989fa7681361d9ae6aa03d9fbfef
+    new: fbcfe5407d98b6573087796d0643d9acd226b818
