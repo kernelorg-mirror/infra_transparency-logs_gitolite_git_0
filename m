@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 07 Mar 2017 16:56:54 -0000
-Message-Id: <160433996853.22617.15322865791596998404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Tue, 07 Mar 2017 16:57:24 -0000
+Message-Id: <160433996860.22617.14822640238815604025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/tags/v4.11-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 4314d82b9e7401b130537174f9c89984425113f8
+  - ref: refs/heads/master
+    old: d64c2283633cd4d7569690d1df8d1a10f3b6b040
+    new: 72b616aff26e64079727ea908073027c08f99c07
