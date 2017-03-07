@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agruen/linux-richacl
-Date: Tue, 07 Mar 2017 23:01:59 -0000
-Message-Id: <160433997511.22617.12514261360272168402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 07 Mar 2017 23:03:53 -0000
+Message-Id: <160433997518.22617.9344424002944877831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/agruen/linux-richacl
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/richacl-wip
-    old: fae4ee526030fb398f1f029ef87a55bc869a5ecb
-    new: 6fb83a0d4a3a6ab3d163e1ae80677a5e6589d707
+  - ref: refs/heads/linux-4.9.y-rt
+    old: 750f8b71711920752ab72fe4af868d5c50f08034
+    new: da84368695d6d20543e2a66203aded81ff31756d
+  - ref: refs/heads/linux-4.9.y-rt-patches
+    old: 394a2e4cdfe652c4e840e37e8840a5c713c7497f
+    new: 922b8868068757429b5049f972bfcc0c05df72ed
