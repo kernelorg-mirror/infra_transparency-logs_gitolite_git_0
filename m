@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 07 Mar 2017 06:07:16 -0000
-Message-Id: <160433995985.22617.7787367439992584667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 07 Mar 2017 06:37:34 -0000
+Message-Id: <160433995993.22617.9445951095849066361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/fixes
-    old: 7ce7d89f48834cefece7804d38fc5d85382edf77
-    new: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
+  - ref: refs/heads/staging-testing
+    old: 5ad7288bb988088e362859acf5bdb055a48370b1
+    new: 105d3b970b74d422b3af312f6f8edc7208cc8702
