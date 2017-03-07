@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 07 Mar 2017 14:24:06 -0000
-Message-Id: <160433996522.22617.10734473360853206325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 07 Mar 2017 14:32:33 -0000
+Message-Id: <160433996530.22617.5634422094800413742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
-    old: edac9d70e962dd681273563c821b4170a7f77337
-    new: 54298845f8918dce571810e917e58b5889ad2d5f
+  - ref: refs/heads/kvm-arm64/fix-pmu-exceptions
+    old: 5b78be5cd366aee93d02667adb8301f03b8afb86
+    new: ccc92641a930a1ef109a8694052e6301fd9c0208
