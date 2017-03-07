@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 07 Mar 2017 14:36:43 -0000
-Message-Id: <160433996537.22617.668152708490921263@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 07 Mar 2017 14:44:52 -0000
+Message-Id: <160433996546.22617.7154048824344106937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/irq/fixes-4.11
-    old: 192e04734a6e57d9c668726b6770c6c58db89f96
-    new: 4b9de5da7e120c7f02395da729f0ec77ce7a6044
+  - ref: refs/heads/queue
+    old: 587d7e72aedca91cee80c0a56811649c3efab765
+    new: 2f707d97982286b307ef2a9b034e19aabc1abb56
