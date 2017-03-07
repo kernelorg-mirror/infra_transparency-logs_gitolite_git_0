@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ralf/linux
-Date: Tue, 07 Mar 2017 09:19:58 -0000
-Message-Id: <160433996150.22617.1177093537105465048@gitolite.kernel.org>
+Date: Tue, 07 Mar 2017 09:21:09 -0000
+Message-Id: <160433996158.22617.3574345178873952781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,51 +11,21 @@ service: git-receive-pack
 user: ralf
 repo: pub/scm/linux/kernel/git/ralf/linux
 changes:
-  - ref: refs/tags/linux-3.10.105
-    old: 0000000000000000000000000000000000000000
-    new: 481454f49c41cf81e74dcb17d61998049ffb9291
-  - ref: refs/tags/linux-3.16.40
-    old: 0000000000000000000000000000000000000000
-    new: ce3d2e116b40128b5173ac80608782f542ea1a43
-  - ref: refs/tags/linux-3.16.41
-    old: 0000000000000000000000000000000000000000
-    new: 887673d8e3e708e782433b437745da52e2167db3
-  - ref: refs/tags/linux-3.18.48
-    old: 0000000000000000000000000000000000000000
-    new: 31d19831e3fe755cc3af0659276d5260664d9a65
-  - ref: refs/tags/linux-3.2.85
-    old: 0000000000000000000000000000000000000000
-    new: 56801f989179fe8b90fe4c26acf7ef0478f6067e
-  - ref: refs/tags/linux-3.2.86
-    old: 0000000000000000000000000000000000000000
-    new: 8a5a7b0f67c9907ee47c5b6f84020cce5191bb55
-  - ref: refs/tags/linux-4.4.48
-    old: 0000000000000000000000000000000000000000
-    new: 1a60ee0c2ec88c168a3096d54e804b16334fdfef
-  - ref: refs/tags/linux-4.4.49
-    old: 0000000000000000000000000000000000000000
-    new: ea28ae533b56920617e630e8b11014a29fd984e0
-  - ref: refs/tags/linux-4.4.50
-    old: 0000000000000000000000000000000000000000
-    new: 61fb9d9f800579e2331787e54e360fa4f6f0ebde
-  - ref: refs/tags/linux-4.4.51
-    old: 0000000000000000000000000000000000000000
-    new: f4f66bafc727e417e55e80282b68dd47f19aec71
-  - ref: refs/tags/linux-4.4.52
-    old: 0000000000000000000000000000000000000000
-    new: efe5fe793ed09448d0616e0aed21e1a76f9f1d9f
-  - ref: refs/tags/linux-4.9.10
-    old: 0000000000000000000000000000000000000000
-    new: 494bbb6754d93a3ec53789d56ed0209af0ef968e
-  - ref: refs/tags/linux-4.9.11
-    old: 0000000000000000000000000000000000000000
-    new: baf3a072079bc6d7620c3d126f8a1b5543f342df
-  - ref: refs/tags/linux-4.9.12
-    old: 0000000000000000000000000000000000000000
-    new: d0f5d5e3cce3c4b701b4827fc4aa965debfac034
-  - ref: refs/tags/linux-4.9.13
-    old: 0000000000000000000000000000000000000000
-    new: 736de67a6a76d36a05b0f73b114fd737253403d5
-  - ref: refs/tags/linux-4.9.9
-    old: 0000000000000000000000000000000000000000
-    new: b8d747a863cbf3fcbadd827a45eee74e8beb0b15
+  - ref: refs/heads/linux-3.10-stable
+    old: f9169f3a3fa22aad2912a7efb28788227fd09dc5
+    new: 1ae81e50e86a0d3464aee1816f0ae8bf26e9ac55
+  - ref: refs/heads/linux-3.16-stable
+    old: f66a1d11403d72566c80ca4a4d77d8c5f6726541
+    new: 99b65848f8300e0777bb6594559c4ff57b73bda8
+  - ref: refs/heads/linux-3.18-stable
+    old: 89b92226608e99385c83077a5321fcf4cdfe1a60
+    new: ec084b21726ed86b60bbd4017b64a8ace5085bef
+  - ref: refs/heads/linux-3.2-stable
+    old: f83700e9f8a6269da1a912999061faec3079c628
+    new: dedda5e9630d778c11ccf34ac4fa3396a12cf63f
+  - ref: refs/heads/linux-4.4-stable
+    old: 1f1fd3b14b18ee263e67daa8edbf151cf824b74a
+    new: 369f6cbdf638a2690d1e0f4b43303dce29eadbce
+  - ref: refs/heads/linux-4.9-stable
+    old: 282249880da7e47366c124a581799d06943093ed
+    new: d805ea03873e3c21b1c4855cd97beb7e91d00b87
