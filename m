@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 07 Mar 2017 08:28:12 -0000
-Message-Id: <160433996079.22617.629019748041618516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Tue, 07 Mar 2017 08:34:14 -0000
+Message-Id: <160433996089.22617.6012848329933057390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/tags/v4.11-rc1-dts
+  - ref: refs/heads/dm-4.12-new-dm-cache-change-history
     old: 0000000000000000000000000000000000000000
-    new: 1b99f85de68ad642297b50cf2803f0de55d229d2
+    new: 1a7bcddf01a52a8fab80646c34b14228062b198e
