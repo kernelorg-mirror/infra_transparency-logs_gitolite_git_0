@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 08 Mar 2017 12:00:55 -0000
-Message-Id: <160433998274.22617.16492279809209791498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
+Date: Wed, 08 Mar 2017 12:01:33 -0000
+Message-Id: <160433998281.22617.12580351563927911732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/jikos
 changes:
-  - ref: refs/heads/master
-    old: 48878e334aaf8abbaf4291777de197940683f887
-    new: 0a12f960dc7043cd393b7865ea953a10164422e1
+  - ref: refs/heads/might-rebase/net-sched-qdiscs
+    old: 593edfdced425d7b38c7b50796309c0d43fb7bca
+    new: cf90b49d4d40fce8f9703e2853bebceff9edce75
