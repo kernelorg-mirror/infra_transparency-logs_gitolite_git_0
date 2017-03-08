@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 08 Mar 2017 19:26:51 -0000
-Message-Id: <160433998832.22617.8195843677707089634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
+Date: Wed, 08 Mar 2017 19:46:36 -0000
+Message-Id: <160433998839.22617.9221071451697822073@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/tegra/linux
 changes:
-  - ref: refs/heads/master
-    old: ec3b93ae0bf4742e9cbb40e1964129926c1464e0
-    new: b4fb8f66f1ae2e167d06c12d018025a8d4d3ba7e
+  - ref: refs/heads/for-4.12/arm64/dt
+    old: 0e06fb00264f59533db9c4c6331c838eb3989d5c
+    new: de43e82734a4fe12779cdec47ab23a9bb247a608
+  - ref: refs/heads/for-4.12/soc
+    old: e29dda9c2553396e04d1d69532471486b0c8ad20
+    new: 854014236290364f9bec84ba56b043bb697d4f0e
+  - ref: refs/heads/for-next
+    old: 19a7c172b77961a05f53dcd78c12a6883cb2e080
+    new: 7f632c598cf1a04037a2b0f64c59e67cf6b6fdcb
