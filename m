@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/cachefilesd
-Date: Wed, 08 Mar 2017 16:52:06 -0000
-Message-Id: <160433998672.22617.14343994118796578765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 08 Mar 2017 16:59:19 -0000
+Message-Id: <160433998681.22617.3043224490113654276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/cachefilesd
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: 6f118f9c35b0a731c4962715bf907cd9828ab2da
-    new: f28c4e141af446487c7ab01fcb7832e5823c13e2
-  - ref: refs/tags/v0.10.10
-    old: 0000000000000000000000000000000000000000
-    new: d43374d682e22727dbccfff1d2a6d13d175ff092
+  - ref: refs/heads/integration-4.11
+    old: d0145286f46ec4b79471bae57391dff308d5a56c
+    new: 47f8e33eaa70fc7e27e2f771a263b3049abc677e
