@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Wed, 08 Mar 2017 13:26:02 -0000
-Message-Id: <160433998445.22617.1269391484055589600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Wed, 08 Mar 2017 13:41:12 -0000
+Message-Id: <160433998452.22617.13904709159460451477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/master
-    old: 96485c34ac0329fb0073476f16d2083c64701f29
-    new: 3e5700f4ddc36b6e13f5d8ae86f658c820e1e33b
+  - ref: refs/heads/for-4.12/klp-hybrid-consistency-model
+    old: 3ec24776bfd09668079df7dca0c0136d80820ab4
+    new: 10517429b5ac242498d7d847f79f10c21d7eedb0
+  - ref: refs/heads/for-next
+    old: 3ec24776bfd09668079df7dca0c0136d80820ab4
+    new: 10517429b5ac242498d7d847f79f10c21d7eedb0
