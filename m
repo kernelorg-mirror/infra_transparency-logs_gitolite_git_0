@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 08 Mar 2017 15:39:20 -0000
-Message-Id: <160433998574.22617.6344713548392365063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 08 Mar 2017 15:39:49 -0000
+Message-Id: <160433998581.22617.8450704385630400082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: radim
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
   - ref: refs/heads/master
-    old: 2eb86bd2fe324ad7cf92e79e1751830adc5cc4e4
-    new: a3cfc69465ce8174b6d40f195a899fd9f22185bf
+    old: bbf5c84b6af008d2f442a81eb034f37495c581cf
+    new: c152d8bc4711289c9b1d45649022633e615d8e98
