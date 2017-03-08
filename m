@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 08 Mar 2017 07:00:22 -0000
-Message-Id: <160433997913.22617.14751832880355865029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 08 Mar 2017 07:04:26 -0000
+Message-Id: <160433997924.22617.741171985297171623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: 14334c63fc320df9ddd9f9b3ce9b255143410af2
-    new: c5aa4dcf2d9d2d33b857a1487e5560f85ee3c115
+  - ref: refs/tags/samsung-dt-clock-dsi-property-4.11
+    old: 0000000000000000000000000000000000000000
+    new: 8f3e88d14f18b9be8f9d1a7e63631940f9f2269f
+  - ref: refs/tags/samsung-dt64-clock-dsi-property-4.11
+    old: 0000000000000000000000000000000000000000
+    new: 35aff8a78afee511a76b3952f11960a55dcac36c
