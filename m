@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 08 Mar 2017 11:35:29 -0000
-Message-Id: <160433998195.22617.13835289897194681449@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 08 Mar 2017 11:43:22 -0000
+Message-Id: <160433998203.22617.1908302318847022603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/arm/perf/acpi
-    old: 2abbb66b1ae36979481ea0045e955386f6853972
-    new: bb995671d4a34edf67194dd3e09b06da7f73faf6
-  - ref: refs/heads/arm/perf/irq-rework
-    old: d97dae2c3250b0eb77132beca643412171e118ee
-    new: 746082f447161eb780f6a2a11b0bedc99bb2f120
-  - ref: refs/heads/arm/perf/refactoring
-    old: 5781b32c664c34946fd7c415a10dfb14ada42d05
-    new: 846fc6529855953a18d406bc1f5ee22e15b104e5
+  - ref: refs/heads/master
+    old: 00ea1ceebe0d9f2dc1cc2b7bd575a00100c27869
+    new: ec3b93ae0bf4742e9cbb40e1964129926c1464e0
