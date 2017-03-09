@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 09 Mar 2017 10:14:36 -0000
-Message-Id: <160433999463.22617.8785489236874944967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 09 Mar 2017 10:19:41 -0000
+Message-Id: <160433999471.22617.1674178522554115669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/usb-linus
-    old: 2f6821462fe3ace62df3f1b5a9463153e8288298
-    new: feec467f3995c1639e5f12eca7c7885c8b1d411d
+  - ref: refs/tags/irq-fixes-4.11-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 7f7ca083f986aad10fa600cb3aa5018cc1cfe1f4
