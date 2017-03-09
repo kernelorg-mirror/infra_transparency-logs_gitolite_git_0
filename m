@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Thu, 09 Mar 2017 18:18:36 -0000
-Message-Id: <160434000296.22617.17937880332223116999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 09 Mar 2017 18:23:42 -0000
+Message-Id: <160434000311.22617.11965217935439666972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: fad358a06c51bd40a131f4f94711c46e5d77cdae
-    new: 52e4f1d601daaee0bad6b22765befc21b180d701
-  - ref: refs/heads/next
-    old: fad358a06c51bd40a131f4f94711c46e5d77cdae
-    new: 52e4f1d601daaee0bad6b22765befc21b180d701
+    old: 3f2aa566d4c991988d6acec98a0e1978e915f43b
+    new: 9c13e8d0c29303d86321c1f3042bf6e46e98fced
