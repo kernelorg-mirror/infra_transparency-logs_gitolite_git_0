@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth
-Date: Thu, 09 Mar 2017 07:59:59 -0000
-Message-Id: <160433999296.22617.7580371938964167897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 09 Mar 2017 08:02:31 -0000
+Message-Id: <160433999306.22617.13509819334752630461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/master
-    old: 8d70eeb84ab277377c017af6a21d0a337025dede
-    new: 713c43b315fc160dc4ff3da0020ebe09b8a65587
+  - ref: refs/heads/exynos-drm-fixes
+    old: 18a0de8816766a0da7537ef82156b5418ba5cd6e
+    new: ea6200e84182989a3cce9687cf79a23ac44ec4db
