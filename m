@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 09 Mar 2017 02:44:11 -0000
-Message-Id: <160433999119.22617.14044291429981544181@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+Date: Thu, 09 Mar 2017 04:55:36 -0000
+Message-Id: <160433999130.22617.8973243096797268134@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/heads/master
-    old: 56b8bad5e066c23e8fa273ef5fba50bd3da2ace8
-    new: 2e62da1e534da571ffa99cfe36eed5b1eba8c598
-  - ref: refs/tags/next-20170309
-    old: 0000000000000000000000000000000000000000
-    new: f338034938241a569a8411fbe38792c70038662f
+  - ref: refs/heads/linux-3.10.y
+    old: 1dad3b6a0f1544f473bb59405cf48eb28a21cced
+    new: 62a759ee875eb21a3706fb42dcb31ab1735e6cd9
