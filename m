@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 09 Mar 2017 19:37:53 -0000
-Message-Id: <160434000377.22617.4849276559325766054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+Date: Thu, 09 Mar 2017 19:46:41 -0000
+Message-Id: <160434000384.22617.13469252530596256326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
 changes:
-  - ref: refs/tags/pci-v4.11-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: 381647c0157995454cdee1a0b5d84242225b57ee
+  - ref: refs/heads/linux-3.10.y
+    old: 62a759ee875eb21a3706fb42dcb31ab1735e6cd9
+    new: e5bb5125c1cc36f3034ff1c675426d8c64e458bb
