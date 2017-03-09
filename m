@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Thu, 09 Mar 2017 10:22:11 -0000
-Message-Id: <160433999485.22617.808042618958809221@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Thu, 09 Mar 2017 10:23:12 -0000
+Message-Id: <160433999492.22617.1772177981432408537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/topic/sof-v4.10
-    old: d74be94215db2281fb7ea2f5395c20df5d734e29
-    new: 15f3a366473bcfdb4e14491010c57d231959c4c4
+  - ref: refs/heads/j1939
+    old: 14ea62521eb9cf3276b6b7e3508819c0b93c410b
+    new: a6a69925d6ac346bbaf98df159bc3493cd8d55a0
