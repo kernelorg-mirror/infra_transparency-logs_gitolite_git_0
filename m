@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 09 Mar 2017 13:51:15 -0000
-Message-Id: <160433999716.22617.3994080753464554971@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 09 Mar 2017 13:55:04 -0000
+Message-Id: <160433999726.22617.5484280133187484623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/for-chris-4.11-rc2-tag
-    old: 0000000000000000000000000000000000000000
-    new: 32b4072fd56e4736d28fab4aaacc724b2f62bbdd
+  - ref: refs/heads/staging-testing
+    old: 6847fc05884484a0beafac75ac3458534157d7ac
+    new: 28c828595516866ea16083e4aa8ec8b2ce77fcb8
