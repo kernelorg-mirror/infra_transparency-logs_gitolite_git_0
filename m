@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 09 Mar 2017 17:30:56 -0000
-Message-Id: <160434000160.22617.1366928572870671702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Thu, 09 Mar 2017 17:36:45 -0000
+Message-Id: <160434000173.22617.13862404396405816033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 5dc347ecb15d1a7bceb77269e7ba04f6004d79e8
-    new: 315269fd23c5ce0bb578dc5a64743fb8547cb28f
+  - ref: refs/heads/afs
+    old: aff9a29948624c3b38b81d61a879e51bf1b0d9ed
+    new: 1be5377b511c4f6f459c4bf2c58ad5e5da3224c4
