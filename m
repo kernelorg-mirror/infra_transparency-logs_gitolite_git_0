@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Thu, 09 Mar 2017 17:02:11 -0000
-Message-Id: <160434000055.22617.107003548775321635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Thu, 09 Mar 2017 17:06:03 -0000
+Message-Id: <160434000065.22617.5285598744914332493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/arm64/common-sysreg
-    old: a64e4ff59d38138e5bcb5fb5276f373555618d0d
-    new: 01753a5d4e214e1e10ac8b9f9da432a2faec04c8
+  - ref: refs/heads/for-linus
+    old: d05c5f7ba164aed3db02fb188c26d0dd94f5455b
+    new: 61eb2b43b99ebdc9bc6bc83d9792257b243e7cb3
