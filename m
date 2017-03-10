@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Fri, 10 Mar 2017 18:59:16 -0000
-Message-Id: <160434001779.22617.4130461335553725629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Fri, 10 Mar 2017 19:02:02 -0000
+Message-Id: <160434001789.22617.5268038390240907423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/tags/next-20160208
-    old: 7327cc204ac020b9add52a56360d5b8e525db40f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/davinci/wip/da81xx-sata-hwmod
+    old: 0000000000000000000000000000000000000000
+    new: 2278756fecefac62b48f162947932aba4a0aca00
