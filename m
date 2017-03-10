@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Fri, 10 Mar 2017 07:34:58 -0000
-Message-Id: <160434001064.22617.17985413575722771955@gitolite.kernel.org>
+Date: Fri, 10 Mar 2017 07:35:49 -0000
+Message-Id: <160434001073.22617.15898221198332358266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: shawnguo
 repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/zte/drivers
-    old: 0000000000000000000000000000000000000000
-    new: 71ce8430348f989d0c78871828d96e0e616056dd
+  - ref: refs/heads/for-next
+    old: 57aba12f97c262eaa8de1b2c8b580e514aec9801
+    new: f60396500954c7f5ed9cbc75fcdff16d9f714747
