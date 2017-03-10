@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Fri, 10 Mar 2017 18:44:36 -0000
-Message-Id: <160434001722.22617.8408942432042376770@gitolite.kernel.org>
+Date: Fri, 10 Mar 2017 18:45:34 -0000
+Message-Id: <160434001729.22617.18206916040512092906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jeyu
 repo: pub/scm/linux/kernel/git/jeyu/linux
 changes:
-  - ref: refs/heads/modules-next
-    old: 0d4ec7849f5a197d46c062a49f47ed326dd0388c
+  - ref: refs/heads/master
+    old: 0c744ea4f77d72b3dcebb7a8f2684633ec79be88
     new: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
