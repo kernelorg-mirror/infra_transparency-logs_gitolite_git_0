@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Sat, 11 Mar 2017 03:26:48 -0000
-Message-Id: <160434002134.22617.5739214026652354730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sat, 11 Mar 2017 03:31:52 -0000
+Message-Id: <160434002141.22617.12743331780343556367@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/inline_lookup
-    old: 0000000000000000000000000000000000000000
-    new: dd0fff3b3a72137e2ae01bf57f1532447bba7707
+  - ref: refs/heads/rodata
+    old: 6244f2b6a6d324038b4fdb93aab38dd56b48e57e
+    new: 7778a65fd510d4c6a662c78cc19237508b091e2c
