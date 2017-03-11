@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 11 Mar 2017 10:10:11 -0000
-Message-Id: <160434002190.22617.10175031906112060833@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sat, 11 Mar 2017 11:09:23 -0000
+Message-Id: <160434002197.22617.662793849329479538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 40c50c1fecdf012a3bf055ec813f0ef2eda2749c
-    new: 9b3e557f1238135f6ff405e760001a8a40139214
+  - ref: refs/heads/arm64-no-rwx
+    old: 1bfd7d42943f161f7741b710d1ec401ca208a8cb
+    new: f798c3d062a96318a7ce342882e4db8e551a164b
