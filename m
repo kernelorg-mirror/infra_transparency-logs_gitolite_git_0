@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Sat, 11 Mar 2017 15:23:09 -0000
-Message-Id: <160434002271.22617.17517110005187137913@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Sat, 11 Mar 2017 17:01:29 -0000
+Message-Id: <160434002281.22617.4277050648607357817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 63317f1b9c76fe3a7a61a3d1205294a48223e91c
-    new: 75b3833b7e3cfd0bbaae91ef5926bc827e713841
+  - ref: refs/heads/stable-3.12-queue
+    old: 6733ad64746e249e149efd8c01a342bcd51a906d
+    new: 4bd18e6ae94a116b11f74bf356163a9cb68d6666
