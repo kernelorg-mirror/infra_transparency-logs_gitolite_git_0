@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sun, 12 Mar 2017 11:07:41 -0000
-Message-Id: <160434002784.22617.7852050581853767440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Sun, 12 Mar 2017 11:20:59 -0000
+Message-Id: <160434002795.22617.18401466967794446285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/v1_7_x
-    old: b35b98bcd9977d9a53300b9ca21d89d2402c3a16
-    new: 3406a6f44722d6a7f1d083275d28e9d200f1966d
+  - ref: refs/heads/gemini-arm-dts
+    old: 0000000000000000000000000000000000000000
+    new: 6ae4d211ab066ad3b808a2b7f0851837c44f495d
