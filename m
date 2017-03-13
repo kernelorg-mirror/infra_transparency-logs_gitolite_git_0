@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Mon, 13 Mar 2017 15:35:59 -0000
-Message-Id: <160434004285.22617.5235795080221219841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Mon, 13 Mar 2017 15:38:10 -0000
+Message-Id: <160434004296.22617.13754287869176190525@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/davinci/wip/da81xx-sata-hwmod
-    old: c1e5b1490598c43f77539e84337d08e4fecdf11c
-    new: 8bcf20b746dd0aeb6a2df2cc734ecfe2a30ed176
+  - ref: refs/heads/utilities
+    old: 79b7cc2521135dee320ffa5ed0af7b4f1111a9ee
+    new: 1281bdfede667877f6b4fbe6fa5c2eeae51835f8
