@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
-Date: Mon, 13 Mar 2017 15:41:46 -0000
-Message-Id: <160434004317.22617.18332535634612860727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 13 Mar 2017 15:47:29 -0000
+Message-Id: <160434004327.22617.9962456941262400818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/davinci/wip/da81xx-sata-hwmod
+  - ref: refs/heads/topic/r8a7795es2-integration
     old: 0000000000000000000000000000000000000000
-    new: 1fd9a64642a87d3202d31c008d7211a7bc80136e
+    new: cb0738cf37fbd76f4e8c0237db47ab5814185744
