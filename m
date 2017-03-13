@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 12 Mar 2017 22:30:21 -0000
-Message-Id: <160434003383.22617.6900116179708853537@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Mon, 13 Mar 2017 00:52:30 -0000
+Message-Id: <160434003398.22617.13938497799754728576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/hwmon-next
-    old: faf74b074509e1876f7121b0ff71163f49ab3426
-    new: 8380e1b333e752cefaaca1f59a70fcb23dc02e42
+  - ref: refs/heads/master
+    old: dc671e4958f7506c7ff3bc26f6c97d87ddeb1d3a
+    new: a9ae3e4907bd8fa5fd3690d6f8668436f8c20a23
