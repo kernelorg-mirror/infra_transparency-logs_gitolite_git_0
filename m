@@ -1,22 +1,34 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 13 Mar 2017 23:12:19 -0000
-Message-Id: <160434005106.22617.13835332566852522149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 13 Mar 2017 23:14:16 -0000
+Message-Id: <160434005114.22617.12440069800786758449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 806dbb20efde821910b5f747befed794077a9109
-    new: 4495c08e84729385774601b5146d51d9e5849f81
-  - ref: refs/heads/i2c/for-next
-    old: 806dbb20efde821910b5f747befed794077a9109
-    new: 4495c08e84729385774601b5146d51d9e5849f81
-  - ref: refs/heads/master
-    old: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
-    new: 4495c08e84729385774601b5146d51d9e5849f81
+  - ref: refs/heads/for-next
+    old: 4face91d8da600f6b032326a8571ec8d5669a8c8
+    new: d39492dd7b87497090a58f59859b20a0168c4419
+  - ref: refs/heads/gemeni/multiplatform
+    old: 0000000000000000000000000000000000000000
+    new: 6dbb708a8fb8eef552d8de2b7574d92741b3bb31
+  - ref: refs/heads/gemini/dts
+    old: 0000000000000000000000000000000000000000
+    new: 6ae4d211ab066ad3b808a2b7f0851837c44f495d
+  - ref: refs/heads/next/arm64
+    old: 0000000000000000000000000000000000000000
+    new: 1a002a297b0aac5e720c4b16ffcc52053ab18754
+  - ref: refs/heads/next/dt
+    old: 0000000000000000000000000000000000000000
+    new: db515368c3464cd261fa7c7ecb4e87ad59881684
+  - ref: refs/heads/next/soc
+    old: 0000000000000000000000000000000000000000
+    new: 736d830145c214dccee4aa1bba2fdb74c2b6fda4
+  - ref: refs/heads/renesas/arm64-defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 58e7696e0e3c085804fb6754a7dadf7267d0fa77
