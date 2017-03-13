@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Mon, 13 Mar 2017 12:36:48 -0000
-Message-Id: <160434004082.22617.14531022545251842757@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 13 Mar 2017 13:26:42 -0000
+Message-Id: <160434004091.22617.4411049047625344743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/dave-drm-fixes
-    old: 18a0de8816766a0da7537ef82156b5418ba5cd6e
-    new: 3f81e1340706e9a7f854808e2f580c3106805d0c
+  - ref: refs/heads/x86/platform
+    old: d48085f0716f195ee7432de2dd110e2093c40fd5
+    new: 2f2a033fb5819c393d65da9b6233e095f3690f15
