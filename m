@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/utils/kup/kup
-Date: Tue, 14 Mar 2017 20:36:17 -0000
-Message-Id: <160434006422.22617.4726454959658013968@gitolite.kernel.org>
+Date: Tue, 14 Mar 2017 20:36:24 -0000
+Message-Id: <160434006431.22617.5777061283994381306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mricon
 repo: pub/scm/utils/kup/kup
 changes:
-  - ref: refs/heads/master
-    old: dc5297492d7b73ec538dbd35d5d8ea006c207e19
-    new: 21615423ce5bbd85cecd0891c5471a8f2f7f893a
+  - ref: refs/tags/kup-0.3.5
+    old: 0000000000000000000000000000000000000000
+    new: 318c1ab7bb86d4970897b412f9ec15f8f22164c4
