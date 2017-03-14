@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kup/kup
-Date: Tue, 14 Mar 2017 20:36:24 -0000
-Message-Id: <160434006431.22617.5777061283994381306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 14 Mar 2017 20:46:00 -0000
+Message-Id: <160434006442.22617.16652165856138678323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/kup/kup
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/kup-0.3.5
-    old: 0000000000000000000000000000000000000000
-    new: 318c1ab7bb86d4970897b412f9ec15f8f22164c4
+  - ref: refs/heads/locking/urgent
+    old: 857811a37129f5d2ba162d7be3986eff44724014
+    new: 9bbb25afeb182502ca4f2c4f3f88af0681b34cae
