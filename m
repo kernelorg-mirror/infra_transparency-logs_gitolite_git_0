@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Tue, 14 Mar 2017 12:59:07 -0000
-Message-Id: <160434005725.22617.15403544491304633230@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 14 Mar 2017 13:03:26 -0000
+Message-Id: <160434005733.22617.15672815515559895492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
   - ref: refs/heads/master
-    old: 695f2d6d82173f4e322d8f834c9849775778022a
-    new: e39f0e3e6897ad865b3704f61218ae83f98a85da
+    old: f5a2b07e8c2b248221daab22d085601b41a34df7
+    new: 57ebfde2916f6f3a23ff0defff5a2307ef5ecd12
