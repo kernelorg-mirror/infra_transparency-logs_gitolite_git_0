@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 14 Mar 2017 11:21:52 -0000
-Message-Id: <160434005685.22617.2773232655277289967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Tue, 14 Mar 2017 12:09:20 -0000
+Message-Id: <160434005693.22617.17302658390963079701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/f26
-    old: 5e6d442e06a52ee25fb7acb0cf35526b950e03c4
-    new: dda9161005b8c02da24db4fe4a0aeb8e30e8af2a
-  - ref: refs/tags/kernel-4.11.0-0.rc2.git0.2.fc26
-    old: 0000000000000000000000000000000000000000
-    new: dda9161005b8c02da24db4fe4a0aeb8e30e8af2a
+  - ref: refs/heads/for-usb-next
+    old: bd28f6ab8fef3a5ab9a815dc95e89b945e880d9e
+    new: eb96671ab587af8b9fe213a69d725d23963b5768
