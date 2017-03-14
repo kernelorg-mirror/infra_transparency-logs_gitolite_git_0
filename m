@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Tue, 14 Mar 2017 00:29:30 -0000
-Message-Id: <160434005193.22617.6127857238560654780@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Tue, 14 Mar 2017 00:45:36 -0000
+Message-Id: <160434005202.22617.8943455930352509411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
+  - ref: refs/heads/fixes
+    old: a7d2475af7aedcb9b5c6343989a8bfadbf84429b
+    new: 7b9f71f974a12740e79e918cfd58c2fce0b5b580
   - ref: refs/heads/master
-    old: c17a811c62ebdcb3ad6e7b5c9a0e0f64d5d64d8b
-    new: 558cd81bdd432769b59bff01240c44f82cfb1a9d
+    old: ec3b93ae0bf4742e9cbb40e1964129926c1464e0
+    new: 065f3e4951f11701729ad310ca0b610f61d91e2a
