@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
-Date: Tue, 14 Mar 2017 11:07:43 -0000
-Message-Id: <160434005653.22617.18259717435430168074@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 14 Mar 2017 11:20:23 -0000
+Message-Id: <160434005662.22617.17800043494653459928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nferre
-repo: pub/scm/linux/kernel/git/nferre/linux-at91
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/at91-next
-    old: f5fde64706f0b3303ca11063b98d447f08f5e1dc
-    new: 982b07d2b5f3036bb21df639604041a8333fd377
+  - ref: refs/heads/f24
+    old: 204d70f640fc51eee22a143f31b5580e7c030a39
+    new: a51f32cf02f2c304a6d9268617305cfb0210ee78
+  - ref: refs/tags/kernel-4.9.14-100.fc24
+    old: 0000000000000000000000000000000000000000
+    new: a51f32cf02f2c304a6d9268617305cfb0210ee78
