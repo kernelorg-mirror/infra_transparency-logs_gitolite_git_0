@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 15 Mar 2017 12:06:08 -0000
-Message-Id: <160434007291.22617.3975306235909001774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 15 Mar 2017 12:06:29 -0000
+Message-Id: <160434007299.22617.10164338163331054786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/topic/sof-v4.10
-    old: da78f4dd4503f3ebd105bcf60229204ad21aa72e
-    new: c2112caaa64012295f0a10ff7c2b9d7e6daadd98
+  - ref: refs/heads/testing/queue-next
+    old: 73cae6bdf1cf28579eabad76229e040ff6aa6bad
+    new: e268c1ee069094fd6a64e43944924e911314c025
