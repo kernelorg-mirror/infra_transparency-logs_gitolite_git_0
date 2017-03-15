@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Wed, 15 Mar 2017 22:48:36 -0000
-Message-Id: <160434008340.22617.5280394863416763592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 15 Mar 2017 22:48:40 -0000
+Message-Id: <160434008347.22617.7638386597572838764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 14da0d87d2ecafef8616ba999be7776f59b54134
-    new: 82f62d6982dab4dc4473e20907a0ba4ed4368e9b
+  - ref: refs/heads/dev-queue
+    old: a085e8787c6a711d2b70b8e07fbb698720d68298
+    new: 8066a98416b939ce36edc63c8696b74bebf2cd4b
