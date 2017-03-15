@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Wed, 15 Mar 2017 07:21:16 -0000
-Message-Id: <160434006936.22617.4551600735008038475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 15 Mar 2017 07:25:00 -0000
+Message-Id: <160434006945.22617.10591369715122577125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/exynos-drm-next-todo
-    old: cb2ce9c7cf1f386ed2a661b21fe679a3455f6448
-    new: 0f9c0c3f5663120a3ef2212308e674189f00170d
+  - ref: refs/heads/master
+    old: d5900adb3ae0b9b93837dbfeec3553b98b592a11
+    new: 1f58f2818d5f674aae7880980929ae1cb2cc107a
