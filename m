@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Wed, 15 Mar 2017 15:51:44 -0000
-Message-Id: <160434007555.22617.9750549355387012733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Wed, 15 Mar 2017 16:09:29 -0000
+Message-Id: <160434007566.22617.10027558225198546827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: f5c9c3766be6384e89dced99f70ca8d93d41a8f2
-    new: 9fc53a7fc669b9a857e4a91ebba95c588285bd7f
+  - ref: refs/heads/topic/sof-v4.10
+    old: c2112caaa64012295f0a10ff7c2b9d7e6daadd98
+    new: 08e57adc8acaf2c47eebf183fa25586075c751dd
