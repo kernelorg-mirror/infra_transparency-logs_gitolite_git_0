@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 15 Mar 2017 00:51:43 -0000
-Message-Id: <160434006709.22617.2105158787621004542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Wed, 15 Mar 2017 01:02:59 -0000
+Message-Id: <160434006720.22617.3331151121596315053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/40GbE
-    old: 99db1b6b6c955f01accfc47a534214eaa00b6ce1
-    new: 9c79ddaa0f962d1f26537a670b0652ff509a6fe0
+  - ref: refs/heads/exynos-drm-next
+    old: 13f62f54d174d3417c3caaafedf5e22a0a03e442
+    new: 6796b129b0e98162a84e0b6322ac28587556d427
