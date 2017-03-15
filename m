@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Wed, 15 Mar 2017 06:31:52 -0000
-Message-Id: <160434006901.22617.1725759829478912920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Wed, 15 Mar 2017 06:44:01 -0000
+Message-Id: <160434006912.22617.9162738465921920405@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: e04c74b1ebaa589b6889615115f2d409e1367e2c
-    new: 2337ad8e66a7cd08d40c2a4e4f55a4440ca27e31
+  - ref: refs/heads/libnvdimm-pending
+    old: 52084f89b38cdd896b59627c629915ef1a7bf615
+    new: 77017d499702edf5ab628a49f3dd5d42c8a30198
