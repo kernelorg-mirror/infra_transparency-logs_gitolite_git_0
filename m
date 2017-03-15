@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 15 Mar 2017 09:23:56 -0000
-Message-Id: <160434007104.22617.9807332419671534219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 15 Mar 2017 09:47:31 -0000
+Message-Id: <160434007113.22617.1404520091184335076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-usb-next
-    old: eb96671ab587af8b9fe213a69d725d23963b5768
-    new: 117c062ace2c81e7690c4d3129b50acae3948281
+  - ref: refs/tags/v1_7_4
+    old: 0000000000000000000000000000000000000000
+    new: ddee771f1ce73a40dab18eea53e8efd9dc16a7c2
