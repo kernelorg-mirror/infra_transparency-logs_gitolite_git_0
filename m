@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/keyutils
-Date: Wed, 15 Mar 2017 21:07:29 -0000
-Message-Id: <160434008095.22617.15086666555797590777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 15 Mar 2017 21:11:00 -0000
+Message-Id: <160434008106.22617.14544486540052092721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/keyutils
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: 2d2bb5c547d4be4a935282e43204fc319e2383ae
-    new: 308119c61e94bcc4c710404b9f679e3bb8316713
-  - ref: refs/heads/next
-    old: 2d2bb5c547d4be4a935282e43204fc319e2383ae
-    new: 308119c61e94bcc4c710404b9f679e3bb8316713
-  - ref: refs/tags/v1.5.10
-    old: 0000000000000000000000000000000000000000
-    new: 88fa79ab43ab6fd0d3cda445fb8882f0fd423280
+  - ref: refs/heads/dev-queue
+    old: d336e3cfff574f76e9ba0fefee1fa687f25b0747
+    new: ac66634bf9f0a50bd450e998fd1f1a77501c11f6
