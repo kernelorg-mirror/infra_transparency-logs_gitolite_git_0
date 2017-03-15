@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 15 Mar 2017 16:09:29 -0000
-Message-Id: <160434007566.22617.10027558225198546827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 15 Mar 2017 16:12:10 -0000
+Message-Id: <160434007577.22617.1897928098330743220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/topic/sof-v4.10
-    old: c2112caaa64012295f0a10ff7c2b9d7e6daadd98
-    new: 08e57adc8acaf2c47eebf183fa25586075c751dd
+  - ref: refs/heads/for-mfd-next
+    old: 8578da01e24467d7ccb467ca766dcd530dc3227c
+    new: 5910b1b8135a7a92caa4e69ccb4bcf89c70a3023
