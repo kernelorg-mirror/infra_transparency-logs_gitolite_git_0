@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mbroz/linux
-Date: Thu, 16 Mar 2017 14:17:40 -0000
-Message-Id: <160434009583.22617.13165237313211007173@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 16 Mar 2017 14:19:17 -0000
+Message-Id: <160434009594.22617.4823615997414132415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/linux/kernel/git/mbroz/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/dm-crypt-4k-sector
-    old: 536dae0abb1a324c91a32d0ff5c223cee68669e4
-    new: 334f83ee325862e57f3f3c8fc33f0d32c364526d
+  - ref: refs/tags/for_autotest
+    old: 13e22c22c5459ba76a7ad1a3992ae0eccaf24f69
+    new: 979e57283bf4d66f526a6658fbf2a4ac8f6546b6
+  - ref: refs/tags/for_autotest_next
+    old: 13e22c22c5459ba76a7ad1a3992ae0eccaf24f69
+    new: 979e57283bf4d66f526a6658fbf2a4ac8f6546b6
+  - ref: refs/tags/for_upstream
+    old: 13e22c22c5459ba76a7ad1a3992ae0eccaf24f69
+    new: 979e57283bf4d66f526a6658fbf2a4ac8f6546b6
