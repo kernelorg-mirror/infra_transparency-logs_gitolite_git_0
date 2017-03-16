@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 16 Mar 2017 22:17:17 -0000
-Message-Id: <160434010222.22617.1164698199830387142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 16 Mar 2017 22:20:24 -0000
+Message-Id: <160434010229.22617.16188241064771795194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: e7cb4b680e2e3532db6b205c275384d05aabf3c2
-    new: d031e6815a96d587bb66e4becca7f61531644d13
+    old: 8f3dbfd79ed9ef9770305a7cc4e13dfd31ad2cd0
+    new: b124f413323e90398b868a9848e63149d0fed8ce
