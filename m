@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-htmldocs
-Date: Thu, 16 Mar 2017 22:11:17 -0000
-Message-Id: <160434010206.22617.10566388527582681950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Thu, 16 Mar 2017 22:13:46 -0000
+Message-Id: <160434010214.22617.1690787422120532478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-htmldocs
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/master
-    old: 3c018b0fd927ba2f579334e7a99028cb38f14172
-    new: fe1f8a0cb581e500a90f33b456678567befe763d
+  - ref: refs/heads/v4.4-rt-rebase
+    old: ed655923127de34adc7c5aa961293e71076f1cd9
+    new: 22f061d964377a124fc5280844f31aeb948a272a
