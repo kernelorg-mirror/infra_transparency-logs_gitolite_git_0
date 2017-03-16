@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 16 Mar 2017 10:24:29 -0000
-Message-Id: <160434009256.22617.7007467168648060959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 16 Mar 2017 10:56:29 -0000
+Message-Id: <160434009267.22617.6888228652487658698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for_testing
-    old: 378d96034cfd7ae36f8b095c711ed4e17602b80a
-    new: 3a7907e42358ea366690fc28fc4b477a250e8822
+  - ref: refs/heads/renesas/topic/sdhi-dma-sync-v3
+    old: 0000000000000000000000000000000000000000
+    new: 1309db3202ae35b0372f414dbc50ad6889027b5e
