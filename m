@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 16 Mar 2017 22:38:03 -0000
-Message-Id: <160434010237.22617.590890625658175742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Thu, 16 Mar 2017 22:52:02 -0000
+Message-Id: <160434010245.22617.6668065763054916512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/rawhide
-    old: 73893c289ed7631cc7f300d3232ae847eed31c92
-    new: 21721d45a8459e2b40db588be5ac3857eb4574c5
-  - ref: refs/tags/kernel-4.11.0-0.rc2.git3.1.fc27
-    old: 0000000000000000000000000000000000000000
-    new: 21721d45a8459e2b40db588be5ac3857eb4574c5
+  - ref: refs/heads/for-next
+    old: fe7b920e45af6315bf440bfc80047b361e944a70
+    new: fec6696b0769fe0ce0f078437684aaaaa01b72a5
