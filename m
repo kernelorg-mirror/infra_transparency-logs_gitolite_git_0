@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 16 Mar 2017 13:41:45 -0000
-Message-Id: <160434009461.22617.6591012046803988143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 16 Mar 2017 13:42:16 -0000
+Message-Id: <160434009469.22617.12429055508686671976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/topic/renesas-cpg-mssr-reset-dts-v2
-    old: 0000000000000000000000000000000000000000
-    new: c72721beedc576d56aaecefee94533c2df3527bb
+  - ref: refs/heads/dm-4.11
+    old: 2664f3c94abc7181171b7c05b2aaa76ea7d9d613
+    new: f1a880a93baaadb14c10a348fd199f1cdb6bcccd
