@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 16 Mar 2017 16:06:26 -0000
-Message-Id: <160434009743.22617.13795054622951281562@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc-utils
+Date: Thu, 16 Mar 2017 16:11:38 -0000
+Message-Id: <160434009749.22617.15374104939929219102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc-utils
 changes:
   - ref: refs/heads/master
-    old: 065f3e4951f11701729ad310ca0b610f61d91e2a
-    new: 69eea5a4ab9c705496e912b55a9d312325de19e6
+    old: 2cb6695e8dec00d887bdd5309d1b57d836fcd214
+    new: 34a954b87c5a90774aa969590be79f7fb913db6c
