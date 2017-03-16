@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 16 Mar 2017 03:50:02 -0000
-Message-Id: <160434008830.22617.6651395777000230506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
+Date: Thu, 16 Mar 2017 04:49:44 -0000
+Message-Id: <160434008845.22617.4316840868181878362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/pm
 changes:
-  - ref: refs/heads/master
-    old: 95422dec6bd4a7c57444743f7b1bb375335a6298
-    new: 69eea5a4ab9c705496e912b55a9d312325de19e6
+  - ref: refs/heads/thermal/cooling
+    old: 066febb2a69a476d50a04743466acd297746968b
+    new: 57676b8e5f4e21ae1645b8cc2a2ddb5f059262bc
