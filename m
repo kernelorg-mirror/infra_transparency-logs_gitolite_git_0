@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 17 Mar 2017 08:03:21 -0000
-Message-Id: <160434010756.22617.3258103274334151852@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 17 Mar 2017 08:29:28 -0000
+Message-Id: <160434010769.22617.17926101308133453857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/next
-    old: 7aa9172fe38521172cecb44f193972716360f492
-    new: 5aa25d971ab43847ce278e139366a46f78ff78f9
+  - ref: refs/heads/fixes
+    old: 0043c1dfbec7b6e2427409059b05347d6f51aa9f
+    new: 2cd29f2387be70de9feb4c9f8dbc7c0bd55748ce
