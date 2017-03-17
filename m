@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 17 Mar 2017 21:26:39 -0000
-Message-Id: <160434011470.22617.7420511974310851820@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 17 Mar 2017 21:54:25 -0000
+Message-Id: <160434011480.22617.2023380242089400901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: 92461f5d723037530c1f36cce93640770037812c
-    new: 47e6fb4212d09f325c0847d05985dd3d71553095
-  - ref: refs/heads/master
-    old: 2e2a0db8c88d47123d3dd29d46eba12c26f71149
-    new: 4c3362f44980aba8e1e69cd6970effbd9f17dc69
-  - ref: refs/heads/next
-    old: 2e2a0db8c88d47123d3dd29d46eba12c26f71149
-    new: 4c3362f44980aba8e1e69cd6970effbd9f17dc69
+  - ref: refs/heads/topic/cs35l35
+    old: bfe41c678d49f440de3ae80b945f7f94d5dbd340
+    new: 5d3d0ad688eacf9567d7d67a5eec3c436cc1064c
