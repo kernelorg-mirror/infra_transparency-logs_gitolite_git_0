@@ -1,16 +1,61 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 17 Mar 2017 00:23:07 -0000
-Message-Id: <160434010368.22617.17852233922294799788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 17 Mar 2017 00:29:05 -0000
+Message-Id: <160434010378.22617.3217653775859248446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 5ad45f7cfe7cbdc38cd3ea70587f7ff7c13f7407
-    new: 64d77f61c0c2fa6b1aa4820261943fc136a1b31e
+  - ref: refs/heads/v3.12-rt-rebase
+    old: 65c84a38e3fcb76dd91da0b5acdbf8e526204a7f
+    new: 77dd3c53b1a23ce047419689873b7e3b934d2fc1
+  - ref: refs/tags/v3.12.71
+    old: 0000000000000000000000000000000000000000
+    new: f3bcadf9ab42790cd848faa1296bb1c1522f3efd
+  - ref: refs/tags/v3.12.71-rt96
+    old: 0000000000000000000000000000000000000000
+    new: 1c7ae4f5dc3841c96c3123915904d306b3e669f4
+  - ref: refs/tags/v3.12.71-rt96-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 86aa5cbb6ae614db5a0b2e0bb29346a02f36b139
+  - ref: refs/tags/v4.1.39
+    old: 0000000000000000000000000000000000000000
+    new: 0826d6079992ed0ce51b6ef925c99d5db50f5b37
+  - ref: refs/tags/v4.10.2
+    old: 0000000000000000000000000000000000000000
+    new: ea44956652602cd960c730bd5ef1175b43992139
+  - ref: refs/tags/v4.10.3
+    old: 0000000000000000000000000000000000000000
+    new: fce9e09a7bd48155f430b4b9c90a1c3f0b598117
+  - ref: refs/tags/v4.11-rc2
+    old: 0000000000000000000000000000000000000000
+    new: c76a1ee152bc8a85ee33acebc48d0db1fafddb0c
+  - ref: refs/tags/v4.4.51-rt64
+    old: 0000000000000000000000000000000000000000
+    new: 2534820c6718816694c2fe3e50f756d4c39e7c57
+  - ref: refs/tags/v4.4.52-rt65
+    old: 0000000000000000000000000000000000000000
+    new: cc5f942de0c4395f2779d50d49d2f5f31af87479
+  - ref: refs/tags/v4.4.53
+    old: 0000000000000000000000000000000000000000
+    new: a349ae38a2ee04eec57c0bff5b1e9425ecd95fc4
+  - ref: refs/tags/v4.4.53-rt66
+    old: 0000000000000000000000000000000000000000
+    new: dd3b7649a71c8a7220212cb04f71a778256dad08
+  - ref: refs/tags/v4.4.53-rt66-rebase
+    old: 0000000000000000000000000000000000000000
+    new: b4e0558a4bd44b92d1ff7176159eb96e9c813a6c
+  - ref: refs/tags/v4.4.54
+    old: 0000000000000000000000000000000000000000
+    new: 37e295d2f9bde2a2e891af4e0996968f4bc811b6
+  - ref: refs/tags/v4.9.14
+    old: 0000000000000000000000000000000000000000
+    new: 511d28a6ef036e40c4a24e87f27c6bee71e8b0cd
+  - ref: refs/tags/v4.9.15
+    old: 0000000000000000000000000000000000000000
+    new: bf58b8bc2918f3c35d15dac3132a21ac9bcdf005
