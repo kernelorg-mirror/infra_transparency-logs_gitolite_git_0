@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Fri, 17 Mar 2017 17:41:28 -0000
-Message-Id: <160434011162.22617.125819157503718871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 17 Mar 2017 17:42:20 -0000
+Message-Id: <160434011170.22617.2334817458460863369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/notes/stable
-    old: ef6ccb8da29250717cc09fee9d6207d8ddf22805
-    new: 6d74b09376a868e2c21c8ad3394eb50ab81a4392
+  - ref: refs/heads/timers/core
+    old: f5e38e7c86427bd7c01b259a9655cb6a9aba5cb7
+    new: 016da20148a1692e34d35d1f1787400a2a2d2c58
