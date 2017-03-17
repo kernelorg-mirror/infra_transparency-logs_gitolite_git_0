@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/julia/linux-stable-rt
-Date: Fri, 17 Mar 2017 15:39:06 -0000
-Message-Id: <160434011041.22617.16693257711874505900@gitolite.kernel.org>
+Date: Fri, 17 Mar 2017 16:01:06 -0000
+Message-Id: <160434011050.22617.5818148108735334598@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: julia
 repo: pub/scm/linux/kernel/git/julia/linux-stable-rt
 changes:
-  - ref: refs/tags/v4.1.39-rt47-rebase
-    old: 0000000000000000000000000000000000000000
-    new: d7b0f0bac02900a72f674ded2c1be3a11d71473d
+  - ref: refs/heads/v4.1-rt
+    old: d7e24898bcc13308fa03b62c9c8198d86ec2349c
+    new: 03b7cf0c69b534704760b7bd0bb83aca338813d4
