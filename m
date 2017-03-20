@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Mon, 20 Mar 2017 17:00:58 -0000
-Message-Id: <160434013124.22617.14938375393054017730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Mon, 20 Mar 2017 17:15:52 -0000
+Message-Id: <160434013135.22617.8048446338503619051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/pinctrl/samsung
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/fixes
-    old: 0000000000000000000000000000000000000000
-    new: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
+  - ref: refs/heads/master
+    old: 0db70c59e13bd973bd356203d6849f555fd3e66b
+    new: 3e14fd0411e2719cd31c10dff47b403c30e5e3e6
