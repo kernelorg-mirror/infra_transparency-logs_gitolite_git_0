@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 20 Mar 2017 09:57:23 -0000
-Message-Id: <160434012666.22617.4342786274601769050@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Mon, 20 Mar 2017 10:04:09 -0000
+Message-Id: <160434012673.22617.8883158444887559999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/tags/v4.11-rc3
+  - ref: refs/tags/sunxi-fixes-for-4.11
     old: 0000000000000000000000000000000000000000
-    new: 6b0b7bb1a7f968e2f4965d5f6d17b8970b29897e
+    new: 5f1f8d34cecb81b417c40661a6b1f3ec983dc0e3
