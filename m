@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 20 Mar 2017 11:56:55 -0000
-Message-Id: <160434012804.22617.10911160566897394432@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 20 Mar 2017 11:58:21 -0000
+Message-Id: <160434012814.22617.3636640460986188295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/v4.11-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 4314d82b9e7401b130537174f9c89984425113f8
-  - ref: refs/tags/v4.11-rc2
-    old: 0000000000000000000000000000000000000000
-    new: c76a1ee152bc8a85ee33acebc48d0db1fafddb0c
-  - ref: refs/tags/v4.11-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 6b0b7bb1a7f968e2f4965d5f6d17b8970b29897e
+  - ref: refs/heads/imx/dt
+    old: 87f3b3647300e6bdab8ba98e214cb542455f910d
+    new: f15977fe82d453c0dd40ad5769ec919691f66e37
+  - ref: refs/heads/imx/soc
+    old: 55edcbb2db3a41c1520425b84c620286f4e5e394
+    new: 901f26bce64a96bd9d038fda3604bd0ab1098c3b
