@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 21 Mar 2017 20:13:01 -0000
-Message-Id: <160434014705.22617.13635005744855859759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Tue, 21 Mar 2017 20:34:24 -0000
+Message-Id: <160434014715.22617.9611560483261107596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/master
-    old: 97da3854c526d3a6ee05c849c96e48d21527606c
-    new: 1f02071358301e376f5a54e40531db37a1d7c7ab
+  - ref: refs/heads/gic-optimize-v2
+    old: 0000000000000000000000000000000000000000
+    new: c117b20ad71e870e0f0816400d0e26725682514a
