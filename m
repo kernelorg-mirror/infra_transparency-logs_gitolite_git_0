@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 21 Mar 2017 13:54:21 -0000
-Message-Id: <160434014243.22617.16840982560462425309@gitolite.kernel.org>
+Date: Tue, 21 Mar 2017 14:00:15 -0000
+Message-Id: <160434014255.22617.930854573029554774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: jikos
 repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/for-4.12/hid-core-null-state-handling
-    old: 3f3752705dbd50b66b66ad7b4d54fe33d2f746ed
-    new: c3883fe06488a483658ba5d849b70e49bee15e7c
   - ref: refs/heads/for-next
-    old: 04da5e68528b6f86b968555d008cf101d4e5dcf0
-    new: 6454d36f2f0767f559465026147375da7a7bfed9
+    old: 6454d36f2f0767f559465026147375da7a7bfed9
+    new: 4953935f22968ee8b77ffe04eabc693d6f0bb7fe
+  - ref: refs/heads/for-4.12/nuke-no-init-reports-quirk
+    old: 0000000000000000000000000000000000000000
+    new: 9143059fafd4eebed2d43ffb5455178d4010e60a
