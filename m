@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 21 Mar 2017 14:00:15 -0000
-Message-Id: <160434014255.22617.930854573029554774@gitolite.kernel.org>
+Date: Tue, 21 Mar 2017 14:04:13 -0000
+Message-Id: <160434014266.22617.13294162537109199326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,8 +12,8 @@ user: jikos
 repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
   - ref: refs/heads/for-next
-    old: 6454d36f2f0767f559465026147375da7a7bfed9
-    new: 4953935f22968ee8b77ffe04eabc693d6f0bb7fe
-  - ref: refs/heads/for-4.12/nuke-no-init-reports-quirk
+    old: 4953935f22968ee8b77ffe04eabc693d6f0bb7fe
+    new: 61c00b1c8c4d0df39159112513b6ea23c5feb2a4
+  - ref: refs/heads/for-4.12/accutouch
     old: 0000000000000000000000000000000000000000
-    new: 9143059fafd4eebed2d43ffb5455178d4010e60a
+    new: c846fe9ce90a5ab0329de7f08d7523fb58c1251e
