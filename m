@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 21 Mar 2017 16:44:41 -0000
-Message-Id: <160434014464.22617.13354833640939701394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 21 Mar 2017 16:50:01 -0000
+Message-Id: <160434014476.22617.609288476415386495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/timers/errata-rework
-    old: 317327df79aeca1621758debe2c4c07f97f43f68
-    new: 68fedd693bbdf8601667302ee12e677e50fe06d8
+  - ref: refs/heads/for-4.12/block
+    old: 97da3854c526d3a6ee05c849c96e48d21527606c
+    new: 34dbad5d26e2f4b88e60f0e9ad03f99480802812
+  - ref: refs/heads/for-next
+    old: d111d2a90084262b7cf5a0545ac4b5d7b6dea7c0
+    new: 34dbad5d26e2f4b88e60f0e9ad03f99480802812
