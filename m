@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 21 Mar 2017 14:39:33 -0000
-Message-Id: <160434014376.22617.3928286960815544587@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 21 Mar 2017 14:50:02 -0000
+Message-Id: <160434014383.22617.4903515736754269701@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/topic/gen3-latest
-    old: b7ff6f31015c0f217a744aaa58aef31c29915d60
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-4.12/block
+    old: 0000000000000000000000000000000000000000
+    new: 1be63cf0d1f4f3ac6f40b21e4ec99618323cb8d7
