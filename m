@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 21 Mar 2017 14:38:09 -0000
-Message-Id: <160434014357.22617.2248104243997265971@gitolite.kernel.org>
+Date: Tue, 21 Mar 2017 14:39:02 -0000
+Message-Id: <160434014369.22617.9833402513112296431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,24 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: b7ff6f31015c0f217a744aaa58aef31c29915d60
-    new: 79fc9ca85c2346ebb1865659f1b83f28a8625b14
-  - ref: refs/tags/renesas-drivers-2017-03-21-v4.11-rc3
+  - ref: refs/heads/clk-renesas-for-v4.12
+    old: 6c8a9312946374947287ac1bd3b94aba850a5d1f
+    new: cecbe87d73006cb321dec79b349e3fefd1a80962
+  - ref: refs/heads/sh-pfc-for-v4.12
     old: 0000000000000000000000000000000000000000
-    new: 202490d46a07f716aca6d98e90aaafa1b92454a6
-  - ref: refs/tags/renesas-devel-20170321-v4.11-rc3
+    new: 3091ae775fae17084013021d01513bc1ad274e6a
+  - ref: refs/heads/topic/rza1-pfc-gpio-v2
     old: 0000000000000000000000000000000000000000
-    new: 84e1fe20798152a842f7e494cf02cbc27f4db9ee
-  - ref: refs/tags/v4.11-rc3
+    new: 354c11bd73475f6d067d808fae97a19d602bdd46
+  - ref: refs/heads/topic/ipmmu-multi-arch-v7
     old: 0000000000000000000000000000000000000000
-    new: 6b0b7bb1a7f968e2f4965d5f6d17b8970b29897e
+    new: 4c1efe0770a2ed273355455b45324bf4564b14d9
+  - ref: refs/heads/topic/r8a7795-ipmmu-v3
+    old: 0000000000000000000000000000000000000000
+    new: 13b98c27b2aa208df4eb7e4c48412fc029c36e78
+  - ref: refs/heads/topic/r8a7796-ipmmu-v3
+    old: 0000000000000000000000000000000000000000
+    new: 1a9cdae0a23b5aa6fd44eb5d6679034017737814
+  - ref: refs/heads/topic/r8a7795-ipmmu-integration-v3
+    old: 0000000000000000000000000000000000000000
+    new: 74ac868faa546ba70a7cc9299b6764462e9e8d01
