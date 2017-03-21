@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 21 Mar 2017 08:31:11 -0000
-Message-Id: <160434013950.22617.17794825076918650365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 21 Mar 2017 08:55:29 -0000
+Message-Id: <160434013961.22617.5297056994310655288@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: maz
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/tags/v4.11-rc3-dts
-    old: 0000000000000000000000000000000000000000
-    new: 17ab9ba334b20d9c96aafdbf9121ebf027f72e62
+  - ref: refs/heads/master
+    old: 955a3fc6d2a1c11d6d00bce4f3816100ce0530cf
+    new: 64aed5b50754092df341f1523331552d5371f1c7
