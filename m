@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-n900
-Date: Tue, 21 Mar 2017 22:21:07 -0000
-Message-Id: <160434014906.22617.14153393236901411707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 21 Mar 2017 22:26:18 -0000
+Message-Id: <160434014915.22617.1066760814417601860@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-n900
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/nokia-bt-serdev-v2
-    old: 0000000000000000000000000000000000000000
-    new: d63d54a28a57f94a8d3edfd01b18f8fde1a9d0aa
+  - ref: refs/heads/master
+    old: 8a0f5ccfb33b0b8b51de65b7b3bf342ba10b4fb6
+    new: 7df9c24625b9981779afb8fcdbe2bb4765e61147
