@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Wed, 22 Mar 2017 01:28:15 -0000
-Message-Id: <160434015189.22617.7157918034898281415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 22 Mar 2017 01:30:35 -0000
+Message-Id: <160434015199.22617.9238000824080454249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/tip/x86/ftrace
-    old: 7506fa66bcd267c587b43d39f9fc9acb48925b5a
-    new: e086b1da846b8e53f4de11e38d02d05b1ec5db58
+  - ref: refs/heads/master
+    old: 9549c6c872beee08ddb5bb92715bfde3b7161a88
+    new: f9fe1c12d126f9887441fa5bb165046f30ddd4b5
