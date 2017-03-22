@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Wed, 22 Mar 2017 12:20:23 -0000
-Message-Id: <160434015737.22617.7655342596792323241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Wed, 22 Mar 2017 12:34:36 -0000
+Message-Id: <160434015745.22617.225643025185497961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/release/LinuxCore26
-    old: 83e75fe5550df2169fbe077229da512c74944bbe
-    new: 67e0aa18a05fe93d6a07fe11d8948519a97aebcf
+  - ref: refs/heads/master
+    old: a411270f33bcf41d6604831ed192d9f0f01e6a40
+    new: b940b579a839eb4efa00d91e6453feb8c9871e36
