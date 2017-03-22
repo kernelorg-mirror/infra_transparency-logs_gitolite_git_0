@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Wed, 22 Mar 2017 17:30:00 -0000
-Message-Id: <160434016165.22617.7057877316675929264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 22 Mar 2017 17:32:23 -0000
+Message-Id: <160434016172.22617.11579945276434185605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/pinctrl/samsung
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
-    new: 84b90e0cabf6b71a1d6292fbe936f669328a3881
+    old: 592d42ac7fd36408979e09bf2f170f2595dab7b8
+    new: 7ada7ca562714632d0fc9abb24e27cab67bdbf0d
