@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 22 Mar 2017 18:15:28 -0000
-Message-Id: <160434016280.22617.6848137193108746219@gitolite.kernel.org>
+Date: Wed, 22 Mar 2017 18:15:32 -0000
+Message-Id: <160434016287.22617.9796038429172067407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: khilman
 repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 92a7cffba72024c4eb69f1dab154c557bca49acb
+  - ref: refs/heads/v4.12/dt64
+    old: 580c3d0e4dd56928d9d2f1c8b40b4da99be56d86
+    new: 0000000000000000000000000000000000000000
