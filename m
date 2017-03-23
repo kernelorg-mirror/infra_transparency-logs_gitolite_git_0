@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 23 Mar 2017 18:16:02 -0000
-Message-Id: <160434017839.22617.9552253165180640428@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Thu, 23 Mar 2017 18:26:08 -0000
+Message-Id: <160434017849.22617.4703075586196460164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/locking/core
-    old: e6790e4b5d5e97dc287f3496dd2cf2dbabdfdb35
-    new: 56222b212e8edb1cf51f5dd73ff645809b082b40
+  - ref: refs/heads/for_next
+    old: 6c71100db53e4a0bc0cefce7d9180f5ec10f0f27
+    new: ab4949640d6674b617b314ad3c2c00353304bab9
