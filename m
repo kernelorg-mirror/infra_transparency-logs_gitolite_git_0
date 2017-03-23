@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 23 Mar 2017 14:37:48 -0000
-Message-Id: <160434017599.22617.1264046429544504172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Thu, 23 Mar 2017 14:44:04 -0000
+Message-Id: <160434017607.22617.13798661850224370861@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/f24
-    old: 2e8ae06fa66ccbd28923318cbb2aaec236a6b64f
-    new: 8393e91ea7f3bb0e64cffdc911403378e87cf136
-  - ref: refs/tags/kernel-4.9.17-100.fc24
-    old: 0000000000000000000000000000000000000000
-    new: 8393e91ea7f3bb0e64cffdc911403378e87cf136
+  - ref: refs/heads/master
+    old: bf7ba5a8df0db48a3a46452bac7542cd17dbf8fc
+    new: d1707c5458bc14436594ce55a58c8f1445e0d82d
