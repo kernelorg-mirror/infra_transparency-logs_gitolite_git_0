@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Thu, 23 Mar 2017 19:35:23 -0000
-Message-Id: <160434018011.22617.2347835081311939578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 23 Mar 2017 19:37:17 -0000
+Message-Id: <160434018019.22617.8955393736470003001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/v4.12/drivers
-    old: 0000000000000000000000000000000000000000
-    new: 7a9bc330df9b8fb3245d50a198b5c6d4d634b06f
+  - ref: refs/heads/for-next
+    old: ac572452156963588b285049ba3895bef0f17642
+    new: f4363d810767fcbd0aaad2e1d456be5d76bf54eb
