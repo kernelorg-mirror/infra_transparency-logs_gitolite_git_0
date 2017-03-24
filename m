@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 24 Mar 2017 11:29:25 -0000
-Message-Id: <160434018872.22617.12780342567698911039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 24 Mar 2017 11:31:18 -0000
+Message-Id: <160434018883.22617.10314927210919414461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/iommu-fixes-v4.11-rc3
+  - ref: refs/heads/f26
+    old: f1698737ab3da6c67492486d90b441b33665b8d8
+    new: 83ba8799a08f87c718b78d4e3de84fd15d0ed863
+  - ref: refs/tags/kernel-4.11.0-0.rc3.git0.2.fc26
     old: 0000000000000000000000000000000000000000
-    new: ad9436ef5a1549555027fbcc18e9d0416472243a
-  - ref: refs/tags/v4.11-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 4314d82b9e7401b130537174f9c89984425113f8
-  - ref: refs/tags/v4.11-rc2
-    old: 0000000000000000000000000000000000000000
-    new: c76a1ee152bc8a85ee33acebc48d0db1fafddb0c
-  - ref: refs/tags/v4.11-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 6b0b7bb1a7f968e2f4965d5f6d17b8970b29897e
+    new: 83ba8799a08f87c718b78d4e3de84fd15d0ed863
