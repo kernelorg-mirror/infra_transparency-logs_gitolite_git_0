@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kup/kup
-Date: Fri, 24 Mar 2017 21:37:50 -0000
-Message-Id: <160434019915.22617.513337527681736118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 24 Mar 2017 21:39:14 -0000
+Message-Id: <160434019926.22617.10738263722382322303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mricon
-repo: pub/scm/utils/kup/kup
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 41b632d221eccbb8fec70e7bdb8f1ebeced98f15
-    new: 6dbcf542d73e075e08a83af2310bd185eedc4b40
+  - ref: refs/heads/kspp/verify-user_ds
+    old: 4efc14e0949aba0337333c7fdfb521a31f49939f
+    new: 48ce9dc863952476be174e23c1198adc9c54ad9a
