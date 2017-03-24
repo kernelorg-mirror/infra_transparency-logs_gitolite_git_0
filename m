@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Fri, 24 Mar 2017 19:52:05 -0000
-Message-Id: <160434019664.22617.4609141310370214153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 24 Mar 2017 19:54:50 -0000
+Message-Id: <160434019674.22617.17246444166894369757@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/togreg
-    old: c831c583f8d93185928096b6f3e4735c013f1969
-    new: 66893ea3757ceb2a95b57ac0fec6632003155f5b
+  - ref: refs/heads/dm-4.12
+    old: b5d0311b4292750614c1b86d18059e7b9d87c500
+    new: ff3af92b4461be773337111daea80bb91b2cd545
