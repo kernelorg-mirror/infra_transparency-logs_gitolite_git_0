@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Fri, 24 Mar 2017 13:06:26 -0000
-Message-Id: <160434018935.22617.14079310052249213147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 24 Mar 2017 13:06:50 -0000
+Message-Id: <160434018944.22617.2864762491407678085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/perf/rdt_2
-    old: 0000000000000000000000000000000000000000
-    new: 78017853ca73abe2437190bdfee8f33f0edbf519
+  - ref: refs/heads/devel
+    old: 7477e137dcfdf259123815d0e0b02738840ea71e
+    new: 0e3cb6ee386f384a9131f0c7db52a0a961d2ded9
