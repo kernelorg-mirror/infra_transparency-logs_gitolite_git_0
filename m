@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 24 Mar 2017 17:02:55 -0000
-Message-Id: <160434019339.22617.9797151864929622739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 24 Mar 2017 17:09:17 -0000
+Message-Id: <160434019346.22617.14330466343046715200@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/for-next
-    old: a0dbe84dd5ddfb46fce50e5b5f5cf3a9b6b11275
-    new: d0c2152bb96e62aaf5968654dc525f732fac1ae8
+  - ref: refs/heads/ftrace/core
+    old: ef75d0f4b274c52c01483b0b35c13f95e94959af
+    new: 78a488476a7266d31fd99e23319264d94c23271f
