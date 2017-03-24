@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 24 Mar 2017 15:02:51 -0000
-Message-Id: <160434019090.22617.14066282498524807422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 24 Mar 2017 15:03:06 -0000
+Message-Id: <160434019100.22617.8217269833018020014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 9b72fe912baab7cfc5e1fb1c0d06393808773515
-    new: 7ca7babfd27ffd1155b52d79be19e25d0a88d627
+  - ref: refs/heads/master
+    old: c21099ae5a594ee01cd05792781693ad76110cb8
+    new: f8478a2953e20d62049db517c9b868061767a1c6
