@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Sat, 25 Mar 2017 21:11:36 -0000
-Message-Id: <160434020506.22617.12977679520632856859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Sat, 25 Mar 2017 21:38:05 -0000
+Message-Id: <160434020514.22617.8593250615512718099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/master
-    old: 988cec2fc2a07ebecf6157673f0548456ac9b8c7
-    new: b3b0cbb0455bc6edcbea320c2afe971e50bdd21c
+  - ref: refs/heads/dev
+    old: 14ae5f6a5dbed51088831d43a9ea218a9939e8f9
+    new: d67d64f423147cf4fe8212658255e1160a4ef02c
