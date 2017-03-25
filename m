@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Sat, 25 Mar 2017 03:50:38 -0000
-Message-Id: <160434020257.22617.9714183429549709203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Sat, 25 Mar 2017 04:01:21 -0000
+Message-Id: <160434020267.22617.15340100062981376867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
   - ref: refs/heads/master
-    old: 13a8cd191a2b470cfd435b3b57dbd21aa65ff78c
-    new: 43a6684519ab0a6c52024b5e25322476cabad893
+    old: b0fe96dec90f51d67fd1ed0b75e545bcbf6bafdf
+    new: 36ee712b0fbcb7cdea291618b2ab2c5c1aab6725
