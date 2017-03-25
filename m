@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Sat, 25 Mar 2017 00:58:37 -0000
-Message-Id: <160434020150.22617.13675363969895019274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Sat, 25 Mar 2017 01:05:03 -0000
+Message-Id: <160434020160.22617.13966025546571577933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/clk-fixes-for-linus
-    old: 1107e0d09575d593b901cb6a0f8e190d576445a3
-    new: 15cbd31cf8e24d2c95cf3f53f89ed967e5397fe8
+  - ref: refs/heads/perf/core
+    old: 8bc82f4c41ff53defe606558545dd2ddf9889e2c
+    new: a2925ada3e64e713664683cbccac7bb8531c078f
