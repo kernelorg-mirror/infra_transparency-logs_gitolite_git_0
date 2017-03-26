@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 26 Mar 2017 01:43:58 -0000
-Message-Id: <160434020650.22617.16374707692632883588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sun, 26 Mar 2017 01:53:14 -0000
+Message-Id: <160434020658.22617.7939989588059404270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/ext4_for_linus_stable
+  - ref: refs/heads/untested-uaccess
     old: 0000000000000000000000000000000000000000
-    new: 088159bd16037f821ef68d8697369c3d6bd775d9
+    new: e4c5cc79ec8eab6bc3e74d9994b33f368f137223
