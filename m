@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 27 Mar 2017 15:25:48 -0000
-Message-Id: <160434022365.22617.8075949329556031281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 27 Mar 2017 15:26:27 -0000
+Message-Id: <160434022373.22617.11663421624392037678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/at91-soc
-    old: bb40d78614e8cd06d80d29589dd49efce0b5c86f
-    new: 7e45c1e22356fb5502b34908b9779cf38fde8f78
+  - ref: refs/heads/for-next
+    old: 74dfe8b17a528d17d06076cfae6b6a2d49472ad8
+    new: e68966e4f52e833b8bbb5f5e1bfc19fca46fc483
