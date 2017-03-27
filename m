@@ -1,37 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Mon, 27 Mar 2017 11:45:46 -0000
-Message-Id: <160434022070.22617.10136689816316241681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Mon, 27 Mar 2017 11:46:39 -0000
+Message-Id: <160434022078.22617.14829703563900286114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/tags/v4.9.14
+  - ref: refs/heads/sunxi/clk-fixes-for-4.11
+    old: 59653d130413a43d01625a7eecbc217c1ed5df2b
+    new: d054a839a0986136374d49f9f9fbc264abae9c4c
+  - ref: refs/heads/sunxi/dt-for-4.12
+    old: 9cebaa93f1548ef8aca3ec9eb42674f5824749a3
+    new: b9f4bc3031ff0b84d2c6273f2015caa01a2f8d2f
+  - ref: refs/heads/sunxi/for-next
+    old: f42634b3dcde867b651c25b966c77f2376bf5948
+    new: 99d98d1b3e3d03107f975b0ed2cb093b9518d46f
+  - ref: refs/heads/sunxi/dt-split-common-for-4.12
     old: 0000000000000000000000000000000000000000
-    new: 511d28a6ef036e40c4a24e87f27c6bee71e8b0cd
-  - ref: refs/tags/v4.9.15
+    new: da89e1d5cbafe9fac6325867e609cc4d2b681e84
+  - ref: refs/heads/sunxi/dt-split-h3-for-4.12
     old: 0000000000000000000000000000000000000000
-    new: bf58b8bc2918f3c35d15dac3132a21ac9bcdf005
-  - ref: refs/tags/v4.9.16
+    new: 72897fa31fcf6222a11c6ebb0bcca25628bb1f7c
+  - ref: refs/heads/sunxi/dt-split-h5-for-4.12
     old: 0000000000000000000000000000000000000000
-    new: 9796eca106f8d9f3387296f5587e083943cb70d4
-  - ref: refs/tags/v4.9.17
-    old: 0000000000000000000000000000000000000000
-    new: 56c995449be94ac2f79a6fa97c81a4d4db8b9815
-  - ref: refs/tags/v4.9.18
-    old: 0000000000000000000000000000000000000000
-    new: 612cdb231707158eb7365a95c4c654e5643ffb80
-  - ref: refs/tags/v4.9.18-rt13
-    old: 0000000000000000000000000000000000000000
-    new: 85ef324e8be10ff9cd2c95abe4578cbd3ef841b1
-  - ref: refs/tags/v4.9.18-rt13-patches
-    old: 0000000000000000000000000000000000000000
-    new: dea23f9800291165eaf105dff87b9911b69d1c9f
-  - ref: refs/tags/v4.9.18-rt13-rebase
-    old: 0000000000000000000000000000000000000000
-    new: ef24adf3b6d3175d1fb114a3c0955742b00d6712
+    new: 5313ea66a458bdbd1077a3b9366efba64daa699d
