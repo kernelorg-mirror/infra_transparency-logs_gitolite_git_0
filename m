@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 27 Mar 2017 07:24:58 -0000
-Message-Id: <160434021574.22617.3693218846974038697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Mon, 27 Mar 2017 07:33:26 -0000
+Message-Id: <160434021582.22617.8134791097085228371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/staging-testing
-    old: 1c816bad41fea5470e8077ae4e661f3f9b5ada64
-    new: bcbd37e063c129d912adb3e4a5fb37535bb983d8
+  - ref: refs/heads/devel
+    old: a0b028597d592038ff46b7a14bcc7f7a4c4ed81d
+    new: 350992348aaebeaef234bd89844de38902db9f59
