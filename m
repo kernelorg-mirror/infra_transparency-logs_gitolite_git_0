@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Mon, 27 Mar 2017 12:29:31 -0000
-Message-Id: <160434022213.22617.13110254305622238135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Mon, 27 Mar 2017 12:31:45 -0000
+Message-Id: <160434022220.22617.6123459063434112376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/tags/v4.11-rc4
+  - ref: refs/heads/mm-pagealloc-revert-noirq-v1r1
     old: 0000000000000000000000000000000000000000
-    new: 56071a8c579258685faa4f8f7a67643dfee3042d
+    new: 29428da43cdd00e827be5ef0e5ff8a8f13733b9c
