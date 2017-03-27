@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Mon, 27 Mar 2017 19:04:21 -0000
-Message-Id: <160434022716.22617.17145784636311083957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 27 Mar 2017 19:10:31 -0000
+Message-Id: <160434022728.22617.13330962784371201120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 1ad45a9bc4e0cd5a6e6fb0e6c5d35d6c87f14c76
-    new: 0bb0c10500ba634216238c40e1eeddce92b4d488
+  - ref: refs/heads/perf/core
+    old: a2925ada3e64e713664683cbccac7bb8531c078f
+    new: cbc8bc80ea89c28f2fd4cfc4fb2bd932c59e49aa
