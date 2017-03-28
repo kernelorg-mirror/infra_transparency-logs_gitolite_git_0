@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Tue, 28 Mar 2017 11:13:32 -0000
-Message-Id: <160434023679.22617.4564411892814210524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 28 Mar 2017 11:22:29 -0000
+Message-Id: <160434023687.22617.12324752613624189953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/v4.9.18-rt14
-    old: 0000000000000000000000000000000000000000
-    new: 97c37fb189ebb2e20e7abe7af85e9691eb936aa9
-  - ref: refs/tags/v4.9.18-rt14-patches
-    old: 0000000000000000000000000000000000000000
-    new: 5edf59b7972d683dd62c0977b09bd0ef086177ca
-  - ref: refs/tags/v4.9.18-rt14-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 36b87e898bc4d4e6b2b618766fba82ee5f8459cc
+  - ref: refs/heads/extcon-test
+    old: b741532268b4a6206deec8d054d0ce384fb0b7e7
+    new: 39e0d1ae32b41d3cab5edab40c7631e3fcb4306e
