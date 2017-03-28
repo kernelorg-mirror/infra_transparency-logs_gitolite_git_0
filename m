@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Tue, 28 Mar 2017 22:05:04 -0000
-Message-Id: <160434024790.22617.1499162747813022111@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Tue, 28 Mar 2017 22:09:11 -0000
+Message-Id: <160434024801.22617.2997306058401428135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/master
-    old: 4df27b03ae9879a2302113cf9fab28ada232d9bf
-    new: f7d70d84db4fe247d9c959ec3662d3a87ca79322
+  - ref: refs/heads/irqs-to-user-v3
+    old: 8edcb443a93571402d52e2d1881401eea940aabc
+    new: 55cfb9b78328504e93904994e18937274db22de2
