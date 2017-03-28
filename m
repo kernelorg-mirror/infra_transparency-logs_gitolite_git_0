@@ -1,25 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Tue, 28 Mar 2017 05:14:20 -0000
-Message-Id: <160434023242.22617.17461492179005016079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 28 Mar 2017 05:20:41 -0000
+Message-Id: <160434023249.22617.926253358865346941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/tags/v4.11-rc1
+  - ref: refs/heads/akpm
+    old: 57ba8c21a15a48b2ed0a0082de0a0e478fee2628
+    new: edab11682ef46af2d1977eb8391ed5f0fc5c9833
+  - ref: refs/heads/akpm-base
+    old: 4f2d903039ade3f8e31006f7e9e0096183f13b3c
+    new: 799846f0298b93b29b6579309259e1b79651755f
+  - ref: refs/heads/master
+    old: 7f0c4a163aa51c7b924bbafbe2013838d7ddaed0
+    new: 576190b30a35af73d1e49cc3daedd8dcf1211406
+  - ref: refs/heads/stable
+    old: c02ed2e75ef4c74e41e421acb4ef1494671585e8
+    new: ad0376eb1483bd9880770b346f6592aece669e4c
+  - ref: refs/tags/next-20170328
     old: 0000000000000000000000000000000000000000
-    new: 4314d82b9e7401b130537174f9c89984425113f8
-  - ref: refs/tags/v4.11-rc2
-    old: 0000000000000000000000000000000000000000
-    new: c76a1ee152bc8a85ee33acebc48d0db1fafddb0c
-  - ref: refs/tags/v4.11-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 6b0b7bb1a7f968e2f4965d5f6d17b8970b29897e
-  - ref: refs/tags/v4.11-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 56071a8c579258685faa4f8f7a67643dfee3042d
+    new: b335d2d996378fd7176957d8848c30785db59138
