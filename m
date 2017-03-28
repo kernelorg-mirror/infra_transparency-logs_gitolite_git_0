@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Tue, 28 Mar 2017 18:20:40 -0000
-Message-Id: <160434024386.22617.6138013958514699521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Tue, 28 Mar 2017 18:21:29 -0000
+Message-Id: <160434024396.22617.8450777902216882596@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/2017-03-28/nsfscaps.1
-    old: 0000000000000000000000000000000000000000
-    new: d5d067bff0eb2cd7008f9871820791bfe4788a33
+  - ref: refs/heads/master
+    old: 72b616aff26e64079727ea908073027c08f99c07
+    new: 4c829c2252d2a6fb4871ec0cdad58b6c3a0218fd
