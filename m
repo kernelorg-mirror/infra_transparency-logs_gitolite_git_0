@@ -1,16 +1,112 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Wed, 29 Mar 2017 03:51:02 -0000
-Message-Id: <160434025114.22617.16310433093532943291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 29 Mar 2017 03:58:48 -0000
+Message-Id: <160434025124.22617.3506764661933457227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-kernelci
-    old: c470abd4fde40ea6a0846a2beab642a578c0b8cd
-    new: c02ed2e75ef4c74e41e421acb4ef1494671585e8
+  - ref: refs/heads/uaccess.alpha
+    old: 0000000000000000000000000000000000000000
+    new: ec022681a4201006a5bcb1a01401591a326b659c
+  - ref: refs/heads/uaccess.ia64
+    old: 0000000000000000000000000000000000000000
+    new: ba8e4e7ca1f863d691af138666cc320cd87d6d70
+  - ref: refs/heads/uaccess.powerpc
+    old: 0000000000000000000000000000000000000000
+    new: 6e88f80888c4661658aeeb773a1e9f5cc28dcf24
+  - ref: refs/heads/uaccess.arc
+    old: 0000000000000000000000000000000000000000
+    new: 839cc2954cbdb82511d2ecfa07ba06bab4198519
+  - ref: refs/heads/uaccess.m32r
+    old: 0000000000000000000000000000000000000000
+    new: e4c2066ba968e2e121b7a907b246485f254d17e6
+  - ref: refs/heads/uaccess.s390
+    old: 0000000000000000000000000000000000000000
+    new: aa98825e000835bf289f0f2a33758c182f3a0116
+  - ref: refs/heads/uaccess.arm64
+    old: 0000000000000000000000000000000000000000
+    new: 92430dab364019babd4122fef22441ef20bdb39b
+  - ref: refs/heads/uaccess.m68k
+    old: 0000000000000000000000000000000000000000
+    new: 29be02eb6fef5f26332eb3e13ead868cff0910af
+  - ref: refs/heads/uaccess.score
+    old: 0000000000000000000000000000000000000000
+    new: dc1425352325bf8a56f5d8ecd1258671808bcadd
+  - ref: refs/heads/uaccess.arm
+    old: 0000000000000000000000000000000000000000
+    new: 4de5b63e76b2e672478e49622dabe2666b7f727f
+  - ref: refs/heads/uaccess.metag
+    old: 0000000000000000000000000000000000000000
+    new: 2c3054176e2ef3f49be9ec8b6fd06d6a47156ff5
+  - ref: refs/heads/uaccess.sh
+    old: 0000000000000000000000000000000000000000
+    new: f98f48ee7cd473a077f8500dbf3d0a1f9af73003
+  - ref: refs/heads/uaccess.avr32
+    old: 0000000000000000000000000000000000000000
+    new: e5c1540030a0e2da0c46b3da91ed3ceafd0e4368
+  - ref: refs/heads/uaccess.microblaze
+    old: 0000000000000000000000000000000000000000
+    new: b69398da7e88aa6592493bc807209a618bcbf411
+  - ref: refs/heads/uaccess.sparc
+    old: 0000000000000000000000000000000000000000
+    new: 8269f2103f043f8cd31d3ceb27106a90f53aeabc
+  - ref: refs/heads/uaccess.bfin
+    old: 0000000000000000000000000000000000000000
+    new: 50e9ab915a79b3f51f6de8ef9bbdae8279e8fa46
+  - ref: refs/heads/uaccess.mips
+    old: 0000000000000000000000000000000000000000
+    new: fdfb4ac6539d5fc629efc14c586f32ddec05b13b
+  - ref: refs/heads/uaccess.stem
+    old: 0000000000000000000000000000000000000000
+    new: d597580d373774b1bdab84b3d26ff0b55162b916
+  - ref: refs/heads/uaccess.c6x
+    old: 0000000000000000000000000000000000000000
+    new: 86944ee1581f4be6af0126e80877b8069e177739
+  - ref: refs/heads/uaccess.misc
+    old: 0000000000000000000000000000000000000000
+    new: 2b9ff91858676d905b529b5c6b31636a9842d786
+  - ref: refs/heads/uaccess.tile
+    old: 0000000000000000000000000000000000000000
+    new: 23504bae7f3edd1484c4d470362f2b12bcd298f9
+  - ref: refs/heads/uaccess.cris
+    old: 0000000000000000000000000000000000000000
+    new: 0c7e9a870eb2a5db03780d7d3f83d0df7623a9c7
+  - ref: refs/heads/uaccess.mn10300
+    old: 0000000000000000000000000000000000000000
+    new: 19dbf70c5acce91c6cacfd0983c2b062644fa7a4
+  - ref: refs/heads/uaccess.um
+    old: 0000000000000000000000000000000000000000
+    new: a668ce3a001fe0564deb6357129bfd81f757743b
+  - ref: refs/heads/uaccess.frv
+    old: 0000000000000000000000000000000000000000
+    new: 48f666c986671ea2021971bfbe4d74a7ebcf0a44
+  - ref: refs/heads/uaccess.nios2
+    old: 0000000000000000000000000000000000000000
+    new: de51d6cc2cf9daa9b5155faefb714f5b477cf160
+  - ref: refs/heads/uaccess.unicore32
+    old: 0000000000000000000000000000000000000000
+    new: 2ef59f28567f8a5d66dccc0e6a99a1bd655fd605
+  - ref: refs/heads/uaccess.h8300
+    old: 0000000000000000000000000000000000000000
+    new: 33ab2da801debd947bf0f36848d2b9ea20fad835
+  - ref: refs/heads/uaccess.openrisc
+    old: 0000000000000000000000000000000000000000
+    new: ab89866be3a02008880719f8928ff4fd960f99b6
+  - ref: refs/heads/uaccess.x86
+    old: 0000000000000000000000000000000000000000
+    new: 032e2f0b697e4fd89f9050b9730815207fdc6082
+  - ref: refs/heads/uaccess.hexagon
+    old: 0000000000000000000000000000000000000000
+    new: df56acb13a5fafa3bfeb1a129250a9aef34714b6
+  - ref: refs/heads/uaccess.parisc
+    old: 0000000000000000000000000000000000000000
+    new: 19889a384a10d13e6f41f173eb5046b93d38f6eb
+  - ref: refs/heads/uaccess.xtensa
+    old: 0000000000000000000000000000000000000000
+    new: 3a0e75adecc8da026a5befb2c5828d08c999373c
