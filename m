@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 29 Mar 2017 14:53:14 -0000
-Message-Id: <160434025922.22617.14339315107712068440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 29 Mar 2017 14:59:12 -0000
+Message-Id: <160434025930.22617.13742937279228725098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/usb-next
-    old: e47ff590cc57a3468c1f77e5f2494bbaefdd4371
-    new: 2f86a96be0ccb1302b7eee7855dbee5ce4dc5dfb
+  - ref: refs/heads/master
+    old: 975a4df862dd00964783e5699ba75dcf4a5ab4fa
+    new: ed66682315569f9a194ec5b307b42f779fd2c9f9
