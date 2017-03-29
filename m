@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 29 Mar 2017 14:17:28 -0000
-Message-Id: <160434025867.22617.1285625536924825093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 29 Mar 2017 14:21:12 -0000
+Message-Id: <160434025875.22617.12191320954931458671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/irq/irqchip-4.12
-    old: 0000000000000000000000000000000000000000
-    new: e6db07d0f3b6da1f8cfd485776bfefa4fcdbfc45
+  - ref: refs/heads/misc
+    old: 33bd712be7d2e3bd60262957052abc19c71c4765
+    new: ce8c4a1ec92bec6e6648d6292c748d27e88f3c76
