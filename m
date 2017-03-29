@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Wed, 29 Mar 2017 21:41:55 -0000
-Message-Id: <160434026450.22617.11156959322480127141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Wed, 29 Mar 2017 21:45:39 -0000
+Message-Id: <160434026461.22617.9578635235255658630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/acpi/arm64-acpi-4.12
-    old: 24dd44b25267dc12322097af04b651b453f3087a
-    new: ea60d0a33ed805c48eb602dc4e3c8d3acc865cb3
+  - ref: refs/heads/linux-next
+    old: f0bb2d50dfcc519f06f901aac88502be6ff1df2c
+    new: 8ab881d0e8136390da79aa0902fe03d2f6c65e32
