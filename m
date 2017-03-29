@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Wed, 29 Mar 2017 11:45:26 -0000
-Message-Id: <160434025685.22617.5115114698095865526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 29 Mar 2017 11:45:50 -0000
+Message-Id: <160434025693.22617.12263465115339072775@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 44f7ef6bfeb99ceb21a49127552218902b1a5e29
-    new: 487126639f00e1b30f940f948c74ce0edd1e8dc4
+  - ref: refs/heads/master
+    old: 69eea5a4ab9c705496e912b55a9d312325de19e6
+    new: fe82203b63e598c34d96e846dea49679a726fc7a
+  - ref: refs/tags/v4.11-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 56071a8c579258685faa4f8f7a67643dfee3042d
