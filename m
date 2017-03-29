@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Wed, 29 Mar 2017 05:53:50 -0000
-Message-Id: <160434025210.22617.11257518292374977203@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 29 Mar 2017 06:01:41 -0000
+Message-Id: <160434025220.22617.10478556248411527628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/tty-testing
-    old: acbdad8dd1abd98b216d8c37ff9c6de4aa595534
-    new: 896d81fefe5d1919537db2c2150ab6384e4a6610
+  - ref: refs/heads/master
+    old: 37985d232642c56ca4370fbd279d1a4180c74270
+    new: 33801ed1ce0bf6022da394f3fbb8e4f0823b408c
