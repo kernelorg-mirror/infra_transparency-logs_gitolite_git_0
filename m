@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 29 Mar 2017 21:24:37 -0000
-Message-Id: <160434026396.22617.6052615922825837749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Wed, 29 Mar 2017 21:25:50 -0000
+Message-Id: <160434026404.22617.8298411544842213331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/amlogic-defconfig
-    old: 0000000000000000000000000000000000000000
-    new: eda674f5a5c98794fe6a450ad9923d27dd6167d3
+  - ref: refs/heads/testing
+    old: 40dffd9974b369be886d5fec7407087d7d9edfa8
+    new: 612dc0e2e8fbc4b9e0ddbc279b77f5baf4b726d4
