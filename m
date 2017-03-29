@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Wed, 29 Mar 2017 10:43:51 -0000
-Message-Id: <160434025597.22617.5317277253825996385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 29 Mar 2017 10:54:43 -0000
+Message-Id: <160434025606.22617.12055233308081879986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/iwlwifi-for-kalle-2017-03-29
-    old: 0000000000000000000000000000000000000000
-    new: 3f1ec3f762c265a8546cccdbed3d8c0c9063ba41
+  - ref: refs/heads/extcon-test
+    old: 60e90c5e297607dc2e0252a7595ba9c2f4526e69
+    new: 2f0ef785e2c6903e3f231b9ab63658a3d502b81d
