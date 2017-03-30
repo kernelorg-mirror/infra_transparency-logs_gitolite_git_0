@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Thu, 30 Mar 2017 08:35:51 -0000
-Message-Id: <160434027003.22617.5297907673896616795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 30 Mar 2017 08:37:40 -0000
+Message-Id: <160434027013.22617.3855336415037604320@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/extcon-test
-    old: 2f0ef785e2c6903e3f231b9ab63658a3d502b81d
-    new: 12f4a5470f593842ac51fa36fd157091c59aeb0c
+  - ref: refs/heads/master
+    old: ab7d3459a4f47ce06c65136133c4ad0ae9089d6b
+    new: abe342a5b4b5aa579f6bf40ba73447c699e6b579
