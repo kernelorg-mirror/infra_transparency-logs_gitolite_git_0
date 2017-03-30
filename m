@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Thu, 30 Mar 2017 08:41:57 -0000
-Message-Id: <160434027033.22617.17505947866659843656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 30 Mar 2017 08:55:10 -0000
+Message-Id: <160434027042.22617.2005033912499903186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 10517429b5ac242498d7d847f79f10c21d7eedb0
-    new: 8044e92eb7c2ec1bdf8097d081619ae909838dfa
-  - ref: refs/heads/for-4.12/upstream
-    old: 0000000000000000000000000000000000000000
-    new: 72f04b50d61c81a2cc3065d3b973e83827760515
+  - ref: refs/heads/master
+    old: 732f98bc8e57788ec8989e5619d59c0e6e0303e0
+    new: 468a9e03a834bca7cfe523abe7359b01836bb05b
