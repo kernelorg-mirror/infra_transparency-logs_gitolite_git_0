@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Thu, 30 Mar 2017 00:31:35 -0000
-Message-Id: <160434026543.22617.7607439369215560117@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 30 Mar 2017 00:32:43 -0000
+Message-Id: <160434026553.22617.3672104315537409931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/perf/uncore-json-updates-1
-    old: 0000000000000000000000000000000000000000
-    new: 2b632e917c6ea2438a5a28cad567d9c60359f17a
+  - ref: refs/heads/pu
+    old: 5e802594401ba923087d67bc958d74cc9cb14917
+    new: 1bfdb5be434a53ab13b1776dc3dad1e9a126f267
