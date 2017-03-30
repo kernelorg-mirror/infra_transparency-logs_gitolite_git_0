@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 30 Mar 2017 16:15:33 -0000
-Message-Id: <160434027634.22617.13821354823075269047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 30 Mar 2017 16:47:04 -0000
+Message-Id: <160434027643.22617.10590066730757730435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/for_autotest
-    old: 3a266e666edc4e1038d029b1f39e77d7409e7de9
-    new: 222003020c15684018e1eda0040be806e0378762
-  - ref: refs/tags/for_autotest_next
-    old: 3a266e666edc4e1038d029b1f39e77d7409e7de9
-    new: 222003020c15684018e1eda0040be806e0378762
-  - ref: refs/tags/for_upstream
-    old: 3a266e666edc4e1038d029b1f39e77d7409e7de9
-    new: 222003020c15684018e1eda0040be806e0378762
+  - ref: refs/tags/asoc-fix-v4.11-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 63a610396337061d68eae48eeffad4e4b2597e11
