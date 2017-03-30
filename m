@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 30 Mar 2017 19:28:53 -0000
-Message-Id: <160434027904.22617.9786026792434633043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kup/kup
+Date: Thu, 30 Mar 2017 19:48:34 -0000
+Message-Id: <160434027915.22617.8422801920034464532@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: mricon
+repo: pub/scm/utils/kup/kup
 changes:
-  - ref: refs/heads/next
-    old: a645cc1df4ff41ba54a2fb839962b8ff142121d9
-    new: 9229fd61325915ec7c462964f2b5dc669fd3fefe
+  - ref: refs/tags/kup-0.3.6
+    old: 0000000000000000000000000000000000000000
+    new: 770c637af6f09d508a0a3bc76b5739bc739513b9
