@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Thu, 30 Mar 2017 14:15:31 -0000
-Message-Id: <160434027364.22617.5358893565817905746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Thu, 30 Mar 2017 14:17:15 -0000
+Message-Id: <160434027373.22617.2397515313054023935@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/tags/acpi-arm64-for-v4.12
-    old: 0000000000000000000000000000000000000000
-    new: feffbec8e9fd5202d82805916908a7364fc6de93
+  - ref: refs/heads/devel
+    old: 2b45cb359bb1eed198f65db4ddcf427d2fc3b752
+    new: 5a5290c87e65be8cfcb33932b6ce9afa0cdb11c6
