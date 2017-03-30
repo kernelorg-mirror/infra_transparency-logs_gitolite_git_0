@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 30 Mar 2017 12:47:39 -0000
-Message-Id: <160434027305.22617.13513307218310481662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
+Date: Thu, 30 Mar 2017 12:56:52 -0000
+Message-Id: <160434027312.22617.13210282011731744856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs-next
 changes:
-  - ref: refs/heads/topic/r8a7795es2-integration
-    old: 5bf39c52aef6937a3207c71f9d9d3126662e3235
-    new: 8fdf5afe30f4495fe5143edfa43aa51694205d8d
+  - ref: refs/heads/master
+    old: 592d42ac7fd36408979e09bf2f170f2595dab7b8
+    new: e24113769960980579610ecfd657bb17f19373a3
