@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 30 Mar 2017 03:03:47 -0000
-Message-Id: <160434026632.22617.7649253443064875170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Thu, 30 Mar 2017 03:08:01 -0000
+Message-Id: <160434026639.22617.14814854009872942449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/master
-    old: 806276b7f07a39a1cc3f38bb1ef5c573d4594a38
-    new: 89970a04d70c6c9e5e4492fd4096c0b5630a478c
+  - ref: refs/heads/20170329-driver-data-v2-try3
+    old: 0000000000000000000000000000000000000000
+    new: 3968dd3031d1ff7e7be4acfb810948c70c2d4490
