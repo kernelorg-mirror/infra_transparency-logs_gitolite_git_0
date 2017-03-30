@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Thu, 30 Mar 2017 17:15:36 -0000
-Message-Id: <160434027727.22617.5346744305894422564@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 30 Mar 2017 17:51:53 -0000
+Message-Id: <160434027738.22617.9368806747294370056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/nbd-fixes
-    old: 5c5359dc2a418c89c6ba1054b1e5777d89649dbd
-    new: 44c6e4b5ac125810234a84dc6e7d72beef965ef7
+  - ref: refs/heads/master
+    old: 397df7092a15f1b56ae76cafeb88776f49bc6fb8
+    new: 5bacd77849173c8b7d4c75d5289557e73bd724db
