@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Thu, 30 Mar 2017 11:42:49 -0000
-Message-Id: <160434027186.22617.5080122022328046380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 30 Mar 2017 11:43:24 -0000
+Message-Id: <160434027193.22617.7906187469687612432@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/v4.12/drivers
-    old: 0000000000000000000000000000000000000000
-    new: 396ff64d44dbcbd4e6c06c005c4e931bd4b35e4d
+  - ref: refs/heads/sh-pfc-for-v4.12
+    old: 61498613b861b98b9785fc4d682697451879dd1d
+    new: 0000000000000000000000000000000000000000
