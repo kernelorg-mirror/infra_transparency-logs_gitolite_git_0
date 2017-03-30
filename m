@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 30 Mar 2017 10:53:46 -0000
-Message-Id: <160434027163.22617.18377159945792807279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 30 Mar 2017 11:28:27 -0000
+Message-Id: <160434027170.22617.11896904336703974511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 4693daa5fa7dddc6b35825831f35657cb66bd531
-    new: f0bfada399c2c3269de353be5af37224349839a0
+  - ref: refs/heads/clk-renesas-for-v4.12
+    old: cecbe87d73006cb321dec79b349e3fefd1a80962
+    new: bb1953067c05be30a605ee1d5b05a2677735bb37
