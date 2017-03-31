@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 31 Mar 2017 07:31:25 -0000
-Message-Id: <160434028379.22617.5949520823762293447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Fri, 31 Mar 2017 07:46:32 -0000
+Message-Id: <160434028386.22617.12914739653725092431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: b5ccf480b741e8e835360d20f7f3ede26dfad74e
-    new: a0ccc4ef40e6d5c9df799cd796665a59bce06720
+  - ref: refs/heads/for-linus
+    old: 6e5364f5f472d4ea66d37459e299071b0190362c
+    new: 4d20c332de377fa5b06c46f6f34174c10dd998e4
