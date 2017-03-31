@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 31 Mar 2017 22:55:52 -0000
-Message-Id: <160434029630.22617.15294109493197955813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Fri, 31 Mar 2017 23:10:55 -0000
+Message-Id: <160434029641.22617.305934416515786114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: e47f3b68555c7fe102bd7dfef032c734f5f3b058
-    new: 9d4376dd38984f58487720d80d3ae20307c24ee2
+  - ref: refs/heads/sparse-next
+    old: d78e15339b91492881fce88161dc59de91acef82
+    new: 14964df5373292af78b29529d4fc7e1a26b67a97
