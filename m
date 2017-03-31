@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Fri, 31 Mar 2017 14:57:02 -0000
-Message-Id: <160434029118.22617.404079310137269486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/linux-4.8.y
+Date: Fri, 31 Mar 2017 15:04:38 -0000
+Message-Id: <160434029130.22617.12627240269627648141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/linux-4.8.y
 changes:
-  - ref: refs/heads/tty-testing
-    old: 7cd3e9dbdd4c0025d0e37c8c73a2ac8641fc55bc
-    new: abf1e0a98083fd0a1069ce68ad8c92bfb97a57db
+  - ref: refs/heads/linux-4.8.y
+    old: 8922614e079263bfd54b50a1b92fefbff27b0619
+    new: 1de4a7ade7e58cb64aebbf5394ee7448564dfef7
