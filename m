@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 31 Mar 2017 10:04:45 -0000
-Message-Id: <160434028790.22617.15467101399354688920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 31 Mar 2017 10:09:32 -0000
+Message-Id: <160434028798.22617.4462908693657285426@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/for-next/juno-fixes
+  - ref: refs/heads/gemini/dts-2
     old: 0000000000000000000000000000000000000000
-    new: dc10ef2dfd66fc215857f4777b3a2a030d08193a
+    new: e3aeca1d74366a43d28e8c826ac48064f7287022
