@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Fri, 31 Mar 2017 06:12:14 -0000
-Message-Id: <160434028303.22617.706627276566777782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Fri, 31 Mar 2017 06:18:50 -0000
+Message-Id: <160434028311.22617.347907871373038463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/tags/mac80211-for-davem-2017-03-31
-    old: 0000000000000000000000000000000000000000
-    new: d379436ebbee48809c13f41162653bf9f67d321b
+  - ref: refs/heads/master
+    old: 7a56dc8888be23f44158a85b92da45d545cbf548
+    new: d19c4643a52f0a56a7ccc86b145f207a57f40116
