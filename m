@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 31 Mar 2017 23:10:55 -0000
-Message-Id: <160434029641.22617.305934416515786114@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 31 Mar 2017 23:15:36 -0000
+Message-Id: <160434029653.22617.16785750377058753925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/sparse-next
-    old: d78e15339b91492881fce88161dc59de91acef82
-    new: 14964df5373292af78b29529d4fc7e1a26b67a97
+  - ref: refs/heads/master
+    old: 81a54c5a470c8ceefcfcc638b1e39d497d25521f
+    new: 174eddc80dd48623577621c80b2eb19643c66c42
