@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Fri, 31 Mar 2017 15:29:14 -0000
-Message-Id: <160434029268.22617.9526138890850892459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Fri, 31 Mar 2017 15:30:13 -0000
+Message-Id: <160434029277.22617.408307629663574398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/queue-next
-    old: 51c11b43de14b86e5d822312540dc38fc886bfd3
-    new: 5aa4cf5dabb63c4a24fb3a53189948cc7f2056d6
+  - ref: refs/tags/v4.10.2
+    old: 0000000000000000000000000000000000000000
+    new: 9b30c2afa761f0aff49adba016db3da9d8657030
