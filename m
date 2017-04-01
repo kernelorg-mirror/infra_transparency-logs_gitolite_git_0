@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Sat, 01 Apr 2017 16:34:57 -0000
-Message-Id: <160434030913.22617.3886827726945526633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sat, 01 Apr 2017 16:37:56 -0000
+Message-Id: <160434030924.22617.8226084279994253742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-kernelci
-    old: 1d5d74d135fee7eace151a9ba833d45a8a10d67d
-    new: d9a938551ac06849bc93d685853bb219ea44ced1
+  - ref: refs/heads/ib/4.11-rc3-i2c-irq-resources
+    old: 0000000000000000000000000000000000000000
+    new: 4124c4eba40256b65acb5016a1edfdd59a1960b6
