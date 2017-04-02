@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 02 Apr 2017 14:13:38 -0000
-Message-Id: <160434031389.22617.11670363055562415336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Sun, 02 Apr 2017 14:31:20 -0000
+Message-Id: <160434031399.22617.8845685658432271015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: 7400c10e503fed20fe2d9f8b03b2157eba4ff3b8
-    new: 98ac3be360228dd84e88eb2e289a7fd5783da6dd
+  - ref: refs/heads/for-next
+    old: cd3b0b05328e4791c1c5a4edd91599f409bd645f
+    new: aef13a5447a736778b4aaaeb165f989fff7bf2f8
