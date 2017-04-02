@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sun, 02 Apr 2017 16:08:45 -0000
-Message-Id: <160434031450.22617.1068557077894927622@gitolite.kernel.org>
+Date: Sun, 02 Apr 2017 16:11:13 -0000
+Message-Id: <160434031459.22617.11950245837298670361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: viro
 repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/uaccess.parisc
-    old: 321c9817cee84c17b104cf4d16bdc135b21adfb4
-    new: f64fd180ec2c0bcca2a141314db3b5d3b6bfef2f
-  - ref: refs/heads/work.uaccess
-    old: 87f7b14db9b721a6ff8c1aae62fe4e5e1350b130
-    new: bbaae9774151904b28aa50b5ffe298fb00fddca1
+  - ref: refs/heads/for-davem
+    old: 2da62906b1e298695e1bb725927041cd59942c98
+    new: 3278682123811dd8ef07de5eb701fc4548fcebf2
