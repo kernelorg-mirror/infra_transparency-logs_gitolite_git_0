@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Sat, 01 Apr 2017 23:08:52 -0000
-Message-Id: <160434031169.22617.11489940591397256973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Sun, 02 Apr 2017 02:43:50 -0000
+Message-Id: <160434031176.22617.11644144194148364451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
   - ref: refs/heads/master
-    old: b6355fb3f5f40bbce165847d277e64896cab8f95
-    new: 4334d8fc638aea4f36fc69042f699e44fed98b16
+    old: 1d110fb58c307ca4382e93c710ccfcc0e041b77b
+    new: 806db1f79dbd09bc875914b254c79e724b6864e7
