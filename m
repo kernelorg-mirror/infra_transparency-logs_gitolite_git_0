@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Mon, 03 Apr 2017 11:03:35 -0000
-Message-Id: <160434032049.22617.3036458988759583404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 03 Apr 2017 11:04:52 -0000
+Message-Id: <160434032055.22617.1875546902875308522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/rdma-next
-    old: 36c4601175aefed8cd76d72d43a90455ee157a47
-    new: 3c36f6b6c69202f6728dbdd3aca7d04cdff95c00
+  - ref: refs/heads/master
+    old: 14b0469831ebfcf162d0bd7a90e26451e06407b0
+    new: 8944a38cccf55147e568d238f76d982aaec5ec48
