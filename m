@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 03 Apr 2017 18:36:43 -0000
-Message-Id: <160434032909.22617.4527159803675696222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linville/wireless-legacy
+Date: Mon, 03 Apr 2017 19:02:41 -0000
+Message-Id: <160434032920.22617.14933448964528687304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: linville
+repo: pub/scm/linux/kernel/git/linville/wireless-legacy
 changes:
-  - ref: refs/heads/kvm-arm/soft-restart
-    old: 1559289e9c9b14bc8d3bf3d65294f4b2ea030293
-    new: 117f649db3df7065dfdf262202b4846430ff4295
+  - ref: refs/heads/adm8211
+    old: 0000000000000000000000000000000000000000
+    new: 72c942ed694ef6249c0df84c0802e7378884e7c7
