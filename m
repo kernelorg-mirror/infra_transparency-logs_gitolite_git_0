@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 03 Apr 2017 11:57:14 -0000
-Message-Id: <160434032087.22617.16723229346634945478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 03 Apr 2017 11:57:37 -0000
+Message-Id: <160434032093.22617.3965661235716778919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/wip-fec
-    old: 86f94da4a6d264931a4fad4f620add1b31f8b99a
-    new: 6c8b3686b41c7b5169eaa819cc34b80488bf01cf
+  - ref: refs/heads/sunxi/dt-for-4.12
+    old: 69e3a9461fbfc2bf1e13818d2078011d82dfba09
+    new: 47a6b0ef3c34521583965cec08766a9628d402e3
+  - ref: refs/heads/sunxi/for-next
+    old: af4b31682bbe31726026ab72d8c89e343c1adb7a
+    new: 62e499ad00e32736b2dd223f442e19d3df5eeed3
