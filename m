@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Mon, 03 Apr 2017 13:15:16 -0000
-Message-Id: <160434032343.22617.12906262150324582687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Mon, 03 Apr 2017 13:15:59 -0000
+Message-Id: <160434032350.22617.16376846629035040654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/master-pending
-    old: b5e32414be78084247c78e0619b7257932709673
-    new: e6b8a0afb4959316d407dbd7b731030a83e0ae55
-  - ref: refs/heads/pending
-    old: b379cd2a3f56b183925b6ec84a3e27e8520a17b1
-    new: 750f8534edf7e8a642f65f763937474bcfeaf5b4
+  - ref: refs/heads/for-next
+    old: 307c3320a929c6d57a6f9a0cd05bd5f96e5e8a4d
+    new: 9eb14085346458179d34a0283e39b0c91ee4fc16
