@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
-Date: Mon, 03 Apr 2017 11:03:41 -0000
-Message-Id: <160434032043.22617.15625059661879603242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 03 Apr 2017 11:03:35 -0000
+Message-Id: <160434032049.22617.3036458988759583404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/wireless-drivers-for-davem-2017-04-03
-    old: 0000000000000000000000000000000000000000
-    new: c3c24df1bc7d78b1b6e22c78b0ff3ef1699b1f98
+  - ref: refs/heads/rdma-next
+    old: 36c4601175aefed8cd76d72d43a90455ee157a47
+    new: 3c36f6b6c69202f6728dbdd3aca7d04cdff95c00
