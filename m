@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Tue, 04 Apr 2017 19:01:32 -0000
-Message-Id: <160434034450.22617.10529180876995350570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 04 Apr 2017 19:04:29 -0000
+Message-Id: <160434034457.22617.8119784686755375451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/tags/test
-    old: 624dbb4934ab762942b5e526071f1c88d1fa60d3
-    new: 6d88af1bf359417eb821370294ba489bdf7f5ab8
+  - ref: refs/heads/kernel-mode-neon
+    old: d4fd2b490d94b962158dba117ce2a5e956dcd380
+    new: a2623c7071386b3ccca451519f9e0b84732a7fe8
