@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 04 Apr 2017 17:36:00 -0000
-Message-Id: <160434034333.22617.7213479134059735717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Tue, 04 Apr 2017 17:36:05 -0000
+Message-Id: <160434034344.22617.14812540155267690142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
   - ref: refs/heads/master
-    old: 7834f879f2be783d83d46b1a61d1b7e537a8484f
-    new: 57c7cfe48c2f7d701e74f7110569ebf378d844ac
-  - ref: refs/heads/next
-    old: 7834f879f2be783d83d46b1a61d1b7e537a8484f
-    new: 57c7cfe48c2f7d701e74f7110569ebf378d844ac
+    old: 77c1c03c5b8ef28e55bb0aff29b1e006037ca645
+    new: 0b9aefea860063bb39e36bd7fe6c7087fed0ba87
