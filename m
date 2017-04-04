@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Tue, 04 Apr 2017 15:37:43 -0000
-Message-Id: <160434033979.22617.12940430488903144352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 04 Apr 2017 15:39:18 -0000
+Message-Id: <160434033990.22617.2102157406899851744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: a722cef201ea080ec62339dc8651f42eb1b8bbdb
-    new: 829fc23137cd7dd3743ed1908820cfb31e0a0002
+  - ref: refs/tags/linux-can-next-for-4.13-20170404
+    old: 0000000000000000000000000000000000000000
+    new: 01fc25ca273f8ad6e125dc58a582cde2bd1c155e
