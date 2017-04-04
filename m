@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Tue, 04 Apr 2017 18:10:58 -0000
-Message-Id: <160434034389.22617.5693466814959764161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 04 Apr 2017 18:12:28 -0000
+Message-Id: <160434034397.22617.9254742972154146244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: 52bdbeea7c7ef1e71269b4221bb5614934c04f36
-    new: 5afdf69554c12d240d55fe02f9b9107edd0bbea8
+  - ref: refs/heads/for-next
+    old: 0cbf8c9f4fe6dd244732717fa7e9c077ae7ec896
+    new: 4c934c7dd60cc60af056b8cc62c39d10ce7ca1c8
