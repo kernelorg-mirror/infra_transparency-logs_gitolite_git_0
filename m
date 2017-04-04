@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Tue, 04 Apr 2017 14:16:02 -0000
-Message-Id: <160434033828.22617.1973822622684825882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Tue, 04 Apr 2017 14:17:59 -0000
+Message-Id: <160434033835.22617.1357249856085737374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/integration-4.11
-    old: 47f8e33eaa70fc7e27e2f771a263b3049abc677e
-    new: 4bcecb33b4bc919e0a0383d97d9d4508c8cf78b8
+  - ref: refs/heads/for-linus-4.11b
+    old: 9108dd524f2ec0923e12a4cb72a62f099a280d53
+    new: 0000000000000000000000000000000000000000
