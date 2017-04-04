@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux
-Date: Tue, 04 Apr 2017 16:07:52 -0000
-Message-Id: <160434034096.22617.8499653549003196187@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Tue, 04 Apr 2017 16:08:25 -0000
+Message-Id: <160434034107.22617.13099771389596879336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,7 +9,7 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
   - ref: refs/heads/master
     old: da2875673660c114dc7d65edcd1f97023d0ed624
