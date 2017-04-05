@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 05 Apr 2017 14:30:00 -0000
-Message-Id: <160434036081.22617.421117373896457415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 05 Apr 2017 14:30:28 -0000
+Message-Id: <160434036091.22617.2695679666788223499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: d95ded912cdf5c0d1bbd7d9ac0e5c419b051b95b
-    new: 13365ca5cc33a732b417db4d2b7a0aa46d62a765
+  - ref: refs/heads/master
+    old: 425e8b94957386c5b89146c30ec35129d0c3d342
+    new: 54cb40fce7760a7fc41db9e8c8baab47880c66d9
