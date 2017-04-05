@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 05 Apr 2017 00:11:28 -0000
-Message-Id: <160434034976.22617.17785701950105422674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 05 Apr 2017 00:14:23 -0000
+Message-Id: <160434034987.22617.9736515656978413395@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/kbuild-fixes-v4.11
+  - ref: refs/tags/perf-core-for-mingo-4.12-20170404
     old: 0000000000000000000000000000000000000000
-    new: fe42dfe5656470e9d538d39332956c6bc6bcbd13
+    new: 88019d639e6e36b96dabf7592c28d8cdce3820c2
