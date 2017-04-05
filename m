@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 05 Apr 2017 16:43:36 -0000
-Message-Id: <160434036277.22617.1999934561315698858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 05 Apr 2017 16:48:35 -0000
+Message-Id: <160434036289.22617.6051273958829307220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 4739b6fd3e162ca5fd860bb2be111eb92623fc99
-    new: 9e320545bb6186b14aa9339cdcb83cfce1d9221b
+  - ref: refs/tags/hwparam-20170405
+    old: 0000000000000000000000000000000000000000
+    new: b0379b596496f14def2297da9d1e002dee2ddd53
