@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 05 Apr 2017 14:30:28 -0000
-Message-Id: <160434036091.22617.2695679666788223499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Wed, 05 Apr 2017 14:35:46 -0000
+Message-Id: <160434036099.22617.2617836039544474911@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 425e8b94957386c5b89146c30ec35129d0c3d342
-    new: 54cb40fce7760a7fc41db9e8c8baab47880c66d9
+  - ref: refs/heads/hwparam
+    old: 25797a0aa543c4f9b3e1d97cf8f18c02c9725d66
+    new: 625c33b384a0f2e3ac63d6d513e389d4e290b667
