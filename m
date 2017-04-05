@@ -1,16 +1,82 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 05 Apr 2017 17:29:34 -0000
-Message-Id: <160434036340.22617.12562398480665627265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 05 Apr 2017 17:30:13 -0000
+Message-Id: <160434036348.22617.5287324073124583834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/kspp/gcc-plugin/randstruct-next-20170404
-    old: 0ccd8efc7cd5e9c5b7d0ea8881a083565f08f151
-    new: 6bd341dee24269148a7517c498a4494bd33addc5
+  - ref: refs/heads/topic/wm8960
+    old: 3c01b9ee2ab9d0dffe837c12ed93740516a673d7
+    new: 84fdc00d519ffdf8ae6e34d7841bcc6f38928953
+  - ref: refs/heads/fix/adsp
+    old: 0000000000000000000000000000000000000000
+    new: 7b4af793a7a4f8e04175eb6600ba9c8ba855ad20
+  - ref: refs/heads/fix/atmel
+    old: 0000000000000000000000000000000000000000
+    new: cd3ac9affc43b44f49d7af70d275f0bd426ba643
+  - ref: refs/heads/fix/core
+    old: 0000000000000000000000000000000000000000
+    new: d6c098a1db468b7fd4635e831f276851dfd8852c
+  - ref: refs/heads/fix/hdac-hdmi
+    old: 0000000000000000000000000000000000000000
+    new: 2fe42dd0f13812d38daaf05bcb1fd996afd0e87a
+  - ref: refs/heads/fix/intel
+    old: 0000000000000000000000000000000000000000
+    new: d1a6fe41d3c4ff0d26f0b186d774493555ca5282
+  - ref: refs/heads/fix/mtk
+    old: 0000000000000000000000000000000000000000
+    new: 72cedf599fcebfd6cd2550274d7855838068d28c
+  - ref: refs/heads/fix/rt5665
+    old: 0000000000000000000000000000000000000000
+    new: 83749abaafed348cdac6a63b5f76aa9b1b42409b
+  - ref: refs/heads/fix/simple
+    old: 0000000000000000000000000000000000000000
+    new: 971edb0a0087b65bd3726d23b2dffff405d48f72
+  - ref: refs/heads/fix/sti
+    old: 0000000000000000000000000000000000000000
+    new: 3c9d3f1bc2defd418b5933bbc928096c9c686d3b
+  - ref: refs/heads/fix/sun8i
+    old: 0000000000000000000000000000000000000000
+    new: eb3abaea7ea42619a48fa84e4b1ff48f1b18d863
+  - ref: refs/heads/fix/sunxi
+    old: 0000000000000000000000000000000000000000
+    new: a5de5b74a50113564a1e0850e2da96c37c35e55d
+  - ref: refs/heads/topic/adsp
+    old: 0000000000000000000000000000000000000000
+    new: 51a2c944ead91171495ef338689da057bbcaab0c
+  - ref: refs/heads/topic/cs53l30
+    old: 0000000000000000000000000000000000000000
+    new: 13023ff3b3372543e4197b4b57d378350780fe96
+  - ref: refs/heads/topic/max9878
+    old: 0000000000000000000000000000000000000000
+    new: 56af0e4cd27c402691d0da8aa4a5233944085b44
+  - ref: refs/heads/topic/rt5645
+    old: 0000000000000000000000000000000000000000
+    new: 9ba2da5f5d18daaa365ab5426b05e16f1d114786
+  - ref: refs/heads/topic/rt5677
+    old: 0000000000000000000000000000000000000000
+    new: 7b87463edf3e2c16d72eeea3d1cf3c12bb5487c6
+  - ref: refs/heads/topic/ssm4567
+    old: 0000000000000000000000000000000000000000
+    new: 71c314d7ef2442cd798584a3dece8151215e1777
+  - ref: refs/heads/topic/sta529
+    old: 0000000000000000000000000000000000000000
+    new: 9abe464821a0e66c0343ce943f3eb343bf8990f3
+  - ref: refs/heads/topic/twl6040
+    old: 0000000000000000000000000000000000000000
+    new: 0636e8b380418bda5b52bb06c8ae285028de3793
+  - ref: refs/heads/topic/uda1380
+    old: 0000000000000000000000000000000000000000
+    new: ea22a26e676ebc39a2ba7836e814864bf85324e7
+  - ref: refs/heads/topic/unregister
+    old: 0000000000000000000000000000000000000000
+    new: c12c1aad98bb75b435e79c6208b56d2018b42f8b
+  - ref: refs/heads/topic/wm8978
+    old: 0000000000000000000000000000000000000000
+    new: 5cf015d9cb02c360582b624497b0a1716881cf28
