@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Wed, 05 Apr 2017 18:47:09 -0000
-Message-Id: <160434036488.22617.8973756832009040784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 05 Apr 2017 18:50:01 -0000
+Message-Id: <160434036496.22617.14273636983409252611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/k.o/for-4.12
-    old: 771a52584096c45e4565e8aabb596eece9d73d61
-    new: b58fc8049790ca780fb42bd2faabe9b921aedf44
-  - ref: refs/tags/for-next
-    old: 8a46d62988d592f6219f3af26a10ec650e9afe69
-    new: 8336afe316888596f4810c56543c7f2106cde539
+  - ref: refs/heads/for-4.12/block
+    old: 8e14be53f470b47d044d9d552bdc3bb4c6723276
+    new: 1dd5198b2df913aec9b77c14529f9ff1b6d33e30
+  - ref: refs/heads/for-next
+    old: 382932b0af21b07ae5119cb1c89133e37aa49a93
+    new: 2a874b7af2f352832b0a7335ee6296947c071ef4
