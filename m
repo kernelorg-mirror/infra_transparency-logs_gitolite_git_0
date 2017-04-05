@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Wed, 05 Apr 2017 22:57:04 -0000
-Message-Id: <160434036689.22617.3446524524769021165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Wed, 05 Apr 2017 23:23:39 -0000
+Message-Id: <160434036696.22617.2047991722258418658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 792ad66839b89802673ec1398161234674638255
-    new: deeb1e902fbc6d6858bdfef87fd546c6f048b09b
-  - ref: refs/heads/next
-    old: 792ad66839b89802673ec1398161234674638255
-    new: deeb1e902fbc6d6858bdfef87fd546c6f048b09b
+  - ref: refs/heads/uaccess.ia64
+    old: 2c15578d621e798817d64bb0d0c149245583cfa6
+    new: 353d9859242b7a65e66a2eb0b3b5c7924d426edc
+  - ref: refs/heads/work.uaccess
+    old: e4112a2ff8a35856e90865f40c8bb852a047fa0f
+    new: 74d3a33df218e3d632501690f2a636203dc98c74
