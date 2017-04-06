@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 06 Apr 2017 07:39:43 -0000
-Message-Id: <160434037041.22617.1239205672005978269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Thu, 06 Apr 2017 07:45:01 -0000
+Message-Id: <160434037051.22617.11700434666183240330@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/tags/sunxi-clk-fixes-for-4.11-2
+  - ref: refs/tags/sunxi-drm-for-4.12
     old: 0000000000000000000000000000000000000000
-    new: 1b299280ed9932a7e905429d873a3c43da9cc37d
+    new: c5869de310841d1a5e66d992ba6bdda1a4c0caf4
