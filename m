@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 06 Apr 2017 08:40:46 -0000
-Message-Id: <160434037246.22617.13928116938313966329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 06 Apr 2017 08:56:58 -0000
+Message-Id: <160434037256.22617.6463279425181741093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/sunxi-dt-for-4.12
-    old: 0000000000000000000000000000000000000000
-    new: de14e0fd05bc61adb4d929d32c518670e77b1b6f
+  - ref: refs/heads/testing/queue-next
+    old: 69a00f65c1a8ec8f111528a3357db2b0e4395c58
+    new: c55c050899c457e7ee27747ef93059731998af99
