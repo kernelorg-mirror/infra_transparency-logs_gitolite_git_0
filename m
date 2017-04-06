@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Thu, 06 Apr 2017 14:24:00 -0000
-Message-Id: <160434037567.22617.16018572808157087191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 06 Apr 2017 14:35:01 -0000
+Message-Id: <160434037574.22617.4036762011907496989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/attempts/rewrite-mem_hotplug-WIP
-    old: 22f57ca7ce0bb49d7e2416d69aa49494e68580a7
-    new: 7f11fec54057f13de710178fd7676b6453022fdd
+  - ref: refs/heads/queue
+    old: 9e821c51ba45f4c507e210792e7d81a6ac62955a
+    new: 5a850f273305909b55ead282b3f91e152cb1b933
