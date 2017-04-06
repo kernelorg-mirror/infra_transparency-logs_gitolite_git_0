@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 06 Apr 2017 22:46:27 -0000
-Message-Id: <160434038199.22617.12425007095846787627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 06 Apr 2017 22:57:40 -0000
+Message-Id: <160434038206.22617.16665123998427985041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/net-next-mlx5
-    old: afb176d58b5a5ed63520b68d4f77dfb665b00414
-    new: 96e82064e1670f918852d0e0478886cd7a7f7e16
+  - ref: refs/heads/next
+    old: 08eff49d63ca2bf4cd98c4bdc07dc9d07d52f8f5
+    new: 622f6e3265707ebf02ba776ac6e68003bcc31213
