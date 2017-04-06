@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Thu, 06 Apr 2017 03:50:03 -0000
-Message-Id: <160434036848.22617.2890949786092582939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 06 Apr 2017 03:58:51 -0000
+Message-Id: <160434036856.22617.15588807533863738091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/release/LinuxCore27
-    old: bb84e4bed5ca30f06134535bb1b6c5069a8b3651
-    new: 247cd842c7a7b19157c7d7132711c699f355096e
+  - ref: refs/heads/kspp/write-rarely
+    old: bb60fd8a94a5a4d564b7ff29861cd73725016a71
+    new: 00f36b474346737df14d2ffb78afc14e91c55fa1
