@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 06 Apr 2017 08:19:29 -0000
-Message-Id: <160434037169.22617.14484913115701877346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 06 Apr 2017 08:23:41 -0000
+Message-Id: <160434037179.22617.3707881683655357021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/next
-    old: c02ed2e75ef4c74e41e421acb4ef1494671585e8
-    new: e5b29888348840672a6442676fb8eb696671cf62
+  - ref: refs/tags/sunxi-core-for-4.12
+    old: 0000000000000000000000000000000000000000
+    new: be6170fa59ffa23e6c8ae6dd152e64ed3bcf327f
