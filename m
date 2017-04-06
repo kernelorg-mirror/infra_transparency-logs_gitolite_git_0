@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
-Date: Thu, 06 Apr 2017 23:18:06 -0000
-Message-Id: <160434038258.22617.18014613371173713630@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Thu, 06 Apr 2017 23:26:26 -0000
+Message-Id: <160434038268.22617.8726960572370356383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sstabellini
-repo: pub/scm/linux/kernel/git/sstabellini/xen
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/linux-arm-xen
-    old: 6878b2fa7229c9208a02d45f280c71389cba0617
-    new: 364a199842a2c91d11fef96330b88b64e1bcb4a1
+  - ref: refs/heads/master
+    old: 106e76ccb4f081728d904f33b1919fedba252596
+    new: daf2413a7fbc9b6c11a4c165bb11465a8116b2f6
