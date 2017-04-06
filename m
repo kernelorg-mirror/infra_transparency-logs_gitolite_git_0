@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 06 Apr 2017 12:56:22 -0000
-Message-Id: <160434037528.22617.297533643631466412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 06 Apr 2017 13:05:26 -0000
+Message-Id: <160434037539.22617.6456828762069672942@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/for-4.12/wacom
-    old: ed1fa736839eb97b1d066e36150df28251095eef
-    new: 149f6f6b8ff3288a88dc34755de7719637cc8cc4
-  - ref: refs/heads/for-next
-    old: 0a97a8a56fa38b32a680ddbd8a94ecce046ce11a
-    new: 5d497a0a562bf29488b84636b5a887b3c87c9c1a
+  - ref: refs/heads/attempts/rewrite-mem_hotplug-WIP
+    old: f14c23fa6118300b38fed7d4c69d818dddb23de5
+    new: 22f57ca7ce0bb49d7e2416d69aa49494e68580a7
