@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
-Date: Fri, 07 Apr 2017 19:36:34 -0000
-Message-Id: <160434039279.22617.14744375133137533655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 07 Apr 2017 19:43:15 -0000
+Message-Id: <160434039289.22617.1446442742885634637@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hubcap
-repo: pub/scm/linux/kernel/git/hubcap/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: e98bdb3059cbf2b1cd4261e126b08429f64466c3
-    new: 96c641bc68a3c77110ecb506cbe3aeff8f47519f
+  - ref: refs/heads/dev-queue
+    old: be00dd226d2473b3a2d970e00cc21b63d6497731
+    new: d9602665c4a05b7b4f59f61855076502e59172cb
