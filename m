@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Thu, 06 Apr 2017 23:38:42 -0000
-Message-Id: <160434038295.22617.6861879358064191406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
+Date: Fri, 07 Apr 2017 00:06:37 -0000
+Message-Id: <160434038303.22617.73267273254127640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: agross
+repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 03b72322156882326d65c419704b897787f13edb
-    new: 5e639470e65558c7756b4c49a4a26f387ce2120b
+  - ref: refs/tags/qcom-drivers-for-4.12
+    old: 0000000000000000000000000000000000000000
+    new: cb9c679a1e89b884f9b3c22d7a0b5dd46b324142
