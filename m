@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Fri, 07 Apr 2017 05:55:44 -0000
-Message-Id: <160434038477.22617.13299085094922276115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Fri, 07 Apr 2017 06:00:43 -0000
+Message-Id: <160434038487.22617.837346356455103997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/master
-    old: 8998ad1b08b92e7e17f2b65ed559eb6dc9a8649f
-    new: f35dd1388bfb156dc553fda398385c230c373ac6
+  - ref: refs/tags/for-linus-4.11b-rc6-tag
+    old: 0000000000000000000000000000000000000000
+    new: 6234e700bcc2a1a1530f1c52433ae8033c7fd739
