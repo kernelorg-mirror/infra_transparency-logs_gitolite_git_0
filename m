@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 07 Apr 2017 15:55:44 -0000
-Message-Id: <160434039066.22617.16791227562557455827@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Fri, 07 Apr 2017 16:41:43 -0000
+Message-Id: <160434039075.22617.204176392995616749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/tags/renesas-dt2-for-v4.12
-    old: 0000000000000000000000000000000000000000
-    new: 14d1fce3c29333c3b9decd996be16aabdc475068
+  - ref: refs/heads/arm/smmu
+    old: aac7d39f200de84c511f79d9e9da286e1288f176
+    new: acf7f76b6466837ccbbcf7bb85b411d56c7df2ea
+  - ref: refs/heads/next
+    old: 36099962edef8409fa200043ce1f2d8b5f2ba28b
+    new: 04ab2c657fb6049e1af2ec4e5af36cb8e1af040c
