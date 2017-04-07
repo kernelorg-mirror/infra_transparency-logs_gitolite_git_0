@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Fri, 07 Apr 2017 06:51:24 -0000
-Message-Id: <160434038521.22617.10183254629337461534@gitolite.kernel.org>
+Date: Fri, 07 Apr 2017 06:51:55 -0000
+Message-Id: <160434038528.22617.6755036612464555477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,6 @@ service: git-receive-pack
 user: chanwoo
 repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/tags/v4.11-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 6b0b7bb1a7f968e2f4965d5f6d17b8970b29897e
-  - ref: refs/tags/v4.11-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 56071a8c579258685faa4f8f7a67643dfee3042d
-  - ref: refs/tags/v4.11-rc5
-    old: 0000000000000000000000000000000000000000
-    new: a54e39dbdd34e6d6b0f971a16233efa320357d5c
+  - ref: refs/heads/samsung-clk-test
+    old: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
+    new: a71c9a1c779f2499fb2afc0553e543f18aff6edf
