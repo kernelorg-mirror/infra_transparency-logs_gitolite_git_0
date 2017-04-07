@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Fri, 07 Apr 2017 10:24:46 -0000
-Message-Id: <160434038751.22617.11285379658869376748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 07 Apr 2017 10:44:51 -0000
+Message-Id: <160434038762.22617.11738534356948565223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/aspeed-next
-    old: 15d9d14a600e93912b98133d3b88c743da02562b
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/devel
+    old: e1e37d6c4a78bb6fb9b67115f497337cb38de503
+    new: d69843e416d315123aea4831c3a7dfb299526681
