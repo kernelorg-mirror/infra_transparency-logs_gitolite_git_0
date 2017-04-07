@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 07 Apr 2017 17:21:38 -0000
-Message-Id: <160434039111.22617.7508836891279577946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sstabellini/xen
+Date: Fri, 07 Apr 2017 17:39:20 -0000
+Message-Id: <160434039119.22617.16762434343880711690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: sstabellini
+repo: pub/scm/linux/kernel/git/sstabellini/xen
 changes:
-  - ref: refs/heads/for-next/core
-    old: b824b930682308ce453b73b0e3ba9686e1f3a93a
-    new: a5a3237e508e51fb63373ceafa0b45651cacbc55
+  - ref: refs/heads/linux-arm-xen
+    old: 364a199842a2c91d11fef96330b88b64e1bcb4a1
+    new: 9ceff47026d8db55dc9f133a40ae4042c71fcb13
