@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Fri, 07 Apr 2017 05:44:37 -0000
-Message-Id: <160434038448.22617.10991034071423544052@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Fri, 07 Apr 2017 05:52:51 -0000
+Message-Id: <160434038456.22617.5801434366788179243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/remotes/kernel.org.thermal/for-kernelci
-    old: 0000000000000000000000000000000000000000
-    new: bffecfbe506cf2752fe97087f93a390bb2a4b8a4
+  - ref: refs/heads/master
+    old: 580a9f6c288079e952eae6707c267644338f7c7b
+    new: b04a2cf08862ddac1ff7da40eef58ecb360da941
