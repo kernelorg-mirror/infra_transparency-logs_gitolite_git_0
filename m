@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Sat, 08 Apr 2017 00:49:56 -0000
-Message-Id: <160434039528.22617.7048183767184430668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Sat, 08 Apr 2017 01:59:18 -0000
+Message-Id: <160434039539.22617.1896180234814227565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: 4f97d5d30592c7349f6f48ef45f822ac0bad0b2a
-    new: 2af923d48f84bc607e6a856574f66abc0cadc31e
+  - ref: refs/heads/master
+    old: e20d9658cd8f1cf2c03e843678cc9e89107e87ad
+    new: e56f2b07be3866eff49651cbe34be3bce79ceb38
