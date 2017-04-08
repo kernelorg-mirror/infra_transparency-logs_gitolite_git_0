@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Sat, 08 Apr 2017 07:19:19 -0000
-Message-Id: <160434039655.22617.5268842320408052489@gitolite.kernel.org>
+Date: Sat, 08 Apr 2017 07:19:38 -0000
+Message-Id: <160434039668.22617.1375655536418489665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: djwong
 repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/djwong-wtf
-    old: be00a933e811554014e1e3c3000c0fa69823f808
-    new: 185f8d4eb116b573b225d8c36c0ce6e943fb3425
+  - ref: refs/heads/djwong-devel
+    old: 17c92336f95662cba92d66661f805ce08ea2b57b
+    new: 91e9b763af386009d131e96be94a195cf3e3eb28
