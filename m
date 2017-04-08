@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Sat, 08 Apr 2017 10:19:22 -0000
-Message-Id: <160434039863.22617.16253884257251735481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Sat, 08 Apr 2017 10:19:42 -0000
+Message-Id: <160434039872.22617.4184012805115336735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/usb-testing
-    old: c70a1529b29cb1362ade5dd113313fb945e32c3e
-    new: 37e47d5cfeec1dcc8246401ce84f2780f99ce990
+  - ref: refs/heads/devel
+    old: 8d5e7c5df0a6c442373628be5221321172b1badf
+    new: ba9e7f2794d8158c93aacd279830a6f1f98b19b0
