@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Sun, 09 Apr 2017 09:24:36 -0000
-Message-Id: <160434040869.22617.15581678948136809519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 09 Apr 2017 09:43:12 -0000
+Message-Id: <160434040876.22617.18016989335225181331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/avr32-cleanup
-    old: 762292e7d47b27fa7f3a0b54e02d01d3861e844e
-    new: 6cc7fe320357a73ebe2ea9ed484caf01cd7a3b27
+  - ref: refs/heads/master
+    old: 98ac3be360228dd84e88eb2e289a7fd5783da6dd
+    new: a589a208405d61215c52987c7d522e33b1321d34
