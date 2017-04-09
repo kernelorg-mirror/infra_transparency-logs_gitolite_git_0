@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Sun, 09 Apr 2017 15:01:42 -0000
-Message-Id: <160434040917.22617.14884519495382906582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Sun, 09 Apr 2017 15:24:01 -0000
+Message-Id: <160434040927.22617.6380414604411531191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/topic/sof-v4.11
-    old: 368757525c8c932d6337c0459ad66e8dc41ded35
-    new: 4978fc933e4e73ca10955839dfd9d6023fbb5d1b
+  - ref: refs/heads/next
+    old: 6fedd0948aa9916678437aa1c2e68c3f872d3a56
+    new: 5f6e00709c16b63c7a93552ed4ab2b48a0dd47ac
