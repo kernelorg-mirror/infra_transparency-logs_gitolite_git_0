@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sun, 09 Apr 2017 15:24:01 -0000
-Message-Id: <160434040927.22617.6380414604411531191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/dtc/dtc
+Date: Sun, 09 Apr 2017 15:36:11 -0000
+Message-Id: <160434040936.22617.14943003667527796424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: dwg
+repo: pub/scm/utils/dtc/dtc
 changes:
-  - ref: refs/heads/next
-    old: 6fedd0948aa9916678437aa1c2e68c3f872d3a56
-    new: 5f6e00709c16b63c7a93552ed4ab2b48a0dd47ac
+  - ref: refs/heads/master
+    old: e56f2b07be3866eff49651cbe34be3bce79ceb38
+    new: 9067ee4be0e6ac5090c30907da63e24514fd569e
