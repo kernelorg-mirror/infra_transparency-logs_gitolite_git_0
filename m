@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 10 Apr 2017 22:50:01 -0000
-Message-Id: <160434042726.22617.6446875410688243829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 10 Apr 2017 23:05:10 -0000
+Message-Id: <160434042736.22617.15232410091965611524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/for-4.12/block
-    old: 93c8cef2d6b44d36686ff35ec693fca69f6c1758
-    new: f5c0b0910ac4c1bc93474d7593cc73622fdfc822
-  - ref: refs/heads/for-next
-    old: 1bb34f615f6f6d93a0fab7a84ef5c446f27dd963
-    new: 602c7aa1f2fa7980ddaa24865b8a4a328475c91c
-  - ref: refs/heads/master
-    old: 39da7c509acff13fc8cb12ec1bb20337c988ed36
-    new: c08e611b7d0169b513e3b4515ffd51ac7f37f22c
+  - ref: refs/heads/exynos-drm-next
+    old: 1c9bf4d20f59eb8106dc04acc1dc34810148ddad
+    new: aeca6d3629c513fb3bc44c0f062e4c2d535283e0
