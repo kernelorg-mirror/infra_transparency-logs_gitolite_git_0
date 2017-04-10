@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 10 Apr 2017 13:22:37 -0000
-Message-Id: <160434041913.22617.11056752833874020659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 10 Apr 2017 13:23:12 -0000
+Message-Id: <160434041924.22617.14941099792408723695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/imx-dt-4.12
-    old: 0000000000000000000000000000000000000000
-    new: 8848a7790e2cd3b817f43db51d71a3168d1dc382
+  - ref: refs/tags/staging-4.11-rc2
+    old: 75f253bf133e7c0dcad9a2adc14bbbd87274b00b
+    new: 0000000000000000000000000000000000000000
