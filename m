@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 10 Apr 2017 15:33:41 -0000
-Message-Id: <160434042339.22617.12191118182662758437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Mon, 10 Apr 2017 15:41:48 -0000
+Message-Id: <160434042347.22617.8192486867371839095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 38037cc961c0519ee824e0d9fbec985b9214b604
-    new: 9bbf14ffb64de932f24606dca4b77884ca9e025a
+  - ref: refs/heads/fsnotify
+    old: eeecead961531349c31d86ab9f28313075e31058
+    new: 054c636e5c8054884ede889be82ce059879945e6
