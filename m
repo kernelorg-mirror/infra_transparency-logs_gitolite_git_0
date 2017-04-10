@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 10 Apr 2017 14:51:18 -0000
-Message-Id: <160434042213.22617.17436857779806668260@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 10 Apr 2017 14:52:34 -0000
+Message-Id: <160434042220.22617.11064283417312306920@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/devel
-    old: 8eca542f0a11cc998447c1217d7d7b7bf24b8702
-    new: dbdd725ea16abea57250be8fa08c9427a703a5dd
+  - ref: refs/tags/zte-drivers-4.12
+    old: 0000000000000000000000000000000000000000
+    new: 5cffcc7308887de443caeb2dbfc79c002780ecfe
