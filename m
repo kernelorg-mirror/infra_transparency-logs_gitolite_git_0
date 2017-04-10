@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Mon, 10 Apr 2017 13:50:58 -0000
-Message-Id: <160434042032.22617.4025616856843589375@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/pci-endpoint
+Date: Mon, 10 Apr 2017 13:56:57 -0000
+Message-Id: <160434042039.22617.7363341878874896540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/pci-endpoint
 changes:
-  - ref: refs/heads/next
-    old: 8820c48b6fb11532c0d1f200c4f9041f5b53159a
-    new: 4dd148ead2441ae537950635e95e095a1b89e6f4
+  - ref: refs/tags/pci-endpoint-for-4.12
+    old: ca1cf174be48961fee7a8e4f8742c6210e7ecee9
+    new: 0000000000000000000000000000000000000000
