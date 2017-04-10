@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 10 Apr 2017 13:05:24 -0000
-Message-Id: <160434041822.22617.5876154632495726808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 10 Apr 2017 13:14:01 -0000
+Message-Id: <160434041829.22617.10204552184947805283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/for-chris-4.11-rc5
-    old: 457ae7268b29c33dee1c0feb143a15f6029d177b
+  - ref: refs/tags/driver-core-4.11-rc6
+    old: 6b0790c2628300f19d429873a8595fde751fb8ae
     new: 0000000000000000000000000000000000000000
