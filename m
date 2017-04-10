@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 10 Apr 2017 16:45:03 -0000
-Message-Id: <160434042498.22617.10292942033085437329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
+Date: Mon, 10 Apr 2017 16:50:19 -0000
+Message-Id: <160434042505.22617.7430708599810833397@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: bigeasy
+repo: pub/scm/linux/kernel/git/bigeasy/hotplug-staging
 changes:
-  - ref: refs/heads/for-next
-    old: 68c2fc69ae88283b02de3eeb116e8603d9eee8d7
-    new: 5a0bbcf7ab0f8e0b3d32253d9c72214d1752b5e3
+  - ref: refs/heads/scsi/bnx2_v2
+    old: 0000000000000000000000000000000000000000
+    new: fe52aee9e7744107cad9c46a6745e80b0e2fa7b8
