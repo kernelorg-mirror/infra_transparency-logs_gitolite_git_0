@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 10 Apr 2017 05:43:59 -0000
-Message-Id: <160434041356.22617.16771545670904710388@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 10 Apr 2017 06:23:29 -0000
+Message-Id: <160434041364.22617.2320391016347321341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/v4.11-rc6-dts
+  - ref: refs/tags/phy-for-4.12
     old: 0000000000000000000000000000000000000000
-    new: 694461d8dce05c16d47c8e4fcb4a531985c6fb7d
+    new: 8e0e97dbaf4804daa7cb62dbb692a1e303a95e3c
