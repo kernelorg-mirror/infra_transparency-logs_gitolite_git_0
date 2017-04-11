@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Tue, 11 Apr 2017 15:31:36 -0000
-Message-Id: <160434043677.22617.15560740784781642824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 11 Apr 2017 15:42:58 -0000
+Message-Id: <160434043688.22617.17614440135130261128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: dcf3d4de95d1a4cbc65b24a844173ba1c1300b55
-    new: 2cfe6f7c646ebc25043f7607f5756edad0bc3071
+  - ref: refs/heads/next
+    old: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
+    new: 70d1a4e66854ae8aa26d9474ae282b46d7087770
