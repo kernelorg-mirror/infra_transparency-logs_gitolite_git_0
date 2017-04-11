@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/narmstrong/linux-oxnas
-Date: Tue, 11 Apr 2017 08:34:17 -0000
-Message-Id: <160434043169.22617.2643917438409383853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 11 Apr 2017 08:39:28 -0000
+Message-Id: <160434043178.22617.9478903028679784695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: narmstrong
-repo: pub/scm/linux/kernel/git/narmstrong/linux-oxnas
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/tags/oxnas-arm-soc-dt-for-4.10
-    old: 0000000000000000000000000000000000000000
-    new: 09480783b47261cf8cd22073f0753322341e29f3
-  - ref: refs/tags/oxnas-arm-soc-dt-for-4.11
-    old: 0000000000000000000000000000000000000000
-    new: e99440fd22742903df1d930e039389cb2eb9009f
-  - ref: refs/tags/oxnas-arm-soc-for-4.10
-    old: 0000000000000000000000000000000000000000
-    new: bc4ce7ddd05c2cd074136d5aefdd479190f8d26f
-  - ref: refs/tags/oxnas-arm-soc-for-4.10-v2
-    old: 0000000000000000000000000000000000000000
-    new: 1e7fb7ca396364f15d635561760197732ddd4731
-  - ref: refs/tags/oxnas-arm-soc-for-4.12
-    old: 0000000000000000000000000000000000000000
-    new: 590bc94c4b32307cbc52b999185ca33fa3bbedc6
+  - ref: refs/heads/master
+    old: b14f27f91770e0f99f64135348977a0ce1c7993a
+    new: cf11a67975b057a144618badf16dc4e3d25b9407
+  - ref: refs/heads/next
+    old: 7642488e1deb83bc289cf366e9d27c91aed0203c
+    new: 0e3151a226817c3c07c4878b88a23b0a10c959ef
+  - ref: refs/heads/pu
+    old: 8e33e8001b2e7d7002c55af00112d155bbab39b9
+    new: b88bc7ec15a2a7ac619cf8e88da71a215ef7b295
