@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Tue, 11 Apr 2017 11:56:02 -0000
-Message-Id: <160434043383.22617.6139501411911065525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Tue, 11 Apr 2017 12:16:16 -0000
+Message-Id: <160434043393.22617.6497535346408088582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/attempts/rewrite-mem_hotplug
-    old: 4fe37025df6e6883bc536146613642e5614641f4
-    new: 51b73d934b30c9994f75366c1434010fd61eced1
+  - ref: refs/heads/for-chris-4.11-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 23b0b2bd7898e76540eded570ba80eeb6b623a6a
