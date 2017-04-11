@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Tue, 11 Apr 2017 16:20:00 -0000
-Message-Id: <160434043723.22617.12554711195586004440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 11 Apr 2017 16:22:42 -0000
+Message-Id: <160434043729.22617.11622004733429815077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for-next
-    old: f09872233c016d8fa4d892b864222b487577dcb3
-    new: 1423b965b759cdea1d9e5e4ba18ace5d2f664b9b
+  - ref: refs/heads/master
+    old: a0b3a8e0b8b5c9d756d85ba72139d4b81421938c
+    new: 55bd639ae137dfcf05d0f54ca614974b79dcd994
