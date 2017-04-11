@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 11 Apr 2017 16:01:44 -0000
-Message-Id: <160434043706.22617.18349613270422775615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Tue, 11 Apr 2017 16:09:40 -0000
+Message-Id: <160434043715.22617.9170529002565298059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-4.11-20170411
-    old: 0000000000000000000000000000000000000000
-    new: 8082c91197e1cd3f8e218c25d43a0141bd389f47
+  - ref: refs/heads/master
+    old: ef4257b59c4307b8c627d89f3c7f1feedb32582f
+    new: e5b6a658eab9f1fa6405e2ac98930723b7f2bbfd
