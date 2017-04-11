@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 11 Apr 2017 08:54:58 -0000
-Message-Id: <160434043208.22617.2193591577901446034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Tue, 11 Apr 2017 08:55:02 -0000
+Message-Id: <160434043214.22617.8562029169302883172@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/x86/cpu
-    old: 4ffa3c977b5da2907eb294dc6d0259a02f2284aa
-    new: b6466d53afdb0c3ca058848cd4c12e141aba0763
+  - ref: refs/heads/pci/config-io-mappings-fix-v3
+    old: 15e7673cd7d0f8f8f8a5d88a40a5ff880927686b
+    new: 6a364573d19440bebbcbc5a0fd30ae1d32604647
