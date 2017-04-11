@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Tue, 11 Apr 2017 17:02:27 -0000
-Message-Id: <160434043794.22617.8466919807026007739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 11 Apr 2017 17:03:46 -0000
+Message-Id: <160434043801.22617.1104740897033945291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/master
-    old: 475b789f3de94d3abee2a1af1bee7eb5f933229e
-    new: 7a2e198fd7430c468f2a15ff82467c18c649ddf3
+  - ref: refs/heads/attempts/rewrite-mem_hotplug
+    old: 51b73d934b30c9994f75366c1434010fd61eced1
+    new: 0c69e1f768a58bee486461ef7291f080b3d6cdd4
