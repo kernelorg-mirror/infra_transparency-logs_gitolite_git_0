@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Tue, 11 Apr 2017 03:50:30 -0000
-Message-Id: <160434042834.22617.8110029626939853922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Tue, 11 Apr 2017 03:52:14 -0000
+Message-Id: <160434042841.22617.14708978313609570438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: 2c34de7b5776dea1ddc5387113767d462d605ec8
-    new: 286455d06d1b12a46db466c314ab8ee6a92380dc
+  - ref: refs/heads/master
+    old: 81093c9848a781b85163d06de92ef8f84528cf6a
+    new: 9bb9dc1359ef40a10153cd8c7106dd9d9e8aa1a3
+  - ref: refs/heads/next
+    old: 81093c9848a781b85163d06de92ef8f84528cf6a
+    new: 9bb9dc1359ef40a10153cd8c7106dd9d9e8aa1a3
