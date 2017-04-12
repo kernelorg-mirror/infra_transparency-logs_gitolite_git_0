@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 12 Apr 2017 20:31:44 -0000
-Message-Id: <160434045647.22617.17836845150707980854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 12 Apr 2017 20:37:04 -0000
+Message-Id: <160434045654.22617.10279810741968840717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-4.12/asus
-    old: 802b24b475e459e985681d6e0815ae6cb52e5560
-    new: af22a610bc38508d5ea760507d31be6b6983dfa8
-  - ref: refs/heads/for-next
-    old: ea1c03b1483ba30f34c119621d341858532a6ca6
-    new: 4d734b7e99ebfad6515ae4ce628db446b57a4502
+  - ref: refs/heads/kbuild
+    old: c3f0d0bc5b01ad90c45276952802455750444b4f
+    new: 6748cb3c299de1ffbe56733647b01dbcc398c419
