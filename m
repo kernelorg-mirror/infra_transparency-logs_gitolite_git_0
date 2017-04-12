@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs-next
-Date: Wed, 12 Apr 2017 22:47:31 -0000
-Message-Id: <160434045753.22617.6068063809327426331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 12 Apr 2017 22:55:51 -0000
+Message-Id: <160434045761.22617.15271080674223867261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs-next
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
   - ref: refs/heads/master
-    old: bf2b2102390a4829b7e019b1355f8833176831ca
-    new: da98415cb6b20b954d3ce460da1d52af9520ed48
+    old: 0492b71c42f76b6019ef5fe686a7cb253dded09c
+    new: d92be7a41ef15463eb816a4a2d42bf094b56dfce
