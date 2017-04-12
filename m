@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 12 Apr 2017 17:29:26 -0000
-Message-Id: <160434045440.22617.6721962247933381515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 12 Apr 2017 17:33:15 -0000
+Message-Id: <160434045447.22617.14989066813951200796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/arch-timer/gtdt
-    old: ebbfe8889cffa12f794290ef7eabcb8a0c97102c
-    new: b40040edffe78fc96f6b066eed351bd9c5cb7c36
+  - ref: refs/heads/pci/iommu
+    old: 0000000000000000000000000000000000000000
+    new: fce5d57e5754fa35245f7c41e3942040393e2fb1
