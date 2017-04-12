@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Wed, 12 Apr 2017 11:15:06 -0000
-Message-Id: <160434044774.22617.857421532717770947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 12 Apr 2017 11:26:20 -0000
+Message-Id: <160434044783.22617.11234965968333201702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/auto-latest
-    old: a9c0e671a69c8772d68da004358715351cb9e6ea
-    new: 81604371d9819f86524f22ca712f217bbbd15b31
-  - ref: refs/heads/since-4.10
-    old: a9c0e671a69c8772d68da004358715351cb9e6ea
-    new: 81604371d9819f86524f22ca712f217bbbd15b31
+  - ref: refs/heads/kvm-ppc-next
+    old: 63b7f2b544c38400b142414fcfa9bd5ed94c6b8a
+    new: 538eaa212a8cbc1775a64aa7a45943cb28ef0689
