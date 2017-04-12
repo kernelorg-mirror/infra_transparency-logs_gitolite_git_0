@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Wed, 12 Apr 2017 04:11:24 -0000
-Message-Id: <160434044379.22617.3797642354332017371@gitolite.kernel.org>
+Date: Wed, 12 Apr 2017 04:12:17 -0000
+Message-Id: <160434044387.22617.4401829642135188535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: luto
 repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/nvme/power
-    old: 7aedef0cc99f52c69350f31ba1648b58120d79f2
-    new: c666c509d54a813fd2bf8eddc27e15ed6d73586c
+  - ref: refs/heads/x86/pcid
+    old: 7bcc420a24ed264ea38c4ccf0aa5076d74f1d289
+    new: acb52414af8cdcc82772c866fd6fb35c243f8bd0
