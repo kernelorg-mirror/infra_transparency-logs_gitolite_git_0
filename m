@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 12 Apr 2017 19:04:41 -0000
-Message-Id: <160434045590.22617.9506113815442996048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 12 Apr 2017 19:16:24 -0000
+Message-Id: <160434045598.22617.11538427086244063491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next/gcc-plugin/randstruct
-    old: 0000000000000000000000000000000000000000
-    new: 638c5cc27be99ed2022582b27aaffcb3d7eb9860
+  - ref: refs/heads/queue
+    old: 5a48a622718cbd2d26d449f38ba40a2b5f7212cf
+    new: 405a353a0e20d09090ad96147da6afad9b0ce056
