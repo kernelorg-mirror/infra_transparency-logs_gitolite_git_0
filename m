@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Wed, 12 Apr 2017 15:02:09 -0000
-Message-Id: <160434045157.22617.1358149349405424901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mfleming/efi
+Date: Wed, 12 Apr 2017 15:12:47 -0000
+Message-Id: <160434045165.22617.11928049653766607504@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: mfleming
+repo: pub/scm/linux/kernel/git/mfleming/efi
 changes:
-  - ref: refs/heads/for-next
-    old: afe7dedabd2b6ab10a0ec6f4111f5e31612d8fcb
-    new: be6db60dd4b7da489d1845ebc2561140d94eee52
+  - ref: refs/tags/efi-urgent
+    old: 11750bf3b2f913bd36de5e566e205e0bf9c8f3ed
+    new: d7aef1c7ec1902edd8852bd051f35cbf090ead62
