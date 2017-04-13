@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 13 Apr 2017 12:52:19 -0000
-Message-Id: <160434046249.22617.6231784908845873719@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 13 Apr 2017 12:55:27 -0000
+Message-Id: <160434046260.22617.5617771077006802947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/ath-next
-    old: 37ff1b0df37af1f45d94674c83f65fc5ad4a3c73
-    new: 3161adddf309e4c5f362d77f92206dd340fea67d
-  - ref: refs/heads/ath-qca
-    old: 8219e4af370640c4ce654ee02f3cbabf76b1c032
-    new: 811b2802a53567a98ee9a6264efa606c9dfa2415
+  - ref: refs/heads/bleeding-edge
+    old: 5bcf1fdc63606cdd1d438f390c52f87eba3dbb86
+    new: b1bf995aa084da78cbf6c74b394490ca716a76cf
+  - ref: refs/heads/linux-next
+    old: 75b80784c78d11eb8fa552b514021a62ee597caf
+    new: 0c6e2c5732b15dc7198209adb3be8471e0869841
+  - ref: refs/heads/testing
+    old: 75b80784c78d11eb8fa552b514021a62ee597caf
+    new: 0c6e2c5732b15dc7198209adb3be8471e0869841
