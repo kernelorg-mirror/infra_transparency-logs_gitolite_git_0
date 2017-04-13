@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Thu, 13 Apr 2017 20:33:41 -0000
-Message-Id: <160434046705.22617.16702852217671868242@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 13 Apr 2017 21:18:03 -0000
+Message-Id: <160434046713.22617.14990680654507280547@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/dm-thinp-write-zeroes-support
-    old: 0000000000000000000000000000000000000000
-    new: 36952562619ae6496ebf019419f8e0f80602267d
+  - ref: refs/heads/WIP.hotplug
+    old: 0dad3a3014a0b9e72521ff44f17e0054f43dcdea
+    new: 355d9c03df2c702f4fc346b94b8d3dfa5992aa65
