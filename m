@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
-Date: Thu, 13 Apr 2017 10:36:43 -0000
-Message-Id: <160434046135.22617.16090085760167519663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 13 Apr 2017 10:56:21 -0000
+Message-Id: <160434046143.22617.6516850716906901780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/vfio-ccw-20170413
+  - ref: refs/heads/perf/threaded_4
     old: 0000000000000000000000000000000000000000
-    new: 64d08fcb55b52a821396ff98d12b83cbee48c6b2
+    new: 6292ecc9e5f674f59d77a2ae424974f21c6667a2
