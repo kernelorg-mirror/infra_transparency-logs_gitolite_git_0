@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
-Date: Thu, 13 Apr 2017 15:30:10 -0000
-Message-Id: <160434046422.22617.9788499940136740022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 13 Apr 2017 15:33:04 -0000
+Message-Id: <160434046429.22617.15994414567444619032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/for-4.12/drivers
-    old: de758fcd8e31fa308bfb80e7bfd19f81e0c05967
-    new: eaf0a3f271f966265c845f2593888d9517c8a7fb
-  - ref: refs/heads/for-next
-    old: 0cc24df8a1f4c27a752f2b0f77c5f91ae4081548
-    new: 1405c6afe289c0f388e16019812c60f049c6c887
+  - ref: refs/heads/pending
+    old: 87d0e1af9db3bff4ec2f68fd4d032f89c23867a4
+    new: 542743998e7af56b78c4a79fff6e44c0bf7f88fd
