@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Thu, 13 Apr 2017 12:31:36 -0000
-Message-Id: <160434046230.22617.272154299716015069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 13 Apr 2017 12:52:00 -0000
+Message-Id: <160434046239.22617.2386145727391693521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
   - ref: refs/heads/master
-    old: 0c8d0a4770cb6863f78a25c8d211f42e9c82251c
-    new: 87d0e1af9db3bff4ec2f68fd4d032f89c23867a4
-  - ref: refs/tags/iwlwifi-next-for-kalle-2017-04-13
+    old: 82c4e10296e5f5dd5f2f3f5d024172a3d58b0d2b
+    new: 3865d0a5ee5a0d1a88468ad05d8e7c5e3c010f74
+  - ref: refs/tags/ath-201704131247
     old: 0000000000000000000000000000000000000000
-    new: 17f9a54c7f7636fb67540a122d2dcf9ce47db9db
+    new: 3865d0a5ee5a0d1a88468ad05d8e7c5e3c010f74
