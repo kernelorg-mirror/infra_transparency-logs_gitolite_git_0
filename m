@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Fri, 14 Apr 2017 22:43:20 -0000
-Message-Id: <160434048005.22617.966995926983007148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 14 Apr 2017 22:50:02 -0000
+Message-Id: <160434048013.22617.5845510296559492569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: denkenz
-repo: pub/scm/network/ofono/ofono
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 1fd419e5b4b3a87673f8e0219edb0f3ed9fca774
-    new: 0167c3339ca8f17a653592af995f439d24405de8
+    old: 9eccb29ef3ea2fdf628fcac8ae793d5acec92496
+    new: 2b4cb5d586ee29bb3bdc51c06b18df2e7dcf59fc
