@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Fri, 14 Apr 2017 21:49:36 -0000
-Message-Id: <160434047889.22617.2535669591926555142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 14 Apr 2017 21:53:05 -0000
+Message-Id: <160434047900.22617.7300095371018201480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
   - ref: refs/heads/master
-    old: 71372ba0b328b420c750ffc2eac9a4063a0ff54e
-    new: ad39b9003bea09618abca3d2bdebbea98e6df9f3
+    old: 021cbc1edadf466d088da1345264e1840c6665d3
+    new: a6869e3a76f46b26a2b208882701fa17537b18cd
+  - ref: refs/heads/next
+    old: 021cbc1edadf466d088da1345264e1840c6665d3
+    new: a6869e3a76f46b26a2b208882701fa17537b18cd
