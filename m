@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 14 Apr 2017 22:29:45 -0000
-Message-Id: <160434047996.22617.6087948890268315238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 14 Apr 2017 22:43:20 -0000
+Message-Id: <160434048005.22617.966995926983007148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: f70d9232a45f04e0b64ef6143813c63c644249b5
-    new: d7e1c4c15a5efbc99fc635713afbee8696ce9c16
-  - ref: refs/heads/linux-next
-    old: f8ed01508d754372bb88929d1ba32e1d3e81292e
-    new: bc1960f2cb0d934a9b1d761ae81672782f8c9cbe
-  - ref: refs/heads/testing
-    old: f8ed01508d754372bb88929d1ba32e1d3e81292e
-    new: bc1960f2cb0d934a9b1d761ae81672782f8c9cbe
+  - ref: refs/heads/master
+    old: 1fd419e5b4b3a87673f8e0219edb0f3ed9fca774
+    new: 0167c3339ca8f17a653592af995f439d24405de8
