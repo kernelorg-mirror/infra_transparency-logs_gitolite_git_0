@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 14 Apr 2017 10:09:01 -0000
-Message-Id: <160434047372.22617.11811697977783392225@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 14 Apr 2017 10:33:37 -0000
+Message-Id: <160434047383.22617.2944699829792023554@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/rtc-next
-    old: c370029ce3d224d96add730b97ca72a2c15dd737
-    new: db2f814194eb5898b6e0a2de9700ef204f4d040f
+  - ref: refs/heads/master
+    old: 54cb40fce7760a7fc41db9e8c8baab47880c66d9
+    new: ef966bd2617dc51d054b3ae16754caafdfd6eaa0
