@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Sun, 16 Apr 2017 20:49:29 -0000
-Message-Id: <160434048801.22617.2327656854466986665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sun, 16 Apr 2017 20:50:02 -0000
+Message-Id: <160434048809.22617.1584023004440608102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-4.12/upstream
-    old: 72f04b50d61c81a2cc3065d3b973e83827760515
-    new: 77f8f39a2e463eca89a19b916189d0e4e38f75d8
+  - ref: refs/heads/for-4.12/block
+    old: a88086e09876f468356cfec5319ff62004e36a1b
+    new: 1c6286f26301ad154a1c10fb6e68925493dd28ba
   - ref: refs/heads/for-next
-    old: e2898f701189a9e316805002cc0657194316bff7
-    new: 608822c0f7af9499f4ed20e58d8db2b9321a5e0d
+    old: bad3aa50ac271dfc9b8aca42df70554586221e65
+    new: 1f9b5ba3031351effcf6efef30153acaa9534409
+  - ref: refs/heads/master
+    old: a232591ba289a1a397e0005c9f276a126c1bc1b1
+    new: 4f7d029b9bf009fbee76bb10c0c4351a1870d2f3
