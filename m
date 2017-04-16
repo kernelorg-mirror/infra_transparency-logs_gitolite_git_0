@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sun, 16 Apr 2017 20:13:14 -0000
-Message-Id: <160434048794.22617.17403346389648037897@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Sun, 16 Apr 2017 20:49:29 -0000
+Message-Id: <160434048801.22617.2327656854466986665@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 0bf9e1270b56b2376ba3b16d951cd0ed7c573f54
-    new: 39da7c509acff13fc8cb12ec1bb20337c988ed36
-  - ref: refs/heads/i2c/for-next
-    old: aab817ebee6fedcf745920f4c16bdf6bd137b20b
-    new: 7ed61a9b25dfb8cc0762d64a4a0acab07d25a63a
-  - ref: refs/heads/master
-    old: 97da3854c526d3a6ee05c849c96e48d21527606c
-    new: 48538861b993255ec6e1012b5af1cfbb8787a4d6
+  - ref: refs/heads/for-4.12/upstream
+    old: 72f04b50d61c81a2cc3065d3b973e83827760515
+    new: 77f8f39a2e463eca89a19b916189d0e4e38f75d8
+  - ref: refs/heads/for-next
+    old: e2898f701189a9e316805002cc0657194316bff7
+    new: 608822c0f7af9499f4ed20e58d8db2b9321a5e0d
