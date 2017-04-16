@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 16 Apr 2017 22:50:57 -0000
-Message-Id: <160434048833.22617.14555658963426647970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Sun, 16 Apr 2017 23:17:36 -0000
+Message-Id: <160434048844.22617.4510699447585730310@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: d7e1c4c15a5efbc99fc635713afbee8696ce9c16
-    new: 8f506e0faf4e2a4a0bde9f9b1ce92b73233409f0
-  - ref: refs/heads/linux-next
-    old: bc1960f2cb0d934a9b1d761ae81672782f8c9cbe
-    new: 8f506e0faf4e2a4a0bde9f9b1ce92b73233409f0
-  - ref: refs/heads/master
-    old: 39da7c509acff13fc8cb12ec1bb20337c988ed36
-    new: 4f7d029b9bf009fbee76bb10c0c4351a1870d2f3
-  - ref: refs/heads/testing
-    old: bc1960f2cb0d934a9b1d761ae81672782f8c9cbe
-    new: 8f506e0faf4e2a4a0bde9f9b1ce92b73233409f0
+  - ref: refs/heads/devel
+    old: e65d207ba4b52a4b807fec87a6aa3c01b4272c6d
+    new: 17fc782146bae7eb896f67ddc9a99cb2eea22083
+  - ref: refs/tags/renesas-devel-20170417-v4.11-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 2ef3c983e602692a3c657a0c1cbb63eba1644c5b
+  - ref: refs/tags/v4.11-rc7
+    old: 0000000000000000000000000000000000000000
+    new: e797c36f320f82da365be7282a89e3e52b1e1ff4
