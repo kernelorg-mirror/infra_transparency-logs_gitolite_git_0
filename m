@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Mon, 17 Apr 2017 05:58:08 -0000
-Message-Id: <160434048926.22617.2774614095869935076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+Date: Mon, 17 Apr 2017 06:42:54 -0000
+Message-Id: <160434048937.22617.832054138636039837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: egtvedt
+repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
 changes:
-  - ref: refs/heads/thermal/cooling
-    old: 57676b8e5f4e21ae1645b8cc2a2ddb5f059262bc
-    new: 908063832c268f8add94afd2695b2567bc0912ea
+  - ref: refs/heads/avr32-cleanup
+    old: 6cc7fe320357a73ebe2ea9ed484caf01cd7a3b27
+    new: f27a8c2b2b9340739da70e23d0ffefeb86979095
