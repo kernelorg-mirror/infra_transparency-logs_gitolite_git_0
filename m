@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/egtvedt/linux-avr32
-Date: Mon, 17 Apr 2017 06:43:17 -0000
-Message-Id: <160434048948.22617.8151986599072637619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 17 Apr 2017 06:56:18 -0000
+Message-Id: <160434048959.22617.7951368830720260123@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egtvedt
-repo: pub/scm/linux/kernel/git/egtvedt/linux-avr32
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: d012b946f7ab2eb2a8df666f13d36d11fb036657
-    new: dd965e05077dfcea176148ca462ef14752979992
+  - ref: refs/heads/master
+    old: 185660450e50c570276d663a513f46cdce74d39a
+    new: e5590e9b6fb94506188daa6ff15db244f7fec988
