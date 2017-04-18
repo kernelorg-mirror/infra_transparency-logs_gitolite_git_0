@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 18 Apr 2017 19:22:24 -0000
-Message-Id: <160434051460.22617.14675798414120196690@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Tue, 18 Apr 2017 19:39:47 -0000
+Message-Id: <160434051471.22617.16204684562431289944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/pci/misc
-    old: 0000000000000000000000000000000000000000
-    new: de5bbdd01cf9ee3cd4586b5a970d3ea015c6d7e3
+  - ref: refs/heads/libnvdimm-pending
+    old: 3769e4a6992d02806a633457ef7c8b3371fd2ca2
+    new: fbabd829fe76a72a6444f64361cf8b2a9848639d
