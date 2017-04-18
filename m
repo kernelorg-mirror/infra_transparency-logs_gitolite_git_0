@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 18 Apr 2017 14:10:49 -0000
-Message-Id: <160434050521.22617.7501660368921143043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 18 Apr 2017 14:12:18 -0000
+Message-Id: <160434050532.22617.6900681892981917318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v4.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e797c36f320f82da365be7282a89e3e52b1e1ff4
+  - ref: refs/heads/master
+    old: 7c6ba98d39f91acf93b005f7cbdb80b6dce66de0
+    new: 64de6262818de4631eab24f8283b91e965a04798
