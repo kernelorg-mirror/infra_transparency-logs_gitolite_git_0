@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Tue, 18 Apr 2017 21:05:14 -0000
-Message-Id: <160434051612.22617.5992691007276007887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 18 Apr 2017 21:09:08 -0000
+Message-Id: <160434051622.22617.5096297937691438940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/2017-04-18/nsfscaps
-    old: 860b0af00feeb081b4691a67089e36f0361130de
-    new: deb5467f3e776c669a0c977ce14f79d891d375dc
+  - ref: refs/heads/master
+    old: fb5e2154b764812705dce84881319471d27606fb
+    new: 005882e53d62f25dae10351a8d3f13326051e8f5
