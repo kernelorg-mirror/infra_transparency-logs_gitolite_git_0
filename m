@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 18 Apr 2017 16:44:23 -0000
-Message-Id: <160434050887.22617.1615336098457432147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 18 Apr 2017 16:47:59 -0000
+Message-Id: <160434050893.22617.17655658195350882019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: e05bfc5f9802681ecf6dc88a6c1c98cf1c6e845d
-    new: a01e57d1b2b85736d79a1e78b5840ce05f0fc72f
+  - ref: refs/heads/ftrace/urgent
+    old: d879d0b8c183aabeb9a65eba91f3f9e3c7e7b905
+    new: 9ed19c7695670d00455c1de4682d5c7f14618689
