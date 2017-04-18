@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
-Date: Tue, 18 Apr 2017 17:09:44 -0000
-Message-Id: <160434050942.22617.399153601709854146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 18 Apr 2017 17:17:45 -0000
+Message-Id: <160434050951.22617.376718717137662246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/linux/kernel/git/jpirko/libteam
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: ee01c00ecaac7e41a9b06dc917f2c1aac9b853e4
+    old: a01e57d1b2b85736d79a1e78b5840ce05f0fc72f
+    new: 0ada918031e68affd8765efbdb19eddbd402ac29
