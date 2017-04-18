@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 18 Apr 2017 18:18:54 -0000
-Message-Id: <160434051199.22617.9654401291626560120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 18 Apr 2017 18:19:04 -0000
+Message-Id: <160434051208.22617.7654489887204671902@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/anatop
-    old: d00b74613fb18dfd0a5aa99270ee2e72d5c808d7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/cs35l35
-    old: d00b74613fb18dfd0a5aa99270ee2e72d5c808d7
+  - ref: refs/heads/topic/loopback-test
+    old: fafd67940774733fa97f4b09412aea6981b82e0a
     new: 0000000000000000000000000000000000000000
