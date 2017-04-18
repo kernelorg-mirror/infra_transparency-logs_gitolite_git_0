@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Tue, 18 Apr 2017 15:39:46 -0000
-Message-Id: <160434050717.22617.4577022525701290255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 18 Apr 2017 15:59:53 -0000
+Message-Id: <160434050723.22617.10783542286031719499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpirko
-repo: pub/scm/docs/kernel/ksmap
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/master
-    old: 41d2701c718e1468ff797f44103ffdc92ffedbb7
-    new: 1474cdc15682d94092ff09b161ee62f69deabef2
+  - ref: refs/heads/WIP.hotplug
+    old: cc2d4bcdda14b5ce41cda2ed7c42a87bed000e7e
+    new: 2cf7011ed92ebe5c87089233c36a44797ceba25e
