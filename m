@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 18 Apr 2017 18:26:04 -0000
-Message-Id: <160434051235.22617.5758938707137345175@gitolite.kernel.org>
+Date: Tue, 18 Apr 2017 18:26:38 -0000
+Message-Id: <160434051246.22617.2157585644612547559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,12 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: a0da046cbafb90c8eae5c71f0093fed790c70458
-    new: b3792c04b540ca352b6b596d131fbbc998c70b41
-  - ref: refs/tags/renesas-drivers-2017-04-18-v4.11-rc7
+  - ref: refs/heads/topic/rza1-pfc-gpio-v4
     old: 0000000000000000000000000000000000000000
-    new: d5da32925ea92cb540f1d2daea7749eb913d9912
-  - ref: refs/tags/renesas-devel-20170417-v4.11-rc7
+    new: 45aa4d201f4a6dc01c2ae08f04df6f943d253e1a
+  - ref: refs/heads/topic/max9611-v5
     old: 0000000000000000000000000000000000000000
-    new: 2ef3c983e602692a3c657a0c1cbb63eba1644c5b
-  - ref: refs/tags/v4.11-rc7
+    new: 4e25c1b1fe567686fb7ed1dd74a916bb71d4da9c
+  - ref: refs/heads/topic/max9611-v5-extra
     old: 0000000000000000000000000000000000000000
-    new: e797c36f320f82da365be7282a89e3e52b1e1ff4
+    new: 73ac8b571f7f0ea32d3ecf8ea247e84cda9477b1
