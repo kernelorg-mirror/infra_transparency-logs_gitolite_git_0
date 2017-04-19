@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Wed, 19 Apr 2017 17:01:58 -0000
-Message-Id: <160434052951.22617.12408953588120796567@gitolite.kernel.org>
+Date: Wed, 19 Apr 2017 17:04:59 -0000
+Message-Id: <160434052962.22617.7859193546544608215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: martineau
 repo: pub/scm/linux/kernel/git/martineau/linux
 changes:
-  - ref: refs/tags/ell-key-crypto-49
-    old: 0000000000000000000000000000000000000000
-    new: 41571c3e93afadb9dc9518b63ebc1dc5db5fc285
+  - ref: refs/heads/ell-key-crypto
+    old: 2327cad6b56b4e4420f3d83cd92a20cf95d3fdfd
+    new: 1cff39e6c8e007027a415a977669280fea8cde9c
