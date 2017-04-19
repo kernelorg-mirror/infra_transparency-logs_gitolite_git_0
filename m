@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 19 Apr 2017 18:50:02 -0000
-Message-Id: <160434053101.22617.12566145095103708607@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 19 Apr 2017 19:06:06 -0000
+Message-Id: <160434053111.22617.14360978711020585331@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-4.12/block
-    old: d0fac02563d4fccaaf7c112f314cc5ad39aabdee
-    new: ef697902a1328e4a205585612c98f476f25b97ef
-  - ref: refs/heads/for-next
-    old: 02b078eca2f3d0293d76cfe7c6e8b19efb8d6e01
-    new: 068716de55b3b0f5391ed879726b5cdd14b16fbf
+  - ref: refs/heads/rawhide
+    old: b54d24392ce427e27b2be48b769ff26a0fe7a544
+    new: 4027e3182e35febd41f0f9576d0fe6c2689d8b01
+  - ref: refs/tags/kernel-4.11.0-0.rc7.git1.1.fc27
+    old: 0000000000000000000000000000000000000000
+    new: 4027e3182e35febd41f0f9576d0fe6c2689d8b01
