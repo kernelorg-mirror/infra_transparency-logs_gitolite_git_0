@@ -1,16 +1,148 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 19 Apr 2017 14:16:47 -0000
-Message-Id: <160434052493.22617.16669011293173695729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 19 Apr 2017 14:25:25 -0000
+Message-Id: <160434052502.22617.11619561597507958453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: a80c068fbf43e22f099c0587b9e1a2337378a505
-    new: e3770a9e5601297535ae1679d0a14cf4269ffe27
+  - ref: refs/heads/for-next
+    old: f3fdd6a5ed44fe4e2414aac15203272f025f2ece
+    new: 6f714927c55377208e8570f3cf31719ceeb31827
+  - ref: refs/heads/next/arm64
+    old: 309ed7e6e4497ee55bc242cfc6517d805eeb1893
+    new: 98e53cfaf755309c66d840f95d5b39186629c44d
+  - ref: refs/heads/next/defconfig
+    old: 9479f95f320cb35cce17859d2c3a5d29679dad50
+    new: ad8618cb9c2e948b3607f3e0a20ee0fe2707d9ae
+  - ref: refs/heads/next/drivers
+    old: fe8fee6901059801c3b53a0f8e28274b2dade65e
+    new: d12523f14ed615d093053cbfc46e3b257b1b9810
+  - ref: refs/heads/next/fixes-non-critical
+    old: 6b62a0077b830c64d434943ffe3ab16fea00accd
+    new: c58ab5376a0f46fd3356786f4b146894df40f22b
+  - ref: refs/heads/next/soc
+    old: e7d2b85722f3fab353ceffd2974a875a7a777e7d
+    new: 17e310b8eef519c998b7ed80f11c212a86785dea
+  - ref: refs/heads/alpine/dt
+    old: 0000000000000000000000000000000000000000
+    new: ffdc394e1b4285f8b85663f44f1cbd43003523a7
+  - ref: refs/heads/aspeed/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 97bae47812dbbd220e354bc9f15c3b3c8b481a86
+  - ref: refs/heads/aspeed/dt
+    old: 0000000000000000000000000000000000000000
+    new: 78a2569fa60497347babeddb24a367946e258283
+  - ref: refs/heads/at91/dt
+    old: 0000000000000000000000000000000000000000
+    new: d3df1ec06353e51fc44563d2e7e18d42811af290
+  - ref: refs/heads/at91/soc
+    old: 0000000000000000000000000000000000000000
+    new: b32de9dd38fcf9063e993dcdd64cc64ad344d3ac
+  - ref: refs/heads/davinci/soc3
+    old: 0000000000000000000000000000000000000000
+    new: 398dbc776a8f7dfdee7c38ad003e66abd31b3b0a
+  - ref: refs/heads/drivers/isct-clock
+    old: 0000000000000000000000000000000000000000
+    new: ba3fae06c7a4e80ab9d48a8a045b352da97cf23d
+  - ref: refs/heads/hisi/dt64
+    old: 0000000000000000000000000000000000000000
+    new: d4e1eaeee56894f45d0093f9d432be0c868f7c4c
+  - ref: refs/heads/hisi/soc
+    old: 0000000000000000000000000000000000000000
+    new: f147140c7f0350d363c10aeb51b78b65b2425266
+  - ref: refs/heads/imx/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: c5054a98bce49ab2956e0dbc3fdfd6345716b16b
+  - ref: refs/heads/imx/drivers
+    old: 0000000000000000000000000000000000000000
+    new: 44c43c98213fb123819c67c128a5d6c9a9a12280
+  - ref: refs/heads/imx/dt
+    old: 0000000000000000000000000000000000000000
+    new: e48d9e715411a70b6d7c589eb3284830f22f5bf7
+  - ref: refs/heads/imx/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 6678254bb4a46dc47620f993a4b71480a3c56ee4
+  - ref: refs/heads/imx/soc
+    old: 0000000000000000000000000000000000000000
+    new: ff8abc2839bfab9185978f3c27b5e3b744262efd
+  - ref: refs/heads/mvebu/defconfig2
+    old: 0000000000000000000000000000000000000000
+    new: 10ebb57ffcbf062ff224585fefa274e703fc363d
+  - ref: refs/heads/mvebu/dt2
+    old: 0000000000000000000000000000000000000000
+    new: 34240c26d1d7b4365d4d0a8d231b244eb396c8dc
+  - ref: refs/heads/mvebu/dt3
+    old: 0000000000000000000000000000000000000000
+    new: f3d1f7597ec1f91b7ab495cb0914677f84debfe8
+  - ref: refs/heads/mvevu/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 7ba2ef7c7200e476ee2cede7bcffcf7749e02f5c
+  - ref: refs/heads/omap/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 25ea8207abb80652629670095d4a2e06915c4cd2
+  - ref: refs/heads/omap/dt2
+    old: 0000000000000000000000000000000000000000
+    new: b4e1566e4c5e9fcaf9e17ad741b6094b4f3ddce5
+  - ref: refs/heads/qcom/arm64
+    old: 0000000000000000000000000000000000000000
+    new: 6c8583d6feeb45a4c812114f6087e9911b93ea48
+  - ref: refs/heads/qcom/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: 806766915051b43b783cc5621a6ea3a1e5e84aee
+  - ref: refs/heads/qcom/drivers
+    old: 0000000000000000000000000000000000000000
+    new: b182cc4d597a6e73ff04ee1b7fb4f1a28f56ae3d
+  - ref: refs/heads/qcom/dt
+    old: 0000000000000000000000000000000000000000
+    new: 21677ecca20151e61c3290ef37c5cd7afec60a5a
+  - ref: refs/heads/renesas/dt2
+    old: 0000000000000000000000000000000000000000
+    new: eb77d7260c4c25206e2a455be0dbe6443e0856b5
+  - ref: refs/heads/renesas/dt64-2
+    old: 0000000000000000000000000000000000000000
+    new: 6922bd71adab0a7fe8ffbdc3e72a46431fa29656
+  - ref: refs/heads/renesas/sysc
+    old: 0000000000000000000000000000000000000000
+    new: fcb87087261e1be51b4c03677f39246bdc312b1c
+  - ref: refs/heads/rockchip/dt2
+    old: 0000000000000000000000000000000000000000
+    new: 81507732449076de35db3b5a439e4dfd548c6b5a
+  - ref: refs/heads/rockchip/dt64-3
+    old: 0000000000000000000000000000000000000000
+    new: 2f513bd9eac1a2642b40387d4f89c3987641e59b
+  - ref: refs/heads/samsung/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: fd2694a112d6b53eba8d8e182fef0dccdab6c9e8
+  - ref: refs/heads/samsung/drivers
+    old: 0000000000000000000000000000000000000000
+    new: a0ebf66267ebab093cd7e230e70d29249768d249
+  - ref: refs/heads/samsung/dt
+    old: 0000000000000000000000000000000000000000
+    new: a1146328ec47141007a6ec076e1cbfc80f31887f
+  - ref: refs/heads/samsung/dt64
+    old: 0000000000000000000000000000000000000000
+    new: e3c07546747cdec07ff15c984bc6cebc9c9f788c
+  - ref: refs/heads/samsung/soc64
+    old: 0000000000000000000000000000000000000000
+    new: 0edf17984f251e633465e028a0115d57b1b7eb88
+  - ref: refs/heads/tegra/dt-bindings
+    old: 0000000000000000000000000000000000000000
+    new: bf594a896cdbae4a581eb80a2bdbda8df6997d75
+  - ref: refs/heads/tegra/dt64
+    old: 0000000000000000000000000000000000000000
+    new: 18236a14883b718ce973e4c090db6ecb49b38287
+  - ref: refs/heads/tegra/misc
+    old: 0000000000000000000000000000000000000000
+    new: 89d39a63b2c25c8da1a038fdb208bfed041c889c
+  - ref: refs/heads/tegra/soc
+    old: 0000000000000000000000000000000000000000
+    new: 1fd09e5d884a5ff4060948e0cf8f5d7eed16e936
+  - ref: refs/heads/zte/dt64
+    old: 0000000000000000000000000000000000000000
+    new: f006aaf7b11230e38a35f09d706e751fa77eb799
