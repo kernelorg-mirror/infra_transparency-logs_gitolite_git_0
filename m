@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Wed, 19 Apr 2017 16:29:40 -0000
-Message-Id: <160434052808.22617.3825763412776489067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 19 Apr 2017 16:31:10 -0000
+Message-Id: <160434052818.22617.3499489068198075727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/pci-fix-config-io-mappings-v4
-    old: 2f125f8a7a186d36f22f0958ff3ffeed59b71887
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/juno-fixes-4.12
+    old: 0000000000000000000000000000000000000000
+    new: 20316909f06eeed721d02f4e567cff822cdc541c
