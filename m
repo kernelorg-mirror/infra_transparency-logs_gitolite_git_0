@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 19 Apr 2017 10:43:44 -0000
-Message-Id: <160434052109.22617.352830192243566394@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 19 Apr 2017 10:48:26 -0000
+Message-Id: <160434052119.22617.6926130650252459474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/wip-luks2
-    old: d4ac62fbcbaf42a4f7e997ee9c92af97e72f5533
-    new: 7f801d974b5da3ca94521ce3ddb17d323b314bc6
-  - ref: refs/heads/wip-luks2-integrity
-    old: 61befebd85edba86b0f2ec267f856c69f99d0f8f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for_next
+    old: baefa6a937c30f4da723bf21fa757e2afe0722e8
+    new: db6a2a4f94d62b34870659325160a3ad2edce3c9
