@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 19 Apr 2017 20:50:01 -0000
-Message-Id: <160434053220.22617.1359768723108952658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 19 Apr 2017 21:32:19 -0000
+Message-Id: <160434053231.22617.8378346307489511318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-linus
-    old: 5a8d75a1b8c99bdc926ba69b7b7dbe4fae81a5af
-    new: 4981d04dd8f1ab19e2cce008da556d7f099b6e68
+  - ref: refs/heads/bleeding-edge
+    old: 28abb3cf6b22b5b5a7b218dc44ea836fee7b9367
+    new: 041a2ba4f6d3436b88bce47d5ee35be46a2cb1a8
+  - ref: refs/heads/linux-next
+    old: 66f49b3b5e1d656bf10ea19e17f232138c5d995d
+    new: 455ced68130a8182371dc2270185271937705315
+  - ref: refs/heads/testing
+    old: 66f49b3b5e1d656bf10ea19e17f232138c5d995d
+    new: 455ced68130a8182371dc2270185271937705315
