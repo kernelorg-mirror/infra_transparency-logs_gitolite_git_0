@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 19 Apr 2017 06:42:28 -0000
-Message-Id: <160434051974.22617.15341649388284721020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Wed, 19 Apr 2017 07:15:34 -0000
+Message-Id: <160434051981.22617.107111246934209770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/topic/gpd-win-jack-fix
-    old: 0000000000000000000000000000000000000000
-    new: ba696ca0c6864a74842e0534cf5a26c38b55172e
+  - ref: refs/heads/devel
+    old: 75fb4e926f6ecf05bcb43f54e157e25fc804b36f
+    new: 278fcb196e2e502b82d0fa58f842ca378d844e4e
