@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 20 Apr 2017 08:13:44 -0000
-Message-Id: <160434053734.22617.2894999207693955793@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Thu, 20 Apr 2017 08:17:09 -0000
+Message-Id: <160434053741.22617.5644968003854124438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/tags/sunxi-clk-for-4.12-2
-    old: 0000000000000000000000000000000000000000
-    new: ff84fd24d5d71b50eb7c50ad76a27985b142db35
+  - ref: refs/heads/master
+    old: f9558f5fc86b614f905e4f86aed750b433056688
+    new: 0b16e0e98e95df6728328fb77b7cb86e5781a666
