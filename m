@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 20 Apr 2017 22:42:14 -0000
-Message-Id: <160434054890.22617.5697499052675797285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
+Date: Thu, 20 Apr 2017 22:49:18 -0000
+Message-Id: <160434054896.22617.11686892547915103843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: zwisler
+repo: pub/scm/linux/kernel/git/zwisler/linux
 changes:
-  - ref: refs/heads/master
-    old: fe251c4b9a272af45983ebc7dd538789e78fcf2e
-    new: 7f425895926af100cfdaebd504703325e5c08d3c
+  - ref: refs/heads/pmd_corruption
+    old: f7cbd82940f25c6ce37beb2cdaecd8cfebac5068
+    new: 843221899f956b651e447a5347a295c11c36fa3e
