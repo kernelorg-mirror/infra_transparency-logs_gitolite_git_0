@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 20 Apr 2017 09:34:19 -0000
-Message-Id: <160434053775.22617.6944547418804743977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 20 Apr 2017 09:38:12 -0000
+Message-Id: <160434053782.22617.13939699596674720317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/for-4.11/upstream-fixes
-    old: 286f3f478796fb4f9e003e9f7d649f3c33f08d2f
-    new: 6f107fab8f18228936cd3df88a3bb6050865c2c8
-  - ref: refs/heads/for-next
-    old: 7b94f50ed239164879b233277be3e96a3351d62f
-    new: b9ae71373285dd0ba8d40bec4bb18780877d9de3
+  - ref: refs/heads/net-rc
+    old: 2ec8b5bb3b2f4a116e07f1187e87af610265cbd6
+    new: 7a0f55cdde4b107129acdfa77f048396fb3c0bae
