@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 20 Apr 2017 16:00:16 -0000
-Message-Id: <160434054236.22617.1086624476110839755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Thu, 20 Apr 2017 16:01:11 -0000
+Message-Id: <160434054243.22617.4302175804696951981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 94e8cd5f03efe07ba01417aac13ce00fa43300b6
-    new: 79b64f114cbfd5daa6117c60c38b1689f6e80ee5
-  - ref: refs/heads/rcu/next
-    old: 94e8cd5f03efe07ba01417aac13ce00fa43300b6
-    new: 79b64f114cbfd5daa6117c60c38b1689f6e80ee5
+  - ref: refs/heads/master
+    old: e39c76b9b72db00d32780e9f30dfba25f58922d2
+    new: 44356754ec8d7c38720db6c9916fef8f24921831
