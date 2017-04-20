@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Thu, 20 Apr 2017 19:17:00 -0000
-Message-Id: <160434054548.22617.11783383892806195662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 20 Apr 2017 19:27:02 -0000
+Message-Id: <160434054558.22617.4138766026487675430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 9e478066eae41211c92a8f63cc69aafc391bd6ab
-    new: 86a2277b21143f3cb3fb9ae9bb631efc281a0984
+    old: 028f43bc64401ead2bf86adcef1b7ffdbb170509
+    new: 1f504ec9896ba682270c2ffc119f93eb8ac064ee
