@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 20 Apr 2017 14:11:43 -0000
-Message-Id: <160434054101.22617.7042912529680231481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
+Date: Thu, 20 Apr 2017 14:14:31 -0000
+Message-Id: <160434054111.22617.10428463732158372328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: atull
+repo: pub/scm/linux/kernel/git/atull/linux-fpga
 changes:
-  - ref: refs/heads/next
-    old: 1406d033297535c3a3d334a0f39729277475ad1e
-    new: 7f27d09effec0ae3450abb1c18960068e1ac1799
+  - ref: refs/heads/review-next-20170420-atull-v2
+    old: 0000000000000000000000000000000000000000
+    new: c3965849a657cc0ce14572e68ab4e20bffee9766
