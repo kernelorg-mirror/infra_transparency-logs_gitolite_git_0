@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Thu, 20 Apr 2017 02:09:39 -0000
-Message-Id: <160434053538.22617.8223432448245736046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Thu, 20 Apr 2017 02:54:57 -0000
+Message-Id: <160434053546.22617.3309964205085226751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/kvm-ppc-next
-    old: 538eaa212a8cbc1775a64aa7a45943cb28ef0689
-    new: feafd13c96d6e2998d3da81bb55db379fcf02499
+  - ref: refs/tags/mkp-scsi-fixes
+    old: a67c729a4d0bb06724b15a0cd2ea7a58ef9a531a
+    new: 1b2499e75cf41b11c4f0ec8fe7141794c09ee28a
