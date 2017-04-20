@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Thu, 20 Apr 2017 16:46:19 -0000
-Message-Id: <160434054291.22617.3938067321345593584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 20 Apr 2017 16:46:42 -0000
+Message-Id: <160434054300.22617.997695947317140082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/for-next
-    old: 835d89e92fa77b6a1effea3db80202e1ffec413a
-    new: fc6d2a3ca59d5656d5b0ac3b25ecf493e4614abd
+  - ref: refs/heads/adv7482-dev
+    old: 82c862c4a7f70eaf3553f53ae750c7b2030f644c
+    new: fd6aee989b2f614d799683496ae605ba015296c8
