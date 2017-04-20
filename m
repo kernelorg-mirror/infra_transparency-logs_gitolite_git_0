@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
-Date: Thu, 20 Apr 2017 14:14:31 -0000
-Message-Id: <160434054111.22617.10428463732158372328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 20 Apr 2017 14:28:59 -0000
+Message-Id: <160434054119.22617.11188142144073154370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atull
-repo: pub/scm/linux/kernel/git/atull/linux-fpga
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/review-next-20170420-atull-v2
+  - ref: refs/tags/usb-serial-4.12-rc1
     old: 0000000000000000000000000000000000000000
-    new: c3965849a657cc0ce14572e68ab4e20bffee9766
+    new: f17aff94b5f76fdf495939b7aef1fcf21619b24b
