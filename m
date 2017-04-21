@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Fri, 21 Apr 2017 16:08:01 -0000
-Message-Id: <160434055758.22617.18141983114475584268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 21 Apr 2017 16:18:57 -0000
+Message-Id: <160434055768.22617.16098729527978684086@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: 44356754ec8d7c38720db6c9916fef8f24921831
-    new: 17d80e6eb64230593ee8d599b94005d303eb58ae
+  - ref: refs/tags/pci-v4.11-fixes-5
+    old: 0000000000000000000000000000000000000000
+    new: 49b379d6e8bc519cd9c0bbf60102f9a94c0d9c36
