@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 21 Apr 2017 12:00:41 -0000
-Message-Id: <160434055456.22617.6478105528299752811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 21 Apr 2017 12:20:57 -0000
+Message-Id: <160434055466.22617.12938078715019330628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/attempts/rewrite-mem_hotplug
-    old: fab46cfb9b3079ca4b56a05aa6bf7af4c8f27b3c
-    new: 15ce0133c53de620789ef5844098131e60de2cae
+  - ref: refs/heads/perf/threaded_8
+    old: bf0028bb5e813c9a685ae106568898c5b787e8bc
+    new: 0000000000000000000000000000000000000000
