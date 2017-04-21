@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 21 Apr 2017 04:41:03 -0000
-Message-Id: <160434055030.22617.805765193387641110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Fri, 21 Apr 2017 04:43:30 -0000
+Message-Id: <160434055037.22617.12464169298322154461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/tags/powerpc-4.11-8
+  - ref: refs/heads/for_pci_v4.12_next
     old: 0000000000000000000000000000000000000000
-    new: beb26b47e627ae623bace8ddbabe21cae782ae75
+    new: 1dbb1bd6bbc20bf095811d340b739adc3f7f9c28
