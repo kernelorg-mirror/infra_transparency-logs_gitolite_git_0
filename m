@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sat, 22 Apr 2017 00:13:13 -0000
-Message-Id: <160434056402.22617.8902686311006235005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 22 Apr 2017 00:29:46 -0000
+Message-Id: <160434056409.22617.1741583507779103827@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/s2idle-dell-test
-    old: 8ed439bb3f09388bfbed2dbe054c8bb3e8e6bcd0
-    new: cdd8aa3eaffb5d6eff008e0bc3030013292f2301
-  - ref: refs/heads/testing
-    old: 7aca5b3467a177637aeb180ee0231a5e6d04a35d
-    new: d871ff5a19ddf603ae6c74df6a1a54472579dd4b
+  - ref: refs/heads/for-testing
+    old: 98866db343a85b251047d1ba25d521981f4ee2af
+    new: 4d973e56a59ac0072ab198191f08405d89b29bde
