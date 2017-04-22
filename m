@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sat, 22 Apr 2017 06:50:49 -0000
-Message-Id: <160434056593.22617.2182528004674827700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sat, 22 Apr 2017 07:05:00 -0000
+Message-Id: <160434056601.22617.17072450357274022998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/topic/asus-e100h-4.11
-    old: f165a9f8e13829df2bd0931626eaa18ee5ea121d
-    new: 6ab5468c29bc9202655c0ad5aa2433811d189426
+  - ref: refs/heads/x86/tlbflush_cleanup
+    old: 96c9adc66495cc015deeb855a6bf24a17f2fcd94
+    new: 32adf5e22a6c58c2907c650037ece20d3c812c2d
