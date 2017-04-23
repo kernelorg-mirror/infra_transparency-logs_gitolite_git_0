@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Sun, 23 Apr 2017 17:04:22 -0000
-Message-Id: <160434057024.22617.781380304072419041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 23 Apr 2017 17:04:28 -0000
+Message-Id: <160434057031.22617.2382338234174437152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/tags/kvm-arm-for-v4.12
-    old: 0000000000000000000000000000000000000000
-    new: f4c0b6b70e6080988443df95b2b77d2760d8b37a
+  - ref: refs/heads/master
+    old: 7e0b48b33d1c293eded0a94f1635773dce00e623
+    new: 3501b86c9db5dfc701229f0388eb2c39b7f4aca3
