@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
-Date: Mon, 24 Apr 2017 11:16:09 -0000
-Message-Id: <160434057662.22617.15495206984715760022@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 24 Apr 2017 11:38:00 -0000
+Message-Id: <160434057669.22617.17670706444649612950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/trivial
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 1b3b3b49b9961401331a1b496db5bec5c7b41ae6
-    new: 6fbc8798d9461c0ff22fab9fbaddde13de815941
+  - ref: refs/heads/upstream
+    old: 39da7c509acff13fc8cb12ec1bb20337c988ed36
+    new: 5a7ad1146caa895ad718a534399e38bd2ba721b7
