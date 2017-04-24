@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeyu/linux
-Date: Mon, 24 Apr 2017 21:25:57 -0000
-Message-Id: <160434058546.22617.1809905825917557301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 24 Apr 2017 21:31:20 -0000
+Message-Id: <160434058557.22617.12013473055740685850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeyu
-repo: pub/scm/linux/kernel/git/jeyu/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/modules-next
-    old: 8ba4fcdf0f4068407e98cd9cc0f230c2dd8d56de
-    new: 17586188276980ff10d1244a35aeb31ae199705e
+  - ref: refs/heads/perf/core
+    old: 51bf934b515b5471af20d125483e33f4eaee29fe
+    new: e720c19e0d5412f45736d62258d21dc7b056c4ad
