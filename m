@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Mon, 24 Apr 2017 19:10:46 -0000
-Message-Id: <160434058253.22617.12234849538266636049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 24 Apr 2017 19:10:53 -0000
+Message-Id: <160434058264.22617.6281789235395993614@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/2017-04-24/nsfscaps.rb
-    old: 0000000000000000000000000000000000000000
-    new: c08985480928bfae821233baf1eb0dfd0a53c6c0
+  - ref: refs/heads/master
+    old: ace714de2a568ca8da1870de381cd29d18082f7c
+    new: 0e79b4bb2da4eb75723685a2cfeac937e68fe33c
