@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 24 Apr 2017 05:37:25 -0000
-Message-Id: <160434057320.22617.16498111181596317195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Mon, 24 Apr 2017 06:20:18 -0000
+Message-Id: <160434057328.22617.10975268211041891169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: junio
+repo: pub/scm/git/git
 changes:
   - ref: refs/heads/master
-    old: a83668a2530443690d76617981c5aa07e100908e
-    new: d2d3caebabc528396c9c4cb63a94a502bfa19a4a
-  - ref: refs/tags/v4.11-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 903bda2c64f7ad1b51b05670998f4393a73f8492
+    old: 6a2c2f8d34fa1e8f3bb85d159d354810ed63692e
+    new: e2cb6ab84c94f147f1259260961513b40c36108a
+  - ref: refs/heads/next
+    old: b4426549316a3855d2b022fb331e7173b26879d0
+    new: 87b477812d19226f71786936237a1aa4e7df378e
+  - ref: refs/heads/pu
+    old: c7ec7a19aadef133caeeeed9b977a73c5bc136dd
+    new: 7a42cf436578a8c80f39a2a58bb9c006dd622623
