@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 24 Apr 2017 18:22:50 -0000
-Message-Id: <160434058186.22617.10551423054753185656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Mon, 24 Apr 2017 18:25:26 -0000
+Message-Id: <160434058196.22617.5569490631058244696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/topic/imx
-    old: fafd67940774733fa97f4b09412aea6981b82e0a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: e18265f4b0c95f367955a5cc6c51ef8d8a736f36
+    new: 545a315e1c2a03bf0c630bfdc2e53f8d556c2913
