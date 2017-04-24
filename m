@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 24 Apr 2017 19:50:57 -0000
-Message-Id: <160434058341.22617.4508093720133397967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 24 Apr 2017 19:54:59 -0000
+Message-Id: <160434058348.22617.8079745729917052053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/perf-core-for-mingo-4.12-20170424
+  - ref: refs/heads/rawhide
+    old: ae0dcecfc3a0df14aa580e558da7382444d45ae1
+    new: d116f95843b05cae75d79657ec0c217fa01c7a55
+  - ref: refs/tags/kernel-4.11.0-0.rc8.git0.1.fc27
     old: 0000000000000000000000000000000000000000
-    new: 677412159ad635cdf5141e813532c38de9681281
+    new: d116f95843b05cae75d79657ec0c217fa01c7a55
