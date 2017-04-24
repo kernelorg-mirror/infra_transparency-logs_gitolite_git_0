@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 24 Apr 2017 10:45:15 -0000
-Message-Id: <160434057632.22617.11725811314610242627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 24 Apr 2017 10:59:43 -0000
+Message-Id: <160434057642.22617.7749919899423871773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/dev-queue
-    old: 7be6df5d4d8fb0b12d233657871f6f3ad2857b52
-    new: cbed7c674c7b930fb92967617a4f625ffd2d1c93
+  - ref: refs/tags/sh-pfc-for-v4.12-tag3
+    old: 0000000000000000000000000000000000000000
+    new: ea8dee94faaa7678a8743360ee9b190a7cf6a5ba
