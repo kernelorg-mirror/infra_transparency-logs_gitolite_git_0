@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mdf/linux
-Date: Mon, 24 Apr 2017 21:55:06 -0000
-Message-Id: <160434058602.22617.3333441808153719707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Mon, 24 Apr 2017 22:11:09 -0000
+Message-Id: <160434058610.22617.5099362517368400466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdf
-repo: pub/scm/linux/kernel/git/mdf/linux
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/wip/mfd-ds1374-rfc
-    old: 34ee579e7dacf861015c47c7dfec6851192108f2
-    new: 033df92024ce80b35eb9c38a3eb21f025ed14b2a
+  - ref: refs/heads/master
+    old: 545a315e1c2a03bf0c630bfdc2e53f8d556c2913
+    new: 9ef1873099ac01182db166e9cf1f063005090b68
