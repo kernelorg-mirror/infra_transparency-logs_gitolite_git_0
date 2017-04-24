@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Mon, 24 Apr 2017 11:50:12 -0000
-Message-Id: <160434057693.22617.15123859524580633692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 24 Apr 2017 12:16:04 -0000
+Message-Id: <160434057701.22617.8157273505598302851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/next
-    old: 1f80f5258e43314f529260d8019dc117f0f098cb
-    new: fefe9c6cd5f3af76e41448029b6806315cd0b97f
-  - ref: refs/heads/x86/amd
-    old: a121103c922847ba5010819a3f250f1f7fc84ab8
-    new: 73dbd4a4230216b6a5540a362edceae0c9b4876b
+  - ref: refs/heads/for-mfd-next
+    old: 077431cc2231918188a5a00400f3f38f3545ce66
+    new: 2ac870baab8226d82c532f82a85a3402f18747ce
