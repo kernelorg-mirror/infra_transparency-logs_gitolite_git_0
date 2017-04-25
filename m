@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Tue, 25 Apr 2017 04:55:42 -0000
-Message-Id: <160434058811.22617.2171870289373765872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Tue, 25 Apr 2017 05:52:44 -0000
+Message-Id: <160434058819.22617.13670536073514684698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/thermal/cooling
-    old: 56b3e4d4209787d3b2292f04c90f1fd969fdf90c
-    new: 6a883ddf73cd5ed8bc929e8b688f1e61e020508f
+  - ref: refs/heads/features
+    old: 5037c22c53603acd4e8c465d750fdd604c600bd3
+    new: c9053a5dbc33498a40cd0d2e80261e715cbb1ccc
+  - ref: refs/heads/master
+    old: c154165e93b7f1ee9c63906fa200bc735098d47d
+    new: 8f9cedc76fc7d9bc916127f8fe1287a249891d40
