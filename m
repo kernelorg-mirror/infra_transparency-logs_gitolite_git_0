@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 25 Apr 2017 00:48:39 -0000
-Message-Id: <160434058741.22617.2029361145755431604@gitolite.kernel.org>
+Date: Tue, 25 Apr 2017 01:14:17 -0000
+Message-Id: <160434058752.22617.16388586614884914586@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: luto
 repo: pub/scm/linux/kernel/git/luto/linux
 changes:
   - ref: refs/heads/x86/tlbflush_cleanup
-    old: 379547e0a9cfc2fffe9c29131138e5b53de5d280
-    new: 87dee0434e019ea4055f61208518a682f2938310
+    old: 87dee0434e019ea4055f61208518a682f2938310
+    new: 893a1a12a94a7385334c2a5f3979e3076b796835
