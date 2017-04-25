@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 25 Apr 2017 08:26:11 -0000
-Message-Id: <160434058919.22617.3269178513154543282@gitolite.kernel.org>
+Date: Tue, 25 Apr 2017 08:27:43 -0000
+Message-Id: <160434058930.22617.4986292170706096943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,6 @@ service: git-receive-pack
 user: balbi
 repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/v4.11-rc5
-    old: 0000000000000000000000000000000000000000
-    new: a54e39dbdd34e6d6b0f971a16233efa320357d5c
-  - ref: refs/tags/v4.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 346dd7d0b1b42d184cd20ff83384b24a6c9826d8
-  - ref: refs/tags/v4.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e797c36f320f82da365be7282a89e3e52b1e1ff4
-  - ref: refs/tags/v4.11-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 903bda2c64f7ad1b51b05670998f4393a73f8492
+  - ref: refs/heads/master
+    old: 782a125ebdb321cc273ad5f4455d415afd83fd60
+    new: 55d0dfbfb2dedb33836e58f92adc9b26e4713ed1
