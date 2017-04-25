@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 25 Apr 2017 16:13:02 -0000
-Message-Id: <160434059546.22617.7391993466346440152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Tue, 25 Apr 2017 16:15:06 -0000
+Message-Id: <160434059557.22617.4597452153742523315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: radim
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/queue-next
-    old: ca0c8caab316f9755da65507afcad659c977f975
-    new: 36af3774cbe7f0f98a7fdec838f41f9cc612a319
+  - ref: refs/heads/master
+    old: eff4e2206a1ea2718295f0ec0eb892846f17f1c0
+    new: 68cf12d28a474c17e99977747cce25969c0689a9
