@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 25 Apr 2017 11:49:55 -0000
-Message-Id: <160434059090.22617.9923179801407502704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Tue, 25 Apr 2017 12:05:02 -0000
+Message-Id: <160434059100.22617.7130346405037739298@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/testing/fixes
-    old: 5a7ad1146caa895ad718a534399e38bd2ba721b7
-    new: 57199e0a47ab0d49fef455627d20d696f23f83e6
+  - ref: refs/tags/linux-can-fixes-for-4.11-20170425
+    old: 67dc949ce0fe115e22adff0e7b761caf310683c6
+    new: 64b967fb93a1df8f77e43282e5bdb0416ba05f27
