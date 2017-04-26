@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/pacrunner
-Date: Wed, 26 Apr 2017 17:27:48 -0000
-Message-Id: <160434061068.22617.12675591481399984855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 26 Apr 2017 17:41:54 -0000
+Message-Id: <160434061074.22617.1616108400904903728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/pacrunner
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: b4fefa6aa73c46abd6c202af534fd286087f2913
-    new: 3ab3b889fd6a6435ae379fcc14a9762bf43e89f7
+  - ref: refs/heads/for-chris-4.12
+    old: 0000000000000000000000000000000000000000
+    new: a7e3b975a0f9296162b72ac6ab7fad9631a07630
