@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Wed, 26 Apr 2017 11:19:24 -0000
-Message-Id: <160434060639.22617.16015439193335156639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 26 Apr 2017 11:19:22 -0000
+Message-Id: <160434060646.22617.10973446764138600247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/arm/smmu
-    old: 6323f474902e372623d73486c1ad30eb40d6604f
-    new: bdf95923086fb359ccb44c815724c3ace1611c90
-  - ref: refs/heads/master
-    old: 0d006e8a9785b82639b601943dea4d69d11f8e55
-    new: 5d898515d030c06d0ad7a3b70d530866ad6ddb79
-  - ref: refs/heads/next
-    old: efc2195bcc35eebf06805806eb525893f3b9ab5c
-    new: 1b5f1c4deb090ff7378f9fff7977d29ea69af59e
+  - ref: refs/heads/master-pending
+    old: 2b6341b40c9f8adc7e1428ba58706dc6b1d9fa67
+    new: 8fb53f2105b33e243b57c7fa47f3154507a3caaf
+  - ref: refs/heads/pending
+    old: b9f117bb10699f692b902cf0cde31e4ca76a452a
+    new: b7c1f456f0a56b367e3d135eb7247bff23472811
