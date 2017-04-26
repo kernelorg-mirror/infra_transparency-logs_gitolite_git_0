@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 26 Apr 2017 12:15:52 -0000
-Message-Id: <160434060707.22617.3897918294914085518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 26 Apr 2017 12:17:56 -0000
+Message-Id: <160434060715.22617.13158323225664430335@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/s390forkvm
-    old: fe53b52081c88454f8ea011a72b1b084b3021f98
-    new: 152c1c8d60ebedce8cc912c12f9be9ceca6c6671
+  - ref: refs/heads/wip-luks2
+    old: 80bc05643ee341c9e85796f17e70421bda930d23
+    new: e4d65632dadc4fe8743c6aba9b247b8a00fe48e6
