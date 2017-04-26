@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Wed, 26 Apr 2017 13:57:59 -0000
-Message-Id: <160434060809.22617.11031542446186247100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 26 Apr 2017 14:48:27 -0000
+Message-Id: <160434060816.22617.4864278190643083835@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: a0ccc4ef40e6d5c9df799cd796665a59bce06720
-    new: e8ec27f6c9c5554afa00d55b663d81e0b0cebaed
+  - ref: refs/heads/topic/intel
+    old: cb67d7651676e8c8f2e40587ef591da057806c57
+    new: b6726009af555129c57dfbbf80a1fcf4d5a36ba0
+  - ref: refs/heads/topic/nau8824
+    old: 0000000000000000000000000000000000000000
+    new: dfeabded04962ed2de9dca489de228801df25de6
