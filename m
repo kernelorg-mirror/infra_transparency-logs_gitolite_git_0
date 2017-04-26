@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 26 Apr 2017 20:20:48 -0000
-Message-Id: <160434061248.22617.10971872775314912928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Wed, 26 Apr 2017 20:48:20 -0000
+Message-Id: <160434061255.22617.15983422507016699570@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 10c37df111032901e790cd57e7df43a42edd8ba8
-    new: c6bb62bc0140d7e5dd90481420cdc40dd9955225
+  - ref: refs/heads/usb-next
+    old: 19445816996d1a89682c37685fe95959631d9f32
+    new: 9f41ebfb7e395650f001c2f711833ef1a37ac0d4
