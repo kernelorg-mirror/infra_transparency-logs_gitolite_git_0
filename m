@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 27 Apr 2017 15:35:16 -0000
-Message-Id: <160434062241.22617.7338011114964206923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 27 Apr 2017 15:38:24 -0000
+Message-Id: <160434062247.22617.11235526524228338400@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/queue
-    old: e891a32e7ae0c6ba57959799c0ac84681616eeef
-    new: c24a7be2110ddac2ab75abcded76c62dccb6b1f0
+  - ref: refs/heads/dev.2017.04.26d
+    old: 0000000000000000000000000000000000000000
+    new: e8421f0efee8be511100b29a58fd4d9c86da4c56
