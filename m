@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 27 Apr 2017 20:14:35 -0000
-Message-Id: <160434062553.22617.15912803191016213196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 27 Apr 2017 20:15:56 -0000
+Message-Id: <160434062567.22617.8147175747656761203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 425cb23f981bfa3a5b0599faacb91b6fb1e5e42c
-    new: d5c7fea13d355059eb089829351e9d09fff003c6
+  - ref: refs/heads/zte-drivers
+    old: 0000000000000000000000000000000000000000
+    new: 71ce8430348f989d0c78871828d96e0e616056dd
