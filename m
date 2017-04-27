@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 27 Apr 2017 11:43:14 -0000
-Message-Id: <160434061990.22617.14649904012034607199@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 27 Apr 2017 11:45:39 -0000
+Message-Id: <160434062000.22617.2372132289769160590@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: holtmann
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/topic/xive
-    old: 6bf5a71c8d9a18abf1f09e475b0e1d06d2a45ddf
-    new: 5af50993850a48ba749b122173d789ea90976c72
+  - ref: refs/heads/master
+    old: aa5b3dc12bfece77cdaee11198e7d2484b085f1b
+    new: c4df81f8b9d01c2f0e85e82c73177e91958399db
