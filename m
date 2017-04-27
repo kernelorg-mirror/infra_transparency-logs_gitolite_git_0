@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/snippets
-Date: Thu, 27 Apr 2017 15:50:08 -0000
-Message-Id: <160434062281.22617.10595230327134892553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Thu, 27 Apr 2017 16:00:12 -0000
+Message-Id: <160434062289.22617.71209532375862694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/snippets
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
   - ref: refs/heads/master
-    old: 702be62bed5c1601cddb2fb2c60afe72b29f14f6
-    new: f7849ada9866835e6ca819e68ebe54fc56e56537
+    old: 8de494c572ce8ddcf7ea385939b8e3bd9b9ee6e5
+    new: c1c89296f93b5dcf12dc2f4b5442fa68e41a5ca5
