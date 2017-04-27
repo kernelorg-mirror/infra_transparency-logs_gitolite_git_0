@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
-Date: Thu, 27 Apr 2017 05:27:28 -0000
-Message-Id: <160434061553.22617.2714852931344511669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 27 Apr 2017 05:32:36 -0000
+Message-Id: <160434061560.22617.4117085551748009752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/stable-3.12-queue
-    old: 83581c098fcb07e8c97d49508f2d99c5b176e3a1
-    new: 6c2ac52353d04dc795d2d8218418ebad6e6acfbd
+  - ref: refs/heads/testing
+    old: 7383d44b84c94aaca4bf695a6bd8a69f2295ef1a
+    new: 1016d56765740e02a613346f22a35c0ae7bccac4
