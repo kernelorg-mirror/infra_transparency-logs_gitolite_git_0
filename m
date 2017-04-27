@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sergeh/linux-security
-Date: Thu, 27 Apr 2017 04:53:46 -0000
-Message-Id: <160434061546.22617.15813311469967936514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Thu, 27 Apr 2017 05:27:28 -0000
+Message-Id: <160434061553.22617.2714852931344511669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sergeh
-repo: pub/scm/linux/kernel/git/sergeh/linux-security
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/2017-04-24/nsfscaps.rb
-    old: c61cb212e3e633be9ea242e58d4d125e65aeb863
-    new: 9a383998606460b6afeeb3c672e79910acfadb31
+  - ref: refs/heads/stable-3.12-queue
+    old: 83581c098fcb07e8c97d49508f2d99c5b176e3a1
+    new: 6c2ac52353d04dc795d2d8218418ebad6e6acfbd
