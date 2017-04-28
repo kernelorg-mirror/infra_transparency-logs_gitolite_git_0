@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
-Date: Fri, 28 Apr 2017 10:05:40 -0000
-Message-Id: <160434063313.22617.13168974204422231876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 28 Apr 2017 10:08:07 -0000
+Message-Id: <160434063320.22617.1163574823301762513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/ipvs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/ipvs-fixes-for-v4.11
-    old: 0000000000000000000000000000000000000000
-    new: 1442f6f7c1b77de1c508318164a527e240c24a4d
+  - ref: refs/heads/staging-testing
+    old: 17475c50bea854ba4e0da8198b98d921be2285cb
+    new: b40f7808a0edcb63aeb619b37b7b870cc5bb8c39
