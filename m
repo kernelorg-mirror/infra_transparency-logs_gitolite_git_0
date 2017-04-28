@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 28 Apr 2017 09:52:26 -0000
-Message-Id: <160434063200.22617.10054486615775787167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Fri, 28 Apr 2017 09:52:55 -0000
+Message-Id: <160434063208.22617.4017952267630638961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
-  - ref: refs/heads/dwc3-add-rst-documentation
-    old: 99d5a2d3c86738196356d81a9ffa14f143973a96
-    new: 97ea3b693162721c3affebfa27b3c0f560c3faad
+  - ref: refs/tags/ipvs-fixes-for-v4.11
+    old: e81beb79da5b5ff673eff7e2493a0d1e61f1a816
+    new: 8f8688b0d483ff06236808ab5fc8bc83c5eaa8d9
