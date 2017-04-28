@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 28 Apr 2017 08:29:24 -0000
-Message-Id: <160434063062.22617.5779449458504805509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 28 Apr 2017 08:30:10 -0000
+Message-Id: <160434063069.22617.1394439762964461084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 12f4e1f54a1334bcd5f9586fc9eb7baefb14b826
-    new: b9f0e29cea48ae5c0a6acb4ccd887a5bbd67cd23
+  - ref: refs/heads/x86/boot
+    old: fba4f472b33aa81ca1836f57d005455261e9126f
+    new: da63b6b20077469bd6bd96e07991ce145fc4fbc4
