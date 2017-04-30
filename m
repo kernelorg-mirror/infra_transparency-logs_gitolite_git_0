@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 30 Apr 2017 03:32:12 -0000
-Message-Id: <160434064653.22617.8437456142561754133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Sun, 30 Apr 2017 03:51:27 -0000
+Message-Id: <160434064663.22617.9969921213718143789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/rcu/dev
-    old: f82ca0b66fb4bb96d927fa294f96a614393bb650
-    new: 4bd481a67998daaecb5a6c91bbb7a4a0bfa931ae
-  - ref: refs/heads/rcu/next
-    old: f82ca0b66fb4bb96d927fa294f96a614393bb650
-    new: 4bd481a67998daaecb5a6c91bbb7a4a0bfa931ae
+  - ref: refs/heads/linux-3.18.y
+    old: 630b59cde7be8248b425cbe27c970c2ba8db36f2
+    new: ce88f02714836c33a4f0173c29fbe378ea402275
+  - ref: refs/heads/linux-4.4.y
+    old: 12f4e1f54a1334bcd5f9586fc9eb7baefb14b826
+    new: 418b99042b87b2b08a5d4f7f19e775f10211d431
