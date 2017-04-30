@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Sun, 30 Apr 2017 18:28:10 -0000
-Message-Id: <160434065295.22617.12187860926110826494@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 30 Apr 2017 18:45:52 -0000
+Message-Id: <160434065306.22617.15165583939236586011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/xfs-4.12-merge
-    old: c4cf1acdb186436b88cc9aeaf08322bc49fec183
-    new: 8f720d9f892e0e223dab8400f03130bc208c72e7
-  - ref: refs/tags/xfs-4.12-merge-3
-    old: 0000000000000000000000000000000000000000
-    new: 8eb955e80818948ee699799dd24d5c0741476b61
+  - ref: refs/heads/hwmon-next
+    old: 39c382a3109400f5abb5adc2040510e75f93b4cb
+    new: 09d9d82745801ca69c00f91f89c8f047b586e8cc
