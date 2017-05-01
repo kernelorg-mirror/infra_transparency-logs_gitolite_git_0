@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Mon, 01 May 2017 19:25:15 -0000
-Message-Id: <160434117222.22617.3319560315312289098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Mon, 01 May 2017 19:31:20 -0000
+Message-Id: <160434117233.22617.6217395700715004351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: 43ac9b84a399bc10210a2d9f4e0778b7c6059c07
-    new: b506335e5d2b4ec687dde392a3bdbf7601778f1d
+  - ref: refs/heads/master
+    old: 61e29ec1c96f67605217c2a80441a75ff906db62
+    new: 8a038b83e012097a7ac6cfb9f6c5fac1da8fad6e
+  - ref: refs/heads/next
+    old: 61e29ec1c96f67605217c2a80441a75ff906db62
+    new: 8a038b83e012097a7ac6cfb9f6c5fac1da8fad6e
