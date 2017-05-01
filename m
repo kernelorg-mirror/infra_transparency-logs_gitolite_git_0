@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 01 May 2017 19:48:43 -0000
-Message-Id: <160434117282.22617.15474238305464908143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
+Date: Mon, 01 May 2017 19:52:09 -0000
+Message-Id: <160434117291.22617.6604712601925141908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: tj
+repo: pub/scm/linux/kernel/git/tj/wq
 changes:
-  - ref: refs/heads/dm-4.12
-    old: 86331f39a5935b092d3ea59446d416563ed05d16
-    new: 390020ad2af9ca04844c4f3b1f299ad8746d84c8
+  - ref: refs/heads/master
+    old: c08e611b7d0169b513e3b4515ffd51ac7f37f22c
+    new: 08c521a2011ff492490aa9ed6cc574be4235ce2b
+  - ref: refs/heads/test-merge-for-4.12
+    old: 0000000000000000000000000000000000000000
+    new: 1bfcbe303e91903217303e7edd6bf7b49b37e05d
