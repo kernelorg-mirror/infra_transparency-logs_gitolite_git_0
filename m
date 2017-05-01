@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 01 May 2017 19:45:03 -0000
-Message-Id: <160434117265.22617.11704087872716807595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 01 May 2017 19:48:13 -0000
+Message-Id: <160434117273.22617.774478426105737176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: c08e611b7d0169b513e3b4515ffd51ac7f37f22c
-    new: 08c521a2011ff492490aa9ed6cc574be4235ce2b
-  - ref: refs/heads/test-merge-for-4.12
-    old: 0000000000000000000000000000000000000000
-    new: 3c852152771a9616306199238ae48971a70d2e3d
+  - ref: refs/heads/for-next
+    old: 187afc515353e4456cc90a38745f93823ddc7cca
+    new: c52ae1eba966d8d3e0061c20d9a73a3d7c04cc83
