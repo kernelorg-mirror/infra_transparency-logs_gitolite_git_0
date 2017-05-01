@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 01 May 2017 09:22:21 -0000
-Message-Id: <160434116277.22617.1435868300605855414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 01 May 2017 09:26:54 -0000
+Message-Id: <160434116284.22617.3131722161986215024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/v4.11
-    old: 0000000000000000000000000000000000000000
-    new: f22c06ae9a78e9d0a3c6d1c8e546bdddfff332b5
+  - ref: refs/heads/irq-core-for-linus
+    old: 3900dea4cda7c28d7921370bc4d22b08463ed94c
+    new: 216646e4d82e847791f0ba66c439dedd36cb119f
