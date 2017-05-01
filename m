@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 01 May 2017 18:33:00 -0000
-Message-Id: <160434117064.22617.13706462624524623323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 01 May 2017 18:33:21 -0000
+Message-Id: <160434117071.22617.13671541594572326165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/usercopy-v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 25fc34a7f3c753e7bbb33a1be081ad6ba92d494b
+  - ref: refs/heads/master
+    old: b132d423a1f2790f2f53e41f76d961826aca49db
+    new: 106b8b3c130331603a71ca6b08ebb5295c65cbc3
