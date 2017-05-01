@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Mon, 01 May 2017 22:21:00 -0000
-Message-Id: <160434117762.22617.17985511736384671889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Mon, 01 May 2017 22:45:23 -0000
+Message-Id: <160434117772.22617.2317668437843722658@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/for-4.12/dm-post-merge
-    old: c52ae1eba966d8d3e0061c20d9a73a3d7c04cc83
-    new: 412445acb6cad4cef026daae37c4765fb9942c60
+  - ref: refs/heads/libnvdimm-pending
+    old: 957b7471fc49efa0fce0307fba4175089c56a42a
+    new: e6aaac00a6f65d17e3cacedce336b084c54e5a55
