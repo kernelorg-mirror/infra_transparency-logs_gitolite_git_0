@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 31 May 2017 23:55:53 -0000
-Message-Id: <160434115932.22617.14291405312610777960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Mon, 01 May 2017 00:14:09 -0000
+Message-Id: <160434115940.22617.1004495461057443431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/heads/master
-    old: bf7e762866dc692eb9e696a506e99fbef55f4fa5
-    new: 5e0cf5e6c43b9e19fc0284f69e5cd2b4a47523b0
+  - ref: refs/heads/dev
+    old: d3fd65482702b35db193211f5c568b88ecb83897
+    new: 1efd3f764621f2f14642791e09b588d3c0fa8e1f
