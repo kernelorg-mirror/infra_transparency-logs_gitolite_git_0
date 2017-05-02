@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Tue, 02 May 2017 21:46:20 -0000
-Message-Id: <160434119157.22617.8648254594249393480@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Tue, 02 May 2017 23:23:44 -0000
+Message-Id: <160434119164.22617.3683913583794314202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/master
-    old: 95ac50235dd246fc0951399f603c97bddc1db75d
-    new: 20a186a856ff973680515603ad4ae9d9ccb36849
+  - ref: refs/heads/for-next/ftrace/core
+    old: 0000000000000000000000000000000000000000
+    new: 73a757e63114dfd765f1c5d1ff7e994f123d0234
