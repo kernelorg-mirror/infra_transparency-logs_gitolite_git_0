@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 02 May 2017 16:03:04 -0000
-Message-Id: <160434118789.22617.11859231634841114559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Tue, 02 May 2017 16:21:37 -0000
+Message-Id: <160434118800.22617.13917805093351350828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/afs
-    old: c5051c7bc777dffa5661569dec5997f432b9a34a
-    new: a0d5b04c9741db6d8d234c757530b366dcb8f4c6
-  - ref: refs/tags/afs-20170406
-    old: 0000000000000000000000000000000000000000
-    new: 4ca92c1980209dde21b2c9d5bf7a874bbeb96f55
+  - ref: refs/heads/for-next
+    old: 07a3e793053cf97f76c38014999497d708487de7
+    new: b194269287da13af393daa0397ed014e8b6ad7e1
