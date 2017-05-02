@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Tue, 02 May 2017 21:18:59 -0000
-Message-Id: <160434119142.22617.18074476392744559036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 02 May 2017 21:43:29 -0000
+Message-Id: <160434119150.22617.12546570365599754414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/metag
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/for-next
-    old: d3ba2e922d4d1d61806fcb6e09512d2bee734d06
-    new: 3a158a62da0673db918b53ac1440845a5b64fd90
+  - ref: refs/heads/master
+    old: cb40e36ea13dbc673dfca8396c32df3baa3f69aa
+    new: 681f9355adde4e7877adf9463890ffbf6223469b
