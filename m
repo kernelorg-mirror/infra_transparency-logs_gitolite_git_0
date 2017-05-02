@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Tue, 02 May 2017 15:52:02 -0000
-Message-Id: <160434118778.22617.12209736598343181743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 02 May 2017 16:03:04 -0000
+Message-Id: <160434118789.22617.11859231634841114559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/kvm-arm64/gicv3-cpuif-mediated-access
-    old: e93b4509f818c5ffb9004a97abf316d1d5f78acb
-    new: d6642a97e57fce26a92883e9d4e6887cab151218
+  - ref: refs/heads/afs
+    old: c5051c7bc777dffa5661569dec5997f432b9a34a
+    new: a0d5b04c9741db6d8d234c757530b366dcb8f4c6
+  - ref: refs/tags/afs-20170406
+    old: 0000000000000000000000000000000000000000
+    new: 4ca92c1980209dde21b2c9d5bf7a874bbeb96f55
