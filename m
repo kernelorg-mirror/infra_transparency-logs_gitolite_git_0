@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Tue, 02 May 2017 21:03:52 -0000
-Message-Id: <160434119132.22617.12467777231424122440@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Tue, 02 May 2017 21:18:59 -0000
+Message-Id: <160434119142.22617.18074476392744559036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/for-testing
-    old: eb9a52d654d8dd3647bbf5ae6433a946f04682d9
-    new: fe87ffc9063de780f368aa2b3c92f4b34cf72ce7
+  - ref: refs/heads/for-next
+    old: d3ba2e922d4d1d61806fcb6e09512d2bee734d06
+    new: 3a158a62da0673db918b53ac1440845a5b64fd90
