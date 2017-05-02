@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 02 May 2017 13:18:32 -0000
-Message-Id: <160434118517.22617.11184119427636909689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 02 May 2017 13:29:41 -0000
+Message-Id: <160434118528.22617.8703699298491916747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/arm_mhu_subchans
-    old: 0000000000000000000000000000000000000000
-    new: 5d52f3b2c95d44d07e094b0abada72489929b563
+  - ref: refs/heads/master
+    old: e3bf4c61da801c7967d0efff0c3f6b22d2c0e544
+    new: b5d60989c6f7501af72cb65893c02621dd16fd84
