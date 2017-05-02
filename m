@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Tue, 02 May 2017 11:32:59 -0000
-Message-Id: <160434118475.22617.8775137320164906349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Tue, 02 May 2017 12:34:43 -0000
+Message-Id: <160434118485.22617.1689038755210594318@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-backport
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/tags/backport/v4.9.21/snapshot-to-v4.10
-    old: 0000000000000000000000000000000000000000
-    new: ab0a80150a85efe6acdc93e300e1325e29a02874
-  - ref: refs/tags/backport/v4.9.21/snapshot-to-v4.10-flattened
-    old: 0000000000000000000000000000000000000000
-    new: c0634f7257d7279a6d61844776da2a21e429738a
+  - ref: refs/heads/for-linus
+    old: d9c23523ed98a3acaa0bfd8fef143595d6aa631d
+    new: cf39bf58afdaabc0b86f141630fb3fd18190294e
