@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
-Date: Tue, 02 May 2017 11:19:37 -0000
-Message-Id: <160434118426.22617.17669452437927333212@gitolite.kernel.org>
+Date: Tue, 02 May 2017 11:23:14 -0000
+Message-Id: <160434118434.22617.16652196513721633888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,165 +11,69 @@ service: git-receive-pack
 user: horms
 repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/heads/backport/v4.9.13/adv7511
+  - ref: refs/tags/v4.9
     old: 0000000000000000000000000000000000000000
-    new: 976c01947bf41b02af4d815f9cbec0c24b3ea2aa
-  - ref: refs/heads/backport/v4.9.13/cpg
+    new: b05b1307892247c76ad6dc3f59921736279a347b
+  - ref: refs/tags/v4.9.1
     old: 0000000000000000000000000000000000000000
-    new: 655e36dcaa571f9c26e0cbcb75ec825611a1981e
-  - ref: refs/heads/backport/v4.9.13/drm
+    new: 03d6e391dd0d5cf18d20d9d6195f5535e5f44a38
+  - ref: refs/tags/v4.9.10
     old: 0000000000000000000000000000000000000000
-    new: ee3c1d713e8eb39d67bf656417924e4fb83ac8e3
-  - ref: refs/heads/backport/v4.9.13/em-sti
+    new: ad5f97ef0764c0e743b72fa3158023221e0136a9
+  - ref: refs/tags/v4.9.11
     old: 0000000000000000000000000000000000000000
-    new: 3737a5f7223464efed3b0a9da2b045dae28d3a53
-  - ref: refs/heads/backport/v4.9.13/fsi
+    new: 7c1ba24ec97e457295425b97cb8581d8b6e0431a
+  - ref: refs/tags/v4.9.12
     old: 0000000000000000000000000000000000000000
-    new: 826f5889f167224bf07f135a0d0476d70525f507
-  - ref: refs/heads/backport/v4.9.13/gen3
+    new: e4803638c7cfa087e44d6a5c5ec701409a88d20b
+  - ref: refs/tags/v4.9.13
     old: 0000000000000000000000000000000000000000
-    new: 0c03bb113764307a4062ab33655354452b82e7b9
-  - ref: refs/heads/backport/v4.9.13/gpio-keys
+    new: 712d1cd05ab1824981f7585ec626fb6ba62e711e
+  - ref: refs/tags/v4.9.14
     old: 0000000000000000000000000000000000000000
-    new: 087a24b25c5227e5003ed1ea19e7c58bffc4db0b
-  - ref: refs/heads/backport/v4.9.13/gpio-regulator
+    new: 511d28a6ef036e40c4a24e87f27c6bee71e8b0cd
+  - ref: refs/tags/v4.9.15
     old: 0000000000000000000000000000000000000000
-    new: 9f40182eddd4971b38f13a75f0d892accdd5645d
-  - ref: refs/heads/backport/v4.9.13/i2c-rcar
+    new: bf58b8bc2918f3c35d15dac3132a21ac9bcdf005
+  - ref: refs/tags/v4.9.16
     old: 0000000000000000000000000000000000000000
-    new: 9944df1704dc1ed3bfacbe5b7cb267377490865a
-  - ref: refs/heads/backport/v4.9.13/i2c-sh-mobile
+    new: 9796eca106f8d9f3387296f5587e083943cb70d4
+  - ref: refs/tags/v4.9.17
     old: 0000000000000000000000000000000000000000
-    new: 49b2da0d0526cffa3624ac21aa054f6afd55b13f
-  - ref: refs/heads/backport/v4.9.13/intc
+    new: 56c995449be94ac2f79a6fa97c81a4d4db8b9815
+  - ref: refs/tags/v4.9.18
     old: 0000000000000000000000000000000000000000
-    new: 3737a5f7223464efed3b0a9da2b045dae28d3a53
-  - ref: refs/heads/backport/v4.9.13/irq-gic
+    new: 612cdb231707158eb7365a95c4c654e5643ffb80
+  - ref: refs/tags/v4.9.19
     old: 0000000000000000000000000000000000000000
-    new: 3737a5f7223464efed3b0a9da2b045dae28d3a53
-  - ref: refs/heads/backport/v4.9.13/mach-shmobile
+    new: 5b50f83fc0c4ae3a672f8e7caf7988adb3f7f8bb
+  - ref: refs/tags/v4.9.2
     old: 0000000000000000000000000000000000000000
-    new: 6a05423593d20e84cd8974167478e06dae3e2155
-  - ref: refs/heads/backport/v4.9.13/mach-shmobile.base
+    new: d00dcc74769f9e0cd30e72a5ad5373b5dd302a9a
+  - ref: refs/tags/v4.9.20
     old: 0000000000000000000000000000000000000000
-    new: 25c8e288d181197314c928f8ceff5464f83f3096
-  - ref: refs/heads/backport/v4.9.13/pci-rcar-gen2
+    new: a6a5d8efe2bd6f576b626f77519c841282d9116a
+  - ref: refs/tags/v4.9.21
     old: 0000000000000000000000000000000000000000
-    new: 69b7b0b0965e44570ea2e82350ff01a81a496f3a
-  - ref: refs/heads/backport/v4.9.13/pcie-rcar
+    new: 63953182d695aa1f356214791d6600ec17e66894
+  - ref: refs/tags/v4.9.3
     old: 0000000000000000000000000000000000000000
-    new: e8c1f403b246d80cdb954a57b2836fa1b73c7041
-  - ref: refs/heads/backport/v4.9.13/phy
+    new: 14e3331ddf8aae9f3045a54b88bda1a8c9162ef8
+  - ref: refs/tags/v4.9.4
     old: 0000000000000000000000000000000000000000
-    new: 8d05881f3bd1a341ba0d580bfabcf1cdd06c45eb
-  - ref: refs/heads/backport/v4.9.13/phy-micrel
+    new: 3cfdfb1b0ec7712ce4ba35095633433db301c7fa
+  - ref: refs/tags/v4.9.5
     old: 0000000000000000000000000000000000000000
-    new: 89938285042f225d938de219186351099b658253
-  - ref: refs/heads/backport/v4.9.13/phy-rcar-gen3-usb2
+    new: ec49c42030ef555bf82d12c224a187136dbbfc10
+  - ref: refs/tags/v4.9.6
     old: 0000000000000000000000000000000000000000
-    new: d8c532c5eecfed468ec451c451eae5f3b080530f
-  - ref: refs/heads/backport/v4.9.13/ravb
+    new: cf80b0333ee3dc0e43c0553701cefdcf6dd1b9a9
+  - ref: refs/tags/v4.9.7
     old: 0000000000000000000000000000000000000000
-    new: dcafbefa004092a8c6cbe7e007df359c57fb6614
-  - ref: refs/heads/backport/v4.9.13/rcar-can
+    new: b29aed746752d059af90bfc9e489719fff536f6f
+  - ref: refs/tags/v4.9.8
     old: 0000000000000000000000000000000000000000
-    new: 2e44f2a095a2424ae7f249126e6ddaf10736b40e
-  - ref: refs/heads/backport/v4.9.13/rcar-canfd
+    new: 26654f6c92c764f2a818301af740e60ac816d0a4
+  - ref: refs/tags/v4.9.9
     old: 0000000000000000000000000000000000000000
-    new: c217fb966c81aabef2df44d5ca5aec2e455b5d0d
-  - ref: refs/heads/backport/v4.9.13/rcar-dmac
-    old: 0000000000000000000000000000000000000000
-    new: 6bffea03f64337bce359ea0337b38dd883f39e38
-  - ref: refs/heads/backport/v4.9.13/rcar-du
-    old: 0000000000000000000000000000000000000000
-    new: fd9d6b457f5055a51e9b8d0262273148b5584434
-  - ref: refs/heads/backport/v4.9.13/rcar-fcp
-    old: 0000000000000000000000000000000000000000
-    new: 98cbbb564c508820016d03f7a0ae91b2893d6142
-  - ref: refs/heads/backport/v4.9.13/rcar-fdp1
-    old: 0000000000000000000000000000000000000000
-    new: 2377c5cd1bf81c02f204811c5a991907cf6c7e6e
-  - ref: refs/heads/backport/v4.9.13/rcar-rst
-    old: 0000000000000000000000000000000000000000
-    new: 36b34b9c07983e14d20c9201b4c26646c9d10cdb
-  - ref: refs/heads/backport/v4.9.13/rcar-snd
-    old: 0000000000000000000000000000000000000000
-    new: 6d8e462d7970f37e1041971c446674730a21ca94
-  - ref: refs/heads/backport/v4.9.13/renesas-soc-id
-    old: 0000000000000000000000000000000000000000
-    new: 0d092bab1779ef21d77cf1162c9d07334d676d87
-  - ref: refs/heads/backport/v4.9.13/rspi
-    old: 0000000000000000000000000000000000000000
-    new: c85b3ae44d2f7f05950ea28d020339168a0fe323
-  - ref: refs/heads/backport/v4.9.13/sh-cmt
-    old: 0000000000000000000000000000000000000000
-    new: 3737a5f7223464efed3b0a9da2b045dae28d3a53
-  - ref: refs/heads/backport/v4.9.13/sh-drivers
-    old: 0000000000000000000000000000000000000000
-    new: 3737a5f7223464efed3b0a9da2b045dae28d3a53
-  - ref: refs/heads/backport/v4.9.13/sh-eth
-    old: 0000000000000000000000000000000000000000
-    new: 72ab9b76995a78989b78025bbb874b6256e1cde5
-  - ref: refs/heads/backport/v4.9.13/sh-mmcif
-    old: 0000000000000000000000000000000000000000
-    new: 1b246e1c04fcbcf669198e1d1b3f8392ecf41fa6
-  - ref: refs/heads/backport/v4.9.13/sh-mobile-sdhi
-    old: 0000000000000000000000000000000000000000
-    new: 93df8f37589499d1874bc21522fc3ea0522e30d2
-  - ref: refs/heads/backport/v4.9.13/sh-msiof
-    old: 0000000000000000000000000000000000000000
-    new: 2657527b9f924c0706602df524ac3490911c0af0
-  - ref: refs/heads/backport/v4.9.13/sh-pfc
-    old: 0000000000000000000000000000000000000000
-    new: 5cb5ac21f50100da7c0c4d65e35b1a77a3d8ecd2
-  - ref: refs/heads/backport/v4.9.13/sh-sci
-    old: 0000000000000000000000000000000000000000
-    new: 685270ca88d72ac173ab04eaba99d732210e91ea
-  - ref: refs/heads/backport/v4.9.13/sh-timers
-    old: 0000000000000000000000000000000000000000
-    new: 3737a5f7223464efed3b0a9da2b045dae28d3a53
-  - ref: refs/heads/backport/v4.9.13/sh-tmu
-    old: 0000000000000000000000000000000000000000
-    new: 3737a5f7223464efed3b0a9da2b045dae28d3a53
-  - ref: refs/heads/backport/v4.9.13/simple-scu-card
-    old: 0000000000000000000000000000000000000000
-    new: 06d2980f3ee4e3d8f6b8b342820ea46399ef459e
-  - ref: refs/heads/backport/v4.9.13/smsc911x
-    old: 0000000000000000000000000000000000000000
-    new: c760890fbf1cf1355ed856ecdee145ef88dbd5df
-  - ref: refs/heads/backport/v4.9.13/soc-device-match
-    old: 0000000000000000000000000000000000000000
-    new: a1a42be568d37f317a0d9311c9e26b6079ab2f21
-  - ref: refs/heads/backport/v4.9.13/sysc
-    old: 0000000000000000000000000000000000000000
-    new: 9b114c1188575effafd90f5ce9ec4999a928548e
-  - ref: refs/heads/backport/v4.9.13/usbhs
-    old: 0000000000000000000000000000000000000000
-    new: 20370c1de2f5c4a7ab447c2c56c1fa6813b5263e
-  - ref: refs/heads/backport/v4.9.13/vsp1
-    old: 0000000000000000000000000000000000000000
-    new: 72ecbc44ec11e6581f3f42f1b2a3abcdd58c3af5
-  - ref: refs/heads/backport/v4.9.13/wm8978
-    old: 0000000000000000000000000000000000000000
-    new: 8dd325db800d53601c234423d76801c58466ab61
-  - ref: refs/heads/backport/v4.9.13/xhci-plat
-    old: 0000000000000000000000000000000000000000
-    new: a337ced8128361558d4e08bd4efc6a184bd2ad8c
-  - ref: refs/heads/backport/v4.9.13/xhci-rcar
-    old: 0000000000000000000000000000000000000000
-    new: 8434d714446ecc78582e3fc03c33e72300ff1045
-  - ref: refs/heads/backport/v4.9.15/snapshot
-    old: 0000000000000000000000000000000000000000
-    new: 974359df6c6b6b41b13ec34de2fc3eaf45714f4e
-  - ref: refs/heads/backport/v4.9.20/snapshot
-    old: 0000000000000000000000000000000000000000
-    new: e1f6611c32af3fcc8531dce947bd42ece19201d6
-  - ref: refs/heads/backport/v4.9.20/snapshot-flattened
-    old: 0000000000000000000000000000000000000000
-    new: 0a15102bd9f8f22baa1efefe0cad949618696f7b
-  - ref: refs/heads/backport/v4.9.21/snapshot
-    old: 0000000000000000000000000000000000000000
-    new: aebc21ff806119045cc530e035b1edae26cf73ba
-  - ref: refs/heads/backport/v4.9.21/snapshot-flattened
-    old: 0000000000000000000000000000000000000000
-    new: 1eccb3ef6df4164716ad3f911c51bd393cc35394
+    new: 9d6f5f1bbffc1ed2d7940c48b9ec22689e6dd7dd
