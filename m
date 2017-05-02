@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Tue, 02 May 2017 01:44:30 -0000
-Message-Id: <160434117877.22617.5152698882792731473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Tue, 02 May 2017 02:11:43 -0000
+Message-Id: <160434117887.22617.18324781795470336480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
-  - ref: refs/heads/20170501-driver-data-try2
-    old: 0000000000000000000000000000000000000000
-    new: e86367c7cb3f9c8fd42e7d86711db7bb28d244d3
+  - ref: refs/heads/master
+    old: 806db1f79dbd09bc875914b254c79e724b6864e7
+    new: c2196ad1efee08f374012bd97e968fd8f8115c37
