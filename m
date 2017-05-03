@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 03 May 2017 07:05:34 -0000
-Message-Id: <160434119591.22617.12449969285991274855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Wed, 03 May 2017 07:10:20 -0000
+Message-Id: <160434119601.22617.7124946025672443645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/testing/queue-next
-    old: 0d77e0dc09073af9fd48bbae0f0fe93c569a7c64
-    new: 45cc6bdba51f2463bf36c561d5f84f5b16dc84c3
-  - ref: refs/heads/topic/roce-vlan-loopback
-    old: 364946544350d2b008c886a6151e3e48bb5323e9
-    new: 30409a3bb1fa0a89ade8742254763c26c7da0214
+  - ref: refs/heads/features
+    old: d0790fb6e5bc5a6bb923de9c2be7fc210d6b689b
+    new: db55947dd2d09cd3e6f722d1205934fec793ee63
+  - ref: refs/heads/fixes
+    old: a8f60d1fadf7b8b54449fcc9d6b15248917478ba
+    new: db55947dd2d09cd3e6f722d1205934fec793ee63
+  - ref: refs/heads/for-linus
+    old: d0790fb6e5bc5a6bb923de9c2be7fc210d6b689b
+    new: db55947dd2d09cd3e6f722d1205934fec793ee63
+  - ref: refs/heads/master
+    old: ea839b41744dffe5c77b8d9842c9bb7073460901
+    new: 89c9fea3c8034cdb2fd745f551cde0b507fd6893
