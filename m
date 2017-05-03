@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Wed, 03 May 2017 15:00:11 -0000
-Message-Id: <160434120092.22617.9833466045344330927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Wed, 03 May 2017 15:06:55 -0000
+Message-Id: <160434120099.22617.632037269023190477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/master
-    old: ceb198bb007b84ead867e87a71ffe715c4412b15
-    new: 68fed41e0ff6c0332520a0d70ac05be2a7d9130e
-  - ref: refs/tags/for-linus
-    old: c23649d23ff34462f970e9ba29b633edf9ebc843
-    new: e243c124ede309f96b773c9091398fc39119702f
+  - ref: refs/heads/sparse-next
+    old: 14964df5373292af78b29529d4fc7e1a26b67a97
+    new: a27c145114f48adbf03e576c987261bf928b3ad2
