@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 03 May 2017 14:50:22 -0000
-Message-Id: <160434120078.22617.1319014450545793816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Wed, 03 May 2017 14:56:17 -0000
+Message-Id: <160434120085.22617.15814907060829092866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 29ac257cb18a38c20f970bd02f2bfb3a027309d5
-    new: f52e919826839eaba90903b67fe02042159a0023
+  - ref: refs/tags/regulator-v4.12
+    old: 0000000000000000000000000000000000000000
+    new: 880822e575f53b05968337ec21746a972c283e36
