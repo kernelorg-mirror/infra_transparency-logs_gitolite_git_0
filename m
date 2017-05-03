@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Wed, 03 May 2017 07:03:36 -0000
-Message-Id: <160434119568.22617.3722972951812151577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 03 May 2017 07:04:15 -0000
+Message-Id: <160434119580.22617.8556423870234987327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-next
-    old: 5a692d46f61baa1a8794946e67050a1100181d9c
-    new: 11d5300b0fc96122b84f6a6485aa54a65a46de12
+  - ref: refs/heads/rdma-next
+    old: 7665667a7d8e7ed1dab853fcbe861f9f36b0b2de
+    new: d5b1d7e57bc7d7fa20a965a66e926c550e549b68
