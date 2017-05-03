@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Wed, 03 May 2017 06:16:49 -0000
-Message-Id: <160434119547.22617.6398018437319049930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 03 May 2017 07:01:55 -0000
+Message-Id: <160434119557.22617.5155200099892535164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-next
-    old: b6df4b79a5514a9c6c53533436704129ef45bf76
-    new: 47f4cce7c72da3530bf677e6bc9763d9e7d80883
+  - ref: refs/heads/kbuild
+    old: a37c45cd82e62a361706b9688a984a3a63957321
+    new: 028d5bf161d11b6cab9f2d0ad076cccd1d8495bc
