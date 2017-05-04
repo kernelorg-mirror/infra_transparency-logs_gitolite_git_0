@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Thu, 04 May 2017 12:47:14 -0000
-Message-Id: <160434121384.22617.15773910517396754226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Thu, 04 May 2017 12:47:39 -0000
+Message-Id: <160434121392.22617.4246758404638657581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/unstable/devel/v1.1.1
-    old: 193ed3d12ebe20817ac19a53a8f87c992283dda1
-    new: 470b7394e60f0209e2a08e79617cfead0ef25ed2
+  - ref: refs/heads/next
+    old: 1edb632133efb6226b6bef3e7d9fa8c7134ac4e2
+    new: 35d2d5d490e2dc98ec07f899577b2a5451f413e8
