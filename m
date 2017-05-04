@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Thu, 04 May 2017 16:55:29 -0000
-Message-Id: <160434121827.22617.7848600925678623889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 04 May 2017 17:15:50 -0000
+Message-Id: <160434121837.22617.9467044302176231225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/core
-    old: 4512c7bccb7794fb6d6ff37ae449154413bd4963
-    new: 290d638e04e7b94ff34d2f5e9426e7ce617e9a59
-  - ref: refs/heads/next
-    old: 92504e055554304e75ce2178b21245bf672f35b1
-    new: 2c0248d68880fc0e783af1048b3367ee5d4412f0
+  - ref: refs/heads/dev.2017.05.04a
+    old: 0000000000000000000000000000000000000000
+    new: f506321acd3999cabe6905e8b3b1cd50c074741d
