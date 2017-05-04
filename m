@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 04 May 2017 17:37:51 -0000
-Message-Id: <160434121894.22617.6830473973709118933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 04 May 2017 17:42:00 -0000
+Message-Id: <160434121905.22617.9234149260978750376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/topic/spi-slave-v3-integration
-    old: 0000000000000000000000000000000000000000
-    new: fa7cc511d594456e5e10890ab059a026b6d8f8ca
+  - ref: refs/heads/master
+    old: 27afa421cfdafbfcf77df3a41e87d9eaca7952fd
+    new: eef98e7a3f8e2a23c17d3f956e6fb35c20fcc282
