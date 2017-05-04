@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 04 May 2017 01:44:27 -0000
-Message-Id: <160434120819.22617.193544711504799180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Thu, 04 May 2017 01:57:35 -0000
+Message-Id: <160434120830.22617.9186345645988786579@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/dev-queue
-    old: 49b57ade9819802aeadb0348afc001df50b9f897
-    new: 979f083703b53bada6d42981536bdfa9554c4627
+  - ref: refs/heads/trace/ftrace/core
+    old: 0000000000000000000000000000000000000000
+    new: a428b20d4ef7fd6f12153d07c6ecba0eceef7e95
