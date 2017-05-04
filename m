@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Thu, 04 May 2017 15:22:26 -0000
-Message-Id: <160434121643.22617.7917652292887118741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 04 May 2017 15:24:23 -0000
+Message-Id: <160434121652.22617.5392796250444631640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: 99484df028ddf5a92280ced2a43a294eecbf0b38
-    new: 50730eb367147dc96394d25b3f55c33595663b6f
+  - ref: refs/heads/master
+    old: 2be0f2644598ee4b8ea0ed6a32913e1ce0212c9c
+    new: 77ef033b687c3e030017c94a29bf6ea3aaaef678
