@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 04 May 2017 15:39:59 -0000
-Message-Id: <160434121661.22617.848220400487200740@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Thu, 04 May 2017 15:45:46 -0000
+Message-Id: <160434121671.22617.9053380555005707808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/topic/spi-slave-v3
-    old: 0000000000000000000000000000000000000000
-    new: c2ca276c265b781e266bf44b640c51448fca343b
+  - ref: refs/heads/net-rc
+    old: aa5d97409c42cb2028650803ae72c0787533c965
+    new: 89c9fea3c8034cdb2fd745f551cde0b507fd6893
