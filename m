@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Thu, 04 May 2017 01:38:42 -0000
-Message-Id: <160434120788.22617.1102195424451158585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 04 May 2017 01:43:55 -0000
+Message-Id: <160434120798.22617.1717977790525049458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/sparse-next
-    old: a27c145114f48adbf03e576c987261bf928b3ad2
-    new: e35efe330c6ae7d154197c29b127560d569016d0
+  - ref: refs/heads/master
+    old: 5d15af6778b8e4ed1fd41b040283af278e7a9a72
+    new: 89c9fea3c8034cdb2fd745f551cde0b507fd6893
