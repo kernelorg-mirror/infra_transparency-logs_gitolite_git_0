@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 05 May 2017 19:17:22 -0000
-Message-Id: <160434123383.22617.16706167147823652435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Fri, 05 May 2017 19:21:11 -0000
+Message-Id: <160434123391.22617.1432030591114746536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/tags/devicetree-for-4.12
-    old: 0000000000000000000000000000000000000000
-    new: 8edc4d7b7487e48b6516a5a1efa7050665dbbffc
+  - ref: refs/heads/for-next
+    old: d552a2b9b33eafdb5eb16c643e745deb564dda7f
+    new: ed17545d01e4a40086f1622c88ce64cc0241cfc2
