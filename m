@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Fri, 05 May 2017 22:39:06 -0000
-Message-Id: <160434123719.22617.16238481732421632709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
+Date: Fri, 05 May 2017 23:44:24 -0000
+Message-Id: <160434123731.22617.11411919685200173118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: dab3331ef5e9aa7d0fa3a88776051028c2f1ed20
-    new: 586eb64d9ee6aeec04a9b038d038e2dd11ae69c9
+  - ref: refs/heads/master
+    old: 49cb7d0124618bd215cdf0b421b9a816a8d2648e
+    new: 45b17bad5a283bd572a509524f4a6ff75cdd8ddf
