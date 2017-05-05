@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 05 May 2017 21:34:27 -0000
-Message-Id: <160434123576.22617.7113762670121869570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 05 May 2017 21:35:00 -0000
+Message-Id: <160434123583.22617.8313202208525763667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/efi/efi
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/next
-    old: 2f9489346446f25d294162ac6af294de218f6759
-    new: 7a0826b1b2c0f7ccfb6fb2505c3bac90ac6f4da4
+  - ref: refs/heads/bleeding-edge
+    old: ff3fafdecfc4d5d3aaeebe1e3c459f2e05bb48f6
+    new: ccf2fa0355331ae4168105f469c2fbfcc755aa35
