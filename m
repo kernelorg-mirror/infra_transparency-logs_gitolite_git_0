@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 05 May 2017 16:15:33 -0000
-Message-Id: <160434123004.22617.9525721111861369738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Fri, 05 May 2017 16:19:44 -0000
+Message-Id: <160434123015.22617.7019157595424525874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/heads/for-next
-    old: 6b0778cd8a78632a204ad3d860714be9bf3dfe9a
-    new: 2066d01c5ab629dfaf9acf7a42ff922ef1064949
-  - ref: refs/heads/for-4.13
-    old: 0000000000000000000000000000000000000000
-    new: 2066d01c5ab629dfaf9acf7a42ff922ef1064949
+  - ref: refs/heads/master
+    old: 74d293a2535ef8726a9d43577dad4a908f471a0e
+    new: 00e56fd9537e1f69583d8b0f60faf02026f24d1b
