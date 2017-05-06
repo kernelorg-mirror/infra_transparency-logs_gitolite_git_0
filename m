@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Sat, 06 May 2017 15:21:10 -0000
-Message-Id: <160434123974.22617.11521897490223097351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sat, 06 May 2017 15:26:20 -0000
+Message-Id: <160434123981.22617.4682191883594298729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/next
-    old: bd17117bb2af60d4bc44e0f9c859e800a3d99722
-    new: 2e5b0bd9cc6172edef502dfae28ae790f74a882e
-  - ref: refs/tags/for-linus
-    old: 142122172274d46b166bbade14e238610b01edb2
-    new: 71cc07f1e2377a83c927834038bb7c3970e9ab4c
-  - ref: refs/tags/kvm-4.12-1
+  - ref: refs/heads/rawhide
+    old: 4e5be3acf0702af6441a0ef4343b3b8a427afb4c
+    new: e5069f3ca1e2f6c7e467e43d684f331bbf799385
+  - ref: refs/tags/kernel-4.12.0-0.rc0.git4.1.fc27
     old: 0000000000000000000000000000000000000000
-    new: 71cc07f1e2377a83c927834038bb7c3970e9ab4c
+    new: e5069f3ca1e2f6c7e467e43d684f331bbf799385
