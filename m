@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sat, 06 May 2017 20:38:52 -0000
-Message-Id: <160434124064.22617.14463231220229304383@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
+Date: Sat, 06 May 2017 21:17:49 -0000
+Message-Id: <160434124071.22617.4760279877370488733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: arnd
+repo: pub/scm/linux/kernel/git/arnd/playground
 changes:
-  - ref: refs/heads/linux-4.10.y
-    old: d08276658dee67cc0961691578a84cd6c086aed6
-    new: c632fb6a03014468f18b2bcb5642c484fe56a50a
+  - ref: refs/heads/to-build
+    old: ad20097b08e6ae6a598e8f59ebbe0f157a84d561
+    new: 1fcc070a96f1d2f1fed43670d75aee04a2a1727c
