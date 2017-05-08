@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 08 May 2017 04:37:11 -0000
-Message-Id: <160434124712.22617.15388196398305500273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 08 May 2017 05:10:50 -0000
+Message-Id: <160434124720.22617.3231518094673740348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 9e597e815f68867c70d1b70cb2b037b92a8ec12b
-    new: f12e216777935a05c1dff943e41ecee62e80fe35
-  - ref: refs/tags/next-20170508
-    old: 0000000000000000000000000000000000000000
-    new: bfcb2ac4ebf1530647ca7e2ceb98bf8a1a4339c5
+  - ref: refs/tags/armsoc-fixes-nc
+    old: 43071e2eba3e6c59cb78eaf95eba601def985aa5
+    new: d6ff054bc91e7103d0bc7ebff8b6598fac2abb6f
