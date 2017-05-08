@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
-Date: Mon, 08 May 2017 14:35:59 -0000
-Message-Id: <160434125191.22617.588440134306565953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 08 May 2017 14:37:50 -0000
+Message-Id: <160434125200.22617.527905775317607125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: padovan
-repo: pub/scm/linux/kernel/git/padovan/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/async-update
-    old: 46990d426711b5e380c8cd0f67f9fa6db60824a6
-    new: fe9660cecd09cf16cfc1e68acf07140dab425ac8
+  - ref: refs/heads/git-series/vsp1/pa-improvements
+    old: 1ce4ef17a3321d3e1afd6efc41a46e0ebc7c1ccb
+    new: 6bdcd4ad53172f6188ba248e6a2e292e16b9b7bc
