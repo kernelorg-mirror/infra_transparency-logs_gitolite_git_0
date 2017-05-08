@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 08 May 2017 09:43:25 -0000
-Message-Id: <160434125022.22617.14037657035352814704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Mon, 08 May 2017 10:01:00 -0000
+Message-Id: <160434125033.22617.706015243488278755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/tty-4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 0676b18425ec026c00a62aa6c23b841161b4bcd0
+  - ref: refs/heads/net-next-mlx5
+    old: 552df272ad5141dbb070ac6e0c63a733f77beb7c
+    new: 2d7927d72a5cdd998a35ce2f448f4f9d59a5b325
