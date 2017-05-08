@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Mon, 08 May 2017 12:51:34 -0000
-Message-Id: <160434125132.22617.5204560670471690299@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 08 May 2017 13:16:50 -0000
+Message-Id: <160434125141.22617.5242101883076920771@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/its-save-restore-queue-fixes
-    old: f0b98e817e306709f42649772b2be676e30910e1
-    new: 08529efb1473f947ee30b32887513057a951623b
+  - ref: refs/heads/master
+    old: eeef6f061eca4267d811d9662234152705107c6a
+    new: f7e0dd8acc4db6930ae3ec5c94642741a12fa6f7
