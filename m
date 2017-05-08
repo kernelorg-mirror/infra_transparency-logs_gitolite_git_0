@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 08 May 2017 09:11:18 -0000
-Message-Id: <160434125004.22617.2663388628684112839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/ipvs
+Date: Mon, 08 May 2017 09:40:09 -0000
+Message-Id: <160434125013.22617.963780614172972245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: horms
+repo: pub/scm/linux/kernel/git/horms/ipvs
 changes:
   - ref: refs/heads/master
-    old: e5b5658c6e312b7f55e9075784f439ed8464d003
-    new: 8dd4941bcee00fa1c6c8fc06854ea8ba413480a9
+    old: c8d6c6b496dc57d88c226692a1cfff86e0157955
+    new: 3c5ab3f395d66a9e4e937fcfdf6ebc63894f028b
+  - ref: refs/tags/ipvs-fixes-for-v4.12
+    old: 0000000000000000000000000000000000000000
+    new: 3c5ab3f395d66a9e4e937fcfdf6ebc63894f028b
