@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Mon, 08 May 2017 14:37:50 -0000
-Message-Id: <160434125200.22617.527905775317607125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 08 May 2017 14:44:19 -0000
+Message-Id: <160434125209.22617.1982292604705253092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/git-series/vsp1/pa-improvements
-    old: 1ce4ef17a3321d3e1afd6efc41a46e0ebc7c1ccb
-    new: 6bdcd4ad53172f6188ba248e6a2e292e16b9b7bc
+  - ref: refs/tags/mac80211-for-davem-2017-05-08
+    old: 0000000000000000000000000000000000000000
+    new: ae94678cc3989e99b576606479fc44cd71c21c38
