@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Sun, 07 May 2017 23:26:58 -0000
-Message-Id: <160434124686.22617.12904515040059934616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 08 May 2017 02:50:02 -0000
+Message-Id: <160434124696.22617.15081050433823810409@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/for-next
-    old: d906d8af28e524bfa62c49cb2315f6ccdb910938
-    new: d7d40280f868463d01a82186fd61cdc0e590381f
+  - ref: refs/heads/for-linus
+    old: daaadb3e9453ab89c2e113a2d1df8e19e30944cc
+    new: 629b1b2e0e6c8285fdc21624af60e8190fa4417e
