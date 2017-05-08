@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 08 May 2017 05:47:37 -0000
-Message-Id: <160434124748.22617.3375803229061972899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Mon, 08 May 2017 05:49:21 -0000
+Message-Id: <160434124756.22617.9742584937121326515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/tags/armsoc-drivers
-    old: 1a10f5c68fb2ded8c3a19cd8f283132ba8e16482
-    new: 2f54a1b9fa60595b1ca11d37ebbf7b8e5c1d91f1
+  - ref: refs/heads/master
+    old: 842be75c77cb72ee546a2b19da9c285fb3ded660
+    new: 2c041afc5af93a47b8bae2b1190a7b6ed028b706
