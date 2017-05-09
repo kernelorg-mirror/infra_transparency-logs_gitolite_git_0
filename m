@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 09 May 2017 16:53:48 -0000
-Message-Id: <160434126670.22617.11270090036187716939@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 09 May 2017 17:04:36 -0000
+Message-Id: <160434126678.22617.6454681838480569130@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/git-series/vsp-drm-race
-    old: 7bcdc495e53f6c50c4c68df9ac0b57361b88d2f8
-    new: 81f4e71032c6666584e7a547c2b21fafb244f363
+  - ref: refs/heads/master
+    old: 8dd4941bcee00fa1c6c8fc06854ea8ba413480a9
+    new: e043552f408112c3b1843a7e0b3b2fddb6ab94d1
