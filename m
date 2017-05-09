@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 09 May 2017 13:46:46 -0000
-Message-Id: <160434126387.22617.14508552940571829393@gitolite.kernel.org>
+Date: Tue, 09 May 2017 13:47:50 -0000
+Message-Id: <160434126397.22617.7461470515049681065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,27 +11,42 @@ service: git-receive-pack
 user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pci/host-designware
-    old: 2c949ce38f4e81d7487f165fa3b8f77d74a2a6c4
+  - ref: refs/heads/pci/enumeration
+    old: 9b70ae4951746146838b474c3a90722666edf4c1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/host-rockchip
-    old: b0308c5419607c77e5be3c9d388b120ed471037b
+  - ref: refs/heads/pci/host-faraday
+    old: d3c68e0a7e34af2b86f5408c4d6e794a38bbd9e1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/host-thunder
-    old: cd183740480f045600aa1fa38fe70809b5498f05
+  - ref: refs/heads/pci/host-hisi
+    old: bff4cd720fb3e889c2062772f548914cdf93589d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/ioremap
-    old: bc636ee94501aedef744f96c57bb2e29cf21aa39
+  - ref: refs/heads/pci/host-hv
+    old: 24196f0c7d4bba093dfa8074507f31509970319f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/irq
-    old: c4e649b09f55595e6df6da5465a5b3cfc93557c1
+  - ref: refs/heads/pci/host-imx6
+    old: 93b226f9c65a951a91617f87ba1f05f14e59f26f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/remove
-    old: 65e0527b933ab11dbb3b34c9570157279c871906
+  - ref: refs/heads/pci/host-iproc
+    old: e584b06c4730f1b6d9ccb47fc8b7d79411eb9012
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/resource-mmap
-    old: d9c102de2caa733c3e718e1b032cd154a9994326
+  - ref: refs/heads/pci/host-mvebu
+    old: b8e82c1bdd2871dc9c704502acc2ca634b51eeda
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pci/virtualization
-    old: 63af8f7a8293b94787763c933abfd21ba852807f
+  - ref: refs/heads/pci/iommu
+    old: fce5d57e5754fa35245f7c41e3942040393e2fb1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/misc
+    old: de5bbdd01cf9ee3cd4586b5a970d3ea015c6d7e3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/msi
+    old: 4bb6669147d9037447baeb633deca8a64e1a55dd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/pm
+    old: ea00353f36b64375518662a8ad15e39218a1f324
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/resource
+    old: e3adec72a3c50b733eb277a9f93c044f59ff55eb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/switchtec
+    old: 52eabba5bcdb2853dec6ef007ba427b092034738
     new: 0000000000000000000000000000000000000000
