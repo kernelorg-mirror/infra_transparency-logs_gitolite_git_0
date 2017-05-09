@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Tue, 09 May 2017 14:19:20 -0000
-Message-Id: <160434126486.22617.13958875213349035898@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 09 May 2017 14:28:27 -0000
+Message-Id: <160434126493.22617.6869796447925321742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 2066d01c5ab629dfaf9acf7a42ff922ef1064949
-    new: 43238fefaa7131adf23d89839313e8857e16ffcb
-  - ref: refs/heads/master
-    old: af82455f7dbd9dc20244d80d033721b30d22c065
-    new: 2868b2513aa732a99ea4a0a6bf10dc93c1f3dac2
-  - ref: refs/heads/for-4.12-fixes
+  - ref: refs/heads/socfpga_for_next_v4.13_dts_updates_part_1
     old: 0000000000000000000000000000000000000000
-    new: 43238fefaa7131adf23d89839313e8857e16ffcb
+    new: 18d1be2a8ce6afb5d96f8fa7a3654853185b1314
