@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Tue, 09 May 2017 22:52:21 -0000
-Message-Id: <160434126994.22617.16932038416531658006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Tue, 09 May 2017 22:56:24 -0000
+Message-Id: <160434127005.22617.8062000710287065424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/v4.4-rt
-    old: 85ea85d2fb084b2588844c1c42a505ae2f6c0d30
-    new: cfe27b248b5a0a73508f261cf20ae0ab0c914ce1
+  - ref: refs/heads/x86/tlbflush_cleanup
+    old: 59ea83a0a78025439e3d15e09b693846fa1f4770
+    new: 1c8c7131963ce311331295a8086fd219df3efac1
