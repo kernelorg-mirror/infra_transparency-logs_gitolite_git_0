@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 09 May 2017 07:07:11 -0000
-Message-Id: <160434125923.22617.9072900316070298465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 09 May 2017 07:19:53 -0000
+Message-Id: <160434125934.22617.10089350804137785120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: f7f23a7bb4d98ab5292a4b32c4733f299c19cfb5
-    new: db6127f4347625f92373b35b421cce20bd363498
+  - ref: refs/heads/testing/queue-next
+    old: 858001966809679cdb66c6431453e5e15bd1ce02
+    new: 7c666584649bc1037ddea4d72cc62ae412980730
