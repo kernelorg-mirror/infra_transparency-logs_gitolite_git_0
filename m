@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Tue, 09 May 2017 21:21:47 -0000
-Message-Id: <160434126925.22617.2170557062728327362@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 09 May 2017 21:27:52 -0000
+Message-Id: <160434126933.22617.17347971551955481994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
   - ref: refs/heads/master
-    old: ab4d1388342f5ec79afd71068b197bbae54ad4ac
-    new: 1785022e12cf0079889c519ffc7157f2143326ea
+    old: a71c9a1c779f2499fb2afc0553e543f18aff6edf
+    new: 4a1e31c68e9f40be32838944931178b0d9ed9162
