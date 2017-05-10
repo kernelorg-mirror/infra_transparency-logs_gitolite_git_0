@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 10 May 2017 16:56:33 -0000
-Message-Id: <160434127761.22617.16300318183550450221@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Wed, 10 May 2017 17:23:39 -0000
+Message-Id: <160434127772.22617.11854581238856698580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/tags/clk-for-linus
-    old: b9333baada20ee3b96271f5827f0e3d21f15ef7d
-    new: b5e30c5962865583b65c849ef173645a9cab4dd8
+  - ref: refs/heads/dev-test
+    old: f642b24822c6cba5808a7517f23d423b05e57c8c
+    new: d9180db7d41a7ce99c6458dbe1578d775c4a3f58
