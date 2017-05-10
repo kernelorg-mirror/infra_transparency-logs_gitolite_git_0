@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Wed, 10 May 2017 12:49:19 -0000
-Message-Id: <160434127506.22617.12733121119992337356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Wed, 10 May 2017 13:33:43 -0000
+Message-Id: <160434127514.22617.12114862895224442015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/overlayfs-linus
-    old: 51f8f3c4e22535933ef9aecc00e9a6069e051b57
-    new: 65f2673832d4647f6d46783d8d745d2b15d090c4
+  - ref: refs/heads/sched/urgent
+    old: 25e2d8c1b9e327ed260edd13169cc22bc7a78bc6
+    new: b5341093095775f53d88a2c79a49da1abd3e7cc7
