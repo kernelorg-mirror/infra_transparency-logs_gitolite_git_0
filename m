@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 10 May 2017 18:39:17 -0000
-Message-Id: <160434127840.22617.10057764680908850215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 10 May 2017 18:40:01 -0000
+Message-Id: <160434127850.22617.3840928574138955937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/kspp/gcc-plugin/randstruct-next-20170505
-    old: aa76bbb9e2f94b5bc313fddac2bee6b6bbdd5878
-    new: 96eb77059bae4475b00cf064f54dc37aa59e099b
+  - ref: refs/heads/for-next
+    old: 5c3d6e84e2bf5fcb11d7f7f81cf174c439badbe8
+    new: 2ba0320c4c4000991632c474de373d3f28cf067f
