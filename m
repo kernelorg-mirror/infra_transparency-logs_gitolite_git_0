@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 10 May 2017 18:08:03 -0000
-Message-Id: <160434127809.22617.5589834542276776883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 10 May 2017 18:08:27 -0000
+Message-Id: <160434127820.22617.10892925190455859379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-chris-4.12
-    old: c2a9c7ab475bc3aaf06521a39ac65bc48c8cad4f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rcu/test
+    old: 4ac4d584886a4f47f8ff3bca0f32ff9a2987d3e5
+    new: 500a6e5717f4afd4af34746dc749b3c899eccc13
