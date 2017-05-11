@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 11 May 2017 21:19:28 -0000
-Message-Id: <160434091391.22617.6235538136596026272@gitolite.kernel.org>
+Date: Thu, 11 May 2017 21:21:52 -0000
+Message-Id: <160434091398.22617.1182498425772624518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/topic/kill-set_fs
-    old: 7f0b801baeb018a731d31a972a9bf06358f71c24
-    new: aa3a9798f9bf6df84f6e53b5f511992921fb4e22
+  - ref: refs/heads/for-linus
+    old: 960013762df0a214b57f2fce655422fb52bdfd2c
+    new: 3488df131df9447fecad51a3a7e9f34b1424ba12
