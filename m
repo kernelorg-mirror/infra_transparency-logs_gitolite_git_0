@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Thu, 11 May 2017 18:10:03 -0000
-Message-Id: <160434091206.22617.1525346541792152552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Thu, 11 May 2017 18:10:11 -0000
+Message-Id: <160434091213.22617.9975079123399867550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/master
-    old: 5be9971c735760408df80c7043ee0cdd3c40fdcd
-    new: aac40403ea7507fdaa4dc2c5354f0acbae7955a0
+  - ref: refs/heads/queue
+    old: d56122caa4ccfe5d474b51f035b05bdc04aba187
+    new: 3471ecddcd22e5d39d13f511aa3880390572b06a
