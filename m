@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Thu, 11 May 2017 17:11:40 -0000
-Message-Id: <160434091178.22617.18235779864312154127@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Thu, 11 May 2017 17:33:02 -0000
+Message-Id: <160434091185.22617.2255969745645746919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/arm64-upstream
-    old: 7a77c2f172aeb81daeb7b2360e12295b0e941579
-    new: f260690e0c25154fa85a65f597e0a3808d91f82b
+  - ref: refs/heads/typec
+    old: fa3b6288c0d35b206afcf7027ad5020cff564d00
+    new: 7f0620e26dae02ada49210912461b823cdbc38e6
