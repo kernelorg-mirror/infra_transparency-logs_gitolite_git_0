@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 11 May 2017 02:41:50 -0000
-Message-Id: <160434128247.22617.10457161081410305411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Thu, 11 May 2017 02:52:40 -0000
+Message-Id: <160434128253.22617.604162204229577455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
   - ref: refs/heads/master
-    old: b5a53b61a2890ec08f404f524c1c42aa86f09be4
-    new: 556d994a75790dce8a9c6b35b94cff1d526b2e32
+    old: 95eaf1df2b5bf0966fe50a91038ef93e81658656
+    new: 92f648acf082f06ebf73febc907bf6c4ffef4518
