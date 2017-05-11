@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 11 May 2017 09:30:57 -0000
-Message-Id: <160434128534.22617.13698341145407403798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 11 May 2017 09:47:20 -0000
+Message-Id: <160434128544.22617.3301485523238687009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/clk-renesas-for-v4.13
-    old: eba6b8e4fb7224ac08b156645e8d4e3e5d9329fe
-    new: 6fd59f8ba4fe192f3de0b84d1a4a5687b47b7c33
+  - ref: refs/heads/master
+    old: 665b693fc4366c32cf78cc7a9b9fb282b627bdf5
+    new: 8dced6ec2c44cf78ab6f6fdb28d1e0b30f9e3534
