@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 11 May 2017 13:22:20 -0000
-Message-Id: <160434129043.22617.17981663710339287029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 11 May 2017 13:40:08 -0000
+Message-Id: <160434129051.22617.15525006952325965901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/mount-context
-    old: 3cb1bb288d25b715715da871a079809b100b6267
-    new: 776e90f564b8e6aeefe10d449b51460b0dbdf9e0
+  - ref: refs/tags/juno-fixes-4.12
+    old: 20316909f06eeed721d02f4e567cff822cdc541c
+    new: 0000000000000000000000000000000000000000
