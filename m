@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Thu, 11 May 2017 08:01:16 -0000
-Message-Id: <160434128343.22617.13392079902894444767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 11 May 2017 08:25:20 -0000
+Message-Id: <160434128349.22617.18313449781374916294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 9c7b6d58ddfc8688a46eed00f57af99152238536
-    new: 984a9d4c40bed351a92ed31f0723a710444295da
+  - ref: refs/heads/master
+    old: 9d54c470efc10c12d4bcda45868937835e5ecbdb
+    new: ddd09992ef18ca792afdf706cc76c17fa52c4270
