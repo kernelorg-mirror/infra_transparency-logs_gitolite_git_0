@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mricon/hook-test
-Date: Thu, 11 May 2017 14:27:10 -0000
-Message-Id: <160434090792.22617.12873773228632516966@gitolite.kernel.org>
+Date: Thu, 11 May 2017 14:49:28 -0000
+Message-Id: <160434090801.22617.5930859049417190514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: mricon
 repo: pub/scm/linux/kernel/git/mricon/hook-test
 changes:
   - ref: refs/heads/master
-    old: c4347ce153c72af666fefcf45c11630e142689a3
-    new: 7ab3a9b7b16a3b75c2e5eaa391242082e3b736bc
+    old: 7ab3a9b7b16a3b75c2e5eaa391242082e3b736bc
+    new: a8d310d4c1308eecaf05388e686c4852feb294ce
