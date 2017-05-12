@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Fri, 12 May 2017 03:51:44 -0000
-Message-Id: <160434067222.22617.8706787934718034169@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Fri, 12 May 2017 04:29:46 -0000
+Message-Id: <160434067229.22617.2488126632755642169@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/for-testing
-    old: 8df0d775e924f0bb320d61f5dc29690cd8e5e58c
-    new: 89b0d7c1fa7eaa5e1faba15c308c488fd1f2337b
+  - ref: refs/heads/libnvdimm-pending
+    old: 910c26217b1d5e42c38ad56ddb303db13b4ad5e3
+    new: e84b83b9ee2187817cf895471675f1ccdf64cd53
