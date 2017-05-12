@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kup/kup
-Date: Fri, 12 May 2017 14:34:03 -0000
-Message-Id: <160434067836.22617.14509908152261259332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Fri, 12 May 2017 14:36:54 -0000
+Message-Id: <160434067843.22617.10287804140740573699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mricon
-repo: pub/scm/utils/kup/kup
+repo: pub/scm/docs/kernel/website
 changes:
   - ref: refs/heads/master
-    old: 0ff2c2a5d25046a8f0bb8da431449206c8d702bc
-    new: 231719d3f26a32bc0c4ebdd7118b84748739b9ba
+    old: 622302d3fac1021ef68a7f6f680d170de45d40a4
+    new: 58439dbfd8891fe4333ede950d95a9e430f7324f
