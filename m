@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 12 May 2017 10:58:13 -0000
-Message-Id: <160434067614.22617.13820672839966976945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Fri, 12 May 2017 11:19:41 -0000
+Message-Id: <160434067621.22617.13455427166317951051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/adv.neg.3.fwnode
-    old: 0000000000000000000000000000000000000000
-    new: 7961d73ad2213bcff6c98f23abad01751498dcd2
+  - ref: refs/heads/net-rc
+    old: da64a2e2b5210d51feeab9c82a2e3b5d6d2b58a5
+    new: 3167c9495f8d65ef0fde308e7f1d8b79388a1e8e
