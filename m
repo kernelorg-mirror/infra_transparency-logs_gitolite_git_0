@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Fri, 12 May 2017 14:50:56 -0000
-Message-Id: <160434067860.22617.13781997820713169445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Fri, 12 May 2017 14:52:59 -0000
+Message-Id: <160434067869.22617.17671267218278906009@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: df0c8d911abf6ba97b2c2fc3c5a12769e0b081a3
-    new: dbc2b5e9a09e9a6664679a667ff81cff6e5f2641
+  - ref: refs/heads/j1939
+    old: a6a69925d6ac346bbaf98df159bc3493cd8d55a0
+    new: 126500956ca775e41476c2a3b00d7701935b2b12
