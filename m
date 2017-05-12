@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 12 May 2017 07:31:51 -0000
-Message-Id: <160434091942.22617.18212069907665807552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Fri, 12 May 2017 07:32:03 -0000
+Message-Id: <160434091949.22617.1878394759260553880@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/timers-urgent-for-linus
-    old: 8d09617b076fd03ee9ae124abce94dda17bf3723
-    new: f63d947c1673930bfc5f2f9bd1073a02c179a890
+  - ref: refs/tags/for-linus-4.12b-rc0c-tag
+    old: 0000000000000000000000000000000000000000
+    new: 2d7cea25b5b8154b1e3d2973f53647419d5dabe3
