@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 12 May 2017 17:13:54 -0000
-Message-Id: <160434092795.22617.1388946571838612571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 12 May 2017 17:35:16 -0000
+Message-Id: <160434092802.22617.1287809049050024312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/tip/cpuhotplug
-    old: 0000000000000000000000000000000000000000
-    new: ddb06e08fa10ed5030285267a9b1e25d40c337c8
+  - ref: refs/heads/master
+    old: 09d79d103371b1b7ea70ea7f9c05ac207ef22f5d
+    new: 5836e422e5ca6d36d552f700916436e01cbd2066
