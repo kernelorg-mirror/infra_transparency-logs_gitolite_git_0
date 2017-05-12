@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 12 May 2017 12:50:32 -0000
-Message-Id: <160434092436.22617.9380644202883386309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 12 May 2017 12:51:31 -0000
+Message-Id: <160434092447.22617.14902344632642621199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/4.13/omapdrm
-    old: 019dfe3ee8b0b1342103fec23d63dd57dd7a4b2a
-    new: 73b62a593e5bbd025fda43e07bcdf4f1be7a7bf3
+  - ref: refs/tags/sound-fix-4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 707105b8797d3a46d28595fbf17d7163d324b06b
