@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 12 May 2017 10:01:41 -0000
-Message-Id: <160434067584.22617.16260999072030872291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Fri, 12 May 2017 10:18:33 -0000
+Message-Id: <160434067590.22617.3930797160615949946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/clk-renesas-for-v4.13
-    old: 6fd59f8ba4fe192f3de0b84d1a4a5687b47b7c33
-    new: d785129114f72d584497febf1b040987195d7d3a
+  - ref: refs/heads/4.13/omapdrm
+    old: 0000000000000000000000000000000000000000
+    new: 019dfe3ee8b0b1342103fec23d63dd57dd7a4b2a
