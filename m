@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Fri, 12 May 2017 21:27:10 -0000
-Message-Id: <160434068164.22617.15511524207453985250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 12 May 2017 21:28:40 -0000
+Message-Id: <160434068171.22617.889531436196146979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/topic/sof-v4.11
-    old: b0970d4cf838a08718e6ba8af06abbbe3c4a783d
-    new: cb28800c8949ad0c8635aec983dac82a2dc89716
+  - ref: refs/heads/bleeding-edge
+    old: ff9053b8160e5acbda23a4a1b6ddcc2852220653
+    new: af94a851dc5d630ed19ca070770f112db461008d
