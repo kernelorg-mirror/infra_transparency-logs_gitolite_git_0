@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Sat, 13 May 2017 17:27:09 -0000
-Message-Id: <160434093326.22617.9373352097770875510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 13 May 2017 17:33:16 -0000
+Message-Id: <160434093337.22617.9486620679901040907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 0fcc3ab23d7395f58e8ab0834e7913e2e4314a83
-    new: feb14df2f10b15f4449ec0b45e5e126ad8c3cd10
+  - ref: refs/heads/master
+    old: b53c4d5eb7cda86f7bf495f52116ae43bdc9cf23
+    new: cd636458904a04de2349c728323c5d2af1203bdf
