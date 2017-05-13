@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfstests-dev
-Date: Sat, 13 May 2017 03:52:32 -0000
-Message-Id: <160434093084.22617.657381151687163944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Sat, 13 May 2017 05:31:40 -0000
+Message-Id: <160434093094.22617.16357594080573704251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfstests-dev
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/djwong-devel
-    old: 92b83ffcd2c2c0d2994e86ed7917e0362ce09a35
-    new: 510ea44d4a92707def87b9a01410846d215acbde
+  - ref: refs/heads/dev-test
+    old: bad7bcefbd9b9f86d478204a9e9b54fda66ccfae
+    new: 180d4073c714ba071563303902dc6a974fbcc033
