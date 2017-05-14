@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Sun, 14 May 2017 23:54:17 -0000
-Message-Id: <160434094710.22617.5554658170999083035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Sun, 14 May 2017 23:58:33 -0000
+Message-Id: <160434094723.22617.3418302047052510389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/tags/v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
+  - ref: refs/heads/next
+    old: 8979b02aaf1d6de8d52cc143aa4da961ed32e5a2
+    new: 3bb857e47e49f72352249c938aa8b9159d636530
