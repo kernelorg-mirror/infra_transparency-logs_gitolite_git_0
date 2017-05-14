@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Sun, 14 May 2017 03:24:32 -0000
-Message-Id: <160434093684.22617.9980680280870097235@gitolite.kernel.org>
+Date: Sun, 14 May 2017 03:25:29 -0000
+Message-Id: <160434093695.22617.15727478756790708807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: masahiroy
 repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/soc-next
-    old: 0fcc3ab23d7395f58e8ab0834e7913e2e4314a83
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fixes
+    old: feb14df2f10b15f4449ec0b45e5e126ad8c3cd10
+    new: 96abf9ded7954d9e6f3a7775353d9550b1283db9
