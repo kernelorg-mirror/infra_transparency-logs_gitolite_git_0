@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 14 May 2017 11:24:45 -0000
-Message-Id: <160434094004.22617.2935913243846857094@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Sun, 14 May 2017 11:34:07 -0000
+Message-Id: <160434094014.22617.17535843910504750842@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/topic/mlx5-shared-4.13
-    old: 26f8d6d7bae6ef4255d8b95fada72c454050c2e6
-    new: b359911d6608bd16888466184e8e8faeb63bd9eb
+  - ref: refs/heads/linux-4.4.y
+    old: dec1dc2a0ee8e929c12360c01f211daad862e96c
+    new: be90e260145c0463c7a5c80ced379adc2f4850cc
