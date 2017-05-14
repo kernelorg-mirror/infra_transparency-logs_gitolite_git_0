@@ -1,88 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Sun, 14 May 2017 02:04:30 -0000
-Message-Id: <160434093567.22617.12927583991902776834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 14 May 2017 02:13:02 -0000
+Message-Id: <160434093574.22617.15073086142535631585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/fix/dw
-    old: 400c18e3dc86e04ef5afec9b86a8586ca629b9e9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/lantiq
-    old: ad2fca0721d1376c1689d909fdfcf5d7e240dac7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/pl022
-    old: 849794c50b24b93676b939028c811d6e116ef335
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: e53800787a251d67e532fadf72886be0661aba12
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm63xx
-    old: 7ab2463550e2a3a5b97dfa82e5bf8038b986f007
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/cadence
-    old: b42a33bd93fe0b2438511b1c7c00cfd47e17841b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/core
-    old: 833bfade96561216aa2129516a5926a0326860a2
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/davinci
-    old: 1234e8398fe03267bf2e353e36825dbd0abc2fc6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/devprop
-    old: f974cf57b1b95839b224b01335c45347f746a365
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl
-    old: 500a32abaf818b3f4afe5b7f0ba9ca9b7a3aa65e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: fbad6c24396b265d4e19cc78aef9b1c7e7e6de64
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: f72efa7e690ab5c4068ccba31c4da032bc45c29c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/lantiq
-    old: a5b0443c9bf42173f0847889d880a45de67e0f8f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/loopback
-    old: e542f7e63cb17242fcfc1be5edd69532cf434697
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/omap2-mcspi
-    old: 812613591cb652344186c4cd912304ed02138566
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/orion
-    old: 1017f424015933a12e5068dc7f59ddf6b8645218
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pl022
-    old: 3c85871a8a7f079cd4a24877ac9e0bcc0b1c2e4a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sc18is602
-    old: 68c97b92c0a0dfdc134564f1f1c04b1c8ed27bba
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev
-    old: 91b4634632e0138b655a63fdb1704edbbcd6cdda
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/spidev-test
-    old: 9006a7b3220e7293ef8bc1ac9bba6c54411051c1
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sunxi
-    old: 3288d5cb40c09213e86d67b5cab09de1deb65a5c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/tegra
-    old: bfca76185d9bd5b3de562bf5023e5d3dddaa9dce
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/test
-    old: 905e0b5ef9690c5433b642f46f1d756bb374da17
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/ti-qspi
-    old: c687c46e9e4527c4b4d82bc3cca58c1b08bcfb83
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/xlp
-    old: 251831bd4f4903415da7f0ce04dc0de26bc43f1d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/v4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
