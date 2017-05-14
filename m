@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 14 May 2017 03:27:33 -0000
-Message-Id: <160434093744.22617.7436891103582070154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mripard/linux
+Date: Sun, 14 May 2017 06:37:44 -0000
+Message-Id: <160434093753.22617.1243903948857063450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mripard
+repo: pub/scm/linux/kernel/git/mripard/linux
 changes:
-  - ref: refs/tags/watchdog-for-linus-v4.12
-    old: 8b33406924ee187a8898cc95bae4e761395629bf
-    new: 283fc81348673b179063c29896162e3c3fd2a340
+  - ref: refs/heads/sunxi/clk-fixes-for-4.12
+    old: 0000000000000000000000000000000000000000
+    new: 7ffc781ec46ef1e9aedb482f5f04425bd8bb2753
+  - ref: refs/heads/sunxi/dt-for-4.13
+    old: 0000000000000000000000000000000000000000
+    new: 392aba5558843891cb938cbb8f3da1e1557c87c4
+  - ref: refs/heads/sunxi/dt64-for-4.13
+    old: 0000000000000000000000000000000000000000
+    new: 5f7f99f7045c78095779c904d6e5e3f2a1391a6b
+  - ref: refs/heads/sunxi/fixes-for-4.12
+    old: 0000000000000000000000000000000000000000
+    new: a27b49b8afd41d53ab2429ebb122b78a4201fa0d
