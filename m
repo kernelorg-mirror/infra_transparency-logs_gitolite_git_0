@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Sun, 14 May 2017 16:55:41 -0000
-Message-Id: <160434094504.22617.16272903638150190289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
+Date: Sun, 14 May 2017 16:56:30 -0000
+Message-Id: <160434094517.22617.1979921876027266588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+repo: pub/scm/linux/kernel/git/pinctrl/samsung
 changes:
-  - ref: refs/heads/for-v4.12/dt-hdmi-cec
-    old: 192c1df4a75499a6ab70aca38c6a7e5e40013d77
+  - ref: refs/heads/for-v4.12/pinctrl-retention
+    old: e1d7eb0c8fc9c33ef60ac31172fb0fbb78c24271
     new: 0000000000000000000000000000000000000000
