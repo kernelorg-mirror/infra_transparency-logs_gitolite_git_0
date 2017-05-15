@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 15 May 2017 06:59:52 -0000
-Message-Id: <160434069934.22617.4725253580630718937@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 15 May 2017 07:01:38 -0000
+Message-Id: <160434069944.22617.8610303661962723513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/master
-    old: 6d56111c92d247bb64301029fe88365aa4caf16e
-    new: 01630ab8543f21df30b0dca19087b85744f61aee
+  - ref: refs/heads/next
+    old: 6239879b415eb7cf96d418c8a2090ecd6f310aad
+    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
