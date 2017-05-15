@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Mon, 15 May 2017 09:12:27 -0000
-Message-Id: <160434095690.22617.15906009787294314943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 15 May 2017 09:16:35 -0000
+Message-Id: <160434095700.22617.5318667301594398996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/v4.11
-    old: 0000000000000000000000000000000000000000
-    new: f22c06ae9a78e9d0a3c6d1c8e546bdddfff332b5
-  - ref: refs/tags/v4.11-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 903bda2c64f7ad1b51b05670998f4393a73f8492
   - ref: refs/tags/v4.12-rc1
     old: 0000000000000000000000000000000000000000
     new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
