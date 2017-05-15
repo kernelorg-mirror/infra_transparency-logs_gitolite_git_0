@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Mon, 15 May 2017 14:06:43 -0000
-Message-Id: <160434071168.22617.10767258665372060470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 15 May 2017 14:09:06 -0000
+Message-Id: <160434071176.22617.7644309443598504972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 0537dbec922a6185c2a3be3271427b42212bb61f
-    new: 2ff95b37e94de7fbb48a27d2815f31f16a8aa84b
+    old: 44d5269c0a174c3d5d45f66e9abe94788c18e210
+    new: 290b593d0b4bf70111b0055696327eef7adaddb4
+  - ref: refs/merge-requests/19/head
+    old: 973f181839ca67167956645e18257e04a87338a6
+    new: f7822fa42ae83e492c9d148ca9517e7a190000d9
