@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 15 May 2017 02:57:54 -0000
-Message-Id: <160434094819.22617.17425042687526780589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 15 May 2017 03:44:42 -0000
+Message-Id: <160434094826.22617.1436249891820833078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
+  - ref: refs/heads/for-linus
+    old: b9c1153f7a9cb2d53b845615a0edd510f7fe8341
+    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
   - ref: refs/heads/master
-    old: 8785ded64cfb68b8d8b2583c7c1fc611f99eabf2
-    new: ecf5e3d45a01969de14e7feb1126f948fc2a2635
-  - ref: refs/tags/next-20170515
-    old: 0000000000000000000000000000000000000000
-    new: ffdf36561d5c64d3ad26086a14326024bcc9bfc3
-  - ref: refs/tags/v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
+    old: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
+    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+  - ref: refs/heads/next
+    old: 3146c8f4de9b0858794a902f273aec13f168596e
+    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
