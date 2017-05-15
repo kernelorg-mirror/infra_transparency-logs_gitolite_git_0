@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
-Date: Mon, 15 May 2017 13:59:51 -0000
-Message-Id: <160434096416.22617.9390562704306331712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 15 May 2017 14:02:34 -0000
+Message-Id: <160434096422.22617.10559199643047409980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
+  - ref: refs/heads/master
+    old: 1c4d5f51a812a82de97beee24f48ed05c65ebda5
+    new: 66c25f6e31766a9ec19c2bdc7f5f69f9c59bafd7
