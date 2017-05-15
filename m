@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Mon, 15 May 2017 13:11:54 -0000
-Message-Id: <160434071054.22617.12140532131637486551@gitolite.kernel.org>
+Date: Mon, 15 May 2017 13:12:09 -0000
+Message-Id: <160434071063.22617.14418540032211681324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,45 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/linux-4.9.y-rt-rebase
-    old: 249edba70a2e7baece403ac83f159dba892cfddc
-    new: 4b9cdbf756660132750cdd68df72763ee93f320a
+  - ref: refs/tags/v4.9.21
+    old: 0000000000000000000000000000000000000000
+    new: 63953182d695aa1f356214791d6600ec17e66894
+  - ref: refs/tags/v4.9.22
+    old: 0000000000000000000000000000000000000000
+    new: 847dd4081334b46009c44c8d0f4291bfceef57be
+  - ref: refs/tags/v4.9.23
+    old: 0000000000000000000000000000000000000000
+    new: 4084b04cf718732d29aec7dd2311783606baa207
+  - ref: refs/tags/v4.9.24
+    old: 0000000000000000000000000000000000000000
+    new: 2be18f62448a5812447331d3349bdaafb32c95dc
+  - ref: refs/tags/v4.9.25
+    old: 0000000000000000000000000000000000000000
+    new: ba5d2c171315d0b1f7dc42f1aa3a20131c3bf7fd
+  - ref: refs/tags/v4.9.26
+    old: 0000000000000000000000000000000000000000
+    new: 3d42304dfcc958a1ef99fa12623713939e5b95dd
+  - ref: refs/tags/v4.9.27
+    old: 0000000000000000000000000000000000000000
+    new: 019ef53684a25f9e843db52db5c6cefdecb2365a
+  - ref: refs/tags/v4.9.27-rt17
+    old: 0000000000000000000000000000000000000000
+    new: 0c0f2467afab116f9f5306fc46c97874380eea14
+  - ref: refs/tags/v4.9.27-rt17-patches
+    old: 0000000000000000000000000000000000000000
+    new: 4ef27b895056a739ef9a8a2e8ba7fac4c94e5543
+  - ref: refs/tags/v4.9.27-rt17-rebase
+    old: 0000000000000000000000000000000000000000
+    new: c3b4dfc57341574708ff6be59e4be5b1f4016262
+  - ref: refs/tags/v4.9.27-rt18
+    old: 0000000000000000000000000000000000000000
+    new: 99965981aebc21150505286f086ddf332d8afa5a
+  - ref: refs/tags/v4.9.27-rt18-patches
+    old: 0000000000000000000000000000000000000000
+    new: 0286cada904a799c1820d9615077dcbdfb9104f3
+  - ref: refs/tags/v4.9.27-rt18-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 00371d9b10c9a32d6ac67040ecf8845102f9bd3f
+  - ref: refs/tags/v4.9.28
+    old: 0000000000000000000000000000000000000000
+    new: 70ee4f896056b04a129b2db0e3cdb2a966a2810b
