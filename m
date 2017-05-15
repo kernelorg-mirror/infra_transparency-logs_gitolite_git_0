@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 15 May 2017 10:06:16 -0000
-Message-Id: <160434095926.22617.4491404652706201624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 15 May 2017 10:06:21 -0000
+Message-Id: <160434095933.22617.7176073937862594767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/staging-testing
-    old: ad645be806f1f5b8daf005950003dc038a7a7b83
-    new: be2496ffbea74c4d2ec49e4a9d9a37c6a1f0462c
+  - ref: refs/heads/master
+    old: 15d2bffdde6268883647c6112970f74d3e1af651
+    new: 6c0d706b563af732adb094c5bf807437e8963e84
