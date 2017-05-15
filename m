@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
-Date: Mon, 15 May 2017 10:13:00 -0000
-Message-Id: <160434095962.22617.4011467763345610481@gitolite.kernel.org>
+Date: Mon, 15 May 2017 10:13:04 -0000
+Message-Id: <160434095972.22617.14213937861227555720@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/apq8060-dragonboard-cm3605
-    old: e1fd43d598fb19a3859cdc2f59114cafbfbc42aa
+  - ref: refs/heads/clk-icst
+    old: ba3fae06c7a4e80ab9d48a8a045b352da97cf23d
     new: 0000000000000000000000000000000000000000
