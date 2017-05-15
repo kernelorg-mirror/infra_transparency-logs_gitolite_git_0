@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Mon, 15 May 2017 13:31:25 -0000
-Message-Id: <160434071115.22617.15097380134562861982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-stericsson
+Date: Mon, 15 May 2017 13:59:10 -0000
+Message-Id: <160434071122.22617.5143999164104059492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-stericsson
 changes:
-  - ref: refs/heads/for-next
-    old: 7e78c1b6ba39bc03895c824b953792cf1ad3668b
-    new: 58a36bb06891ee779074db6ef84e98347c634d38
+  - ref: refs/heads/mmc-rpmb-transport
+    old: 870c5c203668c1e605f337b20d4601df68069629
+    new: 0000000000000000000000000000000000000000
