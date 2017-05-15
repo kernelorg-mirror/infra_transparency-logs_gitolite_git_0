@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 15 May 2017 13:12:15 -0000
-Message-Id: <160434096336.22617.7788587542389394723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Mon, 15 May 2017 13:13:15 -0000
+Message-Id: <160434096344.22617.13679945509640137348@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/imx/drivers
-    old: 44c43c98213fb123819c67c128a5d6c9a9a12280
-    new: c465a32fdde67c029ba8880f2878491042b72524
-  - ref: refs/heads/imx/soc
-    old: ff8abc2839bfab9185978f3c27b5e3b744262efd
-    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+  - ref: refs/heads/for-kbuild-bot/current-stable
+    old: 249edba70a2e7baece403ac83f159dba892cfddc
+    new: 4b9cdbf756660132750cdd68df72763ee93f320a
+  - ref: refs/heads/for-kbuild-bot/prepare-release
+    old: 249edba70a2e7baece403ac83f159dba892cfddc
+    new: 4b9cdbf756660132750cdd68df72763ee93f320a
