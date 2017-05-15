@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 15 May 2017 07:47:59 -0000
-Message-Id: <160434095266.22617.10097085210870484147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 15 May 2017 07:48:01 -0000
+Message-Id: <160434095273.22617.169806391705668376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: ded6e842cf499ef04b0d611d92b859d5b846c497
-    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+  - ref: refs/tags/v3.18.53
+    old: 0000000000000000000000000000000000000000
+    new: b052fdc5d932c319173340036a67cf7d742764f6
