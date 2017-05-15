@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
-Date: Mon, 15 May 2017 17:10:21 -0000
-Message-Id: <160434071421.22617.15881746909586451941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Mon, 15 May 2017 17:22:40 -0000
+Message-Id: <160434071432.22617.9789118030709979836@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/pinctrl/samsung
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/for-next
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 7ddaa43ee9fdd7f5cb0cec624d0a970701a68375
+  - ref: refs/heads/dev-test
+    old: 180d4073c714ba071563303902dc6a974fbcc033
+    new: 5582a554c55108aee1eb47f768cac699a549ac3c
