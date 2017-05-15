@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Mon, 15 May 2017 13:02:07 -0000
-Message-Id: <160434071013.22617.9730670118953642588@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 15 May 2017 13:04:19 -0000
+Message-Id: <160434071024.22617.5349561702620360973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/adv.neg.3.fwnode
-    old: dba65c8ec888437f696f71fe532434b0a60a7b88
-    new: b1c7edfebb2d3d6e295ca372488c530fd579a481
+  - ref: refs/heads/for-linus
+    old: 62392a802fbeca5bf86e289ac85b28010869f5de
+    new: fb317002ab4419ae7e068bee6897f2d5745aa3b9
