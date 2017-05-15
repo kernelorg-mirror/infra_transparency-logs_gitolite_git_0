@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 15 May 2017 09:34:50 -0000
-Message-Id: <160434095758.22617.5919372373085604658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 15 May 2017 09:36:55 -0000
+Message-Id: <160434095768.22617.9890384907258544202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/master
-    old: 01630ab8543f21df30b0dca19087b85744f61aee
-    new: 15d2bffdde6268883647c6112970f74d3e1af651
+  - ref: refs/heads/at91-dt
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: 43c3a448b3570654876eb5a111e94356dcbde37e
