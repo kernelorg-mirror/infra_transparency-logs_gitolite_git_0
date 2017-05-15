@@ -1,58 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 15 May 2017 08:01:48 -0000
-Message-Id: <160434070269.22617.15937204169264622414@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 15 May 2017 08:03:43 -0000
+Message-Id: <160434070277.22617.4929207991193823745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/fix/da7213
-    old: 0000000000000000000000000000000000000000
-    new: 14f814fbedd749992476bb365b454b2170b3b225
-  - ref: refs/heads/fix/intel
-    old: 0000000000000000000000000000000000000000
-    new: ab1b732d53c18f26f51cad49371be3244fe67504
-  - ref: refs/heads/fix/rt286
-    old: 0000000000000000000000000000000000000000
-    new: fe0dfd6358a17c79bd7d6996af7512ba452a7059
-  - ref: refs/heads/topic/ak4613
-    old: 0000000000000000000000000000000000000000
-    new: ec185f95401e36f398b39706705f10d7fe7ff058
-  - ref: refs/heads/topic/davinci
-    old: 0000000000000000000000000000000000000000
-    new: e4798d26548b264be6604b45e4281244e96c9a09
-  - ref: refs/heads/topic/hisi
-    old: 0000000000000000000000000000000000000000
-    new: 2a54e845f6e5069666e1749bd952abdc0413910d
-  - ref: refs/heads/topic/intel
-    old: 0000000000000000000000000000000000000000
-    new: 3c0a98c595d87b9c961bafa755c2c0f3c031249c
-  - ref: refs/heads/topic/msm8916
-    old: 0000000000000000000000000000000000000000
-    new: 9f3b777f1de9ff5d17f7259b8f7da5e9d4303e87
-  - ref: refs/heads/topic/nau8824
-    old: 0000000000000000000000000000000000000000
-    new: fa1014302791a1e436387e93a90f38717d7f9b03
-  - ref: refs/heads/topic/rt286
-    old: 0000000000000000000000000000000000000000
-    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-  - ref: refs/heads/topic/rt5514
-    old: 0000000000000000000000000000000000000000
-    new: d60bc8d6c6d7e5f9765852b0be57de639ba65808
-  - ref: refs/heads/topic/rt5614
-    old: 0000000000000000000000000000000000000000
-    new: 03ba791df98d15d07ea74075122af71e35c7611c
-  - ref: refs/heads/topic/rt5665
-    old: 0000000000000000000000000000000000000000
-    new: 30b7d88de034a2b5c4f20c0cd05c792d9b619d70
-  - ref: refs/heads/topic/tlv320dac31xx
-    old: 0000000000000000000000000000000000000000
-    new: 51827c41c9ce07293b094691673e6ec23dfdc5e8
-  - ref: refs/heads/topic/wm8960
-    old: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched/urgent
+    old: 25e2d8c1b9e327ed260edd13169cc22bc7a78bc6
     new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
