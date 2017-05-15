@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/rt-tests/rt-tests
-Date: Mon, 15 May 2017 14:51:21 -0000
-Message-Id: <160434096541.22617.4135969440438480474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Mon, 15 May 2017 15:01:03 -0000
+Message-Id: <160434096548.22617.17630785812595918564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/utils/rt-tests/rt-tests
+user: mfleming
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/unstable/devel/v1.1.1
-    old: 470b7394e60f0209e2a08e79617cfead0ef25ed2
-    new: 44de1a494583c33e72335221360085f9e1faad2b
+  - ref: refs/heads/next
+    old: 02a2bb7c3e66abc4d90d5eb9ceec939498c7d996
+    new: b39a1481269ffd82b3cddab38502dcf8752cbcab
