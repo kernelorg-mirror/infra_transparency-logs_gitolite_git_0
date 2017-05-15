@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Mon, 15 May 2017 14:28:00 -0000
-Message-Id: <160434096499.22617.3514427470806542797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 15 May 2017 14:45:25 -0000
+Message-Id: <160434096510.22617.11404985366529978831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/tags/uniphier-fixes-v4.12
-    old: 0000000000000000000000000000000000000000
-    new: 5a135970d46c1fc91a039c3450a08d51bfc682e6
+  - ref: refs/heads/next
+    old: 7f3b465b812782ab8c35f85851333ffee72badcd
+    new: ecfa77145b13138677c25b4c117d5043bb98cbc8
