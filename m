@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Tue, 16 May 2017 10:28:25 -0000
-Message-Id: <160434097667.22617.10509889109543478043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 16 May 2017 10:31:47 -0000
+Message-Id: <160434097678.22617.7463419319052336499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/refleak
-    old: a8495ef5e4408803f3cbf69e6cf86bd59258acdc
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: b0c1a8bd4d82914003bb68a54b1072d11a439901
+    new: 947977af3a10a35475c254ed976e910123ce4a37
