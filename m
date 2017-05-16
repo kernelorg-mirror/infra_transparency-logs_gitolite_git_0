@@ -1,22 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 16 May 2017 01:17:07 -0000
-Message-Id: <160434071753.22617.5438746023207549889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Tue, 16 May 2017 01:17:32 -0000
+Message-Id: <160434071764.22617.5520538589798597634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 45973eae26b1c8837211bce08aa6285e4bfec5cb
-    new: fdc9f00962ba128cbd93e2721b190344b880aebb
-  - ref: refs/heads/linux-next
-    old: eac94524b0236ad9587820e79524c80526667403
-    new: a4c0fa9edf22b6916241e4bae3049aeeb6fd3866
-  - ref: refs/heads/testing
-    old: 547e2117403bd55f7c2d86b5101ac3ca4a81f7f1
-    new: fdc9f00962ba128cbd93e2721b190344b880aebb
+  - ref: refs/heads/akpm
+    old: 21cbbde7333a509702808192ee3066c1502414c5
+    new: 48f7624352390af6aa118b7bcb010e1324daa4a3
+  - ref: refs/heads/akpm-base
+    old: 87d8ed6c188c8f9992854db04e68929bb4b63ed5
+    new: 71ce72fb076534f7ba1d3323607eae218d87404e
+  - ref: refs/heads/master
+    old: ecf5e3d45a01969de14e7feb1126f948fc2a2635
+    new: 7f492466e65903b2fa73bf1c30c07f68a22d5f2b
+  - ref: refs/tags/next-20170216
+    old: 40504b3b0779cdaaa9d66226b737d8350c57e4c4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170516
+    old: 0000000000000000000000000000000000000000
+    new: 7435d374ed9d4ee9dcf7c0b1ccf00e96d07a19a5
