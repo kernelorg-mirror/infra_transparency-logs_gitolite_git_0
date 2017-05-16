@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Tue, 16 May 2017 05:33:12 -0000
-Message-Id: <160434097293.22617.1214286641337152565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 16 May 2017 07:01:38 -0000
+Message-Id: <160434097305.22617.6178782889629845789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/testing
-    old: e892d2d40445a14a19530a2be8c489b87bcd7c19
-    new: a133d93054fa063fb3bd328abdc3d09a7e687afe
+  - ref: refs/heads/overlayfs-next
+    old: 72d42504bd7faa6de1c1644b5e46652933e040a6
+    new: 25cd130d35b7ed0218336a298a26e468a0112eb7
