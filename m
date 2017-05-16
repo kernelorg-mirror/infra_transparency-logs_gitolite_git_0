@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Tue, 16 May 2017 12:27:38 -0000
-Message-Id: <160434072642.22617.3631325568911671506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 16 May 2017 12:37:08 -0000
+Message-Id: <160434072652.22617.4134561863218805124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/v4.11
-    old: 0000000000000000000000000000000000000000
-    new: f22c06ae9a78e9d0a3c6d1c8e546bdddfff332b5
-  - ref: refs/tags/v4.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 346dd7d0b1b42d184cd20ff83384b24a6c9826d8
-  - ref: refs/tags/v4.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e797c36f320f82da365be7282a89e3e52b1e1ff4
-  - ref: refs/tags/v4.11-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 903bda2c64f7ad1b51b05670998f4393a73f8492
+  - ref: refs/heads/testing/queue-next
+    old: a33add656a3d3d42159e32f71c59c992fc2931be
+    new: f19ffaf3217fcee21602e3192d9c6fd5202de695
