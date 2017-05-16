@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Tue, 16 May 2017 18:08:24 -0000
-Message-Id: <160434098412.22617.1447995477910584896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 16 May 2017 18:13:54 -0000
+Message-Id: <160434098423.22617.2778896770773042244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/timer-irq-num-v2
-    old: 0000000000000000000000000000000000000000
-    new: d4a73155bb5850c29fde23258a870e0a274f628b
+  - ref: refs/heads/master
+    old: 440c9bec888f7e2f3eb2c76f32e8503d203624c0
+    new: 5e6770e38e7c82e6a67ba8ef59a393b296d594e9
