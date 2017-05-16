@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 16 May 2017 10:12:19 -0000
-Message-Id: <160434072229.22617.6496943415097323624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Tue, 16 May 2017 10:24:11 -0000
+Message-Id: <160434072240.22617.1466443551517035467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/fixes
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 3f34d7fc76fabe418cd9e0030b35f03b2571e22b
+  - ref: refs/heads/can-testing
+    old: 0000000000000000000000000000000000000000
+    new: 43115998aae877640b92cd430815da76ba751c33
