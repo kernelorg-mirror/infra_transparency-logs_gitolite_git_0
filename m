@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Tue, 16 May 2017 09:29:19 -0000
-Message-Id: <160434097527.22617.6108869698983268691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 16 May 2017 09:45:40 -0000
+Message-Id: <160434097538.22617.13664984467453725603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/usb-linus
-    old: 6aeb75e6adfaed16e58780309613a578fe1ee90b
-    new: b004ee894f53f08b8dfb0f3aac5ec52e601aba34
+  - ref: refs/heads/testing/queue-next
+    old: e4310ba882accc698d4043ce9627f0d9d5af2218
+    new: a33add656a3d3d42159e32f71c59c992fc2931be
