@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Tue, 16 May 2017 23:51:21 -0000
-Message-Id: <160434098932.22617.11001886091678061586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 16 May 2017 23:59:24 -0000
+Message-Id: <160434098939.22617.14460984387695301449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/linux-3.10.y
-    old: 497842998b07f411103f96759680f971285eb7c3
-    new: 3256173b5c5cda02c527c77d2284351ec6181cfc
+  - ref: refs/heads/dev-queue
+    old: 802b6af2869f9ec6e67dd18a984f2cf39ea02199
+    new: dc7bffa6f57bcd491faad8c9f8da63324ddc6dcb
