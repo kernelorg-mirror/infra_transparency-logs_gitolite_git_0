@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Tue, 16 May 2017 17:45:53 -0000
-Message-Id: <160434098373.22617.10486222061883610377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 16 May 2017 17:50:09 -0000
+Message-Id: <160434098379.22617.16095840661640919449@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/devel
-    old: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
-    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+  - ref: refs/heads/dev-test
+    old: 5582a554c55108aee1eb47f768cac699a549ac3c
+    new: f978c97be312950911a4d93f4a5eb0031772e9cf
