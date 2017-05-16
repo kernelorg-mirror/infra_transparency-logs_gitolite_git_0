@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 16 May 2017 21:44:50 -0000
-Message-Id: <160434073374.22617.11129438570937530765@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 16 May 2017 21:50:01 -0000
+Message-Id: <160434073385.22617.15314567235913829056@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 39da7c509acff13fc8cb12ec1bb20337c988ed36
-    new: 88ad60c23a394b2f8bf1e570c756f415435d1d35
-  - ref: refs/heads/i2c/for-next
-    old: f49ee0593cde3275ac22ec94c291b5de040d7f0a
-    new: 88ad60c23a394b2f8bf1e570c756f415435d1d35
   - ref: refs/heads/master
-    old: 4f7d029b9bf009fbee76bb10c0c4351a1870d2f3
-    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    old: 2b6b38b04c2e7fe1713104768048fe2cae89c38e
+    new: b23afd384801711ab6dbccd259cc14cb09a1dcaf
