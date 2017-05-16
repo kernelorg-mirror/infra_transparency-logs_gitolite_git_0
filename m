@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 16 May 2017 07:54:49 -0000
-Message-Id: <160434071973.22617.2108558275107301594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 16 May 2017 08:21:21 -0000
+Message-Id: <160434071984.22617.18209660099181148750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/queue
-    old: 81dc56dc644f313dcdbda3d965f400f8148fa27c
-    new: e8ec032b182cd4841605de4fc297a8edffe55972
+  - ref: refs/heads/rdma-rc
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: a18f1e183acb7cdbe133e606b9d62e4e52cf35c6
