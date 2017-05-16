@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 16 May 2017 09:08:06 -0000
-Message-Id: <160434072081.22617.9716283707308892764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 16 May 2017 09:16:05 -0000
+Message-Id: <160434072089.22617.6052675397927532425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master-pending
-    old: 173c0fb7656865f4cf5eda889c92524fe88caf2d
-    new: d7610173c0d1485d0f58643382b27019c4023c4a
-  - ref: refs/heads/pending
-    old: 5f45565823d3b1dd8a099b896187e2c108442253
-    new: 62f5ddb3761b12298b3a86ebde8790184c0fff94
+  - ref: refs/heads/overlayfs-next
+    old: 25cd130d35b7ed0218336a298a26e468a0112eb7
+    new: c440ed5cbef9fdf959a8eb6331fbd4aa28f87d65
