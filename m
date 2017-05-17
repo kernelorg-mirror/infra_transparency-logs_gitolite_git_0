@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Wed, 17 May 2017 15:10:05 -0000
-Message-Id: <160434074528.22617.12737363664920962916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 17 May 2017 15:11:52 -0000
+Message-Id: <160434074539.22617.8133733206940310020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/for-next
-    old: cf39bf58afdaabc0b86f141630fb3fd18190294e
-    new: ad30113010b7b2dd886923261aea7034de07cce6
+  - ref: refs/heads/usb-linus
+    old: 5f63424ab7daac840df2b12dd5bcc5b38d50f779
+    new: 8d7a10dd323993cc40bd37bce8bc570133b0c396
