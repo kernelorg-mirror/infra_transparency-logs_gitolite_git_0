@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 17 May 2017 12:56:33 -0000
-Message-Id: <160434074254.22617.1075590596004174678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 17 May 2017 13:04:04 -0000
+Message-Id: <160434074264.22617.11476619220600538232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/adv.neg.3.fwnode
-    old: 67eb42318961ca1da8912ccd41c3d07abe7b868b
-    new: 68019309ca09966fa3cbb852df306185e96de998
+  - ref: refs/heads/testing/next
+    old: 0df6d8db355a527c605725ffacce4bd119533a7c
+    new: c7a0e4aa447bdfe53113e594022f2cad4895729f
