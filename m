@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 17 May 2017 13:24:40 -0000
-Message-Id: <160434099653.22617.2471191814292010798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Wed, 17 May 2017 13:36:38 -0000
+Message-Id: <160434099661.22617.17869387387613935152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/adv.neg.3.fwnode
-    old: 68019309ca09966fa3cbb852df306185e96de998
-    new: f99febf8f7d925661807f64b8f290fef114cd51e
+  - ref: refs/heads/for-4.13/dm
+    old: f3363394bac9a81d9d9b406a3f68c039f3ed19ea
+    new: a97384c8e822b6ec38cd9a6505470a36a6f54a07
