@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 17 May 2017 19:19:01 -0000
-Message-Id: <160434074821.22617.11313172145751465911@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Wed, 17 May 2017 19:20:38 -0000
+Message-Id: <160434074829.22617.15473158069891304407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
   - ref: refs/heads/master
-    old: 9142e9007f2d7ab58a587a1e1d921b0064a339aa
-    new: f917174caf71a470e520fbee0daf9d9e62da3ef6
+    old: c5c059050f6cfc11d6d06f1d7bc91d5cd2ebfa8f
+    new: c602e27c19d7ef63cd7ba4d67ed41adee97d30bd
