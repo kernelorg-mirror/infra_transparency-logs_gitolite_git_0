@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 17 May 2017 19:04:19 -0000
-Message-Id: <160434100091.22617.454923809341700758@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Wed, 17 May 2017 19:07:58 -0000
+Message-Id: <160434100100.22617.11322824251770666264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/tags/for-4.12/dm-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: c60dd197b030564d0086575a526ecba8d2d56e78
-  - ref: refs/tags/v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
+  - ref: refs/heads/master
+    old: 3c7f62212018b904ae17f5636ead18a4dca3a88f
+    new: 48078d2dac0a26f84f5f3ec704f24f7c832cce14
