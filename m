@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Wed, 17 May 2017 12:25:35 -0000
-Message-Id: <160434074223.22617.1944611378701555354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rteval
+Date: Wed, 17 May 2017 12:26:09 -0000
+Message-Id: <160434074233.22617.9706408629331386940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: jkacur
+repo: pub/scm/linux/kernel/git/jkacur/rteval
 changes:
-  - ref: refs/heads/master
-    old: c2cbdd6370f9137c726b1befebb4db9ac49b96e3
-    new: 5667c86acf021e6dcf02584408b4484a273ac68f
+  - ref: refs/heads/devel/master
+    old: afbb4f884cd4221f557f8de98670c106448d2529
+    new: f426767fc2d85d8fedcf98f1cbe4c6286587e12b
