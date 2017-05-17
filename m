@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 17 May 2017 06:55:16 -0000
-Message-Id: <160434099206.22617.7711386537490979220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 17 May 2017 07:19:05 -0000
+Message-Id: <160434099213.22617.7480813167876327276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/pu
-    old: 09e479e911102ea9ee21a16c9e954090cbb3fc7d
-    new: 7fac85027f5f4ce5c20821191cada49db1054bdf
+  - ref: refs/heads/master
+    old: c604411fdfbcc53781cabb195af203fe2e58ff8e
+    new: 53e318c55fdb7c9f607f2d08e42b0719d7f0d848
