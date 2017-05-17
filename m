@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Wed, 17 May 2017 16:20:27 -0000
-Message-Id: <160434099939.22617.10980945997405922296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 17 May 2017 16:26:13 -0000
+Message-Id: <160434099946.22617.3961528588629793488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/pci
-    old: 8b12e48950a3d59188489b2ff6c5ad9cc09e9866
-    new: af2892f8f3d2451d6f889760e218d483ea8c0ad8
+  - ref: refs/heads/rcu/dev
+    old: 0eeaaea315cd70fc90e9430c46750a835b8db0a7
+    new: 61cd4f2426e16de31b79c273a87a0daf9a57b03e
+  - ref: refs/heads/rcu/next
+    old: 0eeaaea315cd70fc90e9430c46750a835b8db0a7
+    new: 61cd4f2426e16de31b79c273a87a0daf9a57b03e
