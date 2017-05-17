@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 17 May 2017 13:58:04 -0000
-Message-Id: <160434099736.22617.5649462027476766863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Wed, 17 May 2017 13:59:01 -0000
+Message-Id: <160434099743.22617.2959229330029304728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master
-    old: 89c9fea3c8034cdb2fd745f551cde0b507fd6893
-    new: ca8fe2506974ce090e2fd3b29ad7dd8c9532ca18
+  - ref: refs/heads/gemini-arm-dts
+    old: e3aeca1d74366a43d28e8c826ac48064f7287022
+    new: 0000000000000000000000000000000000000000
