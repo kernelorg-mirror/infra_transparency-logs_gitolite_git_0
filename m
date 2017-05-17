@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Wed, 17 May 2017 02:50:35 -0000
-Message-Id: <160434073612.22617.9343594857504051999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Wed, 17 May 2017 03:35:13 -0000
+Message-Id: <160434073622.22617.3842323811141761552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: c1ae3cfa0e89fa1a7ecc4c99031f5e9ae99d9201
-    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+  - ref: refs/heads/linux-4.1.y-queue
+    old: d9e0350d2575a20ee7783427da9bd6b6107eb983
+    new: f1b2134bb2aefcbc2b6bf933a913a58d800130f2
