@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Thu, 18 May 2017 15:18:33 -0000
-Message-Id: <160434101637.22617.12639675420091781395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Thu, 18 May 2017 15:20:04 -0000
+Message-Id: <160434101645.22617.4904023001170458118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: teigland
-repo: pub/scm/linux/kernel/git/teigland/linux-dlm
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
-  - ref: refs/heads/next
-    old: c0ae148576778de958a0d5ff9a5ba00044e371a8
-    new: 591c3beb86c4fe3e400c59bfd028db3e79c1da11
+  - ref: refs/heads/master
+    old: e0b633558d28afb43bed665963d2941dde4a0f26
+    new: 251c3931fedc9275bd57bc75c2153674a540bbce
