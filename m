@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rteval
-Date: Thu, 18 May 2017 12:51:32 -0000
-Message-Id: <160434101225.22617.13767774496120574878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Thu, 18 May 2017 13:11:05 -0000
+Message-Id: <160434101235.22617.6755953505867186241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/linux/kernel/git/jkacur/rteval
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/devel/master
-    old: 42d724f1a68815ecf7b44c7a2b9001363c93f4ce
-    new: 59d3912d71832092c4daadf31fb3184f50aaa8b0
+  - ref: refs/heads/master
+    old: 780ce22cdad01128139c1edfceb8f86338bf3dda
+    new: 55548b14c1f3d90332f34c4c61deed47bd91ff1a
