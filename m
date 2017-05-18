@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 18 May 2017 05:20:52 -0000
-Message-Id: <160434100809.22617.5932111021715361676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Thu, 18 May 2017 05:22:53 -0000
+Message-Id: <160434100819.22617.13287733152100678868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 5f1b6036585076ab36c87a72a2ceb5dca9ff5309
-    new: 5a9dfc3ce35328552dcb66b5e888f41fb6bbd998
+  - ref: refs/heads/master
+    old: 929562b144783b9212625305eadcbbd800809643
+    new: cce2ea8d90fec72ed954830e73f5d4995cc79193
