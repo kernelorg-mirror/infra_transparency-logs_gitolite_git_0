@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Thu, 18 May 2017 14:14:01 -0000
-Message-Id: <160434076221.22617.2021268434414441521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Thu, 18 May 2017 14:17:25 -0000
+Message-Id: <160434076228.22617.4696420539523881688@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/tags/imx-fixes-4.12
+  - ref: refs/tags/v4.11
     old: 0000000000000000000000000000000000000000
-    new: 8b119352c251b5e4ace1f54d7da2ab9b5aad62ea
+    new: e097d0e1b5015e8deb8f0d5000cda2ccab34198f
