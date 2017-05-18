@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Thu, 18 May 2017 09:44:26 -0000
-Message-Id: <160434075802.22617.17177818244935359408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 18 May 2017 10:10:43 -0000
+Message-Id: <160434075809.22617.485465348885182783@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/tags/kvm-arm-for-v4.12-rc2
+  - ref: refs/heads/test/rcar2-cpg-mssr-v2
     old: 0000000000000000000000000000000000000000
-    new: 55dd7abd674e4b8f00a08834f44643c0d172643d
+    new: e073b349f98d3db06a54d26904561ab78c02767b
