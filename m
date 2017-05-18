@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 18 May 2017 14:11:35 -0000
-Message-Id: <160434101361.22617.11517679444566861854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 18 May 2017 14:12:18 -0000
+Message-Id: <160434101368.22617.9839877428951584800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 02cac3227a282c3858d1c30cfaa1332c399d0c75
-    new: 7a7249cefd3bfd5732d9daeff0f7c978b6678502
+  - ref: refs/heads/master
+    old: 1fc4d180b3c6bed0e7f5160bcd553aec89594962
+    new: f646c75b79c31a7fc40211e7291287e2b99ee168
