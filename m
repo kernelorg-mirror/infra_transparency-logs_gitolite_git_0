@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Wed, 17 May 2017 23:57:45 -0000
-Message-Id: <160434075150.22617.2120019376677219191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Thu, 18 May 2017 00:41:46 -0000
+Message-Id: <160434075159.22617.1621858268377593116@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/liblockdep-fixes
-    old: ec3cedc646ea697c849fe651f62ed448760ea569
-    new: 53c1b724b048e1723748b828f82d5a635a409218
+  - ref: refs/tags/mkp-scsi-fixes
+    old: b18f4872e6c0d18fb2b44d7ce0e6d2d8ae8f0a36
+    new: 06d9be70c1f95ac20e01af541a25534bd00bacc2
