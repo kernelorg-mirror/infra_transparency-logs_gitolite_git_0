@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 18 May 2017 12:28:10 -0000
-Message-Id: <160434076039.22617.16991422691722624088@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rteval
+Date: Thu, 18 May 2017 12:51:32 -0000
+Message-Id: <160434076046.22617.5734213830300637717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jkacur
+repo: pub/scm/linux/kernel/git/jkacur/rteval
 changes:
-  - ref: refs/heads/queue-rc
-    old: bf4dd122c706cd7acaf6a5458d79c960238526f3
-    new: b9ebfdbade844f077bb68c1b2c6a33ee1e45aa84
+  - ref: refs/heads/devel/master
+    old: 42d724f1a68815ecf7b44c7a2b9001363c93f4ce
+    new: 59d3912d71832092c4daadf31fb3184f50aaa8b0
