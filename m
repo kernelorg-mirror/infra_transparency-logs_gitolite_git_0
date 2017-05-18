@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Thu, 18 May 2017 03:39:02 -0000
-Message-Id: <160434075326.22617.1375969219242118123@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Thu, 18 May 2017 04:06:55 -0000
+Message-Id: <160434075335.22617.12105200405653187601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/20170515-kmod-test-driver-ignore-refcount
-    old: 0000000000000000000000000000000000000000
-    new: 27c44ee5dda7b91a9446d2aa9aba4fe12095b917
+  - ref: refs/heads/pu
+    old: 7fac85027f5f4ce5c20821191cada49db1054bdf
+    new: 65c7a5c7db82bde35d4424b4298aa15a86a458d1
