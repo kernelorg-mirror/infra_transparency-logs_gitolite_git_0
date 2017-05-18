@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Thu, 18 May 2017 14:42:52 -0000
-Message-Id: <160434101509.22617.2288870628570236164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 18 May 2017 14:44:00 -0000
+Message-Id: <160434101517.22617.18144784709140252390@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/tty-linus
-    old: 4c4fc90964b1cf205a67df566cc82ea1731bcb00
-    new: aee5da7838787f8ed47f825dbe09e2812acdf97b
+  - ref: refs/heads/topic/kill-set_fs
+    old: 518476bf7c20c56594b7be601fa3e999613aaad8
+    new: 28bc76eb73fdfbf88e1bf8c39a5d2408e3c33596
