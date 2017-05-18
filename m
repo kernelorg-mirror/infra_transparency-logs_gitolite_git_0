@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Thu, 18 May 2017 20:14:43 -0000
-Message-Id: <160434076796.22617.6275167442217070406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 18 May 2017 20:25:55 -0000
+Message-Id: <160434076802.22617.2575968363444520970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/tags/v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
+  - ref: refs/heads/linux-4.11.y
+    old: 2885a35d112bee760b6fe398b00ceef085b9db90
+    new: c140f5e9d15b81f9867cdc74f4dacd838fb1ac7b
