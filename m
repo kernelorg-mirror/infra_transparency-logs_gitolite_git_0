@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/quota/quota-tools
-Date: Thu, 18 May 2017 15:20:04 -0000
-Message-Id: <160434101645.22617.4904023001170458118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 18 May 2017 15:20:51 -0000
+Message-Id: <160434101652.22617.4520687948068262565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/utils/quota/quota-tools
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: e0b633558d28afb43bed665963d2941dde4a0f26
-    new: 251c3931fedc9275bd57bc75c2153674a540bbce
+    old: d5d6add01e952228576c1f048b449198a3e03ba8
+    new: 10b3203eb3590b1cd467821a2e001fd43d8284fd
