@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Thu, 18 May 2017 14:10:57 -0000
-Message-Id: <160434076189.22617.1867462045746954021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Thu, 18 May 2017 14:11:35 -0000
+Message-Id: <160434076198.22617.13503542752927283337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/master
-    old: 64df6d525fcff1630098db9238bfd2b3e092d5c1
-    new: 47ab37a19a8112670e63474016d5fbf86bc8737f
+  - ref: refs/heads/overlayfs-next
+    old: 02cac3227a282c3858d1c30cfaa1332c399d0c75
+    new: 7a7249cefd3bfd5732d9daeff0f7c978b6678502
