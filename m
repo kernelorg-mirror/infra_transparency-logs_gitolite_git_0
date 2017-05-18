@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Thu, 18 May 2017 01:08:23 -0000
-Message-Id: <160434100507.22617.6266586962071081966@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Thu, 18 May 2017 01:14:30 -0000
+Message-Id: <160434100514.22617.13453823762440585435@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/ci-for-usb-stable
-    old: 489a27f9aa6762e7ed3130a9627c6792bf32c62d
-    new: aa1f058d7d9244423b8c5a75b9484b1115df7f02
+  - ref: refs/heads/for-next
+    old: 715dcd20604177df66ed4d8aa6332abd58aea7ee
+    new: 0000000000000000000000000000000000000000
