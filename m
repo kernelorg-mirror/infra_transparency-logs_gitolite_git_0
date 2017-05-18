@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Thu, 18 May 2017 14:17:25 -0000
-Message-Id: <160434101396.22617.8580046955221821069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 18 May 2017 14:18:15 -0000
+Message-Id: <160434101407.22617.6586239622576282429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/v4.11
-    old: 0000000000000000000000000000000000000000
-    new: e097d0e1b5015e8deb8f0d5000cda2ccab34198f
+  - ref: refs/heads/master
+    old: 47ab37a19a8112670e63474016d5fbf86bc8737f
+    new: a285860211bf257b0e6d522dac6006794be348af
