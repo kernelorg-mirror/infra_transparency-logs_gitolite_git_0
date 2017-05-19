@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 19 May 2017 14:26:23 -0000
-Message-Id: <160434077780.22617.13211496315506405963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Fri, 19 May 2017 14:31:39 -0000
+Message-Id: <160434077791.22617.1553112935383039709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/tags/phy-for-4.12-rc
-    old: 0000000000000000000000000000000000000000
-    new: fd6c5a144fd271b49d219068ad080837e3cd9af8
+  - ref: refs/heads/master
+    old: 2fa176d6c36e2a55e84f630995c2e6f4b69afd5c
+    new: f8f935dbf3f4475fe1d73e79e7e57aebcc96b271
