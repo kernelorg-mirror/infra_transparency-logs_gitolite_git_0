@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 19 May 2017 11:35:50 -0000
-Message-Id: <160434102647.22617.547193281177957603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 19 May 2017 11:40:38 -0000
+Message-Id: <160434102653.22617.17933049273561005258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/master
-    old: 484a54c2e597dbc4ace79c1687022282905afba0
-    new: 3b23782f7d004f3d7fa655623ebca3137b442656
+  - ref: refs/heads/wip-intsetup
+    old: cf2e6eedf4e88229fb83338250652bc960cad16e
+    new: afe479e63c21f8e2bc8b23110b77a1c6854685a8
