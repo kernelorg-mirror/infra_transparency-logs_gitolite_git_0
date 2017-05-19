@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Fri, 19 May 2017 18:54:43 -0000
-Message-Id: <160434078048.22617.918532548371847281@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 19 May 2017 19:05:30 -0000
+Message-Id: <160434078056.22617.13654407645385020838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/20170519-driver-data
-    old: 0000000000000000000000000000000000000000
-    new: cc8df25f6d4592b7d8ecba76dc0d1f13e03caa5d
+  - ref: refs/heads/x86/tlbflush_cleanup
+    old: 611ba0d2e20689d6eeb1758fd3986075bb824b86
+    new: fe21864f0cdff4e0d150ed9ebd7ec9bc443d0dc1
