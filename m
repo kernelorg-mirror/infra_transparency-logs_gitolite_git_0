@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 19 May 2017 20:33:33 -0000
-Message-Id: <160434103228.22617.7903594103258358635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 19 May 2017 20:38:51 -0000
+Message-Id: <160434103236.22617.832330161356915283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/topic/pcm-ack-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 8e1c6621920bbde909d39da8c0af8471647d1231
+  - ref: refs/heads/master
+    old: 8b4822de59d5d9919b9b045183a36c673ce20b73
+    new: f538a82c075ba3d31e7691a361f28795eff0a786
