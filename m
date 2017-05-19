@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 19 May 2017 19:59:18 -0000
-Message-Id: <160434078095.22617.13897395889353733578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 19 May 2017 20:30:07 -0000
+Message-Id: <160434078105.22617.10822878499614216250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/pci/misc
-    old: 0000000000000000000000000000000000000000
-    new: 96df08e4a5d53cf940f72d3261c90f582e28f8d7
+  - ref: refs/heads/topic/kill-set_fs
+    old: 28bc76eb73fdfbf88e1bf8c39a5d2408e3c33596
+    new: 9f4798c32ee116666bb6af634ec8d5847978629f
