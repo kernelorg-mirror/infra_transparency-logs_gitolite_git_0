@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Fri, 19 May 2017 08:29:18 -0000
-Message-Id: <160434077247.22617.2498995480958549265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 19 May 2017 08:32:37 -0000
+Message-Id: <160434077255.22617.14245544944492724773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
   - ref: refs/heads/fixes
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 899e4aad15e93315fa18ab9e9c88904ad237cfa0
+    old: ec16187a631d410157791997cb29901466420485
+    new: 76cefef8e838304a71725a0b5007c375619d78fb
