@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 19 May 2017 13:38:46 -0000
-Message-Id: <160434102796.22617.2072868142112005069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Fri, 19 May 2017 13:41:55 -0000
+Message-Id: <160434102804.22617.5750938898765029931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/for-next/juno-updates
-    old: 8598d15eed6577f681f5c98ba3307716125fb23e
-    new: 6806f2c70cfe145b3b6809242c8e1254071c1cf3
+  - ref: refs/heads/nohz/fixes
+    old: e342b57f92ef0e0224d23b5d4ccdcda99b12ae82
+    new: cd15f46b284f04dbedd065a9d99a4e0badae379a
