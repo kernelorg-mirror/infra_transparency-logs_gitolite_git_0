@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Fri, 19 May 2017 13:41:55 -0000
-Message-Id: <160434077688.22617.8126348337638210392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 19 May 2017 13:45:31 -0000
+Message-Id: <160434077699.22617.547567459579571722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/nohz/fixes
-    old: e342b57f92ef0e0224d23b5d4ccdcda99b12ae82
-    new: cd15f46b284f04dbedd065a9d99a4e0badae379a
+  - ref: refs/heads/fixes/core
+    old: 78a19cfdf37d19002c83c8790853c1cc10feccdc
+    new: 63a1e1c95e60e798fa09ab3c536fb555aa5bbf2b
+  - ref: refs/tags/arm64-fixes
+    old: 23b14aa94537e68c2bd2ede68303fd0a54e95f7e
+    new: 362920a52f07ef105902440495e892ca4bf3b601
