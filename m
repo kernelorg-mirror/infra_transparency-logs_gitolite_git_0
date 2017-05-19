@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Fri, 19 May 2017 13:01:43 -0000
-Message-Id: <160434102723.22617.17227269151949662392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 19 May 2017 13:12:29 -0000
+Message-Id: <160434102734.22617.7321715288298662553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/sunxi/clk-for-4.13
-    old: 48a42badcc11d2fa7b517411bcd16e735fccf5c9
-    new: 46b492116666acf47be00a6992c3caeaae2b253e
-  - ref: refs/heads/sunxi/for-next
-    old: 9cf1177149226a261662b2d8d9b823002061531b
-    new: f593eb7db8568c8d63c386e84d2ec9ddf89eae36
+  - ref: refs/heads/queue
+    old: c16576f977139bb5ba3ce444d1b53d3b3a464a22
+    new: 8c6a42179a350adaa93abe788d78aa3cff412fc6
