@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 19 May 2017 13:45:31 -0000
-Message-Id: <160434077699.22617.547567459579571722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Fri, 19 May 2017 14:09:08 -0000
+Message-Id: <160434077712.22617.8999673812026125356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/fixes/core
-    old: 78a19cfdf37d19002c83c8790853c1cc10feccdc
-    new: 63a1e1c95e60e798fa09ab3c536fb555aa5bbf2b
-  - ref: refs/tags/arm64-fixes
-    old: 23b14aa94537e68c2bd2ede68303fd0a54e95f7e
-    new: 362920a52f07ef105902440495e892ca4bf3b601
+  - ref: refs/heads/perf/rdt_20
+    old: 0000000000000000000000000000000000000000
+    new: 0f197185f96a0976533e94084192f832ee6d2873
