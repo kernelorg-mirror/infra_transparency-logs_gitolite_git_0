@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 19 May 2017 21:09:24 -0000
-Message-Id: <160434078135.22617.1193924264220927046@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 19 May 2017 22:13:37 -0000
+Message-Id: <160434078142.22617.3800747717355265719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: c6cd850d6568872f66fc4a4582f34f9b910066ca
-    new: 6f5b24eed0278136c29c27f2a7b3a2b6a202ac68
+  - ref: refs/tags/scsi-fixes
+    old: 8427e19c3f47ac475303326b0278fc1f45ad6aac
+    new: 70cf7e26ff56f496b6821c7b2e6eb12d0c6c5d9b
