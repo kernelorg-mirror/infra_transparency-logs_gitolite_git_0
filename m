@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Fri, 19 May 2017 05:02:16 -0000
-Message-Id: <160434076983.22617.6203847974192975595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 19 May 2017 05:30:34 -0000
+Message-Id: <160434076991.22617.6682130269818496974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: db55616926f9e4826d266795f17512c77fe1bc8c
-    new: 5666af8ae4a18b5ea6758d0c7c42ea765de216d2
-  - ref: refs/tags/next-20170519
-    old: 0000000000000000000000000000000000000000
-    new: 2fbf45a5af4ac27defbf0691ab071b74aa4b20ba
+  - ref: refs/heads/x86/tlbflush_cleanup
+    old: 018011f7d82be28582c69c0945748f343472a960
+    new: 611ba0d2e20689d6eeb1758fd3986075bb824b86
