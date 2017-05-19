@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 19 May 2017 15:38:02 -0000
-Message-Id: <160434102933.22617.1178973336245036706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Fri, 19 May 2017 15:45:36 -0000
+Message-Id: <160434102942.22617.17242756535190624356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/master
-    old: 694a95ba9e110d01218e61cba73d8a5f466b6efe
-    new: fd4ab5d3dfa2cb36c5930b61469e1df4724fc486
+  - ref: refs/heads/f2fs-dev
+    old: 3304254df5ee6ed2d293306bed327a96657d5c39
+    new: 08101f1121822a587737a4ac3d55b690a63ed0be
