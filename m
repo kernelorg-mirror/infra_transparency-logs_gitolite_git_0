@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Fri, 19 May 2017 06:15:34 -0000
-Message-Id: <160434077069.22617.15411224315276508301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Fri, 19 May 2017 06:34:15 -0000
+Message-Id: <160434077079.22617.1015735051331563482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
   - ref: refs/heads/master
-    old: 21a2bc896e3d6ccff22f9224d5e554c198eee04d
-    new: 51f56dedf8ea1108edc66150c0bf7e9f76b48daa
+    old: c42c88e6c84d081397965a024fa09ab9b11e7938
+    new: 5bd425aa2b9c3e11e6a01c623ef70b39cb029ca1
