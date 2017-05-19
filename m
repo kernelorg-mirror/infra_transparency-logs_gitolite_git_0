@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Fri, 19 May 2017 09:21:01 -0000
-Message-Id: <160434102475.22617.10264611611481766633@gitolite.kernel.org>
+Date: Fri, 19 May 2017 09:23:22 -0000
+Message-Id: <160434102482.22617.16838943800470008339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,54 @@ service: git-receive-pack
 user: daeinki
 repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 22e098daae7e53763493b9d9976ef8c65190017e
-    new: 041d4fcf12520cb32c18edb953ec6b707a2c6340
+  - ref: refs/tags/drm-coc-for-v4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 35432f8b6501718c9bf8f4ff18169e45a55b584a
+  - ref: refs/tags/drm-fixes-for-v4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 0414d51b1c8222ee77d80f7563b146054cf0e34c
+  - ref: refs/tags/drm-for-v4.12
+    old: 0000000000000000000000000000000000000000
+    new: 2ca039ffb9b509c6e0f7e2f426d027931cdc0376
+  - ref: refs/tags/drm-forgot-about-tegra-for-v4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 424a3cb7eb50b1b8bc69e1854dd4f1900fead5fa
+  - ref: refs/tags/exynos-drm-fixes-for-v4.12
+    old: 0000000000000000000000000000000000000000
+    new: f69cc1f94befe148b5a2664d37e3eb95c2e70902
+  - ref: refs/tags/next-20170418
+    old: 0000000000000000000000000000000000000000
+    new: 248c062c7fca09259d4015a216f5ff6091906040
+  - ref: refs/tags/next-20170421
+    old: 0000000000000000000000000000000000000000
+    new: 4d5ca9a41a82c314cb250cef937372ac968629eb
+  - ref: refs/tags/next-20170501
+    old: 0000000000000000000000000000000000000000
+    new: 1f141d29f3171f032b37cede16210fe8c0f9f92b
+  - ref: refs/tags/next-20170509
+    old: 0000000000000000000000000000000000000000
+    new: 2c5ed7ea03b70c8f0047cceee42312523ee6743a
+  - ref: refs/tags/next-20170511
+    old: 0000000000000000000000000000000000000000
+    new: e18ed967b22491d0e6554a9ff3ac1f36a3e6c7f7
+  - ref: refs/tags/next-20170512
+    old: 0000000000000000000000000000000000000000
+    new: 59a172b84913cc491730463b15b5f8c83dc03ec9
+  - ref: refs/tags/next-20170516
+    old: 0000000000000000000000000000000000000000
+    new: 7435d374ed9d4ee9dcf7c0b1ccf00e96d07a19a5
+  - ref: refs/tags/next-20170519
+    old: 0000000000000000000000000000000000000000
+    new: 2fbf45a5af4ac27defbf0691ab071b74aa4b20ba
+  - ref: refs/tags/v4.11
+    old: 0000000000000000000000000000000000000000
+    new: f22c06ae9a78e9d0a3c6d1c8e546bdddfff332b5
+  - ref: refs/tags/v4.11-rc7
+    old: 0000000000000000000000000000000000000000
+    new: e797c36f320f82da365be7282a89e3e52b1e1ff4
+  - ref: refs/tags/v4.11-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 903bda2c64f7ad1b51b05670998f4393a73f8492
+  - ref: refs/tags/v4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
