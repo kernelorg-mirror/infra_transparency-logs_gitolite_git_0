@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 19 May 2017 19:31:28 -0000
-Message-Id: <160434103186.22617.1412682083751886613@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Fri, 19 May 2017 19:39:40 -0000
+Message-Id: <160434103196.22617.8997064969683425883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 811c71c912292f8e7c03273196afebf558c0c498
-    new: 8ca375c19a5ec3f02e127f2643584782d027c577
+  - ref: refs/heads/master
+    old: 00e56fd9537e1f69583d8b0f60faf02026f24d1b
+    new: d16a749444251c12689fa93d398149025a9c2398
