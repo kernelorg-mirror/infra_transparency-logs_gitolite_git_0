@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 19 May 2017 11:17:43 -0000
-Message-Id: <160434077456.22617.15023187060779486332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Fri, 19 May 2017 11:29:26 -0000
+Message-Id: <160434077466.22617.878964053699848271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
   - ref: refs/heads/master
-    old: 2c1497bbc8fdee897341ab48ee9c9209b421b8c0
-    new: a486cd23661c9387fb076c3f6ae8b2aa9d20d54a
+    old: 2bde5ff0dfb4a4ea05414d1fa5f8b4018c0d5a19
+    new: 51b8502976d226936d104ab5ff83e004db6d0742
