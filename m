@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Fri, 19 May 2017 07:22:40 -0000
-Message-Id: <160434102258.22617.6521335821108620196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Fri, 19 May 2017 07:34:23 -0000
+Message-Id: <160434102267.22617.9658257565324784064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/attempts/rewrite-mem_hotplug
-    old: 15ce0133c53de620789ef5844098131e60de2cae
-    new: 4cfc1527d88a93c56292e4457f5bf968d46d0134
+  - ref: refs/heads/overlayfs-next
+    old: 7a7249cefd3bfd5732d9daeff0f7c978b6678502
+    new: ee1d6d37b6b884383b501089be93ce94f2153028
