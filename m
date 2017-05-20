@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Sat, 20 May 2017 19:04:20 -0000
-Message-Id: <160434078554.22617.859103882371704598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sat, 20 May 2017 19:19:02 -0000
+Message-Id: <160434078562.22617.2230240201053028524@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/rtc-next
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 975274098e869a10506bab31457d2bf8040caa14
+  - ref: refs/heads/topic/pcm-ack-fixes
+    old: 8e1c6621920bbde909d39da8c0af8471647d1231
+    new: 5a9f12274d8ee6229079f7dd22002caecab92bba
