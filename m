@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Sat, 20 May 2017 12:15:14 -0000
-Message-Id: <160434078377.22617.18241345493479946308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Sat, 20 May 2017 12:26:26 -0000
+Message-Id: <160434078386.22617.1106409683715179711@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/vmcr-gicv2on3-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: 7c94545b6801840364647d5deb81f47da5e1f547
+  - ref: refs/heads/linux-3.18.y
+    old: b3eba07a079ee4b628e40d6fecb44e2bc8f139e8
+    new: 7b9d239f0d9f9bbde2c473b642d484dab4bdca79
