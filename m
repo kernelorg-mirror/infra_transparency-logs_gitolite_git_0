@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sun, 21 May 2017 07:07:14 -0000
-Message-Id: <160434078652.22617.11081865730276277452@gitolite.kernel.org>
+Date: Sun, 21 May 2017 07:10:21 -0000
+Message-Id: <160434078659.22617.2089628140530286807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,11 +12,14 @@ user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
   - ref: refs/heads/for-next
-    old: dcab5fb7a5b0472e035da7dfe21168802c1b9d3b
-    new: e0327a0f214154b517fa2b325acd8d42736ac95b
+    old: e0327a0f214154b517fa2b325acd8d42736ac95b
+    new: 665170f73101e2e52c15495d606df5d1da478697
   - ref: refs/heads/master
-    old: 7f0c61de46373158c0a9b15134491ecd4e532a8f
-    new: c3cc576809d0be6a0ecb4254df9e470aa22fa9db
+    old: c3cc576809d0be6a0ecb4254df9e470aa22fa9db
+    new: edcd1a183b70be9a421867349f3c39e8d96c75d5
+  - ref: refs/heads/topic/kill-set_fs
+    old: 9f4798c32ee116666bb6af634ec8d5847978629f
+    new: 0f4e2cb89db3401c08fdc759030f0ac62b7a2d76
   - ref: refs/heads/topic/pcm-ack-fixes
-    old: 5a9f12274d8ee6229079f7dd22002caecab92bba
-    new: b4f5b49070805efb0094561ee309c46cafddc207
+    old: b4f5b49070805efb0094561ee309c46cafddc207
+    new: c009e3bec5322ace7fc5e2d8ce6733a6d0112d05
