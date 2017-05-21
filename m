@@ -1,25 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sun, 21 May 2017 07:10:21 -0000
-Message-Id: <160434078659.22617.2089628140530286807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Sun, 21 May 2017 07:41:04 -0000
+Message-Id: <160434078666.22617.17122307170278674572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-next
-    old: e0327a0f214154b517fa2b325acd8d42736ac95b
-    new: 665170f73101e2e52c15495d606df5d1da478697
-  - ref: refs/heads/master
-    old: c3cc576809d0be6a0ecb4254df9e470aa22fa9db
-    new: edcd1a183b70be9a421867349f3c39e8d96c75d5
-  - ref: refs/heads/topic/kill-set_fs
-    old: 9f4798c32ee116666bb6af634ec8d5847978629f
-    new: 0f4e2cb89db3401c08fdc759030f0ac62b7a2d76
-  - ref: refs/heads/topic/pcm-ack-fixes
-    old: b4f5b49070805efb0094561ee309c46cafddc207
-    new: c009e3bec5322ace7fc5e2d8ce6733a6d0112d05
+  - ref: refs/heads/linux-3.18.y
+    old: 467842d99c01201af7e308214938fa4be3ef9037
+    new: 7b9d239f0d9f9bbde2c473b642d484dab4bdca79
+  - ref: refs/heads/linux-4.10.y
+    old: 54069cd77d69aef16ffe801f8cd4e260e11937cf
+    new: 17a4d48033813f2ba893d6918fa2931afcd9af02
+  - ref: refs/heads/linux-4.11.y
+    old: c140f5e9d15b81f9867cdc74f4dacd838fb1ac7b
+    new: 02d86837352952eb7ca4e9370fef944a16f69206
+  - ref: refs/heads/linux-4.4.y
+    old: beff8cb4ac3b08782d574fe7de80f2ffc557d5ba
+    new: bb56ca291305eab3fdc382b978a05f3ff452a19e
+  - ref: refs/heads/linux-4.9.y
+    old: 7a19dc57ea1be0feb1cdf8c7720bcb79c046a369
+    new: f5eea276d8de10a32e68721707ae8f2fdfaa0960
