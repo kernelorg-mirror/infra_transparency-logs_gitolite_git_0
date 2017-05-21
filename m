@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 21 May 2017 14:18:29 -0000
-Message-Id: <160434078796.22617.2370076070388691106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Sun, 21 May 2017 15:27:16 -0000
+Message-Id: <160434078804.22617.6905556016317776481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 7cc3bff4efe6164a0c8163331c8aa55454799f42
-    new: 82237f268281d338aa35cd014be8ffb0b5445482
+  - ref: refs/tags/char-misc-4.12-rc2
+    old: d76b2394fdea4a79c643a5cbc24a87f94f779b49
+    new: 0000000000000000000000000000000000000000
