@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Mon, 22 May 2017 11:39:31 -0000
-Message-Id: <160434079775.22617.135614191682816419@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 22 May 2017 11:43:24 -0000
+Message-Id: <160434079783.22617.13309845167139879721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/master
-    old: 59d3e5b5ad6f0f33a9801bb69559d28efc62b4ce
-    new: c504ff5d85aa035aed9f14f5ce96c5d959952dd9
+    old: 3cd6e49403e55a0ead16727accd270f5eb77d0cb
+    new: 547ee3197ddf5de079752db8ac811890daf9fa30
