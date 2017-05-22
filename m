@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 22 May 2017 07:30:32 -0000
-Message-Id: <160434079460.22617.4421416862201654963@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Mon, 22 May 2017 07:39:19 -0000
+Message-Id: <160434079470.22617.13143426565312569762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/sunxi/clk-for-4.13
-    old: 46b492116666acf47be00a6992c3caeaae2b253e
-    new: fb04863da04d0f6f9ef5483137518cbc2ba9e746
-  - ref: refs/heads/sunxi/for-next
-    old: f593eb7db8568c8d63c386e84d2ec9ddf89eae36
-    new: ce91c708770054de64ca38338dd49a6ad2cda667
+  - ref: refs/tags/v4.11
+    old: 0000000000000000000000000000000000000000
+    new: f22c06ae9a78e9d0a3c6d1c8e546bdddfff332b5
+  - ref: refs/tags/v4.11-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 903bda2c64f7ad1b51b05670998f4393a73f8492
+  - ref: refs/tags/v4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
+  - ref: refs/tags/v4.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 93e7baa205eab1fca25218d69af4adffae994524
