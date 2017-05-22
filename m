@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Mon, 22 May 2017 16:39:46 -0000
-Message-Id: <160434080535.22617.15229915771997911001@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 22 May 2017 16:39:53 -0000
+Message-Id: <160434080545.22617.2771901959734248337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 56bdc7fd0777703f0b7f700edb7f9e8e7da3df70
-    new: f8f1490cb2c6754aa108779e04fa2f099e394895
-  - ref: refs/tags/v151
-    old: 0000000000000000000000000000000000000000
-    new: f8f1490cb2c6754aa108779e04fa2f099e394895
+    old: acde252e1a6f61c273c4f0c48f14eed6caab2cf1
+    new: 57c9ab435884f0ee8ec96a5b296622e9bf01f25f
