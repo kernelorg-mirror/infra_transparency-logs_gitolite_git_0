@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 22 May 2017 15:31:23 -0000
-Message-Id: <160434080226.22617.17807023075940447429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Mon, 22 May 2017 15:32:36 -0000
+Message-Id: <160434080237.22617.8161263094687863533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
   - ref: refs/heads/master
-    old: 0fcc3ab23d7395f58e8ab0834e7913e2e4314a83
-    new: 08332893e37af6ae779367e78e444f8f9571511d
+    old: 3c89a72ad80c64bdbd5ff851ee9c328a191f7e01
+    new: c239838fbd6d5aadac193e02d0cf1866238da97b
