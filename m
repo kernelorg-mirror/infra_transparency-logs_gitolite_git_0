@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 22 May 2017 12:42:04 -0000
-Message-Id: <160434105061.22617.8894767688652960975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 22 May 2017 12:48:06 -0000
+Message-Id: <160434105068.22617.15615783424971890821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/tags/renesas-arm64-dt-for-v4.13
-    old: 0000000000000000000000000000000000000000
-    new: e68264e5fae3947913cb3c27660a6509a0367a5b
+  - ref: refs/heads/for-4.13/ite
+    old: f1918be1c1dd6d97390513677f184c4d5e22e2ac
+    new: 6e7edabfc6a8ac5dce8c55363a7bb1576fc9348f
+  - ref: refs/heads/for-next
+    old: 9c64a8e39b238f3d14b7eca00fefac3dddceeaa4
+    new: 70d49ea6d2a04884705f62e078746e229579a860
