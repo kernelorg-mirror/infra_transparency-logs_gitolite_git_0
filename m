@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 22 May 2017 17:10:18 -0000
-Message-Id: <160434105668.22617.172399633868619311@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 22 May 2017 17:11:13 -0000
+Message-Id: <160434105676.22617.9907302427866152893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 899c9bca1e54ab7d32f39f92cc2016d1ef83760e
-    new: 310c1ccf5601c1bdb3f87e6d4b94a27ad71d0873
+  - ref: refs/heads/for-linus
+    old: fa16b69f1299004b60b625f181143500a246e5cb
+    new: a79e7df97592b2326be81d5dae286bdb5c529a01
+  - ref: refs/heads/topic/pcm-ack-fixes
+    old: c009e3bec5322ace7fc5e2d8ce6733a6d0112d05
+    new: 6b89a30975e430c26460eb2d128a5418d5b1309f
