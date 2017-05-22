@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Mon, 22 May 2017 14:11:31 -0000
-Message-Id: <160434080057.22617.16039097491772320248@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Mon, 22 May 2017 14:21:13 -0000
+Message-Id: <160434080064.22617.4379932351242698361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/vsp-du/iommu-fcp
-    old: 53c58c67d65aae3070966cd408d4f141ee66f786
-    new: fbed6e3942dfdbdf8d63eb556bd56ea5316b46a3
+  - ref: refs/tags/renesas-devel-20170522-v4.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: efd755ef45c8ef91b7a22a5e4ae62ed97299b395
+  - ref: refs/tags/renesas-next-20170522-v4.12-rc1
+    old: 0000000000000000000000000000000000000000
+    new: cd23bded2a38f764d93ea484db09533381540fb7
+  - ref: refs/tags/v4.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 93e7baa205eab1fca25218d69af4adffae994524
