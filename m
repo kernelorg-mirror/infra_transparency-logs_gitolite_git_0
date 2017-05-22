@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Mon, 22 May 2017 19:05:50 -0000
-Message-Id: <160434080807.22617.16897382170328226348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 22 May 2017 19:08:35 -0000
+Message-Id: <160434080814.22617.7816197372933784214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/fixes-for-4.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: e72fe182573a9116774f0c57acde4ab067312673
+  - ref: refs/heads/master
+    old: 310c1ccf5601c1bdb3f87e6d4b94a27ad71d0873
+    new: b1006ea01d8a7c7956ba953e9823953250e02e3d
