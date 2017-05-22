@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 22 May 2017 23:43:36 -0000
-Message-Id: <160434081147.22617.7563686265029405360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 22 May 2017 23:46:25 -0000
+Message-Id: <160434081155.22617.60240812092168978@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/pci/dpc
-    old: 0000000000000000000000000000000000000000
-    new: 69a3025def543b66a9610c86706eebb6b160d3b8
+  - ref: refs/heads/x86/tlbflush_cleanup
+    old: fdb15ba0e022c5b114dec631494753d1df48859c
+    new: bb02663561184bfabb44a34e697942f5d7c86218
