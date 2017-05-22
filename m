@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 22 May 2017 07:01:32 -0000
-Message-Id: <160434079364.22617.10481899144744046616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 22 May 2017 07:01:46 -0000
+Message-Id: <160434079374.22617.2577182977726351887@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/topic/kill-set_fs
-    old: c7aee181b645bfc60e6a73e78eb84b1311db501a
-    new: 4caa9c26e1bcc30f57124d71229de1462b3b584b
+  - ref: refs/heads/staging-testing
+    old: 0687090acf0d0bee585fa0ec29cf5b1fd48cefee
+    new: 639e1c739bf53814b67a1d5f945d76fd4358453c
