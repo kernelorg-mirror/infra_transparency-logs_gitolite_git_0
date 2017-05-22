@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 22 May 2017 07:48:22 -0000
-Message-Id: <160434079512.22617.1565420357769435238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 22 May 2017 08:04:13 -0000
+Message-Id: <160434079521.22617.16776311228013728875@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/devel
-    old: 66a0daa1597272a579f55acadc8dd999744f0d81
-    new: 5069c547dfdf2061c42d1e6e2f9a00d1cdf87512
   - ref: refs/heads/master
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 08332893e37af6ae779367e78e444f8f9571511d
-  - ref: refs/heads/next_master
-    old: ecf5e3d45a01969de14e7feb1126f948fc2a2635
-    new: c696b4419edc5efa390c23ace4c811afbe8c618d
+    old: 238bbb100bcc6c6680494f2abcf9dc028f174adb
+    new: ec86c56d75e1e0eab97d05ecbc1e43760e3316a3
+  - ref: refs/tags/ath-201705220759
+    old: 0000000000000000000000000000000000000000
+    new: ec86c56d75e1e0eab97d05ecbc1e43760e3316a3
