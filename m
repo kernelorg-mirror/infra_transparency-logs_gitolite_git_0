@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 22 May 2017 15:29:20 -0000
-Message-Id: <160434105331.22617.4702979971972601361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 22 May 2017 15:31:23 -0000
+Message-Id: <160434105342.22617.1104370431541491280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/devel
-    old: 49af64e6b52208219d008cd445ca09c07a965105
-    new: bdb18d93a79f1c08163f37bef2a517972479e1ed
-  - ref: refs/heads/ingenic
-    old: 0000000000000000000000000000000000000000
-    new: e25f2af64679581f22b3b9a4681964bd0bb8e417
+  - ref: refs/heads/master
+    old: 0fcc3ab23d7395f58e8ab0834e7913e2e4314a83
+    new: 08332893e37af6ae779367e78e444f8f9571511d
