@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Mon, 22 May 2017 17:42:05 -0000
-Message-Id: <160434105700.22617.6683003662115714599@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Mon, 22 May 2017 18:02:57 -0000
+Message-Id: <160434105708.22617.16038877297107931984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 7f22a57e3491d46512eae29a5c3c0e49fb9dd054
-    new: e490e163a8cc649d7b42d102d31a6a463324455c
+  - ref: refs/heads/typec
+    old: c2fb868f6a7e896ac9322e4294ee555c3db82735
+    new: 8edc2421f1fa24dd4d8055b8df7ad651d3002c92
