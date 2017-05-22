@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Sun, 21 May 2017 22:28:01 -0000
-Message-Id: <160434104221.22617.13999729037916500108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Mon, 22 May 2017 00:19:26 -0000
+Message-Id: <160434104231.22617.8163248211402706985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: 751a9c763849f5859cb69ea44b0430d00672f637
-    new: 6d18c732b95c0a9d35e9f978b4438bba15412284
+  - ref: refs/heads/imx/dt
+    old: e663bc04ec448f08f465d26916bded59e182f008
+    new: 2a8fbfa5823b80656a4302ea25990f630cccd463
+  - ref: refs/heads/imx/dt64
+    old: e4990b4448afe5039ec3bf6086a6aee42ceae514
+    new: 3fa395d2c48af06576015894ea76b1caf42f280b
+  - ref: refs/heads/imx/soc
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: da6ee0c300b8a38cd79e64c9b1fd1a3ba94da7b2
