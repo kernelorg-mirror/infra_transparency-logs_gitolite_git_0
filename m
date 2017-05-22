@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
-Date: Mon, 22 May 2017 13:58:14 -0000
-Message-Id: <160434080028.22617.4443186691743317640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 22 May 2017 14:01:58 -0000
+Message-Id: <160434080039.22617.2589767471016058434@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/vfio-ccw
-    old: 129cc19a94513081e9250323cd57e12ed48b3613
-    new: 5bf185366bfca4ab7730c607f530188e1591a4c0
+  - ref: refs/heads/vsp-du/iommu-fcp
+    old: 0000000000000000000000000000000000000000
+    new: 53c58c67d65aae3070966cd408d4f141ee66f786
