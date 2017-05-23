@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 23 May 2017 14:30:16 -0000
-Message-Id: <160434107272.22617.9923832984370222195@gitolite.kernel.org>
+Date: Tue, 23 May 2017 14:30:58 -0000
+Message-Id: <160434107280.22617.2589602067445737511@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ulfh
 repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/next
-    old: b4b018f15550b0d2f41d5dda211688e6385872a2
-    new: b1041acc9e12bfe707914661427b43887a22fa1b
+  - ref: refs/heads/fixes_hikey_wifi
+    old: 0000000000000000000000000000000000000000
+    new: ea452678734eb782126f999bf5c4fb3e71d3b196
