@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 23 May 2017 14:30:58 -0000
-Message-Id: <160434082186.22617.14718819983029842098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 23 May 2017 14:44:04 -0000
+Message-Id: <160434082193.22617.2240178893688753705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/fixes_hikey_wifi
-    old: 0000000000000000000000000000000000000000
-    new: ea452678734eb782126f999bf5c4fb3e71d3b196
+  - ref: refs/heads/kvm-arm64/gicv3-cpuif-mediated-access
+    old: 820e3effe6096c382332dfb4b25b00b945e893fe
+    new: 3077c94a6153b0ec7b362574a2741f36c015aa67
