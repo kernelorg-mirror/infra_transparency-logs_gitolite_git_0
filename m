@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/sha1collisiondetection
-Date: Tue, 23 May 2017 08:21:32 -0000
-Message-Id: <160434081489.22617.8907284424643907316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 23 May 2017 08:33:22 -0000
+Message-Id: <160434081500.22617.3373724789392951993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/sha1collisiondetection
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
   - ref: refs/heads/master
-    old: 0000000000000000000000000000000000000000
-    new: cc465543b310e5f59a1d534381690052e8509b22
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: 08332893e37af6ae779367e78e444f8f9571511d
