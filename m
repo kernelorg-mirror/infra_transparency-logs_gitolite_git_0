@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 23 May 2017 22:56:40 -0000
-Message-Id: <160434107937.22617.900861458106160321@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 23 May 2017 23:11:53 -0000
+Message-Id: <160434107947.22617.8131113047548815117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/devel
-    old: 7b0db5533608eb3864383cc211e56027d39a6cde
-    new: 240d3d5b2a7a32630f1fadd6b145d48978882824
-  - ref: refs/heads/fixes
-    old: df563c85de690ec0a1c7e49bd1d43ff743dfb1ce
-    new: 0377f49fb4f83edf40a6ff355eb8df6697491ea1
+  - ref: refs/heads/adv.4.v4.12-rc1
+    old: f709bcb6e1382d24d1cc4b1beb0a330c557fbfbe
+    new: 4ebb153f69c97403f3a9c25bdf1cc4dce54c71db
