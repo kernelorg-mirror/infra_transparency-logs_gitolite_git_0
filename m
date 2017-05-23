@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 23 May 2017 15:49:21 -0000
-Message-Id: <160434082306.22617.17112504798304364502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 23 May 2017 15:50:02 -0000
+Message-Id: <160434082316.22617.4488367464978767896@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/ath-current
-    old: 6be3b6cce1e225f189b68b4e84fc711d19b4277b
-    new: efad8396e906d095521791e0408293c101543e50
-  - ref: refs/heads/ath-next
-    old: fb53905cf2c3db6eb1ce37a37c5002456fa7ee20
-    new: d86d47164b227f01c3ec34c3f5a1613977d563eb
-  - ref: refs/heads/ath-qca
-    old: 6095c0ff696dcab6eb5becc1e1851ee0d094fc0f
-    new: 0ac52a888b82a7f2ff2baba4e121d24c33c4d2ee
+  - ref: refs/heads/for-linus
+    old: 7bd897cfce1eb373892d35d7f73201b0f9b221c4
+    new: 223220356d5ebc05ead9a8d697abb0c0a906fc81
