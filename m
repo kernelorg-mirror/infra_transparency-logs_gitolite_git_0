@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 23 May 2017 04:36:32 -0000
-Message-Id: <160434106392.22617.6338595732273019705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Tue, 23 May 2017 04:50:40 -0000
+Message-Id: <160434106401.22617.5318864083947545611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
   - ref: refs/heads/master
-    old: c696b4419edc5efa390c23ace4c811afbe8c618d
-    new: f482797714a9f4c2cf8e4a3929c7908413bd06c7
-  - ref: refs/tags/next-20170523
-    old: 0000000000000000000000000000000000000000
-    new: b612a0110fd8736440fb771f41b57102a3b251db
-  - ref: refs/tags/v4.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 93e7baa205eab1fca25218d69af4adffae994524
+    old: 9933e113c2e87a9f46a40fde8dafbf801dca1ab9
+    new: f3ad587070d6bd961ab942b3fd7a85d00dfc934b
