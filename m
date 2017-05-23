@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Tue, 23 May 2017 08:33:22 -0000
-Message-Id: <160434081500.22617.3373724789392951993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 23 May 2017 08:35:07 -0000
+Message-Id: <160434081511.22617.7104295925900670458@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 08332893e37af6ae779367e78e444f8f9571511d
+  - ref: refs/heads/for-next
+    old: 0b83ca4910ace57495662797bd0376ccb67b4af8
+    new: 924324c3a4ccc41e8a6c1f32a4a41b9fb67edd88
+  - ref: refs/heads/v4.13-armsoc/dts64
+    old: 2abe267434dd937960f595a103dce68ce2614b49
+    new: b74a2e98dc15bad2f07f8fb82b03160d9b1fa13b
