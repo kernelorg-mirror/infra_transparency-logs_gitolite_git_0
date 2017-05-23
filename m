@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 23 May 2017 20:40:22 -0000
-Message-Id: <160434107843.22617.2292089147367632297@gitolite.kernel.org>
+Date: Tue, 23 May 2017 20:48:29 -0000
+Message-Id: <160434107854.22617.3259755073372036102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pci/host-faraday
+  - ref: refs/heads/pci/virtualization
     old: 0000000000000000000000000000000000000000
-    new: 344fe14ce740257fe885af99d5068819ab8b405f
+    new: 614385ced2c4bea0e38c99fd4940623d7ba8f46e
