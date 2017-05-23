@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 23 May 2017 12:28:01 -0000
-Message-Id: <160434106941.22617.2983026692374662236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Tue, 23 May 2017 12:34:57 -0000
+Message-Id: <160434106952.22617.11353926956877718567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
   - ref: refs/heads/master
-    old: 47cd0ae08164339d37eb97086f38764e96ec9e5d
-    new: ae4e2abcb13911fbef841b369d0e0d04f33c0f40
+    old: 5667c86acf021e6dcf02584408b4484a273ac68f
+    new: 5b2e53de16fdb659d49733be26f2b1d64e3aff65
