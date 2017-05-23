@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 23 May 2017 13:06:21 -0000
-Message-Id: <160434081966.22617.5109680103522712009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Tue, 23 May 2017 13:06:02 -0000
+Message-Id: <160434081975.22617.3105053329225560943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/sched/core
-    old: 5c3c2ea6887176c5ae812c9f0350ff65b10e9485
-    new: c852117fa230b237b5cfc7402dd28d7067db3a70
+  - ref: refs/heads/master
+    old: fde8e33d106846b081b0e6cd5e283af7146eb7e4
+    new: 08332893e37af6ae779367e78e444f8f9571511d
