@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rteval
-Date: Tue, 23 May 2017 15:35:20 -0000
-Message-Id: <160434082291.22617.14272624407977738995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 23 May 2017 15:49:06 -0000
+Message-Id: <160434082298.22617.11132338433417579624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkacur
-repo: pub/scm/linux/kernel/git/jkacur/rteval
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/devel/master
-    old: 59d3912d71832092c4daadf31fb3184f50aaa8b0
-    new: f1bbfa23d1e5626cac6f68d30912013537384e36
+  - ref: refs/heads/master
+    old: ec86c56d75e1e0eab97d05ecbc1e43760e3316a3
+    new: 69e28628beeeba28a717b21166767b359a2c8ab9
+  - ref: refs/tags/ath-201705231531
+    old: 0000000000000000000000000000000000000000
+    new: 69e28628beeeba28a717b21166767b359a2c8ab9
