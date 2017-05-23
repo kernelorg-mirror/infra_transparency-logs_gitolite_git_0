@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Tue, 23 May 2017 05:13:50 -0000
-Message-Id: <160434081348.22617.5629547517625429713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Tue, 23 May 2017 05:36:36 -0000
+Message-Id: <160434081356.22617.2744472348861132251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/linux/kernel/git/luto/linux
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/x86/tlbflush_cleanup
-    old: bb02663561184bfabb44a34e697942f5d7c86218
-    new: 3b980b619483e31033cde61497d6ecb55ea663f4
+  - ref: refs/heads/fixes
+    old: c0e7bb38c07cbd8269549ee0a0566021a3c729de
+    new: 698be5d6ee26127818d6033c32aa7967034496bd
