@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Tue, 23 May 2017 15:13:13 -0000
-Message-Id: <160434082284.22617.3831808255786164710@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rteval
+Date: Tue, 23 May 2017 15:35:20 -0000
+Message-Id: <160434082291.22617.14272624407977738995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: jkacur
+repo: pub/scm/linux/kernel/git/jkacur/rteval
 changes:
-  - ref: refs/heads/master
-    old: fadd2ce5a3680fb265694f573cbfb8bcb7d6c9d5
-    new: 12e8b570e732eaa5eae3a2895ba3fbcf91bde2b4
+  - ref: refs/heads/devel/master
+    old: 59d3912d71832092c4daadf31fb3184f50aaa8b0
+    new: f1bbfa23d1e5626cac6f68d30912013537384e36
