@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Tue, 23 May 2017 23:51:50 -0000
-Message-Id: <160434082823.22617.2120187844519189236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 24 May 2017 00:03:42 -0000
+Message-Id: <160434082831.22617.1060451290963493388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 52c245c768ad9154d108afc2776facc47353d79c
-    new: 37d4e1b6ba56773cef96122dff4436c2c534c381
+  - ref: refs/heads/for-upstream
+    old: 71653eb64bcca6110c42aadfd50b8d54d3a88079
+    new: 7dab5467647be42736dcabcd5d035c7b571f4653
