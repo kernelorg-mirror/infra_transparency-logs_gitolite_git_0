@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 24 May 2017 16:54:55 -0000
-Message-Id: <160434108755.22617.5643563810794108070@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 24 May 2017 17:02:56 -0000
+Message-Id: <160434108766.22617.5224494135869242878@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/i2c/core-refactor
-    old: db7747154d93237afa07d68d43911f6c7b60c768
-    new: 8f16b6a775185e362e9f7fc13b05833b8c7894e6
+  - ref: refs/heads/topic/simple
+    old: 0000000000000000000000000000000000000000
+    new: 7ac45d1635a4cd2e99a4b11903d4a2815ca1b27b
+  - ref: refs/heads/topic/sunxi
+    old: 0000000000000000000000000000000000000000
+    new: b08a20f58d2efcd88bf5276e34cd4020028accb7
