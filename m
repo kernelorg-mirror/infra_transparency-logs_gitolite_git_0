@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 24 May 2017 21:59:49 -0000
-Message-Id: <160434109174.22617.15528588669863334581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Wed, 24 May 2017 22:01:25 -0000
+Message-Id: <160434109185.22617.1430143276130632917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/pci/host-qcom
-    old: 0000000000000000000000000000000000000000
-    new: ebacba9579462bdc009f4cfc1b605b3ca7a7a1d2
+  - ref: refs/heads/pci
+    old: a764040cc831cfe5b8bf1c80e8341b9bf2de3ce8
+    new: 00fa85b5ad5bf330b0417205432ba0478c588b45
