@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Wed, 24 May 2017 16:29:50 -0000
-Message-Id: <160434108723.22617.9029953939368893874@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
+Date: Wed, 24 May 2017 16:43:07 -0000
+Message-Id: <160434108732.22617.3372699182059069334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: krzk
+repo: pub/scm/linux/kernel/git/pinctrl/samsung
 changes:
-  - ref: refs/heads/rcu/dev
-    old: f1b89dcf23ef0999fae8bbc34cc9eb3fe00bc677
-    new: 71328ca7428fb7f5dfc146ee59ad9736df623cf3
-  - ref: refs/heads/rcu/next
-    old: d73ec7f9d1375be82b64247164aa31e29e81c86a
-    new: 71328ca7428fb7f5dfc146ee59ad9736df623cf3
+  - ref: refs/heads/for-next
+    old: 33331721fb67ca83e1771aaee320047a3acbb22d
+    new: 16340fd6dbc1d282a91f38d8e89a95faea5db0e7
+  - ref: refs/heads/pinctrl-next
+    old: 33331721fb67ca83e1771aaee320047a3acbb22d
+    new: 16340fd6dbc1d282a91f38d8e89a95faea5db0e7
