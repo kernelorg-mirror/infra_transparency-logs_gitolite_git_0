@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Wed, 24 May 2017 03:52:45 -0000
-Message-Id: <160434108230.22617.13455016589975973620@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Wed, 24 May 2017 04:03:29 -0000
+Message-Id: <160434108237.22617.6631594158000079343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
   - ref: refs/heads/master
-    old: 7d64aa48fcfc03a93ea1623338a760e66406b132
-    new: c78e8496d438982157657711fbff8bedb621c1c9
+    old: 92f648acf082f06ebf73febc907bf6c4ffef4518
+    new: eb1d776321f4eecb27eef72b8a5a817ce40336d7
