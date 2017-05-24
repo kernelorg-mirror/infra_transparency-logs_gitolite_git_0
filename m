@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 24 May 2017 15:58:17 -0000
-Message-Id: <160434083541.22617.16119724963516799150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Wed, 24 May 2017 16:16:17 -0000
+Message-Id: <160434083549.22617.16335329116111496439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/tags/samsung-fixes-4.12
-    old: 0000000000000000000000000000000000000000
-    new: d281eff8bf2964c45eaed49438896617c9d231c1
+  - ref: refs/heads/master
+    old: c78e8496d438982157657711fbff8bedb621c1c9
+    new: fc97d6ae95fadbd1c57197d5f744f3353e41cd57
