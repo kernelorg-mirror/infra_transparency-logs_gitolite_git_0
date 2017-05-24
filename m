@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
-Date: Wed, 24 May 2017 01:41:49 -0000
-Message-Id: <160434108025.22617.17672957362863342872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Wed, 24 May 2017 02:00:08 -0000
+Message-Id: <160434108032.22617.952453756866980758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mzx
-repo: pub/scm/linux/kernel/git/mzx/devfreq
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
   - ref: refs/heads/master
-    old: a351e9b9fc24e982ec2f0e76379a49826036da12
-    new: 08332893e37af6ae779367e78e444f8f9571511d
+    old: af13d1e88158d3e37940648be139d7a46fe00431
+    new: 2374148c29a4ff6aa8c95a517447fbf9035b9f44
