@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 24 May 2017 06:54:52 -0000
-Message-Id: <160434083166.22617.8983357447775021294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 24 May 2017 06:59:30 -0000
+Message-Id: <160434083176.22617.10778003498153919477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 87ca27b194514f1ea325fe84d36603b2587b96e0
-    new: 9348d602433e146c4dec525b6dcb83a8c8303208
+  - ref: refs/heads/master
+    old: 3b23782f7d004f3d7fa655623ebca3137b442656
+    new: 71ec289e62f9cf9face6acfab65da02ef6bc3478
