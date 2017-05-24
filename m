@@ -1,43 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Wed, 24 May 2017 04:13:59 -0000
-Message-Id: <160434108253.22617.15269562960344634092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Wed, 24 May 2017 04:25:21 -0000
+Message-Id: <160434108260.22617.2581174622420855619@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/tags/next-20170523
-    old: 0000000000000000000000000000000000000000
-    new: b612a0110fd8736440fb771f41b57102a3b251db
-  - ref: refs/tags/thermal-soc-for-4.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 88ca48b9e99a5348f264a34480860aa027d47023
-  - ref: refs/tags/thermal-soc-for-4.13-rc1
-    old: 0000000000000000000000000000000000000000
-    new: b9e5446382dc66b84ce87d23a0c01827877e651d
-  - ref: refs/tags/v4.11
-    old: 0000000000000000000000000000000000000000
-    new: f22c06ae9a78e9d0a3c6d1c8e546bdddfff332b5
-  - ref: refs/tags/v4.11-rc5
-    old: 0000000000000000000000000000000000000000
-    new: a54e39dbdd34e6d6b0f971a16233efa320357d5c
-  - ref: refs/tags/v4.11-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 346dd7d0b1b42d184cd20ff83384b24a6c9826d8
-  - ref: refs/tags/v4.11-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e797c36f320f82da365be7282a89e3e52b1e1ff4
-  - ref: refs/tags/v4.11-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 903bda2c64f7ad1b51b05670998f4393a73f8492
-  - ref: refs/tags/v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
-  - ref: refs/tags/v4.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 93e7baa205eab1fca25218d69af4adffae994524
+  - ref: refs/heads/for-next
+    old: 984a9d4c40bed351a92ed31f0723a710444295da
+    new: cae4e246117d9a38abab75210c5fd573a11a63a1
