@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wfg/vm-scalability
-Date: Wed, 24 May 2017 01:38:23 -0000
-Message-Id: <160434108018.22617.9673492677065292789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Wed, 24 May 2017 01:41:49 -0000
+Message-Id: <160434108025.22617.17672957362863342872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wfg
-repo: pub/scm/linux/kernel/git/wfg/vm-scalability
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
   - ref: refs/heads/master
-    old: 0e9966617e76245ce98d8dbac22b54d765098dd7
-    new: 67505517cd515758f7f9fbfd53dcfe1c45916bb6
+    old: a351e9b9fc24e982ec2f0e76379a49826036da12
+    new: 08332893e37af6ae779367e78e444f8f9571511d
