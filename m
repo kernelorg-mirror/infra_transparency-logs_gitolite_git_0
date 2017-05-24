@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Wed, 24 May 2017 14:58:12 -0000
-Message-Id: <160434083474.22617.7026649028903577301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Wed, 24 May 2017 15:06:49 -0000
+Message-Id: <160434083484.22617.704799043820046272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/for-next
-    old: f79e7febd5cdc1f28eb4d177210c4503eb247a25
-    new: ec0f89f105a41fec5ce8fc9137a6b6b81a73f2f4
+  - ref: refs/heads/linux-3.18.y
+    old: 35c7f23df4653016e26f3bce96d033a90b3785ae
+    new: 4287805cd9b9ef073510f54d270a3d85dbc257b5
