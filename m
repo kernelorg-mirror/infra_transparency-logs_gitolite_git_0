@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 24 May 2017 07:22:39 -0000
-Message-Id: <160434083226.22617.3729497521990153761@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 24 May 2017 07:44:32 -0000
+Message-Id: <160434083233.22617.2996465876892737821@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/usb-linus
-    old: 08332893e37af6ae779367e78e444f8f9571511d
-    new: 8b77b0cfa99edbc4993139aab7592a2315c7bff4
+  - ref: refs/heads/master
+    old: fa472fa91a5a0b241f5ddae927d2e235d07545df
+    new: 28232a4317be7ad615f0f1b69dc8583fd580a8e3
