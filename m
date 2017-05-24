@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 24 May 2017 19:20:33 -0000
-Message-Id: <160434108961.22617.6574824176227168163@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 24 May 2017 19:20:42 -0000
+Message-Id: <160434108971.22617.112271548064426361@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/topic/sof-v4.11
-    old: e56f32ddabe6bcb0c4932ecc6cf447d855de5409
-    new: d20656000bb3115f8fd7aea16f0c4ab066f926ff
+  - ref: refs/heads/master
+    old: 417ccf6b5bc3f1a390505d5ef65ec17f10e8b29a
+    new: 2a7f38c53857d03431897dc97ca83c0af459b7fd
