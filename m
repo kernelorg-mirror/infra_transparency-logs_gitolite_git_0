@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Wed, 24 May 2017 05:46:34 -0000
-Message-Id: <160434108288.22617.13333176787392886272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Wed, 24 May 2017 06:00:09 -0000
+Message-Id: <160434108295.22617.915647337507842022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/tags/perf-urgent-for-mingo-4.12-20170524
-    old: 0000000000000000000000000000000000000000
-    new: 37d4e1b6ba56773cef96122dff4436c2c534c381
+  - ref: refs/heads/calls
+    old: 2757dd1844ca20dc71b138ebaaa7665265a8549c
+    new: e2ef05669afd36e346383e57fe8992b1b2434cca
