@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 25 May 2017 09:13:15 -0000
-Message-Id: <160434084383.22617.606126130161362633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+Date: Thu, 25 May 2017 09:26:46 -0000
+Message-Id: <160434084392.22617.10007914516086806034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/heads/for-next
-    old: 4e361d3c962dda16e27d81e7aa9202828a8f7371
-    new: 6dbaf8b913f2976ee776beb7c8bb0c52c7066ced
   - ref: refs/heads/master
-    old: 941e89ecba2e6f423cdd4ac99dfa598973b9cdea
-    new: 9208c680d2b8015cbe50d57d609eaedfa11cd573
-  - ref: refs/heads/topic/kill-set_fs
-    old: 66adcf95e8f4d2eead92017ef127cd11103cd819
-    new: 630e3d0175a33c085a4c102a5ac14869fb83877f
+    old: 4add6def747741babe67f9e35f760ba255ab78c1
+    new: 0d92f2c95196d3d1dc7b5e25a4bc4a798601adcb
