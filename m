@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Thu, 25 May 2017 13:09:53 -0000
-Message-Id: <160434109695.22617.15234309255940053475@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/xfstests-dev
+Date: Thu, 25 May 2017 13:13:51 -0000
+Message-Id: <160434109705.22617.12621459792420999479@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/xfstests-dev
 changes:
-  - ref: refs/tags/wt-2017-05-24
+  - ref: refs/heads/wberr
     old: 0000000000000000000000000000000000000000
-    new: 69cf6cb32a24cbfc1fd8e790fc59952bdae7791f
+    new: 89481d982d034daa00f0ce95f71379c3805fa14a
