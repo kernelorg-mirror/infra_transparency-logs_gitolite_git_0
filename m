@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Thu, 25 May 2017 18:52:46 -0000
-Message-Id: <160434110241.22617.1129139475526832525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 25 May 2017 18:55:04 -0000
+Message-Id: <160434110249.22617.7679091881256224262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/master
-    old: 2baec2c3f854d1f79c7bb28386484e144e864a14
-    new: ff5f58f53cf19eb3a5a26057dc6f44166e1771be
+  - ref: refs/heads/staging-next
+    old: 639e1c739bf53814b67a1d5f945d76fd4358453c
+    new: 13253d808d42dee88a53aa0fa57c5de4e6a460ed
