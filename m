@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 25 May 2017 13:20:25 -0000
-Message-Id: <160434084525.22617.17121608526852544604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 25 May 2017 13:31:10 -0000
+Message-Id: <160434084531.22617.18283804972562831155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/fixes
-    old: e41e53cd4fe331d0d1f06f8e4ed7e2cc63ee2c34
-    new: a4700a26107241cc7b9ac8528b2c6714ff99983d
+  - ref: refs/heads/driver-core-testing
+    old: 08332893e37af6ae779367e78e444f8f9571511d
+    new: 6265539776a0810b7ce6398c27866ddb9c6bd154
