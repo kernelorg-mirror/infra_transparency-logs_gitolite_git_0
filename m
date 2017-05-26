@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 26 May 2017 21:39:47 -0000
-Message-Id: <160434111635.22617.5631670584414984799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 26 May 2017 22:22:12 -0000
+Message-Id: <160434111646.22617.2074924724914447509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 4d071c3238987325b9e50e33051a40d1cce311cc
-    new: bd2df9b1e09408404c959ae16aa0251fb512018a
+  - ref: refs/heads/renesas/topic/i2c-core-dma
+    old: 4fd17c84c162994c28192cf824be288bf2386339
+    new: 8baeb785988b01df9258c691a15f1112c824aa7d
