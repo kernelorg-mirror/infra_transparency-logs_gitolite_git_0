@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 26 May 2017 08:29:21 -0000
-Message-Id: <160434110662.22617.15752563323074525317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Fri, 26 May 2017 09:13:06 -0000
+Message-Id: <160434110673.22617.18259087395577476536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/WIP.hotplug
-    old: 2371349e15d55a1de92be9ff593c0b6fd43d9daf
-    new: 08332893e37af6ae779367e78e444f8f9571511d
+  - ref: refs/heads/char-misc-next
+    old: b4a338d2b3cafa1be68d4e1903203c7e08a38ee5
+    new: 7ae5f10a9fc1ae2f001ab3be5be84a5d0a89f918
