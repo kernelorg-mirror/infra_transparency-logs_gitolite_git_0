@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/linux
-Date: Fri, 26 May 2017 01:49:34 -0000
-Message-Id: <160434085284.22617.8261617963200676902@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Fri, 26 May 2017 02:28:25 -0000
+Message-Id: <160434085292.22617.14352026940137765074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/heads/scsi-work
-    old: 0000000000000000000000000000000000000000
-    new: cfc7f45d4dcf94a0598494b0f14ef89cfaa70ae7
+  - ref: refs/heads/dev-test
+    old: d9180db7d41a7ce99c6458dbe1578d775c4a3f58
+    new: 5c997676258335c60a290c15fbec585f80d5de5c
