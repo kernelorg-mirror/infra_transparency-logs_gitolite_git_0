@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 26 May 2017 08:28:50 -0000
-Message-Id: <160434085434.22617.2954695437851533836@gitolite.kernel.org>
+Date: Fri, 26 May 2017 08:29:21 -0000
+Message-Id: <160434085444.22617.9482155289320158057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/smp/hotplug
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 49dfe2a6779717d9c18395684ee31bdc98b22e53
+  - ref: refs/heads/WIP.hotplug
+    old: 2371349e15d55a1de92be9ff593c0b6fd43d9daf
+    new: 08332893e37af6ae779367e78e444f8f9571511d
