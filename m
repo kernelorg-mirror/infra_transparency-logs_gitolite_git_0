@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Fri, 26 May 2017 00:04:26 -0000
-Message-Id: <160434110470.22617.3611659307928297771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 26 May 2017 00:06:40 -0000
+Message-Id: <160434110478.22617.872810756413362230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/20170525-kmod-throttle
-    old: 0000000000000000000000000000000000000000
-    new: 21feb70ba80cfc5dbadcfa2c3d57812c4a3adb2c
+  - ref: refs/heads/fixes
+    old: 6bf1c2d26716dcd483699cc62474e49d164c5563
+    new: 5612ac83b9d7a32a7f2967d9f6f97e7f3428dfd2
+  - ref: refs/heads/for-next
+    old: 7e54f6b647c18d9fc0db2c200ff1d4374343aad6
+    new: 13c32288807106c725f8742ec6eb98dd16a326b7
