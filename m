@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 26 May 2017 19:15:51 -0000
-Message-Id: <160434086117.22617.3129722485364287863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 26 May 2017 19:18:22 -0000
+Message-Id: <160434086128.22617.6235840276027388280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/kspp/gcc-plugin/randstruct-next-20170525
-    old: 7d20be93afc2b0c5dc9af9ccbb0499f93b49fd53
-    new: e2bdd448cca7ffbe75973ecb9c88c9fe696b289f
+  - ref: refs/heads/master
+    old: 03d1da3c050b9d0f9536ccd0965af91ab8e1df63
+    new: 5f9e27e60ed961fe28183d8fe600789f676b460d
