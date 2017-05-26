@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 26 May 2017 08:13:47 -0000
-Message-Id: <160434110640.22617.17781996775404046795@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 26 May 2017 08:28:50 -0000
+Message-Id: <160434110652.22617.11003490186367770152@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/fixes
-    old: 5612ac83b9d7a32a7f2967d9f6f97e7f3428dfd2
-    new: 791229f1d530a0f0a680a4c09f98199792485f33
-  - ref: refs/heads/for-next
-    old: 13c32288807106c725f8742ec6eb98dd16a326b7
-    new: a8854d66fe2c9d8805728209aeb77541a6487074
+  - ref: refs/heads/smp/hotplug
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: 49dfe2a6779717d9c18395684ee31bdc98b22e53
