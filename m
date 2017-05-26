@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 26 May 2017 11:22:06 -0000
-Message-Id: <160434110751.22617.9841879831619917517@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 26 May 2017 11:41:47 -0000
+Message-Id: <160434110757.22617.10775697876943965905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/efi/efi
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/efi-urgent
-    old: 1e3f9590cfbfa264f5661e3c98b5e4c3b100d676
-    new: b3b1acf06ba488d7a424d7824908dda5fd0c7cca
+  - ref: refs/heads/fix/rcar
+    old: 7819a942de7b993771bd9377babc80485fe7606b
+    new: e8a3ce1130134046e9da132aa4d043566df8237d
+  - ref: refs/heads/topic/of-graph
+    old: 73b17f1a65c881fcf97109d77056006da2d40152
+    new: 155b8f3aa633dbce887cded6b6b9399a3c62683e
+  - ref: refs/heads/topic/wm-adsp
+    old: f6db09488f58372909728cea5a7c063ebf78f386
+    new: 503ada8a6d00c70f5b6fe37249e9a5e2f9c9e202
+  - ref: refs/heads/topic/adsp
+    old: 0000000000000000000000000000000000000000
+    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
