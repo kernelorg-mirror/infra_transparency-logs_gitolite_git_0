@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 26 May 2017 04:56:29 -0000
-Message-Id: <160434085342.22617.6640903246372653008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 26 May 2017 05:23:56 -0000
+Message-Id: <160434085349.22617.14179094349583975452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/work.__copy_in_user
+  - ref: refs/heads/kspp/gcc-plugin/randstruct-next-20170525
     old: 0000000000000000000000000000000000000000
-    new: e9c21090674112b28410bac449820e94178b4716
+    new: 7d20be93afc2b0c5dc9af9ccbb0499f93b49fd53
