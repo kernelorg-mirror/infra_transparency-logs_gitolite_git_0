@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Sat, 27 May 2017 02:46:58 -0000
-Message-Id: <160434111744.22617.4943060187811218775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 27 May 2017 03:43:14 -0000
+Message-Id: <160434111753.22617.263933006680644894@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/tags/trace-v4.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 61ffee417e15b119c84e95b07348fdffd916f254
+  - ref: refs/heads/master
+    old: 08332893e37af6ae779367e78e444f8f9571511d
+    new: c86daad2c25bfd4a33d48b7691afaa96d9c5ab46
