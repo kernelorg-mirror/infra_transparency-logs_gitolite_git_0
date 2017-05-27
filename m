@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Sat, 27 May 2017 16:29:13 -0000
-Message-Id: <160434086745.22617.475333922304045136@gitolite.kernel.org>
+Date: Sat, 27 May 2017 16:29:20 -0000
+Message-Id: <160434086755.22617.5149902405923658090@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,12 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/linux-4.9.y-rt
-    old: e33fc826dfc81b7f3050441b33c57dc080a5393f
-    new: 447ff6b568defe1a14d40990af69a0e277a52f12
-  - ref: refs/heads/linux-4.9.y-rt-patches
-    old: 566aaafc98f9995ce41c2ad60188b05da5c5e857
-    new: 92747649c94d4d6b1cf3ee8b24caafe8c8c019e3
+  - ref: refs/heads/for-kbuild-bot/current-stable
+    old: 4b9cdbf756660132750cdd68df72763ee93f320a
+    new: 534bcb255cdb1f4bc4216ffaf38ac0ec055fce11
+  - ref: refs/heads/for-kbuild-bot/prepare-release
+    old: 4b9cdbf756660132750cdd68df72763ee93f320a
+    new: 534bcb255cdb1f4bc4216ffaf38ac0ec055fce11
+  - ref: refs/heads/linux-4.9.y-rt-rebase
+    old: 4b9cdbf756660132750cdd68df72763ee93f320a
+    new: 534bcb255cdb1f4bc4216ffaf38ac0ec055fce11
