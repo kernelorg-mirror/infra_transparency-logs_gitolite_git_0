@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Sun, 28 May 2017 07:33:13 -0000
-Message-Id: <160434086956.22617.18080095832980307110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 28 May 2017 08:46:14 -0000
+Message-Id: <160434086968.22617.17308467176292557008@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/wip-intsetup
-    old: 0bb7098fd884570ab1d72d47660fd167fd97550e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 9000551d9b7874ba8bc98a3b9dbf2526f3564527
+    new: 16985be90e5ef064858439380206656d75d7ad58
