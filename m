@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 29 May 2017 09:14:59 -0000
-Message-Id: <160434112720.22617.1254183224212032307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 29 May 2017 09:27:34 -0000
+Message-Id: <160434112730.22617.4931483463838367185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/at91-4.12-fixes
-    old: 0000000000000000000000000000000000000000
-    new: f89bc3d5b75d08d7f59546a3addee0de1cda2571
+  - ref: refs/heads/sunxi/dt-for-4.13
+    old: beea147ecdc3bcf3d6cf6006a65e00cc29c27f73
+    new: 45857ae954783bcbab6f67c2300b7d98d214c393
