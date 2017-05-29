@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 29 May 2017 13:58:22 -0000
-Message-Id: <160434087902.22617.15361354146832889147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 29 May 2017 14:02:33 -0000
+Message-Id: <160434087910.22617.1359154385432522450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 2426125ab4ebdfc70fcdbaff8af8d50e34084616
-    new: 5ed02dbb497422bf225783f46e6eadd237d23d6b
+  - ref: refs/heads/topic/rcar
+    old: 7fa72cca39a042228965a578b9249216082591e0
+    new: 1a2af56431781e7d6db746a1b7ae796443028dfa
+  - ref: refs/heads/fix/zte
+    old: 0000000000000000000000000000000000000000
+    new: 6a9a440681f2170b9a07b1cf28c6aa7532c307c8
