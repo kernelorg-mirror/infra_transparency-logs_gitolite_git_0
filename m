@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 29 May 2017 21:26:37 -0000
-Message-Id: <160434088124.22617.13318175710943168547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 29 May 2017 21:48:56 -0000
+Message-Id: <160434088133.22617.1349267534300735555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: e304a15b2a38297dc313ea0695029477b19a32bd
-    new: 55d1d1179a5c751072d3630ca6ec50997f6e4758
+  - ref: refs/heads/bleeding-edge
+    old: d2d048de856a8dfd62c8caf6b0ba468e4a2ea953
+    new: ae929de34c9c17b237148d7455b74184d92ebe8f
+  - ref: refs/heads/linux-next
+    old: c549d04f0535f6ea501621e606e342cb1b2d5581
+    new: 0afe06aa8b1ae253cc548f1be79693cf1ceaf2ce
   - ref: refs/heads/master
     old: 08332893e37af6ae779367e78e444f8f9571511d
-    new: 3f173bde7e4320211e77a83f936fb754e7591006
-  - ref: refs/heads/v4.13-armsoc/dts64
-    old: 81f66606498cb510a9158805392b8c6d9b5ed51e
-    new: d717f7352ec6a91d17c6a3e681beb4fc1d57af91
+    new: 5ed02dbb497422bf225783f46e6eadd237d23d6b
+  - ref: refs/heads/testing
+    old: d2d048de856a8dfd62c8caf6b0ba468e4a2ea953
+    new: ae929de34c9c17b237148d7455b74184d92ebe8f
