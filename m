@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Mon, 29 May 2017 00:11:39 -0000
-Message-Id: <160434087118.22617.18256400546774670516@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 29 May 2017 00:27:09 -0000
+Message-Id: <160434087129.22617.12394780927444245722@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pci
-    old: a1671c4781d5184a157af45635c11dab788e46a1
-    new: 811bf15114bff4d46735acedbd72b906616ce365
-  - ref: refs/tags/for_autotest
-    old: e82fae977dc41e75808c6000597ff44ac20f2c29
-    new: 3c3e2b31f4f94889de2040639a27010171e6105c
-  - ref: refs/tags/for_autotest_next
-    old: e82fae977dc41e75808c6000597ff44ac20f2c29
-    new: 3c3e2b31f4f94889de2040639a27010171e6105c
-  - ref: refs/tags/for_upstream
-    old: e82fae977dc41e75808c6000597ff44ac20f2c29
-    new: 3c3e2b31f4f94889de2040639a27010171e6105c
+  - ref: refs/heads/master
+    old: 249f1efd8e3d58f86469fc305b0eda39db18d7ce
+    new: 5ed02dbb497422bf225783f46e6eadd237d23d6b
+  - ref: refs/tags/v4.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
