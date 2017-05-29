@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 29 May 2017 10:47:24 -0000
-Message-Id: <160434112878.22617.12297464008013732540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 29 May 2017 10:48:57 -0000
+Message-Id: <160434112886.22617.7603330201134767753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/master
-    old: 9ad098037db5a327f60f763dc094fc3d053c07a9
-    new: 34158151d2aa1138983bedb59e5b711d2e25c245
+  - ref: refs/heads/wip-luks2
+    old: 2f60eb64512084e75dd8c9800b7da0c03eb0c33c
+    new: d58af0758c4c023e6d22ff2cfd2d161fbb5ccd7f
