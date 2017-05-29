@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 29 May 2017 14:27:46 -0000
-Message-Id: <160434113140.22617.869114792562798899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Mon, 29 May 2017 14:41:35 -0000
+Message-Id: <160434113150.22617.6770002870421206869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/topic/spi-generalize-spi-controller-v2
-    old: 0000000000000000000000000000000000000000
-    new: ef63e3cf21ce3790d549cda41eb6b2651004152a
+  - ref: refs/heads/next
+    old: b67fdaedb1588d469286201c2fbe6bf39c89666f
+    new: 32f392efd4b345819bfab7e64296902b3887f834
