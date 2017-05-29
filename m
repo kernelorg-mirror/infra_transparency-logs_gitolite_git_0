@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sun, 28 May 2017 21:55:43 -0000
-Message-Id: <160434112314.22617.6863458987293468804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Mon, 29 May 2017 00:11:39 -0000
+Message-Id: <160434112325.22617.11083186733317026078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master
-    old: 98507fb9cc8ed5c58bd3d2aec7a09151c268c7d2
-    new: cb1c6430f35ebf2df7d3ea7c7181120f1ca265ba
+  - ref: refs/heads/pci
+    old: a1671c4781d5184a157af45635c11dab788e46a1
+    new: 811bf15114bff4d46735acedbd72b906616ce365
+  - ref: refs/tags/for_autotest
+    old: e82fae977dc41e75808c6000597ff44ac20f2c29
+    new: 3c3e2b31f4f94889de2040639a27010171e6105c
+  - ref: refs/tags/for_autotest_next
+    old: e82fae977dc41e75808c6000597ff44ac20f2c29
+    new: 3c3e2b31f4f94889de2040639a27010171e6105c
+  - ref: refs/tags/for_upstream
+    old: e82fae977dc41e75808c6000597ff44ac20f2c29
+    new: 3c3e2b31f4f94889de2040639a27010171e6105c
