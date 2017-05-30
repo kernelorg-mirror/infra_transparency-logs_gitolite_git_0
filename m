@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/linux
-Date: Tue, 30 May 2017 11:16:02 -0000
-Message-Id: <160434088596.22617.14148834466676860782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Tue, 30 May 2017 11:44:39 -0000
+Message-Id: <160434088607.22617.4881656314758606830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/linux
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/iommu/devel
-    old: 149bd8169ebb5426b545314f4d12909805e51477
-    new: 8e59a6a91bf2988fb9cbc21d481f5e2b88af8140
-  - ref: refs/heads/master
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 5ed02dbb497422bf225783f46e6eadd237d23d6b
-  - ref: refs/heads/perf/fixes
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 8f11fb9905aac1fbba3828e3bb1769d9cc46ec16
-  - ref: refs/heads/perf/spe
-    old: 8b6e562236d9ba84e23b618f01b7d4d9759c826c
-    new: 093f3d7075b177bd3df50a25dd79311d4dd7fe34
-  - ref: refs/heads/perf/updates
-    old: ec102161509d49060a503a72e06a7c9611c6ed3b
-    new: fe7296e19221c6dc125a06b52e28ccbdb76d9b58
+  - ref: refs/heads/iommu/fixes
+    old: 745b6e74704782488dd875292bc49e24d23e81fd
+    new: d3e01c51598b2639a4830549058500e5f2ace86f
+  - ref: refs/heads/next
+    old: 63cbe752d43ea604ee8e13e2ebb2a9314ac5a4a4
+    new: 752b80575ea42b37ebeda494e473cfbe70154c2a
+  - ref: refs/heads/x86/amd
+    old: 73dbd4a4230216b6a5540a362edceae0c9b4876b
+    new: e2f9d45fb452c60c9aaab55ce6f40601f9ec6516
+  - ref: refs/heads/x86/vt-d
+    old: 15060aba717115dc9f204c02213a7c6bf341163e
+    new: 71bb620df634b22a08efd62a0f93c3f2aceaa8e2
