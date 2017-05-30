@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Tue, 30 May 2017 08:46:18 -0000
-Message-Id: <160434088429.22617.15379412380282069483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 30 May 2017 08:47:02 -0000
+Message-Id: <160434088436.22617.5888978171845293250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/tags/ib-mfd-gpio-thermal-x86-v4.13
+  - ref: refs/heads/perf/rdt_25
     old: 0000000000000000000000000000000000000000
-    new: 331bf07a80b95b112e7fb04533186955d5dc18cc
+    new: ee94c62359e392b9090c3088b0ed580a98f823c1
