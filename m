@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 30 May 2017 16:06:26 -0000
-Message-Id: <160434113971.22617.5843581363261031176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 30 May 2017 16:08:14 -0000
+Message-Id: <160434113979.22617.15907803539485855185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-next
+    old: 905e46acd3272d04566fec49afbd7ad9e2ed9ae3
+    new: 7421a1671abe5bc07cc7a09f5a1be45acc403db7
   - ref: refs/heads/master
-    old: f1bd4daead9a4df48d1bb2821cff3a40da543b5b
-    new: b11dabfd33dd19219ba30d94cb0d2a0c34f0eefe
+    old: 4167bf25af0e56c7cf063be7dd45ca49bae2fb14
+    new: fea317701646776eeac3b31c91906d7599fcd7a6
+  - ref: refs/heads/topic/kill-set_fs
+    old: 630e3d0175a33c085a4c102a5ac14869fb83877f
+    new: 62280a314e86a367a9294ce1fe5fce0b69884969
