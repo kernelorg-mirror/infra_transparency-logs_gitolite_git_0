@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 30 May 2017 20:59:04 -0000
-Message-Id: <160434089123.22617.6279084373355673675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Tue, 30 May 2017 21:06:07 -0000
+Message-Id: <160434089132.22617.5921973722252226916@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/master
-    old: 3be7988674ab33565700a37b210f502563d932e6
-    new: 3f173bde7e4320211e77a83f936fb754e7591006
+  - ref: refs/tags/v1.98
+    old: 0000000000000000000000000000000000000000
+    new: 9bb40b5ab775a077fd847c6ff99462249cc3f426
