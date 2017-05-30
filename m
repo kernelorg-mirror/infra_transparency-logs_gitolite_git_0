@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 30 May 2017 19:40:15 -0000
-Message-Id: <160434089011.22617.5337754598237372069@gitolite.kernel.org>
+Date: Tue, 30 May 2017 19:41:11 -0000
+Message-Id: <160434089022.22617.2927770353060369239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: ardb
 repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/arm-efi-head
-    old: ffe52ce865fe20092ed15c85c1d88f82a6efe8c6
-    new: 142feed5e96cf6cf8110a134d212afeeb0f84e20
+  - ref: refs/heads/quark-capsule
+    old: 5700b53581c0d92243e52469effe8e934e8bf412
+    new: 0000000000000000000000000000000000000000
