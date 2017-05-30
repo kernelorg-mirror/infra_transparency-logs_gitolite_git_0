@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 30 May 2017 09:58:02 -0000
-Message-Id: <160434088499.22617.16584289569457721988@gitolite.kernel.org>
+Date: Tue, 30 May 2017 09:58:19 -0000
+Message-Id: <160434088506.22617.823585608909584422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/arm_mhu_subchans
-    old: 468821918ff010d33c3d812d6fb3fccb3f07366b
-    new: 14001233bc65ba2305a545563384b7289ff30544
+  - ref: refs/heads/master
+    old: fde8e33d106846b081b0e6cd5e283af7146eb7e4
+    new: 3f173bde7e4320211e77a83f936fb754e7591006
