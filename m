@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 30 May 2017 20:54:53 -0000
-Message-Id: <160434114256.22617.2103624903627641538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 30 May 2017 20:58:00 -0000
+Message-Id: <160434114263.22617.11044683640706190803@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/pci/virtualization
-    old: 614385ced2c4bea0e38c99fd4940623d7ba8f46e
-    new: 4ebeb1ec56d4c54a56b6f43c2603d9a4688c83ba
+  - ref: refs/heads/arm64-no-rwx
+    old: f798c3d062a96318a7ce342882e4db8e551a164b
+    new: 95209863a4df2eaeaad1f176b2f3bae6774b09b5
