@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 30 May 2017 22:07:14 -0000
-Message-Id: <160434089202.22617.6559124048892237278@gitolite.kernel.org>
+Date: Tue, 30 May 2017 22:10:35 -0000
+Message-Id: <160434089212.22617.4269768180520003451@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: denkenz
 repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 49930c6d772993ff52b790c933d5ca48d86f7622
-    new: f5decb274d22bd72793edf5d0c78f2f3ceee04fb
+    old: f5decb274d22bd72793edf5d0c78f2f3ceee04fb
+    new: 0416749710329e512d5ac29f237c9274af5094a1
