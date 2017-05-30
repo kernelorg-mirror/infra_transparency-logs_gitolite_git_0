@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 30 May 2017 15:17:41 -0000
-Message-Id: <160434088716.22617.1562461109550119113@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Tue, 30 May 2017 15:39:25 -0000
+Message-Id: <160434088726.22617.13025415961120347350@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/queue
-    old: 573c0ce79a14d55831b3ce40c093d002aed61b14
-    new: b49f07f684d412f051a5ff71f34f64f1a49c6042
+  - ref: refs/heads/for-chris-4.12
+    old: a7e3b975a0f9296162b72ac6ab7fad9631a07630
+    new: 7619f1d4c847e0935f052032ed2a76c8d709cc8e
