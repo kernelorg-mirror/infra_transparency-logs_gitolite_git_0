@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 30 May 2017 21:29:18 -0000
-Message-Id: <160434114323.22617.15618106180591342076@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 30 May 2017 21:38:46 -0000
+Message-Id: <160434114334.22617.9223349035071293170@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/arm-cpu-feature
-    old: 7d7b9127302312e2f179e2e1f8ee57b68d69f400
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pci/host-rcar
+    old: 0000000000000000000000000000000000000000
+    new: 0339e781492fdc66335918974f8d7fd6c1ad7b2c
