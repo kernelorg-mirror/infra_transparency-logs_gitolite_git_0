@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 31 May 2017 11:51:20 -0000
-Message-Id: <160434089936.22617.9886627220100473634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 31 May 2017 12:31:36 -0000
+Message-Id: <160434089947.22617.13565623422588459239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 988e5adcd13ae0deeb30072712dfe93b0e7285b8
+  - ref: refs/heads/master
+    old: 369e9cc4ecc6f8932f112de42f5d296f5764d3b6
+    new: 2565dce15eb32678f45a2b126ce374b634eb2b6c
