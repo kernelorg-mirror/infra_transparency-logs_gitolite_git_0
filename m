@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 31 May 2017 12:52:36 -0000
-Message-Id: <160434115058.22617.16880053300518385271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 31 May 2017 12:55:13 -0000
+Message-Id: <160434115068.22617.279696790566283755@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/omapdrm-4.13
+  - ref: refs/heads/dev.2017.05.30a
     old: 0000000000000000000000000000000000000000
-    new: 1f24192b7ca08e2d0957edf676eff7779a2a641d
+    new: 6c46c8981511694f6dea77f6c3309888f59b4ae1
