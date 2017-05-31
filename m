@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Wed, 31 May 2017 18:30:32 -0000
-Message-Id: <160434090606.22617.8355269795447445799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Wed, 31 May 2017 18:38:39 -0000
+Message-Id: <160434090613.22617.733914533277372485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-4.12-fixes
-    old: 3e4240da0e3673637c1c995bdd14cfdbc8f4dc4c
-    new: f7cf69ae171592d133c69b9adaa5de7cfb6038ea
-  - ref: refs/heads/for-next
-    old: b8d267c7426ab0258545aa4d48cb853d0a33c8ef
-    new: d1020a116c4ad11b7035c701868c42ed6380330f
+  - ref: refs/heads/master
+    old: 06d2d6431bc8d41ef5ffd8bd4b52cea9f72aed22
+    new: e8f4ae85439f34bec3b0ab69223a41809dab28c9
