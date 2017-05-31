@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Wed, 31 May 2017 10:13:45 -0000
-Message-Id: <160434114837.22617.4405675310334548098@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 31 May 2017 10:21:24 -0000
+Message-Id: <160434114844.22617.9098583483580352205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-chris-4.12_2
-    old: 0000000000000000000000000000000000000000
-    new: 93a3b7c9d0ffbfad8ba3300e4e7695be90f324c9
+  - ref: refs/heads/master-pending
+    old: e9588ad7c2e8a2baeda0b0d235c511b56f973d2d
+    new: 452747acbbfa7c2a179c9540435c485e3d75d462
+  - ref: refs/heads/pending
+    old: a2eede307d60fbf1ee71eae4af021df9d995aac8
+    new: 42c8a5d7bf0708133d55163561ee9bb127678fbc
