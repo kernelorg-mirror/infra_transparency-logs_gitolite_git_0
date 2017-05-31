@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 31 May 2017 22:14:48 -0000
-Message-Id: <160434090717.22617.6207782232241366930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 31 May 2017 23:37:06 -0000
+Message-Id: <160434090724.22617.14970557522034691980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/v4.13/integ
-    old: 0000000000000000000000000000000000000000
-    new: 69f33fe16f5d12dab25b96a3e41a73096ad5a87a
+  - ref: refs/heads/master
+    old: ffe406457753a7ca2061ecc8c4d3971623066911
+    new: d2e0ef493ad953048bdf562b06cc4330b3fd9fb7
