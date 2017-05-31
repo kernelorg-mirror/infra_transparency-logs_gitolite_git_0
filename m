@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Wed, 31 May 2017 12:43:25 -0000
-Message-Id: <160434115047.22617.6047818220707404220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Wed, 31 May 2017 12:52:36 -0000
+Message-Id: <160434115058.22617.16880053300518385271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/master-pending
-    old: 34ec0b2761a9eaefcdb278e0616576437dfe2ba8
-    new: 3e051f84952d3292fd6099cda09f5491bc889472
-  - ref: refs/heads/pending
-    old: 1dcd5289300bf3599be390b8b5a328c5638f27ed
-    new: 08650e8dcefe5a08897aa712add9d2c31e996a64
+  - ref: refs/tags/omapdrm-4.13
+    old: 0000000000000000000000000000000000000000
+    new: 1f24192b7ca08e2d0957edf676eff7779a2a641d
