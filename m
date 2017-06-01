@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Thu, 01 Jun 2017 20:55:43 -0000
-Message-Id: <160434131212.22617.3758366939565754598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 01 Jun 2017 21:01:10 -0000
+Message-Id: <160434131220.22617.9180668066158819994@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/40GbE
-    old: 0a4ecc2c5e0479f269e6ca5f9588b23d649aa948
-    new: 0266f79778de0afadd070941aae493c28529d974
+  - ref: refs/heads/perf/attr_test
+    old: 0000000000000000000000000000000000000000
+    new: ede0b0a2e0076261a7376480def018f015f916db
