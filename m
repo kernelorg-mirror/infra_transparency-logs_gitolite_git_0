@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Thu, 01 Jun 2017 23:39:48 -0000
-Message-Id: <160434131389.22617.524344997747672826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 01 Jun 2017 23:45:38 -0000
+Message-Id: <160434131397.22617.4520175685062810459@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/xfs-4.12-fixes
-    old: a54fba8f5a0dc36161cacdf2aa90f007f702ec1a
-    new: 63db7c815bc0997c29e484d2409684fdd9fcd93b
-  - ref: refs/tags/xfs-4.12-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: 2e7e12e47f0d6e6150e6834467d1114fc88452d3
+  - ref: refs/heads/rcu/dev
+    old: d90401eb78559d90c11687a50382c9dd15a5ac51
+    new: ce0407e1e88392deaf20fca542d139cdbeeb75a8
+  - ref: refs/heads/rcu/next
+    old: d90401eb78559d90c11687a50382c9dd15a5ac51
+    new: ce0407e1e88392deaf20fca542d139cdbeeb75a8
