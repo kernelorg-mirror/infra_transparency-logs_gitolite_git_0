@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Thu, 01 Jun 2017 17:06:11 -0000
-Message-Id: <160434130945.22617.2575958370888908307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
+Date: Thu, 01 Jun 2017 17:23:17 -0000
+Message-Id: <160434130955.22617.12355133011627008802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: kyle
+repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
-  - ref: refs/heads/for-chris-4.12
-    old: 7619f1d4c847e0935f052032ed2a76c8d709cc8e
-    new: 78c5e22bfab2dc9234207166af3fdcc2e60c8d21
+  - ref: refs/heads/master
+    old: 2c9407690352b29206036b4502bcefc74f01063d
+    new: 37857004a430e96dc837db7f967b6d0279053de8
