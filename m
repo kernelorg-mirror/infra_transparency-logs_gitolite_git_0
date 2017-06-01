@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 01 Jun 2017 21:30:33 -0000
-Message-Id: <160434131259.22617.12591233627541620546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Thu, 01 Jun 2017 21:39:24 -0000
+Message-Id: <160434131269.22617.12198051678578765936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/master
-    old: d46489c4ee72182d36e147054c1aebad50c77089
-    new: 23d9b4c08904b8df494b7ea06ab3cf314255522f
+  - ref: refs/heads/40GbE
+    old: 0266f79778de0afadd070941aae493c28529d974
+    new: 85cfa71764cab95228e0abebdd77e0382c3c34be
