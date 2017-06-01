@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 01 Jun 2017 23:26:27 -0000
-Message-Id: <160434131364.22617.12041557937587680994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 01 Jun 2017 23:28:40 -0000
+Message-Id: <160434131371.22617.6087123892005323563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 9ea15a59c39d6395160274d8829bb8b7e185dd56
-    new: 3b1e342be265f7df915c68c7c6e450956d8865aa
+  - ref: refs/heads/intel_pstate-fast-ramp-up
+    old: 7fa273ca713fc27477948d6ce66c210002fc5202
+    new: 3b9ef28b54bedd6bc636e8e4b9a905cc8671b1bd
+  - ref: refs/heads/intel_pstate-test-one-algo
+    old: 81f75cbc6992142f62dcdab205f7e6f867402f47
+    new: cfd26098813c3ae4a8dee9d86b5daa41e260a278
+  - ref: refs/heads/intel_pstate-baseline
+    old: 0000000000000000000000000000000000000000
+    new: f2b0224da6eae8ef502afba767c3b8baee9967bf
