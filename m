@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Thu, 01 Jun 2017 09:58:50 -0000
-Message-Id: <160434130433.22617.12729636088964840275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 01 Jun 2017 10:03:07 -0000
+Message-Id: <160434130444.22617.15630175968394309756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/pu
-    old: faff0a72b101dd31d07cca1806fe10bc0934d3b1
-    new: f927b9495246cddeb85005d7c6f09251c6d9e63f
+  - ref: refs/tags/davinci-fixes-for-v4.12-p2
+    old: 0000000000000000000000000000000000000000
+    new: c5b12e70214141f81883c87a48d89c275b99af2a
