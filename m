@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Thu, 01 Jun 2017 11:08:25 -0000
-Message-Id: <160434130502.22617.14124882029213403992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 01 Jun 2017 11:32:36 -0000
+Message-Id: <160434130512.22617.17278190133915312676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/arm_mhu_subchans
-    old: 2e61447fe103e9262af3b0120d62adbe8b6d4ed5
-    new: 4e88871fbb765fad4030e9491039a179fb584e55
+  - ref: refs/heads/rawhide
+    old: e3d0d073a73ca1264857288ca5e314255dcb6311
+    new: a37a21aa84a9956b2937a7628e7aaf78c0017e0a
+  - ref: refs/tags/kernel-4.12.0-0.rc3.git1.1.fc27
+    old: 0000000000000000000000000000000000000000
+    new: a37a21aa84a9956b2937a7628e7aaf78c0017e0a
