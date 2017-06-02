@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Fri, 02 Jun 2017 06:18:15 -0000
-Message-Id: <160434131674.22617.8411349986172406678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 02 Jun 2017 06:35:07 -0000
+Message-Id: <160434131685.22617.9298939976587367149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/fixes
-    old: 56b177055adb246cdeca174331dbf92fc49bfccd
-    new: ebcdaee4cebb3a8d0d702ab5e9392373672ec1de
-  - ref: refs/heads/for-linus
-    old: ba6ab3b359c86a762f621de8fc6ba5a229aef23f
-    new: 838b56adab18040657ec40322fd01d6ebf312ee7
+  - ref: refs/heads/master
+    old: 0339965c70d68fd3831c9a5306443c869de3f6a8
+    new: 826c06412e429a091d32d0e1b26e77da33fc1ce9
   - ref: refs/heads/next
-    old: 2f12f9eac2aefc641842a82b332be9a63d675094
-    new: cb636f8d700781c0b5fcab8d4cfbe5cfed13fc26
-  - ref: refs/heads/topic/rcar
-    old: 5466c34f8425ccd24124ebdae6e3b6552195956d
-    new: 33cb0880e0544c1553d37f4877fbd7a7a84f444f
+    old: b5e676d57ee80a379101c2e968b23f2342b77f7a
+    new: 4b9c06c7d442bdd2a0056b5372cc385eaee2012e
+  - ref: refs/heads/pu
+    old: f927b9495246cddeb85005d7c6f09251c6d9e63f
+    new: b09ed6e59a402188f1a9552308207da5963ab150
