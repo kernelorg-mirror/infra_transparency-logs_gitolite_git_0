@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Fri, 02 Jun 2017 17:13:16 -0000
-Message-Id: <160434132365.22617.13326564274797662669@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 02 Jun 2017 17:38:33 -0000
+Message-Id: <160434132374.22617.17298842934827266011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/arm64-fixes
-    old: 362920a52f07ef105902440495e892ca4bf3b601
-    new: 04e06c331d97d733bf28cf6c1fdac5910eddb7af
+  - ref: refs/heads/topic/kill-set_fs
+    old: e2f5bdfe83432552f3920aacdf88aacc2013d610
+    new: f7a478178a8ea970abd34f7ab73e66c9119b1606
