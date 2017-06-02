@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Fri, 02 Jun 2017 12:14:14 -0000
-Message-Id: <160434131973.22617.3319008948218100359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Fri, 02 Jun 2017 12:15:37 -0000
+Message-Id: <160434131984.22617.4873722557629522789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/v4.13-armsoc/dts32
-    old: 23c0c210a1adcfca27a52808d1a0cbd807e86518
-    new: 81b61d37705173b8b9eb52c4566a8fc7c7099520
+  - ref: refs/heads/for-linus
+    old: a0841609f658c77f066af9c61a2e13143564fcb4
+    new: 5720acf4bfc142ba568d5b6782fceaf62ed15e0b
