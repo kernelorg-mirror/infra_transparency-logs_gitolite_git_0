@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 02 Jun 2017 16:41:57 -0000
-Message-Id: <160434132329.22617.14747911429982949277@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Fri, 02 Jun 2017 16:52:02 -0000
+Message-Id: <160434132340.22617.9202436274344289149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/master
-    old: f8e72db3452227e49fde563a528eb875b6c3c9b4
-    new: c531577bcdac51225f50033e0c89644873f4dc6d
+  - ref: refs/heads/pci/pci-fixup-irqs-removal-v2
+    old: 0000000000000000000000000000000000000000
+    new: 34105d57ab1d4f84a99c0cdc5a89dc3a1beea004
