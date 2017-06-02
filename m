@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 02 Jun 2017 17:05:11 -0000
-Message-Id: <160434132357.22617.8942478575352428356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Fri, 02 Jun 2017 17:13:16 -0000
+Message-Id: <160434132365.22617.13326564274797662669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/tags/for-4.12/dm-fixes-3
-    old: 0000000000000000000000000000000000000000
-    new: da995cdcbdac0bbedfe34a50b87a9473237eb35b
-  - ref: refs/tags/v4.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 93e7baa205eab1fca25218d69af4adffae994524
+  - ref: refs/tags/arm64-fixes
+    old: 362920a52f07ef105902440495e892ca4bf3b601
+    new: 04e06c331d97d733bf28cf6c1fdac5910eddb7af
