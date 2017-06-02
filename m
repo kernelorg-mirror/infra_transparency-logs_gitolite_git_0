@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Fri, 02 Jun 2017 14:13:14 -0000
-Message-Id: <160434132163.22617.17558850512227848978@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rui/linux
+Date: Fri, 02 Jun 2017 14:22:20 -0000
+Message-Id: <160434132171.22617.5690909605219799283@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: rui
+repo: pub/scm/linux/kernel/git/rui/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 7de9be9b8bfa04e38dfa1389baeff64e144a6a45
-    new: dd3f24b9ff88c694b4ec23a2a1ecb9ba64b67d78
+  - ref: refs/heads/for-vega10-s3-following-up
+    old: 0000000000000000000000000000000000000000
+    new: cd0d91b2e689dd16eedd4bd8157a3d0ec63335ef
