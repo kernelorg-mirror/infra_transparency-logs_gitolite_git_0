@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Fri, 02 Jun 2017 03:08:58 -0000
-Message-Id: <160434131509.22617.6319078371741383776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Fri, 02 Jun 2017 03:26:47 -0000
+Message-Id: <160434131516.22617.11719749829719993778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/heads/for-next
-    old: b968ec8ff101c9a6f23e1cdcad1add28171b3452
-    new: 1e852f9aa3cf34d277d030a33cd2197b0e497a14
+  - ref: refs/heads/master
+    old: 369ca65620a00611285666c9b961e6156572e8d7
+    new: e0ff310d8758254591aedf1e9be62e276d58dfdc
