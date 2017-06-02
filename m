@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Fri, 02 Jun 2017 08:44:52 -0000
-Message-Id: <160434131779.22617.14240098675134571771@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Fri, 02 Jun 2017 08:49:06 -0000
+Message-Id: <160434131790.22617.17969227880463158002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/tags/omapdrm-4.13-v2
+  - ref: refs/tags/dmaengine-fix-4.12-rc4
     old: 0000000000000000000000000000000000000000
-    new: 938a0787441575f906e63c0b0882bfa4bc90f079
+    new: a443b1e32c39c5d6bf978caaf4532ad1cd41daa8
