@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 02 Jun 2017 15:21:29 -0000
-Message-Id: <160434132240.22617.4224917639736290110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 02 Jun 2017 15:42:35 -0000
+Message-Id: <160434132247.22617.12009115558953274093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for-4.13
-    old: 74ee91d8181b9d55fff79bf1fd555b0c8238f67e
-    new: 0cee73f751ceb507d052f1a45d5f5f38bc33b25a
-  - ref: refs/heads/for-next
-    old: d1020a116c4ad11b7035c701868c42ed6380330f
-    new: e99d6d490ec849efc9c9b54b4f5b7d4f45c50f4f
+  - ref: refs/heads/master
+    old: 417af0eaf2553869a65cb803afd16d33c30d0b52
+    new: 00613b5bbc87e4812e8557ab866e5ba5d6e003dd
