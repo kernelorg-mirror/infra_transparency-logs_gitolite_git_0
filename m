@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 02 Jun 2017 19:38:58 -0000
-Message-Id: <160434132559.22617.8002500688588489302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 02 Jun 2017 19:51:14 -0000
+Message-Id: <160434132567.22617.10731568389411476549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: e5123c4ad9b0626e25d9b243f1111fa89082308b
-    new: 9af5a2450a555a725dd18e6845967cd7cf3aad64
+    old: b939c51445f0542e80a8f910014c418d04b5de6e
+    new: e6e6d074369c839e84071c3b056adf20ead8da6e
