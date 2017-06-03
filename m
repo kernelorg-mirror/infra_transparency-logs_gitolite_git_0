@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Sat, 03 Jun 2017 00:47:23 -0000
-Message-Id: <160434133016.22617.15412642564781002526@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.8
+Date: Sat, 03 Jun 2017 00:47:24 -0000
+Message-Id: <160434133025.22617.2565268513791748800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.8
 changes:
-  - ref: refs/heads/for-next
-    old: 52f866197057f42bf81eb145b2da9f1d8de29d46
-    new: 41bc5b30fb4fe3ac5db6503c963fc7b132c7615c
+  - ref: refs/heads/master
+    old: 945858609f4eb58ae2936d5b3ed9cd0adb022928
+    new: de296dd3ed860c818d4c18a8cb635ce93b2e1e32
