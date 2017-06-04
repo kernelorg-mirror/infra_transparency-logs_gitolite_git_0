@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Sun, 04 Jun 2017 18:51:20 -0000
-Message-Id: <160434133705.22617.16807898564941824243@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Sun, 04 Jun 2017 19:16:46 -0000
+Message-Id: <160434133712.22617.14085983727302939177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-next
-    old: 71c17b06ef7dd23a09725827303e6ed19bf16cce
-    new: 834938e8788f978780bf8e29a0be7976a02f8e3b
+  - ref: refs/heads/rawhide
+    old: a37a21aa84a9956b2937a7628e7aaf78c0017e0a
+    new: 702658cba321d305e2b4651a7d61c1a2a9c52e70
+  - ref: refs/tags/kernel-4.12.0-0.rc3.git2.1.fc27
+    old: 0000000000000000000000000000000000000000
+    new: 702658cba321d305e2b4651a7d61c1a2a9c52e70
