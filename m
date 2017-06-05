@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Mon, 05 Jun 2017 22:53:12 -0000
-Message-Id: <160434135948.22617.3934363937731768349@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 05 Jun 2017 22:59:59 -0000
+Message-Id: <160434135955.22617.17281478301307516393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/dh-refactor
-    old: ccd7c35caa89b64953b2dbe5643b30fb6b193e67
-    new: d246f7c1547b44d882fe276846ce8c2fea848a84
+  - ref: refs/heads/master
+    old: 112eb07287d10bef6ec74e36f1ffd24f19bdd0a0
+    new: ba7b2387ad239a519041f2a2d35a1902bdd03dfb
