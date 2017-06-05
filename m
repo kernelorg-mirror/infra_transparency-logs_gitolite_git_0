@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 05 Jun 2017 21:07:25 -0000
-Message-Id: <160434135683.22617.10450111817066128681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Mon, 05 Jun 2017 21:19:43 -0000
+Message-Id: <160434135690.22617.8863102147595690837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/renesas/topic/i2c-core-dma
-    old: 480bf32fbc23b7afc52ea81af22be716133439ca
-    new: 0b2734f0d4641f2cadd06a70b24dec9c00eb2afc
+  - ref: refs/heads/20170605-driver-data
+    old: 0000000000000000000000000000000000000000
+    new: 6cd4c6c8f93fac692ad0014792f1fd410742a1da
