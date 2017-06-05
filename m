@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 05 Jun 2017 09:19:47 -0000
-Message-Id: <160434134509.22617.14134400659589547190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpirko/libteam
+Date: Mon, 05 Jun 2017 09:26:03 -0000
+Message-Id: <160434134516.22617.4577591201456312800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jpirko
+repo: pub/scm/linux/kernel/git/jpirko/libteam
 changes:
-  - ref: refs/tags/v4.1.40
-    old: 0000000000000000000000000000000000000000
-    new: f11e4c1ee20a76942709bc604f64ae3566a67218
-  - ref: refs/tags/v4.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
-  - ref: refs/tags/v4.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 38bb76c574be09462e64875f160d9189b84a0660
+  - ref: refs/heads/master
+    old: ee01c00ecaac7e41a9b06dc917f2c1aac9b853e4
+    new: 49c1de9b67a5a26f120294743d206f3a9286a314
