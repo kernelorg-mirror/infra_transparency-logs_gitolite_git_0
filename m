@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Mon, 05 Jun 2017 17:20:51 -0000
-Message-Id: <160434135276.22617.7634945555265686084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Mon, 05 Jun 2017 17:51:06 -0000
+Message-Id: <160434135283.22617.17342180482172971683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: sstabellini
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/topic/rdmatool-rfc-v1
-    old: 5fe1dae8dcf8a820a351af638d373c1946e79188
-    new: 212f18ab243c0d23e2a919f99233b26ee42931e8
+  - ref: refs/heads/for-linus-4.13
+    old: 0000000000000000000000000000000000000000
+    new: 84a0a967a44b9da6c5effff628aafa7698050574
