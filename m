@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Mon, 05 Jun 2017 19:29:35 -0000
-Message-Id: <160434135364.22617.5424330131033336056@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Mon, 05 Jun 2017 19:30:12 -0000
+Message-Id: <160434135376.22617.7783838332619151656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/for-4.13
-    old: 0cee73f751ceb507d052f1a45d5f5f38bc33b25a
-    new: 818831c8b22f75353f59a63a484e20736c0567c9
-  - ref: refs/heads/for-next
-    old: e99d6d490ec849efc9c9b54b4f5b7d4f45c50f4f
-    new: 54a61675338857d03feb85f319a243630cd2783a
+  - ref: refs/heads/master
+    old: 1dddb60503fd79fc65f2692287965801677dcf20
+    new: 5a3ec4ba64783a640e7716a37faae4be49489e51
