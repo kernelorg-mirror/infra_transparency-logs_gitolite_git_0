@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 06 Jun 2017 13:49:38 -0000
-Message-Id: <160434136770.22617.18042285013535793461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Tue, 06 Jun 2017 13:53:25 -0000
+Message-Id: <160434136778.22617.4564512839381849248@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/bus_type_removal
-    old: 98bcb3d030381f6f32f8952eeac289a63a13f07d
-    new: 4fe33425a6308e00d6bbe641e66abd3e78f45c3a
+  - ref: refs/tags/kvm-arm-for-v4.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 649819c8b628ae70b15103943db4cc01f4ceffde
