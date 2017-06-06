@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 06 Jun 2017 14:26:04 -0000
-Message-Id: <160434136852.22617.17392602822098500618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Tue, 06 Jun 2017 14:29:45 -0000
+Message-Id: <160434136860.22617.1188035416207193851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/class_groups_removal
-    old: 0e917470c6fbd8ad8eb957c663aecc25b859c7fb
-    new: f14cf2075d1225f4ea3f37e31dacd00c9a4f3bd0
+  - ref: refs/heads/f2fs-dev
+    old: 15ac8556e87f442db6d27364e6eaf0bffd69c102
+    new: 60ae64f918d14bd443cd98a4f9a0f13c914971f2
