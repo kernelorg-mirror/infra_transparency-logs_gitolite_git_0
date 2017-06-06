@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Tue, 06 Jun 2017 16:32:16 -0000
-Message-Id: <160434136973.22617.9527760474265601851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 06 Jun 2017 16:53:06 -0000
+Message-Id: <160434136982.22617.3658932306988227509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/dh-refactor
-    old: d246f7c1547b44d882fe276846ce8c2fea848a84
-    new: cf70ef5364cb99ded7e93f8c5ef44c1982d6474b
+  - ref: refs/heads/master
+    old: bb3631405460a4436aede80a60181e6087795597
+    new: 359fce1d4052e31bd74b34e026ffcb709c3bc433
