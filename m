@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Tue, 06 Jun 2017 18:36:23 -0000
-Message-Id: <160434137152.22617.2846273552379152307@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Tue, 06 Jun 2017 18:36:29 -0000
+Message-Id: <160434137163.22617.10471983682509666675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: denkenz
-repo: pub/scm/network/wireless/iwd
+repo: pub/scm/libs/ell/ell
 changes:
   - ref: refs/heads/master
-    old: 6c64ae34619bf7f18cba007d8b0374badbe7c17e
-    new: ff319b82347599403338bc93d6b2d7790b19eb58
+    old: de8d228a6d70a033e3c8ada9606954280c0f5e4a
+    new: ba9cc7941da97897e2138d620fef34d9a3585bf3
