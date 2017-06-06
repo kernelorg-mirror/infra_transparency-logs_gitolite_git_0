@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Tue, 06 Jun 2017 13:56:31 -0000
-Message-Id: <160434136787.22617.17919853902870559016@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 06 Jun 2017 13:57:02 -0000
+Message-Id: <160434136797.22617.9187804802216749628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/fixes/more-sensible-hugetlb-migration
-    old: 0000000000000000000000000000000000000000
-    new: 9ff8649ff72216d5bb8a6084ce23f904beb0b78c
+  - ref: refs/heads/testing/queue-next
+    old: d71d3342d7fce3006c730ebd7b18fb4a206dbe9a
+    new: d4fbe5b2df3cfecd0d208b2c2f7593c64a9fa184
