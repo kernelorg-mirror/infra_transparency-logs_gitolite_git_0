@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Tue, 06 Jun 2017 17:39:39 -0000
-Message-Id: <160434137102.22617.18119196816655498692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Tue, 06 Jun 2017 17:50:02 -0000
+Message-Id: <160434137112.22617.10374609378904022064@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/tags/v4.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 38bb76c574be09462e64875f160d9189b84a0660
+  - ref: refs/heads/for-linus
+    old: 3116a23bb30272d74ea81baf5d0ee23f602dd15b
+    new: 9bd2bbc01d17ddd567cc0f81f77fe1163e497462
