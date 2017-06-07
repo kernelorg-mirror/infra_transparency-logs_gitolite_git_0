@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Wed, 07 Jun 2017 08:38:48 -0000
-Message-Id: <160434137996.22617.732034789797424067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 07 Jun 2017 08:50:10 -0000
+Message-Id: <160434138007.22617.3687399455130384868@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/fixes/more-sensible-hugetlb-migration
-    old: 024c453354026fc81ed31662204f6e18cccca625
-    new: 695ae69437053c878cae782ee7b3bd3e1dd25a54
+  - ref: refs/heads/for-next
+    old: d7f910bfedd863d13ea320030fe98e42d0938ed5
+    new: c6706de0ce8bc8cd1e336b8cf0acabf1adedba6c
+  - ref: refs/heads/master
+    old: a4a2dff840948ae02a18755e1e669e312a5cc5b7
+    new: a019a85344ba98c72ff24456702db149f384f856
