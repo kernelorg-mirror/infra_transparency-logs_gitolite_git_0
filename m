@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 07 Jun 2017 19:41:48 -0000
-Message-Id: <160434138848.22617.11253883586100942000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 07 Jun 2017 19:56:24 -0000
+Message-Id: <160434138859.22617.9996099363149417981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/wberr
-    old: 87a8e62579ebd936b8123587ed418190f6e39baf
-    new: f30905a8ee2c20b200fc35e3d051617ece73a9b1
+  - ref: refs/heads/master
+    old: 92046578ac88e0a93f8ef03240e6c832b0189aa7
+    new: 50dffe7fad6c156c2928e45c19ff7b86eb951f4c
