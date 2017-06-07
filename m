@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 07 Jun 2017 03:39:31 -0000
-Message-Id: <160434137780.22617.12996289857118675616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 07 Jun 2017 04:10:01 -0000
+Message-Id: <160434137789.22617.15550902352912742347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/imx/dt
-    old: 3229f83bd8baf7bdbe8056e468743fdcba492e28
-    new: cc20028f68e760d6958e892aba1f9bafbce63e22
-  - ref: refs/heads/imx/soc
-    old: da6ee0c300b8a38cd79e64c9b1fd1a3ba94da7b2
-    new: bf5a01d7c50fb0c4e1c3d320d670bad252d50bcb
+  - ref: refs/heads/fixes
+    old: 243f6aa0090234f5d279060d0f8c2baf968f9de2
+    new: 151d1d752bb681f29898c68c966f6e17b446456c
+  - ref: refs/heads/for-next
+    old: 74962b38a6d1f5da2a8a92d47563e740994d9836
+    new: b0cd8f449f09478a35592031cc1a4f6ccfa27bea
