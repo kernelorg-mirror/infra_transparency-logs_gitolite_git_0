@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Wed, 07 Jun 2017 13:36:54 -0000
-Message-Id: <160434138327.22617.7675714581256642236@gitolite.kernel.org>
+Date: Wed, 07 Jun 2017 13:37:33 -0000
+Message-Id: <160434138334.22617.12932524110142207909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,12 @@ service: git-receive-pack
 user: mripard
 repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.13
-    old: c80aec5e0596858f8e8b26fb4844969ea5eb66e7
-    new: 21b29920933086b34f4a58692a079e9914115019
-  - ref: refs/heads/sunxi/h3-for-4.13
-    old: 0000000000000000000000000000000000000000
-    new: 252006cf0da13e65151cd7e7d0d6bb14bc0ca815
-  - ref: refs/heads/sunxi/h3-h5-for-4.13
-    old: 0000000000000000000000000000000000000000
-    new: 0eba511a3cac29d6338b22b5b727f40cf8d163df
-  - ref: refs/heads/sunxi/h5-for-4.13
-    old: 0000000000000000000000000000000000000000
-    new: 63b956875a1ab695c1768758e25694420dd53a37
+  - ref: refs/heads/sunxi/clk-for-4.13
+    old: e57ac1b181f7bfdb4bfbfbd2db6d322d5143d374
+    new: 06e226c7fb233f676b01b144d0b321ebe510fdcd
+  - ref: refs/heads/sunxi/dt64-for-4.13
+    old: 5f7f99f7045c78095779c904d6e5e3f2a1391a6b
+    new: 96219b00486538853214fd9ba67576e1ce4e4607
+  - ref: refs/heads/sunxi/for-next
+    old: efea15db3f040545827eb06dd1ee1039d33e3b33
+    new: 5ef8250b38ae25d1a8df72e565b34a39a740b144
