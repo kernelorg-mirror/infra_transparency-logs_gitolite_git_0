@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Wed, 07 Jun 2017 17:36:18 -0000
-Message-Id: <160434138634.22617.7343474082041764493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 07 Jun 2017 17:38:40 -0000
+Message-Id: <160434138645.22617.15634270299839517490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next/ras-apei
-    old: 81795823d7cec2a0df9779c4069914f78455e784
-    new: f561618d9b8019d3590950f19e2f75f9e20ed0c7
+  - ref: refs/heads/for-linus
+    old: 0fd5f221093870d93edb696f6903b058c4d75411
+    new: 47eb0c8b4d9eb6368941c6a9bb443f00847a46d7
