@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Thu, 08 Jun 2017 11:24:18 -0000
-Message-Id: <160434140079.22617.8452500322157464747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Thu, 08 Jun 2017 11:26:32 -0000
+Message-Id: <160434140089.22617.8178436876048738788@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/master
-    old: 84c5fc15a41d2b566e8cc515279fe625366d7138
-    new: df7f3b3f6179098271d36a4ae9dc55484a0959c1
+  - ref: refs/heads/for-next
+    old: 3026050179a3a9a6f5c892c414b5e36ecf092081
+    new: 67ddd75771b6b860bc0cebb3b7fd4cbebeda9cd4
