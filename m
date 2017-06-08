@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 08 Jun 2017 00:25:05 -0000
-Message-Id: <160434139446.22617.14092380354996708155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Thu, 08 Jun 2017 01:01:08 -0000
+Message-Id: <160434139456.22617.13249057473998643548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 4e0006c923e314539127a6f63367482d77adedc0
-    new: a3fbe689d51632f6a07c2c3350d4dbc8e352e2da
-  - ref: refs/heads/s2idle-dell-test
-    old: 07080015eb231134469cb5d6d33a63714394386e
-    new: dd5f3b05c77a7e811a87c10c3e0caae54dde1c0e
+  - ref: refs/heads/jd/rng-blocker
+    old: b959c70335994d2e6d0ad306c53892041e6c57c7
+    new: 02a197742858b448d674c66465fc4641d5d07b10
