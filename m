@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Thu, 08 Jun 2017 22:36:09 -0000
-Message-Id: <160434141521.22617.10672573563191281232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Thu, 08 Jun 2017 22:40:17 -0000
+Message-Id: <160434141532.22617.16680482258453183058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
   - ref: refs/heads/master
-    old: 3f173bde7e4320211e77a83f936fb754e7591006
-    new: b29794ec95c6856b316c2295904208bf11ffddd9
+    old: 82424fc6bbe364ba64e4196bd099ebeab942d66b
+    new: 474f67a968ff3b2123b149002c2f5b517c7c654c
+  - ref: refs/heads/next
+    old: 82424fc6bbe364ba64e4196bd099ebeab942d66b
+    new: 474f67a968ff3b2123b149002c2f5b517c7c654c
