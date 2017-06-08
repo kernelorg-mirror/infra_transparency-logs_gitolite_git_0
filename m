@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Thu, 08 Jun 2017 12:50:28 -0000
-Message-Id: <160434140315.22617.7778624651307105352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 08 Jun 2017 13:06:40 -0000
+Message-Id: <160434140327.22617.3482031160848501399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/pci/pci-fixup-irqs-removal-v2
-    old: a5845254e9c159131ad2f88ef909d97e418cdecc
-    new: 1b4a5620184de8c8f05fc51465be478f15bc0ff4
+  - ref: refs/heads/master
+    old: 34bf809e518e9382ee440f41b260a8ceb0db8326
+    new: edba04c9786b32f0628e08b719685447a40f1560
