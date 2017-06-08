@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Thu, 08 Jun 2017 10:41:02 -0000
-Message-Id: <160434139965.22617.7618815964735530128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Thu, 08 Jun 2017 11:00:01 -0000
+Message-Id: <160434139976.22617.16567274436310917905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/tags/davinci-for-v4.13/dt
-    old: 0000000000000000000000000000000000000000
-    new: 51d422d03be5b0b4f9ac885a7ca4b0d3f6573487
+  - ref: refs/heads/for-next
+    old: 71757a39c15714fe17941d9bc3448af934e9255d
+    new: f128c3bbb7f003fcf509e72833c29a22984e1dba
