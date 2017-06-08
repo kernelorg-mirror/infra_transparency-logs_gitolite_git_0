@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 08 Jun 2017 11:50:48 -0000
-Message-Id: <160434140186.22617.8353410109648559957@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 08 Jun 2017 11:51:23 -0000
+Message-Id: <160434140198.22617.2892461091230869410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 59c8f10af57081046e6f16bb1b8bd9cb38403368
-    new: a4f6ebacf7ca6a597c892c03038f86e1136f10b0
-  - ref: refs/heads/for-4.13/asus
-    old: 0000000000000000000000000000000000000000
-    new: 38b2d78c557ebb47e65de5ff1415144c65c4cf7c
+  - ref: refs/heads/testing/next
+    old: 9815d46ded071c1a280327025d7e8b2f40b6fb43
+    new: 6e0af5a89350beb0c702294131c4a9bff50309d7
