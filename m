@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Thu, 08 Jun 2017 13:31:52 -0000
-Message-Id: <160434140421.22617.12377200982831092170@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 08 Jun 2017 13:36:08 -0000
+Message-Id: <160434140433.22617.8395655595522085727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/testing
-    old: 43115998aae877640b92cd430815da76ba751c33
-    new: 13d10f5739776a7b85d96b36d5648e2fb53d9623
+  - ref: refs/heads/driver_attr
+    old: 0000000000000000000000000000000000000000
+    new: c50b7be3ac64d5322e8f84f2e78f2f4b518b36ef
