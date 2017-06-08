@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 08 Jun 2017 12:51:03 -0000
-Message-Id: <160434140303.22617.14896177484126226557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
+Date: Thu, 08 Jun 2017 12:50:28 -0000
+Message-Id: <160434140315.22617.7778624651307105352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: lpieralisi
+repo: pub/scm/linux/kernel/git/lpieralisi/linux
 changes:
-  - ref: refs/heads/keys-fixes
-    old: f62e32c2aecea36985821c5f23731349b12c95ed
-    new: 4099177c3f334dd2b62099a03e263e4b27272a59
-  - ref: refs/tags/keys-fixes-20170608
-    old: 0000000000000000000000000000000000000000
-    new: 0b1ae1d7742eb138453b860babeac399c43d0911
+  - ref: refs/heads/pci/pci-fixup-irqs-removal-v2
+    old: a5845254e9c159131ad2f88ef909d97e418cdecc
+    new: 1b4a5620184de8c8f05fc51465be478f15bc0ff4
