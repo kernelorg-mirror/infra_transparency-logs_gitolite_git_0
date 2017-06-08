@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Thu, 08 Jun 2017 06:37:39 -0000
-Message-Id: <160434139644.22617.14862368757040832180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 08 Jun 2017 06:52:45 -0000
+Message-Id: <160434139654.22617.18035789651209071018@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/tags/clk-v4.13-samsung
-    old: 221c504fb0a39fc985f890fcdb1a6f6674b802d7
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sh/fixes
+    old: 47ccd93c27afa14f0ca4c40cf7831ca69dd02bf1
+    new: 05dd559dbfaef2f23700d5b61bf2ba638449897f
