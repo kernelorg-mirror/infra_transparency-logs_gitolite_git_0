@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Fri, 09 Jun 2017 19:48:57 -0000
-Message-Id: <160434143684.22617.2207885707977784664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/linux-btrfs
+Date: Fri, 09 Jun 2017 19:49:06 -0000
+Message-Id: <160434143694.22617.9521728284013991471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: mason
+repo: pub/scm/linux/kernel/git/mason/linux-btrfs
 changes:
-  - ref: refs/heads/for-security
-    old: a368905e4fd0f01a70d4a3cd2e760582a146346a
-    new: 78d5b1bd88a5e9ff7c72c5bbd6bd4a1e272c4838
+  - ref: refs/heads/for-linus-4.12
+    old: 353c4bc0d1ac68122860262bb3215e7bba8934a0
+    new: 70e7af244f24c94604ef6eca32ad297632018583
