@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 09 Jun 2017 13:32:57 -0000
-Message-Id: <160434142619.22617.15912380478632348158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Fri, 09 Jun 2017 13:37:48 -0000
+Message-Id: <160434142627.22617.7864467431472911025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/tags/for-linus
-    old: fb45fe50acf4d48df48d3c08bc6f8e51402441bd
-    new: 44089569b496780eef1c490af5c4944358c987b7
+  - ref: refs/heads/for-v4.1/fixes-1
+    old: 0000000000000000000000000000000000000000
+    new: bf8d473c6e19f64046bb94e5351ad611688b7665
