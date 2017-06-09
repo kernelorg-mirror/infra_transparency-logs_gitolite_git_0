@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Fri, 09 Jun 2017 07:50:13 -0000
-Message-Id: <160434141865.22617.2982913026924464178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Fri, 09 Jun 2017 07:54:50 -0000
+Message-Id: <160434141875.22617.8358592386167652774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: e739c5bb20bebb74028d9262255dc1e470b60fcf
-    new: 7e715c2d9c27c23f3187454157c58cf292ed103e
+  - ref: refs/heads/sparse-next-20170531
+    old: 0000000000000000000000000000000000000000
+    new: 88578349140acf4405b768a60be05e10b7b8b158
