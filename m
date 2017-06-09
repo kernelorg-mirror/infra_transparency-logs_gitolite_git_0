@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Fri, 09 Jun 2017 19:30:45 -0000
-Message-Id: <160434143634.22617.13795727727887237774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 09 Jun 2017 19:35:56 -0000
+Message-Id: <160434143643.22617.11036551224198442851@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/wberr.mini
-    old: 0000000000000000000000000000000000000000
-    new: 6dd3d6a4912a147326aaa9977e22626cbd5f8112
+  - ref: refs/heads/master
+    old: 33d4c4821323729b463e45d0b2d32f6a87dcba5b
+    new: 773fc8f6e8d63ec9d840588e161cbb73a01cfc45
