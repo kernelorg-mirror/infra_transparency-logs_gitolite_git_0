@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 09 Jun 2017 08:42:18 -0000
-Message-Id: <160434141930.22617.9003968215032161151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 09 Jun 2017 08:42:19 -0000
+Message-Id: <160434141936.22617.2357093555547305471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/tags/efi-urgent
-    old: b3b1acf06ba488d7a424d7824908dda5fd0c7cca
-    new: 1089b8e993c3e04ebb6b21bc3e3a77cd2f2854e9
+  - ref: refs/heads/class_groups_removal
+    old: f14cf2075d1225f4ea3f37e31dacd00c9a4f3bd0
+    new: ecbaa83ee84cdf592c2891ca4c205b23d6b79a6f
