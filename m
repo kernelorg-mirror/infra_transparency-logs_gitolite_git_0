@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 09 Jun 2017 15:50:02 -0000
-Message-Id: <160434142963.22617.18193154098011822540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 09 Jun 2017 15:51:37 -0000
+Message-Id: <160434142973.22617.13840746431180899430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-4.13/block
-    old: dc88e34d69d87c370deaa9d613dac8e3a0411f59
-    new: 22ec656bcc3f38207ad5476ebad1e5005fb0f1ff
+  - ref: refs/heads/for-list/arm_scmi
+    old: 25be4cabf0c1a42084e4cb5bed4e581fa7fbaf0d
+    new: e5cfd5aad531d5d1c32cb9e0b341a095781128e7
