@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 09 Jun 2017 16:35:12 -0000
-Message-Id: <160434143114.22617.10057160035009999727@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Fri, 09 Jun 2017 16:36:38 -0000
+Message-Id: <160434143125.22617.12493278681550328381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/spf
-    old: 763f66834bf1d9c6ec6f7e7f8a9c07f5ff44c631
-    new: 513df7368b6c0b5126b39c237928df651b565951
+  - ref: refs/tags/samsung-dt-4.13
+    old: 0000000000000000000000000000000000000000
+    new: 568203d1118a5b34d9ae7086b9a0df983c6288ed
+  - ref: refs/tags/samsung-soc-4.13
+    old: 0000000000000000000000000000000000000000
+    new: cac584e766407e5832768bf388cf4835d3fedb5c
+  - ref: refs/tags/samsung-dt64-4.13
+    old: 0000000000000000000000000000000000000000
+    new: 8fc60e94fd268499cadcea0e9ccc87d3afb13107
