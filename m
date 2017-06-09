@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 09 Jun 2017 16:39:04 -0000
-Message-Id: <160434143141.22617.11008964674475234393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 09 Jun 2017 16:39:47 -0000
+Message-Id: <160434143148.22617.8789593964632505940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/vsp-du/for-v4.12
-    old: 0000000000000000000000000000000000000000
-    new: 99837b3a748af20255f80235b59f1f94eaba5127
+  - ref: refs/heads/master
+    old: f186ce61bb8235d80068c390dc2aad7ca427a4c2
+    new: 33d4c4821323729b463e45d0b2d32f6a87dcba5b
