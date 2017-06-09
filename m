@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Fri, 09 Jun 2017 08:35:26 -0000
-Message-Id: <160434141907.22617.15899480661880927253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 09 Jun 2017 08:40:12 -0000
+Message-Id: <160434141916.22617.11666439306740601601@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/timer-irq-num-v3
-    old: 3d593567fccc07ba55ba8749f29ab92d0a5ea874
-    new: ebb127f2d6f32665643165289151bd20929d9931
+  - ref: refs/heads/urgent
+    old: 5d36982a80248b2dcce395e7fa4ba342e814ced1
+    new: 0a97e704d93fe4facf2bffe3c78095b9d441df42
