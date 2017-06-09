@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Fri, 09 Jun 2017 15:11:00 -0000
-Message-Id: <160434142924.22617.12931989493088033675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Fri, 09 Jun 2017 15:38:10 -0000
+Message-Id: <160434142935.22617.11992868520917391709@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: b13b52c80f3d9e3184ea1d6d39aa7053ef7bae49
-    new: 662c349a5a995c270c8f7bcf0a4b4a0408c813fd
+  - ref: refs/heads/for-curr
+    old: f90b8bf8dbe7dd9bafd324f7e4523792691ad303
+    new: 7d3d3640e5cb7bba30194cf7b2d0154852cd7455
