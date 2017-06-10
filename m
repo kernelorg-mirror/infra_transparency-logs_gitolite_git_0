@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Sat, 10 Jun 2017 17:05:22 -0000
-Message-Id: <160434144206.22617.1130361442371142108@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Sat, 10 Jun 2017 17:30:44 -0000
+Message-Id: <160434144215.22617.1868223400133312297@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/master
-    old: 573b83473232cf18d9735a6ce6b9780519f5e8c3
-    new: bca001b707a76309b3fd51157f0704a7edec187f
+  - ref: refs/heads/for-v4.13/defconfig-arm-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 794b77738c0dede15441209a56044fd67c48a200
