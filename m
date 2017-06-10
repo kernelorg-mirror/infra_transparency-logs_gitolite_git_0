@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Sat, 10 Jun 2017 09:19:00 -0000
-Message-Id: <160434143947.22617.6945364467532524459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Sat, 10 Jun 2017 12:24:23 -0000
+Message-Id: <160434143954.22617.3537954882763312798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/devel
-    old: e676fc93ef65a66171c536faf4856deaea538cc3
-    new: ca14eb9d16ce582a64e81df10819815bd3ca2f0b
-  - ref: refs/heads/for-next
-    old: 7043bc081bd19dec955ee83973521345f78da0f8
-    new: 65e82a93ae355cb2c9c3630df50426fa6aa6ff32
+  - ref: refs/heads/master
+    old: fedb7f6eaba7bc4ac879d1762ff267789c4db552
+    new: 0f791b0cc6d8da278172f7cb3bbc6f4857e4d63b
