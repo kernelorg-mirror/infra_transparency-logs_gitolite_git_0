@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Sat, 10 Jun 2017 13:48:44 -0000
-Message-Id: <160434144141.22617.17465033273659055673@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Sat, 10 Jun 2017 15:12:50 -0000
+Message-Id: <160434144149.22617.4826135566309265997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
   - ref: refs/heads/master
-    old: 4a59d433c98bcd9e1032009abbd43415405cd763
-    new: 329d82309824ff1082dc4a91a5bbed8c3bec1580
+    old: 3c2993b8c6143d8a5793746a54eba8f86f95240f
+    new: 179145e6312b1ccb1731841360d7fcaf2f4abc7a
