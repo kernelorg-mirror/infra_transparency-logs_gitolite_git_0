@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Sat, 10 Jun 2017 04:12:18 -0000
-Message-Id: <160434143860.22617.4435719153226737768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Sat, 10 Jun 2017 05:09:35 -0000
+Message-Id: <160434143868.22617.1507312718624757483@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: 284e76387c38260e834c99b010a68d75fc46b394
-    new: 48df28b85991ac67a2270f0bb818221527834b78
+  - ref: refs/heads/libnvdimm-fixes
+    old: 1fc421163dc84697fa48bdd397580b3ffeca512c
+    new: 60e894dd51845388d72a5b6c70f11506abb4772d
