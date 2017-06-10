@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Sat, 10 Jun 2017 02:04:18 -0000
-Message-Id: <160434143836.22617.10923286363069883481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
+Date: Sat, 10 Jun 2017 02:48:59 -0000
+Message-Id: <160434143844.22617.3701645750786938455@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/linux
 changes:
-  - ref: refs/heads/for-security
-    old: 78d5b1bd88a5e9ff7c72c5bbd6bd4a1e272c4838
-    new: f9e17aad6cb3911c43d8305e5a1b396b23ffd1bd
+  - ref: refs/heads/jd/variable-time-memcmp
+    old: 0000000000000000000000000000000000000000
+    new: 728f3cac3ac594aca2531a13d51fa5bf3f812599
