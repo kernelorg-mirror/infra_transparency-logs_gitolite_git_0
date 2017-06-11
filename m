@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Sun, 11 Jun 2017 15:12:32 -0000
-Message-Id: <160434144992.22617.15758728083493688610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Sun, 11 Jun 2017 15:14:56 -0000
+Message-Id: <160434145004.22617.16294539327413922117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/for-greg-4.9
-    old: 9e432c1271eb1736544e8b1fcf72ae31f98186db
-    new: e4c72f5daeb508c7217fa584146ade384eb06b94
+  - ref: refs/tags/gpio-v4.12-2
+    old: 0000000000000000000000000000000000000000
+    new: d4db6eef3354ea44209ca61e0e98411203387772
