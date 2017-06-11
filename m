@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Sun, 11 Jun 2017 15:17:11 -0000
-Message-Id: <160434145016.22617.279451195432960078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sun, 11 Jun 2017 16:02:00 -0000
+Message-Id: <160434145027.22617.1488823033759642218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/for-greg-4.9
-    old: e4c72f5daeb508c7217fa584146ade384eb06b94
-    new: 81f5e921a9041d471c7689e47ce2f2184e558b8d
+  - ref: refs/heads/f2fs-dev
+    old: 60ae64f918d14bd443cd98a4f9a0f13c914971f2
+    new: 41c52c5d6ae9894b683b55a6cb036eeb4e49440f
