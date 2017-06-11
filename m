@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 11 Jun 2017 09:49:44 -0000
-Message-Id: <160434144809.22617.14833157781004659577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Sun, 11 Jun 2017 09:56:23 -0000
+Message-Id: <160434144820.22617.8235999569753758238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: e09470856dae108af98c35bf65afae29b8e71215
-    new: 8f6bf7b28a2698787fb180240fc731c7cd66b982
+  - ref: refs/tags/mlx5-fixes-2017-06-11
+    old: 0000000000000000000000000000000000000000
+    new: 19dd713519caf124c2bd11a6ddaa470ec662fbb6
