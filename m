@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 12 Jun 2017 22:56:43 -0000
-Message-Id: <160434147772.22617.4027678523304925137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 12 Jun 2017 23:16:01 -0000
+Message-Id: <160434147783.22617.14173508730813545021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 675c8da049fd6556eb2d6cdd745fe812752f07a8
-    new: 6964e53f55837b0c49ed60d36656d2e0ee4fc27b
+  - ref: refs/heads/adv748x-dev
+    old: bbf16dde44e132c9cdeb8cb34a2cf1b430e2b7c9
+    new: 6730bc4e12e5cd904b44faf715aefde299c1cecb
