@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Mon, 12 Jun 2017 14:58:39 -0000
-Message-Id: <160434146908.22617.6479825544357052061@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 12 Jun 2017 15:00:34 -0000
+Message-Id: <160434146915.22617.6830232421030582088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/attempts/hugetlb-zonelists
-    old: 271cd7adba15b69a98e30d6b67cdec373a9f9652
-    new: 2e775714ab78268311651078d37dfc553b11c396
+  - ref: refs/heads/for-list/arm_scmi
+    old: 562ab991fc9ae1a2857cf56bc6ae245acc648c19
+    new: 2230695d0cfe55d32f3efe2c1f03b5772a99bbf6
