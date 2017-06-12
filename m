@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 12 Jun 2017 16:50:02 -0000
-Message-Id: <160434147191.22617.14862236837407919010@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 12 Jun 2017 16:50:58 -0000
+Message-Id: <160434147198.22617.4181607157366358401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-4.13/block
-    old: 8f66439eec46d652255b9351abebb540ee5b2fd9
-    new: a104c9f22c7d073d4ae308ca36383ce5cc4631cc
-  - ref: refs/heads/for-next
-    old: a990c4e12ff91acb3658c96f555a0bf09cadec69
-    new: 3753ea417a0ae1cb7bdbefeeb81d443f949ce02d
+  - ref: refs/heads/x86/pcid
+    old: 689a9786d67c40693dd7f5d38fb99c060ea48d4d
+    new: cfd7f2f0fb57746c00b0b841194d78ff52a73725
