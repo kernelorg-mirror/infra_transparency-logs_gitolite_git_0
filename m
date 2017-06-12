@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 12 Jun 2017 10:07:19 -0000
-Message-Id: <160434146248.22617.14711612623033059789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 12 Jun 2017 10:15:12 -0000
+Message-Id: <160434146258.22617.2946881436413732136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/queue-next
-    old: 71ce61e0e65e5feaf7d8f53cf8f89fbf46782a72
-    new: 785bc16b88068d1f12523b68b2d1e390b171cf70
+  - ref: refs/heads/master
+    old: 24fcb71a124d31f70d6ffa24a446313412a47d8c
+    new: 7a38f750ea7e0973d8fec47c540caf85e33adfc8
