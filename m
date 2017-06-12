@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 12 Jun 2017 09:44:31 -0000
-Message-Id: <160434146180.22617.7686874472919773301@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 12 Jun 2017 09:48:22 -0000
+Message-Id: <160434146191.22617.5027641650617091789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: janc
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-list/arm_scmi
-    old: e5cfd5aad531d5d1c32cb9e0b341a095781128e7
-    new: 562ab991fc9ae1a2857cf56bc6ae245acc648c19
+  - ref: refs/heads/master
+    old: 329d82309824ff1082dc4a91a5bbed8c3bec1580
+    new: 4284ecbeda81083f4c7a3ce325b4a9d675657e61
