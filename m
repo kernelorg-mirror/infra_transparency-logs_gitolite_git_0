@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 12 Jun 2017 08:44:39 -0000
-Message-Id: <160434145919.22617.2642037900132451379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Mon, 12 Jun 2017 08:51:24 -0000
+Message-Id: <160434145930.22617.11924467979111238241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/tags/v4.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
+  - ref: refs/tags/stm32-defconfig-for-v4.13
+    old: d81cd7d72f6441df759c3db7adc69f4ad8d54fc4
+    new: 0000000000000000000000000000000000000000
