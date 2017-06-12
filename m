@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 12 Jun 2017 03:26:47 -0000
-Message-Id: <160434145415.22617.3548327018039165951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+Date: Mon, 12 Jun 2017 03:38:45 -0000
+Message-Id: <160434145425.22617.150773025057875205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: ssantosh
+repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
 changes:
-  - ref: refs/heads/master
-    old: 988b7211ec6df23ba45fe544a89078a90208db06
-    new: d8aa91f00379ffd64f127da0e85ade697f8d44e9
+  - ref: refs/tags/keystone_dts_for_4.13
+    old: 0000000000000000000000000000000000000000
+    new: 8efae704dc08bf9a97ee9c691159beb437bf76a3
