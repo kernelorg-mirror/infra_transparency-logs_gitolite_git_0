@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 12 Jun 2017 09:42:38 -0000
-Message-Id: <160434146170.22617.2514634850581430009@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 12 Jun 2017 09:44:31 -0000
+Message-Id: <160434146180.22617.7686874472919773301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/topic/sdhi-gen3-dma-2017
-    old: 0000000000000000000000000000000000000000
-    new: fd9437fc8884f039ba4a510ac99d350fd693b0dc
+  - ref: refs/heads/for-list/arm_scmi
+    old: e5cfd5aad531d5d1c32cb9e0b341a095781128e7
+    new: 562ab991fc9ae1a2857cf56bc6ae245acc648c19
