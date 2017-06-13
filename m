@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 13 Jun 2017 21:09:17 -0000
-Message-Id: <160434149254.22617.13728093467163977491@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 13 Jun 2017 21:09:28 -0000
+Message-Id: <160434149261.22617.7104887254936497469@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,17 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/core
+  - ref: refs/heads/topic/mtk
+    old: d27ae103bf89a0ed28976da58a8f5e1c4c85ecb5
+    new: fc4f226fece3d09d1014c2e98b5accc874a62617
+  - ref: refs/heads/topic/img
     old: 0000000000000000000000000000000000000000
-    new: 062171973e05440673cb997e64395e84a8e66350
-  - ref: refs/heads/topic/tps65910
+    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+  - ref: refs/heads/topic/master
     old: 0000000000000000000000000000000000000000
-    new: fe953904f3463609a9a671f68148d8532f2a5d9f
+    new: 8caab75fd2c2a92667cbb1cd315720bede3feaa9
+  - ref: refs/heads/topic/rockchip
+    old: 0000000000000000000000000000000000000000
+    new: c351587e2502050f36d16e9e32c6c98975ecd6a2
