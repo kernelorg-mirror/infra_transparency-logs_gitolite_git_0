@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Tue, 13 Jun 2017 14:26:44 -0000
-Message-Id: <160434148644.22617.1061320467055619392@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
+Date: Tue, 13 Jun 2017 14:44:33 -0000
+Message-Id: <160434148654.22617.15829934443070143959@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: mchehab
+repo: pub/scm/linux/kernel/git/mchehab/linux-media
 changes:
-  - ref: refs/tags/debugfs.2017.05.15a
+  - ref: refs/heads/master
+    old: ba7b2387ad239a519041f2a2d35a1902bdd03dfb
+    new: 63f700aab4c11d46626de3cd051dae56cf7e9056
+  - ref: refs/tags/media/v4.12-3
     old: 0000000000000000000000000000000000000000
-    new: ae91aa0adb14dc33114d566feca2f7cb7a96b8b7
-  - ref: refs/tags/sysidle.2017.05.11a
-    old: 0000000000000000000000000000000000000000
-    new: fe5ac724d81a3c7803e60c2232718f212f3f38d4
+    new: ca018462f0cb1edc17dd1fdceafe8fb4a7940d8f
