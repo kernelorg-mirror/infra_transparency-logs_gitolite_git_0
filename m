@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Tue, 13 Jun 2017 19:23:51 -0000
-Message-Id: <160434149000.22617.17225861763192300373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
+Date: Tue, 13 Jun 2017 19:26:05 -0000
+Message-Id: <160434149008.22617.3468129920539984862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: zwisler
+repo: pub/scm/linux/kernel/git/zwisler/linux
 changes:
-  - ref: refs/tags/qcom-arm64-defconfig-for-4.13
-    old: 1e32ad6fc1b79835d8c6659c5ad595f0d315d565
-    new: 7cfa32c83462f1ed421c2c55a079a20103d5ee52
+  - ref: refs/heads/hmat_rfc_v1
+    old: 0000000000000000000000000000000000000000
+    new: 5145fe164c2f595aeb3c9584aa40ffec093e9706
