@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 13 Jun 2017 00:40:28 -0000
-Message-Id: <160434147847.22617.13105263647516406659@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 13 Jun 2017 00:40:47 -0000
+Message-Id: <160434147857.22617.7471804227770461034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/dm-zoned
-    old: a500627e8d6d820009c55fb93cb91830e041a22e
-    new: 8160944ec02b4db15e313b0da66cc8e0a2e4de8f
+  - ref: refs/heads/adv748x/for-renesas-drivers
+    old: 0000000000000000000000000000000000000000
+    new: fdae35a2e755e7d2e06d652c2e64343b7f82fce1
