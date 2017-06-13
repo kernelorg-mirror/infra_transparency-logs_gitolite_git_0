@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 13 Jun 2017 00:41:07 -0000
-Message-Id: <160434147879.22617.7658113606304681069@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Tue, 13 Jun 2017 00:46:12 -0000
+Message-Id: <160434147886.22617.6134841465683277466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/adv748x/for-renesas-drivers
-    old: 0000000000000000000000000000000000000000
-    new: fdae35a2e755e7d2e06d652c2e64343b7f82fce1
+  - ref: refs/heads/next
+    old: d68c51e0b377838dd31b37707813bb62089f399c
+    new: 33f2eadabba59cf1c763c46c4470279ec2054099
