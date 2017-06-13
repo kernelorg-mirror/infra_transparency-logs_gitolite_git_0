@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Tue, 13 Jun 2017 22:00:43 -0000
-Message-Id: <160434149379.22617.13968033719132484033@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 13 Jun 2017 22:01:41 -0000
+Message-Id: <160434149386.22617.1141753903884687195@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/gemini-v4.13-dts-2
-    old: 0000000000000000000000000000000000000000
-    new: a5b357d2cce43c8cb325b08828639bc09d498e40
+  - ref: refs/heads/timers/core
+    old: 67edab48caeb75d412706f4b9d3107afd1e07623
+    new: 938e7cf2d569833a5acf689a8926faf507826253
