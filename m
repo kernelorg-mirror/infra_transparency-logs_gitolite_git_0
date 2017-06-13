@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Tue, 13 Jun 2017 21:01:40 -0000
-Message-Id: <160434149201.22617.7705920755379751995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Tue, 13 Jun 2017 21:01:42 -0000
+Message-Id: <160434149210.22617.4965919561500258987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/master
-    old: c972852b29391c35b1d5c7d3e1e6413e0cc86908
-    new: 2a38433356abbfa245bb70685ab9361ad8e023a5
+  - ref: refs/heads/topic/mtk
+    old: d27ae103bf89a0ed28976da58a8f5e1c4c85ecb5
+    new: fc4f226fece3d09d1014c2e98b5accc874a62617
+  - ref: refs/heads/topic/img
+    old: 0000000000000000000000000000000000000000
+    new: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+  - ref: refs/heads/topic/master
+    old: 0000000000000000000000000000000000000000
+    new: 8caab75fd2c2a92667cbb1cd315720bede3feaa9
+  - ref: refs/heads/topic/rockchip
+    old: 0000000000000000000000000000000000000000
+    new: c351587e2502050f36d16e9e32c6c98975ecd6a2
