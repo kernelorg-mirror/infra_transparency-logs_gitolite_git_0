@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
-Date: Tue, 13 Jun 2017 19:26:05 -0000
-Message-Id: <160434149008.22617.3468129920539984862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 13 Jun 2017 19:26:22 -0000
+Message-Id: <160434149015.22617.73963774511672082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zwisler
-repo: pub/scm/linux/kernel/git/zwisler/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/hmat_rfc_v1
-    old: 0000000000000000000000000000000000000000
-    new: 5145fe164c2f595aeb3c9584aa40ffec093e9706
+  - ref: refs/tags/perf-urgent-for-mingo-4.12-20170613
+    old: be6d0c880301088756bdb971b4ab0bf0b3ae24c2
+    new: 922c7060167ee7bb69f5e82404341d0de8b10c69
