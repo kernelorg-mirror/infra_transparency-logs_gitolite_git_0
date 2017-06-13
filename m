@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Tue, 13 Jun 2017 09:51:45 -0000
-Message-Id: <160434148342.22617.11276681570752037545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 13 Jun 2017 09:55:02 -0000
+Message-Id: <160434148350.22617.6470206628771982685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/at91-soc
-    old: 63e07c0fdc41d7d585dad72ed01856c68ce52bbe
-    new: be36e000bc2d28512721c6e09c3df920b1bfad5e
+  - ref: refs/heads/tty-testing
+    old: 54ebbfb1603415d9953c150535850d30609ef077
+    new: 7b08579f5c2a5c0e94b4a9f298339c2fdf0fcc89
