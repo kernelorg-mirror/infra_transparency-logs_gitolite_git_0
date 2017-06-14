@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 14 Jun 2017 06:49:35 -0000
-Message-Id: <160434149596.22617.4535233286455655214@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 14 Jun 2017 06:50:18 -0000
+Message-Id: <160434149603.22617.11397934413965509583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/wip-luks2
-    old: c8d2b55b38623a6af68eb9544510f0ce9fe6e5d6
-    new: 048f3b4feb8be0a1d8008419468726ae7bccfc4a
+  - ref: refs/heads/master
+    old: 4284ecbeda81083f4c7a3ce325b4a9d675657e61
+    new: 2ff1c01449f61fd8bdb6bd2c950c358ba0120494
