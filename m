@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Wed, 14 Jun 2017 15:54:13 -0000
-Message-Id: <160434150322.22617.12885599967818937600@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
+Date: Wed, 14 Jun 2017 15:56:08 -0000
+Message-Id: <160434150333.22617.7535234039934425907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/fio
 changes:
-  - ref: refs/heads/queue
-    old: af8d72d9179081ac7fd7e6df0232cc8598466737
-    new: b3616cb7bcaef234b433fc8c7d56c4f109e65fab
+  - ref: refs/heads/master
+    old: 052046a1e92bff19ecae277670a59fb726a66b86
+    new: 72cd4146e538450b8789095b910ffce2b397a06c
