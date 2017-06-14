@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 14 Jun 2017 21:58:07 -0000
-Message-Id: <160434151099.22617.8997545164041352973@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
+Date: Wed, 14 Jun 2017 22:06:01 -0000
+Message-Id: <160434151106.22617.12847201807055395750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: dledford
+repo: pub/scm/linux/kernel/git/dledford/rdma
 changes:
-  - ref: refs/heads/sh/try2
-    old: d540ddb16b2e4fa0a03e230d34a7ebbd980a8a4a
-    new: 1c51a82ea2467538255db55e80c130591e84083f
+  - ref: refs/heads/k.o/for-4.12-rc
+    old: 79e25959403e6a79552db28a87abed34de32a1df
+    new: d4702645838c8e04893383b50406249382b4e6bf
+  - ref: refs/tags/for-linus
+    old: dcb29cdc055bc6c8dbffbaef3115c38fa1df1466
+    new: ed1829f7c5f03ca4b6d85e7773d8d3175c2253ca
+  - ref: refs/heads/k.o/for-4.13-mlx-shared
+    old: 0000000000000000000000000000000000000000
+    new: b217566a525ff24334d17635a865f44b68c2c583
