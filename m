@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Wed, 14 Jun 2017 17:17:46 -0000
-Message-Id: <160434150445.22617.3205481694857586711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 14 Jun 2017 17:18:32 -0000
+Message-Id: <160434150452.22617.8810491382358937399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/tags/amlogic-dt64
-    old: 24ba21d526d594196468715097d4faf89b192b29
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-chris-4.12_2
+    old: f17127f1884f5567b5b41b0428f0a7ae828cb55b
+    new: 5b4fc699d4f8cb31d0bec227d913c65999606c80
