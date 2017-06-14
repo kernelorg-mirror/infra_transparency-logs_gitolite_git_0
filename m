@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 14 Jun 2017 10:21:05 -0000
-Message-Id: <160434149838.22617.12301949457151682905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-backport
+Date: Wed, 14 Jun 2017 10:24:56 -0000
+Message-Id: <160434149849.22617.13796377601163972892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-backport
 changes:
-  - ref: refs/tags/omap-for-v4.13/dt-part2-signed
+  - ref: refs/tags/backport/v4.9.31/snapshot-flattened-to-v4.11
     old: 0000000000000000000000000000000000000000
-    new: 3df95f72cfd81e2ddaf577aa3a42b3e8791c8de2
+    new: c4aa92aa2fc89cce95bdb7dcc872906c08c88636
+  - ref: refs/tags/backport/v4.9.31/snapshot-to-v4.11
+    old: 0000000000000000000000000000000000000000
+    new: c83afa0decd1ba36b0a5723790d9befc8bfd9081
