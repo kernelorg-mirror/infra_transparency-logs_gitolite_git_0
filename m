@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Wed, 14 Jun 2017 19:59:18 -0000
-Message-Id: <160434150936.22617.2602578663433946639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Wed, 14 Jun 2017 20:02:25 -0000
+Message-Id: <160434150943.22617.6781324717874058304@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/sunxi/dt64-for-4.13
-    old: 96219b00486538853214fd9ba67576e1ce4e4607
-    new: bdecc9cb214e25938098111aa994da050b7251a6
+  - ref: refs/heads/for-next
+    old: 41c25707d21716826e3c1f60967f5550610ec1c9
+    new: b6053d40e3387c916d56d319ba6bfdb2c42a67c7
+  - ref: refs/heads/for-4.13
+    old: 0000000000000000000000000000000000000000
+    new: b6053d40e3387c916d56d319ba6bfdb2c42a67c7
