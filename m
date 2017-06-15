@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 15 Jun 2017 11:47:40 -0000
-Message-Id: <160434151890.22617.14014504919550238705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Thu, 15 Jun 2017 11:56:03 -0000
+Message-Id: <160434151899.22617.18188749500065479772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
   - ref: refs/heads/master
-    old: c7de6939aec87a1955b3e82169c5c3726b8c4fad
-    new: 4d21f4673df24d8927230d573c70e26c96a83349
+    old: 138437f591dd9a42d53c6fed1a3c85e02678851c
+    new: e747f64336fc15e1c823344942923195b800aa1e
