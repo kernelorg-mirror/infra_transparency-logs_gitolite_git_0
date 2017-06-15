@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Thu, 15 Jun 2017 00:50:05 -0000
-Message-Id: <160434151224.22617.11791026712529398223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 15 Jun 2017 01:12:16 -0000
+Message-Id: <160434151231.22617.13880542734485037776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/linus
-    old: f3ad587070d6bd961ab942b3fd7a85d00dfc934b
-    new: d41519a69b35b10af7fda867fb9100df24fdf403
+  - ref: refs/heads/f26
+    old: 3dffbadc77b302788e7fc71b87d8c53bc1d473af
+    new: 1cc67349b9e3a841258832dd891547a51d96e3d1
+  - ref: refs/tags/kernel-4.11.5-300.fc26
+    old: 0000000000000000000000000000000000000000
+    new: 1cc67349b9e3a841258832dd891547a51d96e3d1
