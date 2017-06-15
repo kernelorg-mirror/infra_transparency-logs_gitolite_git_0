@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Thu, 15 Jun 2017 19:02:45 -0000
-Message-Id: <160434152744.22617.15809928262621315417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
+Date: Thu, 15 Jun 2017 19:10:22 -0000
+Message-Id: <160434152754.22617.2209077362108389915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: atull
+repo: pub/scm/linux/kernel/git/atull/linux-fpga
 changes:
-  - ref: refs/heads/master
-    old: 988c7322116970696211e902b468aefec95b6ec4
-    new: 3b1bbafbfd14474fee61487552c9916ec1b25c58
+  - ref: refs/heads/next-20170615-non-dt-support-v3
+    old: 0000000000000000000000000000000000000000
+    new: f938995e4c1b287ff227b2557ca7094634df8ad1
