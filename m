@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 15 Jun 2017 20:59:34 -0000
-Message-Id: <160434152932.22617.12288422384912208252@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 15 Jun 2017 21:10:28 -0000
+Message-Id: <160434152939.22617.5032437928240582692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/skb-put-zero
-    old: 2639691f4e0c4791648b6daf0440bea64506745e
-    new: 1d3a38236a5d1745e67576d7a466a944ba501449
+  - ref: refs/heads/pci/host-mediatek
+    old: 0b967f782549516361afb9de644232d613f193b0
+    new: 42660e6f31920928baf29615ea2a47927fe8e0f5
