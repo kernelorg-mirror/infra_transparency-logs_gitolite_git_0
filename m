@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 15 Jun 2017 11:09:10 -0000
-Message-Id: <160434151819.22617.1283204134145934952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 15 Jun 2017 11:14:41 -0000
+Message-Id: <160434151829.22617.8011001081337488369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 445727fd8bc438d19c75d435641437dcbb80db67
-    new: 9d0dccf258690425c3352f10e0a18ae0026bb945
+  - ref: refs/tags/scpi-update-4.13
+    old: b6e69564d3b7ba00d04fbf27799717348e93ff90
+    new: 0000000000000000000000000000000000000000
