@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 15 Jun 2017 03:12:30 -0000
-Message-Id: <160434151289.22617.7539954601478161896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 15 Jun 2017 03:22:46 -0000
+Message-Id: <160434151297.22617.9326454660474677417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/pci/virtualization
-    old: d40b7fd2cbcbeeff36e52aef2aa44e03a2ab7345
-    new: 741f13e30db11a293d07ad9b5537808181657842
+  - ref: refs/heads/sunxi/for-next
+    old: 6c366c4283605c23e0d9a250562417b491fb058f
+    new: efb85d294c2ab7b35d7f3d9d1160664c56978de9
