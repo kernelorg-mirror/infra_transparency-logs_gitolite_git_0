@@ -1,31 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 15 Jun 2017 04:47:49 -0000
-Message-Id: <160434151385.22617.14251845997542085886@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Thu, 15 Jun 2017 05:00:28 -0000
+Message-Id: <160434151395.22617.1965329656719435891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/xfs-4.12-fixes
-    old: 63db7c815bc0997c29e484d2409684fdd9fcd93b
-    new: 95989c46d2a156365867b1d795fdefce71bce378
-  - ref: refs/tags/v4.12-rc2
+  - ref: refs/heads/akpm
+    old: cc88b572d8eb9cd2d8411b15e8a09418a5ca1e11
+    new: a40a6717785aa5111e10f4cee7d1e504a39a3d47
+  - ref: refs/heads/akpm-base
+    old: bcd8d900f3fafb6b799302553db3e1b96df49f21
+    new: c8b05b315f99f70ee357013aa6350e7cc56411ad
+  - ref: refs/heads/master
+    old: b14746170b0684005bab3e07893e6b91baf7dbf6
+    new: ed34efc17851055d11fecf9e980cbcada5f40559
+  - ref: refs/tags/next-20170615
     old: 0000000000000000000000000000000000000000
-    new: 93e7baa205eab1fca25218d69af4adffae994524
-  - ref: refs/tags/v4.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
-  - ref: refs/tags/v4.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 38bb76c574be09462e64875f160d9189b84a0660
-  - ref: refs/tags/v4.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
-  - ref: refs/tags/xfs-4.12-fixes-4
-    old: 0000000000000000000000000000000000000000
-    new: 2857fd26b9111a40a87418b004935da79d77ee7c
+    new: ed89806bf477e25d2f7160bc71b4c0e2b840c147
