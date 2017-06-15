@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Thu, 15 Jun 2017 21:22:09 -0000
-Message-Id: <160434152946.22617.10205256427806318802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 15 Jun 2017 21:28:31 -0000
+Message-Id: <160434152953.22617.14104489219191003800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/next
-    old: 4b5d70f6fc75b4eb1ef42fc444f0e8393fd21cde
-    new: a2d9fa811f055fbe68077ebe72f1224df6290264
+  - ref: refs/heads/i2c/for-next
+    old: f00bb66a5e1c3f8e5275ee64b65ccb032aa0290d
+    new: 950497ff64f531a40a96552448dd8f0e3c4b80e5
