@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Thu, 15 Jun 2017 19:39:22 -0000
-Message-Id: <160434152811.22617.10550596006891114334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Thu, 15 Jun 2017 19:41:25 -0000
+Message-Id: <160434152821.22617.4889248169049566588@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/skb-put-zero
-    old: 1eda9ce48c319406089128bf4dec655206b7c199
-    new: 7dab33d9d77e38764f7c49d78dd92451605de160
+  - ref: refs/heads/linux-4.1.y
+    old: 56d847e3ef9433d7ac92376e4ba49d3cf3cb70d2
+    new: 4bd4cfc5210ef2f9002e54a16334a56acd295e4b
