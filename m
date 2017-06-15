@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Thu, 15 Jun 2017 20:44:18 -0000
-Message-Id: <160434152903.22617.5532422048273765766@gitolite.kernel.org>
+Date: Thu, 15 Jun 2017 20:45:59 -0000
+Message-Id: <160434152913.22617.9033286397800531453@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: saeed
 repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
   - ref: refs/tags/mlx5-fixes-2017-06-14
-    old: 6e7253b0c5be8fdf1301a64b83af21e6dc339b9e
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 43245db400ccf6c7aa41bafba065532469acb676
