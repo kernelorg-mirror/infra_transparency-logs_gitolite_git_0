@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Fri, 16 Jun 2017 20:45:46 -0000
-Message-Id: <160434154426.22617.2644966102072139647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Fri, 16 Jun 2017 21:07:14 -0000
+Message-Id: <160434154437.22617.15338516230554581246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/heads/integ
-    old: 0000000000000000000000000000000000000000
-    new: 8055c32b3dc5b9035e5851f8a5688aea7c4721d9
+  - ref: refs/heads/dev-test
+    old: ea008a24f7c36340ae012fad404537d2c19de284
+    new: 4abc53c38f38b1edb9da21348faa963ec16a08fc
