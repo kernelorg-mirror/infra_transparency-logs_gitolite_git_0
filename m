@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 16 Jun 2017 10:02:13 -0000
-Message-Id: <160434153520.22617.14912397251975837412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 16 Jun 2017 10:48:19 -0000
+Message-Id: <160434153528.22617.2867059500787363341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/topic/sdhi-gen3-dma-2017-v2
+  - ref: refs/heads/linux-4.11.y
     old: 0000000000000000000000000000000000000000
-    new: f97c698336e1765268ea9cadecfd6b6f880cb48d
+    new: be8335f6b5ee1cbca72121dd495f922c72141b74
+  - ref: refs/heads/linux-4.11.y-rt
+    old: 0000000000000000000000000000000000000000
+    new: 9a5f5870d7dedcb287c4a1af27de7cf35302c56c
+  - ref: refs/heads/linux-4.11.y-rt-patches
+    old: 0000000000000000000000000000000000000000
+    new: 62225af26cb9575945c764c73d73be4360532ec5
