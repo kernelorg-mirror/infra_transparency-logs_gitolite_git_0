@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tegra/linux
-Date: Fri, 16 Jun 2017 08:09:56 -0000
-Message-Id: <160434153361.22617.12670110894747055837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Fri, 16 Jun 2017 08:45:41 -0000
+Message-Id: <160434153371.22617.3439953099140833309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: thierry.reding
-repo: pub/scm/linux/kernel/git/tegra/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/tags/tegra-for-4.13-soc
-    old: 0000000000000000000000000000000000000000
-    new: e29b42cf8975c742e65eff8357b09b096704c5f6
-  - ref: refs/tags/tegra-for-4.13-firmware
-    old: 0000000000000000000000000000000000000000
-    new: 33c4cef5de0d3ced6d4ee061491da68ef3b5ada7
-  - ref: refs/tags/tegra-for-4.13-arm-dt
-    old: 0000000000000000000000000000000000000000
-    new: 2bd666e9e1e8e146c3b5afc176cd7711f31143d6
-  - ref: refs/tags/tegra-for-4.13-arm64-dt
-    old: 0000000000000000000000000000000000000000
-    new: 00ba57aabb931cd4fff24e62a4ce8eaa5312ae4d
+  - ref: refs/heads/master-pending
+    old: 79877d8107087aedf3611c70cea464f087680b64
+    new: ae4e4d0b803d1bbc780d757f2a72172acef1ef7e
+  - ref: refs/heads/pending
+    old: a453f4f3e2af4f9aef30465cda8a8b0e21e892f7
+    new: ad8d360ead4779d0d77e131f23597a74d899e0f4
