@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 16 Jun 2017 11:06:00 -0000
-Message-Id: <160434153565.22617.3358627874071733208@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 16 Jun 2017 11:11:41 -0000
+Message-Id: <160434153574.22617.11650756018010644254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/powerpc-4.12-6
-    old: 0000000000000000000000000000000000000000
-    new: 3fe2e5918705407fdc532650b6fe0dcc026485ad
+  - ref: refs/heads/topic/rockchip
+    old: b2e0a42e32d4eb9d5ee99264616dbba8fc288944
+    new: 33c0f552c9f3721b1e9452b1c82a37992fa90bfd
