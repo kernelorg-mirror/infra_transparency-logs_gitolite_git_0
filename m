@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 16 Jun 2017 09:56:46 -0000
-Message-Id: <160434153513.22617.16125497552038236318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 16 Jun 2017 10:02:13 -0000
+Message-Id: <160434153520.22617.14912397251975837412@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 3bee1970b32d0c9d1ce986df4b4b58e5e8185c80
-    new: ab2789b72df3cf7a01e30636ea86cbbf44ba2e99
+  - ref: refs/heads/topic/sdhi-gen3-dma-2017-v2
+    old: 0000000000000000000000000000000000000000
+    new: f97c698336e1765268ea9cadecfd6b6f880cb48d
