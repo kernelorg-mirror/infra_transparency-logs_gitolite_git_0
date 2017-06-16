@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Fri, 16 Jun 2017 18:10:42 -0000
-Message-Id: <160434154175.22617.13061225097424721615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 16 Jun 2017 18:30:00 -0000
+Message-Id: <160434154183.22617.5079438727270874386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/bleung/chrome-platform
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: c1717701be2f0639e5f817385a524131dbd3ff38
-    new: ab2789b72df3cf7a01e30636ea86cbbf44ba2e99
+  - ref: refs/heads/usb-next
+    old: 3134bc9c52ed90c4aea5e4201eb13145cfd12b05
+    new: 21bdb3b071a7c6f34999545092bf15480ab95f49
