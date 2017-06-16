@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 16 Jun 2017 13:07:30 -0000
-Message-Id: <160434153782.22617.8790961851109314445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 16 Jun 2017 13:08:05 -0000
+Message-Id: <160434153789.22617.7547827492264640731@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/at91-ab-4.13-defconfig
+  - ref: refs/tags/renesas-rcar-sysc-for-v4.13
     old: 0000000000000000000000000000000000000000
-    new: df0084c11353d1ae47352b54fadb994edce2b6c3
+    new: dec0f92ae9efda81e4b062dc08fc1e126d2e1e44
