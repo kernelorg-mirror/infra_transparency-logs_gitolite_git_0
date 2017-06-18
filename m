@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-actions
-Date: Sun, 18 Jun 2017 21:05:24 -0000
-Message-Id: <160434155442.22617.16417597573934667798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 18 Jun 2017 21:19:35 -0000
+Message-Id: <160434155452.22617.11040575428826878437@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-actions
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
   - ref: refs/heads/for-next
-    old: a1526f33cf7b53c6ddb2b6af055cf7c7594f2dd2
-    new: d0a3237d3acab150242783d275c7052559749bc4
+    old: 4a219ef8f37071ce0993959fe52ffa5034689f42
+    new: 35f8001415d301ba47124f463f98eee0e7d0792c
+  - ref: refs/heads/master
+    old: 53db2fa3975ec7da876d654bb5a18ed78b9ac628
+    new: 47deb3c6bf4ecc89a223808ab8a33df11bc65c85
