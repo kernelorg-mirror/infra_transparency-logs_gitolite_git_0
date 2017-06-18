@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sun, 18 Jun 2017 00:18:02 -0000
-Message-Id: <160434154959.22617.58388612822332134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/random
+Date: Sun, 18 Jun 2017 00:34:41 -0000
+Message-Id: <160434154970.22617.2343954277641547979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/random
 changes:
-  - ref: refs/tags/imx-dt-4.13
+  - ref: refs/tags/random_for_linus_stable
     old: 0000000000000000000000000000000000000000
-    new: 932cba3b6c05316892d867d49a2e2a6054d7c2de
+    new: ac8f92f929768b634b6430fbe2c9505152f3808d
