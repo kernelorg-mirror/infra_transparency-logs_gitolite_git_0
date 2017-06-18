@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-actions
-Date: Sun, 18 Jun 2017 22:35:14 -0000
-Message-Id: <160434155536.22617.75045714271817681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Sun, 18 Jun 2017 23:01:10 -0000
+Message-Id: <160434155543.22617.18363445413786707336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-actions
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/for-next
-    old: 4ef4c9489d8dab85de794452b32cfce4be6a6902
-    new: 5c4d50aa3c06ca8d4a6a62eb76f4cd4d338b63c3
+  - ref: refs/heads/master
+    old: ad2ee015245dfe22743a25d7245b3d6abd33c02e
+    new: be19788c73d382f66dd3fba3c5ccef59cf12a126
+  - ref: refs/heads/next
+    old: ad2ee015245dfe22743a25d7245b3d6abd33c02e
+    new: be19788c73d382f66dd3fba3c5ccef59cf12a126
