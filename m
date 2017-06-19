@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-actions
-Date: Mon, 19 Jun 2017 03:55:33 -0000
-Message-Id: <160434155795.22617.7331214357765844974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 19 Jun 2017 03:56:51 -0000
+Message-Id: <160434155803.22617.16664273056903603329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-actions
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-next
-    old: fbececdb727362e54c8c9a98182a74dc66927acc
-    new: c29040ab6262445be3dc6cb5523ec232665d9979
+  - ref: refs/heads/master
+    old: 06d4d450db770a70b29fa0244d50390c85e7e3c7
+    new: c4ee5d8103ed78502170e9f0c22dc31cb335c412
