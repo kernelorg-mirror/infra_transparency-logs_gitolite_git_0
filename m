@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Mon, 19 Jun 2017 20:13:48 -0000
-Message-Id: <160434156905.22617.854758115860402455@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Mon, 19 Jun 2017 20:20:42 -0000
+Message-Id: <160434156911.22617.11032527152635129514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 6e065df80600047ba7ba5673d874b38e968b5f76
-    new: 8f5447d8352fc0605418f7bb9134a5892f06db57
+  - ref: refs/heads/i2c/for-current
+    old: b49ff47844bd37a7a40353c4efa217bc195046cc
+    new: f8be643e7ef742a39e5bf8d278788e0bb1e1a026
+  - ref: refs/heads/i2c/for-next
+    old: 950497ff64f531a40a96552448dd8f0e3c4b80e5
+    new: b54d85862214bf36d2ccebe739cc537173b3909c
