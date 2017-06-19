@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/linux-stable
-Date: Mon, 19 Jun 2017 18:30:08 -0000
-Message-Id: <160434156817.22617.10333436186631690691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Mon, 19 Jun 2017 19:00:40 -0000
+Message-Id: <160434156825.22617.7674188051936985463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/linux-stable
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/linux-3.10.y-queue
-    old: a07ea939d7e0406e97739c18e2db6b402eb04cdc
-    new: 1c64738f7b84e975a560c34c9040764b1419eed8
+  - ref: refs/heads/for-next
+    old: a5a82ff65611d7da1006bbdba28c31811d0a4fe0
+    new: 64601cb1343f1b740aa7a612a1aec778a8163445
