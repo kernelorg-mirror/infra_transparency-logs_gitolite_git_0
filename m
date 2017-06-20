@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 20 Jun 2017 15:36:15 -0000
-Message-Id: <160434158095.22617.868893825781738126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 20 Jun 2017 15:41:04 -0000
+Message-Id: <160434158103.22617.14529095814087184184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/topic/pcm-sync-applptr
-    old: 0000000000000000000000000000000000000000
-    new: 01ae77d7531b7854abca23abd2b8e80926c3d13d
+  - ref: refs/heads/sh/cleanup
+    old: 0c3d9071c2d17f3518a39f0f6cc347443afda588
+    new: 63f5e649e608018fccea83d8d7f5bfade319a8ff
