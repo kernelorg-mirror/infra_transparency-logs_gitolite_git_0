@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Tue, 20 Jun 2017 03:24:03 -0000
-Message-Id: <160434157388.22617.5294203987038698698@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 20 Jun 2017 03:30:14 -0000
+Message-Id: <160434157397.22617.845996468526454747@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/for-linus
-    old: 779f19ac9d5858a2c159030c0c166f7da46b74ae
-    new: 817ae460c784f32cd45e60b2b1b21378c3c6a847
+  - ref: refs/heads/master
+    old: 88d58ef891d868303acd7951cb1282c911f736ac
+    new: 52a33d99882291808681af8582358ddca5b0d0bc
