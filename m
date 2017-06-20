@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Tue, 20 Jun 2017 15:41:04 -0000
-Message-Id: <160434158103.22617.14529095814087184184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 20 Jun 2017 15:50:51 -0000
+Message-Id: <160434158111.22617.15919291107430556493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/sh/cleanup
-    old: 0c3d9071c2d17f3518a39f0f6cc347443afda588
-    new: 63f5e649e608018fccea83d8d7f5bfade319a8ff
+  - ref: refs/heads/for-mfd-fixes
+    old: 27fef9f8ecb0495d302deba210606a32e54db37a
+    new: 9e69672e90ccff10dab6f0c9545226a886e5973c
