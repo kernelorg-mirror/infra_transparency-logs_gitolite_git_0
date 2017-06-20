@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 20 Jun 2017 06:27:53 -0000
-Message-Id: <160434157521.22617.2601419251618836006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Tue, 20 Jun 2017 06:28:18 -0000
+Message-Id: <160434157529.22617.10643899653814729035@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/for-linus
-    old: 4a9bfafc64f44ef83de4e00ca1b57352af6cd8c2
-    new: c7ecb9068e6772c43941ce609f08bc53f36e1dce
-  - ref: refs/heads/for-next
-    old: 35f8001415d301ba47124f463f98eee0e7d0792c
-    new: aa30db060121f688d01f74f8d3fe603f7c4c731c
-  - ref: refs/heads/master
-    old: d592ce09ba482dcdc2024e87aded62abd3bac3f0
-    new: 98830b6dfca97c6a85e30ff51820a38da8f0ffb0
+  - ref: refs/heads/djwong-experimental
+    old: 31cdd964663c81b20ad28c46f064926a26cd69a4
+    new: a1fc731df8b6e96254c7817ffbbab3d33bace30b
+  - ref: refs/heads/djwong-wtf
+    old: 31cdd964663c81b20ad28c46f064926a26cd69a4
+    new: a1fc731df8b6e96254c7817ffbbab3d33bace30b
