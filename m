@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 20 Jun 2017 19:32:02 -0000
-Message-Id: <160434158582.22617.1674151571179206358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Tue, 20 Jun 2017 19:32:00 -0000
+Message-Id: <160434158592.22617.2962487095331463705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/master
-    old: 7044f429e70d987cdc780f26a9b9951970645966
-    new: a0f9a4c2ffefec4b647622064d4dcc8a7529f6ad
+  - ref: refs/heads/for-4.13
+    old: 9a79eb5f8556f268d526f2ed1c1a07185f7e7cc1
+    new: df95e795a722892a9e0603ce4b9b62fab9f02967
+  - ref: refs/heads/for-next
+    old: 9a79eb5f8556f268d526f2ed1c1a07185f7e7cc1
+    new: df95e795a722892a9e0603ce4b9b62fab9f02967
+  - ref: refs/heads/tmp
+    old: 82bd9638b2ec62517a0462c4e5662f7f1b3576d1
+    new: 8a73dccda0c3a4bf920b3b4c40345b16666f2923
