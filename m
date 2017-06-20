@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Tue, 20 Jun 2017 11:43:49 -0000
-Message-Id: <160434157828.22617.5752564806224896111@gitolite.kernel.org>
+Date: Tue, 20 Jun 2017 11:44:07 -0000
+Message-Id: <160434157839.22617.5258809362334448738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,15 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/devel
-    old: b6730b20837e7402292d35d3cb910fff4dac7099
-    new: e03dce926b960a0c917d6b372ed754b27b0ce92d
-  - ref: refs/heads/fixes
-    old: 4a67ee68541a85fb20ff10c18784869156fcedc8
-    new: 6c7515c61ffa0985c57abd8892c7928b52b9a306
-  - ref: refs/heads/for-next
-    old: 5c996b7eb52ce509a135bca482ec47eb4716e660
-    new: 64da0612c3526f26486122669c7c4c98ad7f6568
-  - ref: refs/heads/master
-    old: 08332893e37af6ae779367e78e444f8f9571511d
-    new: 9705596d08ac87c18aee32cc97f2783b7d14624e
+  - ref: refs/tags/v4.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
+  - ref: refs/tags/v4.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 38bb76c574be09462e64875f160d9189b84a0660
+  - ref: refs/tags/v4.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
+  - ref: refs/tags/v4.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
