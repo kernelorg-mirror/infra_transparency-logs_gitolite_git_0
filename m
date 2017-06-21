@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 21 Jun 2017 19:53:55 -0000
-Message-Id: <160434160489.22617.16920340203010644567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 21 Jun 2017 20:04:45 -0000
+Message-Id: <160434160499.22617.8614899425720594972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/v4.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
+  - ref: refs/heads/next
+    old: 9d643f63128bcec2b845fd0719a6b971b68c59cc
+    new: 865279c53ca9d88718d974bb014b2c6ce259ac75
