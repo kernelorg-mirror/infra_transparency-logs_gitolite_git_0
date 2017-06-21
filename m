@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 21 Jun 2017 15:16:06 -0000
-Message-Id: <160434159964.22617.9370524510685830814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Wed, 21 Jun 2017 15:16:59 -0000
+Message-Id: <160434159974.22617.14957609631358176820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/topic/stm32
+  - ref: refs/heads/socfpga_for_next_v4.13_arm_updates
     old: 0000000000000000000000000000000000000000
-    new: dcbe0d84dfa5a3e72b8e6ce622cd5ac78abbcab8
+    new: 139358be24e526bc8d050e319cdd4e2d1941503e
