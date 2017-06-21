@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 21 Jun 2017 02:11:23 -0000
-Message-Id: <160434159114.22617.335934727146598049@gitolite.kernel.org>
+Date: Wed, 21 Jun 2017 02:13:40 -0000
+Message-Id: <160434159123.22617.13176049194344848607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: zx2c4
 repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/jd/ratelimiter-rewrite
-    old: e2a59066082aa6731ce0f6255afdd2adfdb8e2a7
-    new: a1bbb6ce47a2adcefbd64d062971a4544716bf19
+    old: a1bbb6ce47a2adcefbd64d062971a4544716bf19
+    new: 8218e8130454b5788bf200e26560c9b31784e77a
