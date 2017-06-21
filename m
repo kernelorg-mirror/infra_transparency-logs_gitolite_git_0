@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 21 Jun 2017 17:50:02 -0000
-Message-Id: <160434160260.22617.11787527918838630518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Wed, 21 Jun 2017 17:54:21 -0000
+Message-Id: <160434160271.22617.12328436066408033730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/for-4.13/block
-    old: 0e9350de2ecdf22f003107d3d21db59e17c521ad
-    new: e29387ebd86e903702422a8361fd3e03aca25573
+  - ref: refs/heads/for-4.13
+    old: 11df02bf9bc1f6fd8416d22c08275e31f8c4f30d
+    new: 303abfdf76ea41c228e8b3da73ed3807121a9ca6
   - ref: refs/heads/for-next
-    old: 08ae7b3da1d64d4bbeb14fd770027efd182055c0
-    new: a7dd22b5499244e31eda1fb8201ce6aea0619b04
+    old: 11df02bf9bc1f6fd8416d22c08275e31f8c4f30d
+    new: 303abfdf76ea41c228e8b3da73ed3807121a9ca6
