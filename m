@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-actions
-Date: Wed, 21 Jun 2017 16:26:13 -0000
-Message-Id: <160434160147.22617.1744531914179516646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 21 Jun 2017 16:40:56 -0000
+Message-Id: <160434160156.22617.8562896123227636651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-actions
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
-    old: 80d41519440044ba6637eae9543cee1306711ee3
-    new: dadf70c41231affa738299f07c6585141b28a02c
+  - ref: refs/heads/dev.2017.06.19a
+    old: 0000000000000000000000000000000000000000
+    new: 95641647429e7f8e2c7e2c8fc37b043b155c1324
