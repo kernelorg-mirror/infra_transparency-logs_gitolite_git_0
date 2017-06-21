@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 21 Jun 2017 11:22:54 -0000
-Message-Id: <160434159553.22617.10194678045305079558@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Wed, 21 Jun 2017 11:27:51 -0000
+Message-Id: <160434159564.22617.2763136923833577003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/v4.12-rc6
+  - ref: refs/tags/zte-dt64-4.13
     old: 0000000000000000000000000000000000000000
-    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
+    new: aca219cac0193c48ae986f46b517c18d0bedd288
