@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 21 Jun 2017 12:35:06 -0000
-Message-Id: <160434159697.22617.8341504883749781777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Wed, 21 Jun 2017 12:35:07 -0000
+Message-Id: <160434159708.22617.2963709694159016063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/master
-    old: 55d15c0c0f4037e57e7a3dbe72d1a905195f4ea3
-    new: 78028f8a9a6a53448f2fd98b3a6d2106f0b5793f
+  - ref: refs/heads/for-next
+    old: df68f20f56084cffd15add2d7652bcdfb38cd875
+    new: 722f6f62a563108dc0f311bd86120b8fbfa0c6df
