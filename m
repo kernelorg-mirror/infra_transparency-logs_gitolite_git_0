@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Wed, 21 Jun 2017 15:14:38 -0000
-Message-Id: <160434159942.22617.16838896461192193171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/andrea/aa
+Date: Wed, 21 Jun 2017 15:14:45 -0000
+Message-Id: <160434159953.22617.2472582099160073575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: andrea
+repo: pub/scm/linux/kernel/git/andrea/aa
 changes:
-  - ref: refs/heads/packed-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: b794f0192b11daab6ad544bf2d3ca1fca81789ec
+  - ref: refs/heads/userfault
+    old: dfe2d5bf3a3ce8a6629b466bd09e15a0d118af39
+    new: 9fa2d3aa0f766e9c91428e68f4ec39fbd0694272
