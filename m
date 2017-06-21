@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 21 Jun 2017 11:19:02 -0000
-Message-Id: <160434159517.22617.11600750563132112268@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 21 Jun 2017 11:22:14 -0000
+Message-Id: <160434159527.22617.11989181745614361385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: ac5d567a0d14a3ef8ff0645c29301f395bd19f5d
-    new: 57db38625dd46197fad24f77e21a2e40cda2f460
-  - ref: refs/heads/for-next
-    old: e159fbbc8f27be4f2032ddedc1540412bd6d19f8
-    new: 6093d30f18b7da17e2bcd07be8548cac86d3c822
+  - ref: refs/heads/for-list/arm_scmi
+    old: 7c7bec4b6ae929e222811e320bf8c56d079323c1
+    new: f33b55b7d89f0fe4efcf12eb68f9bc51024374e5
