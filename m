@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Thu, 22 Jun 2017 10:46:55 -0000
-Message-Id: <160434161106.22617.12187054769333778711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 22 Jun 2017 10:53:42 -0000
+Message-Id: <160434161117.22617.15332924937248253063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
   - ref: refs/heads/master
-    old: e747f64336fc15e1c823344942923195b800aa1e
-    new: ca3a1b856636f596c691ab5b3764045a142186db
+    old: 1ba15b24f07c44f68067959522639226c963e212
+    new: addb63c18a0d52a9ce2611d039f981f7b6148d2b
