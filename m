@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
-Date: Thu, 22 Jun 2017 17:40:11 -0000
-Message-Id: <160434161728.22617.3981806866379315720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 22 Jun 2017 17:41:03 -0000
+Message-Id: <160434161736.22617.1501272586879668838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeffm
-repo: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/v3.6.25
-    old: 0000000000000000000000000000000000000000
-    new: 1be2deaac03c574c30e3fdee99036d18a8e4edd2
-  - ref: refs/tags/v3.6.26
-    old: 0000000000000000000000000000000000000000
-    new: b6d5dcb604699d27f4749f87c4dfc1367b886d96
+  - ref: refs/heads/master
+    old: 53fa1a6f33520f01f9dbee48369074b34d77616b
+    new: 0c461e050c618149ada385dca664fcd3f73055a7
