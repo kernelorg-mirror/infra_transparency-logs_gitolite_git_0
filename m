@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 22 Jun 2017 13:15:21 -0000
-Message-Id: <160434161297.22617.18406719270490031287@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 22 Jun 2017 13:29:31 -0000
+Message-Id: <160434161308.22617.13169950381477826380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/irq/irqchip-4.13
-    old: af07bdd42c10b7ff3f5b271150ef4bfa81e3d3e7
-    new: ad8fd0aa2e5cfd638b45071aa745c8c90ea6329d
+  - ref: refs/heads/topic/mlx4-rss
+    old: 0000000000000000000000000000000000000000
+    new: f0c5ca28314c9db4469461c276943ee846ede340
