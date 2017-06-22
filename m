@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Thu, 22 Jun 2017 21:53:47 -0000
-Message-Id: <160434162144.22617.3112765749591201687@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Thu, 22 Jun 2017 21:54:16 -0000
+Message-Id: <160434162152.22617.6337355217978755284@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/master
-    old: 21b9534b2d46176ab1256f915306aa13d811ef6e
-    new: 1e4179bc71aeaba81bcf42f5f23a9a3bb1219814
+  - ref: refs/heads/next
+    old: dffa88289b952e5ac63b28335689646c9dfa6381
+    new: c71bf5f133056aae71e8ae7ea66240574bd44f54
+  - ref: refs/heads/x86/amd
+    old: 54bd63570484167cb13edf81e31fff107b879981
+    new: 9ce3a72cd7f7e0b9ba1c5952e4461b363824bca9
