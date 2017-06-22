@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Thu, 22 Jun 2017 16:11:40 -0000
-Message-Id: <160434161568.22617.1111147713432316091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 22 Jun 2017 16:19:00 -0000
+Message-Id: <160434161577.22617.5081968984597913477@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/dev
-    old: 67a7d5f561f469ad2fa5154d2888258ab8e6df7c
-    new: 6d4de0925887baeae2de4b7d7351e122bcb3fd4d
-  - ref: refs/heads/origin
-    old: 08332893e37af6ae779367e78e444f8f9571511d
-    new: 67a7d5f561f469ad2fa5154d2888258ab8e6df7c
+  - ref: refs/heads/irq/irqchip-4.13
+    old: f4b9ed92f5b52dde25e8c74e86f894247b7d686a
+    new: 52a5ec92e2d3f7b9fc29672b539005755bcb1226
