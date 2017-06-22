@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Thu, 22 Jun 2017 21:27:06 -0000
-Message-Id: <160434162086.22617.15791968507977448347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 22 Jun 2017 21:32:39 -0000
+Message-Id: <160434162097.22617.17909256146966848015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/amlogic-dt64-2
-    old: 0000000000000000000000000000000000000000
-    new: 1a924d2da16fc8b9fd3f485dab632541beb702c7
+  - ref: refs/heads/pending
+    old: 0ae0bb3f409d48251a9a1730a514b3521d8f6042
+    new: 550aba9b8dce109725a87cdcc8268f56dfd32af0
