@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 23 Jun 2017 10:08:17 -0000
-Message-Id: <160434162755.22617.11223647812721686545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Fri, 23 Jun 2017 10:14:07 -0000
+Message-Id: <160434162770.22617.15540580901118818372@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: jberg
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/sa/20170623
-    old: 0000000000000000000000000000000000000000
-    new: 8da15aa96cdf918d8a98cf2caaefb475cadee355
+  - ref: refs/heads/chromeos-4.4__release/LinuxCore28
+    old: 07abef1754915ff17304eaf8f3f5cf3013498808
+    new: d8c2a9f07826d3c6f8ba52a7c885e27b256cc47a
