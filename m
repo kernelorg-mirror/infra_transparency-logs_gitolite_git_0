@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 23 Jun 2017 06:49:18 -0000
-Message-Id: <160434162557.22617.16991634256000391850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 23 Jun 2017 07:10:00 -0000
+Message-Id: <160434162565.22617.15995016147203882993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/sh-pfc-for-v4.13
-    old: e1045f65605165d17dec5e0d027ca4ba24b70da6
-    new: cabec749191adf9cf5ace25ec43331fd89cc2148
-  - ref: refs/heads/topic/rza1-pfc-gpio-v6
-    old: 0000000000000000000000000000000000000000
-    new: 8491a8e8c231f2f4e07c62d466a761b2b84e9753
+  - ref: refs/heads/for-linus
+    old: 817ae460c784f32cd45e60b2b1b21378c3c6a847
+    new: 9768935264c4f0e4afd788a185d8e8d89c28e41d
