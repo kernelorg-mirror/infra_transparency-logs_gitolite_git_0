@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 23 Jun 2017 08:26:56 -0000
-Message-Id: <160434162655.22617.200523739479364803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 23 Jun 2017 08:33:22 -0000
+Message-Id: <160434162664.22617.3026479407934656971@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/tip-queue
-    old: 0000000000000000000000000000000000000000
-    new: 77f95a43e84e2e5acec56008c5393c9bd0a63a7c
+  - ref: refs/heads/irq/irqchip-4.13
+    old: 8ecdc5e21df8202b459438341f35c2ecd0f008ac
+    new: 6c31e123dc4c59eeaae6ac1cd08b929e8b6f7651
