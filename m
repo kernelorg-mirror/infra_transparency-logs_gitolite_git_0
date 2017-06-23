@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 23 Jun 2017 22:58:38 -0000
-Message-Id: <160434163887.22617.14759724933796371431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Fri, 23 Jun 2017 23:01:27 -0000
+Message-Id: <160434163897.22617.11632184281935572135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/tags/powerpc-4.12-7
+  - ref: refs/heads/cros-ec-for-4.13
     old: 0000000000000000000000000000000000000000
-    new: ecb933529f03f4025736493ab0ed6c9c4577c99d
+    new: 6e8e6bcda8a5e29ec72ef5fefbfb391623e74557
