@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 23 Jun 2017 08:00:47 -0000
-Message-Id: <160434162614.22617.8320506957858221452@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 23 Jun 2017 08:04:28 -0000
+Message-Id: <160434162625.22617.2261986235128511392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/samsung/defconfig-cleanup
-    old: 0000000000000000000000000000000000000000
-    new: a38371cba67539ce6a5d5324db34bc2ddaf66cc1
+  - ref: refs/heads/perf/urgent
+    old: fb3a5055cd7098f8d1dd0cd38d7172211113255f
+    new: 977282ed17a0213c84d59498a1e3f7088e211470
