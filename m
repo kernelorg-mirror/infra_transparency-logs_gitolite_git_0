@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sat, 24 Jun 2017 03:32:34 -0000
-Message-Id: <160434164109.22617.6538173206864291494@gitolite.kernel.org>
+Date: Sat, 24 Jun 2017 03:33:15 -0000
+Message-Id: <160434164117.22617.8719633221609683919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: chanwoo
 repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/extcon-test
-    old: 01fc0966f0cf8313bfa3eb8469e120de7b0b25ed
-    new: c1e5272429da642a3433e9077f4be28dfd144b13
+  - ref: refs/tags/v4.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
