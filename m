@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Sun, 25 Jun 2017 20:31:04 -0000
-Message-Id: <160434165158.22617.11075785425324764223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
+Date: Sun, 25 Jun 2017 20:39:08 -0000
+Message-Id: <160434165169.22617.12108569120702141162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc-next
 changes:
-  - ref: refs/heads/for-next
-    old: 365609197f61da28689df7711220cedb75d2f095
-    new: 5d5cb55b2743946130b9a50a84071648b75aa2d5
-  - ref: refs/heads/next/arm64
-    old: 3056bfb0d3e2e6fcffa99f37172200bdf4b09ab6
-    new: a1f338f8741365fd5f03ec1954e65b06ac26d60b
+  - ref: refs/heads/master
+    old: c55c5ddedba0c393683910eeeb760903d0d1f827
+    new: 69f579786d2935989ab7005c7b5cdf9f06177689
