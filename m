@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Sat, 24 Jun 2017 23:27:17 -0000
-Message-Id: <160434164591.22617.3232860635961363042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
+Date: Sun, 25 Jun 2017 03:05:13 -0000
+Message-Id: <160434164597.22617.880597904032690883@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: lenb
+repo: pub/scm/linux/kernel/git/lenb/linux
 changes:
-  - ref: refs/heads/master
-    old: 9b2c91fe5245b2aaeb6654c369b36cf2f10cab82
-    new: d076eb5807d08f071708574927397634eff01d0e
+  - ref: refs/heads/turbostat
+    old: a4d41a30141742c4a988dc42695476d7b9f00fbb
+    new: f7d44a8f3fd7f13770470a306a233acbaad5e96d
