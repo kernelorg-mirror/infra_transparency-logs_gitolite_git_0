@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Mon, 26 Jun 2017 18:15:23 -0000
-Message-Id: <160434166163.22617.16914191446816279465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 26 Jun 2017 18:33:28 -0000
+Message-Id: <160434166173.22617.15105243000788464161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/integration-4.13
-    old: 0000000000000000000000000000000000000000
-    new: 09e22317301105bd58c854bd41ccb0d0bbf9f1e5
+  - ref: refs/heads/sa/20170530
+    old: e789c8208a34f9bcf1e4af9c216718dfdb9781b1
+    new: 0000000000000000000000000000000000000000
