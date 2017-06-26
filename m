@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Mon, 26 Jun 2017 16:27:16 -0000
-Message-Id: <160434166074.22617.3149292489195294746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Mon, 26 Jun 2017 16:27:54 -0000
+Message-Id: <160434166081.22617.4932743393466271098@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/v4.11.1-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3719cbf294df8dcf11263dbe4caaa2be5cf6c3a0
+  - ref: refs/heads/next
+    old: 6dff86a30d1475a42d9bc0f0b4bba9b8f51c3776
+    new: fde662d9c3e09ba54273785de4e12628b7bd9de1
