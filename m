@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 26 Jun 2017 12:59:44 -0000
-Message-Id: <160434165808.22617.17429727492589780903@gitolite.kernel.org>
+Date: Mon, 26 Jun 2017 13:01:39 -0000
+Message-Id: <160434165817.22617.10037859215004918744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
   - ref: refs/heads/scmi-test
-    old: f292f4315458174b492fa2dc2f4745275bcff31c
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 87460072dd99df97b892ce8102fc0d132b6de82f
