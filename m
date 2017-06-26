@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Mon, 26 Jun 2017 07:47:44 -0000
-Message-Id: <160434165471.22617.9558651356112103204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Mon, 26 Jun 2017 08:01:48 -0000
+Message-Id: <160434165479.22617.2301818578310207612@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/kvm-arm64/gicv4-kvm
-    old: 6930e5891d9ee6507e03e79a72d419e48c3f89cc
-    new: d4e44d3ea1b3b494475d873d2101ccfa2a879f65
+  - ref: refs/tags/mmotm-2017-06-23-15-03
+    old: 0000000000000000000000000000000000000000
+    new: 9c36ba086e311b55eabc7ecea0b208db0602bf40
