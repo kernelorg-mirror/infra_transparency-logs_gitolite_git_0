@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 27 Jun 2017 13:52:40 -0000
-Message-Id: <160434167409.22617.17027883500042881092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 27 Jun 2017 13:54:54 -0000
+Message-Id: <160434167416.22617.18021956554135642915@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/queue-next
-    old: 61b08cf291d9edce2aea5843f079008c13df1819
-    new: c3007456252a5d4985cd66c6e0eb13d674e22ff2
+  - ref: refs/heads/master
+    old: 5171f65c05af0146366b8a3c2ff5eee123fccdbb
+    new: 6c7e9608b915cbe73ac16ed7ff639071c62f6982
