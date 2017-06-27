@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Tue, 27 Jun 2017 13:25:20 -0000
-Message-Id: <160434167335.22617.12906722333439132171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 27 Jun 2017 13:29:17 -0000
+Message-Id: <160434167342.22617.3090680453756643946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/master
-    old: bdb9665e7df313fffcb34ab1760a732d3a21ed95
-    new: 034ada869882efb9dcd340648bc8bcc9e9a4215e
+  - ref: refs/heads/s390forkvm
+    old: 152c1c8d60ebedce8cc912c12f9be9ceca6c6671
+    new: 62d38fded11a359139a20524e77e4d921c3a5274
