@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 27 Jun 2017 14:11:15 -0000
-Message-Id: <160434167472.22617.10082633576630192134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Tue, 27 Jun 2017 14:13:41 -0000
+Message-Id: <160434167481.22617.1726419966913605404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/linux-4.11.y
-    old: 6763bd5596a3302f2d15120bb2dfbfd97867dd8e
-    new: 1f927f4fb2a3f835e603e5be2507d317fec976f5
+  - ref: refs/tags/mlx5-updates-2017-06-27
+    old: 0000000000000000000000000000000000000000
+    new: 7249f9d06348ea5f2e6183bfe6d26a42b595f902
