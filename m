@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 27 Jun 2017 13:54:54 -0000
-Message-Id: <160434167416.22617.18021956554135642915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 27 Jun 2017 14:01:16 -0000
+Message-Id: <160434167422.22617.14066529010555089906@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 5171f65c05af0146366b8a3c2ff5eee123fccdbb
-    new: 6c7e9608b915cbe73ac16ed7ff639071c62f6982
+  - ref: refs/heads/adv748x/dt
+    old: eb130d9433e9cd5b6b0f33715df18697460012ee
+    new: 515518b209b8b893d6fe8b4e4611af30e1a85472
