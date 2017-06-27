@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 27 Jun 2017 14:51:10 -0000
-Message-Id: <160434167571.22617.14404996099047145731@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Tue, 27 Jun 2017 14:58:46 -0000
+Message-Id: <160434167581.22617.15875654433342421003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/master-pending
-    old: dfe0b52432f6e1bdb6c9d9997696a599ed49215f
-    new: 10925fbe0fb072bfd71de506f53f6f208e37895b
-  - ref: refs/heads/pending
-    old: 20adc153a2e88f208fc6e0cbebb11d520a8b8485
-    new: 21799bbe1b4b068e8734605955b158227eee88fb
+  - ref: refs/heads/eh-reset.v2
+    old: 0000000000000000000000000000000000000000
+    new: d86baf6ad723ebf946f32de44b9ec0137a16f6ed
