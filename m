@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Tue, 27 Jun 2017 02:04:34 -0000
-Message-Id: <160434166706.22617.15359478389360863359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Tue, 27 Jun 2017 02:38:21 -0000
+Message-Id: <160434166718.22617.1070759733633800305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
-  - ref: refs/heads/fixes
-    old: 797625deaedd9a0621376817db2813244b3246e3
-    new: d6bd8194e2867e85ac2de63486d3b83ccfae4e62
+  - ref: refs/heads/master
+    old: 9960f9aa5056c9c27d191a48d0344680ce76723a
+    new: 188bc5a8b3eb869c539e57821ee243e0a0e84095
