@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/iproute2
-Date: Tue, 27 Jun 2017 14:36:36 -0000
-Message-Id: <160434167539.22617.3269825175847714529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 27 Jun 2017 14:37:15 -0000
+Message-Id: <160434167547.22617.7597316845147159749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/iproute2
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/topic/rdmatool-netlink-v1
-    old: 250cf1952965993a9d10d1d2d45814e5ee23e4a8
-    new: c8c7b4ee5d19d561461c4014ade5bb8ea3e51bfd
+  - ref: refs/heads/queue
+    old: 865279c53ca9d88718d974bb014b2c6ce259ac75
+    new: 1a5e1852941d0d8ae98a4b5c769ec998e3708158
