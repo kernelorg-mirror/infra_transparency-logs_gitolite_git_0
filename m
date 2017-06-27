@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Tue, 27 Jun 2017 14:58:46 -0000
-Message-Id: <160434167581.22617.15875654433342421003@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 27 Jun 2017 15:01:59 -0000
+Message-Id: <160434167591.22617.18335818645025047235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/eh-reset.v2
-    old: 0000000000000000000000000000000000000000
-    new: d86baf6ad723ebf946f32de44b9ec0137a16f6ed
+  - ref: refs/heads/fixes
+    old: 1c005f9c129201121ef90bde57c374a4403ccfa6
+    new: 41f1830f5a7af77cf5c86359aba3cbd706687e52
