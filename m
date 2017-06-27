@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 27 Jun 2017 14:03:08 -0000
-Message-Id: <160434167440.22617.725841705168403025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Tue, 27 Jun 2017 14:05:43 -0000
+Message-Id: <160434167449.22617.14231950402745573155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/adv748x/integration-v6
-    old: 0000000000000000000000000000000000000000
-    new: 5543d0b0952615226a8750a159074a6dcd418869
+  - ref: refs/heads/s390forkvm
+    old: 62d38fded11a359139a20524e77e4d921c3a5274
+    new: da72ca4d4090a8ab0e6b0a23682ef42d39d7ae00
