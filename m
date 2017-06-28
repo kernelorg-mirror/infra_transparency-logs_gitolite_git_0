@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 28 Jun 2017 16:53:16 -0000
-Message-Id: <160434169147.22617.9221381615554153740@gitolite.kernel.org>
+Date: Wed, 28 Jun 2017 16:54:50 -0000
+Message-Id: <160434169154.22617.12515906325938234165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/locking/atomics
-    old: c0bc126f97fb929b3ae02c1c62322645d70eb408
-    new: 3f04aae282662e4075b6c3824aa3e1e1dabacd31
+  - ref: refs/heads/locking/core
+    old: 3f04aae282662e4075b6c3824aa3e1e1dabacd31
+    new: fd25d19f6b8da315332bb75936605fb45d3ea981
