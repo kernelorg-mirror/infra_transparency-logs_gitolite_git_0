@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Wed, 28 Jun 2017 09:41:15 -0000
-Message-Id: <160434168751.22617.18444543154267122859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Wed, 28 Jun 2017 10:11:12 -0000
+Message-Id: <160434168758.22617.3834024946268832962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/mlx5-fixes-2017-06-28
+  - ref: refs/tags/iwlwifi-next-for-kalle-2017-06-28
     old: 0000000000000000000000000000000000000000
-    new: 019f4b195af581c82f8d45e79da4858b76e2c25a
+    new: 9c41e94d979ddd70f04eb3450ec193e79ea3691f
