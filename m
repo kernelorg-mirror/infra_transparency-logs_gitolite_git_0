@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Wed, 28 Jun 2017 13:37:44 -0000
-Message-Id: <160434168979.22617.14743525570388167152@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 28 Jun 2017 13:53:31 -0000
+Message-Id: <160434168986.22617.17642517786025411592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/wt-2017-06-28
-    old: 0000000000000000000000000000000000000000
-    new: 8521e168ef83d0298dd724d15ef95a548bff13ac
+  - ref: refs/heads/kvm-arm64/gicv4-kvm
+    old: bcbe1ce47109136fda5a06bdc6c87fc5209defdc
+    new: 23be4071016a70f19c6c987978e3691551c90a13
