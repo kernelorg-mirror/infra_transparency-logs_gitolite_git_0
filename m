@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
-Date: Wed, 28 Jun 2017 07:18:00 -0000
-Message-Id: <160434168610.22617.9957014438980800703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 28 Jun 2017 07:32:06 -0000
+Message-Id: <160434168621.22617.6798357455035889555@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sameo
-repo: pub/scm/linux/kernel/git/sameo/nfc-next
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: f6a5885fc4d68e7f25ffb42b9d8d80aebb3bacbb
-    new: bd751808f9ff5e1822c627f6c4283009e66b2e53
+  - ref: refs/heads/kvm-arm64/gicv4-kvm
+    old: d6d264de8ca1ece84b3d2c92c36f543d8aa96222
+    new: bcbe1ce47109136fda5a06bdc6c87fc5209defdc
