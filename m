@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 28 Jun 2017 12:28:51 -0000
-Message-Id: <160434168905.22617.12878969623469246629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 28 Jun 2017 12:43:48 -0000
+Message-Id: <160434168913.22617.3156486930051782002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: fdd6794ce38ba67b9319d2b566e8985324d724dc
-    new: 29681c0aa740591e29bf62d17f742242ddf6523d
+  - ref: refs/heads/topic/gpd-win-jack-fix
+    old: ba1567819c54e5e8098fd3c018bb6d34dd9ba5f6
+    new: db623b20732d3c0d41175dad6037b97409fcba10
