@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 28 Jun 2017 09:18:05 -0000
-Message-Id: <160434168744.22617.11676891436800548931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 28 Jun 2017 09:41:15 -0000
+Message-Id: <160434168751.22617.18444543154267122859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/v4.14-armsoc/dts32
+  - ref: refs/tags/mlx5-fixes-2017-06-28
     old: 0000000000000000000000000000000000000000
-    new: 1e24ecefc8cebf2d7cf39a4cc5b92ff489d6eee2
-  - ref: refs/heads/v4.14-armsoc/dts64
-    old: 0000000000000000000000000000000000000000
-    new: 72a36fe301881c47d4ddab5bb93f62d315fa0c6b
+    new: 019f4b195af581c82f8d45e79da4858b76e2c25a
