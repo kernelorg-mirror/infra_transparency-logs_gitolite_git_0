@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 28 Jun 2017 22:13:19 -0000
-Message-Id: <160434169820.22617.15172482100124839896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Wed, 28 Jun 2017 22:14:51 -0000
+Message-Id: <160434169828.22617.10944134928024777752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/todo
-    old: c0343afe6cce59e0b240324173675c3b784c53f8
-    new: 525677102b75b490cfb2423a3a0e4f1372294654
+  - ref: refs/heads/20170628-kmod-only
+    old: 0000000000000000000000000000000000000000
+    new: a5d56bf5142fa4f36600c740649d5954a9e359d3
