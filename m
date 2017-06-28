@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Wed, 28 Jun 2017 01:29:01 -0000
-Message-Id: <160434168458.22617.15690339325495673253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 28 Jun 2017 01:53:37 -0000
+Message-Id: <160434168467.22617.12872340764055736258@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/tags/xfs-4.13-merge-1
-    old: 0000000000000000000000000000000000000000
-    new: 3b2240839f3d547c4d2604304d5543655c97627d
+  - ref: refs/tags/mkp-scsi-queue
+    old: 5d005420f95a6054304da2b0f790ac21358fbf1f
+    new: 126ba2f167b7c31cfd34af1003d02e6be3419f26
