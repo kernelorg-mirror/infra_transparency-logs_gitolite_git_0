@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Wed, 28 Jun 2017 18:45:41 -0000
-Message-Id: <160434169256.22617.5759928883820920512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Wed, 28 Jun 2017 18:55:30 -0000
+Message-Id: <160434169264.22617.17473668029404720830@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/for-4.13
-    old: 39fd64ae9f471f2d0aee46c5bc8646e9f2494e64
-    new: 5136f6365ce3eace5a926e10f16ed2a233db5ba9
-  - ref: refs/heads/for-next
-    old: 39fd64ae9f471f2d0aee46c5bc8646e9f2494e64
-    new: 5136f6365ce3eace5a926e10f16ed2a233db5ba9
+  - ref: refs/heads/kspp/usercopy-whitelist/latest
+    old: 25d3811cd9936e86ca8962f1456ca7c1455231d2
+    new: 0a47f566471687a75f6d29cfbd9dc177dc7a334d
