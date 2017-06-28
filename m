@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Wed, 28 Jun 2017 18:17:19 -0000
-Message-Id: <160434169228.22617.13684740998098641945@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Wed, 28 Jun 2017 18:26:29 -0000
+Message-Id: <160434169235.22617.5454661237491489831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/usb-testing
-    old: 0e4b470c0af6df6cd1456ef8482db1d07f14ae33
-    new: fd90f73a9925f248d696bde1cfc836d9fda5570d
+  - ref: refs/heads/for-4.13
+    old: b1ffbf854e0887e2b828b9a3343264453662dec6
+    new: bb6133c54b97cb8cfa7702b0e7c77f3122f5c036
+  - ref: refs/heads/for-next
+    old: 5894b6212dd6b6e38fe01182c56f24b98a47ff0f
+    new: 4ea49e526047484b0c415a6a0f0e14206f3ae5df
