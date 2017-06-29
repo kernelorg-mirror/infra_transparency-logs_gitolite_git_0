@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 29 Jun 2017 15:02:19 -0000
-Message-Id: <160434170459.22617.18223669404325949658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Thu, 29 Jun 2017 15:02:35 -0000
+Message-Id: <160434170466.22617.927740949652957334@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/amlogic/dt64-2
+  - ref: refs/heads/socfpga-4.9.33-ltsi
     old: 0000000000000000000000000000000000000000
-    new: cd84aff1d981bc34ed3166f3071916ca9ceefadf
+    new: ca7d5286863bd53091c260a1924b812d249d1057
