@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 29 Jun 2017 14:21:10 -0000
-Message-Id: <160434170338.22617.3030763275972280715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Thu, 29 Jun 2017 14:21:35 -0000
+Message-Id: <160434170349.22617.9561937086173160642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/tags/v4.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
+  - ref: refs/heads/for-4.13
+    old: 8779d7b57aaee4d57d5dda764414733d59dfd171
+    new: d80210f25ff0050245556bb8ce84d280d8fa4ca7
+  - ref: refs/heads/for-next
+    old: afdf532608ee1b99401665fc83207c95865528d8
+    new: af62e4938e3c9aa578c93f497011cf1083136c4b
