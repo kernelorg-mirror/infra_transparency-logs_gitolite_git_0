@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 29 Jun 2017 10:14:40 -0000
-Message-Id: <160434170010.22617.362577123135688272@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 29 Jun 2017 10:25:47 -0000
+Message-Id: <160434170017.22617.17295488914975205149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/la57/integration
-    old: bcde348c6bad1f359e9f571b1fd1e1faa0408f4c
-    new: fc5de08ea05aebc04949b5491a03e0793b7088b1
+  - ref: refs/heads/for-list/arm_scmi
+    old: 94a51334492bfb242b442b69d34b2f33ed0af12b
+    new: 737c0f0765c588698a6dcc01fbe8202419173b65
