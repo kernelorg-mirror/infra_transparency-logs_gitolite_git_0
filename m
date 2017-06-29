@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 29 Jun 2017 10:28:06 -0000
-Message-Id: <160434170025.22617.11785970887513855663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Thu, 29 Jun 2017 10:28:45 -0000
+Message-Id: <160434170033.22617.13124154409459041314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/master
-    old: 5be69e92ce3821e88d65ffc95e81544558426b94
-    new: 198f1d10c4627a2c12d2e66c537d2dbfea4a6d1e
-  - ref: refs/heads/v1_7_x
-    old: 6d3b96b7dc1d42b652a4c2c64cb578511478764d
-    new: 4f13504b8e0a3c6e48378d13c430c214ef541ee2
+  - ref: refs/heads/pending
+    old: c1935cc9eb6ad1ef8d37519c31616732a55fed4b
+    new: 4f2210ee8498faa3499a927f0a40027ff972ec3a
