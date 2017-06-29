@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 29 Jun 2017 15:01:56 -0000
-Message-Id: <160434170445.22617.6105252707954667599@gitolite.kernel.org>
+Date: Thu, 29 Jun 2017 15:02:03 -0000
+Message-Id: <160434170452.22617.4607343964426465539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
