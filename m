@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Thu, 29 Jun 2017 11:31:43 -0000
-Message-Id: <160434170140.22617.1552430438772509576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 29 Jun 2017 11:34:04 -0000
+Message-Id: <160434170148.22617.1955671261911912148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 050f8e357bd8cbfb84b2d0dcdb824e813694e849
-    new: afeb1a8255638ee28c2f32f23b91c32890ef48dc
+  - ref: refs/heads/adv748x/driver
+    old: 4e4f41206b52946056f1d9700878ceb97a87241d
+    new: 7cf9dedcad2ba142550198721d61ea840115ec58
