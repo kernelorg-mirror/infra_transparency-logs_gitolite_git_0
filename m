@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Thu, 29 Jun 2017 20:22:09 -0000
-Message-Id: <160434171031.22617.639655903196300967@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 29 Jun 2017 20:33:39 -0000
+Message-Id: <160434171039.22617.7861398368508192196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/si_code-demagic-v2
-    old: 0000000000000000000000000000000000000000
-    new: bb78acf9d77b28ba40fd65b8df0212204834e5a6
+  - ref: refs/heads/x86/mm
+    old: 4a06370bcb674af88679a4f2c5c87c3e40688935
+    new: bb43dbc5e09d52c6085dfee65f4f923b3fbcd1d4
