@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 29 Jun 2017 15:17:38 -0000
-Message-Id: <160434170536.22617.6198520544329150310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 29 Jun 2017 15:21:20 -0000
+Message-Id: <160434170547.22617.8221701585449340294@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/la57/integration
-    old: fc5de08ea05aebc04949b5491a03e0793b7088b1
-    new: 95b9ecdba9fd6c969fc1814306bf1a40a9b7940f
+  - ref: refs/heads/actions/arm64
+    old: 0000000000000000000000000000000000000000
+    new: c88cc3ee1b2045ccff904f1187d62fdc3895a532
