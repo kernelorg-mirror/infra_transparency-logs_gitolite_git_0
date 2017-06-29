@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 29 Jun 2017 15:21:20 -0000
-Message-Id: <160434170547.22617.8221701585449340294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Thu, 29 Jun 2017 15:24:01 -0000
+Message-Id: <160434170557.22617.10453599694452970404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/actions/arm64
-    old: 0000000000000000000000000000000000000000
-    new: c88cc3ee1b2045ccff904f1187d62fdc3895a532
+  - ref: refs/heads/for-4.13
+    old: 303abfdf76ea41c228e8b3da73ed3807121a9ca6
+    new: e3efe3db932b55ed34ba32862f568abae32046d0
+  - ref: refs/heads/for-next
+    old: 303abfdf76ea41c228e8b3da73ed3807121a9ca6
+    new: e3efe3db932b55ed34ba32862f568abae32046d0
