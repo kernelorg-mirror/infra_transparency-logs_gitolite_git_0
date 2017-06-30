@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Fri, 30 Jun 2017 19:01:09 -0000
-Message-Id: <160434172439.22617.3498346440211552226@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 30 Jun 2017 19:20:23 -0000
+Message-Id: <160434172450.22617.7445257505624898338@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: f77f9908851ed2fcfa91734e2d69dec62ba25603
-    new: 6644005b599308f6a47df16723ba5ecaadc508df
+  - ref: refs/heads/x86/urgent
+    old: 8eabf42ae5237e6b699aeac687b5b629e3537c8d
+    new: 79298acc4ba097e9ab78644e3e38902d73547c92
