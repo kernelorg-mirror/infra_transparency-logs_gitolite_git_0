@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 30 Jun 2017 09:40:03 -0000
-Message-Id: <160434171582.22617.1952913203219248479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Fri, 30 Jun 2017 09:50:18 -0000
+Message-Id: <160434171591.22617.4751504106037177463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/tags/v4.12-rc7
+  - ref: refs/tags/mmotm-2017-06-29-16-41
     old: 0000000000000000000000000000000000000000
-    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
+    new: ded627cc1a30c33275611dbf5b44841c4f180910
