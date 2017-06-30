@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 30 Jun 2017 02:42:18 -0000
-Message-Id: <160434171276.22617.2304308423419326859@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 30 Jun 2017 03:18:08 -0000
+Message-Id: <160434171287.22617.16133139120633506780@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/uaccess-work.iov_iter
-    old: 0000000000000000000000000000000000000000
-    new: ea93a426af164d346a0b4fe0836143bf32177330
+  - ref: refs/heads/ftrace/urgent
+    old: 1f7e4597c6193c61ac4366fcb7dd42efef3a4876
+    new: 9e52b32567126fe146f198971364f68d3bc5233f
