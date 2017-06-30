@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 30 Jun 2017 17:04:45 -0000
-Message-Id: <160434172260.22617.3156907546466754897@gitolite.kernel.org>
+Date: Fri, 30 Jun 2017 17:05:18 -0000
+Message-Id: <160434172269.22617.6919772448274878602@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/topic/constify-constraints
-    old: 5107fe0c2c830a2801e68d401bacdedd514e1543
+  - ref: refs/heads/topic/core-fixes
+    old: f65e0d299807d8a11812845c972493c3f9a18e10
     new: 0000000000000000000000000000000000000000
