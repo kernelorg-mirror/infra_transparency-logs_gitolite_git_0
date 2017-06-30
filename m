@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Fri, 30 Jun 2017 21:21:16 -0000
-Message-Id: <160434172513.22617.13204762938440530612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Fri, 30 Jun 2017 21:24:52 -0000
+Message-Id: <160434172520.22617.11599292842622465520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: 3c2bfbaadff6e0c257bb6b16c9c97f43618b13dc
-    new: b4df2e3537bef7d867338063da56b557c50f68f2
-  - ref: refs/heads/v4.14-armsoc/dts64
-    old: 5b3597a77addaaac084579a0f9b16a44b91ea095
-    new: 60ff6fa3a1a6814f61f820c971f98ca50d6f2cc1
+  - ref: refs/heads/for-next
+    old: 64601cb1343f1b740aa7a612a1aec778a8163445
+    new: 4d1707c1c6901906707b9419cac8d9c84bc17d88
