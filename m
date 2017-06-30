@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 30 Jun 2017 10:02:31 -0000
-Message-Id: <160434171633.22617.12686142843891664901@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Fri, 30 Jun 2017 10:04:35 -0000
+Message-Id: <160434171641.22617.2508313069075262772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/tags/powerpc-4.12-8
+  - ref: refs/tags/iwlwifi-next-for-kalle-2017-06-30
     old: 0000000000000000000000000000000000000000
-    new: 97342c1c6ed3d48103d84757b913baff39b467cf
+    new: 16c049c22041dfa0c3f0cd96ff29465ec491288e
