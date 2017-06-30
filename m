@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 30 Jun 2017 12:15:14 -0000
-Message-Id: <160434171847.22617.13664458911953545691@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 30 Jun 2017 12:20:16 -0000
+Message-Id: <160434171862.22617.17718434364003502712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: da8b14e45c8b8234cb9a609c947f7e4d15f8dbef
-    new: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+  - ref: refs/heads/topic/core
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/graph
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/rk5670
+    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
+    new: 0000000000000000000000000000000000000000
