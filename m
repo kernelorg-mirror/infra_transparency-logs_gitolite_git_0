@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 30 Jun 2017 09:00:24 -0000
-Message-Id: <160434171508.22617.9490738706499929196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 30 Jun 2017 09:00:50 -0000
+Message-Id: <160434171515.22617.5701403198553746897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/renesas-fixes-for-v4.13
-    old: fe580248b1d6dcc5d2a60e97c94b893aab401986
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: dba9b7b6ca1af60fd21137c18795a81a5652c5ae
+    new: 0a6f0600efc3df0179a33188c30b5026bd9d1c27
+  - ref: refs/heads/master
+    old: c65de02bb9d10da8e0629b462bee39281771c727
+    new: eb64885c38a854474382844592d9539091da892d
