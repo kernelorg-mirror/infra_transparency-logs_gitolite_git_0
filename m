@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Sat, 01 Jul 2017 11:27:49 -0000
-Message-Id: <160434173650.22617.1886237009892170084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 01 Jul 2017 12:07:09 -0000
+Message-Id: <160434173661.22617.14946218211487862834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/tags/gpio-v4.12-4
-    old: 0000000000000000000000000000000000000000
-    new: a946eafa053898fdd08989f23d0b98e26e4bda94
+  - ref: refs/heads/testing
+    old: 5648ac7751378688d807829471f0788c01442933
+    new: 397a634dc1c0479bb37c2ff9ea00aa2e663a38cc
