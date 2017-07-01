@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sat, 01 Jul 2017 16:50:02 -0000
-Message-Id: <160434173835.22617.1384087894163550409@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Sat, 01 Jul 2017 16:57:04 -0000
+Message-Id: <160434173846.22617.5279653939446359411@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/mq-inflight
-    old: 0a5c0f7dd9ec4fb72e56cb3f30e1927a06650fa2
-    new: 87f73ef2b9edb6834001df8f7cb48c7a116e8cd3
+  - ref: refs/heads/si_code-demagic-v3
+    old: 0000000000000000000000000000000000000000
+    new: 0a8ef89e0a72dbdb1c6f35f97629e9eb0bf6aee3
