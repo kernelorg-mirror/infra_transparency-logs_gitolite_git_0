@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
-Date: Sat, 01 Jul 2017 03:17:06 -0000
-Message-Id: <160434173504.22617.5781759404514778419@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Sat, 01 Jul 2017 04:50:02 -0000
+Message-Id: <160434173513.22617.8177984073083558736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: evalenti
-repo: pub/scm/linux/kernel/git/evalenti/linux-soc-thermal
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/linus
-    old: f19b1a1735f7453c35031ed5ca3883f20176dde6
-    new: 1fe3854a83b580727c9464b37b62ba77ead1d6f6
+  - ref: refs/heads/mq-inflight
+    old: 0000000000000000000000000000000000000000
+    new: b519f71bc68aa9b87168707e6da12b5bd6a96ddc
