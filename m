@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Sun, 02 Jul 2017 16:50:02 -0000
-Message-Id: <160434174301.22617.10139027277819971595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Sun, 02 Jul 2017 17:21:59 -0000
+Message-Id: <160434174311.22617.14727835099994649626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: c0a0c7a4e1200bfea439b9444e6d6b4bede9db23
-    new: e18aca0236a2dac4a134ace4685e97ad09d3605b
+  - ref: refs/tags/v4.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
+  - ref: refs/tags/v4.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
+  - ref: refs/tags/v4.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
