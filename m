@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Sun, 02 Jul 2017 23:51:47 -0000
-Message-Id: <160434174706.22617.10701415263692859298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 02 Jul 2017 23:52:16 -0000
+Message-Id: <160434174716.22617.7703512501475334724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/next
-    old: d0eebbbf7512674da03f0f79b1de093bf068d2a9
-    new: 7a2870cf61619105c9adcf959502dab73c049fc6
+  - ref: refs/heads/master
+    old: bcdb239b456265b927a809c4078f0a1f433a6e18
+    new: a5192c52377e6d283abb5dcd5d25d65bf2316f62
