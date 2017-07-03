@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 03 Jul 2017 10:18:41 -0000
-Message-Id: <160434175780.22617.654009815380884991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 03 Jul 2017 10:23:46 -0000
+Message-Id: <160434175789.22617.8930817083536034077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/samsung-clk-test
-    old: 2ea659a9ef488125eb46da6eb571de5eae5c43f6
-    new: 6f7da290413ba713f0cdd9ff1a2a9bb129ef4f6c
+  - ref: refs/heads/irq/irqchip-4.13
+    old: ca38701935138a4aba7dd9e4daf21e13a4663f43
+    new: deddc1b5df08167fa5652a1f69d3c51039f896da
