@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 03 Jul 2017 14:50:19 -0000
-Message-Id: <160434176412.22617.5752367772123363589@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 03 Jul 2017 14:50:42 -0000
+Message-Id: <160434176422.22617.580627988239949582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/armsoc-dt64
-    old: 527c1fc16ea7098d8287b8411fc0570908c61ae7
-    new: 3781fbdbdf6218ffea503301e449897ad1c2b808
+  - ref: refs/heads/master
+    old: 9ade110a25d23db80b72682fd30a4a6098bfc3c0
+    new: 8ff808c8822b7185a5ce0c0331c1445269b10457
