@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Mon, 03 Jul 2017 17:18:02 -0000
-Message-Id: <160434176673.22617.15892513057577455997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
+Date: Mon, 03 Jul 2017 17:28:16 -0000
+Message-Id: <160434176681.22617.18281264613838756452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: krzk
+repo: pub/scm/linux/kernel/git/pinctrl/samsung
 changes:
-  - ref: refs/heads/for-next
-    old: bfa953d336cdd713f6968c85ca820ef22333dc35
-    new: 7bb5a650f3471e4052e1692b29b0f3d3ca099c47
+  - ref: refs/heads/master
+    old: 41f1830f5a7af77cf5c86359aba3cbd706687e52
+    new: 6f7da290413ba713f0cdd9ff1a2a9bb129ef4f6c
