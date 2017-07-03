@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 03 Jul 2017 13:34:21 -0000
-Message-Id: <160434176275.22617.7644376464724465811@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Mon, 03 Jul 2017 13:39:50 -0000
+Message-Id: <160434176281.22617.5192980711951467610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: 92905e331aea278665c4b27fbb13c4547a8bcbb0
-    new: 45949a8fd1dfe62289359ae6e71bbb3fc45afeeb
+  - ref: refs/heads/for-linus
+    old: dac8bbbae1d0ccba96402d25deeed3a2e87992c6
+    new: a5707eef798b57ff5a2e56fca435dff616019b7e
