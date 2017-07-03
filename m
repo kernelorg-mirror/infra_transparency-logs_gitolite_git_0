@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Mon, 03 Jul 2017 16:37:23 -0000
-Message-Id: <160434176624.22617.6537229884561818310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Mon, 03 Jul 2017 16:41:37 -0000
+Message-Id: <160434176630.22617.3514043338606726255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/perf/core
-    old: 23acd3e1a0a377cf3730ccb753aa1fdc50378396
-    new: f9a4297945a99b47f92b111b5b1802a3b295a1a7
+  - ref: refs/tags/regmap-v4.13
+    old: 0000000000000000000000000000000000000000
+    new: e8e3d431678e1876c32e031293f2ec11a75ba20c
