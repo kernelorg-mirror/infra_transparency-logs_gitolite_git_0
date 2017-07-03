@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 03 Jul 2017 16:13:25 -0000
-Message-Id: <160434176601.22617.3669224731903532557@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 03 Jul 2017 16:26:10 -0000
+Message-Id: <160434176609.22617.13939066520430906812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/v4.12/scmi
-    old: 84bab5cfc0d954772ddfeb4731dc54f31642eb9b
-    new: acb43a0891cf5700bddccba9cdce5d1c08701dc6
+  - ref: refs/heads/adv748x/driver
+    old: 7cf9dedcad2ba142550198721d61ea840115ec58
+    new: 3284adc2c4e46216f95259d8b09ebf5b95223c31
