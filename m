@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 03 Jul 2017 13:21:41 -0000
-Message-Id: <160434176242.22617.11869943477348982569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 03 Jul 2017 13:32:56 -0000
+Message-Id: <160434176253.22617.4992733102234795465@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/next
-    old: afafd0ad5eee43c1912802a4d64c013ecce935e0
-    new: 885f5f5cf574074b269f2f6fc3ac77768dfd8d40
+  - ref: refs/heads/linux-3.18.y
+    old: 985c6fe6e0357c79642bc506f15932983571ce93
+    new: 9b43c69eb003c908dab6c6385cdfd7449961753a
