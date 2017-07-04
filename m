@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Tue, 04 Jul 2017 15:20:47 -0000
-Message-Id: <160434177793.22617.14856947344889926456@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 04 Jul 2017 15:24:30 -0000
+Message-Id: <160434177800.22617.1836489309009324527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/scsi-misc
-    old: b58396ba36c60342baaef08b67b48da33032937c
-    new: a3fdb2d9d93bb2218e5c519dfa38fdfe122deccd
+  - ref: refs/heads/for-linus
+    old: 818a23e3882b1bf65d1719e407be04716e69a4d5
+    new: fc18282cdcba984ab89c74d7e844c10114ae0795
+  - ref: refs/heads/for-next
+    old: 818a23e3882b1bf65d1719e407be04716e69a4d5
+    new: fc18282cdcba984ab89c74d7e844c10114ae0795
+  - ref: refs/heads/master
+    old: acb2dca4b892dd658eec80334dbfec897365c1ba
+    new: e41ade67e1eb2b117f5b1c38bb9ee275b1bdb55c
