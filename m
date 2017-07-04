@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 04 Jul 2017 07:30:42 -0000
-Message-Id: <160434177238.22617.313681863518964328@gitolite.kernel.org>
+Date: Tue, 04 Jul 2017 07:30:52 -0000
+Message-Id: <160434177246.22617.17706050726603171819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/vt_copy_cleanup_tag
-    old: 9f0327582ce0d4617fb75f49c82341d2a9f23988
+  - ref: refs/heads/vt_copy_cleanup
+    old: f8564c93e0907651e21d586920e629227bb0d024
     new: 0000000000000000000000000000000000000000
