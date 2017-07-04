@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/vminstall
-Date: Tue, 04 Jul 2017 14:59:33 -0000
-Message-Id: <160434177756.22617.7495731979655168221@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Tue, 04 Jul 2017 15:10:08 -0000
+Message-Id: <160434177765.22617.13501498827233853430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/vminstall
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 520cbaceeedda6413e26e3d051c9374408d651bb
-    new: 344cc5364fb78c552c24bb8e9ba598c20062abb4
+  - ref: refs/tags/regulator-v4.13
+    old: 0000000000000000000000000000000000000000
+    new: cd3f6414389b431ad69ed929649b4cfb978babdb
