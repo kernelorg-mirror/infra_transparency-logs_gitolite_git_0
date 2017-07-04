@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/iproute2
-Date: Tue, 04 Jul 2017 07:54:30 -0000
-Message-Id: <160434177353.22617.9846635331286467643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 04 Jul 2017 07:58:59 -0000
+Message-Id: <160434177364.22617.11259180750783874012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/iproute2
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/topic/rdmatool-netlink-v3
-    old: 0000000000000000000000000000000000000000
-    new: 3fdfdbc7c23c1d7bd51948d13e0dac55fce2e68f
+  - ref: refs/heads/master
+    old: 8abe44bfd5d39a1508c9f40b1aa05d4d682070f8
+    new: 272ca519104230e0bbf2e6050604b55776bab0cc
