@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 04 Jul 2017 23:40:00 -0000
-Message-Id: <160434178113.22617.6767725216814004047@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 04 Jul 2017 23:53:34 -0000
+Message-Id: <160434178122.22617.8640113471065147795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/arm64-gcm
-    old: 7cf35d8db6747580d0f2147498e1aee0757bd656
-    new: ba29ada165968419753233872ed25294e90ee4c7
+  - ref: refs/heads/for-viro
+    old: d4ad0db56824464571866e4e5ea9bb3b28b7abf2
+    new: c93a184a9a4727a6280dd78209500915a8b3fe50
