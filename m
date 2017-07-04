@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 04 Jul 2017 15:10:08 -0000
-Message-Id: <160434177765.22617.13501498827233853430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Tue, 04 Jul 2017 15:12:32 -0000
+Message-Id: <160434177774.22617.9704458043164137585@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/tags/regulator-v4.13
-    old: 0000000000000000000000000000000000000000
-    new: cd3f6414389b431ad69ed929649b4cfb978babdb
+  - ref: refs/heads/sparse-next
+    old: d8925f125ee8b1cc6eb29f43312b81f3f859374d
+    new: feff6319efa07b81fe30cf09dc3e53cc69813791
