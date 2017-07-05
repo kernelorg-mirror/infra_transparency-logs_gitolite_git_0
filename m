@@ -1,70 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 05 Jul 2017 12:57:40 -0000
-Message-Id: <160434178773.22617.229790425567591134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 05 Jul 2017 13:13:08 -0000
+Message-Id: <160434178783.22617.10566181817552858837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/gfs2-4.13.fixes
+  - ref: refs/heads/dt-for-v4.14
+    old: 8a4aa97e229328cc9220ced004f6ef1627a1674b
+    new: 49708260e90636db2761b5a8ce677d78dbbdcb4a
+  - ref: refs/tags/renesas-devel-20170705-v4.12
     old: 0000000000000000000000000000000000000000
-    new: 1bd53dce1ba60de0e2eca3118283d1c2e0476017
-  - ref: refs/tags/next-20170522
+    new: d5b35d013f9488e80448340dfedf960b444ee3e1
+  - ref: refs/heads/soc-for-v4.14
     old: 0000000000000000000000000000000000000000
-    new: d5a5e8271ad891698464820fe004d11f701aeb62
-  - ref: refs/tags/next-20170526
-    old: 0000000000000000000000000000000000000000
-    new: d15ade1ff30820187c63a581da8967c15741ba89
-  - ref: refs/tags/next-20170602
-    old: 0000000000000000000000000000000000000000
-    new: 47b37d3a1da657e4c024b95acd0c531389684e09
-  - ref: refs/tags/next-20170609
-    old: 0000000000000000000000000000000000000000
-    new: 570f265f3767ce8c5e421d1472894c3bfffcf636
-  - ref: refs/tags/next-20170620
-    old: 0000000000000000000000000000000000000000
-    new: bbf35a715a1069170c923bf52f9a2480413f8f70
-  - ref: refs/tags/next-20170621
-    old: 0000000000000000000000000000000000000000
-    new: 2433ea7b7f38342660cbaf0d7b5b86896820415f
-  - ref: refs/tags/next-20170627
-    old: 0000000000000000000000000000000000000000
-    new: c950ad93d67e4ddc6b37c8916b124fb721a2db72
-  - ref: refs/tags/next-20170630
-    old: 0000000000000000000000000000000000000000
-    new: 3ed829aeacb2170e2950f042abaf9ff9a27d0a51
-  - ref: refs/tags/next-20170703
-    old: 0000000000000000000000000000000000000000
-    new: 73d4f63ee3381bf3073d9e27883873ab827ae06b
-  - ref: refs/tags/next-20170705
-    old: 0000000000000000000000000000000000000000
-    new: 771a367a767a0a7104f20466fec239b7f36a7926
-  - ref: refs/tags/v4.12
-    old: 0000000000000000000000000000000000000000
-    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
-  - ref: refs/tags/v4.12-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 3cf38b2cdc0a6452d9a51c13840cefde4fce6cd7
-  - ref: refs/tags/v4.12-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 93e7baa205eab1fca25218d69af4adffae994524
-  - ref: refs/tags/v4.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
-  - ref: refs/tags/v4.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 38bb76c574be09462e64875f160d9189b84a0660
-  - ref: refs/tags/v4.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
-  - ref: refs/tags/v4.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
-  - ref: refs/tags/v4.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
+    new: f6fd51ae5dd297ddeea3595dc57181774922c6ef
