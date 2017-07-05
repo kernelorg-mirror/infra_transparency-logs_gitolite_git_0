@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 05 Jul 2017 18:52:53 -0000
-Message-Id: <160434179123.22617.2201826734239818922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Wed, 05 Jul 2017 18:55:52 -0000
+Message-Id: <160434179132.22617.7409808948701127337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/v3.10-rt
-    old: 6e9f736c520a43451cddc0eaa4876c476f9bbd68
-    new: 2391e2bc288ee59e34e4e0eb695b86a89a228445
+  - ref: refs/heads/master
+    old: 9705596d08ac87c18aee32cc97f2783b7d14624e
+    new: 19964541c23156cc8f814a2137df6b833ccdbf12
+  - ref: refs/heads/test-merge-for-4.13
+    old: 0000000000000000000000000000000000000000
+    new: 7cb6e90379f2ca2b36d8f13f47c9b5ffb35a49cc
