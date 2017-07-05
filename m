@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 05 Jul 2017 08:35:05 -0000
-Message-Id: <160434178435.22617.2917231014309572736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Wed, 05 Jul 2017 08:41:40 -0000
+Message-Id: <160434178446.22617.16299555412500149962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/omap-for-v4.13/mmc-regulator
+  - ref: refs/heads/ch/git-2-13-2
     old: 0000000000000000000000000000000000000000
-    new: b24c036715bdf03bd54d5d21c82ded720702cd03
+    new: 4ddfc17f0e8fa02652695cb212eb371eb6122e10
