@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Wed, 05 Jul 2017 16:23:51 -0000
-Message-Id: <160434178981.22617.15806519017963304335@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 05 Jul 2017 16:39:20 -0000
+Message-Id: <160434178990.22617.10958757394832943876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/la57/boot-switching/v2
-    old: bbebf0052a8dbcac5206d6aa2d29f8b1301157f2
-    new: 9b7fd0d65ade88e91090fa375e9fba039607c2b0
+  - ref: refs/heads/sh/queues-4-multiqueue-wip
+    old: e893f9925679ce1dcc5b9e366fd700ccfc069cdd
+    new: 653bc6b74f0f1c70c7ace75427ce6555c465429f
