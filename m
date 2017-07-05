@@ -1,22 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 05 Jul 2017 13:14:08 -0000
-Message-Id: <160434178794.22617.15401345066525308686@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Wed, 05 Jul 2017 13:22:42 -0000
+Message-Id: <160434178803.22617.7598056274703217382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.14
-    old: 017012adf647b0e3f4df9559a3ac7f5f3ac29dbe
-    new: e6e5818a051c6d73da07223a4ccf1cf5d80569fd
-  - ref: refs/heads/devel
-    old: 14e94f0aa29262baee44f17e37f4c7b91438bd1e
-    new: d9a33fd9225c305a4041cdbca18be0f18c1f621c
-  - ref: refs/tags/v4.12
+  - ref: refs/heads/master
+    old: d9b1b8e350adbaf97713ce50b044f1c63d6a98cf
+    new: dfd15a80b40edfc85ad71189a6f7e797bc269af3
+  - ref: refs/remotes/origin/master
+    old: d9b1b8e350adbaf97713ce50b044f1c63d6a98cf
+    new: dfd15a80b40edfc85ad71189a6f7e797bc269af3
+  - ref: refs/remotes/public/master
+    old: 9f9e373b17f1bc7363cc43aff0ad024eae0c5c36
+    new: d9b1b8e350adbaf97713ce50b044f1c63d6a98cf
+  - ref: refs/tags/v3.5.5
     old: 0000000000000000000000000000000000000000
-    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
+    new: 0a02db48c80fa3e91d59aa94d526654a030cb0ab
