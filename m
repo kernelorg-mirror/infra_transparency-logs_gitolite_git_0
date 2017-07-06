@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 06 Jul 2017 20:18:54 -0000
-Message-Id: <160434181022.22617.14077003160661305345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 06 Jul 2017 20:24:46 -0000
+Message-Id: <160434181032.22617.17313723593265713973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: 19964541c23156cc8f814a2137df6b833ccdbf12
-    new: 9b51f04424e17051a89ab32d892ca66b2a104825
+  - ref: refs/heads/spin_unlock_wait_no.2017.07.06a
+    old: 0000000000000000000000000000000000000000
+    new: ea33004f7e4cc1a047efae63bf7f213acf25ef2a
