@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 06 Jul 2017 10:13:51 -0000
-Message-Id: <160434180359.22617.14249634399710164762@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 06 Jul 2017 10:13:56 -0000
+Message-Id: <160434180370.22617.6411457096499297280@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/timers/cntfrq-trap
-    old: 2e5ad76c71bd114448803a5ee0b8c55928e640a2
-    new: 629318e3e9f435ab2f089a6c9872f1c86377c810
+  - ref: refs/heads/adv748x/driver
+    old: 3284adc2c4e46216f95259d8b09ebf5b95223c31
+    new: 7ce1f6aac00cd9c7d503412a7aab6655abb8c340
