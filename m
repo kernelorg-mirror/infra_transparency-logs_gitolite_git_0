@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Thu, 06 Jul 2017 15:42:11 -0000
-Message-Id: <160434180733.22617.11565615090612427545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 06 Jul 2017 15:46:41 -0000
+Message-Id: <160434180744.22617.1238553600135001650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/objtool-sibling-fix
-    old: 0000000000000000000000000000000000000000
-    new: 143dd2403eecd2a7c0391e511711d4f87865306c
+  - ref: refs/heads/master
+    old: c644bd79c0a782045f58d3dffebaf3d3154e32bf
+    new: f630c38ef0d785101363a8992bbd4f302180f86f
