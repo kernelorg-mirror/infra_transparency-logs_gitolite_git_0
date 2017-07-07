@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Fri, 07 Jul 2017 19:16:21 -0000
-Message-Id: <160434182332.22617.4492875627430007216@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 07 Jul 2017 19:23:25 -0000
+Message-Id: <160434182343.22617.18281737549353007972@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/dev
-    old: 6d237e2828fa7f1f8b5e6ab6fa47283826b5e079
-    new: 4aa1d70e8e7767712733dc79147030aa682ee9ef
+  - ref: refs/heads/spin_unlock_wait_no.2017.07.07a
+    old: 0000000000000000000000000000000000000000
+    new: 484869b794626bfba703a1ffa5d68743e3dd25e8
