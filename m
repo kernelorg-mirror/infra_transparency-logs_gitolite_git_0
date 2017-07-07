@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 07 Jul 2017 19:23:25 -0000
-Message-Id: <160434182343.22617.18281737549353007972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Fri, 07 Jul 2017 19:25:23 -0000
+Message-Id: <160434182351.22617.7468914027719651427@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/spin_unlock_wait_no.2017.07.07a
-    old: 0000000000000000000000000000000000000000
-    new: 484869b794626bfba703a1ffa5d68743e3dd25e8
+  - ref: refs/heads/next
+    old: 87c91d44cea47aad58dc7b87e9bfed1563aeabb1
+    new: a9c46e097be495732ddb19ee1f57e62e5b35db6c
+  - ref: refs/heads/pu
+    old: 7724185c717526d70b0ddf58ba22e1ebe21f0bd0
+    new: 41177dd52598dc67a6cd8d0bae065efca480d952
