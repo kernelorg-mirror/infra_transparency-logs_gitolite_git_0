@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 07 Jul 2017 16:48:32 -0000
-Message-Id: <160434182148.22617.15582489625476913213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 07 Jul 2017 16:56:03 -0000
+Message-Id: <160434182155.22617.13660427875372795327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-curr
-    old: c0bc126f97fb929b3ae02c1c62322645d70eb408
-    new: fdb2ea541f30b3c5b8d3afbb5960db040584148b
+  - ref: refs/heads/arm64-gcm
+    old: e70c0ad39564ad6430dab4ac6986f5d5d3cfbecf
+    new: 12dbfc98d19266d46e60faf8378212bc4013c162
