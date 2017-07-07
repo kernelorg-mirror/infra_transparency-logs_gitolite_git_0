@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 07 Jul 2017 09:23:22 -0000
-Message-Id: <160434181692.22617.13973301545058104913@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 07 Jul 2017 09:24:16 -0000
+Message-Id: <160434181701.22617.16886536667609656929@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/sh/queues-4-multiqueue-wip
-    old: c3b61d23d4fdb4c82d73c888f94d6a617672ca3e
-    new: 1ee8dceb0d8ee811ad4ccd09eb59c2c04c6c1095
+  - ref: refs/tags/gpio-v4.13-1
+    old: 0000000000000000000000000000000000000000
+    new: 65b69a94f4130143bfb8d4e995b875ae35d993f3
