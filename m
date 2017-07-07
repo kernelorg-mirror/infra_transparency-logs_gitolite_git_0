@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 07 Jul 2017 01:48:12 -0000
-Message-Id: <160434181289.22617.668702692998827422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 07 Jul 2017 01:50:54 -0000
+Message-Id: <160434181299.22617.5662338321304082342@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/jd/no-inline
-    old: 0000000000000000000000000000000000000000
-    new: ba755c05146c1845cf55da139da44ac2f27cfc65
+  - ref: refs/tags/clk-for-linus
+    old: 5cab9e03cde3bba4856f691b6bdd7491570f9500
+    new: 2024f393cecf2c3a2eb1ea0977462c503f8c92cd
