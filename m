@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Sat, 08 Jul 2017 01:14:36 -0000
-Message-Id: <160434182540.22617.16282891688025525417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Sat, 08 Jul 2017 01:58:51 -0000
+Message-Id: <160434182550.22617.4366086771271529648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/work.mount
+  - ref: refs/heads/xfs-4.13-merge
+    old: 2192b0baea395274ffcd38ec70e284389e3c243d
+    new: cd87d867920155911d0d2e6485b769d853547750
+  - ref: refs/tags/xfs-4.13-merge-5
     old: 0000000000000000000000000000000000000000
-    new: 458bf0eaf7b8bf3fee4b7830085e552f311c5f1c
+    new: ab330bd5fc1a4f92b4713f6a0cc1faaf25aacfef
