@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Sat, 08 Jul 2017 15:02:34 -0000
-Message-Id: <160434183144.22617.9250602526622224358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Sat, 08 Jul 2017 15:55:52 -0000
+Message-Id: <160434183155.22617.9562535454450291533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/test-ptrlist
-    old: 0000000000000000000000000000000000000000
-    new: e9f254604c48814ac36ad9aaed7a752473dce8df
+  - ref: refs/heads/orc
+    old: d708abf298351e2930eb421526f4303c8de5495a
+    new: b14531deedb5e73497488712ba494cc36089c7ef
