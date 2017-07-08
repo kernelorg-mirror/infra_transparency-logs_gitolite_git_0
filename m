@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 08 Jul 2017 13:56:58 -0000
-Message-Id: <160434183092.22617.1252287071109225325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 08 Jul 2017 13:56:46 -0000
+Message-Id: <160434183101.22617.7750198141612428291@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/irq-urgent-for-linus
-    old: 9f93d87cba63e3d18629261243b1f633519eabb5
-    new: c5c601c4295f89368f4a304cb3ae4aebdf80db22
+  - ref: refs/heads/v4.13-merge
+    old: 085f0ab39ee7e4c607b61e0aa312b39e2c4b931f
+    new: 311244867ccc580e2fbaca6009903b81e4ceb2f9
