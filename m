@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Sat, 08 Jul 2017 03:17:52 -0000
-Message-Id: <160434182576.22617.137565156060630969@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Sat, 08 Jul 2017 03:57:16 -0000
+Message-Id: <160434182582.22617.1323218495334292984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 961ae1d83d055a4b9ebbfb4cc8ca62ec1a7a3b74
-    new: da029c11e6b12f321f36dac8771e833b65cec962
+  - ref: refs/heads/kspp/setuid-rlimits/secureexec
+    old: 0000000000000000000000000000000000000000
+    new: 9c4d0b21d38d36ae01209169ef7326b75d7fc518
