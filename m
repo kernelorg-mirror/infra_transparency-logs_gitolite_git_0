@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Sun, 09 Jul 2017 18:15:06 -0000
-Message-Id: <160434183757.22617.847926505441211586@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 09 Jul 2017 18:25:50 -0000
+Message-Id: <160434183768.22617.1369185922976376407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/ps3-queue-v2.6.30.9
-    old: e58b1adbc154771382510f55511816ba22911aa3
-    new: 3479434db522e0d962a7f97735d465f85c59cd03
+  - ref: refs/heads/master
+    old: 19bf2e0ef18ec8a7284ecc83459a2664cb885cd5
+    new: 2b976203417cf033079e0be30cae5f41d88e385e
