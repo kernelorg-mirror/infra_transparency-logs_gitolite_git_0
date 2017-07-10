@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 10 Jul 2017 11:44:11 -0000
-Message-Id: <160434184135.22617.1107846992717749741@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 10 Jul 2017 11:59:37 -0000
+Message-Id: <160434184146.22617.15182742868026870862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/fix-uio
+  - ref: refs/heads/v4.13-armsoc-tmp/dts32-fixes
     old: 0000000000000000000000000000000000000000
-    new: c43aeb198048f64abda8655fdcdebe71cf1877ba
+    new: c79c22d764590a82fe09bacb93dcbd4f2161caf2
