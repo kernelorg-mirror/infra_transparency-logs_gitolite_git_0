@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 10 Jul 2017 18:47:09 -0000
-Message-Id: <160434184934.22617.5749356200356949393@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 10 Jul 2017 18:50:02 -0000
+Message-Id: <160434184942.22617.5260283264105374192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
   - ref: refs/heads/for-linus
-    old: 9263c4536a9d420646d9c14a4735182b3882530f
-    new: 6f7da290413ba713f0cdd9ff1a2a9bb129ef4f6c
+    old: 459bd0dc3935d5bb04a7bc92c1a6b1a24897e0f7
+    new: b222dd2fdd53a40dd8f1d3082ae98e52883cce0d
   - ref: refs/heads/for-next
-    old: 3686c6eae48a87ae1fdbb13db5261ca6c1b7941c
-    new: 631eedfa30d7a7504fc3c795081fcf37884d19d3
+    old: 3469a9d944a819c2eb1e2a9abe0b05674c14f6d9
+    new: 77f6443444259c4bac00e34549feae9b03d9011c
