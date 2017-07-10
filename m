@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Mon, 10 Jul 2017 08:04:12 -0000
-Message-Id: <160434184029.22617.13603064646663175647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 10 Jul 2017 08:45:31 -0000
+Message-Id: <160434184038.22617.17756110654055924753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 1c8792f1ae7fa38cf1d4418ad99c207f65dfdb1a
-    new: 62f3e715972686670df030c1b0770c4527e40d9d
+  - ref: refs/heads/arm64-gcm
+    old: 209f3babb1da346ae829cd249d7d1503f5d0674c
+    new: d76a2a184ec3f6ad648b282ab0c9e90c4a6b4041
