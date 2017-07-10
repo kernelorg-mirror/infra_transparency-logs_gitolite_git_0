@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Mon, 10 Jul 2017 21:00:13 -0000
-Message-Id: <160434185052.22617.12788223720239274351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Mon, 10 Jul 2017 21:07:19 -0000
+Message-Id: <160434185059.22617.14741700086563951033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/master
-    old: db1b5ccd27a37840af5c868f82f36d5d33430b96
-    new: a91ab911df51ac364e594d5950ed508d91091498
+  - ref: refs/heads/pci/host-keystone
+    old: 0000000000000000000000000000000000000000
+    new: c8f8328b30a450194d0ca018061103f848eb42ee
