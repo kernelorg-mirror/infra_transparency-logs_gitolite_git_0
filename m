@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 10 Jul 2017 13:35:30 -0000
-Message-Id: <160434184278.22617.11256045384011658283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 10 Jul 2017 13:47:07 -0000
+Message-Id: <160434184285.22617.18131211075318282072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/tags/nowait-aio-btrfs-fixup-tag
-    old: 0000000000000000000000000000000000000000
-    new: 32fee840d3d94a2af464fe6dffd24d3bc41e3518
+  - ref: refs/heads/work.siginfo
+    old: afd3004ae07b37b5274e6ceeace600371d942d24
+    new: 269e18b38a638f6da4929013045831c4403bbd4c
