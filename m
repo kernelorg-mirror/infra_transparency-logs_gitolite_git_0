@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Mon, 10 Jul 2017 23:42:43 -0000
-Message-Id: <160434185206.22617.15240760170474564147@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Mon, 10 Jul 2017 23:49:14 -0000
+Message-Id: <160434185214.22617.10169718521453816254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/bleung/chrome-platform
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/chrome-platform-for-linus-4.13
-    old: 0000000000000000000000000000000000000000
-    new: 60c9d850aaded61ee12cbe171a4c4b237c557551
+  - ref: refs/heads/f2fs-dev
+    old: 2a76d7faf690b45ade8a4e2bc5c71ed0a3067017
+    new: b3481278c10f5f794135c24c523c8602305ff43b
