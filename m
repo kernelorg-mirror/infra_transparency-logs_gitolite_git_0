@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Tue, 11 Jul 2017 14:35:19 -0000
-Message-Id: <160434186018.22617.6931057643270352144@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 11 Jul 2017 14:39:03 -0000
+Message-Id: <160434186027.22617.6018004683090348133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: teigland
-repo: pub/scm/linux/kernel/git/teigland/linux-dlm
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/next
-    old: 591c3beb86c4fe3e400c59bfd028db3e79c1da11
-    new: e94d6f64e7baa36972548e5527e70f522f6ea6c8
+  - ref: refs/heads/pre_next
+    old: 0000000000000000000000000000000000000000
+    new: 123456e04db31ae651ebd30c1310c9432a2e208b
