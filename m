@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 11 Jul 2017 04:55:56 -0000
-Message-Id: <160434185408.22617.7670285617529997656@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
+Date: Tue, 11 Jul 2017 06:43:06 -0000
+Message-Id: <160434185415.22617.5132353030075151001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: ash
+repo: pub/scm/linux/kernel/git/ash/linux
 changes:
-  - ref: refs/heads/master
-    old: 3ac23ebd359fad520696cd51763065c3bea2a344
-    new: 63fe4f1efdb3dfff7ab4cefa4d9b86336e50ce3b
-  - ref: refs/tags/next-20170711
-    old: 0000000000000000000000000000000000000000
-    new: 45da4056a2a1157324745b3d83125594e19fda39
+  - ref: refs/heads/perf-detached-shmem-wip
+    old: 64500cd6ee3d9d721bbb921622fa5484d81ee2a6
+    new: 73bc3e6432749ae76e262898e44dc2cb0719cf18
