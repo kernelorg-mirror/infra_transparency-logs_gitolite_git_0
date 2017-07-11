@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Tue, 11 Jul 2017 16:11:00 -0000
-Message-Id: <160434186165.22617.9644656221237011909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 11 Jul 2017 16:11:59 -0000
+Message-Id: <160434186175.22617.9238429186620273171@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-next
-    old: 220db1bdae656871a7f752e8c08401ea3eba1767
-    new: 2fd1d2c4ceb2248a727696962cf3370dc9f5a0a4
+  - ref: refs/heads/linux-4.11.y-rt
+    old: 996c5a75841b55ce8a7a50c5cdbce48ddec19f00
+    new: 2092b10777372550c787faac719dc85becfc8808
+  - ref: refs/heads/linux-4.11.y-rt-patches
+    old: a78f57db7375bc1933199a6ee0913cd41d0ff2f0
+    new: 66fd4012d22f2f69d71b619111485d64bda99513
