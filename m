@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Tue, 11 Jul 2017 17:58:17 -0000
-Message-Id: <160434186397.22617.11229240264704360556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Tue, 11 Jul 2017 18:07:50 -0000
+Message-Id: <160434186407.22617.2839566927348705356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nab
-repo: pub/scm/linux/kernel/git/nab/target-pending
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/for-next
-    old: c5a1bdbb5da19ed156b041427b9c8d6c894fba0f
-    new: 138d351eefb727ab9e41a3dc5f112ceb4f6e59f2
+  - ref: refs/heads/staging-testing
+    old: ccdf25e407d8fd9f42b3208945d7cc6843fb0521
+    new: 019e7a86453a1d5be16fd92a3999392d3b0f2cbf
