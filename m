@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Tue, 11 Jul 2017 09:12:00 -0000
-Message-Id: <160434185528.22617.9932367266432525917@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 11 Jul 2017 10:09:45 -0000
+Message-Id: <160434185536.22617.6601280809188234091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-next
-    old: 85dc0f8554fa024b02eb50dcca71fa9881a45ea5
-    new: 65553b12e8fd3730b07e486c15dd6574563ddc58
+  - ref: refs/heads/work.mount
+    old: e5be4cc03bd370f4473eafcfc8b3d8f43f192f4b
+    new: 1d278a879081ddc40286500e58868aaee47de257
