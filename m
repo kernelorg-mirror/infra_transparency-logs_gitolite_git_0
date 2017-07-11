@@ -1,34 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Tue, 11 Jul 2017 12:55:31 -0000
-Message-Id: <160434185994.22617.12931161486447394446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Tue, 11 Jul 2017 13:08:43 -0000
+Message-Id: <160434186003.22617.2580238585760302879@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/tags/v4.12
+  - ref: refs/tags/rcar-3.5.6.rc1
     old: 0000000000000000000000000000000000000000
-    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
-  - ref: refs/tags/v4.12-rc2
+    new: 87e5ae0272ee15c168ec7a6ae5b0c10ba6e7d67d
+  - ref: refs/heads/v4.9/rcar-3.5.6.rc1
     old: 0000000000000000000000000000000000000000
-    new: 93e7baa205eab1fca25218d69af4adffae994524
-  - ref: refs/tags/v4.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
-  - ref: refs/tags/v4.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 38bb76c574be09462e64875f160d9189b84a0660
-  - ref: refs/tags/v4.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
-  - ref: refs/tags/v4.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
-  - ref: refs/tags/v4.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
+    new: 349ac499932d41358c0ab0a074cb3d521253e8b8
