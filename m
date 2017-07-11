@@ -1,34 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 11 Jul 2017 10:50:54 -0000
-Message-Id: <160434185707.22617.10988580008925629578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Tue, 11 Jul 2017 10:52:25 -0000
+Message-Id: <160434185714.22617.13757745093363307253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/v4.12
+  - ref: refs/heads/arm64-dt-for-v4.14
+    old: a2926d9272d37205ab074438359782906e1d5b5a
+    new: 60c1a314668c5e5a4650fd21aa5050aaa7676b68
+  - ref: refs/heads/defconfig-for-v4.14
+    old: 0cc98b3ef41d7d28ac3df2de9e7af1ec2505207b
+    new: a5f80a4d85c6c39d96b65b1f208b5d3c705e4e7b
+  - ref: refs/heads/devel
+    old: 11dba6f9f39530b0092b95c909bf86f67bc926bf
+    new: 037504dac697473b4ba9c442dca4fbd2007817d3
+  - ref: refs/tags/renesas-devel-20170711-v4.12
     old: 0000000000000000000000000000000000000000
-    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
-  - ref: refs/tags/v4.12-rc2
+    new: 6ffd4665ace64229c38cef4f0b0b8f639d3262d1
+  - ref: refs/heads/dt-bindings-for-v4.14
     old: 0000000000000000000000000000000000000000
-    new: 93e7baa205eab1fca25218d69af4adffae994524
-  - ref: refs/tags/v4.12-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
-  - ref: refs/tags/v4.12-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 38bb76c574be09462e64875f160d9189b84a0660
-  - ref: refs/tags/v4.12-rc5
-    old: 0000000000000000000000000000000000000000
-    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
-  - ref: refs/tags/v4.12-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
-  - ref: refs/tags/v4.12-rc7
-    old: 0000000000000000000000000000000000000000
-    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
+    new: 2ac9e320290ccd8a17189ffa98564be0e08ee3b6
