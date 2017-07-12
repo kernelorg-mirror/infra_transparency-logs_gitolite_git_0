@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Wed, 12 Jul 2017 21:43:29 -0000
-Message-Id: <160434187829.22617.12699167061880017739@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Wed, 12 Jul 2017 21:59:20 -0000
+Message-Id: <160434187836.22617.7580526410178944581@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
+  - ref: refs/heads/for-linus
+    old: ede2e7cdc58e1847cc73bd26b88a634631a43112
+    new: dda5202b001cb59b16a1d20d063edd71e12905b3
+  - ref: refs/heads/master
+    old: 340d394a789518018f834ff70f7534fc463d3226
+    new: 4323418d62fefe48ee5019f2c744c918be06ec69
   - ref: refs/heads/next
-    old: af3c8d98508d37541d4bf57f13a984a7f73a328c
-    new: fb5307298e49ec1668c3a9ec888c1b9da4347395
+    old: 340d394a789518018f834ff70f7534fc463d3226
+    new: 4323418d62fefe48ee5019f2c744c918be06ec69
