@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Wed, 12 Jul 2017 15:06:41 -0000
-Message-Id: <160434187389.22617.8826445571002388728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 12 Jul 2017 15:09:23 -0000
+Message-Id: <160434187396.22617.7908831581263084491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/extcon-test
-    old: 084daa6cbcf1a1a69413c605da09eb2e51b75941
-    new: 3d4c06791db6024dc37f266b6ae42999a68a7afe
+  - ref: refs/heads/for-linus
+    old: 65553b12e8fd3730b07e486c15dd6574563ddc58
+    new: 8107477eead408198cba42574fc382f59abb3c65
+  - ref: refs/heads/for-next
+    old: 65553b12e8fd3730b07e486c15dd6574563ddc58
+    new: 8107477eead408198cba42574fc382f59abb3c65
+  - ref: refs/heads/master
+    old: 6024b5562a2d9c7f9c4bff33245626470da7d0af
+    new: a5aae11bccb00ee6f4ca68749e5e350398cd9cd6
