@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 12 Jul 2017 13:48:32 -0000
-Message-Id: <160434187252.22617.16396668907250073735@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 12 Jul 2017 13:50:42 -0000
+Message-Id: <160434187260.22617.16618542185252650909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/v4.12/scmi
-    old: acb43a0891cf5700bddccba9cdce5d1c08701dc6
-    new: 3b59e55de0fcb42a54d9933488ea83d9bfc3e0ed
+  - ref: refs/heads/ftrace/core
+    old: 3b58a3c72f484393c65995a551902945f5a18c70
+    new: 2e028c4fe12907f226b8221815f16c2486ad3aa7
