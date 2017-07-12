@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Wed, 12 Jul 2017 11:31:13 -0000
-Message-Id: <160434187145.22617.7610874170678140298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 12 Jul 2017 11:41:22 -0000
+Message-Id: <160434187153.22617.11078332054512835893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/iommu-updates-v4.13
-    old: 0000000000000000000000000000000000000000
-    new: 613fd46b68461e7096addf90a11a8ffdc3d5fffa
-  - ref: refs/tags/v4.12
-    old: 0000000000000000000000000000000000000000
-    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
+  - ref: refs/heads/bleeding-edge
+    old: b2b1a8da85ddc51be9da4715502e2383cb60e4b3
+    new: c36bd74a5f0c1e64f4a3df12ee4e9a15006f6d38
+  - ref: refs/heads/linux-next
+    old: 9f11765f63703f632e6e3e3ef9349aacbb93f533
+    new: 548aa0e3c516d906dae5edb1fc9a1ad2e490120a
