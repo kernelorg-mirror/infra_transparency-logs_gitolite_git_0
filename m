@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 12 Jul 2017 22:12:21 -0000
-Message-Id: <160434187851.22617.14048646423681392425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Wed, 12 Jul 2017 22:18:04 -0000
+Message-Id: <160434187862.22617.18169924405461358327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/arm64/vmap-stack
-    old: 0000000000000000000000000000000000000000
-    new: e26e32784aa998c5d123982c749438ab9185b34c
+  - ref: refs/heads/next-integrity-read
+    old: ab1c365609355f267081a45f2aeac1e26731e78c
+    new: c60ac639c07f0864f282ffbbd87d1caf6d6ae8cf
