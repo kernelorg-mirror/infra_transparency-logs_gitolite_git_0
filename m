@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Wed, 12 Jul 2017 21:42:17 -0000
-Message-Id: <160434187813.22617.7186190658561690259@gitolite.kernel.org>
+Date: Wed, 12 Jul 2017 21:43:16 -0000
+Message-Id: <160434187821.22617.11930343415971450176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: mkp
 repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
   - ref: refs/heads/for-next
-    old: c345c6ca13825d1a15de5399226802433dd30f8c
-    new: a21ec18bfc536490c118ba7bbdd5bde892394ff1
+    old: a21ec18bfc536490c118ba7bbdd5bde892394ff1
+    new: 6f37e2102778d3437a416684680cc5ce295f2042
