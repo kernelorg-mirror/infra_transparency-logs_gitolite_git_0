@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Wed, 12 Jul 2017 09:29:42 -0000
-Message-Id: <160434186877.22617.2255605934705765726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 12 Jul 2017 09:38:13 -0000
+Message-Id: <160434186888.22617.13065790172913216425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/device/boot-constraints
-    old: 9c8640c2933861873ca7fb947a7c8cdc8970cc7e
-    new: 4f324076254a368ce92aa423bca355476e575370
+  - ref: refs/heads/dev-queue
+    old: 806ed22337295205fe9597db83a21c57e54f83b8
+    new: e53a3a5cc08adc9755da0adef7ea0893c186ed68
