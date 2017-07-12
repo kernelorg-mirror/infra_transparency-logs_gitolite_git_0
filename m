@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Wed, 12 Jul 2017 07:28:22 -0000
-Message-Id: <160434186796.22617.10169641026660689700@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 12 Jul 2017 07:40:03 -0000
+Message-Id: <160434186804.22617.8221068546300927752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 2e456f8ee43fef1c9e20be6cc5a1b93da7603816
-    new: ccc3ab4850ab165828e1847d3a3cba67f57ba125
+    old: 0446d4a9c3ae683ca383644d0308700799924671
+    new: 7b027896d497cbb017221e669150b4dc84a7a026
