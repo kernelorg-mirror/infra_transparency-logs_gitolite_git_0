@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Wed, 12 Jul 2017 09:42:01 -0000
-Message-Id: <160434186904.22617.14651813033532899544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 12 Jul 2017 09:43:09 -0000
+Message-Id: <160434186911.22617.18158337072941905063@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/mm-close-mprotect-v1r4
-    old: 0000000000000000000000000000000000000000
-    new: faef423c85759e8cf5803017d02867bf9d714cf1
+  - ref: refs/heads/dev-queue
+    old: dbb110bd0ef76bcfe5ab4c6f2c687860c31ab9cd
+    new: a8950f8d57d14c96596f057ab61eae6ce733468b
