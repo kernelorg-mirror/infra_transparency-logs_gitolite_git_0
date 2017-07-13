@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Thu, 13 Jul 2017 16:06:13 -0000
-Message-Id: <160434189030.22617.17779145131194704037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Thu, 13 Jul 2017 16:12:26 -0000
+Message-Id: <160434189041.22617.9285922482677769370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: 6f7da290413ba713f0cdd9ff1a2a9bb129ef4f6c
-    new: 4ca6df134847a6349620b485a3e63f00fb3bfad8
+  - ref: refs/heads/for_linus
+    old: d8747d642ec4ce96adf17ae35652a5e4015cfe02
+    new: 4d9bcaddacf23861c5ee088b0c03e7034c3d59d6
