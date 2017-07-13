@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Thu, 13 Jul 2017 18:56:48 -0000
-Message-Id: <160434189246.22617.1855491454008086012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Thu, 13 Jul 2017 19:13:21 -0000
+Message-Id: <160434189257.22617.5027379817599250019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/for-next
-    old: 1d7d0b1dd9ac5ce23a5404eed2852792fd78c04b
-    new: b5fcdc06e7affb5b143b0b6e683a4abba56353f9
-  - ref: refs/tags/v4.12.0-rc2
-    old: 0000000000000000000000000000000000000000
-    new: cec5a2fff2a922a05f757e4c60e6be79113c3803
+  - ref: refs/heads/master
+    old: 2b7bc65bd40d8b7ebce37b7b13fc64c2e68aebb8
+    new: 1a4f997fe20498078c0ecb93ad8b5a0d1518c858
