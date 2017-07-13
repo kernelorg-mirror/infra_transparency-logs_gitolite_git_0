@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 13 Jul 2017 10:42:07 -0000
-Message-Id: <160434188580.22617.10022597510173603992@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 13 Jul 2017 11:42:04 -0000
+Message-Id: <160434188591.22617.3063210550014895208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/git-series/vsp-du/iommu-fcp
-    old: a10e5228264ade2f88597999adc8417970bb2af9
-    new: 7a7558247f4fe698d3c4c1bec6fc0fe7bbde66a7
+  - ref: refs/heads/gadget-add-ftrace-function
+    old: 53ef35603c452ecbc7a4103722f2faf441be1b85
+    new: ba7b083bbfc525b0962509abb4057eca73a23212
