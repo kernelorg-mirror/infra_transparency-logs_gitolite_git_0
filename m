@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 13 Jul 2017 16:12:26 -0000
-Message-Id: <160434189041.22617.9285922482677769370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 13 Jul 2017 16:16:21 -0000
+Message-Id: <160434189052.22617.18410385840815535111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for_linus
-    old: d8747d642ec4ce96adf17ae35652a5e4015cfe02
-    new: 4d9bcaddacf23861c5ee088b0c03e7034c3d59d6
+  - ref: refs/tags/kbuild-v4.13-2
+    old: 0000000000000000000000000000000000000000
+    new: 78acbb31bd439115cc797b63c3d32a57361aaacf
