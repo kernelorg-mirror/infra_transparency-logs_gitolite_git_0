@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Thu, 13 Jul 2017 04:23:58 -0000
-Message-Id: <160434188193.22617.8702775700986931784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Thu, 13 Jul 2017 05:09:22 -0000
+Message-Id: <160434188204.22617.17207787299368318604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/libs/ell/ell
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/master
-    old: 6adcecb33e0955c2efaa62287c79332653043a19
-    new: c3228ccec3dfefc94e275a9352feba6edb158f0a
+  - ref: refs/heads/sparse-next-20170712
+    old: 0000000000000000000000000000000000000000
+    new: 7264a822d9d9e545152ac675fbc5b5e970ce254b
