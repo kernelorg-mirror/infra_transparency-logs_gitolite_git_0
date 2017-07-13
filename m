@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 13 Jul 2017 14:10:03 -0000
-Message-Id: <160434188805.22617.18305304863214288667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/vminstall
+Date: Thu, 13 Jul 2017 14:13:52 -0000
+Message-Id: <160434188815.22617.16490178917444996193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: maz
+repo: pub/scm/linux/kernel/git/maz/vminstall
 changes:
   - ref: refs/heads/master
-    old: 9edb88bc5628f621aba68c561fc3ecb3e02961b4
-    new: 9a6ca0ad791b752df93cdaf5b8c0b85caee1923f
+    old: ec030129c0ea87b9067a78b2a7d08bcccb798388
+    new: 69331d22cfc5606450e9119992502bdbff54c3ca
