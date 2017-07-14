@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/luisbg/linux-befs
-Date: Fri, 14 Jul 2017 08:13:01 -0000
-Message-Id: <160434189817.22617.17648630978102460976@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aia21/ntfs
+Date: Fri, 14 Jul 2017 08:17:12 -0000
+Message-Id: <160434189828.22617.16443650472109831234@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luisbg
-repo: pub/scm/linux/kernel/git/luisbg/linux-befs
+user: aia21
+repo: pub/scm/linux/kernel/git/aia21/ntfs
 changes:
-  - ref: refs/heads/for-linus
-    old: 6f7da290413ba713f0cdd9ff1a2a9bb129ef4f6c
-    new: 799ce1dbb9bba56ff21733838a05070787fdcde5
+  - ref: refs/heads/master
+    old: e18aca0236a2dac4a134ace4685e97ad09d3605b
+    new: b86faee6d111294fa95a2e89b5f771b2da3c9782
