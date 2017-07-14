@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Fri, 14 Jul 2017 13:58:50 -0000
-Message-Id: <160434190215.22617.8993965308981852346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Fri, 14 Jul 2017 14:00:24 -0000
+Message-Id: <160434190224.22617.14363979941973982522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/next
-    old: 5fd8fcc58b7069e8ad28cf39f9c10c8080a2e318
-    new: ab809114c5fcdc44ab5afea8ebf4e6dd947598fb
+  - ref: refs/heads/master
+    old: 3b06b1a7448ee4e8e51dae3938774735404e51fb
+    new: b86faee6d111294fa95a2e89b5f771b2da3c9782
