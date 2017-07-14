@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 14 Jul 2017 07:17:22 -0000
-Message-Id: <160434189774.22617.4579701086336034233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Fri, 14 Jul 2017 07:49:41 -0000
+Message-Id: <160434189782.22617.7565291858871407806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
   - ref: refs/heads/master
-    old: edaf3825182958a1fd5e39708fcb6ea48eca2060
-    new: e6194923237f3952b955c343b65b211f36bce01c
+    old: ffa423fb3251f8737303ffc3b0659e86e501808e
+    new: 5d89fb33223e0be32e4100623b915048b02beeec
