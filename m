@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Fri, 14 Jul 2017 01:10:38 -0000
-Message-Id: <160434189605.22617.12562008913284087929@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Fri, 14 Jul 2017 01:27:53 -0000
+Message-Id: <160434189613.22617.8701511106992339092@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: 127a18bc9e9bf23cce501e660c852b7be74a4342
-    new: a771a3d249dd8f466a60bffab4b1fabf62f4d52c
+  - ref: refs/heads/imx/fixes
+    old: e23c7f7d57831fdae444be9d507e67716ab601d4
+    new: 5da6435208556efc79de76f0a78376e306f3569f
