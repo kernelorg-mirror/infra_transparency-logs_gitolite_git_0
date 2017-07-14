@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pavel/linux-n900
-Date: Fri, 14 Jul 2017 06:45:58 -0000
-Message-Id: <160434189764.22617.6772540934748012133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Fri, 14 Jul 2017 07:17:22 -0000
+Message-Id: <160434189774.22617.4579701086336034233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pavel
-repo: pub/scm/linux/kernel/git/pavel/linux-n900
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/camera-fw6-2
-    old: 0000000000000000000000000000000000000000
-    new: 9e181ee27d29857ae3b79d70aecf42a3089bebac
+  - ref: refs/heads/master
+    old: edaf3825182958a1fd5e39708fcb6ea48eca2060
+    new: e6194923237f3952b955c343b65b211f36bce01c
