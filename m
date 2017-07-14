@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 14 Jul 2017 13:56:18 -0000
-Message-Id: <160434190205.22617.5278476204256299641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
+Date: Fri, 14 Jul 2017 13:58:50 -0000
+Message-Id: <160434190215.22617.8993965308981852346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/efi/efi
 changes:
-  - ref: refs/heads/v4.12/scmi
-    old: a0d34ec8d132a61cad723ec5c175d5b6c9c5abee
-    new: 7624b57c130ec421c4e37d00882c770dfcd768b4
+  - ref: refs/heads/next
+    old: 5fd8fcc58b7069e8ad28cf39f9c10c8080a2e318
+    new: ab809114c5fcdc44ab5afea8ebf4e6dd947598fb
