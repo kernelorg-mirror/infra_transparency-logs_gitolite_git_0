@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Fri, 14 Jul 2017 02:41:48 -0000
-Message-Id: <160434189633.22617.8677832543869859104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 14 Jul 2017 03:51:40 -0000
+Message-Id: <160434189644.22617.16448548511336183240@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/misc.compat
-    old: 0d0606060baefdb13d3d80dba1b4c816b0676e16
-    new: f8f8a727eab1c5b78c3703a461565b042979cc79
+  - ref: refs/heads/master
+    old: 3a140aa35b7b7dc1d7b031eec40590187f70a980
+    new: b8887cf03adb19a8f7041dd414f1d5e0b1aa4b26
