@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Sun, 16 Jul 2017 17:22:08 -0000
-Message-Id: <160434192204.22617.9804152019470522179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Sun, 16 Jul 2017 18:46:03 -0000
+Message-Id: <160434192211.22617.664156658588466506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/jd/rng-blocker
-    old: 02a197742858b448d674c66465fc4641d5d07b10
-    new: ea2d23a76a3a0ba0a56bedbfa7aec18fe42c5422
+  - ref: refs/heads/for-linus
+    old: b9091b1c654953cc9615f282704a6df8e31549cf
+    new: 94e41695046d2cc9619ac3be0bb7b915aa4aa999
+  - ref: refs/heads/for-next
+    old: b9091b1c654953cc9615f282704a6df8e31549cf
+    new: 94e41695046d2cc9619ac3be0bb7b915aa4aa999
   - ref: refs/heads/master
-    old: dc0cf5a77db9d200284f54a60994c1f6d2fbfc5f
-    new: 87b2c3fc63175bb32c96d4ec58152d4fdd5a4ae1
+    old: 2ba9526bb6bb43905d6f09d2631e181028144b89
+    new: c36a4e11ada7f1466bbded4d0bd00e24bb279793
