@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Sun, 16 Jul 2017 10:16:17 -0000
-Message-Id: <160434191853.22617.11251981663367613553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sun, 16 Jul 2017 10:16:51 -0000
+Message-Id: <160434191860.22617.14354149874265008964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/ftrtc010
-    old: 1e19a9927fe8b2fb09149f338cb2c8928370f64d
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/vmap-arm64-mark
+    old: bdd096ce0d959a9daabf51bae460762b64356cf7
+    new: 1cf701e16173b397b2d7dce447bf69130151d011
