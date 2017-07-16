@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 16 Jul 2017 11:26:12 -0000
-Message-Id: <160434191915.22617.15450477046375174577@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 16 Jul 2017 11:34:01 -0000
+Message-Id: <160434191922.22617.14453231012223487000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: ab803945aec1d2110827d0eb3767d8c8db5335dd
-    new: c3893c2dc623a07b1ace8e72ee4beb29f8bfae15
+  - ref: refs/heads/arm64/perf-vhe-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 32917a225538e75316fbbef387adb781606f29aa
