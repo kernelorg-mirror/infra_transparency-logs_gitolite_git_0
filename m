@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Sun, 16 Jul 2017 15:10:28 -0000
-Message-Id: <160434192084.22617.10130633023799749825@gitolite.kernel.org>
+Date: Sun, 16 Jul 2017 15:10:48 -0000
+Message-Id: <160434192093.22617.15735530627763878308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,24 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/v4.14-armsoc-tmp/dts32
-    old: da986699c01c19d418b010827e995d6b7eb48df7
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.14-armsoc-tmp/dts64
-    old: 8b9fe6d1942e376a9e25a2c23e9fcd76652bfdd6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/v4.14-armsoc/dts64
+  - ref: refs/tags/v4.12
     old: 0000000000000000000000000000000000000000
-    new: 6fc496ed7e795b554353e7ba76da8421680f94a3
-  - ref: refs/heads/v4.14-armsoc/dts32
+    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
+  - ref: refs/tags/v4.12-rc2
     old: 0000000000000000000000000000000000000000
-    new: dea19ca26bcc083031c1ae83767c2f6e46e86ec6
+    new: 93e7baa205eab1fca25218d69af4adffae994524
+  - ref: refs/tags/v4.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
+  - ref: refs/tags/v4.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 38bb76c574be09462e64875f160d9189b84a0660
+  - ref: refs/tags/v4.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
+  - ref: refs/tags/v4.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
+  - ref: refs/tags/v4.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
