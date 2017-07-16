@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Sun, 16 Jul 2017 16:18:14 -0000
-Message-Id: <160434192144.22617.9340687105895323781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 16 Jul 2017 16:27:11 -0000
+Message-Id: <160434192152.22617.11138401424786205898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: cee37d83e6d9ada1c2254c73bac7955f9e048d22
-    new: 9d5b86ac13c573795525ecac6ed2db39ab23e2a8
+  - ref: refs/heads/master
+    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
+    new: 87b2c3fc63175bb32c96d4ec58152d4fdd5a4ae1
