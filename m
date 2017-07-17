@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Mon, 17 Jul 2017 23:34:00 -0000
-Message-Id: <160434194840.22617.14470471391996465426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
+Date: Mon, 17 Jul 2017 23:55:28 -0000
+Message-Id: <160434194851.22617.2750255888314029683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc
 changes:
-  - ref: refs/heads/dev
-    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
-    new: 44797adab76eda012b258aa3e631d3f086acf920
+  - ref: refs/heads/master
+    old: 9d53caec84c7c5700e7c1ed744ea584fff55f9ac
+    new: cb8c65ccff7f77d0285f1b126c72d37b2572c865
