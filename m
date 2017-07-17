@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
-Date: Mon, 17 Jul 2017 19:17:07 -0000
-Message-Id: <160434194546.22617.14144892547256763880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 17 Jul 2017 19:40:18 -0000
+Message-Id: <160434194554.22617.2468895531475048650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 572f2e9385881c6bf90d15f5d0efb4b9a17f7e4c
-    new: 942f14f65363f33c3fd8a06db58c8ccca0559335
+  - ref: refs/heads/timers/cntfrq-trap
+    old: 629318e3e9f435ab2f089a6c9872f1c86377c810
+    new: 557fd0974a0ee91788983c49f9c189b078baf595
