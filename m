@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Mon, 17 Jul 2017 15:09:01 -0000
-Message-Id: <160434194073.22617.8137684463796079220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 17 Jul 2017 15:15:49 -0000
+Message-Id: <160434194081.22617.11326665609260660069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/tags/regmap-fix-w1-merge-window
-    old: 0000000000000000000000000000000000000000
-    new: 13560332fbcbb11002102c15acafb2a0f54c4618
+  - ref: refs/heads/char-misc-testing
+    old: 133d55cdb2f1f9e258d6dc34594a6c565f10b3fd
+    new: 4226ff69a3dff78bead7d9a270423cd21f8d40b8
