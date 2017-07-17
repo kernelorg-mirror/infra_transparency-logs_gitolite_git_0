@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Mon, 17 Jul 2017 01:44:17 -0000
-Message-Id: <160434192380.22617.9223963278458153131@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 17 Jul 2017 01:48:07 -0000
+Message-Id: <160434192389.22617.4170093206811614633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/sparse-next
-    old: 7396b9bc9d062e539958248f8d7d63dc95d7c89c
-    new: f4cefe84ec58cc0d3a497af502523cc5d85add23
+  - ref: refs/heads/sunxi/dt-for-4.14
+    old: 689b37771312a30e4cd09537583ba56fbdd6bd61
+    new: 07fef3e85106e0f3de043f57a651bbaf88795602
