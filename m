@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 17 Jul 2017 11:09:09 -0000
-Message-Id: <160434193435.22617.10869341837102431385@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 17 Jul 2017 11:10:01 -0000
+Message-Id: <160434193450.22617.9440987898650243099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,26 +9,20 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/topic/hdmi
-    old: fc2b74460d96ec28110a581d6e58d15c27304d16
-    new: 1d6463a3e23e55621101a1b9b842101988c596ff
-  - ref: refs/heads/topic/kirkwood
-    old: 02f2722d61edf9d9dfc35ebb1fcb639c06e14f80
-    new: e7b2e30a3f88b02b13a9bde05044142b38456004
-  - ref: refs/heads/topic/rt5514
-    old: d2d44ddf79ac6af9e1359e215558c3a21b6881ee
-    new: ea4daf81fc5a37766a606479f592cd9dfe6f1da8
-  - ref: refs/heads/topic/rt5663
-    old: 13700da6aea1d568ec68c7f2a90baf99a06851bf
-    new: 450f0f6a8fb499a6ef3d10ab5c29a7c4650a9958
-  - ref: refs/heads/topic/samsung
-    old: 558176fd32e0db20469de4c6ae5e7580bdd41185
-    new: 4720c2fe196fc16fca9c902bec5c786ae4689842
-  - ref: refs/heads/topic/spear
-    old: adee2d75d095c1b0ef83fd2b5f403c819e5c6ef3
-    new: 27d30400c448264c1ac9434cb836de0c230af213
-  - ref: refs/heads/topic/twl6040
-    old: 2a788bcd390e585cb64074497037884c7eeecb27
-    new: cfe267da9de756d15eab095358b0b122c57816a6
+  - ref: refs/heads/topic/at79
+    old: 5426ff7f89629f8c1368519d3a7835cc648e70fc
+    new: da470d6ab857d04fa99ca3d5c16e6d87457d3e1d
+  - ref: refs/heads/topic/bcm63xx-hspi
+    old: 92bd7c3b8612f6e753b8d8805d89a2e425a88fec
+    new: c3c25ea712c909e40d11024dcf6e4b19a2fc247b
+  - ref: refs/heads/topic/imx
+    old: 65c60d7184df14be97d82fee77810901579493aa
+    new: 26e4bb8670fc615aaaf26bd1332511333d2b6363
+  - ref: refs/heads/topic/pxa2xx
+    old: 0000000000000000000000000000000000000000
+    new: 676a4e3bab445d53fca4756865e2c0e2a87c38d6
+  - ref: refs/heads/topic/sh-msiof
+    old: 0000000000000000000000000000000000000000
+    new: 61a8dec502b873879fa240ec7614601523b46a43
