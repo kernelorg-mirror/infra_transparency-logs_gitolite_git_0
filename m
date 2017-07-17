@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 17 Jul 2017 12:46:22 -0000
-Message-Id: <160434193752.22617.2873787653206541826@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 17 Jul 2017 12:46:31 -0000
+Message-Id: <160434193763.22617.13346211007996940244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/for-linus
-    old: 74ec118152ea494a25ebb677cbc83a75c982ac5f
-    new: 89542936df29d7104537279a6a7e583de6e15b92
-  - ref: refs/heads/for-next
-    old: 74ec118152ea494a25ebb677cbc83a75c982ac5f
-    new: 89542936df29d7104537279a6a7e583de6e15b92
-  - ref: refs/heads/master
-    old: 6682ffe5cf33ee90ef99504d79472bf7b021a00c
-    new: 95ee9916ff125e41d78907dfa254cc316502ee4e
+  - ref: refs/heads/char-misc-testing
+    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
+    new: 00b40d613352c623aaae88a44e5ded7c912909d7
