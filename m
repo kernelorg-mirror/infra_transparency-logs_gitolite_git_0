@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 17 Jul 2017 09:17:10 -0000
-Message-Id: <160434192995.22617.10897619989153990382@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
+Date: Mon, 17 Jul 2017 09:26:32 -0000
+Message-Id: <160434193010.22617.1275236849151755958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: ash
+repo: pub/scm/linux/kernel/git/ash/linux
 changes:
-  - ref: refs/heads/at91-dt-fixes
-    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
-    new: fa405fd9dd7b0a5367fb5a773e93ac59efb98f44
+  - ref: refs/heads/perf-detached-shmem-wip
+    old: 73bc3e6432749ae76e262898e44dc2cb0719cf18
+    new: 8b3e1d485b5cf70995eddafe79f86b921e659863
