@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 17 Jul 2017 14:16:06 -0000
-Message-Id: <160434193977.22617.1722754024825524317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Mon, 17 Jul 2017 14:22:24 -0000
+Message-Id: <160434193985.22617.17209944279630514518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: ceb8a12ff2d4b085f7cee1ac44523ee63ce51e20
-    new: d6e4bd1b52bf35e7fc14b52be7dbe784896398e3
+  - ref: refs/heads/timer-optimize-rfc-v2
+    old: 85f3e532e4c978c2b22821f56e295fa3d9bdf81b
+    new: e6c22299f942222305b24555ac21892741425e66
