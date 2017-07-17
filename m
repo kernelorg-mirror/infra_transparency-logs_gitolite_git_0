@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Mon, 17 Jul 2017 20:03:22 -0000
-Message-Id: <160434194605.22617.15068524081352230646@gitolite.kernel.org>
+Date: Mon, 17 Jul 2017 20:04:08 -0000
+Message-Id: <160434194614.22617.10934222779007226696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/for-next/gcc-plugin/randstruct-manual
+  - ref: refs/tags/gcc-plugins-v4.13-rc2
     old: 0000000000000000000000000000000000000000
-    new: 8acdf5055974e49d337d51ac7011449cfd7b7d05
+    new: f3cbb2cc227532051d2719a13f213ad51a4a33de
