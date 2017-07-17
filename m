@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Mon, 17 Jul 2017 11:12:53 -0000
-Message-Id: <160434193479.22617.8771806165545826171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Mon, 17 Jul 2017 11:14:06 -0000
+Message-Id: <160434193494.22617.16062979508983074552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/usb-linus
-    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
-    new: 446230f52a5bef593554510302465eabab45a372
+  - ref: refs/heads/topic/cpcap
+    old: 8c02843cb0f9f2c8857d9228ec56ce931e957f62
+    new: 74ff8e06510196dfa31679010d9a05c5cdc39754
