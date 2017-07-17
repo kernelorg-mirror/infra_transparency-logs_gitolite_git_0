@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Mon, 17 Jul 2017 09:32:45 -0000
-Message-Id: <160434193025.22617.15269078276030287979@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Mon, 17 Jul 2017 09:37:52 -0000
+Message-Id: <160434193039.22617.12842395901786418272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/git-series/vsp1/pa-improvements
-    old: 525a94c41c3857a3f4bb8b8bbbccf78cf0c1dc78
-    new: a336c4a4665d6fb5a44fbb1e44ee043d8dd11c38
+  - ref: refs/heads/at91-dt-fixes
+    old: fa405fd9dd7b0a5367fb5a773e93ac59efb98f44
+    new: 8ff235fe7a8c4a5824c223b9996457174442e73a
