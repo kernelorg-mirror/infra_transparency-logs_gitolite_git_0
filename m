@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Mon, 17 Jul 2017 09:26:32 -0000
-Message-Id: <160434193010.22617.1275236849151755958@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 17 Jul 2017 09:32:45 -0000
+Message-Id: <160434193025.22617.15269078276030287979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/perf-detached-shmem-wip
-    old: 73bc3e6432749ae76e262898e44dc2cb0719cf18
-    new: 8b3e1d485b5cf70995eddafe79f86b921e659863
+  - ref: refs/heads/git-series/vsp1/pa-improvements
+    old: 525a94c41c3857a3f4bb8b8bbbccf78cf0c1dc78
+    new: a336c4a4665d6fb5a44fbb1e44ee043d8dd11c38
