@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Mon, 17 Jul 2017 09:58:11 -0000
-Message-Id: <160434193127.22617.16753479259290565848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 17 Jul 2017 10:00:19 -0000
+Message-Id: <160434193141.22617.14872830632107324315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: 5ce5d5fa5821b829e5d058ca161f24c9609a6b81
-    new: af58c6348ce66860b45ae14391df8511bea5904d
+  - ref: refs/heads/extcon-next
+    old: ff890bc00830830799a72ed7481836f0dd9c3be9
+    new: 28ce495a0b1eb4345016655ffe0baeee52eea653
