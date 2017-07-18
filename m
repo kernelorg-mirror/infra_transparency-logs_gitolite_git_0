@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Tue, 18 Jul 2017 07:28:45 -0000
-Message-Id: <160434195531.22617.8125569122317532604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 18 Jul 2017 07:28:59 -0000
+Message-Id: <160434195537.22617.10356171453966924233@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/tty-testing
-    old: 70199fd386ba85f1e3d181692f57721d64b41ff3
-    new: a5fa2660d787d8416f426cd622778a5d8851ac36
+  - ref: refs/heads/ib-mfd-arm-i2c-4.14
+    old: 0000000000000000000000000000000000000000
+    new: ea5ae803192eb2b03e0bd23db63d2f355fd23eda
