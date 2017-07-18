@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 18 Jul 2017 02:57:42 -0000
-Message-Id: <160434195044.22617.9818728966573193598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 18 Jul 2017 03:00:15 -0000
+Message-Id: <160434195054.22617.13167280006456912071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/sparse-next
-    old: f4cefe84ec58cc0d3a497af502523cc5d85add23
-    new: 27f450256d386fe7bdff7604802d7f69485f64c8
+  - ref: refs/heads/dev-test
+    old: baa6bb720b7de84bca831f569c5cb81661d39495
+    new: 0af66f07acec6c67d8f315ee7033b014d9eb53c7
