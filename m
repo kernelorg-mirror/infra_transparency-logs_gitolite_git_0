@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Tue, 18 Jul 2017 10:31:09 -0000
-Message-Id: <160434195807.22617.8283980907779294639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Tue, 18 Jul 2017 10:33:28 -0000
+Message-Id: <160434195817.22617.4563306339075585429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/cpufreq/transition-latency
-    old: 0000000000000000000000000000000000000000
-    new: f696de66570160cb61066df0789379cee8f37787
+  - ref: refs/heads/master
+    old: bcf741cb779283081db47853264cc94854e7ad83
+    new: 10a515ddb5f19a1ff0b9882c430b4427843169f3
