@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Tue, 18 Jul 2017 12:27:51 -0000
-Message-Id: <160434195919.22617.12504348349029933825@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 18 Jul 2017 12:30:05 -0000
+Message-Id: <160434195931.22617.5465501000855577564@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 46f47fc8a1683100c7d08200f420fbb41a3a6754
-    new: 3349c9cb5d41f7097d29b5d214fc782242ea7ae8
+  - ref: refs/heads/crypto-arm-for-v4.14
+    old: 0000000000000000000000000000000000000000
+    new: 33c0d201f42f78666b85fe9e54ba1dc870b3966b
