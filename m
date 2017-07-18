@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Tue, 18 Jul 2017 13:06:15 -0000
-Message-Id: <160434195984.22617.3954016535041241931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 18 Jul 2017 13:21:02 -0000
+Message-Id: <160434195991.22617.7920910780391366207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/v4.13-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c5a15c6f450709c4dc4517250cea9aff202ed9bd
+  - ref: refs/heads/testing/fixes
+    old: 14e1d56cbea6c02d29da945741a35c7e90a86e17
+    new: 781001ff9678e5df048cca3d4290c1638a28cafa
