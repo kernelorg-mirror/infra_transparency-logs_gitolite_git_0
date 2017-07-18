@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Tue, 18 Jul 2017 19:19:45 -0000
-Message-Id: <160434196710.22617.6717478912483555461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Tue, 18 Jul 2017 19:26:14 -0000
+Message-Id: <160434196717.22617.12910943048608188336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/heads/la57/boot-switching/v2
-    old: 24d628d2be508b7ff7168b0f28654ab479557016
-    new: 5bb786c83ce0cbc7351f1e6e58071e174b3a483f
+  - ref: refs/tags/v4.13-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c5a15c6f450709c4dc4517250cea9aff202ed9bd
+  - ref: refs/tags/v4.9.30
+    old: 0000000000000000000000000000000000000000
+    new: b990713778e3f02d28778803842079a5ff847bf2
