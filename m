@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 19 Jul 2017 08:11:40 -0000
-Message-Id: <160434197321.22617.380003968275513512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 19 Jul 2017 08:20:22 -0000
+Message-Id: <160434197332.22617.15158342075027259136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/renesas/watchdog-fixes
-    old: 27fb3dc274426fb35566437eabc7c003be5644b9
-    new: a3904abd02740c2f4db3490eabb51406e35e8197
+  - ref: refs/heads/master
+    old: f4e432b1bb1973782f7e951edfcb0d5ffc0e02bb
+    new: 443d025bd3daa93c5f8b48a7603d7f7e2fb7dc5c
