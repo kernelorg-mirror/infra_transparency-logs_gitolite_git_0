@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Wed, 19 Jul 2017 15:03:13 -0000
-Message-Id: <160434197958.22617.4367909431134758120@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 19 Jul 2017 15:13:25 -0000
+Message-Id: <160434197966.22617.12026995083269617135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 80ca304fcf4cf62aa1e1ec49c22c701ff2dba5bd
-    new: aa0387405c00d9aa433032434a78849ed7adf5a7
+  - ref: refs/heads/vin/gmsl-jacopo
+    old: 8d51cd1703a800fef411565ccf9a7e727ea3b0ea
+    new: c87a6c65d244bdef2089f06716c6c042e830e77a
