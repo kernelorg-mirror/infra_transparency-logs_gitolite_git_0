@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 19 Jul 2017 12:08:23 -0000
-Message-Id: <160434197660.22617.715031288538016416@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
+Date: Wed, 19 Jul 2017 12:14:15 -0000
+Message-Id: <160434197667.22617.17814057107816933135@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: ash
+repo: pub/scm/linux/kernel/git/ash/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
-    new: b8b9c974afee685789fcbb191b52d1790be3608c
+  - ref: refs/heads/perf-detached-shmem-wip
+    old: 8b3e1d485b5cf70995eddafe79f86b921e659863
+    new: fc924376b9551e1220e6c1cf89ca7fd6cd36769a
