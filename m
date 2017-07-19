@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Wed, 19 Jul 2017 23:43:15 -0000
-Message-Id: <160434198406.22617.3019911391514929745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 19 Jul 2017 23:54:04 -0000
+Message-Id: <160434198416.22617.10128877935959021600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/turbostat
-    old: 82d2c12371591400eb575cab96ef6149cebc2b2d
-    new: dcc52bfd5246c3bb1d12afc3288cda60bb05a2f5
+  - ref: refs/heads/master
+    old: bb4d991a28cc86a2dfbeefeff32911ca9f779c18
+    new: eb2b98742641ae544fd16311055789ab7cac62aa
