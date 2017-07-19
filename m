@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Wed, 19 Jul 2017 12:42:29 -0000
-Message-Id: <160434197744.22617.17990980512055333485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 19 Jul 2017 12:44:20 -0000
+Message-Id: <160434197754.22617.1767823989492396895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/sparse-next
-    old: 6751588d79dcda1e373afebc3d8a1f126a18fbfc
-    new: f976ce2d0f73afa6e47f1404f59db0eeec7c5f96
+  - ref: refs/heads/bleeding-edge
+    old: 7d71a49525ed28ac4b44f5fdbe6c57b18915c91d
+    new: 064dba0dd86dfa5ba55211793b08fc136c26eb31
+  - ref: refs/heads/linux-next
+    old: 7d71a49525ed28ac4b44f5fdbe6c57b18915c91d
+    new: 064dba0dd86dfa5ba55211793b08fc136c26eb31
+  - ref: refs/heads/testing
+    old: 7d71a49525ed28ac4b44f5fdbe6c57b18915c91d
+    new: 40a255b8a8ea5d76bdab31d91e16f582a1738191
