@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Wed, 19 Jul 2017 12:16:31 -0000
-Message-Id: <160434197674.22617.11598688859546813885@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 19 Jul 2017 12:16:45 -0000
+Message-Id: <160434197681.22617.3826032700693230224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/fixes
+    old: a70b487b07cf4201bc6702e7f646fa593b23009f
+    new: 029d9252b116fa52a95150819e62af1f6e420fe5
+  - ref: refs/heads/master
     old: 87b2c3fc63175bb32c96d4ec58152d4fdd5a4ae1
-    new: 4658c0a43043d41b4ced9e19cf17b9be9cf79ca5
-  - ref: refs/heads/spi
-    old: cf1e622325680bf3b786521f0cf506f35cfe7a3c
-    new: f186ca0a754a42958f084d7b44c12dbd211076e4
+    new: 74cbd96bc2e00f5daa805e2ebf49e998f7045062
