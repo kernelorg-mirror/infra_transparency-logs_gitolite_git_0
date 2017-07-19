@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 19 Jul 2017 15:49:47 -0000
-Message-Id: <160434198006.22617.13156029546210352254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Wed, 19 Jul 2017 16:00:16 -0000
+Message-Id: <160434198013.22617.14384771039200554401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/master
-    old: 87b2c3fc63175bb32c96d4ec58152d4fdd5a4ae1
-    new: 74cbd96bc2e00f5daa805e2ebf49e998f7045062
+  - ref: refs/heads/sched-idle-reduce-overhead-v1r5
+    old: 408cdf9701946c5e7f3cab08762acba23b96e1d8
+    new: 0000000000000000000000000000000000000000
