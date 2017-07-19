@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 19 Jul 2017 16:11:10 -0000
-Message-Id: <160434198084.22617.1958363027414479867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Wed, 19 Jul 2017 16:11:48 -0000
+Message-Id: <160434198095.22617.7053898290105403369@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/topic/rcar2-cpg-mssr-dt-v2
-    old: 719d66878b5366748b076ab8b7e3a0ed6012033c
-    new: b2e1aa0aeb133e6b1f8d13254af475c7a40dacdc
+  - ref: refs/heads/vin/gmsl-jacopo
+    old: 450d6b13bef295de5deaba542bd3d6072394a80b
+    new: 7c26a6acc7bfaa24f486db4dc74f883ec061dba1
