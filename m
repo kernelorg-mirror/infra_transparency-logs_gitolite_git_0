@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Wed, 19 Jul 2017 12:36:21 -0000
-Message-Id: <160434197729.22617.8512179667877658227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Wed, 19 Jul 2017 12:40:53 -0000
+Message-Id: <160434197737.22617.5771290482099309026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/master
-    old: 946fc389715265f4d57343469ed56d6166efcbd5
-    new: 572d0e278d7804a37234f2ad469bf25ee16f7e80
+  - ref: refs/heads/sparse-next-20170719
+    old: 6751588d79dcda1e373afebc3d8a1f126a18fbfc
+    new: f976ce2d0f73afa6e47f1404f59db0eeec7c5f96
