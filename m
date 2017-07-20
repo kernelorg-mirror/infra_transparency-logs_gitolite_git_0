@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
-Date: Thu, 20 Jul 2017 21:33:06 -0000
-Message-Id: <160434199534.22617.256587484915718857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 20 Jul 2017 21:35:08 -0000
+Message-Id: <160434199543.22617.16797028998056501866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next
-    old: b455713b0602fb20578da018d7498b7facf88d75
-    new: 0602fbe880e59c3aff13a081632b79532a40a328
-  - ref: refs/heads/master
-    old: b194269287da13af393daa0397ed014e8b6ad7e1
-    new: 0602fbe880e59c3aff13a081632b79532a40a328
+  - ref: refs/heads/pm
+    old: 6df609b24b23845d2ad85b01814e7ad27f607e92
+    new: ffa64d5e0d2f053d76ff9b1d2f437150b49c4112
+  - ref: refs/tags/pm-4.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 329633462b685a3c75628cb71a341e25d998776d
