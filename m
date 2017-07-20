@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Thu, 20 Jul 2017 11:37:50 -0000
-Message-Id: <160434198835.22617.11590626529208988810@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 20 Jul 2017 11:38:24 -0000
+Message-Id: <160434198844.22617.15375050864989000222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/fixes
-    old: 9605bc46433d54f89b12d443a3d9aabf8070824b
-    new: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
+  - ref: refs/heads/core/urgent
+    old: 095f6d76221dd4b99d004e4c826ac4382c6ce5e3
+    new: 325cdacd03c12629aa5f9ee2ace49b1f3dc184a8
