@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Thu, 20 Jul 2017 12:38:11 -0000
-Message-Id: <160434198931.22617.4658066866198747847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Thu, 20 Jul 2017 12:41:34 -0000
+Message-Id: <160434198941.22617.11858065976955850440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: d7ba732d9db3d512644abb631fbff30595f3d61b
-    new: 5daf3a9d2ab9dfd7fe1fb7c48453e04473c6bb59
+  - ref: refs/heads/topic/r8a77995-integration
+    old: 0000000000000000000000000000000000000000
+    new: 8d58fd9d03a3880103a887b0dc9dfa3d28977d05
