@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 20 Jul 2017 10:43:09 -0000
-Message-Id: <160434198817.22617.11396567897879372053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Thu, 20 Jul 2017 11:37:39 -0000
+Message-Id: <160434198825.22617.15827240255438711721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/init_task
-    old: 576f54b1f7952c4494a7626e206dd81c3cbeec0c
-    new: 5edf0f7a964674456febbd1953644fd0ede46495
+  - ref: refs/heads/next
+    old: af850e14a7ae493e85090723eb9cf85dafb8b243
+    new: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
