@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Thu, 20 Jul 2017 21:39:31 -0000
-Message-Id: <160434199551.22617.2789543569569496319@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 20 Jul 2017 21:59:13 -0000
+Message-Id: <160434199560.22617.11856562971189880197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/arc-4.12-hsdk
-    old: 0000000000000000000000000000000000000000
-    new: 0ba66242a4dce9d7b6cb945d140faaf00fc2270f
+  - ref: refs/heads/master
+    old: 54a7d50b9205b5064628c1d10de6531d2d9fbc90
+    new: 63a86362130f4c17eaa57f3ef5171ec43111a54e
