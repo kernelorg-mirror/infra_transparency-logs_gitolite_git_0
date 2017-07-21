@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Fri, 21 Jul 2017 01:36:14 -0000
-Message-Id: <160434200142.22617.16221749084097302450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Fri, 21 Jul 2017 01:37:23 -0000
+Message-Id: <160434200153.22617.2056983750670534317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,29 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: 6f7da290413ba713f0cdd9ff1a2a9bb129ef4f6c
-    new: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
-  - ref: refs/tags/v4.12
+  - ref: refs/tags/v4.10.0
     old: 0000000000000000000000000000000000000000
-    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
-  - ref: refs/tags/v4.12-rc6
+    new: c8cd8a85689fbeaaa0594f5b197da04097ea7225
+  - ref: refs/tags/v4.10.0-rc1
     old: 0000000000000000000000000000000000000000
-    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
-  - ref: refs/tags/v4.12-rc7
+    new: 401a599b0d2da7034ee045584d88849e7e3e9369
+  - ref: refs/tags/v4.11.0
     old: 0000000000000000000000000000000000000000
-    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
-  - ref: refs/tags/v4.13-rc1
+    new: 1c19e9cef7dedc6eae50756cb70c1f5a42834cc0
+  - ref: refs/tags/v4.11.0-rc1
     old: 0000000000000000000000000000000000000000
-    new: c5a15c6f450709c4dc4517250cea9aff202ed9bd
+    new: e682157d5a625721b04b7e304ba7b4c751a990da
+  - ref: refs/tags/v4.11.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: fb70bd1066bc1d22d023c34eb6de300f8868dec2
+  - ref: refs/tags/v4.12.0
+    old: 0000000000000000000000000000000000000000
+    new: f28231ee38aec70b614aed8efd89ee5cab6e585a
+  - ref: refs/tags/v4.12.0-rc1
+    old: 0000000000000000000000000000000000000000
+    new: db2124217f7b563a31a64c5e23c679b726469b10
+  - ref: refs/tags/v4.12.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: cec5a2fff2a922a05f757e4c60e6be79113c3803
