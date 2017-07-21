@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 21 Jul 2017 16:46:43 -0000
-Message-Id: <160434201230.22617.9629898617027945580@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 21 Jul 2017 16:46:58 -0000
+Message-Id: <160434201238.22617.13797809175026827740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-linus
-    old: a231c0f1f7c72478083069c7eaed96bd48937c21
-    new: 0cdbde31977cc898cfe46f3b825d3256119ae206
-  - ref: refs/heads/for-next
-    old: 89526e36d1c1ec63cf997a7e819663cbab16c4e2
-    new: f932ac9e4d3de38fdffc6955284d3e89ca3eeb26
+  - ref: refs/heads/timers/cntfrq-trap
+    old: 557fd0974a0ee91788983c49f9c189b078baf595
+    new: 7a4240227dc9cd262d891e3ef456f0c29170dba9
