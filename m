@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 21 Jul 2017 10:04:10 -0000
-Message-Id: <160434200673.22617.8217972437109109323@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 21 Jul 2017 10:08:18 -0000
+Message-Id: <160434200683.22617.15591349031606942423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/rxrpc-rewrite
-    old: e754eba685aac2a9b5538176fa2d254ad25f464d
-    new: ddc6c70f07bb1f6dd39a2c6c430f7b4fa95199c8
+  - ref: refs/heads/locking-urgent-for-linus
+    old: 5671360f29c68d9079914438f6a0109ef62f82a8
+    new: 69f0d429c413fe96db2c187475cebcc6e3a8c7f5
