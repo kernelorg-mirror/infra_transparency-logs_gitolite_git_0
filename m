@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 21 Jul 2017 18:05:14 -0000
-Message-Id: <160434201434.22617.17366032992817483793@gitolite.kernel.org>
+Date: Fri, 21 Jul 2017 18:05:15 -0000
+Message-Id: <160434201441.22617.10285470833293001293@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: robh
 repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/tags/arm64-for-linus
-    old: 12ae0fdab4a05dbac3184f832a6afe2be89982bc
+  - ref: refs/tags/armsoc-arm64
+    old: ee10a0082d280b45c6d0e4fab8fdfdffb994ff51
     new: 0000000000000000000000000000000000000000
