@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 21 Jul 2017 18:08:59 -0000
-Message-Id: <160434202540.22617.8030088591340338760@gitolite.kernel.org>
+Date: Fri, 21 Jul 2017 18:09:00 -0000
+Message-Id: <160434202548.22617.9343837452034834617@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: robh
 repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/tags/mmc-merge-for-3.5-rc1
-    old: cf57badfa8dfb100073d1692ddef7390db435bf6
+  - ref: refs/tags/mmc-merge-for-3.6-rc1
+    old: 7d562c3da6810578149699d83efefd71b5d2efa9
     new: 0000000000000000000000000000000000000000
