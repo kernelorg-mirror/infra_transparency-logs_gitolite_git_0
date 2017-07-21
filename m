@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 21 Jul 2017 10:02:05 -0000
-Message-Id: <160434200663.22617.13155459993413871138@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 21 Jul 2017 10:04:10 -0000
+Message-Id: <160434200673.22617.8217972437109109323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/irq-urgent-for-linus
-    old: 19d39a3810e7032f311ef83effdac40339b9d022
-    new: acc80c39929b9f2ff8b45fcfe103385a3e45c1a7
+  - ref: refs/heads/rxrpc-rewrite
+    old: e754eba685aac2a9b5538176fa2d254ad25f464d
+    new: ddc6c70f07bb1f6dd39a2c6c430f7b4fa95199c8
