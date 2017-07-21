@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Fri, 21 Jul 2017 07:58:40 -0000
-Message-Id: <160434200543.22617.16706189476638325661@gitolite.kernel.org>
+Date: Fri, 21 Jul 2017 07:58:52 -0000
+Message-Id: <160434200552.22617.16839625844122604491@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: vkoul
 repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/topic/bcm
-    old: 0000000000000000000000000000000000000000
-    new: dd2bceb0a8efbeabc37ca4cfec1d4bf9021fef8c
-  - ref: refs/heads/topic/ppc4xx
-    old: 0000000000000000000000000000000000000000
-    new: 13efe1a05384bc405cac7187e02b547e5f40e614
+  - ref: refs/heads/next
+    old: 2d4e17e5f86ea9252d395e6a4a24ce01d6bf2b0e
+    new: d4381f3cff0b2812044d79ce5ae867503cc48e0a
