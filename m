@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 21 Jul 2017 13:23:04 -0000
-Message-Id: <160434201002.22617.16234129239945444464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
+Date: Fri, 21 Jul 2017 13:54:50 -0000
+Message-Id: <160434201009.22617.1742029789211462758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-cip
 changes:
+  - ref: refs/heads/linux-4.4.y-cip
+    old: 7bac4ad3e40f5beb75f08a801677b2d155223df1
+    new: 5da5ea379251ce63d3f21bf65ad7d335265beefc
   - ref: refs/heads/master
-    old: 74cbd96bc2e00f5daa805e2ebf49e998f7045062
-    new: 921edf312a6a20be16cf2b60e0dec3dce35e5cb9
+    old: 7bac4ad3e40f5beb75f08a801677b2d155223df1
+    new: 5da5ea379251ce63d3f21bf65ad7d335265beefc
