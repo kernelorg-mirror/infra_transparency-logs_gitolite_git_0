@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/nfc/neard
-Date: Sat, 22 Jul 2017 07:53:19 -0000
-Message-Id: <160434203747.22617.9686588119125986368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Sat, 22 Jul 2017 09:35:17 -0000
+Message-Id: <160434203757.22617.6537901365015721799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/nfc/neard
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/master
-    old: 949795024f7625420e93e288c56e194cb9a3e74a
-    new: b18c489bf8c1c8e087cc97ca7ad8bfaded856e4d
+  - ref: refs/tags/usb-4.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 1abee0c1c9e5e2877221962463bca00cac175b82
