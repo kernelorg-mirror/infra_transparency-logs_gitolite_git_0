@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sat, 22 Jul 2017 18:11:04 -0000
-Message-Id: <160434203943.22617.3466663459941105678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sat, 22 Jul 2017 18:41:42 -0000
+Message-Id: <160434203954.22617.15436968423324970553@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/arm64-irqstack
+  - ref: refs/heads/for-4.14/ndctl
     old: 0000000000000000000000000000000000000000
-    new: e623d36a58f8f4f37b37ca13cb881d6997aa78f4
+    new: 32069d75b54296a60edf4afcc74ef462ee5a9b11
