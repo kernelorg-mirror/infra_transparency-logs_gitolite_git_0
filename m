@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sun, 23 Jul 2017 13:36:21 -0000
-Message-Id: <160434204177.22617.1149688532078940157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sun, 23 Jul 2017 15:09:32 -0000
+Message-Id: <160434204187.22617.17377441380885797793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/vmap-arm64-mark2
-    old: 0000000000000000000000000000000000000000
-    new: 57c414963c1e0b620b89aecc165f802b4532c5c0
+  - ref: refs/heads/f2fs-dev
+    old: 0fc9377f1be7c0e2580049257e9c2f49785730f7
+    new: 541c8c6fe9500782c34a3ab7779fa5b12722d6e8
