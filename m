@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Sun, 23 Jul 2017 13:35:34 -0000
-Message-Id: <160434204166.22617.8999756781865707367@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Sun, 23 Jul 2017 13:36:21 -0000
+Message-Id: <160434204177.22617.1149688532078940157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/driver-core-next
-    old: d8bcf4db9244e2b85597c680f4e1c3a837b067fe
-    new: 1af824f085e813e06548212b18bbc788b16f60e6
+  - ref: refs/heads/vmap-arm64-mark2
+    old: 0000000000000000000000000000000000000000
+    new: 57c414963c1e0b620b89aecc165f802b4532c5c0
