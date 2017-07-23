@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sun, 23 Jul 2017 08:29:02 -0000
-Message-Id: <160434204110.22617.18248647117922146348@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 23 Jul 2017 11:03:26 -0000
+Message-Id: <160434204121.22617.4072065600151403368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/arm64-exception-stack
-    old: 0a7747d31bf4bf98bd0b657a8f9614605a1c3e70
-    new: e128db5f35500506cfae2667056db8027cfa22b2
+  - ref: refs/heads/fixes-togreg
+    old: e59e18989c68a8d7941005f81ad6abc4ca682de0
+    new: 737cc2a593782df6846b3cab7e0f64384f58364a
