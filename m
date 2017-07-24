@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 24 Jul 2017 21:07:06 -0000
-Message-Id: <160434205492.22617.11913168152603076255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 24 Jul 2017 21:22:31 -0000
+Message-Id: <160434205502.22617.4339490364853423058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: e2e9e06e4bb2266ae1c9e2c27d3d23dc1226bef6
-    new: d92f280ac171f0e57351ed33a4d9d70fbcb435e3
+  - ref: refs/heads/master
+    old: 5c564aed5a04a8b1b76f42606e80c9118b9650cb
+    new: 15272e0cbdbac6305eea4127f566492e8c79a7ea
