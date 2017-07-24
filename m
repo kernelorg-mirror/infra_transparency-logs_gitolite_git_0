@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 24 Jul 2017 07:59:14 -0000
-Message-Id: <160434204648.22617.9472937611156105689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+Date: Mon, 24 Jul 2017 07:59:10 -0000
+Message-Id: <160434204656.22617.10329583854282847641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: cohuck
+repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
 changes:
-  - ref: refs/heads/sunxi/dt64-for-4.14
-    old: 4c0a84757b5a0365a5dde82e732972eda80a32b1
-    new: bd660074fc69513bb9ddae0165ef2f01127c999f
+  - ref: refs/heads/vfio-ccw
+    old: 5bf185366bfca4ab7730c607f530188e1591a4c0
+    new: c389377c01bf2d6e2a178e86aef8535931bfbd75
