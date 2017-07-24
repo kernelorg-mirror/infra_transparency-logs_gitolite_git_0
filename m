@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Mon, 24 Jul 2017 15:24:45 -0000
-Message-Id: <160434205159.22617.9070414312423045283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Mon, 24 Jul 2017 15:26:52 -0000
+Message-Id: <160434205169.22617.1925844820060495344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/master
-    old: 7c88f2bf7840c0ea67ac2de2e293a653f62ea134
-    new: 637f23abca87d26e091e0d6647ec878d97d2c6cd
+  - ref: refs/heads/ch/for-jason
+    old: 0000000000000000000000000000000000000000
+    new: fcbfa17a635731b93610b739b90c2a9059b13485
