@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Mon, 24 Jul 2017 18:43:29 -0000
-Message-Id: <160434205368.22617.4254087656376474893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 24 Jul 2017 18:45:16 -0000
+Message-Id: <160434205376.22617.11837795952796232375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/v4.13-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9ae81923f5fc397e5f0cf2836926a7d1cab26aa5
+  - ref: refs/heads/master
+    old: 19cfe912c37bbc184c673c3c081edff62ea8e565
+    new: 6a48542091d6d1d35edcd8b7422a6689c45916a9
