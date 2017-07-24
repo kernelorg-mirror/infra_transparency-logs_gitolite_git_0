@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Mon, 24 Jul 2017 15:27:58 -0000
-Message-Id: <160434205180.22617.4024326908232396354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 24 Jul 2017 15:40:52 -0000
+Message-Id: <160434205190.22617.17717092032006823036@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/ch/git-2-13-2
-    old: 4ddfc17f0e8fa02652695cb212eb371eb6122e10
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-4.13/upstream-fixes
+    old: cf601774c9f23078010adc9e6cd29470fafa5678
+    new: c228352dc67ea8fa5770c83e2d9c2fbafb3e700a
+  - ref: refs/heads/for-next
+    old: 18c934dfb601cff944095dbf7392b10f5e65f1eb
+    new: 20701ec48807950c7a7ed702364da3a139f71580
