@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 24 Jul 2017 12:46:05 -0000
-Message-Id: <160434204928.22617.2606953264468799265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 24 Jul 2017 12:55:49 -0000
+Message-Id: <160434204939.22617.3918337747500235681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/next
-    old: 57debf2c40b42a09fdae8dce028403704a7434e3
-    new: d6254802021016351096d3f15cef364ead02a24f
+  - ref: refs/heads/fixes
+    old: 33e7664a0af6e9a516f01014f39737aaa119b6d9
+    new: 648b8eba20d0bdce9de41df97677e70aa53693ea
