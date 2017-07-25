@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 25 Jul 2017 19:26:58 -0000
-Message-Id: <160434206952.22617.3149877458873897439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 25 Jul 2017 19:30:39 -0000
+Message-Id: <160434206959.22617.16204346353562434707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-4.14/dm
-    old: 0000000000000000000000000000000000000000
-    new: dc42c59f0522dd394b89eeacdc09073199dde44a
+  - ref: refs/heads/master
+    old: bc88055ab72c0eaa080926c888628b77d2055513
+    new: 447e9ebfc19950559ebb9aa08302a7f11ab1508c
