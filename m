@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Tue, 25 Jul 2017 13:25:09 -0000
-Message-Id: <160434206377.22617.10250966937264278261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 25 Jul 2017 13:29:11 -0000
+Message-Id: <160434206385.22617.8812035899273459410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/for-next
-    old: 17825ff6ec6db23892e61a1496abf7d737afe9e7
-    new: c8143b72888c551bc4119f52d818343945f969d4
+  - ref: refs/heads/perf/script_2
+    old: 0000000000000000000000000000000000000000
+    new: 98148e974014ade0d07eb7b0614480709615f28c
