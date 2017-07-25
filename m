@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Tue, 25 Jul 2017 16:15:34 -0000
-Message-Id: <160434206689.22617.18438845229859549124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 25 Jul 2017 16:26:17 -0000
+Message-Id: <160434206699.22617.11798970067309738946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 541c8c6fe9500782c34a3ab7779fa5b12722d6e8
-    new: 7a0ca38cf0afde5b756041dc3ebe8dd25dae095d
+  - ref: refs/heads/for-next
+    old: 108ea18722df59d8977951eecd635d296fa64765
+    new: f520e55241e1cf0c10d308ccf47513f28533f60a
