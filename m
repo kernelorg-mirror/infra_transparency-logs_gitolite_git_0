@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Tue, 25 Jul 2017 10:15:56 -0000
-Message-Id: <160434206255.22617.17266038378664835354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Tue, 25 Jul 2017 11:17:47 -0000
+Message-Id: <160434206265.22617.1304281049789642969@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-next
-    old: adcf04c9f8fce54e65f11bae2fbd37c1282ef128
-    new: 17825ff6ec6db23892e61a1496abf7d737afe9e7
+  - ref: refs/heads/master
+    old: 6a48542091d6d1d35edcd8b7422a6689c45916a9
+    new: 98b5798499b6614963e693dff5262de8d33b2cd0
