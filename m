@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 25 Jul 2017 21:50:02 -0000
-Message-Id: <160434207495.22617.2321119716044200477@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Tue, 25 Jul 2017 21:53:44 -0000
+Message-Id: <160434207505.22617.2792818493359428506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 7a362ea96d0df873397be04f4556e92f7e37c5ec
-    new: e9193da00fb5624348b420717af798f01f0bfd64
+  - ref: refs/heads/for-next/gcc-plugin/randstruct
+    old: 8acdf5055974e49d337d51ac7011449cfd7b7d05
+    new: 914e2dfc61195a95868ae5c750690a7f1c87bc66
