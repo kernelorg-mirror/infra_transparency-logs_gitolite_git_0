@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Tue, 25 Jul 2017 20:07:50 -0000
-Message-Id: <160434207188.22617.10827674539566097852@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 25 Jul 2017 20:08:13 -0000
+Message-Id: <160434207197.22617.16820273199302212141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/next
-    old: 0000000000000000000000000000000000000000
-    new: 15318a9f801558fb300347db6f96fb7c90ec915f
+  - ref: refs/heads/rcu/dev
+    old: 1127f86a1965ca61cc061235c3b328cd19d06d56
+    new: 520eccdfe187591a51ea9ab4c1a024ae4d0f68d9
