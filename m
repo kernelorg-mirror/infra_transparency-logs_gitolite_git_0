@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
-Date: Tue, 25 Jul 2017 01:43:27 -0000
-Message-Id: <160434205880.22617.16255645146796435529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 25 Jul 2017 01:48:45 -0000
+Message-Id: <160434205892.22617.922052760682598749@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jeffm
-repo: pub/scm/linux/kernel/git/jeffm/reiserfsprogs
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/v3.6.27
-    old: 0000000000000000000000000000000000000000
-    new: 89dfeeaa8eea301e80ee85c614317c30ff0b5061
+  - ref: refs/heads/master
+    old: 539ee6302b15099f0d5f6b4d9adff7f76f635236
+    new: d222726e32f6a310269baa0647f915df40c2b522
