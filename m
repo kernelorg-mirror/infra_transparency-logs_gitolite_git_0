@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 25 Jul 2017 14:54:26 -0000
-Message-Id: <160434206569.22617.7258797567052867158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 25 Jul 2017 15:00:56 -0000
+Message-Id: <160434206576.22617.3256902738688448726@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
   - ref: refs/heads/master
-    old: 8d8cdd21eb441c61233052fbe37ba574b950f731
-    new: c54efe29b4613e45d86fcfba4ac7b756fa65c646
+    old: a56e88ec05df50110f2bf578b6e17128f37111ed
+    new: 520eccdfe187591a51ea9ab4c1a024ae4d0f68d9
