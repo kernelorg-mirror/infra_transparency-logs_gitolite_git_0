@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 25 Jul 2017 15:46:57 -0000
-Message-Id: <160434206642.22617.9362633844710212931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 25 Jul 2017 15:53:50 -0000
+Message-Id: <160434206652.22617.14647277287929951148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/arm64-fast-refcount
-    old: 19623cfad3dff2d3132c2cb1a8c2b8d03f0237d6
-    new: ede14fdb54c918fc3f1ab7b068db2ed78ef68c24
+  - ref: refs/heads/master
+    old: 520eccdfe187591a51ea9ab4c1a024ae4d0f68d9
+    new: 25f6a53799d667283d3bee29a6ac75ae3dae38dc
