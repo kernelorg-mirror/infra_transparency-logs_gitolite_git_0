@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Wed, 26 Jul 2017 16:00:45 -0000
-Message-Id: <160434208436.22617.12674028247128229730@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Wed, 26 Jul 2017 16:03:35 -0000
+Message-Id: <160434208446.22617.14688757995876474925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/i2c-tools-3.1
-    old: 152c44190e1bb326c79a9974e7cb79f041990163
-    new: ba2abe60bdf630ec48fc8b4de65fb9cd21ed790e
+  - ref: refs/heads/pmdp_establish/v3
+    old: ff04da3b4745b65a33ae050ae02938311156490c
+    new: 2b4aae163b198e0fb9c5ef422d420843df78d511
