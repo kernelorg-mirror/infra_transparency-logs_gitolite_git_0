@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 26 Jul 2017 06:58:56 -0000
-Message-Id: <160434208025.22617.15534005093537124158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Wed, 26 Jul 2017 08:05:15 -0000
+Message-Id: <160434208037.22617.803084323615705754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/at91-dt
-    old: 8f3a8a67e3305431a64caf6a93a08b0ddc041c35
-    new: b133ca7a653c3528ba07d85bd4cf623f333d10ee
+  - ref: refs/heads/master
+    old: 38a92cb540d39a9f3acd6c90d641f170d2ad8335
+    new: c4f48f6c0bf4e4b64cf6bcbd23657a322df89309
