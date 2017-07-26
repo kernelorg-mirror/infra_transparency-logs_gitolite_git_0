@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 26 Jul 2017 18:10:50 -0000
-Message-Id: <160434208718.22617.14158948089444949527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 26 Jul 2017 18:12:40 -0000
+Message-Id: <160434208728.22617.7678691936303860270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/tags/rdma-rc-2017-07-26
-    old: 0000000000000000000000000000000000000000
-    new: e433d9fd771dee35ceafe0455f081ed8f179f2ef
+  - ref: refs/heads/ps3-queue
+    old: d7ef56cedb3b7b63168697a4f1f4ac4b2b9cc7c8
+    new: 9b1efe8666b593314d18441d3c438e85e6b0b1d9
