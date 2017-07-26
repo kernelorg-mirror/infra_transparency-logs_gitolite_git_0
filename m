@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Wed, 26 Jul 2017 15:38:17 -0000
-Message-Id: <160434208414.22617.12667940301877456305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Wed, 26 Jul 2017 15:50:43 -0000
+Message-Id: <160434208425.22617.7061497069784248719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: jdelvare
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
-  - ref: refs/heads/perf/intel-json-metrics-2
-    old: 0000000000000000000000000000000000000000
-    new: 52fb976ead591400b71eb5f0327ff5f45a08fa61
+  - ref: refs/heads/master
+    old: cb5ad58d3c25700c9d4d588ae354c8dadada37bb
+    new: ad661861e6099e84345de9f21c78e45f083afba1
