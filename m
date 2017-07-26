@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Wed, 26 Jul 2017 11:25:32 -0000
-Message-Id: <160434208165.22617.18089767508479433715@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Wed, 26 Jul 2017 11:56:55 -0000
+Message-Id: <160434208172.22617.4158550145723171088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/perf/stat_group
+  - ref: refs/heads/master
+    old: 52125cd84a32368da931713d9012f052cf057265
+    new: 3958a5f99da04ee9a679764a3e42dc61fec6a32f
+  - ref: refs/tags/ath-201707260717
     old: 0000000000000000000000000000000000000000
-    new: 8f5f3f520a756ba133258c661cbc6508029a1db5
+    new: 3958a5f99da04ee9a679764a3e42dc61fec6a32f
