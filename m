@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 26 Jul 2017 12:10:33 -0000
-Message-Id: <160434208205.22617.3843810727438412644@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 26 Jul 2017 12:33:24 -0000
+Message-Id: <160434208215.22617.448894876060952640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/next-integrity-read
-    old: c60ac639c07f0864f282ffbbd87d1caf6d6ae8cf
-    new: 7334d0de9686f2044dfeb9430e411d59cadc0e0f
+  - ref: refs/heads/master
+    old: dbdb611bccfb0ceba396ad09ef0a1b07b1e8acbf
+    new: d7a0d860b93484634e35eaadb8ccf5e526420c3d
