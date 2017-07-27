@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 27 Jul 2017 15:08:14 -0000
-Message-Id: <160434210051.22617.14134300733685194447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 27 Jul 2017 15:27:03 -0000
+Message-Id: <160434210059.22617.17686054837667633635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/tags/sunxi-dt-for-4.14
-    old: 0000000000000000000000000000000000000000
-    new: b502479e99c6a4dcd6ea68d3a249dde19e2153e9
+  - ref: refs/heads/for-4.14/dm
+    old: becb37555c2ae92b76996dffebb83fcaca8cf298
+    new: 2298b6212f1c1372d2142b1bdc461f7e40a0e7cd
