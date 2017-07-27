@@ -1,16 +1,79 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Thu, 27 Jul 2017 01:02:02 -0000
-Message-Id: <160434209159.22617.17507100159894850875@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Thu, 27 Jul 2017 01:31:20 -0000
+Message-Id: <160434209170.22617.7477594235743867603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/wberr
-    old: 8ec85b83b385bb29fcae0e4d71ea5ceb9412fd4d
-    new: 1d2e5ca91f49178293b351804c23c963b3098d5e
+  - ref: refs/tags/drm-fixes-for-v4.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 58e5d709f610a051481b5bc63f001d7274deeed5
+  - ref: refs/tags/drm-fixes-for-v4.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 2577413518a650e841b780b6377f7ab97e43603e
+  - ref: refs/tags/drm-fixes-for-v4.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 3c5cc4baef09f2cae78e110af3e4a8c6df9405cb
+  - ref: refs/tags/drm-fixes-for-v4.13-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 4a9024a85fd45c833bdd80bbc5b45e40c1c54ff8
+  - ref: refs/tags/drm-fixes-for-v4.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 372fa52ef0107a285f46b93ed81c658a95b45e21
+  - ref: refs/tags/drm-for-v4.13
+    old: 0000000000000000000000000000000000000000
+    new: f097bc587a1e8537767501f56e6caa5d0fb1d725
+  - ref: refs/tags/exynos-drm-fixes-for-v4.13-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 5e34911ba6ab8193b3f572dfb8ca269826f67e8a
+  - ref: refs/tags/next-20170609
+    old: 0000000000000000000000000000000000000000
+    new: 570f265f3767ce8c5e421d1472894c3bfffcf636
+  - ref: refs/tags/next-20170626
+    old: 0000000000000000000000000000000000000000
+    new: 1b2d725e6b2f79292b99fb314d8c8e0a8953b0fd
+  - ref: refs/tags/next-20170630
+    old: 0000000000000000000000000000000000000000
+    new: 3ed829aeacb2170e2950f042abaf9ff9a27d0a51
+  - ref: refs/tags/next-20170706
+    old: 0000000000000000000000000000000000000000
+    new: 364d3c96f137d3cf504edcb733951145e6ecc6c2
+  - ref: refs/tags/next-20170707
+    old: 0000000000000000000000000000000000000000
+    new: 89f15c943f81e94e17bf02728644db5974d03ae5
+  - ref: refs/tags/next-20170710
+    old: 0000000000000000000000000000000000000000
+    new: 3ea28111d465358ff39cec0781c65916b1923f80
+  - ref: refs/tags/next-20170719
+    old: 0000000000000000000000000000000000000000
+    new: 23e31e2a68ba76cc47fdbd0593f2df06e6e6f520
+  - ref: refs/tags/next-20170721
+    old: 0000000000000000000000000000000000000000
+    new: b4bd1f066ec47855b8513fee1de6534c70ef8222
+  - ref: refs/tags/next-20170726
+    old: 0000000000000000000000000000000000000000
+    new: eb02493ec11b8a909a01f8be7bba299bafc017e1
+  - ref: refs/tags/v4.12
+    old: 0000000000000000000000000000000000000000
+    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
+  - ref: refs/tags/v4.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
+  - ref: refs/tags/v4.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
+  - ref: refs/tags/v4.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
+  - ref: refs/tags/v4.13-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c5a15c6f450709c4dc4517250cea9aff202ed9bd
+  - ref: refs/tags/v4.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9ae81923f5fc397e5f0cf2836926a7d1cab26aa5
