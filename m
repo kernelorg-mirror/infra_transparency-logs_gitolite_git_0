@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Thu, 27 Jul 2017 11:16:29 -0000
-Message-Id: <160434209564.22617.14849243660816440222@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 27 Jul 2017 11:22:27 -0000
+Message-Id: <160434209575.22617.10901040564506127126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/davinci-fixes-for-v4.13
+  - ref: refs/heads/for-next/juno
     old: 0000000000000000000000000000000000000000
-    new: d4cd4dd4b8a94a01caf0691e41d9349be7aa1938
+    new: 26056e88f1a1fc4affe28e7584bf0fa905372274
