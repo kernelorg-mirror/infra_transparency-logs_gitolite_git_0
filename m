@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Fri, 28 Jul 2017 13:17:59 -0000
-Message-Id: <160434211813.22617.15743480940485178676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atull/linux-fpga
+Date: Fri, 28 Jul 2017 13:21:37 -0000
+Message-Id: <160434211822.22617.11902416166755793159@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: atull
+repo: pub/scm/linux/kernel/git/atull/linux-fpga
 changes:
-  - ref: refs/heads/perf-detached-shmem-wip
-    old: fc924376b9551e1220e6c1cf89ca7fd6cd36769a
-    new: bb167543f2a35a151aabc0d0699fbd5dc94b6a5f
+  - ref: refs/heads/for-review-next-20170720-intel-fpga-driver-v2
+    old: 9621da1f26f98c4052345d970c1a12f156a6a04b
+    new: 8992050ca7639c89f7c50d7740f68432b6d19f09
