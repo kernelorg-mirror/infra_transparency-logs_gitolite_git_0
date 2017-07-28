@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 28 Jul 2017 15:20:37 -0000
-Message-Id: <160434211983.22617.217098885663645474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Fri, 28 Jul 2017 15:30:28 -0000
+Message-Id: <160434211991.22617.9342140658070550146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/sparse-next-20170728
-    old: 1ca6a79140acbf287c53352f079128b2f50d35ae
-    new: a1677b6fcfd0f7b94ef68b227f7cf0bf673dcecb
+  - ref: refs/heads/for-next
+    old: fafc6f631b232192ffb0e0514243f1dde86aeade
+    new: 3497efbab8dc79090cfdf6c4712dfdd0c03ae2f1
