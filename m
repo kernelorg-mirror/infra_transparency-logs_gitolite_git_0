@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 28 Jul 2017 13:08:07 -0000
-Message-Id: <160434211803.22617.9719592300931674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
+Date: Fri, 28 Jul 2017 13:17:59 -0000
+Message-Id: <160434211813.22617.15743480940485178676@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: ash
+repo: pub/scm/linux/kernel/git/ash/linux
 changes:
-  - ref: refs/heads/master
-    old: fd2b2c57ec2020ae1b5e24717a876c71e31e5ab8
-    new: 0b5477d9dabd96ded4c5ef7a5f08b00188fc1dec
+  - ref: refs/heads/perf-detached-shmem-wip
+    old: fc924376b9551e1220e6c1cf89ca7fd6cd36769a
+    new: bb167543f2a35a151aabc0d0699fbd5dc94b6a5f
