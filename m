@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Fri, 28 Jul 2017 08:33:08 -0000
-Message-Id: <160434211552.22617.10413804160912415017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Fri, 28 Jul 2017 08:38:00 -0000
+Message-Id: <160434211558.22617.8186007088828712952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: luca
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/for-next
-    old: 05f2a5417cf1e820d9bc80ca7f03f959989edb0f
-    new: 191ae5a412465c2cfec6886d8bc78a114d15ca1d
+  - ref: refs/heads/master
+    old: 71ae07b7e7e753a1414dd5ee11c20373c469071a
+    new: 97b8d7c49f441b45c532c3fac7f173430fcae66d
