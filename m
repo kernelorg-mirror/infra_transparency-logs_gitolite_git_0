@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Fri, 28 Jul 2017 16:10:56 -0000
-Message-Id: <160434212115.22617.3414102287752244525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 28 Jul 2017 16:11:32 -0000
+Message-Id: <160434212122.22617.8160511360347715095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 7a0ca38cf0afde5b756041dc3ebe8dd25dae095d
-    new: 2628283644d1b08af6ab9fc37ea1ceaba2a0dd89
+  - ref: refs/heads/queue
+    old: 85ad25fe73f7a8c7f60465316b877a3b2d95eae6
+    new: a1fe608f78d78b55ba64f4c9411eea3c6584a1a6
