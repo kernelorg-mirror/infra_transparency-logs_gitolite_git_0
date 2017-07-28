@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Fri, 28 Jul 2017 20:53:58 -0000
-Message-Id: <160434212524.22617.7861760384605343178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 28 Jul 2017 20:55:05 -0000
+Message-Id: <160434212534.22617.3310775587200613872@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/next
-    old: 03c91322b89a60f1f3cc66cf80f6a556ac355887
-    new: cd0d877d633ef46ec72d53eebe0bf930e7506fa4
+  - ref: refs/heads/ps3-queue-v3.15
+    old: 3df44b11dbbe41d64cabb97d3f2cde5dbc2164bd
+    new: f57ae904298b90383c3903f44ee8a5df33d58ea3
