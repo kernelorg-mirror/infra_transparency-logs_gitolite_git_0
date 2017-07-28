@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 28 Jul 2017 13:28:58 -0000
-Message-Id: <160434211831.22617.270839485850903804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Fri, 28 Jul 2017 13:32:13 -0000
+Message-Id: <160434211841.22617.6888238998809606517@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/for-next
-    old: 4e0320f16189361225065185784a1d2421777af4
-    new: 4676743ded4d84c812183d074a270a11d47f0476
+  - ref: refs/tags/v4.12
+    old: ca7288b352c293a03890741899c870d84b209ad7
+    new: 327784d36f0ec09f515b58e844d7bf33ec94d0e2
