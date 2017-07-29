@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Sat, 29 Jul 2017 21:17:55 -0000
-Message-Id: <160434212867.22617.15739811109533484767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 29 Jul 2017 21:29:07 -0000
+Message-Id: <160434212876.22617.7071010025248073843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
   - ref: refs/heads/master
-    old: 81f6bf81270ce1052b5cd4d60b9edc40cd5ceefa
-    new: 17f0d42c931b2c43d84440ebc16978bc76ef1201
+    old: 500268e9f28de972514de89a5a1b4106d0417989
+    new: 89b096898a8450b0a5b97d521e000ae9f94f81f9
