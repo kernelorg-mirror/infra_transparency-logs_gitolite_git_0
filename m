@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Sun, 30 Jul 2017 23:17:00 -0000
-Message-Id: <160434213449.22617.5134283711885451406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Sun, 30 Jul 2017 23:52:43 -0000
+Message-Id: <160434213461.22617.168433929128504707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/rtc-next
-    old: 9605c7285eed910511c9cb72532e37a7c0dc4070
-    new: 2f7f1b780dd60278819d396b67db8c41db6a3b1f
+  - ref: refs/heads/master
+    old: abb85a9b512e8ca7ad04a5a8a6db9664fe644974
+    new: 6bcbb3174caa5f1ccc894f8ae077631659d5a629
