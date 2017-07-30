@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sun, 30 Jul 2017 13:50:40 -0000
-Message-Id: <160434213154.22617.8410762044263165129@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Sun, 30 Jul 2017 14:02:16 -0000
+Message-Id: <160434213163.22617.1399634699603938890@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: 737cc2a593782df6846b3cab7e0f64384f58364a
-    new: ff3aa88a4d61468baece3fc2bb54e2a3bea6360f
+  - ref: refs/heads/rdma-next
+    old: aaae6e68c84cd71184bcdebe167481ab315295a8
+    new: 74dc0feb9353e830e83261126bb2dd973ccce637
