@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 31 Jul 2017 19:43:30 -0000
-Message-Id: <160434214642.22617.5328869602030045734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/squashfs/squashfs-tools
+Date: Mon, 31 Jul 2017 19:44:05 -0000
+Message-Id: <160434214652.22617.427891493450817111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: pkl
+repo: pub/scm/fs/squashfs/squashfs-tools
 changes:
-  - ref: refs/heads/pci/trivial
-    old: 0000000000000000000000000000000000000000
-    new: c19243724b3c15a44909a0d294c656ca7d377b18
+  - ref: refs/heads/master
+    old: 4ec4a8e70a708d141d271f03511ce3c4ad561d04
+    new: 1a6ffc749a7d9eb9f6425cb851746108e36c9127
