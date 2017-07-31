@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 31 Jul 2017 14:38:40 -0000
-Message-Id: <160434214103.22617.16033396111444201965@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 31 Jul 2017 14:43:48 -0000
+Message-Id: <160434214111.22617.5430165930922544734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/renesas-drivers-for-v4.14
-    old: 0000000000000000000000000000000000000000
-    new: e0820b98d82920ae4cfb011be5c9800e24e464b3
+  - ref: refs/heads/for-next
+    old: 8f8201dfed91a43ac38c899c82f81eef3d36afd9
+    new: 93964fd4ea6ab86a2d2853a9ae56ae0c24cbbe16
