@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
-Date: Mon, 31 Jul 2017 00:01:46 -0000
-Message-Id: <160434213472.22617.8351976945037056409@gitolite.kernel.org>
+Date: Mon, 31 Jul 2017 00:01:56 -0000
+Message-Id: <160434213483.22617.8621997193133704938@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,30 @@ service: git-receive-pack
 user: nab
 repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/for-next
-    old: 138d351eefb727ab9e41a3dc5f112ceb4f6e59f2
-    new: 1db12843cda8a0b2bc121c2d7e219f423bf7225b
+  - ref: refs/tags/v4.12
+    old: 0000000000000000000000000000000000000000
+    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
+  - ref: refs/tags/v4.12-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 93e7baa205eab1fca25218d69af4adffae994524
+  - ref: refs/tags/v4.12-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 992074ed78d9b1a05d18c656fa16b51f4d25005e
+  - ref: refs/tags/v4.12-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 38bb76c574be09462e64875f160d9189b84a0660
+  - ref: refs/tags/v4.12-rc5
+    old: 0000000000000000000000000000000000000000
+    new: d612c4ce21e76aafc04bfd38d9400fde145090dd
+  - ref: refs/tags/v4.12-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 1e455240998832dacdf1d27f67dbfc25c3f453c3
+  - ref: refs/tags/v4.12-rc7
+    old: 0000000000000000000000000000000000000000
+    new: c5fc112f12a4e33d750f2ceea94a7d8fc415f4f1
+  - ref: refs/tags/v4.13-rc1
+    old: 0000000000000000000000000000000000000000
+    new: c5a15c6f450709c4dc4517250cea9aff202ed9bd
+  - ref: refs/tags/v4.13-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9ae81923f5fc397e5f0cf2836926a7d1cab26aa5
