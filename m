@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 31 Jul 2017 00:21:15 -0000
-Message-Id: <160434213513.22617.4023086754297688948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Mon, 31 Jul 2017 00:26:02 -0000
+Message-Id: <160434213521.22617.16562198733970172968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/tags/v4.13-rc2
+  - ref: refs/heads/sparse-next-20170730
     old: 0000000000000000000000000000000000000000
-    new: 9ae81923f5fc397e5f0cf2836926a7d1cab26aa5
-  - ref: refs/tags/v4.13-rc3
-    old: 0000000000000000000000000000000000000000
-    new: f7965d62aac0f3728499ca12d77525afdda2ede9
+    new: f52018897073c8027f7ecc89d576ca2293222495
