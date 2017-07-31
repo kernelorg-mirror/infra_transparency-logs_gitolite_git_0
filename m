@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Mon, 31 Jul 2017 13:13:50 -0000
-Message-Id: <160434213954.22617.3897757029479758223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 31 Jul 2017 13:16:28 -0000
+Message-Id: <160434213961.22617.1363300027339162192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/rawhide
-    old: 464741292d8406ddcd6233733beb9810b3facc29
-    new: d76726721dc1a20d82321ed58563eedd17ef5f96
-  - ref: refs/tags/kernel-4.13.0-0.rc2.git3.2.fc27
-    old: 0000000000000000000000000000000000000000
-    new: d76726721dc1a20d82321ed58563eedd17ef5f96
+  - ref: refs/heads/for-list/arm_mhu_doorbell
+    old: b3f84c97b855805601e4b497849d258bc1d8246e
+    new: f484d2eef4ef7fd4b47588d11c9fb9e9c1cdcc58
