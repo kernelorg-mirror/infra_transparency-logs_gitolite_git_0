@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 31 Jul 2017 15:03:37 -0000
-Message-Id: <160434214246.22617.10934498451978266634@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 31 Jul 2017 15:06:31 -0000
+Message-Id: <160434214253.22617.3064299700344886664@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-list/arm_scmi
-    old: e4eb3e145cc080acfa1b63a4666e61867c9bd773
-    new: 58882d897f1af113132e4e6da49178c3beedba58
+  - ref: refs/heads/x86/fsgsbase_fixes
+    old: f529b4eea0891742efd9a58c7df4f8d246f6d2e4
+    new: eaf0b263b5e195dedb8504386fd33246f1418037
