@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 31 Jul 2017 19:38:01 -0000
-Message-Id: <160434214612.22617.5022002323690663644@gitolite.kernel.org>
+Date: Mon, 31 Jul 2017 19:39:13 -0000
+Message-Id: <160434214620.22617.5488555025880462744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pci/irq-fixups
-    old: 29f7797a47bea9bab732b2644305c6738cfe6f4e
-    new: 902d886d4474a4d2661ae337f3c30dc7a8e59f28
+  - ref: refs/heads/pci/misc
+    old: e2b47e27c1a3f9a7b82cde3790bff32e73492ef8
+    new: 34abd104dfbe47bc9d7c0e1e4cd22d669e930036
