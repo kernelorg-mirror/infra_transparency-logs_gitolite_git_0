@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Mon, 31 Jul 2017 16:12:14 -0000
-Message-Id: <160434214414.22617.6532313069461549149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 31 Jul 2017 16:26:05 -0000
+Message-Id: <160434214424.22617.10874268246355706774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/pci/pci-fixup-irqs-removal
-    old: 8bf51285136bfb6495f10a63952459c70ce68939
-    new: 051b2fa76efd58b8fe22e19e664f2b1d9198e607
+  - ref: refs/heads/dev.2017.07.30a
+    old: 0000000000000000000000000000000000000000
+    new: de7e0d44999a485faabe2738b7ff1ea713a3cec7
