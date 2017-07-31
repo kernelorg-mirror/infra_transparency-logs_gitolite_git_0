@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 31 Jul 2017 15:51:56 -0000
-Message-Id: <160434214382.22617.3161881229384621726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mason/simoop
+Date: Mon, 31 Jul 2017 16:00:32 -0000
+Message-Id: <160434214392.22617.16852128083676754124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: mason
+repo: pub/scm/linux/kernel/git/mason/simoop
 changes:
-  - ref: refs/heads/for-next
-    old: 93964fd4ea6ab86a2d2853a9ae56ae0c24cbbe16
-    new: 74ad3d28af2104b92dd83a43add79e6a8c45d8e2
+  - ref: refs/heads/master
+    old: 2551ba214eeaf2f5d8953d0f96fd0b0ac8f076ea
+    new: 3479f8ced8621705ac5ac7590f66eaab91239421
