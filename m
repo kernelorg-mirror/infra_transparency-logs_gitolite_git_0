@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 31 Jul 2017 08:24:11 -0000
-Message-Id: <160434213719.22617.10144887866340771318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Mon, 31 Jul 2017 08:29:36 -0000
+Message-Id: <160434213727.22617.10481599580673489680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 606a872b4297c9cc9be6d05ce3e5c2aa432adf85
-    new: 15278d958d1b662a77605c8dc133fe1cacbea04e
+  - ref: refs/heads/master
+    old: aaf133265f9403801931b44c2ea29783f22eb374
+    new: fe63c8a649a292e3262c764b1635b96d3bc98c65
