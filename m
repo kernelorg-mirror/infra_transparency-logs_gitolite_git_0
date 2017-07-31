@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mason/simoop
-Date: Mon, 31 Jul 2017 16:00:32 -0000
-Message-Id: <160434214392.22617.16852128083676754124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Mon, 31 Jul 2017 16:05:09 -0000
+Message-Id: <160434214403.22617.10439913568916875611@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mason
-repo: pub/scm/linux/kernel/git/mason/simoop
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 2551ba214eeaf2f5d8953d0f96fd0b0ac8f076ea
-    new: 3479f8ced8621705ac5ac7590f66eaab91239421
+  - ref: refs/heads/kvm-arm64/gicv4-kvm
+    old: 95191a829dea598c4c3a0dc5d328fa9c6f9ef88a
+    new: bc92ecf019337ebc32b96a58145face5ae67d876
