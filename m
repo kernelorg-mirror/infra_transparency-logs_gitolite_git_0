@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 01 Aug 2017 20:42:29 -0000
-Message-Id: <160434217067.22617.16104093594275049921@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Tue, 01 Aug 2017 20:50:25 -0000
+Message-Id: <160434217080.22617.14516243374424239260@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/next
-    old: 7b5e0a4e82bf5a451b57586cd4401f0907fcf68c
-    new: 16f73eb02d7e1765ccab3d2018e0bd98eb93d973
+  - ref: refs/heads/for-next
+    old: bd48ff8a3c91f140fa4a0e0c2926f984d9511bac
+    new: 8efaa3ece2f4ebb250b7a193532103457682101b
