@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Tue, 01 Aug 2017 06:59:27 -0000
-Message-Id: <160434216194.22617.2918467363264984790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
+Date: Tue, 01 Aug 2017 07:11:07 -0000
+Message-Id: <160434216201.22617.1874434563772837305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: vireshk
+repo: pub/scm/linux/kernel/git/vireshk/linux
 changes:
-  - ref: refs/tags/v4.13-rc3-dts
-    old: 0000000000000000000000000000000000000000
-    new: 6b1ff74d59caca16c5af90ad96dcbcfd50b7fc3d
+  - ref: refs/heads/device/boot-constraints
+    old: d1bdf6bc0ab6679a3a08c4adfcd43a965d633378
+    new: 9cf7c673a3645beb211e063be936dc8109213f67
