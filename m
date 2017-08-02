@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Wed, 02 Aug 2017 20:52:57 -0000
-Message-Id: <160434218350.22617.796134011170848295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 02 Aug 2017 20:56:18 -0000
+Message-Id: <160434218357.22617.13790376598035058841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/next
-    old: 20a8d62eeff844a8624d6b58a0227c057b1aa43f
-    new: af63f4193f9fbbbac50fc766417d74735afd87ef
+  - ref: refs/heads/rawhide
+    old: ecf2656663244aabc138ba40c5f8c413176e5d98
+    new: 2281021238a18e13ddebce1495adca89d7202f4a
+  - ref: refs/tags/kernel-4.13.0-0.rc3.git2.1.fc27
+    old: 0000000000000000000000000000000000000000
+    new: 2281021238a18e13ddebce1495adca89d7202f4a
