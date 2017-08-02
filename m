@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Wed, 02 Aug 2017 11:42:10 -0000
-Message-Id: <160434217679.22617.18199008514623184796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 02 Aug 2017 12:41:02 -0000
+Message-Id: <160434217686.22617.16576346431727367156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/testing
-    old: e6194923237f3952b955c343b65b211f36bce01c
-    new: 3f5a95ad6c6c05e6b00f0c20e30da66c986564d5
+  - ref: refs/heads/master
+    old: a86b5597665041677e1a26d830f0104f64df7cac
+    new: 107735eaea0f48c1f5bfc0a6ca82f1879a850b98
