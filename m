@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 02 Aug 2017 18:56:22 -0000
-Message-Id: <160434218205.22617.3593936950899172159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 02 Aug 2017 18:58:26 -0000
+Message-Id: <160434218216.22617.13100004415542648481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: julia
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/tags/lkdtm-next
+  - ref: refs/heads/v4.1-rt
+    old: a87c589ef7f10183dc648ef6be7e53eb3143c42e
+    new: 64fd80a3b0ef4db0d91b6fa224f49197745ef503
+  - ref: refs/heads/v4.1-rt-rebase
+    old: 5efccfc9f51018bf8fdc38bb8aba71f4561e8eea
+    new: 2dc5fea77cae9da38ef8da5dbf513d580908e754
+  - ref: refs/tags/v4.1.42-rt49
     old: 0000000000000000000000000000000000000000
-    new: 21c9e90efdffada4b0255caef7a7cb7a56e1d85d
+    new: 2cc0c731b317eb57d0e40d19bbffebbbb27fee63
+  - ref: refs/tags/v4.1.42-rt49-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 285e14e86d11cab486c9602fdcc5529b26fea0fe
