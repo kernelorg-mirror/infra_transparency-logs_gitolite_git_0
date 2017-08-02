@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 02 Aug 2017 22:52:22 -0000
-Message-Id: <160434218433.22617.13226568491363092910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 02 Aug 2017 22:56:53 -0000
+Message-Id: <160434218442.22617.6117110831070988733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pdt_devel
-    old: d32d981c412912b2c6242f16b689d4614a3bf7e9
-    new: a62981e5b8302f638697dd0b334a61e0c40cae6b
+  - ref: refs/heads/pci/host-rockchip
+    old: 8ce61a0b4a3f522c3eb4604cb83badee9d41e973
+    new: 2638835c5cb35a801affb67906a2f069ba7691a8
