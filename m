@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 02 Aug 2017 18:58:26 -0000
-Message-Id: <160434218216.22617.13100004415542648481@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Wed, 02 Aug 2017 19:06:50 -0000
+Message-Id: <160434218228.22617.9028008974018060730@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: julia
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/v4.1-rt
-    old: a87c589ef7f10183dc648ef6be7e53eb3143c42e
-    new: 64fd80a3b0ef4db0d91b6fa224f49197745ef503
-  - ref: refs/heads/v4.1-rt-rebase
-    old: 5efccfc9f51018bf8fdc38bb8aba71f4561e8eea
-    new: 2dc5fea77cae9da38ef8da5dbf513d580908e754
-  - ref: refs/tags/v4.1.42-rt49
-    old: 0000000000000000000000000000000000000000
-    new: 2cc0c731b317eb57d0e40d19bbffebbbb27fee63
-  - ref: refs/tags/v4.1.42-rt49-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 285e14e86d11cab486c9602fdcc5529b26fea0fe
+  - ref: refs/heads/for-4.14
+    old: c705a00d77457b44ba3790fdf0627ecb8593a254
+    new: 5a621e6c958e057c727a30c502f28bf2bc04adfd
+  - ref: refs/heads/for-next
+    old: dba9eccd41641ab8df823ce51941da252f236cfe
+    new: 863ff35b9eb90734e5e315eddecf91e2882c5cf9
