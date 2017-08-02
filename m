@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Wed, 02 Aug 2017 08:52:38 -0000
-Message-Id: <160434217587.22617.5367304073469724548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Wed, 02 Aug 2017 08:52:47 -0000
+Message-Id: <160434217597.22617.13583485915587056629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: 8bafd73093f2f431f5a363f8057abc0ccc118853
-    new: cb5b136c0095d434cb63495da8efb6a3d663a38f
+  - ref: refs/heads/for-next
+    old: ea63ed18686f5a1fe23618633c2fc1b7fe687cda
+    new: 9b738bd917957bffb995816f710f8fb605b43d2b
+  - ref: refs/heads/for-4.14/battery
+    old: 0000000000000000000000000000000000000000
+    new: 0922386538f9da8f242b1d52b5538bf9b8ddded5
