@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 02 Aug 2017 09:31:25 -0000
-Message-Id: <160434217643.22617.9863537960648421351@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
+Date: Wed, 02 Aug 2017 09:50:44 -0000
+Message-Id: <160434217653.22617.14325381535608568773@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec-next
 changes:
-  - ref: refs/heads/i2c-ismt-slave
-    old: 4189be543a50e1a669b67d98ffd369eb7512ca86
-    new: a9adb8fd09e287dcc6dbe0cf86881e193c49fd2d
+  - ref: refs/heads/testing
+    old: cb5b136c0095d434cb63495da8efb6a3d663a38f
+    new: f70f250a77313b542531e1ff7a449cd0ccd83ec0
