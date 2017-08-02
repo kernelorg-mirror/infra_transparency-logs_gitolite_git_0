@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 02 Aug 2017 21:36:04 -0000
-Message-Id: <160434218366.22617.2969180302510172429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Wed, 02 Aug 2017 21:41:50 -0000
+Message-Id: <160434218375.22617.14805736487291490753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/pci/host-faraday
-    old: 0000000000000000000000000000000000000000
-    new: dbbbd4b65ba2fadfab5e4a06887ec02cbf6022c7
+  - ref: refs/heads/next
+    old: f471e1fd82df5061e3502056ab7aeb3cd399e83e
+    new: 7d005195e9eb6518017e02c1468e3de693cc7442
