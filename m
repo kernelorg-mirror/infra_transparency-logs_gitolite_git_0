@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Thu, 03 Aug 2017 11:03:17 -0000
-Message-Id: <160434218846.22617.1843308491516554271@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Thu, 03 Aug 2017 11:10:07 -0000
+Message-Id: <160434218853.22617.996504043990476029@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: e6194923237f3952b955c343b65b211f36bce01c
-    new: 7bab09631c2a303f87a7eb7e3d69e888673b9b7e
+  - ref: refs/heads/next
+    old: 677ced4465fc82465400e77e19df5ba069ced671
+    new: 120e07706b56874c565cd48489135ec53b0d1438
