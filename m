@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 03 Aug 2017 09:27:32 -0000
-Message-Id: <160434218732.22617.7927208991184651994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 03 Aug 2017 09:31:25 -0000
+Message-Id: <160434218742.22617.9811264239898954081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-4.14/multitouch
-    old: 957b8dffa4e3d191f0f1571d006d0e520790dcb9
-    new: 39bbf40227bcd37e02f7983b2d06696c10cec43a
-  - ref: refs/heads/for-next
-    old: 3ac8434a4ce054040e2a35779e88c68d84dec6fd
-    new: 92f4263e0139e709cc3a8182660ae62ad66b7930
+  - ref: refs/heads/testing/fixes
+    old: 0539cab2ed9e52a57182a909e02db545e8fb1a38
+    new: 40d829fb2ec636b6b4b0cc95e2546ab9aca04cc9
