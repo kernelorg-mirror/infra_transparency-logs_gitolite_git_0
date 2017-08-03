@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Thu, 03 Aug 2017 10:04:24 -0000
-Message-Id: <160434218768.22617.4225534287218079126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 03 Aug 2017 10:05:36 -0000
+Message-Id: <160434218776.22617.8833163004012569595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-next
-    old: 2e028c4fe12907f226b8221815f16c2486ad3aa7
-    new: a7e52ad7ed82e21273eccff93d1477a7b313aabb
+  - ref: refs/tags/fixes-for-v4.13-rc4
+    old: 0000000000000000000000000000000000000000
+    new: 10d6f2bfec9cf6b6de4f0d6bd5601e07b852aa99
