@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 03 Aug 2017 13:49:15 -0000
-Message-Id: <160434219030.22617.10104881553572430167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Thu, 03 Aug 2017 14:45:28 -0000
+Message-Id: <160434219038.22617.9737869564457320936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/master
-    old: da08f35b0f82b0a7a79f518faf8d0c0b477f91bc
-    new: 4d3f5d04d69e9479a3df88ceb0e2cd8188a49366
+  - ref: refs/heads/next
+    old: e94d6f64e7baa36972548e5527e70f522f6ea6c8
+    new: c1326a3c2207c39828f22066347de31090f0c356
