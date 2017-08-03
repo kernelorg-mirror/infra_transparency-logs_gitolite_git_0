@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 03 Aug 2017 16:51:31 -0000
-Message-Id: <160434219268.22617.12200115130560828666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Thu, 03 Aug 2017 16:58:59 -0000
+Message-Id: <160434219277.22617.18052894418647769660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/usb-linus
-    old: 2326744159620e521896e0edc9736d659f228955
-    new: 8cc34c8d6113bef00a3a6d59ee101145cc350d61
+  - ref: refs/heads/petitboot-dev-v4.12
+    old: 0000000000000000000000000000000000000000
+    new: bcbb1d0a7d3a86a7db48f0eb7afd8edc89b27949
