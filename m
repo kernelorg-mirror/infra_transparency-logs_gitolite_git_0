@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Thu, 03 Aug 2017 14:45:28 -0000
-Message-Id: <160434219038.22617.9737869564457320936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Thu, 03 Aug 2017 14:47:38 -0000
+Message-Id: <160434219045.22617.15350315641804443120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: teigland
-repo: pub/scm/linux/kernel/git/teigland/linux-dlm
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/next
-    old: e94d6f64e7baa36972548e5527e70f522f6ea6c8
-    new: c1326a3c2207c39828f22066347de31090f0c356
+  - ref: refs/heads/ps3-queue
+    old: c45ac447f219d8c5f9e42f233d2dbe7936bcfb01
+    new: ffd542d0d73fa7ce9fdb6a3cf79c999e4fc35fd3
