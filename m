@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 03 Aug 2017 11:40:41 -0000
-Message-Id: <160434218877.22617.13211220641652805366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 03 Aug 2017 11:48:21 -0000
+Message-Id: <160434218886.22617.13015705178820744639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: 92f4263e0139e709cc3a8182660ae62ad66b7930
-    new: 30da3fc10ec61f104fe9e71b27dcc3b83c5f1c10
-  - ref: refs/heads/for-4.14/constify-attribute_group
-    old: 0000000000000000000000000000000000000000
-    new: 1d710da2ee7b4c3d89efa16807ad0d9856107a17
+  - ref: refs/heads/wip-luks2
+    old: ecf7e14ff435b9654a8941c6fa19fd1fd8605a07
+    new: d20620701178798426f912d56af119599ba0c6f3
