@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
-Date: Fri, 04 Aug 2017 20:35:44 -0000
-Message-Id: <160434220929.22617.13529139018942850748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 04 Aug 2017 20:46:32 -0000
+Message-Id: <160434220940.22617.5626034258913268219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/libata
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/for-4.14
-    old: afbd39a42e2d777852a2809298fd4e71b1e5abf7
-    new: 8eede5bc4ef04281fbba7ddfe157052d0e76075d
   - ref: refs/heads/for-next
-    old: 779a762ec5e3a8f4b4d0f3876bb002c9974c221b
-    new: d0e01c1d1f33319f9c88d847c0ee16b62848fc72
+    old: 5b094d6dac0451ad89b1dc088395c7b399b7e9e8
+    new: 56bdf855e676f1f2ed7033f288f57dfd315725ba
+  - ref: refs/heads/xfs-4.13-fixes
+    old: 5b094d6dac0451ad89b1dc088395c7b399b7e9e8
+    new: 56bdf855e676f1f2ed7033f288f57dfd315725ba
+  - ref: refs/tags/xfs-4.13-fixes-3
+    old: 0000000000000000000000000000000000000000
+    new: 9055026e1afe165cca9aec657ee3fa69d5b1a39f
