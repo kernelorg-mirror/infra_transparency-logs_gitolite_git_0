@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 04 Aug 2017 01:50:02 -0000
-Message-Id: <160434219886.22617.18085653441168611363@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Fri, 04 Aug 2017 01:57:17 -0000
+Message-Id: <160434219893.22617.10277487234884030343@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/mq-inflight
-    old: 967368090c69487a5771d19b471ba3f89055af09
-    new: da9e39810fbd31cb799d82e99e28dccf3f516bd2
+  - ref: refs/tags/sunxi-dt-for-4.14
+    old: cea80bf8b4efa002e5126ca98575a2843475dae2
+    new: 0000000000000000000000000000000000000000
