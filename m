@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 04 Aug 2017 12:56:56 -0000
-Message-Id: <160434220191.22617.849101286243116332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 04 Aug 2017 13:07:45 -0000
+Message-Id: <160434220199.22617.8244907785792911774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/for-next
-    old: 0d0e409c22b6b53e1ed1a57b1551e144e0afae79
-    new: 8c712817333f866f710967f37cc2c1c2661dfd2b
+  - ref: refs/heads/topic/r8a7795-cpufreq
+    old: 0000000000000000000000000000000000000000
+    new: b61b194492b4133ddc5ce04ff721d2098fb5ad53
