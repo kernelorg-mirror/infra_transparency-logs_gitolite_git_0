@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 04 Aug 2017 06:37:33 -0000
-Message-Id: <160434219996.22617.5227947497565659397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Fri, 04 Aug 2017 07:23:08 -0000
+Message-Id: <160434220006.22617.15798668651579126245@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-curr
-    old: 37f1db0e85ff94da70003a14e882e0f17864df9b
-    new: d28e4b25545e19301fc2811b8ae6f034d85c2025
+  - ref: refs/heads/master
+    old: b2f9d432deebab5096aad5942c2f2b1ec2865f5a
+    new: 35615994c1f712946eb4c3d656a695336621e3df
