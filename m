@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sat, 05 Aug 2017 05:50:59 -0000
-Message-Id: <160434221132.22617.13734119311220537185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/yinghai/linux-yinghai
+Date: Sat, 05 Aug 2017 06:41:56 -0000
+Message-Id: <160434221139.22617.9851526733430717509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: yinghai
+repo: pub/scm/linux/kernel/git/yinghai/linux-yinghai
 changes:
-  - ref: refs/heads/for-next
-    old: 83bf680264c1a9b1ed04ee3bf1355c48b0deb294
-    new: 6694c45eb2d826ffc930411eb095113eeacfcc20
+  - ref: refs/heads/for_pci_v4.14_next
+    old: 0000000000000000000000000000000000000000
+    new: aee3dfd7e57015b5882a848e1aab2e2fcec632b8
