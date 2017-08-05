@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mchehab/linux-media
-Date: Sat, 05 Aug 2017 10:19:49 -0000
-Message-Id: <160434221168.22617.9659778262838064493@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 05 Aug 2017 11:14:37 -0000
+Message-Id: <160434221178.22617.8816406140949566156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mchehab
-repo: pub/scm/linux/kernel/git/mchehab/linux-media
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/master
-    old: 87b2c3fc63175bb32c96d4ec58152d4fdd5a4ae1
-    new: ef9ca02baa87c619aa4aa3d9784931ebf0c1ece2
+  - ref: refs/heads/wip-luks2
+    old: 9c5f39161d9c03ecaaf150cb0ee13880f7601632
+    new: 06d6d58b53089ab6eeee930db40231ddd55e1346
