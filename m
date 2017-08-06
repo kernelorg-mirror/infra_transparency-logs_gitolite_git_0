@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Sun, 06 Aug 2017 08:50:35 -0000
-Message-Id: <160434221547.22617.16673540744592372658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 06 Aug 2017 08:51:20 -0000
+Message-Id: <160434221554.22617.4879879852640442785@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/arm64/vmap-stack
-    old: e44e622b0b8dbe1a99e188e4ae9ab3ac7ee086e3
-    new: 5d65c72a7be8e6aa08fa0ca5a6cf12e1a638d923
+  - ref: refs/heads/master
+    old: 14d318429ebb487965cbbbe518898e8af58bb7c0
+    new: 81aa85deac1f932226eef119efc107463961d120
