@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sun, 06 Aug 2017 16:36:02 -0000
-Message-Id: <160434221734.22617.14641833527686925932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 06 Aug 2017 18:53:41 -0000
+Message-Id: <160434221745.22617.1181647166638349217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/v4.1.43
-    old: 0000000000000000000000000000000000000000
-    new: ea41fe43aef9f908201ddd0ee251920d32422440
-  - ref: refs/tags/v4.12.5
-    old: 0000000000000000000000000000000000000000
-    new: 75d11cd8d0d86fc9ac2942c9a524578636892873
+  - ref: refs/heads/master
+    old: 0fdd951c9bef93637d5af036851e7a5632fbd6c3
+    new: 6ea1bc9b1a05891b5ab02ac516abc6dfc00fe22c
