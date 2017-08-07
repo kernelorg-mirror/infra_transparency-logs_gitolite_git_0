@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Mon, 07 Aug 2017 19:02:44 -0000
-Message-Id: <160434223090.22617.9939517127813625437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Mon, 07 Aug 2017 19:08:35 -0000
+Message-Id: <160434223099.22617.2403953043891253767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/heads/master
-    old: d6a4076b6ba6547d7e52c377a7c58c56eb5ea16e
-    new: 7d23fa55913f6cfb1d2c50b7ccb184abc9b3b60e
+  - ref: refs/tags/rcar-3.5.6
+    old: 0000000000000000000000000000000000000000
+    new: dd880ea9fd058a42ef285e25869c33858eba6fdc
+  - ref: refs/heads/v4.9/rcar-3.5.6
+    old: 0000000000000000000000000000000000000000
+    new: b7214a1c485a2e5a25c514d4ce852d86b3290fe9
