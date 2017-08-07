@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Mon, 07 Aug 2017 19:08:35 -0000
-Message-Id: <160434223099.22617.2403953043891253767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 07 Aug 2017 19:21:32 -0000
+Message-Id: <160434223109.22617.7645300461221498002@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/tags/rcar-3.5.6
-    old: 0000000000000000000000000000000000000000
-    new: dd880ea9fd058a42ef285e25869c33858eba6fdc
-  - ref: refs/heads/v4.9/rcar-3.5.6
-    old: 0000000000000000000000000000000000000000
-    new: b7214a1c485a2e5a25c514d4ce852d86b3290fe9
+  - ref: refs/heads/base
+    old: 520eccdfe187591a51ea9ab4c1a024ae4d0f68d9
+    new: aae4e7a8bc44722fe70d58920a36916b1043195e
