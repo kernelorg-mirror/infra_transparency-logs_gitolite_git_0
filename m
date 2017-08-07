@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 07 Aug 2017 21:39:55 -0000
-Message-Id: <160434223475.22617.5048798441063409981@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
+Date: Mon, 07 Aug 2017 21:42:26 -0000
+Message-Id: <160434223485.22617.15677677553707082493@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: ak
+repo: pub/scm/utils/cpu/mce/mcelog
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: 8c13fcce2c663b37c1134a3302b43e514961b5fa
-    new: c7d9ae0edc9296a42b82cf9fc6f7f10280996d9e
+  - ref: refs/heads/master
+    old: aa22264eda62acb870e2ad1ae0faaa2f702602ff
+    new: 34f03e306c36487a3720ae96b8ed5fbaa5256b5f
