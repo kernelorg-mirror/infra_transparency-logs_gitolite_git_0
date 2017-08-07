@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 07 Aug 2017 11:54:54 -0000
-Message-Id: <160434222572.22617.5186995962702411379@gitolite.kernel.org>
+Subject: post-receive: pub/scm/boot/dracut/dracut
+Date: Mon, 07 Aug 2017 11:54:59 -0000
+Message-Id: <160434222580.22617.18080455901803408249@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: hhoyer
+repo: pub/scm/boot/dracut/dracut
 changes:
-  - ref: refs/heads/queue-rc
-    old: e6d6664eeae4ca697cafe0303fd9ebc63a843a7c
-    new: 2879d0daf493a4cf4d7097e18ddea194a8644403
+  - ref: refs/heads/master
+    old: 2ceb910a7332188a6abf920fda9bf5a419aef15d
+    new: 0baf5a3e9909ba4e9dc610bf9803e2e691455157
