@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Mon, 07 Aug 2017 21:26:29 -0000
-Message-Id: <160434223432.22617.7103377134424385427@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Mon, 07 Aug 2017 21:34:43 -0000
+Message-Id: <160434223443.22617.1243634175520783985@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/dev-queue
-    old: 62fec0aa4811f4824d33b65f5fd9e8cd1dcdbed5
-    new: 7edb381124f167313b688046440f452a8adb965f
+  - ref: refs/heads/gemini-dir-685-tve200
+    old: 5e78cf9145e2d22e034026ebf968375bb6349489
+    new: bc2ecb75ddd2f549f2d58d04e381da09eff4e332
