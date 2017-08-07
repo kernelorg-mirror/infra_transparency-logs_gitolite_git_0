@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 07 Aug 2017 03:20:00 -0000
-Message-Id: <160434222087.22617.4062518068582355928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 07 Aug 2017 03:21:09 -0000
+Message-Id: <160434222098.22617.18446707463912995262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/v4.13-rc4
+  - ref: refs/tags/sunxi-dt-for-4.14
     old: 0000000000000000000000000000000000000000
-    new: c3c4ea1b1d61a2e4923ba77837767bc8bbebf12b
+    new: e32355b09b88abfe656288aaf804a47f43781d49
+  - ref: refs/tags/sunxi-dt64-for-4.14
+    old: 0000000000000000000000000000000000000000
+    new: 6c7177d84f5167c9f1dc2cb40af8097ade2ec477
