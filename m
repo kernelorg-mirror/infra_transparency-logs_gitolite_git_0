@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
-Date: Mon, 07 Aug 2017 16:11:46 -0000
-Message-Id: <160434222917.22617.4306982407267179857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
+Date: Mon, 07 Aug 2017 16:14:52 -0000
+Message-Id: <160434222925.22617.3554962619076931184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/backlight
+user: teigland
+repo: pub/scm/linux/kernel/git/teigland/linux-dlm
 changes:
-  - ref: refs/heads/for-backlight-next
-    old: 8c03a937ca9988245783a369f8d0645863a670f2
-    new: 2606706e4d7b89ebf13f35895a7dfe00e394e782
+  - ref: refs/heads/next
+    old: c1326a3c2207c39828f22066347de31090f0c356
+    new: 62fd083d2cb4c84a2bf4db2ebd95d3f961d8bb1d
