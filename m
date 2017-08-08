@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Tue, 08 Aug 2017 12:47:06 -0000
-Message-Id: <160434224422.22617.11355513506294302789@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 08 Aug 2017 13:04:28 -0000
+Message-Id: <160434224433.22617.13736632296790973020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/la57/boot-switching/v4
-    old: a59fbb3b063787b57b6533587562f7fac5ce9bec
-    new: dd145ceeadb7308a489201160202f762f9b7c276
+  - ref: refs/heads/wip-luks2
+    old: 88976ecb125e226874dd2dba97122c7ea24f2441
+    new: 17b00778e586a0d1e9eb9e298c53be410e290dcb
