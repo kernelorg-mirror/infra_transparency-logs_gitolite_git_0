@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Tue, 08 Aug 2017 18:11:45 -0000
-Message-Id: <160434224965.22617.14083933262668333442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 08 Aug 2017 18:19:00 -0000
+Message-Id: <160434224976.22617.18377347255190984391@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 5a22837de876d0d72c3dbe83bdc727658218779f
-    new: 1c2011ee05b9459abc332714b31c048d566e1fb4
+  - ref: refs/heads/master
+    old: de70be0ae3c9283a7d16fd5fbdc03840f01065cf
+    new: b95c29a20f070babfea92ab8f741ec94695617d3
