@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Tue, 08 Aug 2017 11:40:29 -0000
-Message-Id: <160434224334.22617.9444908808406929594@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Tue, 08 Aug 2017 11:44:38 -0000
+Message-Id: <160434224341.22617.6633346021336649414@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/la57/boot-switching/v4
-    old: 43642f640bea98debdf2b209136883188c3ef3ff
-    new: a59fbb3b063787b57b6533587562f7fac5ce9bec
+  - ref: refs/heads/next
+    old: 849636d0f34307e7bd618d8d1816f45e060e4803
+    new: 5c91576506b1854ab29f61845fd9c0335aa4cec3
