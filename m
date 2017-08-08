@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Tue, 08 Aug 2017 13:30:05 -0000
-Message-Id: <160434224477.22617.12157636039494076499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Tue, 08 Aug 2017 13:32:03 -0000
+Message-Id: <160434224487.22617.15090443290166364562@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/tags/rcar-3.5.7
-    old: 0000000000000000000000000000000000000000
-    new: bb3bb739065f2bd2312b81ea64e82ead8cec8d31
-  - ref: refs/heads/v4.9/rcar-3.5.7
-    old: 0000000000000000000000000000000000000000
-    new: 988bfff7826dfc1db7fb7541810c424acda60bb1
+  - ref: refs/heads/next
+    old: af63f4193f9fbbbac50fc766417d74735afd87ef
+    new: 476accbe2f6ef69caeebe99f52a286e12ac35aee
