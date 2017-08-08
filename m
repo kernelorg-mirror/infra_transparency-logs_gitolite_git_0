@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Tue, 08 Aug 2017 17:29:36 -0000
-Message-Id: <160434224922.22617.180030531228698463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 08 Aug 2017 17:46:00 -0000
+Message-Id: <160434224933.22617.3587624017390991940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/wt-2017-08-08
-    old: 0000000000000000000000000000000000000000
-    new: 474a85bdb3611df20c6761ea14aa71fd23793eb1
+  - ref: refs/heads/master
+    old: 9d89875d0a1c7490820b071921e557c7bafd9107
+    new: abc562b08bf09a1dc04f3aa111efa1b078b3f38b
