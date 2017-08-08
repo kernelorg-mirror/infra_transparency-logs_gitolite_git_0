@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 08 Aug 2017 18:04:20 -0000
-Message-Id: <160434224954.22617.8981881637813389643@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Tue, 08 Aug 2017 18:11:45 -0000
+Message-Id: <160434224965.22617.14083933262668333442@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/seccomp/kill_process
-    old: 34cdb0d63748b6fb960f66e7cf77d77104e136f6
-    new: 87ed44ed6a294ef673270f2e1024ef0d168982bf
+  - ref: refs/heads/m68k-queue
+    old: 5a22837de876d0d72c3dbe83bdc727658218779f
+    new: 1c2011ee05b9459abc332714b31c048d566e1fb4
