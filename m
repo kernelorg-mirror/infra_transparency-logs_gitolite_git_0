@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Tue, 08 Aug 2017 16:52:41 -0000
-Message-Id: <160434224864.22617.10942777935363411195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 08 Aug 2017 16:54:23 -0000
+Message-Id: <160434224874.22617.3825086377379643337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: 623ce3456671ea842c0ebda79c38655c8c04af74
-    new: de70be0ae3c9283a7d16fd5fbdc03840f01065cf
+    old: 3f118bdd287916bb9eb84f6ee4812b0bac4961f3
+    new: a7c2e4bb5460119d91d428870a8ec8cb64736a8f
