@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 09 Aug 2017 12:45:37 -0000
-Message-Id: <160434225938.22617.7756274194280037640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Wed, 09 Aug 2017 12:56:26 -0000
+Message-Id: <160434225951.22617.551662316475954139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 995fc6283e5f67b3a437b10a57ab705f6f2aa3aa
-    new: af74963b8c0a02941ddc06e6c9971a01cafd7611
+  - ref: refs/heads/arm64/exception-stack-fixup
+    old: 0000000000000000000000000000000000000000
+    new: 853448f4f48fa37f10b3981b247012aaccc8764b
