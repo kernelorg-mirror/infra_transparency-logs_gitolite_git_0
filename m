@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 09 Aug 2017 12:39:42 -0000
-Message-Id: <160434225927.22617.9527611148396530347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 09 Aug 2017 12:45:37 -0000
+Message-Id: <160434225938.22617.7756274194280037640@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/rawhide
-    old: 4267979c8025dd7c2bb733090332d13729374e49
-    new: fdb055750009658454254b4f85c8f98eb47490ce
-  - ref: refs/tags/kernel-4.13.0-0.rc4.git1.1.fc27
-    old: 0000000000000000000000000000000000000000
-    new: fdb055750009658454254b4f85c8f98eb47490ce
+  - ref: refs/heads/for-mfd-next
+    old: 995fc6283e5f67b3a437b10a57ab705f6f2aa3aa
+    new: af74963b8c0a02941ddc06e6c9971a01cafd7611
