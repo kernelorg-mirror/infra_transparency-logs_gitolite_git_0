@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 09 Aug 2017 13:43:25 -0000
-Message-Id: <160434226048.22617.14036887851669800869@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Wed, 09 Aug 2017 13:46:26 -0000
+Message-Id: <160434226055.22617.18234360408921204006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 2732fc0ffb35bf3c50710c674369804ad5dcbf6a
-    new: b29fe37e562a43c1f74c3c2ad9311b766a04a52f
+  - ref: refs/heads/master
+    old: 60c4081ec4195389f4fa1fce83eaad5e4b948748
+    new: 8861249c740fc4af9ddc5aee321eafefb960d7c6
