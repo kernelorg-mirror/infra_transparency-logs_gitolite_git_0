@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
-Date: Wed, 09 Aug 2017 22:31:15 -0000
-Message-Id: <160434227114.22617.18327208967185041399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
+Date: Wed, 09 Aug 2017 22:54:26 -0000
+Message-Id: <160434227122.22617.16868858552203986867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: mcgrof
-repo: pub/scm/linux/kernel/git/mcgrof/linux-next
+repo: pub/scm/linux/kernel/git/mcgrof/linux
 changes:
-  - ref: refs/heads/20170809-kmod-dev
+  - ref: refs/heads/20170809-kmod-for-v4.13-final
     old: 0000000000000000000000000000000000000000
-    new: e36f043c8b803aeadcea49d9f06323929dd7291f
+    new: 56b07d7bff691c730ced4d0359214d1fb2479659
