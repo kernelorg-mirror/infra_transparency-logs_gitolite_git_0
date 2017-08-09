@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 09 Aug 2017 10:27:06 -0000
-Message-Id: <160434225852.22617.17801853856274821952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Wed, 09 Aug 2017 10:34:13 -0000
+Message-Id: <160434225863.22617.16072490660498791654@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/master
-    old: 520eccdfe187591a51ea9ab4c1a024ae4d0f68d9
-    new: aae4e7a8bc44722fe70d58920a36916b1043195e
+  - ref: refs/heads/la57/boot-switching/v5
+    old: 0000000000000000000000000000000000000000
+    new: af0daf60de3549fe4141ce8e1b1efc88d6d4da6b
