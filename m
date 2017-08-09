@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 09 Aug 2017 21:33:53 -0000
-Message-Id: <160434227036.22617.11093548306128753755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Wed, 09 Aug 2017 21:38:00 -0000
+Message-Id: <160434227044.22617.15648365335605830423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/arm64/vmap-stack
-    old: 82d937a5a3599bc5b160030e14ef1b67937a154c
-    new: e421266ec26e7e893665a504e434ab0af07d4cec
+  - ref: refs/heads/x86/entry_consolidation
+    old: 0000000000000000000000000000000000000000
+    new: e16ef58ff96b859c68fc09b1d988594fc90d44a0
