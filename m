@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 09 Aug 2017 21:02:19 -0000
-Message-Id: <160434227001.22617.16955849082068884970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Wed, 09 Aug 2017 21:05:54 -0000
+Message-Id: <160434227008.22617.8427083964335214307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/master
-    old: 31cf92f3dda8ecf4ce19761847cad6e1ffa144e1
-    new: 48fb6f4db940e92cfb16cd878cddd59ea6120d06
+  - ref: refs/tags/pinctrl-v4.13-2
+    old: 0000000000000000000000000000000000000000
+    new: 0c7b16784a0342ae5968e9ac75a47660cd7c9463
