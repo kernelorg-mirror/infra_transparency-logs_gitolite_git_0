@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 09 Aug 2017 22:04:46 -0000
-Message-Id: <160434227098.22617.13058959903785283002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux
+Date: Wed, 09 Aug 2017 22:31:09 -0000
+Message-Id: <160434227106.22617.10444272506128986966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux
 changes:
-  - ref: refs/tags/v4.13-rc4
+  - ref: refs/heads/20170809-kmod-dev
     old: 0000000000000000000000000000000000000000
-    new: c3c4ea1b1d61a2e4923ba77837767bc8bbebf12b
+    new: 246ba1173fac2e2469b2a77c08c7c200ccf72375
