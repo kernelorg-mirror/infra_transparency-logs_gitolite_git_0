@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 09 Aug 2017 15:45:41 -0000
-Message-Id: <160434226317.22617.480512018323459968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Wed, 09 Aug 2017 15:53:28 -0000
+Message-Id: <160434226324.22617.17807269528776895736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/master
-    old: b34b84af65d79a0cab4052c562353f4e2d70ef45
-    new: 24d812a97bdb715ab711d5301e2e28ff93fc4dd3
+  - ref: refs/heads/dt
+    old: 4376f01a1c4ad3f6be461583bc2bd7e329bfbe73
+    new: d3a48c6c0abe3cd54186db061599efb42ae98807
