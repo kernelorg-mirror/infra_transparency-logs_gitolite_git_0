@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Thu, 10 Aug 2017 19:13:18 -0000
-Message-Id: <160434228693.22617.16238654026966994767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
+Date: Thu, 10 Aug 2017 19:23:05 -0000
+Message-Id: <160434228701.22617.18311157684363276081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc-next
 changes:
-  - ref: refs/heads/next
-    old: 476accbe2f6ef69caeebe99f52a286e12ac35aee
-    new: b2eab7e1fd2a487ef097eeffa119fe57253f8498
+  - ref: refs/heads/master
+    old: 4d9fbf539b52810cd2903719b181ed3d3ccd861f
+    new: 2f7043a37708110aa98262b91702da6bc32e17b6
