@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 10 Aug 2017 09:01:47 -0000
-Message-Id: <160434227608.22617.3129005528042562504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Thu, 10 Aug 2017 09:03:47 -0000
+Message-Id: <160434227617.22617.13870354092062014698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/master
-    old: b34b84af65d79a0cab4052c562353f4e2d70ef45
-    new: 13e3626f085f9ff77efb4b98caedaf74c6a1739a
-  - ref: refs/tags/v4.13-rc4
-    old: 0000000000000000000000000000000000000000
-    new: c3c4ea1b1d61a2e4923ba77837767bc8bbebf12b
+  - ref: refs/heads/for-v4.14/next
+    old: 0d074d57c7afb4c6ec06d555d05eef8f3ecf2f85
+    new: 599cebea93e69c25e4cf027fc21d2bdf9a4a1ec7
