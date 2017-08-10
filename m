@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Thu, 10 Aug 2017 19:37:13 -0000
-Message-Id: <160434228729.22617.5634791885151164075@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Thu, 10 Aug 2017 20:00:54 -0000
+Message-Id: <160434228737.22617.17103173699304497032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/next
-    old: b2eab7e1fd2a487ef097eeffa119fe57253f8498
-    new: 5703ffaa001d3a195f895f3975803464bc23b571
+  - ref: refs/heads/objtool-more-arnd-warnings
+    old: 0000000000000000000000000000000000000000
+    new: 1b7820442bbeda2c517a92589ffa322439d26e07
