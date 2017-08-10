@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 10 Aug 2017 18:55:07 -0000
-Message-Id: <160434228656.22617.6780804564775829400@gitolite.kernel.org>
+Date: Thu, 10 Aug 2017 18:55:10 -0000
+Message-Id: <160434228663.22617.9232373029531036471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: holtmann
 repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/master
-    old: 5c281d182ecdd0a424b64f7698f32467f8f67b71
-    new: ebc8fda495ce285505b77e70c5b3fd45dfd3ab63
+  - ref: refs/tags/1.35
+    old: 0000000000000000000000000000000000000000
+    new: 350a36ed388d1ce738836abab7693859c1cc5273
