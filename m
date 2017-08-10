@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Thu, 10 Aug 2017 13:16:13 -0000
-Message-Id: <160434227983.22617.6411649986246214540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/ksmap
+Date: Thu, 10 Aug 2017 13:37:26 -0000
+Message-Id: <160434227993.22617.8896046969340828729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: pcmoore
+repo: pub/scm/docs/kernel/ksmap
 changes:
-  - ref: refs/heads/lf/for-jason
-    old: 2f5c8323bc8378d9e9d415d13a6fe735d115592d
-    new: 135a75540421a3c8b82634730a3765d1e49442ea
+  - ref: refs/heads/master
+    old: dc96253eaba1d66ff6d09e666735f11ea4d91194
+    new: 7a434ab6dce479a243913f7ccbfcf6e436bff5c3
