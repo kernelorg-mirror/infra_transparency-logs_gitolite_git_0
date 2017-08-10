@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Thu, 10 Aug 2017 13:37:26 -0000
-Message-Id: <160434227993.22617.8896046969340828729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 10 Aug 2017 13:52:11 -0000
+Message-Id: <160434228001.22617.15480303811867029745@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/docs/kernel/ksmap
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: dc96253eaba1d66ff6d09e666735f11ea4d91194
-    new: 7a434ab6dce479a243913f7ccbfcf6e436bff5c3
+  - ref: refs/heads/arm-pie
+    old: 68259044ed81619824a24944b02f703d6ffd8582
+    new: 3cecbf553fb4e027a86c09ae5f00a3e1f325c498
