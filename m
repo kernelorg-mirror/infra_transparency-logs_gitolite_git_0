@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 10 Aug 2017 11:57:24 -0000
-Message-Id: <160434227961.22617.6440398846188421058@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Thu, 10 Aug 2017 12:02:31 -0000
+Message-Id: <160434227972.22617.12257181257776969508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
+  - ref: refs/heads/fixes
+    old: 785a12afdb4a52903447fd890633c82fdda4b6f7
+    new: 96ea91e7b6ee2c406598d859e7348b4829404eea
   - ref: refs/heads/master
-    old: 13e3626f085f9ff77efb4b98caedaf74c6a1739a
-    new: 47aeb44ec6d54d6e39a100b9484fff07cb3d4d33
+    old: bfa738cf3dfae2111626650f86135f93c5ff0a22
+    new: 8d31f80eb38819e4f2905ad21c0e8998382a08f7
+  - ref: refs/heads/merge
+    old: ba83776adad8aa490d998b26e2a44a2d5052832e
+    new: 4004df52e87deb7bf9641be749605623c80ddb72
