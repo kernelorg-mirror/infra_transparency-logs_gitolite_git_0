@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Fri, 11 Aug 2017 05:05:49 -0000
-Message-Id: <160434229225.22617.13760885570498211150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pinctrl/samsung
+Date: Fri, 11 Aug 2017 05:48:56 -0000
+Message-Id: <160434229235.22617.5134016614769460549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: krzk
+repo: pub/scm/linux/kernel/git/pinctrl/samsung
 changes:
-  - ref: refs/heads/testing
-    old: f70f250a77313b542531e1ff7a449cd0ccd83ec0
-    new: 077fbac405bfc6d41419ad6c1725804ad4e9887c
+  - ref: refs/tags/samsung-pinctrl-4.14
+    old: 0000000000000000000000000000000000000000
+    new: 18a043a2ae0b488905a58d13abe6cb50b01f8153
