@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Fri, 11 Aug 2017 16:09:34 -0000
-Message-Id: <160434229965.22617.15490066181766527948@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Fri, 11 Aug 2017 16:16:56 -0000
+Message-Id: <160434229972.22617.5204166455099401225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: tj
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
-  - ref: refs/heads/next
-    old: 43c6437453f2e777da306c81c1cb47612e21e972
-    new: 0e64f1d7dd803cd95b646b53f638bfbd6d2d330b
+  - ref: refs/heads/review-cgroup2-cpu-basic-stat
+    old: 0000000000000000000000000000000000000000
+    new: 8acdcade690d62f6b9751a5c8e55f938de779a2d
