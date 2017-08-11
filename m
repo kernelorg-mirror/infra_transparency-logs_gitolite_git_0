@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Fri, 11 Aug 2017 17:00:50 -0000
-Message-Id: <160434230183.22617.9859823764751846441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Fri, 11 Aug 2017 17:01:49 -0000
+Message-Id: <160434230190.22617.16414142730753983514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/master
-    old: 86943f8a6977a87cea777f20b4ea0890cdf56575
-    new: 9e5e817be8634bd9800253f404aa9d53d0742131
+  - ref: refs/tags/rel-v0.5.1-rc2
+    old: bcfe020ed939fa1e8474efaf31a86d80d0e5c5fe
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rel-v0.5.1-rc3
+    old: a6fbbbf01a1ca358e0a991dd0fb1a1cca60b6f0b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/rel-v0.5.1-rc5
+    old: 02abf7ada6f4130c18ac207658d52a0c76ae5c99
+    new: 0000000000000000000000000000000000000000
