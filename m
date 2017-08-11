@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Fri, 11 Aug 2017 13:05:10 -0000
-Message-Id: <160434229552.22617.6919542379660463576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 11 Aug 2017 13:23:30 -0000
+Message-Id: <160434229562.22617.16470791982761116141@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/la57/boot-switching/v5
-    old: af0daf60de3549fe4141ce8e1b1efc88d6d4da6b
-    new: 2dc9e01adfa157015d6794c81455be99a1f0b7c5
+  - ref: refs/heads/x86/cpu
+    old: 2b83809a5e6d619a780876fcaf68cdc42b50d28c
+    new: aac64f7de999d5a7fff55f49434fdd87df919829
+  - ref: refs/heads/x86/urgent
+    old: 5442c26995527245c94c4a49e535eae8a60a5299
+    new: b45e4c45b13275a6b4a3f83ae8301a1963fbe5d0
