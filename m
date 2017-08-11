@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Fri, 11 Aug 2017 16:17:10 -0000
-Message-Id: <160434229979.22617.4910964699661458997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Fri, 11 Aug 2017 16:18:25 -0000
+Message-Id: <160434229989.22617.14037777272512789639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/topic/sof-v4.13
-    old: 0416083feced3027331d56fa782092c96636f95c
-    new: faf26979090d8d87dcf243967120c5267c74d107
+  - ref: refs/heads/master
+    old: c84c61200745cd91f81a0ed2701f155c9ccbe808
+    new: f2821f8f49f977993361ce4dda6fa6ea1df63a19
