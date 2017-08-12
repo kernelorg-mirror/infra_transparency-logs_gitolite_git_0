@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Sat, 12 Aug 2017 02:59:11 -0000
-Message-Id: <160434230944.22617.4231482248195000371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shli/md
+Date: Sat, 12 Aug 2017 03:42:52 -0000
+Message-Id: <160434230955.22617.18388749892977186952@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: shli
+repo: pub/scm/linux/kernel/git/shli/md
 changes:
-  - ref: refs/heads/master
-    old: 520eccdfe187591a51ea9ab4c1a024ae4d0f68d9
-    new: aae4e7a8bc44722fe70d58920a36916b1043195e
+  - ref: refs/heads/for-next
+    old: fb15258a6f4a846d0e004e308c88429e800ecc7d
+    new: 054c8d869343f45867257aed9e282052f3e18ba9
