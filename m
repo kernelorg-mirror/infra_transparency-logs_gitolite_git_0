@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sat, 12 Aug 2017 21:45:11 -0000
-Message-Id: <160434231182.22617.10582290497218377002@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Sat, 12 Aug 2017 21:45:57 -0000
+Message-Id: <160434231189.22617.16051070632869766241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/for-next
-    old: f1a77dc17103e53e43f33beab67a287feafa6aa3
-    new: aa5ebc7831bf3822fb3762e700dc848f3f78f728
   - ref: refs/heads/master
-    old: 09d52e6f4490b4e1cdfac36d1c2a49ac5bb29ee9
-    new: 400980f3e83e95b7aeb0c306a7f773b895cfed86
+    old: 0a630e62e4de5d4a37a895000c282a84f3d51a33
+    new: 8b2b28f769c3471536403fe420b26a66a95a79c5
