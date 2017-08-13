@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Sun, 13 Aug 2017 12:32:06 -0000
-Message-Id: <160434231516.22617.14952813631933153873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 13 Aug 2017 12:35:14 -0000
+Message-Id: <160434231523.22617.15956417850952483198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/net-next
-    old: df050c50ffa40cdb3c7afe2120ed6a4d4b0e0253
-    new: 8adba26882ffbcb0b1fbd3e6d1312daffa64924d
+  - ref: refs/heads/master
+    old: 81aa85deac1f932226eef119efc107463961d120
+    new: 101f0c34ef68e500167cf11ae244a4b0517cf321
