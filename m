@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Mon, 14 Aug 2017 17:40:26 -0000
-Message-Id: <160434232759.22617.8348077214684628894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 14 Aug 2017 17:45:09 -0000
+Message-Id: <160434232768.22617.18272810489449190508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/ASM_CALL
-    old: 0000000000000000000000000000000000000000
-    new: 32f2a2d5f70381433e8e7fbe71bdebee05c0256b
+  - ref: refs/heads/perf/core
+    old: 417bcfe807f8157a7377c332773c04aadfdadf8c
+    new: e43f48add64161ca2f10559aef2e53fcf4bc5968
