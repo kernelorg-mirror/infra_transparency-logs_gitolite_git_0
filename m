@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 14 Aug 2017 17:45:48 -0000
-Message-Id: <160434232775.22617.18315700363226982166@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Mon, 14 Aug 2017 17:46:51 -0000
+Message-Id: <160434232783.22617.16827604846725659733@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/heads/arm64/vmap-stack
-    old: e421266ec26e7e893665a504e434ab0af07d4cec
-    new: ef9abeb79da2805f0ccbc6d81dcf33409d46ac1a
+  - ref: refs/heads/for-next
+    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
+    new: b18ab60120b9d2b9e426dc8666c3a8ad599ec272
