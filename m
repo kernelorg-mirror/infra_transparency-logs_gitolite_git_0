@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 14 Aug 2017 16:57:25 -0000
-Message-Id: <160434232648.22617.7211701591062562927@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 14 Aug 2017 17:02:22 -0000
+Message-Id: <160434232660.22617.9755024442777009841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/for-next
-    old: c1e53ac7477ab42996e756e3ed3203c8c7dbb2ba
-    new: 8317ebf8d83f24d3d92ce49ed42f721c00038d3f
+  - ref: refs/tags/vsp1/tlb-optimise-v2
+    old: 0000000000000000000000000000000000000000
+    new: 0015f24a0cae999df20423a9dcadc9f6e95ed1a4
