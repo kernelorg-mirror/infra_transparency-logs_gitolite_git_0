@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 14 Aug 2017 07:10:12 -0000
-Message-Id: <160434231949.22617.7952999712893536737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 14 Aug 2017 07:18:56 -0000
+Message-Id: <160434231959.22617.6185703874516271205@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/sunxi/config64-for-4.14
-    old: 0000000000000000000000000000000000000000
-    new: 18a01befb3cd1b3ed8e0c69f3f8bc6f3193e5e3a
-  - ref: refs/heads/sunxi/drivers-for-4.14
-    old: 0000000000000000000000000000000000000000
-    new: 955e773fc1e37c55c0aa38d5cb61373be6e2fd18
+  - ref: refs/heads/master
+    old: a539c872e1e8fec1685153d4f0cc4189890faa73
+    new: 3d113fbfd728e47f1553733595cf670750ce80da
