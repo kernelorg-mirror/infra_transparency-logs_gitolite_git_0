@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 14 Aug 2017 01:53:40 -0000
-Message-Id: <160434231825.22617.12909053528723564571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
+Date: Mon, 14 Aug 2017 02:37:16 -0000
+Message-Id: <160434231836.22617.329150516751772311@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: tytso
+repo: pub/scm/fs/ext2/e2fsprogs
 changes:
-  - ref: refs/heads/zte/dt64
-    old: 2405f14be186dac6bc98a0fc9d5b028462ffd61b
-    new: 5470964f8c7b9f0b1e1d5eed49a283be0121ac0e
-  - ref: refs/heads/zte/soc
-    old: 0000000000000000000000000000000000000000
-    new: 03d95c264a0277418e21cbb9043c12bf0604be05
+  - ref: refs/heads/maint
+    old: 2a13c84b513aa094d1cda727e92d35a89dd777da
+    new: f25b334c5093a1a5e2985c7ed58213a52ba06329
+  - ref: refs/heads/web
+    old: b31eee5292da419f135ff36aa44f3ae1cb6279fd
+    new: 9ee36d7f64c93a7b8378a7107a0a658a96c42f1e
