@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 15 Aug 2017 01:18:09 -0000
-Message-Id: <160434233551.22617.4680329651287114508@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Tue, 15 Aug 2017 01:18:27 -0000
+Message-Id: <160434233558.22617.2054507093593994454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: 6da35f43acde8f718b53f6f05fc865bffa709fc5
-    new: 50a29eb4fd589cb59bec2c90922235297a326d78
+  - ref: refs/heads/ASM_CALL
+    old: 4b31e1728ce233b03975652bdc824081631bddad
+    new: 743e429b4a7890473eba9665892874c7f6072129
