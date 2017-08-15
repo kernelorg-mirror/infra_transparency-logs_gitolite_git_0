@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Tue, 15 Aug 2017 16:47:16 -0000
-Message-Id: <160434234666.22617.10708859991959474492@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 15 Aug 2017 16:49:02 -0000
+Message-Id: <160434234676.22617.16996246318800403662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/dt
-    old: 6b8d235f1e45a1d0d7845417eeebbd8b9094b269
-    new: 69f9cdc63319e5ccc210b30d1cec1dfda7096b04
+  - ref: refs/tags/omap-for-v4.14/dt-v3-signed
+    old: 0000000000000000000000000000000000000000
+    new: c1c38a806c23de23de8948d209601b264adfddc8
