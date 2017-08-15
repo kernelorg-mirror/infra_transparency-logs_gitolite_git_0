@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Tue, 15 Aug 2017 12:22:50 -0000
-Message-Id: <160434234228.22617.9356076667571870764@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 15 Aug 2017 12:27:12 -0000
+Message-Id: <160434234235.22617.5360674069743247794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-usb-next
-    old: a5fb9c3f32656d350b083fd8d19b09500ff9ce9a
-    new: 6b7514007b21b1076506cd5cd551feedb600afcf
+  - ref: refs/heads/bleeding-edge
+    old: c394fc6acab189ab34001d7b994e5b3c7fae66c3
+    new: 8c649da5a7719ff87155d4c9e850f374a39856d4
+  - ref: refs/heads/linux-next
+    old: c394fc6acab189ab34001d7b994e5b3c7fae66c3
+    new: 8c649da5a7719ff87155d4c9e850f374a39856d4
+  - ref: refs/heads/testing
+    old: c394fc6acab189ab34001d7b994e5b3c7fae66c3
+    new: 8c649da5a7719ff87155d4c9e850f374a39856d4
