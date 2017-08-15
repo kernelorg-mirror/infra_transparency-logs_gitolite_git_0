@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Tue, 15 Aug 2017 08:53:53 -0000
-Message-Id: <160434233992.22617.14844557095405505087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 15 Aug 2017 08:56:28 -0000
+Message-Id: <160434233999.22617.7853331922318676048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/master
-    old: ad73f0779b20fbc8217436171a79d3e4ec51398f
-    new: f977dec15ad769d7a5c89b9d03c99a2e95dff96e
-  - ref: refs/tags/ath-201708150849
-    old: 0000000000000000000000000000000000000000
-    new: f977dec15ad769d7a5c89b9d03c99a2e95dff96e
+  - ref: refs/heads/for-4.14/battery
+    old: 0922386538f9da8f242b1d52b5538bf9b8ddded5
+    new: 0152b29c89650654abf4f0e96bbf2566b85ae55d
+  - ref: refs/heads/for-next
+    old: 8c3693552f8db931c0194145e51df2fa9b833ca3
+    new: 8773f0c1c85ca59d062431e7b5581067b03412ad
