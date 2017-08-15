@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Tue, 15 Aug 2017 11:19:11 -0000
-Message-Id: <160434234135.22617.16210422130276197956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 15 Aug 2017 11:22:31 -0000
+Message-Id: <160434234146.22617.10960393796787530274@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/next
-    old: af982758d0a9e5189e657de2bbab2f65f16c48cc
-    new: cdff9f8ee1688f79351518ef03780bf11b5283be
+  - ref: refs/heads/wip-luks2
+    old: a21d09962fb93bb0c1d431cdcf404045ec37abb1
+    new: ee6c52e47e6f48a7ea0d5fdb64032b9ed4d5da31
