@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Tue, 15 Aug 2017 12:38:11 -0000
-Message-Id: <160434234259.22617.2650803443523011626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 15 Aug 2017 12:45:41 -0000
+Message-Id: <160434234269.22617.8541347274643286790@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/arm64/vmap-stack
-    old: d275c51a3e01d82ef9d6016267611df7f0b84597
-    new: b2be164d44ddf3ef72009461d9537a979da165ca
+  - ref: refs/heads/irq/fixes-4.13
+    old: 2094db111bc00c785a606e4d0e221ac97df9e307
+    new: 7636e759fb20cb932b867b58a9d1a706d0155372
