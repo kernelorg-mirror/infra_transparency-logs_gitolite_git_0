@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 15 Aug 2017 19:41:43 -0000
-Message-Id: <160434234881.22617.17972002273527394649@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 15 Aug 2017 19:51:55 -0000
+Message-Id: <160434234892.22617.18122939634550863951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 1fa028ab4547f1cb67a00e2ef10c9b8411ea50d7
-    new: ba7de523e9dc1855db30bdcd40f7094845d6dea1
+  - ref: refs/heads/master
+    old: fcd07350007bdcc0aab506fb9b5703fad48a6521
+    new: 40c6d1b9e2fc4251ca19fa69398f6fa34e813e27
