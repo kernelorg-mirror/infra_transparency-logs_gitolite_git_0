@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Wed, 16 Aug 2017 21:35:39 -0000
-Message-Id: <160434237155.22617.5894044644100926556@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 16 Aug 2017 21:36:55 -0000
+Message-Id: <160434237162.22617.16199808792594038717@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/perf/skx-data-src-7
+  - ref: refs/heads/samsung/dt64
     old: 0000000000000000000000000000000000000000
-    new: 459ce42aee1f3dc4f05fa29801e567e74a2b66a5
+    new: 10acba1293db5c28d1b81d673e75c2415cb96f62
