@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 16 Aug 2017 23:11:05 -0000
-Message-Id: <160434237344.22617.10138122175918519985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 16 Aug 2017 23:16:07 -0000
+Message-Id: <160434237352.22617.7426000837586882162@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/kspp/timer/refactor-exploded
+  - ref: refs/heads/dev.2017.08.11a
     old: 0000000000000000000000000000000000000000
-    new: 341245929b3aa7792f70ffe917470de4414fa910
+    new: 551164572a4a41968abd020ec24499085cc2adf7
