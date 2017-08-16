@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
-Date: Wed, 16 Aug 2017 09:43:03 -0000
-Message-Id: <160434235555.22617.5022194825306128343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Wed, 16 Aug 2017 09:49:57 -0000
+Message-Id: <160434235563.22617.14344109930074420870@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: egrumbach
-repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/release/LinuxCore28
-    old: c6ae0b6374730fb7e849bf35b181e95c7ef7c362
-    new: 6a020af680e9267acd06b0036077d034a8a8dd1e
+  - ref: refs/heads/master
+    old: 9834e586fa664781c22a970d254c60610bd9a1af
+    new: a0085f2510e8976614ad8f766b209448b385492f
