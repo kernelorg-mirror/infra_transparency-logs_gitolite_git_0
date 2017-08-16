@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Wed, 16 Aug 2017 13:06:22 -0000
-Message-Id: <160434235785.22617.1412067107127929581@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Wed, 16 Aug 2017 13:14:40 -0000
+Message-Id: <160434235795.22617.1153890250940274666@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/master
-    old: 802961a2396d342b7bb3d548d412be26acbd7fa8
-    new: 2dab69c9e3acace828bbb6a00514fa820f8ca64f
+  - ref: refs/heads/testing
+    old: 6152838fb67d417a412fc6896e726b074ac1dd38
+    new: 4ff0308f06da5016aafb05330ed37809b54f81ae
