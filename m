@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Wed, 16 Aug 2017 02:54:46 -0000
-Message-Id: <160434235259.22617.8731992253999697386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Wed, 16 Aug 2017 03:02:31 -0000
+Message-Id: <160434235268.22617.10144253027978158738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/uniphier-dt-v4.14
-    old: 0000000000000000000000000000000000000000
-    new: 59ec6b03adfa3ae35a5a6a2afff75b47283c78e0
-  - ref: refs/tags/uniphier-dt64-v4.14
-    old: 0000000000000000000000000000000000000000
-    new: 21bca1517820360be634ef2501d16667d212f0ad
+  - ref: refs/heads/dev-test
+    old: 7652e8d6e18f1c97cb2fc393be9d978403fdcb2d
+    new: b38e0de754f7caa95ef9b8ece848993ed0867f0d
