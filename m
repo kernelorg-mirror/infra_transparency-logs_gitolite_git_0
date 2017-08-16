@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 16 Aug 2017 15:33:29 -0000
-Message-Id: <160434235968.22617.3989658406068229842@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
+Date: Wed, 16 Aug 2017 15:38:16 -0000
+Message-Id: <160434235975.22617.9607831148735037101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jack
+repo: pub/scm/linux/kernel/git/jack/linux-fs
 changes:
-  - ref: refs/heads/arm-kaslr-v2
-    old: cd5e38401cca19492c950cb0d3a442c619217b25
-    new: f46746ecaf2ec59f8ba365e3912ccaf1739e5c1c
+  - ref: refs/heads/quota_scaling
+    old: 0023f61fec1ee2d07a8352e83fc0ec0472c4b7c0
+    new: 3a70c0b6e81324f7e2c38c1d8e80d93846685c53
