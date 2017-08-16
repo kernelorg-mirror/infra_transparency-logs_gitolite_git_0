@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Wed, 16 Aug 2017 10:49:27 -0000
-Message-Id: <160434235622.22617.7373583228098351294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 16 Aug 2017 10:59:32 -0000
+Message-Id: <160434235629.22617.7322837895837239197@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 0e23c597188a65bdf6cd39fafbf596f2317344da
-    new: e6ecb984662373771a89ae2a4250b00d39684845
+    old: 0c663ff5e06f1635c3def93e3f00b5dd291a72f0
+    new: a41a625b1d833d6a1df91a6a58d7786f8755c89c
