@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 16 Aug 2017 12:09:01 -0000
-Message-Id: <160434235684.22617.5184769071470072018@gitolite.kernel.org>
+Date: Wed, 16 Aug 2017 12:12:29 -0000
+Message-Id: <160434235692.22617.2747209272343607575@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,9 @@ service: git-receive-pack
 user: broonie
 repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/topic/core
-    old: 9b56741710c18fe97254d6b0d1ca0ebd7bc699c4
-    new: 2eccea8cdeb8fe455fc3a45b4e097f118449c3ef
-  - ref: refs/heads/topic/intel
-    old: f2c402ba55fe7cc3924de683ac5eef99c75eab04
-    new: 92ec46da6e35f5f7ff39741517a9466c82d1afb9
-  - ref: refs/heads/topic/arizona
-    old: 0000000000000000000000000000000000000000
-    new: 4dbcc5ff2513f2192dc2a5dfdbb9ad3d7e891e85
-  - ref: refs/heads/topic/simple
-    old: 0000000000000000000000000000000000000000
-    new: d0148eb4a41e65ac95bfaaa13c75364b95b1e052
+  - ref: refs/heads/for-linus
+    old: 5cd87077bf2374e49bd509c945989c3d73c6f748
+    new: 8de2462af8e02e68661e8db7ff9c71b324709d98
+  - ref: refs/heads/for-next
+    old: 996fc8abb092c8c73f2307c9a0ce696530b83328
+    new: 155ec71c53b3ffbd894857ce634a19e21ac2f591
