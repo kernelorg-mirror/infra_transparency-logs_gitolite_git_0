@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 17 Aug 2017 14:07:22 -0000
-Message-Id: <160434238119.22617.11155481652361231177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Thu, 17 Aug 2017 14:27:47 -0000
+Message-Id: <160434238130.22617.5271354739607468425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/renesas/topic/i2c-core-dma-rfc-v4
-    old: 9eadca0511074917b915088a16cadfa680c6f3c6
-    new: 16a69fabcda7a000bb3c4aeb0704cd615f213e9f
+  - ref: refs/heads/master
+    old: edf5e79422a9dd98fb896606124edd8407d97d70
+    new: 0d0d4d21a09981e65b2bd386c999e8c0ecc6444e
