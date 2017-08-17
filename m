@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Thu, 17 Aug 2017 13:38:40 -0000
-Message-Id: <160434238064.22617.11582006342131075162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Thu, 17 Aug 2017 13:52:37 -0000
+Message-Id: <160434238073.22617.4690094442180679605@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/xen/tip
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 5b0e57f138ed2fe61725bb77f6507445844f0df7
-    new: 5a70812f1ecad224d66165ee0f3bd9ccf737d72c
+  - ref: refs/tags/omapdrm-4.14
+    old: 0000000000000000000000000000000000000000
+    new: 99a77dad3d6ad361faddb8a4a4f3dc7b4f26f37e
