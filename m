@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 17 Aug 2017 19:50:26 -0000
-Message-Id: <160434238856.22617.11277775766004638484@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 17 Aug 2017 19:53:26 -0000
+Message-Id: <160434238867.22617.1281739208604728326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/for-next
-    old: c804f2732d29b039fc46af5587fe43574e3c3da0
-    new: 77aff8c76425c8f49b50d0b9009915066739e7d2
+  - ref: refs/heads/master
+    old: 778ead344acce7ad38df390f2f28b91118c9b2b0
+    new: 01d5e44ace8a20fc51e0d530f98acb3c365345a5
