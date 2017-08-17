@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 17 Aug 2017 21:20:31 -0000
-Message-Id: <160434238954.22617.5827650124988097858@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Thu, 17 Aug 2017 21:22:31 -0000
+Message-Id: <160434238962.22617.18404919395878179376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/la57/integration
-    old: 9345bcc4428a07dd8c7348d424031572808cfeb3
-    new: d2995df6c00fa3dd7b6a7b8ccaa9dd2b976b6130
+  - ref: refs/heads/btrfs-readdir
+    old: 9dfeed10f5c47e893d279f115f305c6eeb56609f
+    new: d81deaa5c61ad1e56a7c7d275bccd2e81b195789
