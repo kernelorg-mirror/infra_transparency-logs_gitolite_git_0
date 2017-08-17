@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 17 Aug 2017 14:03:28 -0000
-Message-Id: <160434238107.22617.8944689762689933909@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Thu, 17 Aug 2017 14:07:22 -0000
+Message-Id: <160434238119.22617.11155481652361231177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/queue-rc
-    old: bb746d128ebe2880e09a200810348130c8d7e1ff
-    new: 2d7d9a7d8cc78d3d55a8157f948b6d577acacb2e
+  - ref: refs/heads/renesas/topic/i2c-core-dma-rfc-v4
+    old: 9eadca0511074917b915088a16cadfa680c6f3c6
+    new: 16a69fabcda7a000bb3c4aeb0704cd615f213e9f
