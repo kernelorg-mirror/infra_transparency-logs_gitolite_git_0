@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Thu, 17 Aug 2017 00:22:55 -0000
-Message-Id: <160434237482.22617.17758311171211221956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 17 Aug 2017 00:23:14 -0000
+Message-Id: <160434237490.22617.4997255882180848182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/keystone_soc_drivers_4.14
-    old: 0000000000000000000000000000000000000000
-    new: cb9ae6c8dce772a7019637cd145426a68899a83b
+  - ref: refs/heads/master
+    old: 510c8a899caf095cb13d09d203573deef15db2fe
+    new: ac9a40905a610fb02086a37b11ff4bf046825a88
