@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Thu, 17 Aug 2017 21:40:09 -0000
-Message-Id: <160434239012.22617.666023171603860399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 17 Aug 2017 21:41:00 -0000
+Message-Id: <160434239022.22617.18154209487316321285@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: 1a7bf7536e6cb4eda8354b527a639ca41f91d767
-    new: 168bb5875da97004163c6b755de162ad481134c4
+  - ref: refs/heads/boot-devel
+    old: cbcb033f8ed2211c9fe59332fedc5953669ace81
+    new: 12a1acb1a3b6aac9efead192fdd827986efef9cc
