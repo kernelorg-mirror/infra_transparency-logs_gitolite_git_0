@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Thu, 17 Aug 2017 23:34:25 -0000
-Message-Id: <160434239075.22617.6942189015257779038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 17 Aug 2017 23:50:55 -0000
+Message-Id: <160434239085.22617.2328584983842328977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-next/pstore
-    old: 41671de1f62db0cc1823fcb04e46a206a0fb907c
-    new: c71b02e4d207cbcf097f9746d5f7967b22905e70
+  - ref: refs/heads/bleeding-edge
+    old: d9c6b08d0333b0a3e50153ed99de9af36287adff
+    new: 3ef78434057bab99730c0ed1fd503f978903f92a
