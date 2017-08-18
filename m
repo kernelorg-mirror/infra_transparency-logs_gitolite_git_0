@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 18 Aug 2017 21:45:26 -0000
-Message-Id: <160434240812.22617.15174721898687945682@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 18 Aug 2017 21:59:39 -0000
+Message-Id: <160434240822.22617.10647507564488300282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/ASM_CALL
-    old: 667412284087fee16ab2f3e814b281266e24f18b
-    new: b96aa901170a0fecb5df43a22800c1790c75ff0a
+  - ref: refs/heads/broadcom/defconfig-arm64
+    old: 0000000000000000000000000000000000000000
+    new: d5512507716eff4594f337d58318a853d1ff94be
