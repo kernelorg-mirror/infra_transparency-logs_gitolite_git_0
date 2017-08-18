@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Fri, 18 Aug 2017 13:46:20 -0000
-Message-Id: <160434239935.22617.4439868109757382752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/pci-endpoint
+Date: Fri, 18 Aug 2017 13:56:47 -0000
+Message-Id: <160434239945.22617.9666093834246043133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/pci-endpoint
 changes:
-  - ref: refs/heads/for-security
-    old: 33f2eadabba59cf1c763c46c4470279ec2054099
-    new: 76e22e212a850bbd16cf49f9c586d4635507e0b5
+  - ref: refs/heads/next
+    old: bfcb303e345df41d2b21388cf06f6e15cc899e17
+    new: 31802acb56e040bf5f269b2bad159583fc804d68
