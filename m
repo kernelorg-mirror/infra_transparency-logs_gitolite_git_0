@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 18 Aug 2017 14:45:08 -0000
-Message-Id: <160434239994.22617.1823056485165057419@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 18 Aug 2017 14:46:27 -0000
+Message-Id: <160434240004.22617.4348557854769966737@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/for-mingo
-    old: a58163d8ca2c8d288ee9f95989712f98473a5ac2
-    new: 656e7c0c0a2e8d899f87fd7f081ea7a711146604
+  - ref: refs/heads/next
+    old: e1701fe46aed840aa7117121704f6af8cdf549ef
+    new: b85ce44fbf06f42206be8e1a2b296a3fe068c150
