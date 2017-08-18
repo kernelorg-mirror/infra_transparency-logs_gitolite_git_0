@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Fri, 18 Aug 2017 01:05:05 -0000
-Message-Id: <160434239160.22617.10996332128141435306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Fri, 18 Aug 2017 01:34:47 -0000
+Message-Id: <160434239166.22617.14323293433781015378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/net-next
-    old: 043999023852b234c6062075660a8d39ec1410ac
-    new: 43bc20ae736c943a7202fef07104eb1b5800b7f8
+  - ref: refs/heads/for-4.14/map-direct
+    old: c580aa144af6ba89908f9703ae1bd6b489a2da5a
+    new: 9a99013ee783c4fd5a97c56d09aa19aa835246e4
