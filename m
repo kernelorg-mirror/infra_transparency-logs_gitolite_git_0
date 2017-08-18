@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Fri, 18 Aug 2017 00:46:21 -0000
-Message-Id: <160434239133.22617.6858562441866174157@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Fri, 18 Aug 2017 01:03:51 -0000
+Message-Id: <160434239141.22617.409170830872309099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/v0.5.1
+  - ref: refs/heads/f26
+    old: 27178592b498d6d050a18b5125a940566f64de69
+    new: 97c9f159b70db3d19b261a1962c73a6a3948edd0
+  - ref: refs/tags/kernel-4.12.8-300.fc26
     old: 0000000000000000000000000000000000000000
-    new: 9757b108bd0637c89620c47e5e9622c5affd158b
+    new: 97c9f159b70db3d19b261a1962c73a6a3948edd0
