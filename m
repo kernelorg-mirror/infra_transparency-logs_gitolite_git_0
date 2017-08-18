@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 18 Aug 2017 12:34:17 -0000
-Message-Id: <160434239690.22617.13244915317445368092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 18 Aug 2017 12:38:10 -0000
+Message-Id: <160434239697.22617.6600279980373909408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/next
-    old: 8a424cf87fc56f0fbe63704ce80ee73306073e87
-    new: 61e68f431824ee0c0d6044cf812e3a5cd4c12283
+  - ref: refs/heads/queue
+    old: f2990ee1df4bdb5e66fe07534d122c4435203a3a
+    new: 3f0d4db7579c471ae9873e953e220943924c7ea0
