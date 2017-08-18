@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 18 Aug 2017 11:52:28 -0000
-Message-Id: <160434239654.22617.14954666692687408585@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 18 Aug 2017 12:03:26 -0000
+Message-Id: <160434239661.22617.13481440172467220028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-next
-    old: 6b49e685b19a65eb59aa22cc79557ba077ae3113
-    new: 7e2ae1bdc080b4061b2f0e86031d314594e5b916
+  - ref: refs/heads/linux-4.11.y-rt
+    old: f1e0f886c04a6d5979431002cedc91d713aaefdb
+    new: 25d29f6616f2578521531b0436cd5b4e4f6cd7d3
+  - ref: refs/heads/linux-4.11.y-rt-patches
+    old: f6122c410207c72c5bd3f9a6e5a722b86b251568
+    new: 5a4f22d5ee59f1e83f70b870afcf7f78b3f7ac6c
