@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 18 Aug 2017 10:27:00 -0000
-Message-Id: <160434239568.22617.1074542836637178436@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 18 Aug 2017 10:29:17 -0000
+Message-Id: <160434239575.22617.15186147359361701376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: d8660387c718bd6cc3223f48b702b598f74dee10
-    new: 57748f95f7a60cf0fab45a9097dc8010e4edb643
+  - ref: refs/heads/next
+    old: 29f2711eb51c65219ba38fc7d762b94248d441a0
+    new: 8a424cf87fc56f0fbe63704ce80ee73306073e87
