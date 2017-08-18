@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 18 Aug 2017 21:12:24 -0000
-Message-Id: <160434240741.22617.3896830302606876503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 18 Aug 2017 21:12:59 -0000
+Message-Id: <160434240749.22617.10634588307200122081@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 039a8e38473323ed9f6c4415b4c3a36777efac34
-    new: edb20a1b4a31fae825470138a45a1ccee1e051c7
+  - ref: refs/heads/renesas/dt-bindings-2
+    old: 0000000000000000000000000000000000000000
+    new: 304ce59242e11e715bfdc86577771502df99f7cd
