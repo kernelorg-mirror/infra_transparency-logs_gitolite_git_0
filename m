@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 18 Aug 2017 13:24:49 -0000
-Message-Id: <160434239882.22617.1196104024368789488@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/pci-endpoint
+Date: Fri, 18 Aug 2017 13:43:41 -0000
+Message-Id: <160434239893.22617.9413942571333105381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/pci-endpoint
 changes:
-  - ref: refs/heads/ASM_CALL
-    old: 4c0d2c3744b18bd1adb63f54e55bc4c29d2e713f
-    new: dae309b323b1996585ea857cc362a4372658b427
+  - ref: refs/heads/master
+    old: 557ed56cc75e0a33c15ba438734a280bac23bd32
+    new: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
