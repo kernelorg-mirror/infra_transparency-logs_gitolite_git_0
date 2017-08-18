@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Fri, 18 Aug 2017 01:34:47 -0000
-Message-Id: <160434239166.22617.14323293433781015378@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Fri, 18 Aug 2017 01:35:39 -0000
+Message-Id: <160434239175.22617.12569531251003862729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
-  - ref: refs/heads/for-4.14/map-direct
-    old: c580aa144af6ba89908f9703ae1bd6b489a2da5a
-    new: 9a99013ee783c4fd5a97c56d09aa19aa835246e4
+  - ref: refs/heads/master
+    old: 6359920c6978aebded8b22223012b38ebd19184a
+    new: eee5f9279acc99bbb162c92e6e7e613faf0b2f8e
