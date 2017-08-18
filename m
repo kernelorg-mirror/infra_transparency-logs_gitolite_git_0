@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
 Date: Fri, 18 Aug 2017 20:56:18 -0000
-Message-Id: <160434240668.22617.7470558450203112673@gitolite.kernel.org>
+Message-Id: <160434240677.22617.15044568810928455687@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/qcom-arm64-defconfig-for-4.14
+  - ref: refs/heads/omap/dt2
     old: 0000000000000000000000000000000000000000
-    new: 6c8ff42d551addf54107b2480ce4a1d261f4435d
+    new: b7ace5ed8867ca54503727988adec6b20af54eeb
