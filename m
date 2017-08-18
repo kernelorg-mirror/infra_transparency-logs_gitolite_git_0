@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 18 Aug 2017 13:12:07 -0000
-Message-Id: <160434239829.22617.1130436676017253026@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 18 Aug 2017 13:12:40 -0000
+Message-Id: <160434239840.22617.17845684558940799325@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/arm-kaslr-v2
-    old: ed6430cef16f0c5ff23229a2c2e967b71a92ab27
-    new: e095e838284bf7b79ff483b2d50b9506e660a561
+  - ref: refs/heads/bleeding-edge
+    old: 4cc0f623264a6975e792ea9aae59d31903b34bec
+    new: dc18783a1df0eb85b2a3f51883e088bbeb2ed8db
