@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sat, 19 Aug 2017 09:03:36 -0000
-Message-Id: <160434241315.22617.7387221914649335312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Sat, 19 Aug 2017 09:12:26 -0000
+Message-Id: <160434241326.22617.17202100778508864603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 5a9a8eca7996d5947905f853ab0c6717b4f2b7a0
-    new: 31cb1fb41df3b871d337544ed5199a135e606f69
-  - ref: refs/heads/master
-    old: c9e00a823ac7ee8577fb6274b830a081bafb28e3
-    new: 49602872af7b327a3482655a7d63b51d86354802
+  - ref: refs/heads/sunxi/clk-for-4.14
+    old: a6653773d6e5f077bdc6cdd2c57cecdcb908d035
+    new: cd030a78f7aa06fe216f6665a6ea84b8f3e5b3d3
+  - ref: refs/heads/sunxi/for-next
+    old: 6f5ca88d4d2ba48722b261a2a895d5c9e6794dab
+    new: edec428a0cd6f64aba0ff3b3df46bed84e640322
