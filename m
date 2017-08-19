@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Sat, 19 Aug 2017 18:52:24 -0000
-Message-Id: <160434241403.22617.4190658915299605555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sat, 19 Aug 2017 19:12:40 -0000
+Message-Id: <160434241410.22617.7653925715974775145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/neuter-copy_siginfo_to_user-v2
-    old: 0000000000000000000000000000000000000000
-    new: 058f7965835c145d17e065be9966c386369ec25d
+  - ref: refs/heads/master
+    old: 0ffeaeae10f06691aab86c51caba57094c6a6f3a
+    new: c788525612fd52a9c1b5d9a2c242f3d002b838df
