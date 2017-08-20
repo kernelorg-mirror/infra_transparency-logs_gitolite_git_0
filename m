@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Sun, 20 Aug 2017 10:29:59 -0000
-Message-Id: <160434241787.22617.9655356134898775185@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 20 Aug 2017 11:05:34 -0000
+Message-Id: <160434241797.22617.15998586450455057136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/next
-    old: d1de53e3fa8a7fa13fe9da4ef58a58951c794798
-    new: b35193655dd60003d8f4e43cba3a5f982e82551e
+  - ref: refs/heads/testing
+    old: 206fab8e6a39a1b718227fc7050939178e893060
+    new: 25bf192938b600aa23c866ab0a65e60f7b746c23
