@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Sun, 20 Aug 2017 08:03:29 -0000
-Message-Id: <160434241669.22617.904027199411474612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
+Date: Sun, 20 Aug 2017 08:24:12 -0000
+Message-Id: <160434241676.22617.18442071775860466940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: eguan
+repo: pub/scm/fs/xfs/xfstests-dev
 changes:
-  - ref: refs/heads/topic/asus-e100h-4.13
-    old: 0000000000000000000000000000000000000000
-    new: 7b897a4a093d8606840e3c7d5ae4ff7862e58737
+  - ref: refs/heads/master
+    old: 101f0c34ef68e500167cf11ae244a4b0517cf321
+    new: 1cc5517771ed4ee133f71d06e1f5d62c22e8ae82
