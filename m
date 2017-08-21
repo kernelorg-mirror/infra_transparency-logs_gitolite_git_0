@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 21 Aug 2017 16:36:37 -0000
-Message-Id: <160434243609.22617.4342810220376069034@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 21 Aug 2017 16:40:41 -0000
+Message-Id: <160434243620.22617.4700893490792956253@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/master
-    old: eee0765c5d90c2e8e4ea39d06b36edeed9e48e79
-    new: d9b2dbbd0bb68fc994f4b0e534f25929bf43a66a
+  - ref: refs/tags/arc-4.13-rc7-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 39dee01b7e31a9e61d0774bbcba25b1109bffacd
