@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 21 Aug 2017 14:32:49 -0000
-Message-Id: <160434243446.22617.4307881406864973848@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Mon, 21 Aug 2017 14:39:50 -0000
+Message-Id: <160434243456.22617.17883852627803364102@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/master
-    old: 04d49f3638d0210de592dd52ad62cfca8b3ed9fe
-    new: 14ccee78fc82f5512908f4424f541549a5705b89
-  - ref: refs/tags/v4.13-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 383584ac020b8c34f88f31aa66062628c80fd46d
+  - ref: refs/heads/la57/boot-switching/v5
+    old: e8bb853983a3593d15a7ef7ecb7be7e4e2ae2228
+    new: 31345897708056e4baae925592bb39b2cbb57e9d
