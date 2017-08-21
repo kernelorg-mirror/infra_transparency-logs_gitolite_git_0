@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 21 Aug 2017 14:48:30 -0000
-Message-Id: <160434243467.22617.11628234228982665304@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Mon, 21 Aug 2017 14:56:49 -0000
+Message-Id: <160434243478.22617.14912050823034371263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/designware-msi
-    old: e92229a75d5c306b96177989f063176a99f463cb
-    new: 994a07ba862bd0aecdfefe113c9a3600e8d42424
+  - ref: refs/heads/la57/boot-switching/v5
+    old: 31345897708056e4baae925592bb39b2cbb57e9d
+    new: 81ec12188c7c0b8ba005a9874d2432a2aeccbb60
