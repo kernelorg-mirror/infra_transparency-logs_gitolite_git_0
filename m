@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 21 Aug 2017 15:33:03 -0000
-Message-Id: <160434243510.22617.3097778140007123140@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 21 Aug 2017 15:38:12 -0000
+Message-Id: <160434243521.22617.14739463836739293761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/boot-devel-3
-    old: 0000000000000000000000000000000000000000
-    new: 96a06087f81762a23c6ad056af76bbc7d7675dff
+  - ref: refs/heads/v4.13/scmi
+    old: 5ef81d397c3b0c424ee3aa9ce50f8e9a2d69450b
+    new: 69fa6325ed48010fd9813918d30eb85ac6e5ab27
