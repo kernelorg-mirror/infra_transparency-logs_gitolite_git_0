@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 21 Aug 2017 21:57:10 -0000
-Message-Id: <160434244107.22617.15857197195825807695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Mon, 21 Aug 2017 22:21:28 -0000
+Message-Id: <160434244117.22617.4053290415833348983@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/for-next
-    old: 62611ac87d44b7543629b2549ddf24fe2df3aede
-    new: dd6f7edfa2c1012ddabd2edb8b915f0cceea0773
+  - ref: refs/heads/dev-queue
+    old: f829eb7d8804013bd0abdbf25fef5c0301b9bf12
+    new: 15e8ab52180f5b32064ee5617693551fb9649434
