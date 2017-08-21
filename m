@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Mon, 21 Aug 2017 15:09:16 -0000
-Message-Id: <160434243488.22617.13746429912017821611@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 21 Aug 2017 15:32:55 -0000
+Message-Id: <160434243499.22617.16724697949589873203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/la57/boot-switching/v5
-    old: 81ec12188c7c0b8ba005a9874d2432a2aeccbb60
-    new: 2f64907acad7b39c243a36fd7fe40b95e26a15c2
+  - ref: refs/heads/boot-devel-3
+    old: 353b87187f387c4207dd23bdbd391f0362207f0c
+    new: 0000000000000000000000000000000000000000
