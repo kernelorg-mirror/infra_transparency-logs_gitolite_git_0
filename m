@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Mon, 21 Aug 2017 16:40:41 -0000
-Message-Id: <160434243620.22617.4700893490792956253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Mon, 21 Aug 2017 16:43:58 -0000
+Message-Id: <160434243628.22617.15111104963670543266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: holtmann
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/arc-4.13-rc7-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 39dee01b7e31a9e61d0774bbcba25b1109bffacd
+  - ref: refs/heads/master
+    old: 0da516115403d80534b37c61cc1bfdd731d14059
+    new: de6c9e2cf05d7ecc4f11f33c5a2b5a9da33edf5a
