@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Tue, 22 Aug 2017 16:20:46 -0000
-Message-Id: <160434245230.22617.1374593134784896813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 22 Aug 2017 16:20:57 -0000
+Message-Id: <160434245237.22617.12757854966980840307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/maint
-    old: f25b334c5093a1a5e2985c7ed58213a52ba06329
-    new: e84a4a6111ca7e7bdb5af29e81d5322cad12eeb8
-  - ref: refs/heads/master
-    old: 80c21ca370306137d14fd0a6da9fcc3ce898b298
-    new: a070f28b4f11bccb8d1ffb58b758f4de5d9f642f
-  - ref: refs/heads/next
-    old: 80c21ca370306137d14fd0a6da9fcc3ce898b298
-    new: a070f28b4f11bccb8d1ffb58b758f4de5d9f642f
+  - ref: refs/heads/topic/rcar
+    old: b65cb7a590274bf5dbf5bbccbbd0c495c27ab14d
+    new: c16293560a1c188a05cba1dcc46548d33b641c06
+  - ref: refs/heads/topic/rockchip
+    old: dc94d245a57b76f38c7a936cf900cc38237638de
+    new: f628c4ed3de499f027d3ae70cbb46c6dfadfc098
