@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Tue, 22 Aug 2017 15:32:24 -0000
-Message-Id: <160434245060.22617.3535818377846841839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 22 Aug 2017 15:38:37 -0000
+Message-Id: <160434245068.22617.18265921229192863341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rric
-repo: pub/scm/linux/kernel/git/rric/linux
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/thunder/thunder-4.13-for-fedora
-    old: 0000000000000000000000000000000000000000
-    new: aab5f41dad956e1d29e0177cebe9492148a25cf8
+  - ref: refs/heads/master
+    old: d9b2dbbd0bb68fc994f4b0e534f25929bf43a66a
+    new: fb179957210a5a6c3726ea4b285e88009e6a4cd1
