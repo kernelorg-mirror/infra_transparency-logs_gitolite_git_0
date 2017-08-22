@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 22 Aug 2017 04:45:05 -0000
-Message-Id: <160434244407.22617.11363792764964791173@gitolite.kernel.org>
+Date: Tue, 22 Aug 2017 04:46:16 -0000
+Message-Id: <160434244415.22617.16514181178248348316@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: kishon
 repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/tags/phy-for-4.14_v1
-    old: 0000000000000000000000000000000000000000
-    new: c4294594f212ebe0c6d19525c289206477342379
+  - ref: refs/heads/next
+    old: b35193655dd60003d8f4e43cba3a5f982e82551e
+    new: d9c51f4c53ae2af03aa8bd001d46f21b0adcdab8
