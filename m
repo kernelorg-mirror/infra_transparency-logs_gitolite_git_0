@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 23 Aug 2017 09:46:36 -0000
-Message-Id: <160434247358.22617.8165498493814556804@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 23 Aug 2017 09:55:56 -0000
+Message-Id: <160434247366.22617.417508484817240003@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/rtc-next
-    old: e7c321fded49503943d3f50da9e776b26930f744
-    new: 962bc610fe30ec05f39c1c733cee73238530abf4
+  - ref: refs/heads/for-next
+    old: 86564993376f0eb6866bcb12439a9a0ab875e1e2
+    new: a8f23f567be5a5f65f35314d1b0275708049c217
+  - ref: refs/heads/next/drivers
+    old: 2e9a41dca33f06ec46aad332f17e2fcc07d20578
+    new: 9261b43e70b79106deca8f734a5217134ce68f3d
