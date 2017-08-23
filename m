@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 23 Aug 2017 15:06:03 -0000
-Message-Id: <160434247652.22617.9454023875047969183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 23 Aug 2017 15:11:06 -0000
+Message-Id: <160434247664.22617.4856859377953767975@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: 049f344d261270a5b3715e7d95be54c7432632ca
-    new: af2435d180ebb5a3d89b21eb9118d1c643f03f95
+  - ref: refs/heads/j1939
+    old: 1e9149fb46ea391c2b3846529331a6e5cfdd2353
+    new: e060874e16fda40d822d631bba49933f868d7266
