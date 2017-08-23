@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Wed, 23 Aug 2017 09:41:55 -0000
-Message-Id: <160434247350.22617.14100578725351642319@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Wed, 23 Aug 2017 09:46:36 -0000
+Message-Id: <160434247358.22617.8165498493814556804@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 0d03a1cea5f1344935b44eedac9a2f83a96b6a21
-    new: a325ae8d4191028fd00fd6b1b8dd80406be90f73
+  - ref: refs/heads/rtc-next
+    old: e7c321fded49503943d3f50da9e776b26930f744
+    new: 962bc610fe30ec05f39c1c733cee73238530abf4
