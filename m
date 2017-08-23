@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Wed, 23 Aug 2017 15:59:48 -0000
-Message-Id: <160434247853.22617.9609054743746657463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 23 Aug 2017 16:00:41 -0000
+Message-Id: <160434247864.22617.11879649626158635033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/irq/irqchip-4.14
-    old: 1c262b105c001eb5f9d00bdff39ad713a863ed3f
-    new: 3118b89b89218f088549e670ad9a4be5b8ca0bec
+  - ref: refs/heads/next
+    old: e472d7f86c982fd01041447848dccb5c36bf59bb
+    new: ce44de97c86afc8d5a81a273c41b19dd4c4617b8
+  - ref: refs/heads/topic/ioat
+    old: 2e442003ab2fbc386bc04b243f6aaaebdbfbb821
+    new: 268e2519f5b7101d707a0df32e628e9990bc0da6
