@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rric/linux
-Date: Wed, 23 Aug 2017 08:24:41 -0000
-Message-Id: <160434247092.22617.1262366445450874154@gitolite.kernel.org>
+Date: Wed, 23 Aug 2017 08:31:15 -0000
+Message-Id: <160434247103.22617.4965740692000168230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,21 @@ service: git-receive-pack
 user: rric
 repo: pub/scm/linux/kernel/git/rric/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 67fc8ddd5962dec9f93e4a7c5e85b60e9569ff1f
-    new: 14ccee78fc82f5512908f4424f541549a5705b89
-  - ref: refs/heads/master
-    old: 67fc8ddd5962dec9f93e4a7c5e85b60e9569ff1f
-    new: 14ccee78fc82f5512908f4424f541549a5705b89
-  - ref: refs/heads/thunder/master
-    old: 67fc8ddd5962dec9f93e4a7c5e85b60e9569ff1f
-    new: 14ccee78fc82f5512908f4424f541549a5705b89
-  - ref: refs/heads/thunder/next
-    old: 71f3e7ef948ea2a8e28358e61eba3fe07448df6f
-    new: 14ccee78fc82f5512908f4424f541549a5705b89
+  - ref: refs/tags/cavium-ahci-for-libata-v3.19
+    old: 65a51526620d764770a89dfdc8bfecd8c97b6fe1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/cavium-for-netdev-v3.19
+    old: a93b3f88f3a093f54a61c8dfb70afba5e04dc2a8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/cavium-net-v2-for-netdev-v3.19
+    old: 673c2d5105d56610c9bfd2e6f6b5390b8bdf7e64
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/dts-subdirs-for-arm-soc-v3.18
+    old: 6e87a35cc8c9fa9ef2af1ea7be2c0bf32238ff9d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/dts-subdirs-for-arm-soc-v3.19
+    old: 73c98d2e585b70c35bd5602ef47935e6dd238189
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/for-arm-soc-v3.18
+    old: 5bfa13e2da17822766891638ae32d83bed5cd02d
+    new: 0000000000000000000000000000000000000000
