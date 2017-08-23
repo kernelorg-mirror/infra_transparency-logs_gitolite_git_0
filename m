@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 23 Aug 2017 06:46:27 -0000
-Message-Id: <160434246873.22617.9076925477931373238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 23 Aug 2017 06:50:07 -0000
+Message-Id: <160434246880.22617.1210937267808838023@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/misc
-    old: 3dd58655f9c3b703f10f00e112130def35260f53
-    new: daef5ab93a0ec98f27ba2b85e03e9a4e4867f109
+  - ref: refs/heads/topic/asus-e100h-4.13
+    old: 412b835760686e51fecad5b77f09372b500de370
+    new: b50dc59e3e31709349588be7a1ac8991e9c5f8a5
