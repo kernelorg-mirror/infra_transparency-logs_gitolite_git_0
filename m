@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 23 Aug 2017 18:58:00 -0000
-Message-Id: <160434248096.22617.10612611310852143457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 23 Aug 2017 19:15:41 -0000
+Message-Id: <160434248103.22617.16989518768624898186@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/renesas/topic/i2c-fault-injection
-    old: b5418b2be46a4b8f3e8fe029de7584a2c37d26c3
-    new: 800eeeed63b644e1528046d1853e8945024fd921
+  - ref: refs/heads/master
+    old: 55652400fdab0838b7ef446f4a3541aefdd9ccb0
+    new: 2acf097f16abba684012cca670a61d94178bd1ab
