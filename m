@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 23 Aug 2017 16:32:11 -0000
-Message-Id: <160434247919.22617.1611044743797887364@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 23 Aug 2017 16:38:10 -0000
+Message-Id: <160434247927.22617.16782854679371579850@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/samsung-dt-4.14-2
-    old: 0000000000000000000000000000000000000000
-    new: 1765cd849265d238386b555dc003a3cf270a8e42
+  - ref: refs/heads/queue
+    old: 42aa53b4e1c05212baf63842515b22920241e5e1
+    new: 640bd6e5752274f7dbd2a0a6642fe2db85813bd9
