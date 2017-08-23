@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Wed, 23 Aug 2017 15:23:40 -0000
-Message-Id: <160434247684.22617.8953868698663505278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 23 Aug 2017 15:23:31 -0000
+Message-Id: <160434247691.22617.10804971907338360913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/tags/v4.14-rockchip-dts64-2
-    old: 0000000000000000000000000000000000000000
-    new: 125a64b317889487b8504fb8e569830958a77855
+  - ref: refs/heads/net-next-mlx5
+    old: aad47c522b6f57df6d2e2e2e64a40efd4510654d
+    new: 1227a125e02d4e3ad93b1e3e133eb10f0cf77599
