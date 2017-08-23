@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 23 Aug 2017 18:27:02 -0000
-Message-Id: <160434248052.22617.6714203103732920743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 23 Aug 2017 18:29:03 -0000
+Message-Id: <160434248059.22617.16209179697778108670@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 07b04e180f31e8e3daebdff32e9f2c0c3ac24387
-    new: d3cf79ed122c901d26471e03750371466c7351e9
+  - ref: refs/heads/arm-kaslr-v2
+    old: e095e838284bf7b79ff483b2d50b9506e660a561
+    new: 03c1d8666e258b8c7d94feeae14ae9ea2e7f18aa
