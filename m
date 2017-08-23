@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Wed, 23 Aug 2017 01:43:15 -0000
-Message-Id: <160434246518.22617.10826906247042003472@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Wed, 23 Aug 2017 01:43:23 -0000
+Message-Id: <160434246524.22617.11031823454088270016@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/core/isolation-v2
-    old: 0000000000000000000000000000000000000000
-    new: 79ef9a911551a4f700b057ed794c223bd3a97d7b
+  - ref: refs/heads/char-misc-testing
+    old: 6f3d791f300618caf82a2be0c27456edd76d5164
+    new: 9e18d0c82f0c07f2a41898d4adbb698a953403ee
