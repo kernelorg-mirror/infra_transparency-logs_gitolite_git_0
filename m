@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
-Date: Thu, 24 Aug 2017 00:45:40 -0000
-Message-Id: <160434248445.22617.3501258511871618598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Thu, 24 Aug 2017 01:15:59 -0000
+Message-Id: <160434248454.22617.5921146174101088686@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joel
-repo: pub/scm/linux/kernel/git/joel/aspeed
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/tags/aspeed-4.14-devicetree
-    old: 0000000000000000000000000000000000000000
-    new: 1318f871f6c640c606b4e446273996f10982cc16
+  - ref: refs/heads/next
+    old: ed301d2614d2658b1d54115501cc9295de79a819
+    new: b6fd397b900854bab42582016520be647f5cc2a1
