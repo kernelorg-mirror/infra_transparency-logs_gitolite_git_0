@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 24 Aug 2017 20:42:44 -0000
-Message-Id: <160434250233.22617.14829462249232199502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Thu, 24 Aug 2017 21:00:25 -0000
+Message-Id: <160434250244.22617.807074893709315656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/acpi
-    old: 3de559d4df546442e28fab91e1c9cab3f19ca24f
-    new: d5d6c1ddb93a7225915cd7e89f35944878d667f9
-  - ref: refs/tags/acpi-4.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 9a06b0996a8cb7da035c9f119d25d1a3f315551d
+  - ref: refs/heads/rtc-next
+    old: 8fea6da3a20961065937060cc4f0dab34b9ed6e0
+    new: 01d5d9b58dcb2f8d1a6958934e946ad467aa083a
