@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Thu, 24 Aug 2017 09:59:25 -0000
-Message-Id: <160434248940.22617.4221495513357746946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Thu, 24 Aug 2017 09:59:50 -0000
+Message-Id: <160434248948.22617.7493196432361462705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/tags/rcar-3.5.8
-    old: 0000000000000000000000000000000000000000
-    new: a39485d5169f1357d5997dc35b1c4869c98aa919
-  - ref: refs/heads/v4.9/rcar-3.5.8
-    old: 0000000000000000000000000000000000000000
-    new: bef6058b0ba00238b19e7518ba76536218ef97f1
+  - ref: refs/heads/master
+    old: 1fe79d7f35a5f8a060b55ddde5b7cdd152b084a6
+    new: 2c1dca3c6b222a389c5dfebfcdd6fe3c87e5aa75
