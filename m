@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Thu, 24 Aug 2017 05:42:55 -0000
-Message-Id: <160434248675.22617.13998120007737513396@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 24 Aug 2017 05:43:50 -0000
+Message-Id: <160434248683.22617.2557334797867104033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/arr-wip
-    old: 0000000000000000000000000000000000000000
-    new: d60924cfb8178d3c040ca7f16a0e43adcfe37966
+  - ref: refs/heads/master
+    old: d2aaa3dc419994eefa21de971bb1f544c42541c7
+    new: a5e2da6e9787187ff104c34aa048419703c1f9cb
