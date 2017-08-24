@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 24 Aug 2017 11:06:47 -0000
-Message-Id: <160434249083.22617.9375195565607404960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Thu, 24 Aug 2017 11:07:09 -0000
+Message-Id: <160434249094.22617.14477028760573230214@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/i2c-ismt-slave
-    old: effd8de8949da3f439715218f9490752352b2fa7
-    new: 80afd8731bebba48dddd33bddfd69aea70c4f9e2
+  - ref: refs/tags/arm-kaslr-latest
+    old: 03c1d8666e258b8c7d94feeae14ae9ea2e7f18aa
+    new: 0000000000000000000000000000000000000000
