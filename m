@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 24 Aug 2017 13:27:10 -0000
-Message-Id: <160434249343.22617.17135725779686473039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Thu, 24 Aug 2017 13:40:10 -0000
+Message-Id: <160434249353.22617.16429238627740532816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/pci/host-mediatek
-    old: d852b7f94ec95b67918e8e2b17a7ddb461918db5
-    new: 0a204779eadc51502be730bc056324584bbb0edc
+  - ref: refs/heads/master
+    old: ebfcb76cbeafe5eeaeb751a3cc990d1ae7085128
+    new: c8c680e14a2f299fe1825c6981edcdbe131cf2fd
