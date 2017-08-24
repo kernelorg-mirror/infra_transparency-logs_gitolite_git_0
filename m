@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Thu, 24 Aug 2017 09:59:50 -0000
-Message-Id: <160434248948.22617.7493196432361462705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 24 Aug 2017 10:28:41 -0000
+Message-Id: <160434248954.22617.9596681198483860305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 1fe79d7f35a5f8a060b55ddde5b7cdd152b084a6
-    new: 2c1dca3c6b222a389c5dfebfcdd6fe3c87e5aa75
+  - ref: refs/heads/topic/dollar-cove-ti-4.13-v3
+    old: 0000000000000000000000000000000000000000
+    new: c21517ed6e7d5da51abd8d169d1652258c90edc9
