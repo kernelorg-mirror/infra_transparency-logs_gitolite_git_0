@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 25 Aug 2017 01:37:33 -0000
-Message-Id: <160434250832.22617.10670225379605719398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Fri, 25 Aug 2017 02:47:15 -0000
+Message-Id: <160434250843.22617.13255278235040070107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/master
-    old: 1b04a7a1307e3ff165248ee0d267c7240f9cc6e0
-    new: 83dff3892fb39633700cdb7865ca9c533126ead8
+  - ref: refs/heads/ci-for-usb-next
+    old: f86c9d735b4990528d87ab68c9b7dc4cba0f64b8
+    new: dfebb5f43a78827a4a493048552e500f89fa3b31
