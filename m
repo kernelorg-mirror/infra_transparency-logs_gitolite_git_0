@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 25 Aug 2017 12:49:55 -0000
-Message-Id: <160434251409.22617.9525965726879187999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Fri, 25 Aug 2017 13:12:48 -0000
+Message-Id: <160434251417.22617.18152770675945066363@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/topic/r8a77970-integration
+  - ref: refs/tags/v4.12.1
     old: 0000000000000000000000000000000000000000
-    new: 377dc9d4cf0ddea3dd9095b3d7c6b00c7fe5525c
+    new: f10efb763efc43b09e421873dc96d1dc8b5b9369
