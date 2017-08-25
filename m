@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
-Date: Fri, 25 Aug 2017 11:03:53 -0000
-Message-Id: <160434251310.22617.4923771759226405464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 25 Aug 2017 11:14:33 -0000
+Message-Id: <160434251323.22617.14728410453661032569@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm-unit-tests
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/master
-    old: 1b4a96a7a75711f2c68ec596e683678f369f4453
-    new: d38b111bcb2858f06415496a223d7a22a0d69b29
+  - ref: refs/tags/powerpc-4.13-8
+    old: 0000000000000000000000000000000000000000
+    new: 3abfd09c529a433706df28c2024403ab40095f72
