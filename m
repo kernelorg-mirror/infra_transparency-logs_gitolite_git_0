@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Fri, 25 Aug 2017 23:29:51 -0000
-Message-Id: <160434252079.22617.18170168691607183431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Fri, 25 Aug 2017 23:48:18 -0000
+Message-Id: <160434252090.22617.586650018744263032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/for-next
-    old: c1b0ec938189dfebcaabece76e139d647053bfa1
-    new: 371e9fb677e2febb0e2550f1db75f3aeaff03ab2
+  - ref: refs/heads/kspp/usercopy-whitelist/traced
+    old: 0000000000000000000000000000000000000000
+    new: 826045bf15b73ccb65eea95f51fce8c73f212087
