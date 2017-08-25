@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Fri, 25 Aug 2017 12:00:09 -0000
-Message-Id: <160434251402.22617.8164769161735239711@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 25 Aug 2017 12:49:55 -0000
+Message-Id: <160434251409.22617.9525965726879187999@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: c8a316c124d3a183cc577dda96060ddcf7b66f32
-    new: 05f2e0a9c607ed35f3e9e2e1703c7bee770900b7
+  - ref: refs/heads/topic/r8a77970-integration
+    old: 0000000000000000000000000000000000000000
+    new: 377dc9d4cf0ddea3dd9095b3d7c6b00c7fe5525c
