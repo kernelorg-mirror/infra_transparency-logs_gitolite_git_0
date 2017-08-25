@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfstests-dev
-Date: Fri, 25 Aug 2017 22:09:11 -0000
-Message-Id: <160434251994.22617.10678127198686898767@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 25 Aug 2017 22:17:50 -0000
+Message-Id: <160434252004.22617.12526989151676623189@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfstests-dev
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: c3893c2dc623a07b1ace8e72ee4beb29f8bfae15
-    new: 1cc5517771ed4ee133f71d06e1f5d62c22e8ae82
+  - ref: refs/heads/next
+    old: 475c57cce34a12641d10f6653556023d17913039
+    new: 1f87c7c15d77350c4ab1c14d9ab8df2a1f1010d1
