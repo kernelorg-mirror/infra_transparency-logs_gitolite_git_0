@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Fri, 25 Aug 2017 07:27:49 -0000
-Message-Id: <160434251119.22617.7898740530972849928@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Fri, 25 Aug 2017 07:29:09 -0000
+Message-Id: <160434251128.22617.3822577678748887753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/master
-    old: f2d8421b88ca28253d6265e3852de9f40aae6e63
-    new: bb9b52bd51dcb17b965a30167d0812902c1b9927
+  - ref: refs/heads/testing
+    old: 8a4b5784fac2af93ad6a8c08fb56d021e0c0416b
+    new: 54ffd790792898f05e215dce5aa593473e80e92f
