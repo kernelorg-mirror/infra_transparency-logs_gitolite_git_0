@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 27 Aug 2017 14:29:31 -0000
-Message-Id: <160434252913.22617.16927405681165235376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Sun, 27 Aug 2017 14:30:00 -0000
+Message-Id: <160434252924.22617.16527678102229100448@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/master
-    old: 1cc5517771ed4ee133f71d06e1f5d62c22e8ae82
-    new: a0c87b8074c9323a2c73494810336e3ddc528085
+  - ref: refs/heads/topic/rc5t619
+    old: 0000000000000000000000000000000000000000
+    new: 83b2a3c2ab24561cb6de45e6b155e3a7c4c1c91b
