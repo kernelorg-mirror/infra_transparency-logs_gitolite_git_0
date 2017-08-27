@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Sun, 27 Aug 2017 09:59:04 -0000
-Message-Id: <160434252804.22617.15628396545375981096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 27 Aug 2017 10:37:36 -0000
+Message-Id: <160434252811.22617.9500929200258853801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hare
-repo: pub/scm/linux/kernel/git/hare/scsi-devel
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/eh-reset.v4
-    old: bb799edab050dc956a2dea684a5c046301920306
-    new: a95c8e48bdc7e5d9ed1faff37fb4566c6a0b0cb1
+  - ref: refs/heads/master
+    old: 0774e760cef3a2ee01e32c33e33341ea807340f6
+    new: ecd3192653a987a4df7b12602ae1d29567841b73
