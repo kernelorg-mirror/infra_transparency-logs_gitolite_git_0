@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 28 Aug 2017 15:33:44 -0000
-Message-Id: <160434254542.22617.2907040636404574470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 28 Aug 2017 15:34:53 -0000
+Message-Id: <160434254551.22617.14076525005267984536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: ed779b275b27bea231dae0aebd048d72ff5a010d
-    new: 4da69f49e73e3c79f079de62ea940cabbbf15ae7
+  - ref: refs/heads/for-4.13/dm
+    old: 273752c9ff03eb83856601b2a3458218bb949e46
+    new: 1c23484c355ec360ca2f37914f8a4802c6baeead
