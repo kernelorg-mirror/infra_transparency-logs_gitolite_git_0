@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Mon, 28 Aug 2017 17:37:59 -0000
-Message-Id: <160434254762.22617.10199556275282856038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 28 Aug 2017 17:44:50 -0000
+Message-Id: <160434254769.22617.10099858888585095548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/for-linus
-    old: 4a646580f793d19717f7e034c8d473b509c27d49
-    new: 3f9db52dc87b003a1732f3e03f7f5fc8701ef4ad
-  - ref: refs/heads/master
-    old: b54bf2fd156c6294eaaac2861939f679f8616b55
-    new: 9ee0a0558819e63d189426c953668fe1ce7cb637
-  - ref: refs/heads/next
-    old: b54bf2fd156c6294eaaac2861939f679f8616b55
-    new: 9ee0a0558819e63d189426c953668fe1ce7cb637
+  - ref: refs/heads/for-4.14
+    old: 591b6bb605785c12a21e8b07a08a277065b655a5
+    new: be1dc3fb290beb394551b8cee45d03e6375b28e6
+  - ref: refs/heads/for-next
+    old: b82c949dbea2d464bee03cd69cbc82711578a6d6
+    new: c1855a1b0bc776f7b24773fa66e31bb86a9f3d06
