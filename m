@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Mon, 28 Aug 2017 05:09:10 -0000
-Message-Id: <160434253303.22617.3169305723865364550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 28 Aug 2017 06:42:51 -0000
+Message-Id: <160434253311.22617.4134080554847357854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
   - ref: refs/heads/master
-    old: 60890e046081aef61980dbc812ac5100ad078a87
-    new: 901c5d2fbfcdc5d1d49a7a835b9ce9be5eee6393
+    old: 14ccee78fc82f5512908f4424f541549a5705b89
+    new: cc4a41fe5541a73019a864883297bd5043aa6d98
+  - ref: refs/heads/rdma-rc
+    old: 2b3f210f35bf9b1fc9b3e4df6bfc01231f5a6b35
+    new: cc4a41fe5541a73019a864883297bd5043aa6d98
