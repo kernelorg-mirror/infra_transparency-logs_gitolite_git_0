@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Mon, 28 Aug 2017 11:02:03 -0000
-Message-Id: <160434253747.22617.634161096417571619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 28 Aug 2017 11:05:47 -0000
+Message-Id: <160434253758.22617.574718886879848629@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/ipsec-next-async-gso
-    old: 0000000000000000000000000000000000000000
-    new: 13aa6f3a760dba42e1e8eba408d4cedb183eb801
+  - ref: refs/heads/next
+    old: 70aae0b95256ed7f2607387e44352ef5b6eb9004
+    new: 3d7b18fbd83cb37d24f66d5c8efebdcb8778b44a
