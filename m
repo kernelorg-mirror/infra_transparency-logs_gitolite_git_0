@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 28 Aug 2017 14:50:02 -0000
-Message-Id: <160434254395.22617.9468870357381731996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 28 Aug 2017 14:50:22 -0000
+Message-Id: <160434254402.22617.15695039643779021268@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: bab9752480c54b5f483a0f52e53cbdef55a83219
-    new: cc4a41fe5541a73019a864883297bd5043aa6d98
+  - ref: refs/heads/driver-core-testing
+    old: b5f0dc7b4f30d08cb56c3a14f555083846ebd2fc
+    new: 39bf04db6b2b13eeb2aa565930034dc9d4198d93
