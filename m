@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 28 Aug 2017 06:48:14 -0000
-Message-Id: <160434253325.22617.6661334626609340374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 28 Aug 2017 06:51:02 -0000
+Message-Id: <160434253336.22617.830025931423252482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 1e670c984058bec2274522a30438fb89b9bc11e5
-    new: 4d38df21cd266592320fe9bd4ed7b2f74f838528
+  - ref: refs/heads/topic/dollar-cove-ti-4.13-v4
+    old: 0000000000000000000000000000000000000000
+    new: e50ade3cd243f5a6a1a6caa8a5222122c6dcf063
