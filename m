@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Mon, 28 Aug 2017 13:33:51 -0000
-Message-Id: <160434254161.22617.137881865303259446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 28 Aug 2017 14:06:14 -0000
+Message-Id: <160434254169.22617.3324952354092218047@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/master
-    old: 21eb397a5fc9227cd95d23e8c74a49cf6a293e57
-    new: aec4d0f7a2502a13fc21e90ff32dc306b0ad1190
+  - ref: refs/heads/char-misc-testing
+    old: 2fb4f2581d3ab3513fe44d35f9b9e79d89b1f521
+    new: e3b786843589be374c1ba617be9f2d44429584e8
