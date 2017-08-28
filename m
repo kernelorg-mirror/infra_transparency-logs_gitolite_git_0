@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
-Date: Mon, 28 Aug 2017 14:07:30 -0000
-Message-Id: <160434254184.22617.4229282424959601421@gitolite.kernel.org>
+Date: Mon, 28 Aug 2017 14:07:41 -0000
+Message-Id: <160434254191.22617.8041452441967726171@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: hare
 repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/zbc
-    old: f3c577bc2e0d310761f970024bbb3a746d8f31d6
+  - ref: refs/heads/zbc.v1
+    old: 53264eb4669995116a76d10de821c7dca09dd120
     new: 0000000000000000000000000000000000000000
