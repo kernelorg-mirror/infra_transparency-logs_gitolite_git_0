@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 29 Aug 2017 11:04:31 -0000
-Message-Id: <160434255688.22617.5516363512675436295@gitolite.kernel.org>
+Date: Tue, 29 Aug 2017 11:05:29 -0000
+Message-Id: <160434255697.22617.16307112627061540635@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,15 +11,9 @@ service: git-receive-pack
 user: geert
 repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 91538653fd513606684cae7b58972966b0279ca3
-    new: 64335c1a22467a1a1a6e6f86792b76a60ef28aaa
-  - ref: refs/tags/renesas-drivers-2017-08-29-v4.13-rc7
+  - ref: refs/heads/topic/r8a77995-integration
+    old: 81426223583d5575767c77684be28c40034785bd
+    new: a4b0ac7219eb41397f4a5f9422b3d35c2f890f3e
+  - ref: refs/heads/topic/r8a7794-smp-v2
     old: 0000000000000000000000000000000000000000
-    new: 012657510190afcd09c6c338d5d65c7dc22096a5
-  - ref: refs/tags/renesas-devel-20170828-v4.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 00b25b4269c0a21996440c8cf2d371db1ee96792
-  - ref: refs/tags/v4.13-rc7
-    old: 0000000000000000000000000000000000000000
-    new: b2123ad40c157bcafa5ca501f77b41dccbdba098
+    new: 28ff1a758639895fd5cea127ba16f92ff3f30628
