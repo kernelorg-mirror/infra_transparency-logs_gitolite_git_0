@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Tue, 29 Aug 2017 18:34:24 -0000
-Message-Id: <160434256357.22617.179171886961346537@gitolite.kernel.org>
+Date: Tue, 29 Aug 2017 18:36:53 -0000
+Message-Id: <160434256364.22617.10848674531939469960@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: kyle
 repo: pub/scm/linux/kernel/git/firmware/linux-firmware
 changes:
   - ref: refs/heads/master
-    old: b78acc9f0e26459ce2bb586bb00d28bcc14b2c26
-    new: 51b4a8700017fe98b4c9da4e6c2cbcfd4cf21dc1
+    old: 51b4a8700017fe98b4c9da4e6c2cbcfd4cf21dc1
+    new: 92c3bc75bb94d3c28ea6d3ccdea219771a0dce5b
