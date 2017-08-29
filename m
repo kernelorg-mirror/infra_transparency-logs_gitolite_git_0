@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 29 Aug 2017 14:43:33 -0000
-Message-Id: <160434256011.22617.10323877829364051774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 29 Aug 2017 14:49:32 -0000
+Message-Id: <160434256022.22617.12717617164385053694@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/acpi_pm_i2c_rpm_path_v3
-    old: 0000000000000000000000000000000000000000
-    new: fa62dc238cf89f2ca30c70fece1ed566326f2513
+  - ref: refs/heads/char-misc-next
+    old: ac317e276700a613057c34f10b2dc714c17d1b15
+    new: a49c3feeb84e4b44d3022b8b1a303ea2e4eeeab9
