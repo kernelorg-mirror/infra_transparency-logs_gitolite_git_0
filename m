@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Wed, 30 Aug 2017 06:38:59 -0000
-Message-Id: <160434257018.22617.3879347935253867837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Wed, 30 Aug 2017 07:44:39 -0000
+Message-Id: <160434257026.22617.17620429322932688984@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: aec4d0f7a2502a13fc21e90ff32dc306b0ad1190
-    new: 69431282f075ab723c4886f20aa248976920aaae
+  - ref: refs/heads/usb-next
+    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
+    new: b5fdde28d4b7731554dc9bdeab529fcddd6ba4c7
