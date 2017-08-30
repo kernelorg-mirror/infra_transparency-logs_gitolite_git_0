@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 30 Aug 2017 21:28:40 -0000
-Message-Id: <160434257975.22617.7180362535232722049@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 30 Aug 2017 21:29:41 -0000
+Message-Id: <160434257986.22617.13938424880534754165@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/topic/sof-v4.13
-    old: 9514a78e35e1b8333602f2f3ab4a001384858d91
-    new: 3adc063d2ab060fcf0adea895287c61276497d43
+  - ref: refs/heads/master
+    old: c0a77f32c15b8dc5011109530559b6738160e492
+    new: aa668df7c9b376e33c0887e59fdf85b525020031
