@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/util-linux/util-linux
-Date: Wed, 30 Aug 2017 07:49:49 -0000
-Message-Id: <160434257033.22617.10196526677171766372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Wed, 30 Aug 2017 08:01:56 -0000
+Message-Id: <160434257041.22617.7857318195587809358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kzak
-repo: pub/scm/utils/util-linux/util-linux
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: e406be01b450dd7ed5e694bc15a39719d6f86967
-    new: 6c183c283bb7d5aadfa98c8fb218e4a9bb424e45
+  - ref: refs/heads/sunxi/dt-for-4.14
+    old: cef1113caf1452ea0db51630e7f06f5bef6d592f
+    new: 6b0e06df5cadba8471524266cc472dbbda55146b
+  - ref: refs/heads/sunxi/dt-for-4.15
+    old: 0000000000000000000000000000000000000000
+    new: 7ca8608232b07ace038d2e111c271197c9641b63
