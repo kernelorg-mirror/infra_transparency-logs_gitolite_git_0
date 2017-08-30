@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Wed, 30 Aug 2017 17:21:31 -0000
-Message-Id: <160434257697.22617.5590596024565306853@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 30 Aug 2017 17:56:56 -0000
+Message-Id: <160434257707.22617.14424445911184806263@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: b9178ad771c4886cc027e8dc59283f7aec730a18
-    new: 538547735d0ded2e0320a7485ec2242fcab12653
-  - ref: refs/heads/xfs-4.14-merge
-    old: b9178ad771c4886cc027e8dc59283f7aec730a18
-    new: 538547735d0ded2e0320a7485ec2242fcab12653
-  - ref: refs/tags/xfs-4.14-merge-2
+  - ref: refs/heads/topic/component
+    old: 6969b2bae6dbe7f277a7c018b66d2f3ad662129f
+    new: 880f02224c624fa2d6e4f8b2d37410fdc98b35fe
+  - ref: refs/heads/fix/simple
     old: 0000000000000000000000000000000000000000
-    new: d62507258e7c88193fd24d6424fd60922a318b49
-  - ref: refs/tags/xfs-4.14-merge-3
-    old: 0000000000000000000000000000000000000000
-    new: 7b20642abbd735458d3c4b4921250dbe1b5b831f
+    new: 1b4a56cd7f5c2f835ffae2a8204fb95597269b10
