@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 30 Aug 2017 13:38:21 -0000
-Message-Id: <160434257399.22617.2211679387518948079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Wed, 30 Aug 2017 13:55:36 -0000
+Message-Id: <160434257406.22617.143430608742465784@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/next
-    old: 689dc7eb2ca2bd89872ef1510ff912cf31815811
-    new: a027b2c5fed78851e69fab395b02d127a7759fc7
+  - ref: refs/heads/hwmon-next
+    old: 9d6a63518cd664b924c597f600084b870a295841
+    new: 4e6fe29fb80b731b3971d335e810b27ba9ec8357
