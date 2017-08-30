@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 30 Aug 2017 21:17:37 -0000
-Message-Id: <160434257896.22617.15601569461538198024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 30 Aug 2017 21:18:34 -0000
+Message-Id: <160434257904.22617.3028536464313550292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/topic/core
-    old: db756a520217bedffb9e4d2797de1c19b8d7bf9e
-    new: 88c27465dc7e3f11c43de295f623c44f593a0912
+  - ref: refs/heads/master
+    old: d8d7a31f743b6d668ceb6dcb348237b1323554e5
+    new: f41fa52f99b71a43895059d244935009a2bcfdc0
