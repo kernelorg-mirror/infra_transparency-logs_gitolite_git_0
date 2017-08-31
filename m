@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
-Date: Thu, 31 Aug 2017 12:45:55 -0000
-Message-Id: <160434258976.22617.3353190102454681554@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Thu, 31 Aug 2017 12:49:04 -0000
+Message-Id: <160434258985.22617.7312814915270771774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rzhang
-repo: pub/scm/linux/kernel/git/rzhang/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/next
-    old: 1ef4bd4b47f3b00b8064a25fa6d61b849f529386
-    new: e1ffd591fe88c046b9ee739fc81b9770d2fa20a7
-  - ref: refs/heads/thermal-soc
-    old: eda0634a32b3ff2fbd2d7c9ba4a43bce02488966
-    new: 937d1ef9be4ceca6a2f7d785f551d354f405e76f
+  - ref: refs/heads/master-pending
+    old: a55ddd0ec430956e1e849cf1ae2ea2898d7da146
+    new: e60c88149257f7f29516f0d7b4a2b9154d7441c6
+  - ref: refs/heads/pending
+    old: 775aee4bcd09a39c5187d83c8b60fba9f538d530
+    new: 001115e5de8eafa3ee4ab8ebf32add34c2ccaa95
