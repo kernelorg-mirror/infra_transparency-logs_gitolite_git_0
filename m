@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 30 Aug 2017 23:33:35 -0000
-Message-Id: <160434258205.22617.812294723433024666@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 31 Aug 2017 00:03:53 -0000
+Message-Id: <160434258212.22617.7530516173974084163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/acpi-blacklist
-    old: 708f5dcc21ae9b35f395865fc154b0105baf4de4
-    new: 5e9323219410eaecd36937a4c9c5f8de45dab412
-  - ref: refs/heads/linux-next
-    old: ae87787c93a9fe8d13991591d0f1f60b0f925e5c
-    new: 7f8122a4e8c83711abaf447586980f0ba41a2197
-  - ref: refs/heads/testing
-    old: ae87787c93a9fe8d13991591d0f1f60b0f925e5c
-    new: 7f8122a4e8c83711abaf447586980f0ba41a2197
+  - ref: refs/heads/master
+    old: df191632f814357ee4d646421662d866028b569d
+    new: a1bc54a2e4e2b24b1a4d51e49e68fce2102e58e1
