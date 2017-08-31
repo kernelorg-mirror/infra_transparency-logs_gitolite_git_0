@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 31 Aug 2017 12:18:02 -0000
-Message-Id: <160434258925.22617.13996727542736915529@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 31 Aug 2017 12:29:42 -0000
+Message-Id: <160434258932.22617.7422876480977273847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/sound-4.13-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 108b80adcc1654085b4f84230893b7f1649be0e2
+  - ref: refs/heads/f2fs-dev
+    old: a8a2a0eb72db5ccba8c810b15f0cf9ebe3d636bd
+    new: 6a9d39583004d169777a565dd78488c017d1e1aa
