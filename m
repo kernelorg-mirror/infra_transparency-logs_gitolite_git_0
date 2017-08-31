@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 31 Aug 2017 10:43:25 -0000
-Message-Id: <160434258782.22617.4114963073056215994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Thu, 31 Aug 2017 11:11:32 -0000
+Message-Id: <160434258789.22617.6031277546314812951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/next
-    old: a027b2c5fed78851e69fab395b02d127a7759fc7
-    new: 795c633f60936fd1ea0e4ef50e5a7534dd9fb74c
+  - ref: refs/heads/ipsec-next-async-gso
+    old: 13aa6f3a760dba42e1e8eba408d4cedb183eb801
+    new: 92844c904aa5989659908886d88d5321f7e733f6
