@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 31 Aug 2017 06:34:30 -0000
-Message-Id: <160434258488.22617.6488103507482597201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 31 Aug 2017 06:36:32 -0000
+Message-Id: <160434258499.22617.13775533704791751275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: 9a8696e5290e1e3a542abc7204144a5ee71dd825
-    new: 5dcb7c124af7913f67456d79c371cfb24afe052e
+  - ref: refs/heads/sunxi/dt-for-4.15
+    old: 7ca8608232b07ace038d2e111c271197c9641b63
+    new: 069ff3de52e31533e55bb2f3551e303c7552a78a
