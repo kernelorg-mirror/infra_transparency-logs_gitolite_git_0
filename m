@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
-Date: Thu, 31 Aug 2017 17:44:39 -0000
-Message-Id: <160434259438.22617.17242702751925467692@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Thu, 31 Aug 2017 17:44:56 -0000
+Message-Id: <160434259449.22617.1525102023012393695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/selinux
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/stable-4.14
+  - ref: refs/heads/head-annotations
     old: 0000000000000000000000000000000000000000
-    new: 0c3014f22dec0e1d14c8298551bfb6434638bdd9
+    new: bfa82eab8f40904c856a9c6e9e86c34fd0b34008
