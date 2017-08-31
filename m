@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 31 Aug 2017 18:50:26 -0000
-Message-Id: <160434259692.22617.674361231784847681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 31 Aug 2017 18:53:25 -0000
+Message-Id: <160434259703.22617.15484103567660479148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: b27fef504fec91e2a32da1e02b1750e455b7fe9f
-    new: a0e79fa54913c3962c3de5d5289eb7c553bd536f
+  - ref: refs/heads/for-next
+    old: 538547735d0ded2e0320a7485ec2242fcab12653
+    new: 5786314805be6ce1418988af17750ca936212eb1
+  - ref: refs/heads/xfs-4.14-merge
+    old: 538547735d0ded2e0320a7485ec2242fcab12653
+    new: 5786314805be6ce1418988af17750ca936212eb1
+  - ref: refs/tags/xfs-4.14-merge-4
+    old: 0000000000000000000000000000000000000000
+    new: 89729e478a9b06d11dc2ed4df7b5a9c6f5f599e1
