@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 31 Aug 2017 02:01:48 -0000
-Message-Id: <160434258243.22617.1637622512238696536@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/padovan/linux
+Date: Thu, 31 Aug 2017 02:37:01 -0000
+Message-Id: <160434258251.22617.14144431337804770074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: padovan
+repo: pub/scm/linux/kernel/git/padovan/linux
 changes:
-  - ref: refs/heads/master
-    old: 83995b5099c29d741106d47ae0ea7ef0a3b4820f
-    new: a0cde90814eba08eb912dbad923a3092e339924a
+  - ref: refs/heads/v4l2-fences
+    old: 6c90a0d515f997bbf8f90b409ca6a54148783aef
+    new: 46f12f61d2df03d074e2ac23c1292f2c75a559ad
