@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 01 Sep 2017 18:30:15 -0000
-Message-Id: <160434262279.22617.10654487762953704953@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 01 Sep 2017 18:38:56 -0000
+Message-Id: <160434262288.22617.6790683000776597695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/for-curr
-    old: 35fb1cff90e857b412d554835b86e6f6c186630c
-    new: 1ee55a8f7f6b7ca4c0c59e0b4b4e3584a085c2d3
+  - ref: refs/heads/master
+    old: 08daaec742d170eabe7f8355c2f86fc8be166f10
+    new: bbd9644e84f68587ed136c7e1c56e454c26231ff
