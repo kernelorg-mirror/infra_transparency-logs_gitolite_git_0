@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
-Date: Fri, 01 Sep 2017 06:37:45 -0000
-Message-Id: <160434261335.22617.9041618428543196696@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 01 Sep 2017 06:38:53 -0000
+Message-Id: <160434261343.22617.2029672305749959230@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/linux-stk
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/ipsec-next-async-gso
-    old: 92844c904aa5989659908886d88d5321f7e733f6
-    new: 6e7451497c1a0630d593dd8aa7465d1b6c80f7f1
+  - ref: refs/heads/dev-queue
+    old: 17b225047f7459bf916ceadf802f7b4568643ea9
+    new: 2cfb15f5b4ed41c93ac80188636082a6d1907c10
