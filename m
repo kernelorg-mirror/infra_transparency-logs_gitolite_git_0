@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Fri, 01 Sep 2017 11:03:49 -0000
-Message-Id: <160434261724.22617.7458711115036610918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 01 Sep 2017 11:11:50 -0000
+Message-Id: <160434261736.22617.17173065065594163514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: a7e52ad7ed82e21273eccff93d1477a7b313aabb
-    new: 2a5bfe47624bfc835aa0632a0505ba55576c98db
+  - ref: refs/heads/topic/intel
+    old: 64220b9d10a5546b6dd1154ccaf43522ae7d02fc
+    new: 38a770859e10f566c434ae0d3f380954280f262b
