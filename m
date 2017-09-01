@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 01 Sep 2017 08:31:49 -0000
-Message-Id: <160434261538.22617.7017852553271876635@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 01 Sep 2017 08:41:54 -0000
+Message-Id: <160434261547.22617.2847664727851249871@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/topic/r8a7794-smp-v3
-    old: 0000000000000000000000000000000000000000
-    new: b05e2cda74ca9c6ee1495c80a62774f011aa76ff
+  - ref: refs/heads/linux-4.11.y-rt
+    old: 25d29f6616f2578521531b0436cd5b4e4f6cd7d3
+    new: a0266d36fb1abecf99187df0b4d3a8d76ccbecc9
+  - ref: refs/heads/linux-4.11.y-rt-patches
+    old: 5a4f22d5ee59f1e83f70b870afcf7f78b3f7ac6c
+    new: a43794cd01154b6778fb82eec344ffdf776cea08
