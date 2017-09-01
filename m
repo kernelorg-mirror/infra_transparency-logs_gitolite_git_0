@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Fri, 01 Sep 2017 13:24:45 -0000
-Message-Id: <160434261839.22617.6637221521930182602@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Fri, 01 Sep 2017 13:31:28 -0000
+Message-Id: <160434261849.22617.2347533446704798876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/master
-    old: 42ff72cf27027fa28dd79acabe01d9196f1480a7
-    new: e89ce1f89f62c7e527db3850a91dab3389772af3
-  - ref: refs/heads/merge
-    old: aeb6a0e3d38e07888c077754c480d8cb93253091
-    new: fc36c590a9630c5320630ed8019d5acbaa07b518
   - ref: refs/heads/next
-    old: 197267d0356004a31c4d6b6336598f5dff3301e1
-    new: fdbb9457b4e1d3a6deb3325bba7616334f371be7
+    old: 795c633f60936fd1ea0e4ef50e5a7534dd9fb74c
+    new: c16a854e4463078aedad601fac76341760a66dd1
