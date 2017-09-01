@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Fri, 01 Sep 2017 07:23:06 -0000
-Message-Id: <160434261499.22617.17944267651007616920@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Fri, 01 Sep 2017 07:25:50 -0000
+Message-Id: <160434261507.22617.11871232066522011522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 858b2719686ddd0ab5fc77479a46d16f90e6b7da
-    new: 3a6430ce462172caac7c73f4afd550ab0f105737
+  - ref: refs/tags/kvm-s390-next-4.14-2
+    old: 73ec741782c17ed94c72c493405e8fbaf969444a
+    new: b575df13af36e533fcf4fe4f137fd7927e2e276a
