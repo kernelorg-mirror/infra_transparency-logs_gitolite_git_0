@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 01 Sep 2017 10:01:53 -0000
-Message-Id: <160434261638.22617.14606042138091627132@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 01 Sep 2017 10:15:00 -0000
+Message-Id: <160434261649.22617.15301079774666747855@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/dollar-cove-ti-4.13-v4
-    old: 207b5e84690463c7f09973358d1b16b18af0f2ad
-    new: 79f9afa524c9217e699ad5a2b16c5108b3f1e5ce
+  - ref: refs/heads/master
+    old: 22cf7e49640fab36a7994b8a89a8d8a04acbba0e
+    new: 2acb48c70f22070d1cc3e85bf31ab5f6fc7b3d18
