@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 01 Sep 2017 12:30:58 -0000
-Message-Id: <160434261794.22617.16775705226458761511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Fri, 01 Sep 2017 13:01:21 -0000
+Message-Id: <160434261806.22617.15989485733970427626@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/next
-    old: 6541c53edab5d0359e9d00deaf632b73dc29e3ec
-    new: 47b59d8e40850a05370ee9198ea5e505d89489f1
-  - ref: refs/heads/x86/vt-d
-    old: 11b93ebfa03e1cf45d9ad508eaf2c4d3547e06ca
-    new: 5082219b6a61cab585765a2ce4cd2a1f2f15dcdc
+  - ref: refs/heads/sunxi/dt-for-4.15
+    old: 069ff3de52e31533e55bb2f3551e303c7552a78a
+    new: 82e0b8998cb28874adaa3159e28d3d50c38c0317
