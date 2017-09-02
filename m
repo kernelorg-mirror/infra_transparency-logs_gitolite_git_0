@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 01 Sep 2017 23:53:10 -0000
-Message-Id: <160434262586.22617.5960883917557983845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Sat, 02 Sep 2017 00:05:27 -0000
+Message-Id: <160434262598.22617.7955103632950900897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 9a7566c92335f82c03776208bb32f9996998183a
-    new: 181aace0c8875b7e7cb6e97fed829db5de74f1a4
+  - ref: refs/heads/dev-test
+    old: 40671a734d54558327474dbbca90f10460efc388
+    new: 32f8129d93d98690a31a33d018a65506b4066e53
