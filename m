@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Sat, 02 Sep 2017 16:49:42 -0000
-Message-Id: <160434262871.22617.11874201445025655733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Sat, 02 Sep 2017 17:45:45 -0000
+Message-Id: <160434262882.22617.16394660136731558088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/btrfs-readdir
-    old: 52892bff0fa6e5f83bc4f4a2a27b8ebecfe4d5ef
-    new: d5a38a8007bbdf3fe08ef9afba5ba77004970aa2
+  - ref: refs/heads/next
+    old: 03e3e6914f44f0baf6bcaff087c28c7d72785164
+    new: 4a9ff9b646a10ba387105308af3b2cf9f0f44d86
