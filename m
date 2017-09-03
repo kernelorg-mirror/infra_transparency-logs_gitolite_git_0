@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Sun, 03 Sep 2017 20:48:41 -0000
-Message-Id: <160434263437.22617.643658012557083089@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 03 Sep 2017 20:57:03 -0000
+Message-Id: <160434263447.22617.18038412378623133593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/synquacer-netsec
-    old: 0687f9749d9dec755411f82eb8f8b95f24b1ec74
-    new: 6616aec275969ff1588c41328bf51d749a5dc8d6
+  - ref: refs/heads/master
+    old: 5e3b19d8165c2af2afee313c9b40eee55cf27a55
+    new: 569dbb88e80deb68974ef6fdd6a13edb9d686261
+  - ref: refs/tags/v4.13
+    old: 0000000000000000000000000000000000000000
+    new: 269e8c00ebbf99adfc6a60af813dc43a378e7c06
