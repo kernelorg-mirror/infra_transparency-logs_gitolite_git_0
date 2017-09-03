@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Sun, 03 Sep 2017 03:46:23 -0000
-Message-Id: <160434263016.22617.3486960111894398723@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Sun, 03 Sep 2017 06:14:53 -0000
+Message-Id: <160434263028.22617.8206658150835259407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/tags/mlx5-updates-2017-09-03
-    old: 0000000000000000000000000000000000000000
-    new: 0ae38ecf28603232c54dc721c813f4b68a9d7979
+  - ref: refs/heads/for-upstream
+    old: 01d5e44ace8a20fc51e0d530f98acb3c365345a5
+    new: 65bce46298d064dff9db1282e17bb26602715819
