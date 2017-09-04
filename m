@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 04 Sep 2017 09:44:34 -0000
-Message-Id: <160434264233.22617.5028894812802446704@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Mon, 04 Sep 2017 09:48:30 -0000
+Message-Id: <160434264240.22617.8275746406700725399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/master
-    old: 9696d292d17775305b5752718c59570f574a48d7
-    new: 2ca142471db96ca381f1bf152fef529ad7ba0c81
+  - ref: refs/heads/linus
+    old: 445a582738de6802669aeed9c33ca406c23c3b1f
+    new: 2d45a7e89833f88b38112292ff227af437f81f2f
