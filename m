@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Mon, 04 Sep 2017 11:20:33 -0000
-Message-Id: <160434264411.22617.2853476675342558458@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Mon, 04 Sep 2017 11:29:04 -0000
+Message-Id: <160434264421.22617.17937775981611667188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/perf-detached-shmem-wip
-    old: b1417e8e2766b700c33ed07aade93badd0796207
-    new: 129e2db095a65196a94178f4b44fe30be5c86c98
+  - ref: refs/heads/master
+    old: 05f2e0a9c607ed35f3e9e2e1703c7bee770900b7
+    new: 1c167b48da8af391297fe2b6809fe8a4e9d2a006
