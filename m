@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Mon, 04 Sep 2017 14:59:53 -0000
-Message-Id: <160434264740.22617.8605540828178932473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Mon, 04 Sep 2017 15:12:45 -0000
+Message-Id: <160434264750.22617.18157153105259223119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 4edb83bb1041e2f946ce36ea93f6bcd06d984bf4
-    new: 2e0bbd00585e794e1b46d43de7a1ab9c2c10bcc9
+  - ref: refs/heads/for-mfd-next
+    old: d4811a64d1e520eb8f3086dd5815c1e013d23117
+    new: b12fc75954a8a23e227c446942ddb9ac18ca2fc1
