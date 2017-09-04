@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 04 Sep 2017 17:55:07 -0000
-Message-Id: <160434265063.22617.15696232813112486819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 04 Sep 2017 17:58:33 -0000
+Message-Id: <160434265075.22617.5669667089017465044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/synquacer-netsec
-    old: 6616aec275969ff1588c41328bf51d749a5dc8d6
-    new: 89565f1fb9e3a25f0a9591f52afce7c98e241714
+  - ref: refs/heads/master
+    old: 2a34237e944bb027d42e23fb573a3c7f9e4a10c0
+    new: 634caca9d653055e7c565ef55b170726a2dcf963
