@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 04 Sep 2017 08:39:16 -0000
-Message-Id: <160434263939.22617.13113686943235872950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/linux-stk
+Date: Mon, 04 Sep 2017 08:43:49 -0000
+Message-Id: <160434263945.22617.9064932275882395968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/linux-stk
 changes:
-  - ref: refs/heads/x86-apic-for-linus
-    old: 538ac46c64a6bc61e71982091fc1eef0026f322e
-    new: c6ef89421e236d75693ae968d80d44a52409889d
+  - ref: refs/heads/ipsec-next-async-gso
+    old: 6e7451497c1a0630d593dd8aa7465d1b6c80f7f1
+    new: 6679f3afc46ed1ca40373d39063ad30732532da9
