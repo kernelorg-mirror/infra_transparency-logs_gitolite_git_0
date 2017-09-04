@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mattst88/alpha
-Date: Mon, 04 Sep 2017 19:43:22 -0000
-Message-Id: <160434265133.22617.4557435701037950134@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Mon, 04 Sep 2017 19:49:34 -0000
+Message-Id: <160434265143.22617.6558882592407791329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mattst88
-repo: pub/scm/linux/kernel/git/mattst88/alpha
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/alpha-next
-    old: dabac0084d225594496035edc04fb90aad705e1a
-    new: d9e3cb2f9ed91020b780ee662bdec692a3f276c9
+  - ref: refs/tags/pinctrl-v4.14-1
+    old: 0000000000000000000000000000000000000000
+    new: 2839d7be502c5e029e51071d39d959a296a460cd
