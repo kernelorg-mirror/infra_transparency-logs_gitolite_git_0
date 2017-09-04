@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf-next
-Date: Mon, 04 Sep 2017 19:55:27 -0000
-Message-Id: <160434265153.22617.10020410661297068347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Mon, 04 Sep 2017 20:00:23 -0000
+Message-Id: <160434265164.22617.16636389695723767512@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf-next
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/master
-    old: 3cf2e08f5ace79d57c8edba06deb59b25bd1dd33
-    new: 9dee1474121550b20542321f9e0579801c6b587c
+  - ref: refs/heads/work.mount
+    old: fdb254db21bb4aed44a0bc7fe993e58d3848c926
+    new: e4bc3ecc141cd1ebb90dd38a98b65ed574dfe428
