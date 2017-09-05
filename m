@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 05 Sep 2017 15:36:47 -0000
-Message-Id: <160434266251.22617.5751908056541153934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 05 Sep 2017 15:37:14 -0000
+Message-Id: <160434266258.22617.10112567238095977454@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/tags/kvm-arm-for-v4.14
-    old: e0f9b0c7939f63337cf54d3ad8aad0b11eff8cb0
-    new: c713afebb62cdf8da5667b1e2ee4830ed9b2b8b2
+  - ref: refs/heads/master
+    old: 1878f6954d2c221af726c2db4b2c60176958d19a
+    new: 67b097124c26e8e39d89cd0deebb9cb127a4997c
