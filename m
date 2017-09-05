@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Tue, 05 Sep 2017 15:44:38 -0000
-Message-Id: <160434266272.22617.17149301422244020210@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Tue, 05 Sep 2017 15:47:03 -0000
+Message-Id: <160434266282.22617.12838926926390036699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/master
-    old: 7d27ccea5eaea16ce64958999362be64a3b76d12
-    new: 7df48a5107302215d64a4218cebe58c226130c57
+  - ref: refs/heads/level-mapped-v3
+    old: 0000000000000000000000000000000000000000
+    new: f5bda0647e720903c2297accec8af467022eaef5
