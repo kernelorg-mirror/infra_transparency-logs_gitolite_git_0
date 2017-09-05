@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Tue, 05 Sep 2017 14:54:06 -0000
-Message-Id: <160434266124.22617.9789582585757829160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Tue, 05 Sep 2017 14:54:29 -0000
+Message-Id: <160434266135.22617.11607532440342399976@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
   - ref: refs/heads/master
-    old: 6f7da290413ba713f0cdd9ff1a2a9bb129ef4f6c
-    new: 569dbb88e80deb68974ef6fdd6a13edb9d686261
+    old: f38628f0e96f508d626298a74b4aea1c7807ff33
+    new: 16f31b143b41aaa50e43073fa0aadb8474820e1f
