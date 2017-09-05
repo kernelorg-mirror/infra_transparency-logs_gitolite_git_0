@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Tue, 05 Sep 2017 18:15:54 -0000
-Message-Id: <160434266698.22617.5174713232483008791@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 05 Sep 2017 18:18:44 -0000
+Message-Id: <160434266710.22617.1863551528674826244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/btrfs-readdir
-    old: aa162d2908bd7452805ea812b7550232b0b6ed53
-    new: 31bdd71461d9c147dbcece3b173e05d8048f3f9c
+  - ref: refs/heads/master
+    old: 0e840b4234899a98a331a0a6d93c7d4e9adb7e08
+    new: 59d99553ae158812a33270a1e099f337e7557663
