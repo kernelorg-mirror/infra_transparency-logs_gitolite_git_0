@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 05 Sep 2017 08:50:12 -0000
-Message-Id: <160434265609.22617.6443623733521726794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 05 Sep 2017 09:17:16 -0000
+Message-Id: <160434265619.22617.14945347150525111210@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/perf/script_10
-    old: 0000000000000000000000000000000000000000
-    new: fb99ba7c3ac06e2fa740de82a8859b47e097dc2c
+  - ref: refs/heads/for-linus
+    old: c228352dc67ea8fa5770c83e2d9c2fbafb3e700a
+    new: de6c5070ad3956125fe8d407381c1b18f9749f93
