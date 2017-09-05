@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Tue, 05 Sep 2017 19:11:14 -0000
-Message-Id: <160434266923.22617.11754602446046986024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 05 Sep 2017 19:31:48 -0000
+Message-Id: <160434266929.22617.12052040647319455752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/tags/amlogic-dt64-3
-    old: 0000000000000000000000000000000000000000
-    new: 0a3d69bc0fa385b8019a71c0a76889b4a70f77a1
+  - ref: refs/heads/ubsan-work
+    old: 588b5270bea0c7e5e764b81c5d6f42543615a775
+    new: 0a69f1b99ebe9b97dcd672af6c39a0cd9fdc7bbd
