@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Tue, 05 Sep 2017 18:11:42 -0000
-Message-Id: <160434266687.22617.1139324774446805092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Tue, 05 Sep 2017 18:15:54 -0000
+Message-Id: <160434266698.22617.5174713232483008791@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/tags/md/4.14-rc1
-    old: 0000000000000000000000000000000000000000
-    new: e8a27f836f165c26f867ece7f31eb5c811692319
+  - ref: refs/heads/btrfs-readdir
+    old: aa162d2908bd7452805ea812b7550232b0b6ed53
+    new: 31bdd71461d9c147dbcece3b173e05d8048f3f9c
