@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Tue, 05 Sep 2017 12:45:20 -0000
-Message-Id: <160434265873.22617.9780177849645811412@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Tue, 05 Sep 2017 12:51:03 -0000
+Message-Id: <160434265883.22617.9246871072358801071@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/for-next
-    old: 580b71e9f64e0e6e9063466fce4564c56156695d
-    new: 9189e380e2d3d01f07936b0db9a5ad3da1b3a112
+  - ref: refs/heads/overlayfs-next
+    old: 7bbbc932dc56df592e342d9379c9674ee7de17df
+    new: 7c6893e3c9abf6a9676e060a1e35e5caca673d57
