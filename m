@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Wed, 06 Sep 2017 14:27:55 -0000
-Message-Id: <160434268017.22617.12378482551911531681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Wed, 06 Sep 2017 14:41:08 -0000
+Message-Id: <160434268025.22617.8553466102024324509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.15
-    old: 754a8bbf8686decaa11235adeb8578141d5df0b6
-    new: e148f9c3625cdd0aee402b43e1bc5d4556703d96
+  - ref: refs/heads/v3.18-rt-rebase
+    old: 7cd83f1365a0233b8ffd14cf305033bf5252d343
+    new: ade6d7a8edd7b129f2f9282f9b9c92fd6adb228c
