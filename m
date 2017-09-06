@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Wed, 06 Sep 2017 10:16:52 -0000
-Message-Id: <160434267821.22617.15465567903490977087@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 06 Sep 2017 10:30:12 -0000
+Message-Id: <160434267830.22617.1277927767775461645@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/master
-    old: 04306f4dcf90d51b6b4ec8938a15ea808e4cee94
-    new: ba83bfb1e86501d21077b570e10e443f1605be64
+  - ref: refs/tags/powerpc-4.14-1
+    old: 0000000000000000000000000000000000000000
+    new: ccb3de58561908078940ef7e77025914df401a1c
