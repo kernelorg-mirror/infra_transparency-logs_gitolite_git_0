@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Wed, 06 Sep 2017 12:26:05 -0000
-Message-Id: <160434267871.22617.18374831975508253918@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 06 Sep 2017 12:33:59 -0000
+Message-Id: <160434267879.22617.2730619114298149042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/level-mapped-v3
-    old: 74677876c91185dbd35b2f9331eda168b16d01eb
-    new: cfd11b7156b451df8f39bedc6c3c5bec5aa5ab2a
+  - ref: refs/heads/arm-kaslr-v3
+    old: 36cee5e759b5f88d71d6958172b39a0b7ef531df
+    new: 978362e259befbb1ee926bf89a027664c8cef2de
