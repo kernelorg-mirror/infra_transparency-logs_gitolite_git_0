@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 06 Sep 2017 17:50:01 -0000
-Message-Id: <160434268486.22617.5210177305981805067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Wed, 06 Sep 2017 18:05:03 -0000
+Message-Id: <160434268494.22617.5059147083882933740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-4.14/block-postmerge
-    old: 9276717b9e297a62d1151a43d1cd286213f68eb7
-    new: bf09375337077b692d21d062c30697c86f2872d3
-  - ref: refs/heads/for-next
-    old: 54ce42c59066c7d4f0e1303b612281544417b148
-    new: 2bb508bf38ccea481041027e1eab7505d189e661
+  - ref: refs/heads/arm-kaslr-v3
+    old: 978362e259befbb1ee926bf89a027664c8cef2de
+    new: 5221c86ad2e7a8ab020b83b179fa3e144aabc225
