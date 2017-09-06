@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Wed, 06 Sep 2017 16:29:03 -0000
-Message-Id: <160434268458.22617.13845476530087677425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 06 Sep 2017 17:45:30 -0000
+Message-Id: <160434268469.22617.11108715817197155490@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/perf-aux-sampling
-    old: 115e5eb2bbdb1e80ae9e054d0bee7da0a636e64d
-    new: f9378e4daa20de9c3ed8e54b556bd2a08d9eba1d
+  - ref: refs/heads/kbuild
+    old: de8cf95047cfe06d0bc3b7bbbe4fd337d47da2c7
+    new: cfd63736726a7fabb3dd89ea91cff143ac4dc8a7
