@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 06 Sep 2017 09:47:10 -0000
-Message-Id: <160434267803.22617.6672431120138169397@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 06 Sep 2017 10:16:13 -0000
+Message-Id: <160434267813.22617.7267870218954658383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: holtmann
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/merge
-    old: fc36c590a9630c5320630ed8019d5acbaa07b518
-    new: b6797b7dc99171b4b2e13140337288335cf3186b
-  - ref: refs/heads/next
-    old: 5f121292f0a0873fa2cd3a0292fb4860a8953f38
-    new: 265601f034df3566f22da11240977aab8860f6a7
+  - ref: refs/heads/master
+    old: 023ba1ea329631ec4dbec25391e25275ca28278c
+    new: fa98cee94255dfe1dd5e4944ac299d473a5ffb94
