@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 06 Sep 2017 12:33:59 -0000
-Message-Id: <160434267879.22617.2730619114298149042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 06 Sep 2017 12:37:03 -0000
+Message-Id: <160434267886.22617.7579703118079943013@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/arm-kaslr-v3
-    old: 36cee5e759b5f88d71d6958172b39a0b7ef531df
-    new: 978362e259befbb1ee926bf89a027664c8cef2de
+  - ref: refs/heads/for-next
+    old: edb096e00724f02db5f6ec7900f3bbd465c6c76f
+    new: 7685ab6c58557c6234f3540260195ecbee7fc4b3
