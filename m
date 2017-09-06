@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 06 Sep 2017 10:51:01 -0000
-Message-Id: <160434267854.22617.7841615584163525815@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Wed, 06 Sep 2017 12:19:50 -0000
+Message-Id: <160434267863.22617.11674000834340234798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/master
-    old: fa98cee94255dfe1dd5e4944ac299d473a5ffb94
-    new: af22a75fbbcf25b9a1b3a4b577da593bc20de551
+  - ref: refs/heads/level-mapped-v3
+    old: f5bda0647e720903c2297accec8af467022eaef5
+    new: 74677876c91185dbd35b2f9331eda168b16d01eb
