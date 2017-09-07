@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Thu, 07 Sep 2017 01:33:15 -0000
-Message-Id: <160434268795.22617.14875298249360926054@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 07 Sep 2017 01:59:54 -0000
+Message-Id: <160434268804.22617.16247188901893056404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kyle
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/master
-    old: 9d40a17beaf271e6ad47a5e714a296100eef4692
-    new: a61ac5cf8374edbfe692d12f805a1b194f7fead2
+  - ref: refs/heads/x86/fixes
+    old: 314cc9f294e8f14ed85485727556ad4f15bb1659
+    new: 1e2cd2e61130f8d8d120ef926143ac18af8e534b
