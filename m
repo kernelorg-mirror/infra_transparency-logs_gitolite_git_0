@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Thu, 07 Sep 2017 18:01:24 -0000
-Message-Id: <160434270531.22617.4126597664289022681@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 07 Sep 2017 18:07:40 -0000
+Message-Id: <160434270542.22617.11723014555179512083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/synquacer-netsec
-    old: ecb4b17ad8fe6601255e32b03a9fd9cb098dec62
-    new: c3028f3df86b144094034d514ec2e48126f749ee
+  - ref: refs/heads/rdma-next
+    old: 90de1882169a77cd69f4d3a1329f86fef1f5ef33
+    new: 5a8843e88234f36f6e06933d6eb38cf0999c8ef3
+  - ref: refs/tags/mlx-next
+    old: 90de1882169a77cd69f4d3a1329f86fef1f5ef33
+    new: 5a8843e88234f36f6e06933d6eb38cf0999c8ef3
