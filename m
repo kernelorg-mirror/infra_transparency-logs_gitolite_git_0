@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Thu, 07 Sep 2017 07:54:36 -0000
-Message-Id: <160434269301.22617.12317109874891054123@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Thu, 07 Sep 2017 07:55:39 -0000
+Message-Id: <160434269308.22617.12105302232612111514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/wip-luks2
-    old: 38da19c98600c3ec83aafaa5a8b87bcb49842405
-    new: c6741b14dc56a8d0d0ccdc130b4d3786b2731404
+  - ref: refs/heads/master
+    old: d9b8367d9a3c0315dffa17de4f2b4d2654e1354a
+    new: e802238294649c3f77b15d8fada524ed33059cbb
