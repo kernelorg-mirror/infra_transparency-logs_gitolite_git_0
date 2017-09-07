@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 07 Sep 2017 04:37:34 -0000
-Message-Id: <160434268915.22617.12365280155218917616@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 07 Sep 2017 04:46:25 -0000
+Message-Id: <160434268925.22617.17160205102394712275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: e7d0c41ecc2e372a81741a30894f556afec24315
-    new: d34fc1adf01ff87026da85fb972dc259dc347540
+  - ref: refs/heads/dev-test
+    old: d4c759ee5faa51e0b0ee55d8a229ba5b80c4917e
+    new: 53b8f2564de4f1188c54c67c5d657a1d23f960b8
