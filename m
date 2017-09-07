@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 07 Sep 2017 05:50:06 -0000
-Message-Id: <160434269105.22617.6519409152998266543@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Thu, 07 Sep 2017 05:54:49 -0000
+Message-Id: <160434269112.22617.17689741157233880489@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
   - ref: refs/heads/master
-    old: d34fc1adf01ff87026da85fb972dc259dc347540
-    new: 3b9f8ed25dbe5f858b1331588929f2a766aef55f
+    old: 0000000000000000000000000000000000000000
+    new: 495c1d889a01c9609d91cf50147b48d5284effbf
