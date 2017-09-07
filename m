@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Thu, 07 Sep 2017 15:21:00 -0000
-Message-Id: <160434270203.22617.304424622599434561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 07 Sep 2017 15:21:07 -0000
+Message-Id: <160434270220.22617.10890514159134190897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: f026701a2a80978dff97d43adf16ff4f364238fb
-    new: 5da7394f3739986c573043d27bf9acdfed5b6d8f
+    old: 8b37bf0de7d4757d719ea248c47d65f3cbc307be
+    new: d533cb26f120fe53863b3a39018d6fb919693647
