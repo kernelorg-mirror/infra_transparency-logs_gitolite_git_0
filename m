@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 08 Sep 2017 07:16:02 -0000
-Message-Id: <160434271166.22617.13801977849535399191@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 08 Sep 2017 07:24:10 -0000
+Message-Id: <160434271173.22617.18190051381653488663@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 3cf2e08f5ace79d57c8edba06deb59b25bd1dd33
-    new: 80cee03bf1d626db0278271b505d7f5febb37bba
+    old: 3e2fca2b5c6b9f411d115a73a6c1671dfd57f12d
+    new: b6a8840f45b99aa929159ab96bc04e8bbbe7327d
