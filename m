@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Fri, 08 Sep 2017 15:30:44 -0000
-Message-Id: <160434271587.22617.14627062430549204227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Fri, 08 Sep 2017 15:43:44 -0000
+Message-Id: <160434271594.22617.12762719555861232739@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/master
-    old: 4a3ebe7ae8fcae471118499bc834038e4717509c
-    new: f5f3dc0abf8baa7dfbdb2e0720e9a3d221a67ea9
+  - ref: refs/tags/wireless-drivers-for-davem-2017-09-08
+    old: 0000000000000000000000000000000000000000
+    new: 206c625d43b939f5473ba073a8a6cb43aec5fff8
