@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Fri, 08 Sep 2017 08:14:46 -0000
-Message-Id: <160434271209.22617.7989950414306052323@gitolite.kernel.org>
+Date: Fri, 08 Sep 2017 08:14:57 -0000
+Message-Id: <160434271217.22617.2488728106475331624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: bp
 repo: pub/scm/linux/kernel/git/bp/bp
 changes:
   - ref: refs/heads/tip-ras
-    old: 3b7c64ec45a2706fbe78dd7d5042fde6623d638c
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: 92a3243dab24be5e4612d0349276f07b27f3f2f9
