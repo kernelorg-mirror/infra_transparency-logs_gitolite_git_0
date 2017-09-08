@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 08 Sep 2017 16:18:25 -0000
-Message-Id: <160434271679.22617.2983369428146752936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Fri, 08 Sep 2017 16:18:22 -0000
+Message-Id: <160434271690.22617.2598884974142685616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/v4.14-merge
-    old: 0000000000000000000000000000000000000000
-    new: d2dc8e616663090476d6ab0ba5617684ad1f0dce
+  - ref: refs/heads/master
+    old: 0cc9af6cd1d5ee9ff711064669a3086b11133738
+    new: c5fbbd2dacba14d098a4f460d152d82ffd91aa6e
