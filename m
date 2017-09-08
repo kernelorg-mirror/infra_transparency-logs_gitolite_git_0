@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Fri, 08 Sep 2017 13:14:39 -0000
-Message-Id: <160434271370.22617.13301111477020883621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Fri, 08 Sep 2017 13:18:28 -0000
+Message-Id: <160434271377.22617.6508087881070926272@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/topic/sof-v4.13
-    old: eb9168b5d2769629138651a4623d7684a7ab2c97
-    new: 8ea0bbb1bdec29f95feef5e106a933e5cabdb411
+  - ref: refs/heads/linux-4.13.y
+    old: 0000000000000000000000000000000000000000
+    new: b2de54bef207593c50f0e98f9dbc8eb912a24d3b
