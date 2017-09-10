@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 10 Sep 2017 15:02:52 -0000
-Message-Id: <160434273156.22617.15623226909932411524@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 10 Sep 2017 15:29:11 -0000
+Message-Id: <160434273163.22617.3549307995663664108@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/queue-next
-    old: 241384e0be3dd5ef4c7f65b70de8c3c9d5ac237a
-    new: 5ad931b62138809bcb4fcf19fdd7b8d04dc5de38
+  - ref: refs/heads/fixes-togreg
+    old: 25fa4f5e8d0c1e6dd9c3d88b835e0119ef8b992e
+    new: c12cd465bbcaabd2f6fbc7229d8ca3b5be88b011
