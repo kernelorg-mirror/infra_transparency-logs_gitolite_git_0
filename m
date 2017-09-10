@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
-Date: Sun, 10 Sep 2017 15:40:13 -0000
-Message-Id: <160434273172.22617.15307192506387689480@gitolite.kernel.org>
+Date: Sun, 10 Sep 2017 15:52:18 -0000
+Message-Id: <160434273183.22617.6874078887277840175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: luto
 repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/x86/entry_consolidation
-    old: eabfbaaf295473e4d6fda700bb346af766fcee80
-    new: 6f85a1ba224c322e2e754c4eb6a644e5860e363f
+  - ref: refs/heads/x86/fixes
+    old: a245cdbce7a8d0a904f1434554e5dad51767e7d8
+    new: 2e912161bd29ce6b3e7dc5fbb921cc912ea20e29
