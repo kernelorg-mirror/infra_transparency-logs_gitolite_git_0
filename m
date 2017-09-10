@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
-Date: Sun, 10 Sep 2017 03:20:17 -0000
-Message-Id: <160434272888.22617.3433391454545842596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Sun, 10 Sep 2017 03:55:22 -0000
+Message-Id: <160434272899.22617.12507736743440346667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc-next
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 5bd0ea9107dca975dc4ba4d9de39b4938d2cb36d
-    new: b6fe1089667a7afcc2cf92cdaec590c7b8381715
+  - ref: refs/heads/next
+    old: 9d927f7bac9ec9b3a9500b393901b88cd140b111
+    new: 10e3781dda776f9bccb8aab31daa251dc149dd00
