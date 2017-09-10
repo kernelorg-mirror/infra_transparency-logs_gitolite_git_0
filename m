@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
-Date: Sun, 10 Sep 2017 01:54:14 -0000
-Message-Id: <160434272864.22617.571440653097532677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
+Date: Sun, 10 Sep 2017 02:36:45 -0000
+Message-Id: <160434272876.22617.2639225977901266751@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/linux/kernel/git/mst/vhost
+user: tytso
+repo: pub/scm/fs/ext2/xfstests-bld
 changes:
-  - ref: refs/heads/linux-next
-    old: ba74b6f7fcc07355d087af6939712eed4a454821
-    new: ac7380709f6557c1c85fd9011cbe4055433a33ad
-  - ref: refs/heads/vhost
-    old: ba74b6f7fcc07355d087af6939712eed4a454821
-    new: ac7380709f6557c1c85fd9011cbe4055433a33ad
-  - ref: refs/tags/for_linus
-    old: 35f5049fe9a18162b27359ff43aad774ffe180d9
-    new: 1b619baf66a5e960d9e97796aebae1384b989bce
+  - ref: refs/heads/META
+    old: d16336083c1b304d1d22061ccea64568f69f5ac6
+    new: 234ffaf73b278209de489d7a3bc484cc9a3017a8
+  - ref: refs/heads/master
+    old: b2e50d55a7095380613aaa7343762ef967bc5e36
+    new: 61e0e6ec018a7b42a5c0961601221aeb76188a28
