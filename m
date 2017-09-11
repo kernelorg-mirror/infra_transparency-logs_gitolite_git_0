@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
-Date: Mon, 11 Sep 2017 11:00:28 -0000
-Message-Id: <160434273629.22617.8955697879664156128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 11 Sep 2017 11:44:03 -0000
+Message-Id: <160434273636.22617.15633920840844447542@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jirislaby
-repo: pub/scm/linux/kernel/git/jirislaby/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/devel
-    old: 1de05c5f0c8cfaf7eadd5669293c8eabb4bdf720
-    new: 1c29266dc8bb8670ccbd71dcda72ed5387d50a82
   - ref: refs/heads/master
-    old: 24e700e291d52bd200212487e2b654c0aa3f07a2
-    new: f007cad159e99fa2acd3b2e9364fbb32ad28b971
-  - ref: refs/heads/next_master
-    old: 744c56def80933f393da5790862f21acdcfc816d
-    new: a31cc455c512f3f1dd5f79cac8e29a7c8a617af8
+    old: a62da3d53052e0be58470b5263e2147e2266b3a5
+    new: a85fee7a0da4f4f5bf28b1e58aa36f36718f6d98
+  - ref: refs/heads/wip-luks2
+    old: b17db5c978fcb4f311d0f621c49d2ab876b68525
+    new: 9a9cc983afaf26d5b25d53a374b132b9d6a211b2
