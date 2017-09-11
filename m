@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 11 Sep 2017 06:34:41 -0000
-Message-Id: <160434273482.22617.4987464182875039824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 11 Sep 2017 07:02:34 -0000
+Message-Id: <160434273494.22617.13326702080188776050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: f581a0dd744fe32b0a8805e279c59ec1ac676d60
-    new: 1f4f554a72be0d8c164c2f5bc6ba939a1c624fb4
+  - ref: refs/heads/sunxi/fixes-for-4.14
+    old: 22c767d7c0b4caba94da55449be34fc67a4073ee
+    new: 67b3e4835f9758f63467c247404ab5fb83e3291b
