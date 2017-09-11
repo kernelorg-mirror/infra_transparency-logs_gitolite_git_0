@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Mon, 11 Sep 2017 21:24:22 -0000
-Message-Id: <160434274335.22617.10507541655732867900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
+Date: Mon, 11 Sep 2017 21:50:59 -0000
+Message-Id: <160434274344.22617.3834585953230214550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: bleung
+repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
   - ref: refs/heads/master
-    old: 3e5b08518f6aefad31dca975634c3133457928ff
-    new: 39467fc1054a91efa697162a94e5b0e1a4b7b580
-  - ref: refs/heads/next
-    old: 3e5b08518f6aefad31dca975634c3133457928ff
-    new: 39467fc1054a91efa697162a94e5b0e1a4b7b580
+    old: 14ccee78fc82f5512908f4424f541549a5705b89
+    new: cc4a41fe5541a73019a864883297bd5043aa6d98
