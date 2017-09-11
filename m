@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Mon, 11 Sep 2017 21:51:10 -0000
-Message-Id: <160434274354.22617.3612184208469403726@gitolite.kernel.org>
+Date: Mon, 11 Sep 2017 21:55:21 -0000
+Message-Id: <160434274366.22617.1034808555358043752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,9 @@ service: git-receive-pack
 user: bleung
 repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/heads/for-next
-    old: 69237e85ece7c4759c8c4021ad040a0efb7f415a
-    new: b8b9f5d4a44163980d47279513cd78d6518bbd60
+  - ref: refs/tags/v4.13
+    old: 0000000000000000000000000000000000000000
+    new: 269e8c00ebbf99adfc6a60af813dc43a378e7c06
+  - ref: refs/tags/v4.13-rc7
+    old: 0000000000000000000000000000000000000000
+    new: b2123ad40c157bcafa5ca501f77b41dccbdba098
