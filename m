@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Mon, 11 Sep 2017 11:44:03 -0000
-Message-Id: <160434273636.22617.15633920840844447542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Mon, 11 Sep 2017 12:12:50 -0000
+Message-Id: <160434273644.22617.7770050592203169097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/master
-    old: a62da3d53052e0be58470b5263e2147e2266b3a5
-    new: a85fee7a0da4f4f5bf28b1e58aa36f36718f6d98
-  - ref: refs/heads/wip-luks2
-    old: b17db5c978fcb4f311d0f621c49d2ab876b68525
-    new: 9a9cc983afaf26d5b25d53a374b132b9d6a211b2
+  - ref: refs/tags/pwm/for-4.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 19afdd51e7e1a5448322e6bf887ec11c16aeb37f
