@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 11 Sep 2017 15:41:35 -0000
-Message-Id: <160434273884.22617.1867587764367538279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Mon, 11 Sep 2017 15:42:31 -0000
+Message-Id: <160434273895.22617.8254087410178056001@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
   - ref: refs/heads/master
-    old: e98f68330944f18202533222fbae9ae4a3c6cbec
-    new: a18c892c6455dddf2c3fdd0001c8a50dcd6629bb
+    old: 2efe0639d63daf0b621e4f0afbae59c4c8e62b5d
+    new: 79ce416f8e294e782b784d292239b6a5293e5be6
