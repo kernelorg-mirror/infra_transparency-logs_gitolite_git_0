@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/kernel/ksmap
-Date: Tue, 12 Sep 2017 07:06:34 -0000
-Message-Id: <160434274586.22617.16917097311495397561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 12 Sep 2017 07:25:23 -0000
+Message-Id: <160434274597.22617.9763984306947858415@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/docs/kernel/ksmap
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 2a0d85d9add77bb7a4ddd61557ffb21ca5370d15
+    new: f16e666b9b7e07237ca0669df9b89ccf8dfc102c
+  - ref: refs/heads/for-next
+    old: 2a0d85d9add77bb7a4ddd61557ffb21ca5370d15
+    new: f16e666b9b7e07237ca0669df9b89ccf8dfc102c
   - ref: refs/heads/master
-    old: 0e454f94fe8c9610b05ca24420098bdff34b545e
-    new: 3d4765b914754635a61f2da49757603f76995924
+    old: 3c6c7c8171d68a0c776a3a8c38122e2feb476bd2
+    new: 381a87282d3fcb3e7a8634133c9a320af539b9dc
