@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Tue, 12 Sep 2017 15:24:24 -0000
-Message-Id: <160434274933.22617.8049808738720082787@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 12 Sep 2017 15:27:00 -0000
+Message-Id: <160434274942.22617.16259592641152687991@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: cf67100b797d74f15a2aac99e55f936dd6db11dc
-    new: f4e22bde96548879558ea5f76b43ce896b2cad60
+  - ref: refs/heads/irq-urgent-for-linus
+    old: 8fbbe2d7cc478d1544f41f2271787c993c23a4f6
+    new: 12ac1d0f6c3e95732d144ffa65c8b20fbd9aa462
