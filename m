@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arnd/playground
-Date: Tue, 12 Sep 2017 09:01:26 -0000
-Message-Id: <160434274608.22617.12335917429560737078@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Tue, 12 Sep 2017 09:04:08 -0000
+Message-Id: <160434274618.22617.13727732320309035867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arnd/playground
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/ardb-arm-kaslr-v2-mword-relocations
-    old: 0000000000000000000000000000000000000000
-    new: 78557370820767db9e8a8f71e60e65832c516d0b
+  - ref: refs/tags/mmotm-2017-09-08-16-48
+    old: ee8203a9feb29c4ca4b3e6e1f1db8d94205828c8
+    new: 92b92a68705028e4943c3cae4a998e0bd39c5d3f
