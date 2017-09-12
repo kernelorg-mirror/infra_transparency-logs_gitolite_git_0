@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Tue, 12 Sep 2017 02:28:10 -0000
-Message-Id: <160434274435.22617.2202559260643897573@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 12 Sep 2017 04:10:55 -0000
+Message-Id: <160434274443.22617.10504016679671571267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/exynos-drm-next
-    old: 5b7b1b7fa10145c014750b09ff4cf31ac4e1843a
-    new: 7846b12fe0b5feab5446d892f41b5140c1419109
+  - ref: refs/heads/pu
+    old: 52d4b6089dbd0c01e4a3ff7b186db8c27eea7e26
+    new: 466ca2a6a1f60ac6130e5d417a1a13a06231d40b
