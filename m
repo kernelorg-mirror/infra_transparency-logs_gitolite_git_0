@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Tue, 12 Sep 2017 15:22:32 -0000
-Message-Id: <160434274911.22617.1174316033633589212@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Tue, 12 Sep 2017 15:23:50 -0000
+Message-Id: <160434274923.22617.7493525983575348759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 7c6893e3c9abf6a9676e060a1e35e5caca673d57
-    new: 939ae4efd51c627da270af74ef069db5124cb5b0
+  - ref: refs/heads/kbuild
+    old: cfd63736726a7fabb3dd89ea91cff143ac4dc8a7
+    new: 77780f799e66cd261746a281dbbef1ee0c6997cd
