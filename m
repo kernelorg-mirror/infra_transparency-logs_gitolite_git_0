@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Tue, 12 Sep 2017 18:02:46 -0000
-Message-Id: <160434275240.22617.17166822013973050935@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Tue, 12 Sep 2017 18:20:23 -0000
+Message-Id: <160434275247.22617.9774789083370186065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/arm-kaslr-latest
-    old: df65ca1ecdc5e6c460d557ebc129606c04281008
-    new: b7696c8349f7f6d2da23a88ccdb1a99ce1742fef
+  - ref: refs/heads/libnvdimm-pending
+    old: a45dc512ae6223725e0f766f38270e42a16759fe
+    new: 4aac0d08f6d1ae4475bbfe761b943d105e11b82a
