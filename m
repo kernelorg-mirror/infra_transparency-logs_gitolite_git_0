@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 13 Sep 2017 20:43:21 -0000
-Message-Id: <160434276400.22617.8473333493036722365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 13 Sep 2017 20:48:48 -0000
+Message-Id: <160434276408.22617.11884267558682511862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/i2c/for-4.14
-    old: 8ce906c13c32cfd3de71063ca4b8c3b774e4ca08
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sh/review-1
+    old: 271365c2f8088f94f06a8403b74525be19146905
+    new: d53cb63cf410eda5590de18eb466e04c29b3cd50
