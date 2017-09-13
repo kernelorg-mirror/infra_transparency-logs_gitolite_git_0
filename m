@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Wed, 13 Sep 2017 21:37:31 -0000
-Message-Id: <160434276594.22617.12336516004818422582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 13 Sep 2017 22:50:01 -0000
+Message-Id: <160434276602.22617.3718270501124644211@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 2f1db5e1f86f35a5c083a13f0bc7069c4d42359f
-    new: 0560ad576268228c60bf16ab01e0f931ed01707a
+  - ref: refs/heads/master
+    old: 3882a734c19b3cd7feb9e30e1dbd8ae54ac0905a
+    new: 46c1e79fee417f151547aa46fae04ab06cb666f4
