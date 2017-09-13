@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Wed, 13 Sep 2017 07:08:04 -0000
-Message-Id: <160434275575.22617.6429410376780411124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Wed, 13 Sep 2017 07:36:40 -0000
+Message-Id: <160434275582.22617.1272764150277468832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 660081ce5a6217c51ad0fb8e3801a17c34d1f320
-    new: 9e009647b14e810e06626dde7f1bb9ea3c375d09
+  - ref: refs/heads/clk-renesas-for-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 0efd13cf92a8c070b904a0de1eaa4e2ae9e25ef8
