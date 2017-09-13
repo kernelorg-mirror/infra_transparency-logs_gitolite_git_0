@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 13 Sep 2017 13:02:45 -0000
-Message-Id: <160434275830.22617.5370370264975174733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/xfstests-dev
+Date: Wed, 13 Sep 2017 13:16:07 -0000
+Message-Id: <160434275837.22617.7611712134027304201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/xfstests-dev
 changes:
-  - ref: refs/heads/regulatory
-    old: 1537698875e3d1680d50d42d64d7851501f33cb9
-    new: 2fda1d7cdc699b88c57d369433f8e231d9207763
+  - ref: refs/heads/wberr
+    old: 9ffe4933dda9af312e3f68f9273bea6d293ab934
+    new: 31f4491e3bc5c53ba34f017a09a69d3eca25211d
