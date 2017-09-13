@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 13 Sep 2017 12:04:57 -0000
-Message-Id: <160434275803.22617.16384130755974236019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 13 Sep 2017 12:06:21 -0000
+Message-Id: <160434275813.22617.18161846709735101323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/master
-    old: f007cad159e99fa2acd3b2e9364fbb32ad28b971
-    new: 6d8ef53e8b2fed8b0f91df0c6da7cc92747d934a
+  - ref: refs/heads/wip-luks2
+    old: 3adeafd5148a062426ce0682a51cb6b09e2e8705
+    new: 6fe33743ce7c57f506aaab71baab299994a0952a
