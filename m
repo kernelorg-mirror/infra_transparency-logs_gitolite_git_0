@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 13 Sep 2017 14:37:05 -0000
-Message-Id: <160434275926.22617.10575018406733931293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Wed, 13 Sep 2017 14:50:02 -0000
+Message-Id: <160434275935.22617.4349399531798532954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/rdma-next
-    old: 160a6bcd7b31f629532d52063c28eaea0904a95f
-    new: a097d473c1776c40c5f789bad11a2b8e5526fec7
-  - ref: refs/tags/mlx-next
-    old: 160a6bcd7b31f629532d52063c28eaea0904a95f
-    new: a097d473c1776c40c5f789bad11a2b8e5526fec7
+  - ref: refs/heads/master
+    old: 52269718dc2cf2585d7a2828f31d46ef46e68000
+    new: 6d8ef53e8b2fed8b0f91df0c6da7cc92747d934a
