@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Thu, 14 Sep 2017 15:40:54 -0000
-Message-Id: <160434277360.22617.13127018061295986133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Thu, 14 Sep 2017 15:52:27 -0000
+Message-Id: <160434277372.22617.10123453318432189876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: 0560ad576268228c60bf16ab01e0f931ed01707a
-    new: aeb068c57214858b638d5ee627bb4a831f98771e
+  - ref: refs/heads/at91-next
+    old: 569dbb88e80deb68974ef6fdd6a13edb9d686261
+    new: 6d330472bf799622af51d2558ae764b12a0553a3
