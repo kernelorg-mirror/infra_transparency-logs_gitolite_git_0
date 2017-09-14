@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 14 Sep 2017 15:35:11 -0000
-Message-Id: <160434277337.22617.13675886768756094712@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Thu, 14 Sep 2017 15:39:38 -0000
+Message-Id: <160434277349.22617.6187613166716931662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/heads/master
-    old: 123d2e8890f0e32fc48cbcf16d23e5192879905f
-    new: a40d006b5dfd8db26ce6ddf8bc4f1ab731b02ff1
+  - ref: refs/heads/f2fs-dev
+    old: 2bed403d284532af369cf9995dc987ee4c725577
+    new: c3ef0550fb86ef7c1daab9c8081719b2030b7aa4
