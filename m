@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 14 Sep 2017 19:10:18 -0000
-Message-Id: <160434277623.22617.4046707965809679997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Thu, 14 Sep 2017 19:38:40 -0000
+Message-Id: <160434277633.22617.7848945941947037668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/master
-    old: 569dbb88e80deb68974ef6fdd6a13edb9d686261
-    new: 0756b7fbb696d2cb18785da9cab13ec164017f64
+  - ref: refs/heads/for-4.15
+    old: ba4c336f3c963888043f4212e6e7f43c13196868
+    new: d0f17d3131c6f16c50cb5d9395797c49282721ef
