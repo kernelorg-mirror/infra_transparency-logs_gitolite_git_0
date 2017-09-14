@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 14 Sep 2017 14:12:00 -0000
-Message-Id: <160434277253.22617.3891109060390430550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 14 Sep 2017 14:16:21 -0000
+Message-Id: <160434277262.22617.5568299282267555471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/jd/smaeulification
-    old: 58e4006005b2561230e77da1a9606f6824edbb1f
-    new: 4e8241a3db48861c56424b60492ad84f975e0e91
-  - ref: refs/heads/sh/review-1
-    old: fad646c862e65549594973d8ce4ee7bcedf68058
-    new: 508b6305363dba9ab16358714a08128d6a1af161
+  - ref: refs/tags/for-4.14/dm-changes
+    old: 0000000000000000000000000000000000000000
+    new: 4c6055f51ba0d4f1a61c6095de02493733fc298c
+  - ref: refs/tags/next-20170913
+    old: 0000000000000000000000000000000000000000
+    new: c976047de24ec97c27ce879b0a9b7bc41690a0f2
+  - ref: refs/tags/v4.13
+    old: 0000000000000000000000000000000000000000
+    new: 269e8c00ebbf99adfc6a60af813dc43a378e7c06
