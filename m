@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Thu, 14 Sep 2017 10:54:18 -0000
-Message-Id: <160434277027.22617.5751923916618810855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 14 Sep 2017 10:54:07 -0000
+Message-Id: <160434277038.22617.17614292053341800931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: bc4590d93de9b7c1583b9609a806f060d6e378e0
-    new: 59e30f70a85687241bb20d080c9492da64834936
+  - ref: refs/heads/topic/ravb-rx-checksum-offload
+    old: 0000000000000000000000000000000000000000
+    new: 3500a112c190d6e533898cbd46a82a8709010eb8
