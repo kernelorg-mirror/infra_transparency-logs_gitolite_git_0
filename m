@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 14 Sep 2017 21:50:08 -0000
-Message-Id: <160434277833.22617.9270899272064508352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Thu, 14 Sep 2017 22:02:58 -0000
+Message-Id: <160434277842.22617.7544233590582289161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/firmware_removal
+  - ref: refs/heads/T1
     old: 0000000000000000000000000000000000000000
-    new: 5620a0d1aacd554ebebcff373e31107bb1ef7769
+    new: ce6623a85ee9afeb93f6909eeb9526436d71f94c
