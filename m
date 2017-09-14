@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Thu, 14 Sep 2017 12:11:02 -0000
-Message-Id: <160434277090.22617.4572626655398626504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 14 Sep 2017 12:13:07 -0000
+Message-Id: <160434277103.22617.6739195391451333869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/auto-latest
-    old: 0db2fcdfcfb6c6c5fdc0ab6f982069e191f27efe
-    new: 5838334535627a427d596e5aab88ff66b37e71e5
-  - ref: refs/heads/since-4.13
-    old: 0db2fcdfcfb6c6c5fdc0ab6f982069e191f27efe
-    new: 5838334535627a427d596e5aab88ff66b37e71e5
+  - ref: refs/heads/f27
+    old: 968c8be2e468244630fabbfc71ca5d68122f8d31
+    new: c43208bb2027861bc836ea35fc20b6b3f2cc79b1
+  - ref: refs/tags/kernel-4.13.1-303.fc27
+    old: 0000000000000000000000000000000000000000
+    new: c43208bb2027861bc836ea35fc20b6b3f2cc79b1
