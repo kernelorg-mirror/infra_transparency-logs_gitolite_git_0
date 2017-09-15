@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/patches
-Date: Fri, 15 Sep 2017 06:37:59 -0000
-Message-Id: <160434278129.22617.3394903705039231728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rzhang/linux
+Date: Fri, 15 Sep 2017 06:59:19 -0000
+Message-Id: <160434278137.22617.8274131224939205127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/patches
+user: rzhang
+repo: pub/scm/linux/kernel/git/rzhang/linux
 changes:
   - ref: refs/heads/master
-    old: 5daf3a9d2ab9dfd7fe1fb7c48453e04473c6bb59
-    new: a331cebc0a1411faba1acf369a8c97255da7e11c
+    old: 16f73eb02d7e1765ccab3d2018e0bd98eb93d973
+    new: 46c1e79fee417f151547aa46fae04ab06cb666f4
+  - ref: refs/heads/next
+    old: b32b5e14b4e0d40e06f094d2593b447e00acdf37
+    new: 02bc1bd0498c36c29c734bfe95401cd0e4bf3f8d
