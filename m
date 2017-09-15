@@ -1,25 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 15 Sep 2017 08:43:19 -0000
-Message-Id: <160434278255.22617.10938917786442634807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 15 Sep 2017 08:46:47 -0000
+Message-Id: <160434278266.22617.4430085831589550292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.15
-    old: 8d4afc5ccfe7111ae619068aeedb05244f501fef
-    new: 815e3b5923c6a8c6614d0d4d3bcba532402b1de4
-  - ref: refs/heads/devel
-    old: 61df2161836a918ef7e78d5de2d7fe4ac8244c2f
-    new: 945457b86cd26f5e3f46141248004dba31710bdf
-  - ref: refs/heads/dt-for-v4.15
-    old: 7bc9e616c90c23ed55603389763f8114f0769c27
-    new: a573e8876c1f6337099c9e463b59f8a35da98f6a
-  - ref: refs/tags/renesas-devel-20170915-v4.13
-    old: 0000000000000000000000000000000000000000
-    new: 6840e67f50b3dcac25251f8409a506f6b58caa57
+  - ref: refs/heads/fixes
+    old: 1a92a80ad386a1a6e3b36d576d52a1a456394b70
+    new: 1bc944cee663f232e3c37b15a6b2f9185bca413c
+  - ref: refs/heads/master
+    old: e89ce1f89f62c7e527db3850a91dab3389772af3
+    new: a2bc8dea9e96872e16248884367ad0013e040089
+  - ref: refs/heads/merge
+    old: b6797b7dc99171b4b2e13140337288335cf3186b
+    new: 35246991165e48505c2ca35a684282cb1849120b
