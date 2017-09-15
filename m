@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 15 Sep 2017 07:20:21 -0000
-Message-Id: <160434278148.22617.6533875000350272872@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Fri, 15 Sep 2017 07:21:16 -0000
+Message-Id: <160434278159.22617.1860024574516833371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 8e1101d251647802d0a4ae19eb3d0e1453eaeff4
-    new: 0f50a49e3008597abed0fff052d487f77db89093
+  - ref: refs/heads/clang-sp-clobber
+    old: 37ef55626ae537d29dc4a8b3fa622ea1e158e343
+    new: b5ae1557f14e6dbbc63b994e9365b7232da05aa1
