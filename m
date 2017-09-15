@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 15 Sep 2017 14:50:09 -0000
-Message-Id: <160434278526.22617.7265852074270969960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 15 Sep 2017 14:50:11 -0000
+Message-Id: <160434278532.22617.12563308639454374795@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: holtmann
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/jd/spinlocks-dql
-    old: 0000000000000000000000000000000000000000
-    new: 0ec54810b823e59dc0afa7686aeac048f7eaebbf
+  - ref: refs/heads/master
+    old: 1c167b48da8af391297fe2b6809fe8a4e9d2a006
+    new: 83f77b30c03a8967eff964ed46e05bca3b05939a
