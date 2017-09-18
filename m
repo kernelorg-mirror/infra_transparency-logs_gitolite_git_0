@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/ell/ell
-Date: Mon, 18 Sep 2017 20:06:59 -0000
-Message-Id: <160434282290.22617.15035782437310871008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Mon, 18 Sep 2017 20:50:22 -0000
+Message-Id: <160434282301.22617.13383180524188408649@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/libs/ell/ell
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
   - ref: refs/heads/master
-    old: b95d1b0914e970982b5afd9a75075e14e4b2e809
-    new: a5afb52d308d9154efa26cce962572f7724e3684
+    old: 80cee03bf1d626db0278271b505d7f5febb37bba
+    new: e21162b3fe6817a3556fd9e477c89597d7a93557
