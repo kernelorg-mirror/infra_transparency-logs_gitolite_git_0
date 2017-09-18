@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 18 Sep 2017 09:56:17 -0000
-Message-Id: <160434281103.22617.14586243365190757429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 18 Sep 2017 10:00:28 -0000
+Message-Id: <160434281111.22617.10918852474751229956@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/power-dt-bindings-for-v4.15
-    old: 526adc580a0890d257afd07ac5fc6773715abb47
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/staging-testing
+    old: af9cdf9571f9bd99d8b9eef343b13b64477b589a
+    new: e2614ef1b2ecb3f9f1e17762b01c2b29dbc344aa
