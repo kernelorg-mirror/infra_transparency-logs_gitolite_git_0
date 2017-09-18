@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
-Date: Mon, 18 Sep 2017 13:27:13 -0000
-Message-Id: <160434281537.22617.11116066680765506124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 18 Sep 2017 13:31:56 -0000
+Message-Id: <160434281548.22617.2021656605323198324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/ostr/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/for-linus-4.14b
-    old: 51ae253870f55e14ba2854ce9577ac2920efef0c
-    new: fe9c1c9555a529bf678148f719c1b9f1730f68a3
+  - ref: refs/heads/master
+    old: ebab32e163c17ce4c5d7fdc27e0606079cee7a27
+    new: a710e359523f4d41164e32d879b8b4974e3e28ca
