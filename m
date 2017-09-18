@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Sun, 17 Sep 2017 19:33:29 -0000
-Message-Id: <160434280433.22617.2488381283779552149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Mon, 18 Sep 2017 01:48:08 -0000
+Message-Id: <160434280441.22617.7401731729767525913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/master
-    old: f007cad159e99fa2acd3b2e9364fbb32ad28b971
-    new: 0666f560b71b899cd11a7caf39fd45129e9030fd
+  - ref: refs/heads/core/isolation-v4-kbuild-test
+    old: 0000000000000000000000000000000000000000
+    new: ed5f221158465d5c8b39f1ddc0f74ccc72f14589
