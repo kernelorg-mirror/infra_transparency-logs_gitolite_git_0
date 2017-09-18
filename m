@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Mon, 18 Sep 2017 13:19:36 -0000
-Message-Id: <160434281516.22617.14335091300174776871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
+Date: Mon, 18 Sep 2017 13:24:49 -0000
+Message-Id: <160434281527.22617.7561362787725019068@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: boqun
+repo: pub/scm/linux/kernel/git/boqun/linux
 changes:
-  - ref: refs/heads/for-usb-linus
-    old: df2cd90dc1354831b6a5a9ef07cca3af8fe158a2
-    new: a03f4d644c0bd2b7488f7ca8f24ca7a0e299a2a2
+  - ref: refs/heads/arr-rfc-v3a
+    old: 0000000000000000000000000000000000000000
+    new: 0809e520aeda53afe6f0e3bdc5680c8d34868e5d
