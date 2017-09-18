@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 18 Sep 2017 10:35:03 -0000
-Message-Id: <160434281209.22617.2660238641346013760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 18 Sep 2017 10:43:34 -0000
+Message-Id: <160434281216.22617.5214756256013552945@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/testing/next
-    old: bd8b9b57a2a2c0617ae40f21c88e1ee0d076a75d
-    new: af846d7ab55c846af6d6f150e9af96295101e068
+  - ref: refs/heads/bleeding-edge
+    old: 5f26998867d96b63c5eddf99b291fa39b9416130
+    new: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+  - ref: refs/heads/linux-next
+    old: 7f8122a4e8c83711abaf447586980f0ba41a2197
+    new: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+  - ref: refs/heads/master
+    old: 569dbb88e80deb68974ef6fdd6a13edb9d686261
+    new: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+  - ref: refs/heads/testing
+    old: 7f8122a4e8c83711abaf447586980f0ba41a2197
+    new: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
