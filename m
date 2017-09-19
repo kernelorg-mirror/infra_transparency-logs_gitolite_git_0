@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 19 Sep 2017 07:30:51 -0000
-Message-Id: <160434282976.22617.4574884844354993470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Tue, 19 Sep 2017 07:34:10 -0000
+Message-Id: <160434282984.22617.15915249886936760559@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/rdma-rc
-    old: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
-    new: d6bc90cf120518a36d91804ffb2c8b6fcae49455
+  - ref: refs/heads/driver-core-linus
+    old: bf563b01c2895a4bfd1a29cc5abc67fe706ecffd
+    new: 850fdec8d2fd1eebfa003fea39bec08cd69b6155
