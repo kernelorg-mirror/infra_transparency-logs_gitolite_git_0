@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 19 Sep 2017 06:37:05 -0000
-Message-Id: <160434282864.22617.6620087033074464331@gitolite.kernel.org>
+Date: Tue, 19 Sep 2017 06:37:12 -0000
+Message-Id: <160434282874.22617.13291522729821422789@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,21 @@ service: git-receive-pack
 user: martin
 repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/heads/features
-    old: ee2a23e198f0bf9bf9e889a93d7138e4795691c7
-    new: 9b51c59f7ad1644b2496c07c6770d28b05ea4c13
-  - ref: refs/heads/fixes
-    old: 673514aff5d797b0cdb3f09097ae0e253b5667c3
-    new: ba385c0594e723d41790ecfb12c610e6f90c7785
+  - ref: refs/tags/v4.13
+    old: 0000000000000000000000000000000000000000
+    new: 269e8c00ebbf99adfc6a60af813dc43a378e7c06
+  - ref: refs/tags/v4.13-rc4
+    old: 0000000000000000000000000000000000000000
+    new: c3c4ea1b1d61a2e4923ba77837767bc8bbebf12b
+  - ref: refs/tags/v4.13-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 2ef4d46d02937a82e6a2446d41f209a998f3b7fd
+  - ref: refs/tags/v4.13-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 383584ac020b8c34f88f31aa66062628c80fd46d
+  - ref: refs/tags/v4.13-rc7
+    old: 0000000000000000000000000000000000000000
+    new: b2123ad40c157bcafa5ca501f77b41dccbdba098
+  - ref: refs/tags/v4.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 9a7101adf0fbde19a069b6ebca1dde8954daef29
