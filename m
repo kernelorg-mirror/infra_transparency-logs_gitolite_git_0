@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Tue, 19 Sep 2017 14:00:26 -0000
-Message-Id: <160434283542.22617.65828662465397317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 19 Sep 2017 14:00:36 -0000
+Message-Id: <160434283550.22617.1428586164722194207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-viro
-    old: daf7a1e467960524644e403021f3c06a2055200f
-    new: 9fd69d2d3922b419cc5c38acd5331f781e64430d
+  - ref: refs/heads/for-list/arm_mhu_doorbell
+    old: d4748801c7e181f98223e9af140e5ed0314db48b
+    new: 09e879843947b88b54dda8421b15d92d6fabb3fe
