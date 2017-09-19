@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 19 Sep 2017 10:28:26 -0000
-Message-Id: <160434283205.22617.3495329613960543100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/iproute2
+Date: Tue, 19 Sep 2017 10:30:01 -0000
+Message-Id: <160434283215.22617.3463462922857332443@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: leon
+repo: pub/scm/linux/kernel/git/leon/iproute2
 changes:
-  - ref: refs/heads/for-linus
-    old: 1198c98454b53be6759b932d1f2158c5de2a0f82
-    new: d3083dc36b32802800f5f3001dfa957371f508fd
-  - ref: refs/heads/for-next
-    old: 1198c98454b53be6759b932d1f2158c5de2a0f82
-    new: d3083dc36b32802800f5f3001dfa957371f508fd
+  - ref: refs/heads/master
+    old: 8cc360fe483d028ec39ec2b74ba18a7b95f4520e
+    new: b2947f8b2c854ea1c552e67a7368fc77d4e876ec
