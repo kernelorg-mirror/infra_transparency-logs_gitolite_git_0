@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 19 Sep 2017 14:00:23 -0000
-Message-Id: <160434283534.22617.793709252264406680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Tue, 19 Sep 2017 14:00:26 -0000
+Message-Id: <160434283542.22617.65828662465397317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/for-list/arm_scmi
-    old: 5bf3753796e82245fdf414e95874d612b6b7a9c9
-    new: f91479b1cb5ab8867cbc03d19b5265e7092a49f0
+  - ref: refs/heads/for-viro
+    old: daf7a1e467960524644e403021f3c06a2055200f
+    new: 9fd69d2d3922b419cc5c38acd5331f781e64430d
