@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 19 Sep 2017 18:04:25 -0000
-Message-Id: <160434284109.22617.10109681000158654182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 19 Sep 2017 18:20:52 -0000
+Message-Id: <160434284117.22617.4630347670231846313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/hwmon-next
-    old: 7af92cd6a3a9717731715a0a8eb2441a170658f4
-    new: 0fc85a35828340f736b7a17cfa91fd582f221be5
+  - ref: refs/heads/wip-luks2
+    old: 760182d6954adb4b49ddbb14a2cd3a264e341424
+    new: 759ceaac1caf993ad7f4e5a1dca907359324b7b0
