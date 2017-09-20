@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Wed, 20 Sep 2017 13:40:49 -0000
-Message-Id: <160434285645.22617.12307854615101321506@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Wed, 20 Sep 2017 13:41:01 -0000
+Message-Id: <160434285652.22617.1827623408834519567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/heads/clang-global-sp
-    old: fcf04c824abf380a6ae3d669a3ac565890b9ed13
-    new: a7afb46fd944cbabb321fc5bb4ff3f371c98f9e7
+  - ref: refs/heads/master
+    old: 2d45a7e89833f88b38112292ff227af437f81f2f
+    new: e117765a117da3ece15689cb8a759d16c415b08c
