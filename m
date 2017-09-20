@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 20 Sep 2017 15:50:02 -0000
-Message-Id: <160434285866.22617.6416177791685673366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 20 Sep 2017 15:55:12 -0000
+Message-Id: <160434285875.22617.7300581495781930450@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/writeback-fixup
-    old: 7b868f06a114400801a4c536f241a4f099bce326
-    new: a1ed52a8110698f43142ed8fc459eaf690e81252
+  - ref: refs/heads/fixes
+    old: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+    new: 25b080bd53f2873785fa049f570ac1b361c11d72
