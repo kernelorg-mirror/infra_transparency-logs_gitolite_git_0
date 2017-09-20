@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 20 Sep 2017 11:44:26 -0000
-Message-Id: <160434285440.22617.2862379850206811122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 20 Sep 2017 11:47:41 -0000
+Message-Id: <160434285449.22617.252072379557743989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: d1a2c722bd7be4fdad711454ac1a518b2d6cdc6c
-    new: 4cc18780ef446c0763cc7b63867006dc24c03dae
-  - ref: refs/heads/for-next
-    old: e21d9c0965462f517aef9ca12ac3453847e89f40
-    new: 442f4e787dddb698725db15af0f050bd97f60fb5
+  - ref: refs/heads/topic/intel
+    old: 870fcae998dd16f3985627b4151ab8491d94b8c7
+    new: 89db6f9632e38b6b5cc7f23f4b67f74470319978
+  - ref: refs/heads/topic/davinci
+    old: 0000000000000000000000000000000000000000
+    new: befff4fbc27e19b14b343eb4a65d8f75d38b6230
+  - ref: refs/heads/topic/tas571x
+    old: 0000000000000000000000000000000000000000
+    new: a029ef45179d72945c7ae0a11f97e8012a5574ac
