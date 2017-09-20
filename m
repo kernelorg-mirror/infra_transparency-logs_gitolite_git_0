@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 20 Sep 2017 14:22:42 -0000
-Message-Id: <160434285728.22617.17811755168604670819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Wed, 20 Sep 2017 14:26:04 -0000
+Message-Id: <160434285736.22617.17084518011937697181@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/for-next
-    old: b90b6c45ff6b23acc899c46a24ae697761a08869
-    new: d65a19177f185fc494ff34e06c666f50e86d6ec7
+  - ref: refs/heads/regulatory
+    old: 65c8f8c281e6d0e64f82d92453fad8e035b93402
+    new: 390c7070273f2ed54283cb13134b740ed0ebbaa6
