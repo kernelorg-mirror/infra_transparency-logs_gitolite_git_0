@@ -1,16 +1,70 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 20 Sep 2017 16:40:48 -0000
-Message-Id: <160434285913.22617.17502072518910998744@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Wed, 20 Sep 2017 16:47:10 -0000
+Message-Id: <160434285925.22617.9983057656954115543@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: 820bf5c419e4b85298e5c3001bd1b5be46d60765
-    new: c52f56a69d104d5294af3d652776d94b1ef6a175
+  - ref: refs/tags/v3.16.48
+    old: 0000000000000000000000000000000000000000
+    new: bb42ae82b5237753835d675e2de0a379ac96a7be
+  - ref: refs/tags/v3.18.70
+    old: 0000000000000000000000000000000000000000
+    new: 73792526cd37c0ca1931daab8762c5493921d53b
+  - ref: refs/tags/v3.18.71
+    old: 0000000000000000000000000000000000000000
+    new: ba5c9d8eaa5d9e60ec19209de6e7d92d97efd4ff
+  - ref: refs/tags/v3.2.93
+    old: 0000000000000000000000000000000000000000
+    new: 1aceecb3b85d186b5aa94cd0771340288a31b988
+  - ref: refs/tags/v4.1.44
+    old: 0000000000000000000000000000000000000000
+    new: dfbfc29e1c5ac1318054cc102d80aa382e5052a0
+  - ref: refs/tags/v4.12.11
+    old: 0000000000000000000000000000000000000000
+    new: 2363d3e14ee4b8578a0ab69612a0529c5a09ee42
+  - ref: refs/tags/v4.12.12
+    old: 0000000000000000000000000000000000000000
+    new: 5ebfbce6f4d2730263c73c149d5b8fe2856812a8
+  - ref: refs/tags/v4.12.13
+    old: 0000000000000000000000000000000000000000
+    new: 9c8217f1c15b76c6e79be760a976c8972c69fb40
+  - ref: refs/tags/v4.12.14
+    old: 0000000000000000000000000000000000000000
+    new: bcd502e07fa1948ec674d1fc8d1e69db32082c72
+  - ref: refs/tags/v4.13.1
+    old: 0000000000000000000000000000000000000000
+    new: 7076d03ce6bc20bd49745cc0f8dd054efd786384
+  - ref: refs/tags/v4.13.2
+    old: 0000000000000000000000000000000000000000
+    new: a0151ed5dc8944c4b96e2450ed8db0619f6741d2
+  - ref: refs/tags/v4.13.3
+    old: 0000000000000000000000000000000000000000
+    new: e09a28d745a9196f078edff92f7f33d68aa92eb2
+  - ref: refs/tags/v4.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 9a7101adf0fbde19a069b6ebca1dde8954daef29
+  - ref: refs/tags/v4.4.87
+    old: 0000000000000000000000000000000000000000
+    new: eab286d7461e1e6b564ae1d6b765dac25796c70c
+  - ref: refs/tags/v4.4.88
+    old: 0000000000000000000000000000000000000000
+    new: f93e7c74ef859ede95c4f6290b719d4571b35569
+  - ref: refs/tags/v4.9.48
+    old: 0000000000000000000000000000000000000000
+    new: 973591fbff4e83e6f50b066e9a1c3a8cdea65fdc
+  - ref: refs/tags/v4.9.49
+    old: 0000000000000000000000000000000000000000
+    new: d4eda9aa5d11f80d462cb390c09b421ef74d364a
+  - ref: refs/tags/v4.9.50
+    old: 0000000000000000000000000000000000000000
+    new: 45e415479467e3ddba8cadf0e8b201c3d4d2dbf0
+  - ref: refs/tags/v4.9.51
+    old: 0000000000000000000000000000000000000000
+    new: d9749763a48db33dec51b5f4fb140874c110e045
