@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 20 Sep 2017 08:24:00 -0000
-Message-Id: <160434285083.22617.15203617454699272915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/kernel/website
+Date: Wed, 20 Sep 2017 08:35:54 -0000
+Message-Id: <160434285093.22617.693389839764861881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: gregkh
+repo: pub/scm/docs/kernel/website
 changes:
-  - ref: refs/heads/dwc3-make-ep0-similar-to-other-eps
-    old: e23213f775817001444b66c455d6316616a6fb0e
-    new: 754f1d0003811a3772563722aa16894d9601c141
+  - ref: refs/heads/master
+    old: 366125f0149967178c6a98cd5d3b4c413dcf8fae
+    new: 8a5872c9468d29531efdf8e3d7d000099524e64a
