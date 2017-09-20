@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
-Date: Wed, 20 Sep 2017 12:48:14 -0000
-Message-Id: <160434285584.22617.1673077288498711552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Wed, 20 Sep 2017 12:48:30 -0000
+Message-Id: <160434285591.22617.14662806699341135966@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/boot-wrapper-aarch64
+user: vudentz
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: ccdc936924b3682db547eb90519cfe7cebd785ed
-    new: 5e1261e08abfb8add6491b90a42076e864589ced
+    old: 686dc41f0fb5fc465a8e6cc47680108cf1bcba3b
+    new: 913210973768140ddcc0bb2cb427e8c5e3fa6a1d
