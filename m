@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Wed, 20 Sep 2017 18:48:36 -0000
-Message-Id: <160434286014.22617.3411540722634786982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 20 Sep 2017 18:48:54 -0000
+Message-Id: <160434286022.22617.3419259676314371095@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/work.net-ioctl
+  - ref: refs/heads/renesas/topic/i2c-core-dma-rfc-v5
     old: 0000000000000000000000000000000000000000
-    new: 178ebf250b5c7f4a6cb0000a83efafd9d18d2c69
+    new: edc57adba0500bc2b02bb778cde4f3e4ead3cc7a
