@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 20 Sep 2017 07:00:11 -0000
-Message-Id: <160434285031.22617.9453309320734127803@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Wed, 20 Sep 2017 07:25:03 -0000
+Message-Id: <160434285041.22617.2338943387635310438@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: bonzini
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/heads/dwc3-make-ep0-similar-to-other-eps
-    old: c509a0dd162b820fa3ed1d994d2cf0bbb38f018b
-    new: 0d3689b3d9c39d3471821b5f0c6394bd6d37416b
+  - ref: refs/heads/master
+    old: ff1934ceb762afc99c49b3adb74ab266b9c76a34
+    new: 7d0d6bcb0ac9e49e4617f8e0ceb6f549f4992706
