@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Wed, 20 Sep 2017 10:17:14 -0000
-Message-Id: <160434285335.22617.200022231616452144@gitolite.kernel.org>
+Date: Wed, 20 Sep 2017 10:30:19 -0000
+Message-Id: <160434285343.22617.1842545920584724746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: balbi
 repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
   - ref: refs/heads/dwc3-make-ep0-similar-to-other-eps
-    old: 6cf0d1df0806807a33b8401644c56ff447c44fb9
-    new: e037691fbbe91b463c92129b15f495d81e5fa5be
+    old: e037691fbbe91b463c92129b15f495d81e5fa5be
+    new: 4d343f63a8282eacb874d3f1eeea4f9d5b0e3817
