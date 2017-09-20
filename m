@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 20 Sep 2017 02:50:02 -0000
-Message-Id: <160434284818.22617.9913149105718790801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Wed, 20 Sep 2017 03:03:39 -0000
+Message-Id: <160434284829.22617.7983745211501035951@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/writeback-fixup
-    old: 70463771c1a52075525c26e3a8d4fb5b99fb39aa
-    new: 21ea70657894fda9fccf257543cbec112b2813ef
+  - ref: refs/heads/clang-global-sp
+    old: 3e7e15dbb6218e09600c6340450d5712f1681d3e
+    new: fcf04c824abf380a6ae3d669a3ac565890b9ed13
