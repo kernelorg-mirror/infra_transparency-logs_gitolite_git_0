@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Thu, 21 Sep 2017 19:54:24 -0000
-Message-Id: <160434287644.22617.18156830167062743989@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 21 Sep 2017 20:00:48 -0000
+Message-Id: <160434287657.22617.7983160629556287321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: d2a8ea6fdd3efdf0eb95de20e429415da0b385a0
-    new: a2fc3e11e63301a7055606cdf6f54668c333f15c
+  - ref: refs/heads/for-next
+    old: b28210912d3854a74ce20a23c58ac8f22417d2c6
+    new: 0000000000000000000000000000000000000000
