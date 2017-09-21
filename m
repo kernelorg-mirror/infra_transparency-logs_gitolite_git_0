@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsdump-dev
-Date: Thu, 21 Sep 2017 21:17:01 -0000
-Message-Id: <160434287798.22617.3840212262243927611@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 21 Sep 2017 21:47:01 -0000
+Message-Id: <160434287811.22617.5798804655307400656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsdump-dev
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/tags/v3.1.8
+  - ref: refs/heads/rawhide
+    old: 833e34b0802dd69b387e35896e916039b795d7ec
+    new: d49da0eaf14dbbda6da223b686f8e867421ed89c
+  - ref: refs/tags/kernel-4.14.0-0.rc1.git3.1.fc28
     old: 0000000000000000000000000000000000000000
-    new: 708bed7e3e1c6dfb68cd69725b3896759316fd2e
+    new: d49da0eaf14dbbda6da223b686f8e867421ed89c
