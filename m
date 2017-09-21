@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Thu, 21 Sep 2017 00:54:09 -0000
-Message-Id: <160434286537.22617.10608879183814477990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Thu, 21 Sep 2017 00:54:19 -0000
+Message-Id: <160434286549.22617.78937085359645675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/master
-    old: b2947f8b2c854ea1c552e67a7368fc77d4e876ec
-    new: ff28b7519d94718dccc6e6df218d933e3dc2f4fd
+  - ref: refs/heads/devfreq-test
+    old: ff9543b7a26116e67a513462f5b5dcaa8c4e7d75
+    new: e34b399259476f4200843947e5277b6ce565ad7d
