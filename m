@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 21 Sep 2017 20:50:01 -0000
-Message-Id: <160434287711.22617.5056688569597968142@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsdump-dev
+Date: Thu, 21 Sep 2017 21:13:07 -0000
+Message-Id: <160434287726.22617.12135427949038267422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: sandeen
+repo: pub/scm/fs/xfs/xfsdump-dev
 changes:
-  - ref: refs/heads/master
-    old: c52f56a69d104d5294af3d652776d94b1ef6a175
-    new: 4a704d6db0ee4a349d5d523813a718e429b4914d
+  - ref: refs/tags/v3.1.8
+    old: 0000000000000000000000000000000000000000
+    new: 2a48f6dd395a51beaa089a1d0720a6c4a6bd61a6
