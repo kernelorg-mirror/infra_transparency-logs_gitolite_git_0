@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 21 Sep 2017 13:55:03 -0000
-Message-Id: <160434287178.22617.3653413381571043986@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Thu, 21 Sep 2017 14:09:36 -0000
+Message-Id: <160434287191.22617.5336482272107118752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/master
-    old: 40bee3bd2a05cb03c1721f0ac63144448bed38b4
-    new: dbfa5f4fcd548d6a6cf076d8f7e667819c59c954
+  - ref: refs/heads/fixes
+    old: df9cdd5b898acae714d0ec9467f3fd6293fee806
+    new: 0338470e9ec6a5cc83a82fe7d27913f75c4788b7
