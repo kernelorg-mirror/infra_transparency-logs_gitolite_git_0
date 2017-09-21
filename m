@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 21 Sep 2017 00:38:32 -0000
-Message-Id: <160434286517.22617.511981155934187406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Thu, 21 Sep 2017 00:48:22 -0000
+Message-Id: <160434286525.22617.15295225371000193907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/v4.15/devfreq/next
-    old: 0000000000000000000000000000000000000000
-    new: ff9543b7a26116e67a513462f5b5dcaa8c4e7d75
+  - ref: refs/heads/for-curr
+    old: 307b30e2686183c6cddebb941cb239bb2d03f0d2
+    new: ef6c1bae4792a80d22ae785a144353969a9e8a81
