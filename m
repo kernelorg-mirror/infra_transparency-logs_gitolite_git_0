@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Thu, 21 Sep 2017 06:39:35 -0000
-Message-Id: <160434286779.22617.17226549614149868133@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Thu, 21 Sep 2017 07:33:43 -0000
+Message-Id: <160434286787.22617.17192857922946473702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/fixes
-    old: 5771a8c08880cdca3bfb4a3fc6d309d6bba20877
-    new: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+  - ref: refs/heads/regulatory
+    old: 390c7070273f2ed54283cb13134b740ed0ebbaa6
+    new: 6ef1ea32575a2f31830f8fa010b1f6a9ba6d8a7e
