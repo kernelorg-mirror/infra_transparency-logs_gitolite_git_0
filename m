@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Fri, 22 Sep 2017 09:34:14 -0000
-Message-Id: <160434288393.22617.3767481086682704600@gitolite.kernel.org>
+Date: Fri, 22 Sep 2017 09:34:31 -0000
+Message-Id: <160434288403.22617.15672066522286344236@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,12 +11,12 @@ service: git-receive-pack
 user: bigeasy
 repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-kbuild-bot/current-stable
-    old: 48bf63387749e4357e02347bc046e56fc98438af
-    new: 6da9b0f733784251c1c9de4d2224ced5c95fbcdb
-  - ref: refs/heads/for-kbuild-bot/prepare-release
-    old: 48bf63387749e4357e02347bc046e56fc98438af
-    new: 6da9b0f733784251c1c9de4d2224ced5c95fbcdb
-  - ref: refs/heads/linux-4.11.y-rt-rebase
-    old: 48bf63387749e4357e02347bc046e56fc98438af
-    new: 6da9b0f733784251c1c9de4d2224ced5c95fbcdb
+  - ref: refs/tags/v4.11.12-rt14
+    old: 0000000000000000000000000000000000000000
+    new: c9c07b822e43d4ea186d231751d88ec3c115e4ef
+  - ref: refs/tags/v4.11.12-rt14-patches
+    old: 0000000000000000000000000000000000000000
+    new: 2e052d408a566d0d657c9af4e5ca3c8c5eb74eeb
+  - ref: refs/tags/v4.11.12-rt14-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 6828c0c401390786f8fff493d205d0f68134abdf
