@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
-Date: Fri, 22 Sep 2017 15:00:24 -0000
-Message-Id: <160434288822.22617.6711674044758548664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Fri, 22 Sep 2017 15:02:19 -0000
+Message-Id: <160434288832.22617.8352958806717001718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgross
-repo: pub/scm/linux/kernel/git/xen/tip
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/tags/for-linus-4.14b-rc2-tag
+  - ref: refs/heads/new-kill-btree-inode
     old: 0000000000000000000000000000000000000000
-    new: 966ab9d830e04cee48cb1d57e0f76cfac28691d3
+    new: 3264d40ac916ca952f0b85e39304b9199ff36d8b
