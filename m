@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Fri, 22 Sep 2017 15:55:41 -0000
-Message-Id: <160434288898.22617.3293813978038227384@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/evalenti/linux
+Date: Fri, 22 Sep 2017 16:19:20 -0000
+Message-Id: <160434288906.22617.6348982847775294313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: evalenti
+repo: pub/scm/linux/kernel/git/evalenti/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 35f3c984548524be5eb4c3f5295cf58d909e8746
-    new: 127b8e2692b6c145955bb71e482ca1bc6ce10027
+  - ref: refs/heads/backports/v4.9.y/raid0/fstrim
+    old: 0000000000000000000000000000000000000000
+    new: f6fe3fc3c8459630f4465506102e0c72b357d51b
