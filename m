@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Fri, 22 Sep 2017 15:15:59 -0000
-Message-Id: <160434288859.22617.3992631475672307639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Fri, 22 Sep 2017 15:37:22 -0000
+Message-Id: <160434288870.22617.3595758150255648373@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/for-next
-    old: 9c3bace4684bbb227d12f2705099ce7d0c0431d8
-    new: c4fa6c43ce4b427350cfbb659436bfe3d9e09a1d
-  - ref: refs/heads/master
-    old: 24e700e291d52bd200212487e2b654c0aa3f07a2
-    new: 6e80ecdddf4ea6f3cd84e83720f3d852e6624a68
-  - ref: refs/heads/for-4.14-fixes
-    old: 0000000000000000000000000000000000000000
-    new: c4fa6c43ce4b427350cfbb659436bfe3d9e09a1d
+  - ref: refs/heads/new-kill-btree-inode
+    old: 3264d40ac916ca952f0b85e39304b9199ff36d8b
+    new: 5ab185d928b81731769b19da5275268a5c7b1826
