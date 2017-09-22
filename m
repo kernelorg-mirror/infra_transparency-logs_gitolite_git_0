@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Fri, 22 Sep 2017 16:37:05 -0000
-Message-Id: <160434288978.22617.10650028578282278569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Fri, 22 Sep 2017 16:39:56 -0000
+Message-Id: <160434288985.22617.9454093078454945537@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: 04c3c982fcc0151ed3574d7ae4f1e62278054d72
-    new: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+  - ref: refs/heads/for-next
+    old: 8846231dd8d161db46c8a2e17666292ae6d4f0a8
+    new: 0000000000000000000000000000000000000000
