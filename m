@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Sat, 23 Sep 2017 02:00:20 -0000
-Message-Id: <160434289419.22617.14579241310742499194@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 23 Sep 2017 02:15:34 -0000
+Message-Id: <160434289430.22617.3883374352383431786@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/apparmor-for-linux
-    old: 0000000000000000000000000000000000000000
-    new: bf81100f63db7ea243d17b9d5008ba3af2fdf6b2
+  - ref: refs/heads/master
+    old: e2577d229374efc49f6479f42a54c3bd44a6008d
+    new: 69c902f597c4bec92013a526268620fb6255c24a
