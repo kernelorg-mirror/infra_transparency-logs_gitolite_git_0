@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Sun, 24 Sep 2017 12:56:55 -0000
-Message-Id: <160434290220.22617.12245605053042414045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sun, 24 Sep 2017 13:09:50 -0000
+Message-Id: <160434290228.22617.17981800994643697833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/rawhide
-    old: d49da0eaf14dbbda6da223b686f8e867421ed89c
-    new: 9b83757a522ba45d4eb76faf2bf5d932965f5298
-  - ref: refs/tags/kernel-4.14.0-0.rc1.git4.1.fc28
-    old: 0000000000000000000000000000000000000000
-    new: 9b83757a522ba45d4eb76faf2bf5d932965f5298
+  - ref: refs/heads/fixes-togreg-post-rc1
+    old: 53063846affd27def6f96e13a9fb80b9a3c2d126
+    new: 4fb840c95f82652cece7352be9080884cafb92a0
