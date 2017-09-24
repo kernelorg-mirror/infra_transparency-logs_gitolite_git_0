@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sun, 24 Sep 2017 18:30:42 -0000
-Message-Id: <160434290456.22617.9102232359476050154@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
+Date: Sun, 24 Sep 2017 19:03:29 -0000
+Message-Id: <160434290465.22617.59771978598200125@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: deller
+repo: pub/scm/linux/kernel/git/deller/palo
 changes:
-  - ref: refs/heads/for-greg-3.18
-    old: 0000000000000000000000000000000000000000
-    new: 268c0c6dbcc34ce985a5f4a6fbfd5cbda2c1605c
+  - ref: refs/heads/master
+    old: 6751d45f5aab3b1fd1564e0828baf05952673aaf
+    new: 11a7d126ae350123acb3c65ea886b8a1abb56d6b
