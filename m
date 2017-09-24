@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/palo
-Date: Sun, 24 Sep 2017 19:03:29 -0000
-Message-Id: <160434290465.22617.59771978598200125@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Sun, 24 Sep 2017 19:43:58 -0000
+Message-Id: <160434290475.22617.9652959625248490633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/palo
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
   - ref: refs/heads/master
-    old: 6751d45f5aab3b1fd1564e0828baf05952673aaf
-    new: 11a7d126ae350123acb3c65ea886b8a1abb56d6b
+    old: f0455aa13edf210f7ded3d82c13c91a18f8c8d4e
+    new: 7c75363af8c9a56f6a4ec028359c8c126dae673e
