@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sun, 24 Sep 2017 21:10:24 -0000
-Message-Id: <160434290539.22617.17980115514107800851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Sun, 24 Sep 2017 22:24:06 -0000
+Message-Id: <160434290550.22617.7164619520929885093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/master
-    old: ce3a380a72caaf6837b58fd85113a009caff9f42
-    new: 6ddb4753c62fd08f4da71a5d1bd4222de492a331
+  - ref: refs/heads/dt/next
+    old: 0c37c56d63f4924134edd7e3af805291add56fac
+    new: 092267d260d2bc6863150928d04da827ba99df88
+  - ref: refs/tags/devicetree-fixes-for-4.14
+    old: 0000000000000000000000000000000000000000
+    new: 5b4b95de1434165a5670a3df58848e94dfa89a3e
