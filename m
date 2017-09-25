@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Mon, 25 Sep 2017 16:44:01 -0000
-Message-Id: <160434291702.22617.16465182996420935951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Mon, 25 Sep 2017 16:57:08 -0000
+Message-Id: <160434291712.22617.10155685446341370264@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/fixes-togreg-post-rc1
-    old: f790923f146140a261ad211e5baf75d169f16fb2
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next
+    old: 677410d3c8eba556a584d0ff80bf2e33cb221ddf
+    new: 3d90af17fbee59c19a1d7abdd93370b95db31296
