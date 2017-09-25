@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Mon, 25 Sep 2017 20:04:08 -0000
-Message-Id: <160434292058.22617.2963351833648457694@gitolite.kernel.org>
+Date: Mon, 25 Sep 2017 20:04:38 -0000
+Message-Id: <160434292065.22617.5184074418150426631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: abelloni
 repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/heads/at91-soc
-    old: 1a3b7e23ef2289f7bc675991ad00da181fd23cc2
-    new: faec5ee1c7acb00eec4853321e4da42cd690a220
+  - ref: refs/heads/master
+    old: c65da8e22b1d1d8869af69d287fd699c31d2dd58
+    new: e19b205be43d11bff638cad4487008c48d21c103
