@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Mon, 25 Sep 2017 15:50:11 -0000
-Message-Id: <160434291494.22617.9263498682718731596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 25 Sep 2017 15:57:30 -0000
+Message-Id: <160434291501.22617.14112039951218017457@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/review-cgroup2-cpu-on-basic-acct
-    old: 996c91560a0b8004f6817b6477a3cf8bdb296f9c
-    new: 8e3456f0a97a8042b0c2485b938d2a62001f0f7c
+  - ref: refs/heads/smp/urgent
+    old: 1c3b5f4491eff2539cf1162af54f395c2867448c
+    new: 37d81ad568502cc0500d6ba6205e263e5f1eab02
