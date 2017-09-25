@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Mon, 25 Sep 2017 14:26:11 -0000
-Message-Id: <160434291366.22617.1254434723707816746@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Mon, 25 Sep 2017 14:30:29 -0000
+Message-Id: <160434291373.22617.9941996752708015792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/keys-fixes
-    old: 4099177c3f334dd2b62099a03e263e4b27272a59
-    new: b083b939191675f1ec5fb7f7852e8d9db6b78f9e
+  - ref: refs/heads/apparmor-next
+    old: 0000000000000000000000000000000000000000
+    new: c5f68d9b857282ab85437b36f7099ac8d12b468b
