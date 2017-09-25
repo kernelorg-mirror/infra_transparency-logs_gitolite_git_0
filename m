@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Mon, 25 Sep 2017 14:30:29 -0000
-Message-Id: <160434291373.22617.9941996752708015792@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 25 Sep 2017 14:37:37 -0000
+Message-Id: <160434291381.22617.15200606190111853735@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/apparmor-next
-    old: 0000000000000000000000000000000000000000
-    new: c5f68d9b857282ab85437b36f7099ac8d12b468b
+  - ref: refs/heads/locking/urgent
+    old: 69f0d429c413fe96db2c187475cebcc6e3a8c7f5
+    new: c74aef2d06a9f59cece89093eecc552933cba72a
