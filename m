@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 25 Sep 2017 05:43:24 -0000
-Message-Id: <160434290699.22617.8827646475390686576@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 25 Sep 2017 05:44:22 -0000
+Message-Id: <160434290710.22617.829442572855943096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/next-general
-    old: ab5348c9c23cd253f5902980d2d8fe067dc24c82
-    new: 25eabb13c7d67ae32298015c5e28d00f604f412c
+  - ref: refs/heads/master
+    old: 73e7b8bee92d3b7b7b42756fed66a7d94b7f7f26
+    new: 2efe1e2021e6ca99435bed25d6e0d8d57deb7e60
