@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Tue, 26 Sep 2017 00:41:58 -0000
-Message-Id: <160434292278.22617.12011935483325552159@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Tue, 26 Sep 2017 00:57:26 -0000
+Message-Id: <160434292288.22617.8102082381006948961@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/for-linus
-    old: 58aff0af757356065f33290d96a9cd46dfbcae88
-    new: b776e4b1a990045a7c70798f1f353c3160c26594
+  - ref: refs/heads/master
+    old: f4cbc32f10f6db9c9eade54450012867bfe9ada1
+    new: 59d23c079157c603a86e7700348a5ce4e7e71f26
