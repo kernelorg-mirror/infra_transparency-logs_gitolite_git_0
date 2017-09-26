@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Tue, 26 Sep 2017 14:49:17 -0000
-Message-Id: <160434293070.22617.10774580498609779923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-schedutils/python-schedutils
+Date: Tue, 26 Sep 2017 15:08:16 -0000
+Message-Id: <160434293078.22617.8151370215810153336@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: jkastner
+repo: pub/scm/libs/python/python-schedutils/python-schedutils
 changes:
-  - ref: refs/heads/jd/netlinkification
-    old: 9ae1bf1c3c1f14173eaa78e5c7140bd2767f2ebc
-    new: 25dda02f38c02e97864d30c6549005769f20d185
+  - ref: refs/heads/master
+    old: d7ee5d51d6a6bd6a79f569049873cb802c6e15fd
+    new: e7b69bddcfe04f1c77868f2b6c7da52a6377e6b9
