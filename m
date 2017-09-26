@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Tue, 26 Sep 2017 21:13:29 -0000
-Message-Id: <160434293684.22617.10289194758814653128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Tue, 26 Sep 2017 21:19:37 -0000
+Message-Id: <160434293693.22617.16414445150226783153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/driver-core-testing
-    old: fb7ff3f8721b87bf078868c9a252fa0cf71a47c2
-    new: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+  - ref: refs/heads/paravirt-rewrite
+    old: 0000000000000000000000000000000000000000
+    new: bbfe8ddfa5e890adfa0a0af38b779302ed7b2c14
