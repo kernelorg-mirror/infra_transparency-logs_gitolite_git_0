@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 26 Sep 2017 18:21:51 -0000
-Message-Id: <160434293462.22617.486217686505676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 26 Sep 2017 18:24:58 -0000
+Message-Id: <160434293473.22617.15232994910596115682@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/for-next
-    old: 611c2ca29454bf1135f7e5b22f568fa78cf63af8
-    new: 5e5c943c1f257c2b3424fc3f8a7b18570152dab3
-  - ref: refs/heads/xfs-4.14-fixes
-    old: 611c2ca29454bf1135f7e5b22f568fa78cf63af8
-    new: 5e5c943c1f257c2b3424fc3f8a7b18570152dab3
-  - ref: refs/tags/xfs-4.14-fixes-2
+  - ref: refs/heads/neuter-copy_siginfo_to_user-v4
     old: 0000000000000000000000000000000000000000
-    new: b32681b42a45208a18d4be52d826c1b14e517e58
+    new: 0a0b0a4f49eccd03d59b5b8549dcca57f25e3967
