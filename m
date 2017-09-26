@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 26 Sep 2017 05:11:33 -0000
-Message-Id: <160434292592.22617.3888259240499448298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 26 Sep 2017 05:29:30 -0000
+Message-Id: <160434292599.22617.3210002500315406052@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master
-    old: 73527316e3fdde8a210b8ab66c1bf48538cf6b09
-    new: d35adcbe86c16896510b574191e14407fa569091
-  - ref: refs/tags/next-20170926
-    old: 0000000000000000000000000000000000000000
-    new: 3417ede342ed5703d350535d37a569d4e64af143
-  - ref: refs/tags/v4.14-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eab260db417449f5c6500319c9d2f3fc33087051
+  - ref: refs/heads/jd/netlinkification
+    old: c8c638bbf64341407b6374b9f04945b904815d61
+    new: f0d100b68e0d6b8b93b954bc9b3f6fdfb981bfe3
