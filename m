@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Tue, 26 Sep 2017 22:48:51 -0000
-Message-Id: <160434293772.22617.3438145584872463574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 26 Sep 2017 23:06:28 -0000
+Message-Id: <160434293779.22617.5891968631194177667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 13b26f8790d63e79b367366f7b18ed69e9985e01
-    new: 52df18e51ea3e2f3d7ba95a1bc8bb265b7d3f549
+  - ref: refs/heads/rawhide
+    old: d432f3b45d4a6c02268be81d8ea1865768cc80db
+    new: 22b0d63f235164c9661bf0cc6cc925e379cbe34e
+  - ref: refs/tags/kernel-4.14.0-0.rc2.git1.1.fc28
+    old: 0000000000000000000000000000000000000000
+    new: 22b0d63f235164c9661bf0cc6cc925e379cbe34e
