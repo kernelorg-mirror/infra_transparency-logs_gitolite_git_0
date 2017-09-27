@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 27 Sep 2017 17:45:39 -0000
-Message-Id: <160434294908.22617.11728584588186192677@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 27 Sep 2017 18:08:37 -0000
+Message-Id: <160434294921.22617.6685081902243337550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/new_scmi
-    old: 0000000000000000000000000000000000000000
-    new: d6115ea8a132a3e1d13bf83273239e4294c0c36c
+  - ref: refs/tags/v4.14-rockchip-dts64fixes-1
+    old: 21bf47948a0d38d3960f63d726438f696de6c3e6
+    new: b33d9bada9afc2929a459c69c1b5c3585c1cf064
