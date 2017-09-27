@@ -1,16 +1,55 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 27 Sep 2017 22:48:37 -0000
-Message-Id: <160434295175.22617.291541181239721664@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 27 Sep 2017 22:58:30 -0000
+Message-Id: <160434295187.22617.2809947993715792144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/master
-    old: 939155d6290cf03f612951951ae569936cb8590a
-    new: dda3001f3e42bde5578dde68759e24539bc0d5ee
+  - ref: refs/tags/afs-20170316
+    old: 0000000000000000000000000000000000000000
+    new: a154ab8b57e1b621c400738f22cad3491db71de6
+  - ref: refs/tags/hwparam-20170405
+    old: 0000000000000000000000000000000000000000
+    new: b0379b596496f14def2297da9d1e002dee2ddd53
+  - ref: refs/tags/hwparam-20170420
+    old: 0000000000000000000000000000000000000000
+    new: 5bbc82e12b9de2f62521a336412c040bd73b852e
+  - ref: refs/tags/keys-fixes-20170419
+    old: 0000000000000000000000000000000000000000
+    new: cfaaf24a7c5f8fa1414f85b68bcfd712de625f87
+  - ref: refs/tags/keys-fixes-20170927
+    old: 0000000000000000000000000000000000000000
+    new: 20971c6f86fbc1a6d61567e1cf5ea2140fbd3f72
+  - ref: refs/tags/keys-next-20170412
+    old: 0000000000000000000000000000000000000000
+    new: 9b01239b27c772d1262da7ad098ea9ef1ccf46a4
+  - ref: refs/tags/rxrpc-next-20170829
+    old: 0000000000000000000000000000000000000000
+    new: 637f8067f6649e0d30e2e27914476584826c2731
+  - ref: refs/tags/rxrpc-rewrite-20170210
+    old: 0000000000000000000000000000000000000000
+    new: 27ebfaac6f598e57033fe1d6ce8c304ee01ec2e2
+  - ref: refs/tags/rxrpc-rewrite-20170406
+    old: 0000000000000000000000000000000000000000
+    new: 61b0a78cd17696163bda51206318db26278162c8
+  - ref: refs/tags/rxrpc-rewrite-20170606
+    old: 0000000000000000000000000000000000000000
+    new: df641e294ad9824b35a09c2e53c8bccf4cf8fe6b
+  - ref: refs/tags/rxrpc-rewrite-20170607-v2
+    old: 0000000000000000000000000000000000000000
+    new: 8d8e0651af7b32fbb2e2bb09f8253faf7f92487a
+  - ref: refs/tags/rxrpc-rewrite-20170721
+    old: 0000000000000000000000000000000000000000
+    new: fedc064e5d9a03aa7510fb6efd4eb95cf889f7a2
+  - ref: refs/tags/v4.14-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 9a7101adf0fbde19a069b6ebca1dde8954daef29
+  - ref: refs/tags/v4.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: eab260db417449f5c6500319c9d2f3fc33087051
