@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Wed, 27 Sep 2017 21:50:07 -0000
-Message-Id: <160434295098.22617.8403333997213547665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
+Date: Wed, 27 Sep 2017 22:22:11 -0000
+Message-Id: <160434295105.22617.16475546566140380753@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: davem
+repo: pub/scm/linux/kernel/git/davem/sparc-next
 changes:
-  - ref: refs/heads/for-linus
-    old: fddc9923c6d41de9fe7b1f323a3cece53e046c88
-    new: a5f3d8a5eaaf917878f07998e6f1ea46024e6bab
+  - ref: refs/heads/master
+    old: d719518d9ce9132bad8a06e8029aeead328f66a3
+    new: 9cd6681cb1169e815c41af0265165dd1b872f228
