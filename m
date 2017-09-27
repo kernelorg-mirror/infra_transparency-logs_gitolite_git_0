@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Wed, 27 Sep 2017 16:06:18 -0000
-Message-Id: <160434294789.22617.9380785072969186017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Wed, 27 Sep 2017 16:07:43 -0000
+Message-Id: <160434294800.22617.11795675262621394472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: cmarinas
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/find_get_pages_range
-    old: 69f018219024f9ee1eaa7744b837853cc9f9e6ac
-    new: 6ea21f8f95c89456e1ca43033945d8c5397925d8
+  - ref: refs/heads/fixes/core
+    old: a88dc7ba15cd4f4ef5102b5185f8fa7ff86e54e1
+    new: 5371513fb338fb9989c569dc071326d369d6ade8
