@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Wed, 27 Sep 2017 09:44:50 -0000
-Message-Id: <160434294228.22617.6257309662094793773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 27 Sep 2017 09:45:21 -0000
+Message-Id: <160434294236.22617.4376810750315677648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 1718bc7f23720c82c9a0c1d5c6b65117b6c1704b
-    new: 3b428b0f8e9bd15de0125ab33196babf10991fd8
+  - ref: refs/heads/core/printk
+    old: 310b454a8653ea60d3eb21ce5ab03a282a32fbe1
+    new: 74e542c6c07b816edd19b119537dc8dea7ed4a29
