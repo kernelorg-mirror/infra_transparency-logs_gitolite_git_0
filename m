@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Thu, 28 Sep 2017 13:16:49 -0000
-Message-Id: <160434295925.22617.5016033144783246591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Thu, 28 Sep 2017 13:19:57 -0000
+Message-Id: <160434295932.22617.17725798023774409702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/ch/ui-blame
-    old: 613524058c5719d36dfb08951a17f23c71de7f24
-    new: a46c94c5e9b7ba875c499a035b40e71fa18d1b9d
+  - ref: refs/heads/linux-next
+    old: 0555ac4333d7da7cff83d5b06bd3679a3e1ef584
+    new: e75eb6166963b1c9f6dfb9c67e6481d77b10c61e
