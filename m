@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 28 Sep 2017 15:50:09 -0000
-Message-Id: <160434296162.22617.8558304242720109951@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 28 Sep 2017 15:50:29 -0000
+Message-Id: <160434296173.22617.13052453302179093859@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
   - ref: refs/heads/master
-    old: 7a9db9e8f635ca45375d9548c047eb640a65b701
-    new: f17ed46dd9b2fc4db95758424db3d7c9a84d90de
+    old: ba54a6f1d5f032dbd9dbb5996d2a6e540e34fbe9
+    new: 31b2e7211636f8711db95e42b79d1e0d21630bfc
