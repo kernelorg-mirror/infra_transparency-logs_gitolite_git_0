@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 28 Sep 2017 14:43:13 -0000
-Message-Id: <160434296112.22617.16354590019463733636@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 28 Sep 2017 14:51:36 -0000
+Message-Id: <160434296119.22617.12299887754973969536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/master
-    old: e19b205be43d11bff638cad4487008c48d21c103
-    new: 9cd6681cb1169e815c41af0265165dd1b872f228
+  - ref: refs/heads/parisc-4.9-stable-PDT
+    old: 24c4bc322269f90cd3df33eb8a18402ec68b4d3d
+    new: 15e953ad306e38122ba32b2c8c9595e724204b12
