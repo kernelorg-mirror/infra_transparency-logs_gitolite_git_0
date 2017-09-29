@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Fri, 29 Sep 2017 14:45:36 -0000
-Message-Id: <160434297267.22617.2939776202008469988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 29 Sep 2017 15:05:36 -0000
+Message-Id: <160434297275.22617.8289117990386547065@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: 6518db1d28ea027b00bf8a4413b6e7cd42462b53
-    new: b3eaf9b292d21c1929ff4fdc175383b42c53df8f
+  - ref: refs/heads/queue
+    old: 31afb2ea2b10a7d17ce3db4cdb0a12b63b2fe08a
+    new: bde72adc0f5bdec10222cc706e9b54372a09af33
