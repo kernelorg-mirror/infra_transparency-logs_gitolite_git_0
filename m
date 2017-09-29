@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 29 Sep 2017 11:00:06 -0000
-Message-Id: <160434297084.22617.1512622342601027553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Fri, 29 Sep 2017 11:11:16 -0000
+Message-Id: <160434297092.22617.10855666583055231794@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/f26
-    old: 2694bb0ac8cd57862da6d776a56ecccc46d482b3
-    new: 39486f594783d99066660e59f68f0137944f7a73
-  - ref: refs/tags/kernel-4.13.4-200.fc26
+  - ref: refs/tags/renesas-dt-for-v4.15
     old: 0000000000000000000000000000000000000000
-    new: 39486f594783d99066660e59f68f0137944f7a73
+    new: 059853f378ea5ca64299c384f40d21a7c228987e
