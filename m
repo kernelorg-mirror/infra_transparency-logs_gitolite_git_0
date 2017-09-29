@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 29 Sep 2017 08:05:09 -0000
-Message-Id: <160434296941.22617.7599189878137197126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 29 Sep 2017 08:10:21 -0000
+Message-Id: <160434296951.22617.2133571401751577317@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 066bdf1298d5be20b867d038e8c102f8d8d26521
-    new: 54f7e6a771f93f8e15b1484467b6d9ebb9a4f2fa
+    old: 9843014dce82554cc9f9410fc2968378a4bcbe9e
+    new: 59e6b33c6f728644cb381125e2d39f07f8659f3a
+  - ref: refs/heads/wip-luks2
+    old: 78532f86ab07a36c3951b47440b984961b0f9eb5
+    new: c3c6aeabc152cecf62eb0f93868c69b926f10703
