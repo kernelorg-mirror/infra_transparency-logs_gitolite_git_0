@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Fri, 29 Sep 2017 17:09:01 -0000
-Message-Id: <160434297431.22617.16520100764487436716@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Fri, 29 Sep 2017 17:29:29 -0000
+Message-Id: <160434297442.22617.10944019814335358436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
   - ref: refs/heads/master
-    old: 01777e055d7171f233ff3f6d89725387975e4c77
-    new: a4cda980bb21d140222f8cb918913d5bbfbc7083
+    old: b3eaf9b292d21c1929ff4fdc175383b42c53df8f
+    new: 7a566450fba8be2fb3b49604e078397dc3af2239
