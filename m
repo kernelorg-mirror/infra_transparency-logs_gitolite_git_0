@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Fri, 29 Sep 2017 15:29:37 -0000
-Message-Id: <160434297322.22617.5138161106712465021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 29 Sep 2017 15:46:17 -0000
+Message-Id: <160434297329.22617.9936188320532239744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/kspp/stack-protector/auto
-    old: 0000000000000000000000000000000000000000
-    new: 0a1fac21175dafe175c9bf317d50d88268a92a80
+  - ref: refs/heads/staging-next
+    old: b6e2b3e1c53c43ada97223ecb7678a8b7a33172e
+    new: 1cd5929ab675b285e2179ec33cb0fef185aaabd1
