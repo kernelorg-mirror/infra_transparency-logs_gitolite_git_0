@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Fri, 29 Sep 2017 16:02:04 -0000
-Message-Id: <160434297353.22617.6846769939221334276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 29 Sep 2017 16:23:58 -0000
+Message-Id: <160434297362.22617.11008335962395506198@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: 0b224812590cae0de6f7736b4c0fb277daa2cb89
-    new: baec7db1d3803eef5edcdb2ec11845c4e25f1fda
+  - ref: refs/heads/omap-for-v4.15/dt
+    old: 0000000000000000000000000000000000000000
+    new: 95f99ab493da2847277af659dc927cd112702c72
