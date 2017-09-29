@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 29 Sep 2017 21:39:09 -0000
-Message-Id: <160434297728.22617.2644716756085793974@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Fri, 29 Sep 2017 21:48:03 -0000
+Message-Id: <160434297736.22617.4941521557357996762@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/master
-    old: 46f2cf80f47fb7a62b7290a8a328a2cc61a179ea
-    new: bf3e64ce7c241ff4bbe8574d631b0adf8128bdd1
+  - ref: refs/heads/paravirt-alternatives
+    old: 6b6d095ff92143644af7ecf3ccd7f556aef94476
+    new: 15bf905a6aa9fa2b3d0a12b3e753a95fe10ebddf
