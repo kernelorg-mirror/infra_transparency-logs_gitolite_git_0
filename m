@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 29 Sep 2017 13:39:45 -0000
-Message-Id: <160434297221.22617.7066296079945215400@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
+Date: Fri, 29 Sep 2017 13:48:58 -0000
+Message-Id: <160434297228.22617.17354460132924674011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: joro
+repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/heads/staging-testing
-    old: 63342e75e661c1b71a0f33a4329726bcf383b342
-    new: 1cd5929ab675b285e2179ec33cb0fef185aaabd1
+  - ref: refs/tags/iommu-fixes-v4.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 39e0530b2e9b4cced15b494c636737d726a4cb2e
+  - ref: refs/tags/v4.14-rc2
+    old: 0000000000000000000000000000000000000000
+    new: eab260db417449f5c6500319c9d2f3fc33087051
