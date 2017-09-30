@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Sat, 30 Sep 2017 07:22:39 -0000
-Message-Id: <160434297945.22617.10644524370545044469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+Date: Sat, 30 Sep 2017 08:13:01 -0000
+Message-Id: <160434297953.22617.2238251356886822486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
 changes:
-  - ref: refs/heads/kvm/async-PF
-    old: 31889e677bdf757990c7341093d7598d3a54fc61
-    new: 173012301dbe0cd4fc076b65ab5d5d8748d96093
+  - ref: refs/heads/pending-fixes
+    old: 9c58f27ac1e1ac6e09a485699a61e9404528a892
+    new: 8c3cce6864d91df129fe86b2ead639f40dd57a03
