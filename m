@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 29 Sep 2017 23:52:28 -0000
-Message-Id: <160434297828.22617.8651033339788126012@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Sat, 30 Sep 2017 01:43:31 -0000
+Message-Id: <160434297835.22617.12277200613841658324@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: 8d25fee2845024d6e22829e9f14cd40f5c2f68cc
-    new: a8b4aa0c0d36a497ce5c7c8b9c34acb44f603547
-  - ref: refs/heads/next
-    old: 8d25fee2845024d6e22829e9f14cd40f5c2f68cc
-    new: a8b4aa0c0d36a497ce5c7c8b9c34acb44f603547
+  - ref: refs/heads/djwong-experimental
+    old: 8f9ebbfaa705374c2869e8dd0eaff3cb617859e7
+    new: a44df5573faf339f3f4ab33003f575f48809e699
+  - ref: refs/heads/djwong-wtf
+    old: 8f9ebbfaa705374c2869e8dd0eaff3cb617859e7
+    new: a44df5573faf339f3f4ab33003f575f48809e699
