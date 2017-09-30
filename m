@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Sat, 30 Sep 2017 08:13:33 -0000
-Message-Id: <160434297961.22617.5800006093680152982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+Date: Sat, 30 Sep 2017 08:38:56 -0000
+Message-Id: <160434297969.22617.8469111018178035924@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
 changes:
-  - ref: refs/heads/pending
-    old: 9c58f27ac1e1ac6e09a485699a61e9404528a892
-    new: 8c3cce6864d91df129fe86b2ead639f40dd57a03
+  - ref: refs/tags/v0.0.1
+    old: 0000000000000000000000000000000000000000
+    new: 02b6cd3cd3e01e2e5452110a3986293b37876bf0
