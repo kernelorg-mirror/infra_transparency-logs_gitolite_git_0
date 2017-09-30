@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
-Date: Sat, 30 Sep 2017 20:14:17 -0000
-Message-Id: <160434298139.22617.12565393061722897936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Sat, 30 Sep 2017 20:27:59 -0000
+Message-Id: <160434298149.22617.2047601275231409831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jic23
-repo: pub/scm/linux/kernel/git/jic23/iio
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/fixes-togreg
-    old: b2e312061c5e9f533c44487862dc405094bf250a
-    new: 13ffe9a26df4e156363579b25c904dd0b1e31bfb
+  - ref: refs/heads/kspp/stack-protector/auto
+    old: 0a1fac21175dafe175c9bf317d50d88268a92a80
+    new: b62472f6be644d6e2160b5c120d46bfabbf0c07a
