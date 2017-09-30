@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Sat, 30 Sep 2017 09:27:39 -0000
-Message-Id: <160434298001.22617.14739449186191053843@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
+Date: Sat, 30 Sep 2017 10:01:07 -0000
+Message-Id: <160434298009.22617.7394324223700957922@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: boqun
+repo: pub/scm/linux/kernel/git/boqun/linux
 changes:
-  - ref: refs/tags/scsi-fixes
-    old: 6a001c957b02a9d19f38fd6cf5784bb1091a2929
-    new: 6bcfcc422666732807e7993ec9af762dde9714b4
+  - ref: refs/heads/kvm/async-PF
+    old: 173012301dbe0cd4fc076b65ab5d5d8748d96093
+    new: 932ac13b88256e5a5cb0e065da796bd0e00f912a
