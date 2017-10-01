@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Sat, 30 Sep 2017 23:39:19 -0000
-Message-Id: <160434298167.22617.1675122879519294808@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
+Date: Sun, 01 Oct 2017 01:55:39 -0000
+Message-Id: <160434299012.22617.11569328335248285798@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: boqun
+repo: pub/scm/linux/kernel/git/boqun/linux
 changes:
-  - ref: refs/heads/master
-    old: a72e931f7e9221accb6180e6ed4ed1908a574e44
-    new: 08a02557ad8940f43a9b829e969cc1abd250519b
+  - ref: refs/heads/test/wq-lock
+    old: 0000000000000000000000000000000000000000
+    new: 8203e0beace98a2048b58c93b6f0e0eb334adda8
