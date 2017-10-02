@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Mon, 02 Oct 2017 21:08:14 -0000
-Message-Id: <160434301500.22617.13341973912998484081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 02 Oct 2017 21:43:49 -0000
+Message-Id: <160434301512.22617.15877737559185948631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/net-next
-    old: e8060082a5d398876f43fd3cd9c90118a9f3075e
-    new: 9bf802095195bfcd36ade2987f4f7cb60bb34b12
+  - ref: refs/heads/rcu/dev
+    old: 3ae24592a6685cc48ff32c55fba2c3f40f0f77f3
+    new: 45723bfaf78f78e83e0949895a173ce08cb6ac47
+  - ref: refs/heads/rcu/next
+    old: 3ae24592a6685cc48ff32c55fba2c3f40f0f77f3
+    new: 45723bfaf78f78e83e0949895a173ce08cb6ac47
