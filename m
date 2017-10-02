@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Mon, 02 Oct 2017 09:33:18 -0000
-Message-Id: <160434300071.22617.6262752321653726213@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 02 Oct 2017 09:39:13 -0000
+Message-Id: <160434300082.22617.3450960050755854692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/auto-latest
-    old: 5838334535627a427d596e5aab88ff66b37e71e5
-    new: 933ef0083ba7010a57f6ee98f9aba046cd4a0876
-  - ref: refs/heads/since-4.13
-    old: 5838334535627a427d596e5aab88ff66b37e71e5
-    new: 933ef0083ba7010a57f6ee98f9aba046cd4a0876
+  - ref: refs/heads/master
+    old: fa8fefaa678ea390b873195d19c09930da84a4bb
+    new: 506d0a3edbc0bd4eaabe0c4e9c31ce69d6dfd5e5
