@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 02 Oct 2017 11:06:21 -0000
-Message-Id: <160434300410.22617.4624783104404761565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 02 Oct 2017 11:25:02 -0000
+Message-Id: <160434300417.22617.4516151226768966499@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: 2cff74dd483444dbd03c5c2622000f2bf7c74ade
-    new: 674ef26861e882333c20faecee999d308ca6b36f
+  - ref: refs/heads/sh-pfc
+    old: f814def530c442bd0765db3fa7fd6f5ba4d466ca
+    new: 5ec8a41a36715cf543cb7c109097fb3b4cdfb427
+  - ref: refs/heads/sh-pfc-for-v4.15
+    old: f814def530c442bd0765db3fa7fd6f5ba4d466ca
+    new: 5ec8a41a36715cf543cb7c109097fb3b4cdfb427
