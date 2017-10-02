@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 02 Oct 2017 16:01:02 -0000
-Message-Id: <160434300818.22617.13578520190055369924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 02 Oct 2017 16:50:31 -0000
+Message-Id: <160434300833.22617.7584891360837782383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
+  - ref: refs/heads/for-linus
+    old: 51db452df07bb4c5754b73789253ba21681d9dc2
+    new: 7682e399485fe19622b6fd82510b1f4551e48a25
   - ref: refs/heads/master
-    old: d82aa6a5a5b9001e10f0158e7f344df006711a42
-    new: 1af8129fe9f15b3d8ac9988b8ff11358e60de68e
+    old: 2e9094996dcba392034316ff3eba074cc63d6055
+    new: 425982617d365a122496c2b98c1b82c94c987e11
