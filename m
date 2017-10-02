@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Mon, 02 Oct 2017 19:46:14 -0000
-Message-Id: <160434301214.22617.3244750389778089106@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 02 Oct 2017 19:46:12 -0000
+Message-Id: <160434301229.22617.10386787723651735925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/next
-    old: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
-    new: b4a3bc247e9fb39af1a0b4238e8abd582a610c84
+  - ref: refs/heads/dev-queue
+    old: 904063564673cf35ddf5a9e7d979ffeaf5ad89d8
+    new: 398ca1184f9199c9794a245987557d53eb0097cc
