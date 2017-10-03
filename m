@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
-Date: Tue, 03 Oct 2017 14:08:25 -0000
-Message-Id: <160434302451.22617.12910139923505286079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Tue, 03 Oct 2017 14:10:38 -0000
+Message-Id: <160434302458.22617.10390165330119803989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/saeed/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/net-next-mlx4
-    old: f2d1f8e006ef25654123c9f24c4657bc14650ee1
-    new: 00762f8befc67df5fe74143a3cb6202641719593
+  - ref: refs/heads/for-next/juno
+    old: d77cbb9ab3539d27eaf77d7bd0e5c4a599d87318
+    new: bc3d3447b66a9eb398c7cce96f05b7c78d725abc
