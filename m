@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 03 Oct 2017 09:49:03 -0000
-Message-Id: <160434301982.22617.7991124235906250036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/kvm-ws-tests
+Date: Tue, 03 Oct 2017 10:21:42 -0000
+Message-Id: <160434301993.22617.8588898882328843583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: maz
+repo: pub/scm/linux/kernel/git/maz/kvm-ws-tests
 changes:
-  - ref: refs/heads/fixes
-    old: 26e03d803c8191e906360a0320c05b12d45a37ae
-    new: 2fb850092fd95198a0a4746f07b80077d5a3aa37
+  - ref: refs/heads/master
+    old: e8d4b6aaf55d95fef0c244887d0ca06d8b500679
+    new: 4305520b5e8d505da683162e18c5ada7589b2dad
