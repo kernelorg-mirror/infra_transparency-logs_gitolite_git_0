@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Tue, 03 Oct 2017 16:29:17 -0000
-Message-Id: <160434302666.22617.10014222598355415561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Tue, 03 Oct 2017 16:29:40 -0000
+Message-Id: <160434302677.22617.9354547592562246051@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/staging-testing
-    old: 553aff5f1b174749705b9a3c4715c0f8e3805644
-    new: abd4b78793d12691380f95bf620d47f20259b44d
+  - ref: refs/heads/master
+    old: 9e66317d3c92ddaab330c125dfe9d06eee268aff
+    new: 887c8ba753fbe809ba93fa3cfd0cc46db18d37d4
