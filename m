@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Tue, 03 Oct 2017 14:31:59 -0000
-Message-Id: <160434302473.22617.1899936117411818498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Tue, 03 Oct 2017 14:48:16 -0000
+Message-Id: <160434302481.22617.17921124943150996133@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/for-next/vexpress
-    old: 0000000000000000000000000000000000000000
-    new: e8b44f32a959d59eae79c09ef4e410cfef3f59d6
+  - ref: refs/heads/master
+    old: 9f775ead5e570e7e19015b9e4e2f3dd6e71a5935
+    new: eefca20eb20c66b06cf5ed09b49b1a7caaa27b7b
