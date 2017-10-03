@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Tue, 03 Oct 2017 13:01:03 -0000
-Message-Id: <160434302286.22617.931646702929544512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 03 Oct 2017 13:03:09 -0000
+Message-Id: <160434302297.22617.12581745009153510345@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/test/async-PF
-    old: 0000000000000000000000000000000000000000
-    new: 8229b3a1a285a165038c0e9c2265fc944617d4b4
+  - ref: refs/tags/0.0.20170517
+    old: 0608edb1383e580214f4f40cea74fd8ba3f558c5
+    new: 0000000000000000000000000000000000000000
