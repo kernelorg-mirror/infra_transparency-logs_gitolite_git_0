@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/kvm-ws-tests
-Date: Tue, 03 Oct 2017 10:21:42 -0000
-Message-Id: <160434301993.22617.8588898882328843583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Tue, 03 Oct 2017 10:38:21 -0000
+Message-Id: <160434302004.22617.18428532322128978778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/kvm-ws-tests
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/master
-    old: e8d4b6aaf55d95fef0c244887d0ca06d8b500679
-    new: 4305520b5e8d505da683162e18c5ada7589b2dad
+  - ref: refs/heads/for-v4.15/clk/next
+    old: c07c1a0f68d0f2f7ca9aff924e2772526027b019
+    new: 61a646e1355cf7215ed9a3fef4ba4c2b42bd495f
