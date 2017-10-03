@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Tue, 03 Oct 2017 06:25:09 -0000
-Message-Id: <160434301869.22617.1346791923858958387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/xfsprogs-dev
+Date: Tue, 03 Oct 2017 07:04:22 -0000
+Message-Id: <160434301877.22617.12286176319159926402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/xfsprogs-dev
 changes:
-  - ref: refs/heads/next
-    old: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
-    new: 415060b21f318e009d865b4bcbf8f220ebc36964
+  - ref: refs/heads/mkfs-refactor
+    old: 0000000000000000000000000000000000000000
+    new: a4bc6d3c7bb5babc51f7341039dafcff5fcc6c7e
