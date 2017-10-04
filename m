@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Wed, 04 Oct 2017 17:04:25 -0000
-Message-Id: <160434304698.22617.3081433763398972372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
+Date: Wed, 04 Oct 2017 17:19:52 -0000
+Message-Id: <160434304709.22617.7454312112650252891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: chrisl
+repo: pub/scm/devel/sparse/chrisl/sparse
 changes:
-  - ref: refs/heads/ps3-queue
-    old: e1bdd3d35c64e49bfc397de9eccfed1990c1384a
-    new: ceb2574d85d56ee0a430e8c6089d9c501bdc6fa9
+  - ref: refs/heads/debug-target-v3
+    old: 0000000000000000000000000000000000000000
+    new: 9810b7c14ffc53a8e4a19c32bcf4af7dd4c09e65
