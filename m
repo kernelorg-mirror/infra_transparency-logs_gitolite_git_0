@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Wed, 04 Oct 2017 23:37:01 -0000
-Message-Id: <160434307401.22617.11464780434303916985@gitolite.kernel.org>
+Date: Wed, 04 Oct 2017 23:37:02 -0000
+Message-Id: <160434307410.22617.5774277826082876163@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: palmer
 repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/tags/v3.0-rc1
-    old: 2a23a510142a1ab597f0214e4fadb3c7350bbb8d
+  - ref: refs/tags/v3.0-rc2
+    old: eb73a032155ba51adb229be1a2ad3ac08951b485
     new: 0000000000000000000000000000000000000000
