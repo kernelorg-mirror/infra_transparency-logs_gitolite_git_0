@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Wed, 04 Oct 2017 09:48:19 -0000
-Message-Id: <160434303969.22617.15996882427291230092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 04 Oct 2017 09:56:27 -0000
+Message-Id: <160434303980.22617.12754706244114018610@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/for-v4.15/clk/next
-    old: c73b19f4d1b0a2f7ca65195dc0c9cd5ec42a28fd
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/for-next/scpi_updates
+    old: 00b5eb158149c19def23f2b46533eccabb37fb64
+    new: d7d770fc732fc5747cdcd3e9d1b6d97b10ee420e
