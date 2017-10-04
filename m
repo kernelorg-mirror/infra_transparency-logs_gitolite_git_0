@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Wed, 04 Oct 2017 15:13:34 -0000
-Message-Id: <160434304564.22617.3702643275326962896@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Wed, 04 Oct 2017 15:19:29 -0000
+Message-Id: <160434304573.22617.10816079499158886222@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/samsung-clk-test
-    old: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
-    new: c39247847c24065d3521efc5e2c0f73f9585b23b
+  - ref: refs/tags/trace-v4.14-rc1-3
+    old: ef41fa86bec8364370a461c9754bcd82390588a0
+    new: 3860b8ee2c2850d80277992ba1d0275514ee1238
