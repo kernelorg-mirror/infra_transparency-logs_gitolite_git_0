@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Wed, 04 Oct 2017 14:53:50 -0000
-Message-Id: <160434304544.22617.17392324042301034922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Wed, 04 Oct 2017 14:54:51 -0000
+Message-Id: <160434304555.22617.10428795567809085800@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/for-4.14/dm
-    old: bd86e32059526e2d0d13ca1e4447dfbbddb6e5cc
-    new: 783874b050768d361239e444ba0fa396bb6d463f
+  - ref: refs/heads/extcon-test
+    old: ade6efb83e7531563e689ce390e241d00f92f2f6
+    new: 7d8dca07525a2edba81d5c119ee23894ea189d51
