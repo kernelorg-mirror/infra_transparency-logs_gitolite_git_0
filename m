@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
-Date: Wed, 04 Oct 2017 10:46:57 -0000
-Message-Id: <160434304172.22617.11915503533408016276@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Wed, 04 Oct 2017 10:54:51 -0000
+Message-Id: <160434304179.22617.16437617461979785743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regmap
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/tags/regmap-poll-field
-    old: 0000000000000000000000000000000000000000
-    new: 9f3ada3207b87fea5231ce3ae72af7ccb5771c54
+  - ref: refs/heads/next
+    old: 0e2ab27d5652c6e8de1721e14b453899d91cd315
+    new: 81e66656a946480a008048d59344baee24f36dce
