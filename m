@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 04 Oct 2017 10:06:05 -0000
-Message-Id: <160434304054.22617.17193807589646525082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 04 Oct 2017 10:10:43 -0000
+Message-Id: <160434304065.22617.10945078516219308518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next/scpi-updates
-    old: d7d770fc732fc5747cdcd3e9d1b6d97b10ee420e
-    new: 347ace122e8b409a71763062041ee3a642d8a5da
+  - ref: refs/heads/wip-luks2
+    old: 82ceb61bf78ac3ace55c0cea88648984a2793087
+    new: a72ac7b720055703b7c2490139176e5edf6a03c2
