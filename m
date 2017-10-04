@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 04 Oct 2017 02:22:42 -0000
-Message-Id: <160434303306.22617.15282503329628477778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/phonesim
+Date: Wed, 04 Oct 2017 02:24:23 -0000
+Message-Id: <160434303317.22617.8658153233750214142@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: denkenz
+repo: pub/scm/network/ofono/phonesim
 changes:
-  - ref: refs/heads/hwmon-next
-    old: cda436153aaef1e65b8353a0e116de0d62816146
-    new: 4eb9503bc00277cca9be2bfbc6765ef514cdbae0
+  - ref: refs/heads/master
+    old: 90c4713c559a179ae69de26e0c327070126ea5b8
+    new: 75f00e7805e09faf7f57f8055c517e2d03fef553
