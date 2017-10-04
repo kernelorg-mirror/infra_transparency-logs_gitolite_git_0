@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Wed, 04 Oct 2017 00:49:34 -0000
-Message-Id: <160434303273.22617.3956191558544875867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Wed, 04 Oct 2017 01:11:56 -0000
+Message-Id: <160434303284.22617.13464058772903977754@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/rawhide
-    old: 6d417e3ac5f96ac13f759659e451c255230d74df
-    new: 4ea6b0310cef9d7e0091f8931869b65006324da2
-  - ref: refs/tags/kernel-4.14.0-0.rc3.git1.1.fc28
+  - ref: refs/heads/frecord-gcc-switches
     old: 0000000000000000000000000000000000000000
-    new: 4ea6b0310cef9d7e0091f8931869b65006324da2
+    new: aec013b3004ebb2d2b54e2bf40c73bfae8cdd830
