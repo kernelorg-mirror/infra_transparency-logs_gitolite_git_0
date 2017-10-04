@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Wed, 04 Oct 2017 17:21:05 -0000
-Message-Id: <160434304720.22617.937803504052042532@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 04 Oct 2017 17:23:07 -0000
+Message-Id: <160434304732.22617.7894053178658182928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/next/defconfig
-    old: a99897f550de96841aecb811455a67ad7a4e39a7
-    new: a7620b2dff23409bb5a906e19814021e8dec00e5
+  - ref: refs/heads/renesas/topic/emmc-drive-strength
+    old: d708db41a592b75069ea20f8bcf71910baf07974
+    new: 0067948dc36a366e6b6170f00fe8c531c6ff66ac
+  - ref: refs/heads/renesas/topic/emmc-drive-strength-with_dbg
+    old: 92b14a6bc718399f6f77d732ab644d16ce441406
+    new: 8774876e49d0eaa3272a36d8065507ac6dc13944
