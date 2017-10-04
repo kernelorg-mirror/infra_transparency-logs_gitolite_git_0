@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Wed, 04 Oct 2017 13:27:23 -0000
-Message-Id: <160434304357.22617.10196327468812772552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Wed, 04 Oct 2017 13:27:45 -0000
+Message-Id: <160434304365.22617.7880863463928044100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: 59e6b33c6f728644cb381125e2d39f07f8659f3a
-    new: cc5c91158d0eb3dfcaa3c292eb70a3622722a836
-  - ref: refs/heads/wip-luks2
-    old: a72ac7b720055703b7c2490139176e5edf6a03c2
-    new: 30a42bfd8f62633c2b8eb09f2646c70e20cf61f8
+  - ref: refs/heads/stm32-dt-for-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: e50910b205dc16806a03fc5fe01d36f676bd2d61
