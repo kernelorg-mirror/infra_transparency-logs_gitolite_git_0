@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 05 Oct 2017 08:49:42 -0000
-Message-Id: <160434310516.22617.7265494770828091358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Thu, 05 Oct 2017 08:50:01 -0000
+Message-Id: <160434310527.22617.11123425014396536486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: de6c5070ad3956125fe8d407381c1b18f9749f93
-    new: 66dcdafe8e251a3edc5d84cf725835567bd3dd35
+  - ref: refs/heads/master
+    old: e0b968f6ef237e20cdd26a13bb867374a0f83c53
+    new: f84760ec1a9dfa3b2c0feca15c642cad048bbd02
