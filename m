@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 05 Oct 2017 18:54:44 -0000
-Message-Id: <160434311453.22617.10443337503165276241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Thu, 05 Oct 2017 19:19:43 -0000
+Message-Id: <160434311465.22617.15611166225011730038@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/core-watchdog-for-linus
-    old: 77c01d11bbb2b5c005347061bf543ab94878314c
-    new: 0b62bf862dc93a05fea97b6ca6ffca072e2f30c1
+  - ref: refs/heads/master
+    old: 98a69754eef899b42eb52780547a2fd8dd13e910
+    new: ff736d05d01a3ae3ea6a4f1e2711736bf72e6295
