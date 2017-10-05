@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
-Date: Thu, 05 Oct 2017 13:57:58 -0000
-Message-Id: <160434311069.22617.6787394736059067417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 05 Oct 2017 14:28:21 -0000
+Message-Id: <160434311077.22617.4029788959059745939@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mszeredi
-repo: pub/scm/linux/kernel/git/mszeredi/vfs
+user: holtmann
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/overlayfs-next
-    old: 939ae4efd51c627da270af74ef069db5124cb5b0
-    new: 85fdee1eef1a9e48ad5716916677e0c5fbc781e3
+  - ref: refs/heads/master
+    old: 22adf6402c828f8b8cca1b65d8a46ba7792eb787
+    new: abe70b50e3fa9726b5e4e993804dac7629071e46
