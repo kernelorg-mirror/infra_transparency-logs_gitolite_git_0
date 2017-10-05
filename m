@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Thu, 05 Oct 2017 10:36:26 -0000
-Message-Id: <160434310742.22617.458127572222132857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 05 Oct 2017 11:03:20 -0000
+Message-Id: <160434310749.22617.5614686318903120609@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/la57/boot-switching/v8
-    old: f9732317d2562be780485282865a8a87e786c226
-    new: dad1c896cd2b0bef732a958b667d8d2dbfd62203
+  - ref: refs/heads/for-next/scpi-updates
+    old: 347ace122e8b409a71763062041ee3a642d8a5da
+    new: d8b2347e32892366e5d89ebc4589e670d4f71cf9
