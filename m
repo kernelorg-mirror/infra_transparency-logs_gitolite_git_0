@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
-Date: Fri, 06 Oct 2017 11:05:13 -0000
-Message-Id: <160434312566.22617.9052547728745349465@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Fri, 06 Oct 2017 11:15:22 -0000
+Message-Id: <160434312578.22617.75733666283508481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
+  - ref: refs/heads/features
+    old: 91a1fad759ffd616b836984ca0420c7ad5996eef
+    new: bf029f049d0af4c1bb599c7917e83325d5ca646b
   - ref: refs/heads/master
-    old: 5f90472c00ddf1e64c2865f71cced297bd5f80a2
-    new: 44fd09dad5d2b78efbabbbbf623774e561e36cca
-  - ref: refs/tags/iwlwifi-for-kalle-2017-10-06
-    old: 0000000000000000000000000000000000000000
-    new: fdaf920e0c86108fb4ae97c5e59715fd4f6e9795
+    old: 770b782f555d663d133fcd4dc1632023f79357b9
+    new: 7a92616c0bac849e790283723b36c399668a1d9f
