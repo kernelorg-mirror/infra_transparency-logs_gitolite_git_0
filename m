@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 06 Oct 2017 18:06:54 -0000
-Message-Id: <160434313144.22617.17690842004356925124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 06 Oct 2017 18:17:42 -0000
+Message-Id: <160434313152.22617.6059887933373742766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/pci/virtualization
-    old: b4a7a7d019502b0b3103d659f4fd412b060bed50
-    new: 29f2f6d179eee3785d82406597f684a1a378cbe6
+  - ref: refs/heads/petitboot-dev-v4.13
+    old: 0000000000000000000000000000000000000000
+    new: eb791965e8b148375ce38b2a3adc99f4a03fc4df
