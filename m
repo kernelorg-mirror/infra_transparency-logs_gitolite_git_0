@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Fri, 06 Oct 2017 23:49:52 -0000
-Message-Id: <160434313681.22617.6875911792484735373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 07 Oct 2017 00:51:00 -0000
+Message-Id: <160434313690.22617.8607973721580389207@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/integ
+  - ref: refs/tags/hwmon-for-linus-v4.14-rc4
     old: 0000000000000000000000000000000000000000
-    new: 812ddda1b5cb639364dfc2d62e038da826eded40
+    new: 5ec7e66848a0bea6eeba4a9f1e5f3709c8c001dc
