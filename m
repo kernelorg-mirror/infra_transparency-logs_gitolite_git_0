@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sat, 07 Oct 2017 09:38:19 -0000
-Message-Id: <160434313843.22617.3344439795470579606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sat, 07 Oct 2017 10:29:54 -0000
+Message-Id: <160434313850.22617.16681980129485414191@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: e7bfc3a7bb7560487107d3572dc67f8e762acbaf
-    new: c5cd93fce99bf25c917c474fe20fb333ff94e458
+  - ref: refs/heads/renesas/mmc-get-supply-docs
+    old: 0000000000000000000000000000000000000000
+    new: 157925f56d0cef7273f72c90ef31a8d47ca72168
