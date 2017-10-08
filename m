@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Sun, 08 Oct 2017 08:29:06 -0000
-Message-Id: <160434314083.22617.17509291820015301595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Sun, 08 Oct 2017 08:41:53 -0000
+Message-Id: <160434314090.22617.2627671840763478943@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: ffc97d4dde1d3c77beebddbbd2a0be5f8f18236a
-    new: ac0058305d83e8e50a9652a003bc2ec468df9f87
-  - ref: refs/heads/linux-4.4.y
-    old: 37c2d0d3e85014b3e92ea61668c51503965e4c24
-    new: c030c36a88cdc54a5d657c0a2ee630ba495d5538
-  - ref: refs/heads/linux-4.9.y
-    old: 1852eae92c460813692808234da35d142a405ab7
-    new: f37eb7b586f1dd24a86c50278c65322fc6787722
+  - ref: refs/heads/master
+    old: 0f380715e51f5ff418cfccb4cd0d4fe4c48c3241
+    new: 85b1bb248071967135d22cc84e62292094f4a3c6
+  - ref: refs/heads/merge
+    old: baf14045d89949634785c86a8ed9317accdc49db
+    new: 0427490156e375f55dea313a46e3535c45e62f26
+  - ref: refs/heads/next
+    old: c3dda4b0db9cf5044010e4de88e5e5b94edf916c
+    new: 5632874311dbf432c698fcbe0cf7a49e01ebf324
