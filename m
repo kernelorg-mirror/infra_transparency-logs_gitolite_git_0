@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Sun, 08 Oct 2017 12:47:14 -0000
-Message-Id: <160434314209.22617.16590995150326495164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Sun, 08 Oct 2017 12:47:33 -0000
+Message-Id: <160434314220.22617.8685443610186711164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/master
-    old: 1898f6f429c30e86c4c1140f201c486ec4091402
-    new: 98ae406d0481f8b09a9edb36f2c33030473eaa7c
+  - ref: refs/heads/la57/boot-switching/v8
+    old: dad1c896cd2b0bef732a958b667d8d2dbfd62203
+    new: 29bd4883f1ef887a755c139714c45d56d678138a
