@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Mon, 09 Oct 2017 14:08:57 -0000
-Message-Id: <160434315812.22617.18149971232974339530@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Mon, 09 Oct 2017 14:14:19 -0000
+Message-Id: <160434315819.22617.14281352302701274282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/dt64
-    old: 2c815e6c6fa1bd768f35cdcf04344fe86edcec05
-    new: ec4a1c668ac2faca6d59c4fc9f226a3d04f8cd19
+  - ref: refs/tags/at91-fixes2
+    old: 338fbc43ca585e8410421d754b738dcc87bff71d
+    new: 0e0074ea4ed999c3425978faae1f3a30b866a286
