@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Mon, 09 Oct 2017 06:25:59 -0000
-Message-Id: <160434314738.22617.8241291757228730807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Mon, 09 Oct 2017 06:48:24 -0000
+Message-Id: <160434314748.22617.4011557836825658776@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/emulator-source
-    old: 9b784e290541227845f64c75dd35787d645fdc76
-    new: cf067d29900e3652b6e6f34479b7e4f17275f50d
+  - ref: refs/tags/char-misc-4.14-rc4
+    old: a6e6b7d2c55ff437d73117d5ffac212608c0167f
+    new: 0000000000000000000000000000000000000000
