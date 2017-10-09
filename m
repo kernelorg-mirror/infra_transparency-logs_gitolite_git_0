@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/teigland/linux-dlm
-Date: Mon, 09 Oct 2017 14:34:07 -0000
-Message-Id: <160434315840.22617.1821091716065253366@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers
+Date: Mon, 09 Oct 2017 14:42:21 -0000
+Message-Id: <160434315846.22617.14353332065543680580@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: teigland
-repo: pub/scm/linux/kernel/git/teigland/linux-dlm
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers
 changes:
-  - ref: refs/heads/next
-    old: 9e1b0211c5dd4acbd21a8ec1b86fc38a497a4656
-    new: 9250e523592a8ced3ecd14abe29fbb1e036bd7eb
+  - ref: refs/heads/master
+    old: c503dd38f850be28867ef7a42d9abe5ade81a9bd
+    new: a6127b4440d1f74f26b64006b2f50c9dc6d66efc
