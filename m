@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Mon, 09 Oct 2017 16:18:12 -0000
-Message-Id: <160434316035.22617.16692768918416776474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 09 Oct 2017 16:40:09 -0000
+Message-Id: <160434316046.22617.10927038983400784778@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/iort-for-4.15
-    old: 0000000000000000000000000000000000000000
-    new: 06341d258e77b25c44766f3f6a0a37d1c19ff9e0
+  - ref: refs/heads/master
+    old: a9e2971b8cd3ef469de0112ba15778b5b98ad72e
+    new: 6c0e7284d89995877740d8a26c3e99a937312a3c
