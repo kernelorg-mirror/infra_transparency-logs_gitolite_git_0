@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 09 Oct 2017 16:46:49 -0000
-Message-Id: <160434316095.22617.14106273344424495227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Mon, 09 Oct 2017 16:47:32 -0000
+Message-Id: <160434316102.22617.11500729424603265131@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/for-next
-    old: ffb11fd663a2b9cefbe24e8e3dd2ebcacd338d69
-    new: cfc50a3c8d3f578254fb798848369ebf49a00f35
+  - ref: refs/heads/x86/fixes
+    old: f1e7d965998018450a7a70c2823873686a8b21c0
+    new: c680b765a627f2c6f04176a51df0d4377090bbfa
