@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 09 Oct 2017 15:50:05 -0000
-Message-Id: <160434316005.22617.3988177454085749595@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 09 Oct 2017 15:50:32 -0000
+Message-Id: <160434316012.22617.12350483549474261950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master
-    old: 17d084c8d1b73fc07e48c1f5081ef3b8af338e15
-    new: 8a5776a5f49812d29fe4b2d0a2d71675c3facf3f
+  - ref: refs/tags/0.0.20171001
+    old: a5c891b22327d058faecdf87ff1089b869ad00cd
+    new: 0000000000000000000000000000000000000000
