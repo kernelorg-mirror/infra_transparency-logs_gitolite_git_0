@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 09 Oct 2017 17:38:39 -0000
-Message-Id: <160434316349.22617.15901720929236093499@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 09 Oct 2017 17:39:11 -0000
+Message-Id: <160434316360.22617.14384718051060044696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: dc91d407362a910a06902317b7f36fef2e1347d6
-    new: cb128ceaffcc8a6ff64d3edc8d45569714f02415
+  - ref: refs/heads/master
+    old: 996b44fcef8f216ea0b6b6e74468c5a77b5e341f
+    new: 5766cd68f6790de29c1e624008dc5ff0da111f9a
