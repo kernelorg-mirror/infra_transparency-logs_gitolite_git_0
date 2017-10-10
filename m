@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 10 Oct 2017 09:19:49 -0000
-Message-Id: <160434317411.22617.16392214554515896143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 10 Oct 2017 09:20:35 -0000
+Message-Id: <160434317422.22617.12341360482162607882@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/fix/armada
-    old: 6fd6fd68c9e2f3a206a098ef57b1d5548f9d00d1
-    new: 5a866ec0014b2baa4ecbb1eaa19c835482829d08
-  - ref: refs/heads/topic/armada
-    old: 0000000000000000000000000000000000000000
-    new: dd7aa8d4b53b3484ba31ba56f3ff1be7deb38530
+  - ref: refs/heads/for-linus
+    old: 8befe9b21b1440f79f70dc5a82386320b569d28a
+    new: f60a2df546e43b2e68d798771fe15d1010b47b91
+  - ref: refs/heads/for-next
+    old: ece72378311ceb94f75038b93ee0dd291da334a0
+    new: d93e18b4ef644cde2f1e6d06763f3acbc9abbb23
