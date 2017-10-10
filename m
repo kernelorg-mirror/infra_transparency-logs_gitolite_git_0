@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Tue, 10 Oct 2017 20:02:42 -0000
-Message-Id: <160434318729.22617.11434565415210618542@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Tue, 10 Oct 2017 20:05:44 -0000
+Message-Id: <160434318737.22617.3401898842169732339@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/virgl-fence-v2
-    old: 0000000000000000000000000000000000000000
-    new: e9e70291deb0545ac322f188b6b76b694ee46189
+  - ref: refs/heads/master
+    old: 9f77fad3c2e3b923984fc617ea45b60264115fc3
+    new: 652faa98ec383c25296fb8493f17060a2c7e3438
