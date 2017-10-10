@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Tue, 10 Oct 2017 14:15:25 -0000
-Message-Id: <160434317910.22617.13058752425707269020@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Tue, 10 Oct 2017 14:15:20 -0000
+Message-Id: <160434317920.22617.11427823140830677076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/for-4.14-fixes
-    old: 47684e111f52fface17820d3ef84cc845b26070e
-    new: 692b48258dda7c302e777d7d5f4217244478f1f6
-  - ref: refs/heads/for-next
-    old: ebb2c2437d8008d46796902ff390653822af6cc4
-    new: d160a249ce3433550e9d6d563552918c17465080
-  - ref: refs/heads/master
-    old: ebb2c2437d8008d46796902ff390653822af6cc4
-    new: 529a86e063e9ff625c4ff247d8aa17d8072444fb
+  - ref: refs/heads/core/access-once
+    old: f22f9f7f84ede2c6ac2cafc9a2374ccc9ce082c6
+    new: f84158b6feb5024bf35eabe89ac35ca9ed4c9f4c
