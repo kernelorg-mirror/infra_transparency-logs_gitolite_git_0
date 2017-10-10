@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Tue, 10 Oct 2017 21:37:46 -0000
-Message-Id: <160434318870.22617.11871761769162850855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Tue, 10 Oct 2017 21:37:34 -0000
+Message-Id: <160434318876.22617.12165523938509540725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/master
-    old: 529a86e063e9ff625c4ff247d8aa17d8072444fb
-    new: befc7a3324b45b7478b29861f2a77f8b2bc17922
+  - ref: refs/heads/bleeding-edge
+    old: 831cd2790df67107832a8fad5e03abc65f80958e
+    new: 98d0724291c50bde33bb04ebcfcec8d3752d767e
+  - ref: refs/heads/linux-next
+    old: c05bd1ffae0fc997f8099000de3aa2b06c79406f
+    new: 98d0724291c50bde33bb04ebcfcec8d3752d767e
+  - ref: refs/heads/testing
+    old: c05bd1ffae0fc997f8099000de3aa2b06c79406f
+    new: 98d0724291c50bde33bb04ebcfcec8d3752d767e
