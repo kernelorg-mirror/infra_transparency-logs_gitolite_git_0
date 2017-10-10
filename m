@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 10 Oct 2017 22:41:33 -0000
-Message-Id: <160434318970.22617.8214000454946017103@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Tue, 10 Oct 2017 22:54:06 -0000
+Message-Id: <160434318981.22617.2214861202168403691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/kspp/cfi/module_param_call
-    old: e6979df20da6356f6d13003b5a6bb716ecb66a4a
-    new: 00c2afe3a8f083d6888813fe8a4946fbd70cbb33
+  - ref: refs/heads/ps3-queue-v2.6.30.9
+    old: bd316dc6ee5590aaa345d5770f09fe8326305b04
+    new: a3fce9ca29ea9c27426612a1d9d6b4d27011a0b8
