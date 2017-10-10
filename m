@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 10 Oct 2017 06:40:53 -0000
-Message-Id: <160434317235.22617.4860007469506806096@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Tue, 10 Oct 2017 07:16:04 -0000
+Message-Id: <160434317243.22617.7529825919004066714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/fixes
-    old: 8a5776a5f49812d29fe4b2d0a2d71675c3facf3f
-    new: eb701ce16a45ed9880897c48f05ee608d77c72e3
+  - ref: refs/heads/master
+    old: 04d702cee4eb7d18c2b686148095c51da8acc7de
+    new: 7169cf04593056c8676f1565e0910d91854004e9
