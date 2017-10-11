@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Wed, 11 Oct 2017 17:08:01 -0000
-Message-Id: <160434320460.22617.6211744861481921658@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Wed, 11 Oct 2017 17:26:08 -0000
+Message-Id: <160434320467.22617.3263643865469958898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/for-curr
-    old: a528629dfd3b87f206ac0e5637f7e7f958143ab8
-    new: 753affba96d3608e058cefc4534007661efd8c96
+  - ref: refs/heads/for-next
+    old: e12199f85d0ad1b04ce6c425ad93cd847fe930bb
+    new: 93e8befc17f6d6ea92b0aee3741ceac8bca4590f
+  - ref: refs/heads/xfs-4.14-fixes
+    old: e12199f85d0ad1b04ce6c425ad93cd847fe930bb
+    new: 93e8befc17f6d6ea92b0aee3741ceac8bca4590f
