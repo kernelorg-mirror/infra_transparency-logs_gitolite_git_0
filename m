@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Wed, 11 Oct 2017 07:43:58 -0000
-Message-Id: <160434319444.22617.4561417611233941036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 11 Oct 2017 07:44:06 -0000
+Message-Id: <160434319454.22617.13293768024938590651@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/testing
-    old: dd269db84908d4d3f7c0efed85bf9d8939fb0b9b
-    new: c0576e3975084d4699b7bfef578613fb8e1144f6
+  - ref: refs/tags/renesas-soc2-for-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: cae8da21c08b526f2adb51e18e2c6fbb7444963f
