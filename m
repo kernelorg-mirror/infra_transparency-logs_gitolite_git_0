@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Wed, 11 Oct 2017 05:21:19 -0000
-Message-Id: <160434319294.22617.15321009887396934925@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 11 Oct 2017 06:05:19 -0000
+Message-Id: <160434319306.22617.6684455798446802582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 255a7c0224f8e11b1b4df7b32cb30e45e4bedff1
-    new: 6b6f004ffeecfd5ace376c32c24d67ff989767a8
+    old: 12908709bb1989a7dc52e74ee1187fd0c9c95234
+    new: 1c2cc9f35cec161bfcb09069c3fbf9188cd44b61
