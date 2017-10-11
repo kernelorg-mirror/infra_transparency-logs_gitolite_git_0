@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Wed, 11 Oct 2017 13:40:52 -0000
-Message-Id: <160434320117.22617.3539770878380096150@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Wed, 11 Oct 2017 13:41:16 -0000
+Message-Id: <160434320125.22617.10159298227985951685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,20 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/for-4.14/upstream-fixes
-    old: 66dcdafe8e251a3edc5d84cf725835567bd3dd35
-    new: f043bfc98c193c284e2cd768fefabe18ac2fed9b
-  - ref: refs/heads/for-4.15/wacom
-    old: 5b40104edfb003b1e8bae3e546771e6edb59c6b7
-    new: 2f84723de7cdd031f293b900fecd68ddbec3feaa
   - ref: refs/heads/for-next
-    old: bb5d16f1d66a49a8bddd91eb0ce10327ad02d437
-    new: 06f3a0581280cadc13708316345e1672fe965701
-  - ref: refs/heads/master
-    old: b42a362e6d10c342004b183defcb9940331b6737
-    new: 77ede3a014a32746002f7889211f0cecf4803163
-  - ref: refs/heads/for-4.15/use-timer-setup
+    old: 7bcf7a6fb874e45475528e1350d03430cc1db4d3
+    new: 93904f3ef04c18cd1b7cca6e9e1d3c0b3cc6968d
+  - ref: refs/heads/for-4.14/upstream-fixes
     old: 0000000000000000000000000000000000000000
-    new: 0ee32774aed648854a06bc3fae636f20f5f75a68
+    new: ef8daf8eeb5b8ab6bc356656163d19f20fb827ed
