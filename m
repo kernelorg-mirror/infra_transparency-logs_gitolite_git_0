@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
-Date: Wed, 11 Oct 2017 15:13:52 -0000
-Message-Id: <160434320323.22617.13662634559939419619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 11 Oct 2017 15:20:26 -0000
+Message-Id: <160434320334.22617.14119309423955101727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-cip
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-4.4.y-cip
-    old: 1e2ef7cc870df7fb8f153ee93704aee6efe443b7
-    new: 0466de39fea899353c58a71025ce18c0f4f6b1c2
-  - ref: refs/heads/master
-    old: 1e2ef7cc870df7fb8f153ee93704aee6efe443b7
-    new: 0466de39fea899353c58a71025ce18c0f4f6b1c2
+  - ref: refs/heads/x86/boot
+    old: a1652bb8a01c1a830cacbe958aec17f880cc1e47
+    new: dc0fdf7d2bf9e7efdc690b8a594e39de5b3a993b
