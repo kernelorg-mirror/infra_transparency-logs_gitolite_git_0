@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Wed, 11 Oct 2017 09:26:32 -0000
-Message-Id: <160434319616.22617.8167171937084081559@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Wed, 11 Oct 2017 09:26:38 -0000
+Message-Id: <160434319628.22617.496158710786425470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/for-v4.15/clk-pm-runtime-exynos-isp
-    old: cc24bddcd35f46e9451ad406131ddfe23adbbdc1
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 073a435d55a62813d0a871abcb1ae904b5726098
+    new: 20d879e7f0fe632827bcff3016e067b4d80bf791
