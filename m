@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Thu, 12 Oct 2017 22:50:02 -0000
-Message-Id: <160434323526.22617.12849696025580184313@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Thu, 12 Oct 2017 22:53:57 -0000
+Message-Id: <160434323536.22617.17408349429936250118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/for-4.15/block
-    old: 7f66721a7d5bf6251f9c49aada9200c61ddcecc5
-    new: 47bc227deedbcf3ac214a2d922c28dfa5e403f09
-  - ref: refs/heads/for-next
-    old: 63df2627dabfdaeee78f2e304157f95ad87bcb8a
-    new: 689e8ae42c85fe37d866816cff2e9677cb6da2cf
-  - ref: refs/heads/master
-    old: ff5abbe799e29099695cb8b5b2f198dd8b8bdf26
-    new: 8ff0b97cf2c56247e246167b4ab602469354e917
+  - ref: refs/heads/device-properties
+    old: 3689d3d6907271b5737de5bff584cb50cb29ebc2
+    new: 51858a2777f025333c5ac3b3484263bba56461b3
+  - ref: refs/tags/devprop-4.14-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 347dd99b41193c22616825cc6dcd646a94e7395b
