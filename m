@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Thu, 12 Oct 2017 13:45:59 -0000
-Message-Id: <160434322462.22617.12635642446584072249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/trivial
+Date: Thu, 12 Oct 2017 13:45:57 -0000
+Message-Id: <160434322472.22617.8450326728380304235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/trivial
 changes:
-  - ref: refs/heads/mm-truncate-v2r1
-    old: 0000000000000000000000000000000000000000
-    new: 019ceefe8521abab2705e6ed7a8b94fdda48436f
+  - ref: refs/heads/for-next
+    old: 6fbc8798d9461c0ff22fab9fbaddde13de815941
+    new: 32c210d724156a4c20f8465f83c445f6c47e2eb2
+  - ref: refs/heads/master
+    old: 89c9fea3c8034cdb2fd745f551cde0b507fd6893
+    new: ff5abbe799e29099695cb8b5b2f198dd8b8bdf26
