@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 12 Oct 2017 01:57:57 -0000
-Message-Id: <160434321671.22617.12345505598277587994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Thu, 12 Oct 2017 02:09:21 -0000
+Message-Id: <160434321682.22617.6513780406447125759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 57dacc0449a6e04862c56f8ad0871732a1e8198c
-    new: 6d1a363e0076f8533bd62fef6e37d02cc6aacf92
+    old: a8f609727dcd1354d137ec0407aff6451bfa08cb
+    new: fd9b13ac42bfd23259a50828e5a404c9304062fb
