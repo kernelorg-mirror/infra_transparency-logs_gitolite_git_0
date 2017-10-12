@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Thu, 12 Oct 2017 22:14:50 -0000
-Message-Id: <160434323455.22617.2687823521592984717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Thu, 12 Oct 2017 22:24:35 -0000
+Message-Id: <160434323465.22617.2984828673343406848@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/pending
-    old: 6080920502ab2686b69531a3fcb7f702f343291d
-    new: 5ab4f64be757a93463c3f94fc189c94f63321b33
+  - ref: refs/heads/master
+    old: 3206e7d5e25ef94b5a29e2c81e6fb8d5fb48422f
+    new: 8ff0b97cf2c56247e246167b4ab602469354e917
