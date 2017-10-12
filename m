@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Thu, 12 Oct 2017 14:51:51 -0000
-Message-Id: <160434322612.22617.17201528762902954570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 12 Oct 2017 14:54:23 -0000
+Message-Id: <160434322619.22617.16089394625807637974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
   - ref: refs/heads/master
-    old: cd92f86ad4682f0bdbae94efe1400bcb4a33b05a
-    new: 5556e2ac571db977b6a8d58d65557008c2f70ca6
+    old: b61907bb42409adf9b3120f741af7c57dd7e3db2
+    new: 4635742d1cef5ee5f217f89310a8782ebb4e25dd
