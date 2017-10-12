@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 12 Oct 2017 23:00:54 -0000
-Message-Id: <160434323545.22617.5373023329496523168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Thu, 12 Oct 2017 23:05:30 -0000
+Message-Id: <160434323555.22617.6835350416865388770@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
-  - ref: refs/heads/master
-    old: 484a295236d3cb9e98a4c53a98db2143f6f71169
-    new: 5a7bef7eba5ac150085618a732c01f96e7d2b00a
+  - ref: refs/heads/ima-next
+    old: de5813abc00f4741786dd921901e79aaf6fceb26
+    new: d2c73ccfaac32fa67d464744e66ead1682c5cd61
