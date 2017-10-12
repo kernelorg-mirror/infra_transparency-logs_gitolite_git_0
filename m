@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 12 Oct 2017 15:10:22 -0000
-Message-Id: <160434322672.22617.13890753382160220514@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Thu, 12 Oct 2017 15:14:00 -0000
+Message-Id: <160434322685.22617.2940558453128422417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/x86/urgent
-    old: 67bb8e999e0aeac285d22f0e53c856b9df5282c6
-    new: 616dd5872e52493863b0202632703eebd51243dc
+  - ref: refs/heads/petitboot-dev-v4.13
+    old: 7689e6f723c48bedde780e7fa98f058cb79b1f5d
+    new: 7c0f16988dcad73efffb9d35066c9205694551df
