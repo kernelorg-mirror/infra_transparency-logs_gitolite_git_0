@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Thu, 12 Oct 2017 00:31:15 -0000
-Message-Id: <160434321428.22617.9233791814249283466@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 12 Oct 2017 00:31:20 -0000
+Message-Id: <160434321440.22617.16353210358203202203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/integ
-    old: 812ddda1b5cb639364dfc2d62e038da826eded40
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: eb98a8b8dcb6010cf14882b2867424ce16866036
+    new: e6c188a383b8f4e581cc31e09e714dae31ebb929
