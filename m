@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Thu, 12 Oct 2017 18:42:14 -0000
-Message-Id: <160434323122.22617.16193756533325558975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 12 Oct 2017 18:47:26 -0000
+Message-Id: <160434323133.22617.7690980583795635881@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/tags/mlx5-updates-2017-10-11
-    old: 0000000000000000000000000000000000000000
-    new: 5b6a75279312e50f03ca6688fd0956c0a1940baa
+  - ref: refs/heads/kspp/timer/20171011/conversions
+    old: 1891d6ead80f912fee63c03f5b430ca3f940dbc0
+    new: ef0ff8e2122da4a0f70eba9f4b09019ea8a9c80a
