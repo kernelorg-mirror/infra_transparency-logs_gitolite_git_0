@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Thu, 12 Oct 2017 18:14:20 -0000
-Message-Id: <160434323067.22617.8263048647036661689@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 12 Oct 2017 18:29:29 -0000
+Message-Id: <160434323078.22617.17936606884471870910@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/devicetree-fixes-for-4.14-2
+  - ref: refs/heads/dev.2017.10.10a
     old: 0000000000000000000000000000000000000000
-    new: e9b390344946006a48225eebcb20261a002d1888
+    new: f3839e8325d622b3c36ec19b53bc1ca01c9ed459
