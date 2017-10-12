@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Thu, 12 Oct 2017 15:16:48 -0000
-Message-Id: <160434322697.22617.2890825272369283376@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+Date: Thu, 12 Oct 2017 15:18:05 -0000
+Message-Id: <160434322707.22617.17661220601937430683@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
 changes:
-  - ref: refs/heads/next
-    old: 31afb2ea2b10a7d17ce3db4cdb0a12b63b2fe08a
-    new: 9b8ebbdb74b5ad76b9dfd8b101af17839174b126
+  - ref: refs/heads/master
+    old: 79cf10b5944aaf4e8a7510197af5a095d1de235a
+    new: 24af06b29c1ee4914911377fb24e95211d427320
