@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Thu, 12 Oct 2017 11:52:46 -0000
-Message-Id: <160434322212.22617.16765637608697327567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 12 Oct 2017 11:57:19 -0000
+Message-Id: <160434322219.22617.9281161346673951015@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/v4.15/devfreq/next
-    old: 1de9908b9aff9c343418a0f1536fb190e98eeb78
-    new: e918bea1f967da1b510f9d3b30cbf555d937dddf
+  - ref: refs/heads/rawhide
+    old: e6b9716ca1372bae0c39ab0d1c3e9c6f47809ee1
+    new: e159c8ce982f21fa6338bb4a6a93154c58600fea
+  - ref: refs/tags/kernel-4.14.0-0.rc4.git2.1.fc28
+    old: 0000000000000000000000000000000000000000
+    new: e159c8ce982f21fa6338bb4a6a93154c58600fea
