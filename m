@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Fri, 13 Oct 2017 12:11:01 -0000
-Message-Id: <160434324268.22617.2276854080135887196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
+Date: Fri, 13 Oct 2017 12:13:14 -0000
+Message-Id: <160434324279.22617.10886353774497546814@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: snawrocki
+repo: pub/scm/linux/kernel/git/snawrocki/clk
 changes:
-  - ref: refs/heads/master
-    old: a67a4893f37d5389c812d85ccf1e258b87ef4ead
-    new: 88230ef1f31bf2d8fcf42c20e5743ff4b3618a29
+  - ref: refs/tags/clk-v4.15-samsung
+    old: 0000000000000000000000000000000000000000
+    new: 2b6503a10e4e8db4ba0a443d82cce3ba40fbbbdd
