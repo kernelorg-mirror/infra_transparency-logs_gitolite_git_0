@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 13 Oct 2017 08:55:18 -0000
-Message-Id: <160434324002.22617.431286504955930282@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
+Date: Fri, 13 Oct 2017 08:57:33 -0000
+Message-Id: <160434324010.22617.4970470779088509067@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jberg
+repo: pub/scm/linux/kernel/git/backports/backports
 changes:
-  - ref: refs/heads/for-next
-    old: 7debc7d248ee76ac2f536fead12b5b1ff14525a0
-    new: 8ed5d192c0beb34c9a679b390c2e4077ae977dc2
-  - ref: refs/heads/master
-    old: 2887c74f65349f079f46a50365ff2586d7bbde20
-    new: e418b8369b149b70fcbf5d2471ed09a41fab1588
+  - ref: refs/heads/pending
+    old: e0fba09abb50b1f07b0fdbe051de87b468869d7f
+    new: e769d117cbdb1e8d5714afafe8d7e29042fb0163
