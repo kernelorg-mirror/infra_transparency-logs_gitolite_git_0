@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 13 Oct 2017 19:50:42 -0000
-Message-Id: <160434325080.22617.16163283272167412752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 13 Oct 2017 20:03:33 -0000
+Message-Id: <160434325088.22617.485927198118050296@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/tags/pci-v4.14-fixes-5
-    old: 0000000000000000000000000000000000000000
-    new: e85e40cce8d4e02b2bf2b7443b3ae6424896ed4c
+  - ref: refs/heads/petitboot-dev-v4.13-debugging
+    old: 4969f2a01cc84466ae47e8c3c910062b3fe04b4a
+    new: de0e63a7ddcd0246183984eb027c7ce5c83b58ae
