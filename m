@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 13 Oct 2017 09:41:48 -0000
-Message-Id: <160434324075.22617.2303900379999772799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/backlight
+Date: Fri, 13 Oct 2017 09:42:29 -0000
+Message-Id: <160434324085.22617.11114757831066086925@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: lee
+repo: pub/scm/linux/kernel/git/lee/backlight
 changes:
-  - ref: refs/heads/pending
-    old: ee598177da5fcbc27f81309eaa5b3c01d7052213
-    new: b66b5f0f2419468ffb7fff7462ea80a6a55baadf
+  - ref: refs/heads/for-backlight-next
+    old: 2606706e4d7b89ebf13f35895a7dfe00e394e782
+    new: 5158cc2d4eca66c1c5ef1939d8fa02942f532515
