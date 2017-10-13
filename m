@@ -1,16 +1,55 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Fri, 13 Oct 2017 02:29:34 -0000
-Message-Id: <160434323662.22617.13400451408745047944@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 13 Oct 2017 02:43:14 -0000
+Message-Id: <160434323669.22617.5769001276009436431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: broonie
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
-  - ref: refs/heads/dev-test
-    old: 2e636e778ff5dd11f319e6bd3bd093f641a3b816
-    new: 4fca41ee7bf8582d64232a569ed6d0e85db521b3
+  - ref: refs/heads/akpm-base
+    old: d405faf73c70d1f86cf78034395d711f934b4d4b
+    new: 85144659b71aea98cbfaafd2f3aa29b4f6054b2f
+  - ref: refs/heads/master
+    old: 49827b977a2e374540bc1bb1dcd9cf72952967d7
+    new: dcc70ea85761c9473a380b84ea0f70d554f05836
+  - ref: refs/heads/stable
+    old: 8a5776a5f49812d29fe4b2d0a2d71675c3facf3f
+    new: ff5abbe799e29099695cb8b5b2f198dd8b8bdf26
+  - ref: refs/tags/next-20170630
+    old: 3ed829aeacb2170e2950f042abaf9ff9a27d0a51
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170703
+    old: 73d4f63ee3381bf3073d9e27883873ab827ae06b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170704
+    old: b3b4e474eccff5718fc3bd4ccd2ae08b26ecc886
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170705
+    old: 771a367a767a0a7104f20466fec239b7f36a7926
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170706
+    old: 364d3c96f137d3cf504edcb733951145e6ecc6c2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170707
+    old: 89f15c943f81e94e17bf02728644db5974d03ae5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170710
+    old: 3ea28111d465358ff39cec0781c65916b1923f80
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170711
+    old: 45da4056a2a1157324745b3d83125594e19fda39
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170712
+    old: fa40ba28a2e14fc239adb15a6d10dd92c41db9d9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20170713
+    old: e383cc7aae2aa5454c62246680a380b900f8e042
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20171012
+    old: 0000000000000000000000000000000000000000
+    new: f4838a07a890bad54d0f171707c69a6cc2e484c5
