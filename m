@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Fri, 13 Oct 2017 15:43:50 -0000
-Message-Id: <160434324573.22617.7581777400314180807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 13 Oct 2017 15:45:29 -0000
+Message-Id: <160434324584.22617.6497116114120070847@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/iommu
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/iommu-fixes-v4.14-rc4
-    old: 0000000000000000000000000000000000000000
-    new: 9b4b570b89e71e85525117a6e34a81a603ba8baa
-  - ref: refs/tags/v4.14-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fe3de06298537055613b96424db9ede87266cd7c
-  - ref: refs/tags/v4.14-rc4
-    old: 0000000000000000000000000000000000000000
-    new: f82861df06a7d05108bc837aecfed97534784929
+  - ref: refs/heads/master
+    old: 12ed3772b7e11b53a58ecbd8ce258271fb148cc6
+    new: db5972c95d78fb7d3e0f67b9b6c90adf0ed96db1
