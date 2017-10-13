@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 13 Oct 2017 00:48:47 -0000
-Message-Id: <160434323576.22617.1555563540345786914@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Fri, 13 Oct 2017 00:58:42 -0000
+Message-Id: <160434323587.22617.6787046238528927076@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/master
-    old: 8ff0b97cf2c56247e246167b4ab602469354e917
-    new: 3d7882769b5dc929690f96e0c318c29b97f51018
+  - ref: refs/heads/petitboot-dev-v4.13
+    old: 7c0f16988dcad73efffb9d35066c9205694551df
+    new: d6cbeefb14eadf67954b2278a8440e9d216f7102
