@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Fri, 13 Oct 2017 17:33:17 -0000
-Message-Id: <160434324824.22617.14671236875892485737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 13 Oct 2017 17:39:55 -0000
+Message-Id: <160434324835.22617.16822659133080974199@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/dev-test
-    old: 4fca41ee7bf8582d64232a569ed6d0e85db521b3
-    new: bdbd7791d0ef52c247715c57cdefce06a1a7efa0
+  - ref: refs/heads/omap-for-v4.15/ti-sysc
+    old: 552ee3021cd79feb4203df1d594533fa9c8e1595
+    new: a4a5d493ebbc680121b584afcaa2c955b6281d0c
