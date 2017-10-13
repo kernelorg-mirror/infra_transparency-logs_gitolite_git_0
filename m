@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Fri, 13 Oct 2017 01:48:44 -0000
-Message-Id: <160434323630.22617.8896221123757097565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 13 Oct 2017 02:09:17 -0000
+Message-Id: <160434323640.22617.9045627054633210460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/petitboot-dev-v4.13-debugging
-    old: 9b414757169695810b614f1fc359839d00b1d496
-    new: 4969f2a01cc84466ae47e8c3c910062b3fe04b4a
+  - ref: refs/heads/libxfs-4.14-sync
+    old: 0000000000000000000000000000000000000000
+    new: cfb5589c052f173edca12c744d5957b9a3b232cc
