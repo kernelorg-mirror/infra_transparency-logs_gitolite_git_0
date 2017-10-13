@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 13 Oct 2017 09:26:48 -0000
-Message-Id: <160434324056.22617.4210211555587389996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Fri, 13 Oct 2017 09:35:16 -0000
+Message-Id: <160434324065.22617.12514064743895394808@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/pending
-    old: b847fdb4e310e0a0b50fc0ed539789695718c0e4
-    new: ee598177da5fcbc27f81309eaa5b3c01d7052213
+  - ref: refs/heads/for-mfd-next
+    old: b01e9348e106544e50691252bf58cde239681f19
+    new: 0410cf6459985bdbaf70a9ed373891f6113451d4
