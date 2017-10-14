@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Sat, 14 Oct 2017 04:47:08 -0000
-Message-Id: <160434325424.22617.8242140295432565014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Sat, 14 Oct 2017 05:14:11 -0000
+Message-Id: <160434325432.22617.8142230516469041041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
   - ref: refs/heads/master
-    old: 23b0ead5945c73221cce72cbda9447e06ab31e48
-    new: 96b6e0f81c8712a3de192b33ac78cdd3ee0e4afc
+    old: 632e16c8d124bfdc35ba3d8f78bf5617ea505053
+    new: 8e4165dfbb85058e2fc4458c4055397b525928c9
