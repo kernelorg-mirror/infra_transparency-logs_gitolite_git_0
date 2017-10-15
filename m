@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Sun, 15 Oct 2017 19:50:13 -0000
-Message-Id: <160434326565.22617.17648000056962950619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Sun, 15 Oct 2017 20:02:52 -0000
+Message-Id: <160434326574.22617.16951001887458551713@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/heads/v0.3.x
-    old: 056988c4f5f8e0994a56a7864e4d6e3a10709eae
-    new: 815bc8c8f852a3bd853a1fb9ae33b0146a2ef242
+  - ref: refs/heads/v4.15/dt64
+    old: 8c04f65ce833fae3ee6740e15cab3821b1009504
+    new: d938a964a966502955e3b4ee467b50d3d89e0cb7
