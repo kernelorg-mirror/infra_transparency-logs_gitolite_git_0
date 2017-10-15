@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dledford/rdma
-Date: Sun, 15 Oct 2017 12:05:20 -0000
-Message-Id: <160434326300.22617.12823864268564261993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sun, 15 Oct 2017 12:12:17 -0000
+Message-Id: <160434326311.22617.17813399212460022831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/dledford/rdma
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/k.o/for-next
-    old: 166245dd92dd86f1e830508c0a4a9eeeed9b3ad6
-    new: bd8c2021ab1e2891e393e7cf2fb6f3842449c742
-  - ref: refs/heads/k.o/for-next-merged
-    old: 927646005d623a86c1dacbaca60d795774387c1d
-    new: 39adbfadf3a5100733cc5274104b3784b5a2b277
-  - ref: refs/tags/for-next
-    old: d95eea92c728ea0bb6d81abf010de398962abaa4
-    new: d874ea25ee1ae0e722bfd5d3c229d2ead5d74c2b
+  - ref: refs/heads/for-next
+    old: 7bc335db1298ed279a73909dfc03d1d3e15a947a
+    new: f98984cb3bf179135ac13d068d11f8611d7d66ed
+  - ref: refs/heads/v4.15-armsoc/dts64
+    old: 689f2d8582eb4ce3b9eed7f15b716f929606e17a
+    new: d85438991874205467f9739d5f3ee771245b4754
