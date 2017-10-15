@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Sun, 15 Oct 2017 19:06:32 -0000
-Message-Id: <160434326539.22617.15520222476490099451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Sun, 15 Oct 2017 19:29:12 -0000
+Message-Id: <160434326550.22617.13718799968589972550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: 996e9c37c47ad5e135bea05590843f2963cfa257
-    new: fbd88df695d223f311468a07bb38d534229e044a
+    old: 76645fc07ac2b9a7ddf08dc2db32f65467c20fa1
+    new: 904bd0692acb6ed39552d221aad613adbe64732f
