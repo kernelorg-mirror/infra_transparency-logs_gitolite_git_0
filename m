@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Mon, 16 Oct 2017 16:30:01 -0000
-Message-Id: <160434327956.22617.17497073970798710470@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Mon, 16 Oct 2017 16:33:05 -0000
+Message-Id: <160434327967.22617.10912296396248701430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/heads/stm32-defconfig-for-v4.15
-    old: e956ccfba71d7698af0959072861e06f0bcb7221
-    new: 4a95602b3edf656ff4540bd62057901d4bb33812
+  - ref: refs/tags/base
+    old: 0000000000000000000000000000000000000000
+    new: 3f7cf2c322cc0f0eb8bfc3aa0c6c19531cf0acce
+  - ref: refs/tags/v4.13.7
+    old: 0000000000000000000000000000000000000000
+    new: 8e4c4e5b67af255d3d3e2ddb645c4a66fbd11ef0
+  - ref: refs/tags/v4.14-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 6653fe5d1e2bf528bde9b86658eb31ab039ad60b
