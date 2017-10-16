@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Mon, 16 Oct 2017 13:33:49 -0000
-Message-Id: <160434327642.22617.1069094583436488662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
+Date: Mon, 16 Oct 2017 13:39:39 -0000
+Message-Id: <160434327649.22617.13831956821982061286@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: jth
+repo: pub/scm/linux/kernel/git/jth/linux
 changes:
-  - ref: refs/heads/master
-    old: dcba71086e0d1abf4f00cd381530b11d0db7fa1d
-    new: 0de50ea7b5c9e232dcd1cc07c014509c324ff1b8
+  - ref: refs/heads/iscsi_DID_REQUEUE
+    old: a0c0d821fbb670f6491b7ee3164db21a2743c491
+    new: 407d70c8ae92bc3888e266743ef796aeca309e06
