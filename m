@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Mon, 16 Oct 2017 12:01:59 -0000
-Message-Id: <160434327554.22617.13684944990118949648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Mon, 16 Oct 2017 12:07:49 -0000
+Message-Id: <160434327565.22617.7825128536021198474@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/stm32-dt-for-v4.15
-    old: 54512c8260532f9135675d04adc697360e8b7e92
-    new: 162d58c26d65e1486d18436eb151148a7f9886e5
+  - ref: refs/heads/master
+    old: 77ede3a014a32746002f7889211f0cecf4803163
+    new: be7484acc6fee2878dc8d1593ba81fb1e0b3d581
