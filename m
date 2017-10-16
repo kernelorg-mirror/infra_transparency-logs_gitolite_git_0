@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snawrocki/clk
-Date: Mon, 16 Oct 2017 10:26:19 -0000
-Message-Id: <160434327465.22617.18090548452382946288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
+Date: Mon, 16 Oct 2017 10:44:56 -0000
+Message-Id: <160434327476.22617.5227580187936017892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snawrocki
-repo: pub/scm/linux/kernel/git/snawrocki/clk
+user: martin
+repo: pub/scm/linux/kernel/git/s390/linux
 changes:
-  - ref: refs/tags/clk-v4.15-exynos-pm
-    old: 0000000000000000000000000000000000000000
-    new: 51d1cc3e94102683dc89899a9b9bf2424451bcfa
+  - ref: refs/heads/features
+    old: fe3af62553896d2a6b13c931137406681d76c3e4
+    new: 7f581d03bd8fb169075f77121d1d6c9dc29d5aad
