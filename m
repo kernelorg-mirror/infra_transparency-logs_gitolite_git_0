@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 16 Oct 2017 09:17:02 -0000
-Message-Id: <160434327309.22617.10810815986917566603@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
+Date: Mon, 16 Oct 2017 09:18:05 -0000
+Message-Id: <160434327320.22617.17371611159978424155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211
 changes:
-  - ref: refs/heads/devel
-    old: 20560966274f00d1dc55972908ff92ec58dbd267
-    new: c7425a6a55282c0857e42521c869c277bc137222
+  - ref: refs/heads/master
+    old: c0576e3975084d4699b7bfef578613fb8e1144f6
+    new: a0bee902f7b2f9cbe45c612253224557dcfc1d66
