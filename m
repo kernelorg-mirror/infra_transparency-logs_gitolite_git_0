@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Mon, 16 Oct 2017 07:37:14 -0000
-Message-Id: <160434327112.22617.2627596391037356745@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Mon, 16 Oct 2017 07:43:31 -0000
+Message-Id: <160434327122.22617.14061073270272513572@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
-  - ref: refs/heads/usb-linus
-    old: 299d7572e46f98534033a9e65973f13ad1ce9047
-    new: 31dc3f819bac28a0990b36510197560258ab7421
+  - ref: refs/heads/master
+    old: 16f31b143b41aaa50e43073fa0aadb8474820e1f
+    new: 4d81e8b4af6fdecf20ed777d67fe4b25e9fb46f6
