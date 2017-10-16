@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Mon, 16 Oct 2017 09:20:18 -0000
-Message-Id: <160434327327.22617.11908086082973188445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 16 Oct 2017 09:22:23 -0000
+Message-Id: <160434327334.22617.9496217233018161487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.15
-    old: c6ec770c82da96db4d0016dce393b106000dfb3d
-    new: df385692d43f5ddfde2116fe3c9dd634024e9e7a
+  - ref: refs/tags/enforcement-4.14-rc6
+    old: 0000000000000000000000000000000000000000
+    new: 5a2594559f6380d4d81a821fd46f6f94b4ddd2e6
