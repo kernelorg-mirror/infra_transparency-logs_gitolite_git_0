@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 16 Oct 2017 19:19:21 -0000
-Message-Id: <160434328153.22617.7350556048128756372@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
+Date: Mon, 16 Oct 2017 19:19:47 -0000
+Message-Id: <160434328161.22617.8279808112823812630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: agross
+repo: pub/scm/linux/kernel/git/agross/linux
 changes:
-  - ref: refs/heads/queue-next
-    old: efb5f4fe320e708a9d739564a00c50b9a203b8b4
-    new: 5a0997a5c7e2777a674e2e71326df49894ccd38b
+  - ref: refs/tags/qcom-drivers-for-4.15
+    old: 0000000000000000000000000000000000000000
+    new: a33174c3b4e5d613e23239dc5642287da270c178
