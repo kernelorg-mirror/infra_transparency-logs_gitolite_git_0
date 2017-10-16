@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Mon, 16 Oct 2017 14:25:54 -0000
-Message-Id: <160434327752.22617.2352922831282067841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
+Date: Mon, 16 Oct 2017 14:35:46 -0000
+Message-Id: <160434327759.22617.15357754467582710884@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: jth
+repo: pub/scm/linux/kernel/git/jth/linux
 changes:
-  - ref: refs/heads/topic/r8a7796-ipmmu-v4
-    old: 0000000000000000000000000000000000000000
-    new: d7a5ed3ca5b9c7e872fc7e98bdf3951bafb64e1f
-  - ref: refs/heads/topic/r8a7795-ipmmu-v5
-    old: 0000000000000000000000000000000000000000
-    new: 75206fd628cf4b57a3646d6cc18534e22f1c3aad
+  - ref: refs/heads/iscsi_DID_REQUEUE
+    old: 407d70c8ae92bc3888e266743ef796aeca309e06
+    new: 8712422ae272010767250bce8666c960e40d6e28
