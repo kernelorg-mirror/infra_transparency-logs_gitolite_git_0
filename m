@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Mon, 16 Oct 2017 19:20:24 -0000
-Message-Id: <160434328193.22617.14077993583434693072@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 16 Oct 2017 19:30:33 -0000
+Message-Id: <160434328204.22617.9445077925462193546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/tags/qcom-defconfig-for-4.15
+  - ref: refs/heads/for-linus
     old: 0000000000000000000000000000000000000000
-    new: 282ce089002ce0c0dd22f0f457d4fa2fa1e3a09b
+    new: dd924ea17c0ce88699b4013e01867761cb0b5f7c
