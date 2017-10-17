@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Tue, 17 Oct 2017 17:25:26 -0000
-Message-Id: <160434329792.22617.2791316824487086100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Tue, 17 Oct 2017 17:26:53 -0000
+Message-Id: <160434329801.22617.16796234128678936396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/for-next
-    old: c9887353ea91662469b90cb3d7a223093c9b2c49
-    new: 785545c8982604fe3ba79d16409e83993be77d5e
-  - ref: refs/heads/xfs-4.14-fixes2
-    old: c9887353ea91662469b90cb3d7a223093c9b2c49
-    new: 785545c8982604fe3ba79d16409e83993be77d5e
+  - ref: refs/heads/wip-luks2
+    old: 3cb8c70733c278259a65eba8e4f888c0af4cd6af
+    new: e7ab8138750dcb9d94b3d57cc5823bbb40e32dae
