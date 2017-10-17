@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
-Date: Tue, 17 Oct 2017 23:04:08 -0000
-Message-Id: <160434330299.22617.1413304064332453025@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
+Date: Tue, 17 Oct 2017 23:30:39 -0000
+Message-Id: <160434330310.22617.2673982333059677641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/linux-trace
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/perfbook
 changes:
-  - ref: refs/heads/ftrace/core
-    old: b3a88803ac5b4bda26017b485c8722a8487fefb7
-    new: a96a5037ed0f52e2d86739f4a1ef985bd036e575
+  - ref: refs/heads/master
+    old: e65a9ed62696daf7766a64d356bbc0594aae5d51
+    new: b017312a7296efa77f8ead4d4eeaebc9209fe166
