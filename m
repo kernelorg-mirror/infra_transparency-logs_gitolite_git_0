@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 17 Oct 2017 14:34:25 -0000
-Message-Id: <160434329389.22617.3444074036574542205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Tue, 17 Oct 2017 14:35:36 -0000
+Message-Id: <160434329397.22617.5164834903370307811@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
   - ref: refs/heads/master
-    old: 3c794350da955d5f070c8584ec9c3f8d801ae487
-    new: 8d11693f376524b559bf287ca6b10b3a9ab5efd0
+    old: 95e795b62daa67cd400fff7dd5b36805881a71cb
+    new: 35636752adc2fae57531e2fb2f8cad99adafa2be
