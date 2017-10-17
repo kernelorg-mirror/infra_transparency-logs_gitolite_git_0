@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Tue, 17 Oct 2017 22:11:59 -0000
-Message-Id: <160434330205.22617.13963166587726423633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Tue, 17 Oct 2017 22:17:01 -0000
+Message-Id: <160434330221.22617.10739815340408875044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/i2c/for-current
-    old: 88fa2dfb075a20c3464e3d303c57dd8ced9e8309
-    new: 3ee410afeaa55b07dc41a5273c26e8d4f21d4836
-  - ref: refs/heads/i2c/for-next
-    old: 1182811cb8c9dc10409a2db58172625b7b96552b
-    new: 4003fad6979a84ed77cd95d2d6452259b36c5647
+  - ref: refs/heads/gmsl/stabilisation
+    old: 023384fd0c0fe6d831af1d58d604c6dff24a66b7
+    new: 0450b73aad3e750335f43adf7696d3a84847288a
