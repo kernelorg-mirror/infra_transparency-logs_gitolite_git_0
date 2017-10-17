@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 17 Oct 2017 19:16:04 -0000
-Message-Id: <160434330088.22617.678526261611728115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Tue, 17 Oct 2017 19:22:40 -0000
+Message-Id: <160434330098.22617.9170445402789103183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/pci/endpoint
-    old: 7ac86c4dfa5a0945520e0fc4368e18f2290a91be
-    new: 641e43f68a2b778050591f07e6a60c712a8250b0
+  - ref: refs/heads/v4.15-armsoc/dts32
+    old: faf15c0b750f3df74509345e1c37a29d1705f8af
+    new: f18df22bde368fae540400288e131e71b4390c68
