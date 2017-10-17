@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Tue, 17 Oct 2017 05:34:21 -0000
-Message-Id: <160434328803.22617.10448797365224213404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 17 Oct 2017 05:35:53 -0000
+Message-Id: <160434328813.22617.5735728706296285235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 238604ca0b708319e089e22545bcda39afb5faa8
-    new: 2de0307323fc42c6395d0eafec9879d55e042c85
+  - ref: refs/heads/master-pending
+    old: 24588c97ef9a647bfd6da34579e754abfa69a657
+    new: 86b8a886b10990d2f98285051419175b89d67606
+  - ref: refs/heads/pending
+    old: 637c1dc2791d92cb121cf4a91daddc6a1ee57e48
+    new: 95be8f6fe38aa37d0d527dbb15babc998459889a
