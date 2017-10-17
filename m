@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 17 Oct 2017 13:24:01 -0000
-Message-Id: <160434329237.22617.11903524341562378182@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Tue, 17 Oct 2017 13:44:57 -0000
+Message-Id: <160434329245.22617.2651246890056080257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/heads/for-4.14/upstream-fixes
-    old: a0933a456ff83a3b5ffa3a1903e0b8de4a56adf5
-    new: 1fc26792b6e3bb270313063a33b6e5ffd315440b
-  - ref: refs/heads/for-next
-    old: 4c14f410a1ce563d5a21baf6d73bcf0faa19e5c7
-    new: 3fd4b74a5329a9a19e4fe98f5d36625ff40d1c60
+  - ref: refs/heads/linux-4.11.y-rt
+    old: 1f0e83b38c638f61d41763dda8eedfe5e9e1f442
+    new: 461d46d3b5aca0be4d939697d3cfe896f907b106
+  - ref: refs/heads/linux-4.11.y-rt-patches
+    old: b2302d63e4ff0ae34732c2ea0de668eaebbce819
+    new: 163c99cd5cc3ffff6f0ac886236223e72ae989fb
