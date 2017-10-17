@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 17 Oct 2017 18:14:56 -0000
-Message-Id: <160434329944.22617.5362845287998855310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 17 Oct 2017 18:17:04 -0000
+Message-Id: <160434329952.22617.13974423630761699166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/v4.14-armsoc/fixes64
-    old: 0bc15d85d97d44e8979ff91d0c1fbafe6fd4172c
-    new: b521102d935d0501f5d95242ade2988f3f069c77
+  - ref: refs/heads/dev-test
+    old: f01c72c122d746ff62ebab46cd35c8435a73b1e8
+    new: b3b5001db49d96ec7651a58b74efb557b506a680
