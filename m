@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Tue, 17 Oct 2017 17:23:10 -0000
-Message-Id: <160434329785.22617.18196493739672873336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 17 Oct 2017 17:25:26 -0000
+Message-Id: <160434329792.22617.2791316824487086100@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mmind
-repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/tags/v4.15-rockchip-clk-1
-    old: 91cdddd1de663ad68cb663a5e30895c9c478abc4
-    new: 9b22c3ed6126f05e9c3c7348bd65a60bf317e692
+  - ref: refs/heads/for-next
+    old: c9887353ea91662469b90cb3d7a223093c9b2c49
+    new: 785545c8982604fe3ba79d16409e83993be77d5e
+  - ref: refs/heads/xfs-4.14-fixes2
+    old: c9887353ea91662469b90cb3d7a223093c9b2c49
+    new: 785545c8982604fe3ba79d16409e83993be77d5e
