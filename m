@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 17 Oct 2017 16:50:01 -0000
-Message-Id: <160434329712.22617.7633963265615026565@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Tue, 17 Oct 2017 17:01:09 -0000
+Message-Id: <160434329720.22617.11113551232995892669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/for-4.15/block
-    old: 519c8e9ffd86143fedd84cf833a09f36b47d0f5c
-    new: 30c516d750396c5f3ec9cb04c9e025c25e91495e
-  - ref: refs/heads/for-4.15/timer
-    old: a79c192c7cdb639ad1b059cedbf3dfa68427a170
-    new: 7668f4cf7dd4ec6caec66f3568b6be95db4e2fcf
-  - ref: refs/heads/for-next
-    old: 21ed5388b03133e9fdb0ffde7ffb5233ddd6f3c2
-    new: 145ffcd64d377ef398936e440cca47c303e29d19
+  - ref: refs/heads/mm-truncate-v2r3
+    old: 0000000000000000000000000000000000000000
+    new: 5eea4576a8f30824003ab8115098172c4a6c3a99
