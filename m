@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 17 Oct 2017 08:38:03 -0000
-Message-Id: <160434328945.22617.1824940500803366722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 17 Oct 2017 08:38:02 -0000
+Message-Id: <160434328956.22617.535261140801050011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
   - ref: refs/heads/master
-    old: 961e65424e1e2795623bdee5e7a0cd51e6ea5775
-    new: 702bcb86844e30e1f663ac3c998058466adcc273
+    old: e3d0328c76dde0b957f62f8c407b79f1d8fe3ef8
+    new: e4467f2e2442e15cf047c2e7b91cb44a643cb149
