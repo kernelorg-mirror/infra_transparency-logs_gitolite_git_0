@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Wed, 18 Oct 2017 20:37:21 -0000
-Message-Id: <160434332612.22617.3889463864752506817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 18 Oct 2017 20:38:36 -0000
+Message-Id: <160434332620.22617.15749229596676626521@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/heads/dev.2017.10.18a
     old: 0000000000000000000000000000000000000000
-    new: a70410935901210fcb3bcf9c1f4f33b33aa4e98b
+    new: f620894e6b387d0e95f2f90594a72a4e5251ebd2
