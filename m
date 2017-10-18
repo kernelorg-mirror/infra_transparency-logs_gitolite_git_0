@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/soundwire
-Date: Wed, 18 Oct 2017 10:50:50 -0000
-Message-Id: <160434331044.22617.7655871477890446996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 18 Oct 2017 10:51:21 -0000
+Message-Id: <160434331055.22617.11868124986622094766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/soundwire
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/topic/patch_v1
-    old: 0000000000000000000000000000000000000000
-    new: b7f2a247ac9376d9dcc622500e7e8980216b81d5
+  - ref: refs/heads/v4.15-armsoc/dts32
+    old: f18df22bde368fae540400288e131e71b4390c68
+    new: f6ffcaa6f6cc118259b2ecc53a419fd76e6899c7
