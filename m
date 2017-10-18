@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Wed, 18 Oct 2017 19:55:41 -0000
-Message-Id: <160434332564.22617.11209669938400985463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 18 Oct 2017 20:21:42 -0000
+Message-Id: <160434332572.22617.4152081443233320040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/dev
-    old: 51e3ae81ec58e95f10a98ef3dd6d7bce5d8e35a2
-    new: 05b0a19805bf7763d1fda5bd0c89b5218e5f5929
+  - ref: refs/heads/master
+    old: ae0518d3db9a34f2dfc8a65e0107b825cdb75a63
+    new: a7e5dddea0fde464333d57d9310549d2eba31016
