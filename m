@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/linux
-Date: Wed, 18 Oct 2017 07:33:09 -0000
-Message-Id: <160434330765.22617.2771518947830705261@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 18 Oct 2017 07:36:07 -0000
+Message-Id: <160434330776.22617.16865622387575476492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/imx/boot-constraints
-    old: 7eb9f7574d87644f50ca706f9922963a81682e77
-    new: 042f7ccd2f57eb631fff67b571cb4b0159b6a5c7
+  - ref: refs/heads/master
+    old: 42a27b44a77b4aebe676c040b6d90e635d766c39
+    new: cfa813815f8a43107f782c06d03d871f028d34f9
