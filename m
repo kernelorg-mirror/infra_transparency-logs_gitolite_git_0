@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Wed, 18 Oct 2017 15:03:58 -0000
-Message-Id: <160434332139.22617.14315143050251968107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 18 Oct 2017 15:04:39 -0000
+Message-Id: <160434332153.22617.10806898910378906156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/pre-its-for-rpk
-    old: 0000000000000000000000000000000000000000
-    new: b3020b7c37d102385ea6dd4b2dafe9168453a8c0
+  - ref: refs/heads/timers/core
+    old: c310ce4dcb9df9b2f1be82caff7dae609fe53f72
+    new: ba16490eac146ebb178017e5de3d61c645552fab
