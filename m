@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Thu, 19 Oct 2017 11:09:19 -0000
-Message-Id: <160434333511.22617.6231885866396622404@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
+Date: Thu, 19 Oct 2017 11:17:25 -0000
+Message-Id: <160434333519.22617.7275724800716869393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: ash
+repo: pub/scm/linux/kernel/git/ash/linux
 changes:
-  - ref: refs/tags/linux-can-fixes-for-4.14-20171019
-    old: 0000000000000000000000000000000000000000
-    new: 3cf44068ea81f8674af5e3baa1c6078a428384a6
+  - ref: refs/heads/perf-detached-shmem-wip
+    old: a3f0837ca71be5860203d205b8371c323247e7d5
+    new: b827bdd496fd94127e06742eed43eb4ccb460768
