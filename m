@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 19 Oct 2017 21:19:39 -0000
-Message-Id: <160434334810.22617.9985053617458991867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
+Date: Thu, 19 Oct 2017 21:20:21 -0000
+Message-Id: <160434334821.22617.2721938731273536671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: martineau
+repo: pub/scm/linux/kernel/git/martineau/linux
 changes:
-  - ref: refs/heads/fixes
-    old: 72ecd793865f91c3cdeb06884f230f38f434c67c
-    new: 716479a39fc9f1f867735fc0dafaa8cd547bc72b
-  - ref: refs/heads/for-next
-    old: 72ecd793865f91c3cdeb06884f230f38f434c67c
-    new: a84f51eb14e101d08f19327872a9fcdfb2dd302f
+  - ref: refs/heads/ell-key-crypto
+    old: bba30c3e059dab0ca1c6cd14f667bbe049323cfe
+    new: 47d6a89e8100a30a0499878917263fddcc967d79
