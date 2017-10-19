@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
-Date: Thu, 19 Oct 2017 06:49:02 -0000
-Message-Id: <160434333168.22617.11825348123386944999@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 19 Oct 2017 07:06:02 -0000
+Message-Id: <160434333175.22617.7653017728397925690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: deller
-repo: pub/scm/linux/kernel/git/deller/parisc-linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/for-next
+  - ref: refs/tags/usb-serial-4.14-rc6
     old: 0000000000000000000000000000000000000000
-    new: 4b96963b7e7c5dc93624bdf168b6277d8ab486b7
+    new: 35a07a048496fcb62f88900d273bdc0c3822e0d0
