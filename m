@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Thu, 19 Oct 2017 15:42:34 -0000
-Message-Id: <160434334222.22617.9936591224213380510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkacur/rteval
+Date: Thu, 19 Oct 2017 15:48:59 -0000
+Message-Id: <160434334230.22617.13416984786012466466@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tglx
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jkacur
+repo: pub/scm/linux/kernel/git/jkacur/rteval
 changes:
-  - ref: refs/heads/timers/core
-    old: ba16490eac146ebb178017e5de3d61c645552fab
-    new: 3a29ddb1c5986a6d3f941bfb1f434105203ce7f6
+  - ref: refs/heads/devel/rhel-7.5
+    old: fc383a1831ec556e61cf69a7e527bf86da83f6c9
+    new: 9b9bf4918e41efb4ba5a112bb6afcfcc02722534
