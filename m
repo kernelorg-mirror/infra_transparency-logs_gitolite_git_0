@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 19 Oct 2017 17:32:59 -0000
-Message-Id: <160434334328.22617.8588507735289050155@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Thu, 19 Oct 2017 17:36:06 -0000
+Message-Id: <160434334339.22617.13541154988290552119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/master
-    old: a962678964a0cd511e66ddffef1269ddfe605ba2
-    new: 5495831d0cb4fd2483c26c9b0cc912de457a3c4c
+  - ref: refs/heads/rcu/alpha
+    old: 0000000000000000000000000000000000000000
+    new: 3b0c617a7b93610d4ab0894f3a6406e2c14a2d55
