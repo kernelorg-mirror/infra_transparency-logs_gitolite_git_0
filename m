@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 19 Oct 2017 16:35:30 -0000
-Message-Id: <160434334284.22617.11814222838479578865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 19 Oct 2017 16:42:44 -0000
+Message-Id: <160434334292.22617.2664078518068398273@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/lockdep/irq
-    old: 1265dc87898757c83c918ee01afb611df6d374eb
-    new: 1cb58314de50c73eaf0b0322615ecb7a8ee39592
+  - ref: refs/heads/x86/timers
+    old: c0fc9b1350a317da22b310d68117b0d01cb9065e
+    new: d240e4b79fedad1346796b045286fad5ca70ada9
