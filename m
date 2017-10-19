@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 19 Oct 2017 17:43:20 -0000
-Message-Id: <160434334388.22617.6062947038422729377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 19 Oct 2017 17:47:14 -0000
+Message-Id: <160434334399.22617.4501621341650794797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/rcu/alpha-cocci
+  - ref: refs/heads/rawhide
+    old: 933644c10bbb896b903d336b8d3a0c6f89f37e15
+    new: 0fd21e10027d6f141378089ad34a44ca2baf5de2
+  - ref: refs/tags/kernel-4.14.0-0.rc5.git2.1.fc28
     old: 0000000000000000000000000000000000000000
-    new: 5851a56ed89a428b1fac94f223ce6b6fac4e118b
+    new: 0fd21e10027d6f141378089ad34a44ca2baf5de2
