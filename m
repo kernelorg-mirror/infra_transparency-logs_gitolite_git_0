@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Thu, 19 Oct 2017 21:11:07 -0000
-Message-Id: <160434334778.22617.5482799603416580906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 19 Oct 2017 21:15:38 -0000
+Message-Id: <160434334789.22617.9663403910917995228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/jd/cleaner-add-random-ready
-    old: bf585530182b826cd8b1a309d7d1dbc27752cb99
-    new: 8ee4ad719cb20f5347bc800c3b11dec94e7aed51
+  - ref: refs/heads/timers/core
+    old: 3a29ddb1c5986a6d3f941bfb1f434105203ce7f6
+    new: 1843594c56bd79598a7ca4e6f7b6173e7d71b941
