@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 19 Oct 2017 09:30:35 -0000
-Message-Id: <160434333349.22617.6481175761358053318@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 19 Oct 2017 09:39:11 -0000
+Message-Id: <160434333360.22617.2340433006093308393@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/irq/irqchip-4.15
-    old: 06be451156ae1be9b05a81db2a776d63b2c254b8
-    new: 18634066c60e9338f8d9252329a0ee6e77a90d4b
+  - ref: refs/heads/testing/next
+    old: e0d63c4083852e07655dfcda1320504c304218be
+    new: d6d9c2a3eac279d0bf406573706b7e7cf9d7fdda
