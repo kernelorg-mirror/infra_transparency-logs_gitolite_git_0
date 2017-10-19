@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 19 Oct 2017 21:08:05 -0000
-Message-Id: <160434334627.22617.2822507523533831261@gitolite.kernel.org>
+Date: Thu, 19 Oct 2017 21:08:12 -0000
+Message-Id: <160434334634.22617.14456432894549461000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/renesas/defconfig
+  - ref: refs/heads/renesas/soc
     old: 0000000000000000000000000000000000000000
-    new: 545dc83ed09b5c04f663b766a92cbc8bb02c5f15
+    new: 3fd45a136ff61bb54deab70fb2d534a85e40481f
