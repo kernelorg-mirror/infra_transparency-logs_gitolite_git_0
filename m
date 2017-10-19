@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 19 Oct 2017 21:09:43 -0000
-Message-Id: <160434334697.22617.10676040598913167940@gitolite.kernel.org>
+Date: Thu, 19 Oct 2017 21:09:50 -0000
+Message-Id: <160434334706.22617.17672211025151908080@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/omap/soc
+  - ref: refs/heads/samsung/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 28fd7e99257c7d8ff41544a6ee23c96cc10799e0
+    new: a7620b2dff23409bb5a906e19814021e8dec00e5
