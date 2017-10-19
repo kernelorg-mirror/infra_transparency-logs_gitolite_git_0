@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/linux
-Date: Thu, 19 Oct 2017 20:43:46 -0000
-Message-Id: <160434334579.22617.9553047541086644355@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Thu, 19 Oct 2017 21:03:49 -0000
+Message-Id: <160434334589.22617.12383655476763099958@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/linux
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/jd/cleaner-add-random-ready
-    old: 0000000000000000000000000000000000000000
-    new: 7b61979b46d684b495c5ddeb018df711bb1b1ba4
+  - ref: refs/heads/master
+    old: 73d3393ada4f70fa3df5639c8d438f2f034c0ecb
+    new: 96f893abc87bd29339c973edf6068a064cb8a756
