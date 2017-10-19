@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 19 Oct 2017 16:11:43 -0000
-Message-Id: <160434334265.22617.1900188865259169037@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Thu, 19 Oct 2017 16:16:47 -0000
+Message-Id: <160434334275.22617.15799674419906229403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/next/soc
+  - ref: refs/heads/perf/user_data_2
     old: 0000000000000000000000000000000000000000
-    new: 6dc3265cfae915dfd6d2b75b879293a50640a2f5
+    new: c9b0e8a9664e68daaf4616e9303855547e0bd7e0
