@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Fri, 20 Oct 2017 15:45:19 -0000
-Message-Id: <160434336299.22617.9000021446406355870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Fri, 20 Oct 2017 15:50:43 -0000
+Message-Id: <160434336308.22617.12017518655849296529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/v4.14-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6653fe5d1e2bf528bde9b86658eb31ab039ad60b
+  - ref: refs/heads/queue
+    old: 9b8ebbdb74b5ad76b9dfd8b101af17839174b126
+    new: cc3d967f7e32ceeb9b78dc962126ebcf1a2b24b2
