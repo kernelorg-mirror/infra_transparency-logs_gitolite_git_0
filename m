@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Fri, 20 Oct 2017 05:14:01 -0000
-Message-Id: <160434335337.22617.683269441822445359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Fri, 20 Oct 2017 06:15:45 -0000
+Message-Id: <160434335348.22617.9000495254384782346@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/next-general
-    old: 33957a104c86985f087b08a363590a948c9ff08c
-    new: dbbbe1105ea6aa0c49d78a4ea0d924e0c02307eb
+  - ref: refs/heads/master
+    old: 22a9e3864ad57ae45dbd381781372f215e7cfa26
+    new: a3473b2d4060f6bc547a1bfbf16364db17b02372
