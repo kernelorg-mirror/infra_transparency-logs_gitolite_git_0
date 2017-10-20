@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 20 Oct 2017 07:36:14 -0000
-Message-Id: <160434335493.22617.16567984026978682633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Fri, 20 Oct 2017 07:41:23 -0000
+Message-Id: <160434335503.22617.12535114437473187845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/master
-    old: c75e427d9349ec3e0059752cc784e1c301474c2d
-    new: d18b4b35e310c5e30a3726309a93db8893cd3251
+  - ref: refs/tags/sunxi-clk-for-4.15
+    old: 0000000000000000000000000000000000000000
+    new: d21cc64a9af6975627057d4dd441d74eebceed03
