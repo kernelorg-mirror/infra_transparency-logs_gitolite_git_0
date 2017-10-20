@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Fri, 20 Oct 2017 19:06:47 -0000
-Message-Id: <160434336670.22617.13506288288281734544@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/phonesim
+Date: Fri, 20 Oct 2017 19:07:31 -0000
+Message-Id: <160434336680.22617.10564436184142895526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: denkenz
-repo: pub/scm/network/ofono/ofono
+repo: pub/scm/network/ofono/phonesim
 changes:
   - ref: refs/heads/master
-    old: 35636752adc2fae57531e2fb2f8cad99adafa2be
-    new: 1c8f642adc9fb4c19e187091235a38174e67d47a
+    old: 3733502581d45bbcb847c6d3e6e909e52a267448
+    new: ba183294afa32d67b077b7d8cf343ea623798fed
