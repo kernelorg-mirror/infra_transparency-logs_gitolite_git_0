@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Fri, 20 Oct 2017 14:08:39 -0000
-Message-Id: <160434336124.22617.13856760906999379149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 20 Oct 2017 14:32:47 -0000
+Message-Id: <160434336133.22617.17280376297129117527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/orc-entry-metadata-fix
-    old: 0000000000000000000000000000000000000000
-    new: e0de41ef482ecf2d782b42dd80aea49ade35c5e3
+  - ref: refs/heads/driver-core-testing
+    old: f4f89f23e69d7da8b037a3128dd24ab1771516ba
+    new: 82d8ba717ccb54dd803624db044f351b2a54d000
