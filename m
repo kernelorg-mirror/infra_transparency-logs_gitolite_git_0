@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Fri, 20 Oct 2017 09:50:13 -0000
-Message-Id: <160434335676.22617.386592328283977198@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Fri, 20 Oct 2017 09:59:02 -0000
+Message-Id: <160434335688.22617.3932079653219403638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/sh-pfc
-    old: df73da6317322e731edc53a95f28af7aab7bee00
-    new: 8843797df383ac7ed7cf4f87cc18a4ec6d929b60
-  - ref: refs/heads/sh-pfc-for-v4.15
-    old: df73da6317322e731edc53a95f28af7aab7bee00
-    new: 8843797df383ac7ed7cf4f87cc18a4ec6d929b60
-  - ref: refs/tags/sh-pfc-for-v4.15-tag2
-    old: 0000000000000000000000000000000000000000
-    new: 4897bf737d39297d9264afa4be184390ecd41f34
+  - ref: refs/heads/timer-optimize-v4
+    old: 968ba6ebf0f8e3331651d035c8e2d0933c1807f8
+    new: bd21c5984ceeb8a7d67a594999e4f1f183ed62f1
