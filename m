@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 20 Oct 2017 17:24:08 -0000
-Message-Id: <160434336476.22617.11595027407671480584@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Fri, 20 Oct 2017 17:26:05 -0000
+Message-Id: <160434336485.22617.2669892165217108719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/pci/host-v3-semi
-    old: ec20d97089d5f32029cd172b0947ce437e41d943
-    new: 68a15eb7bd0cf180eb214c79aa4e1662c5eeb97c
+  - ref: refs/heads/kvm-arm64/icache
+    old: d478d2fed087051f5b827ccb46e60bff529fb41f
+    new: dcb8586012072e7b17b2cccaa970171afc6a22a5
