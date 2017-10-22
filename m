@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/agross/linux
-Date: Sun, 22 Oct 2017 10:09:54 -0000
-Message-Id: <160434338212.22617.15887016902097413528@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 22 Oct 2017 10:09:56 -0000
+Message-Id: <160434338220.22617.16676659527073788937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agross
-repo: pub/scm/linux/kernel/git/agross/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/qcom-drivers-for-4.15-2
-    old: 0000000000000000000000000000000000000000
-    new: bea3f016e47aef83d0f83adfcc13994132848aca
+  - ref: refs/heads/x86-urgent-for-linus
+    old: 1f161f67a272cc4f29f27934dd3f74cb657eb5c4
+    new: ce56a86e2ade45d052b3228cdfebe913a1ae7381
