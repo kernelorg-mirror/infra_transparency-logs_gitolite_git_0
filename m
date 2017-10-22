@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 22 Oct 2017 10:08:31 -0000
-Message-Id: <160434338196.22617.4592342832258453365@gitolite.kernel.org>
+Date: Sun, 22 Oct 2017 10:09:14 -0000
+Message-Id: <160434338205.22617.18022935733038313628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/smp-urgent-for-linus
-    old: 1db49484f21ed0fcdadd0635a3669f5f386546fa
-    new: 1f7c70d6b2bc5de301f30456621e1161fddf4242
+  - ref: refs/heads/timers-urgent-for-linus
+    old: 69b73e95982649a1f2dc63b8f08f2113d28f7fed
+    new: eb39a7c0355393c5a8d930f342ad7a6231b552c4
