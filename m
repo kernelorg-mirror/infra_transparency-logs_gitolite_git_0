@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Mon, 23 Oct 2017 16:48:37 -0000
-Message-Id: <160434339928.22617.16589309753573903204@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Mon, 23 Oct 2017 17:13:56 -0000
+Message-Id: <160434339937.22617.17856349396503030990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/master
-    old: 828b8b7708a885534c6975a84ec4b53dda559856
-    new: 3012623c76b9d38cca1e47f1f31001421b31628e
+  - ref: refs/heads/dt
+    old: 1658b84de41b8c4bef7b2e85532249294a313cb4
+    new: a1763a82a3e5896fa39b9e4e7b9f42c8f39390ae
