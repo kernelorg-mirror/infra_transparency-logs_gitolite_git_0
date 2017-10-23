@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Mon, 23 Oct 2017 07:42:49 -0000
-Message-Id: <160434338950.22617.3220199660381322459@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Mon, 23 Oct 2017 07:43:02 -0000
+Message-Id: <160434338958.22617.17216214471807201653@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/testing
-    old: 10a7ef33679073d13bf1dd05e3f1b7912f999543
-    new: 1137b5e2529a8f5ca8ee709288ecba3e68044df2
+  - ref: refs/heads/staging-testing
+    old: 7f6c756a04f9b3a780e613cbb4159ef00fa870ec
+    new: ca3c5858834f75543a4e2e115b1578c01558b2ce
