@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
-Date: Mon, 23 Oct 2017 05:41:10 -0000
-Message-Id: <160434338856.22617.17911562729204356360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Mon, 23 Oct 2017 05:49:39 -0000
+Message-Id: <160434338866.22617.873035486763291322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/linux
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/devfreq-test
-    old: b130c8bb6c4ed8139c9f92d5c747ce20a0f57d52
-    new: 5f218f17b6d3b3d813c93e8ed09401cfdde4ca15
+  - ref: refs/heads/next
+    old: d6648174523af2ccbf7f49b1f0c023bdeb183a3c
+    new: 9ff3bb067740d10a7b1a1e8e4c7b725d83e22f04
