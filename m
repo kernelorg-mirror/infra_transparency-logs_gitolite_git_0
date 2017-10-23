@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Mon, 23 Oct 2017 13:35:49 -0000
-Message-Id: <160434339554.22617.3202348708606134521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Mon, 23 Oct 2017 13:49:28 -0000
+Message-Id: <160434339562.22617.7757312483945578656@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/tags/pinctrl-v4.14-4
-    old: 0000000000000000000000000000000000000000
-    new: 7cc38633ae393ffeb6390623eefb2da170b929c3
+  - ref: refs/heads/master
+    old: d81fa669e3de7eb8a631d7d95dac5fbcb2bf9d4e
+    new: bb176f67090ca54869fc1262c913aa69d2ede070
