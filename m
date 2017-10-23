@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 23 Oct 2017 20:32:52 -0000
-Message-Id: <160434340075.22617.1176896971450829110@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Mon, 23 Oct 2017 20:53:52 -0000
+Message-Id: <160434340084.22617.6745381875727343423@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/master
-    old: 72f0c4f1494b7be9bec6687f089f85db5361ba97
-    new: bb637a12c58f8a3a74a775a7773fc855d0cd0cce
+  - ref: refs/heads/next
+    old: 0393b10e8b19004b87856103a5fc5ab41ba77321
+    new: e8d6c54d7af6a68becfa0b0b71d3e4b073322c19
