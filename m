@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Mon, 23 Oct 2017 10:51:33 -0000
-Message-Id: <160434339152.22617.351990361112511627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 23 Oct 2017 10:53:20 -0000
+Message-Id: <160434339160.22617.1148223304498436124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/tags/regulator-fix-v4.14-rc5
+  - ref: refs/heads/master
+    old: 02982f8550b3f2d908848f417ba802193dee5f4a
+    new: bb176f67090ca54869fc1262c913aa69d2ede070
+  - ref: refs/tags/v4.14-rc6
     old: 0000000000000000000000000000000000000000
-    new: 554692d116bab2a37fd337603d6ebd1d898ab65c
+    new: cbbcc7e4ec6e68930eb608960dae4159d5aaa0a3
