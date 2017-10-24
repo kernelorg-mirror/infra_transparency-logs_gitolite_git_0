@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Tue, 24 Oct 2017 12:27:00 -0000
-Message-Id: <160434341137.22617.6212454879007821571@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Tue, 24 Oct 2017 12:29:32 -0000
+Message-Id: <160434341146.22617.8970850215555845157@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/next
-    old: 5808092cbc284b44a95598e9b4f92e9c1c0f104c
-    new: bce3718defb0732a4940f300d88eb4997426309b
+  - ref: refs/heads/testing
+    old: 864f5af3a3525f588391cd230cb8129ad758708e
+    new: ec650b23ecda1e354a9a2961833222552e629ba8
