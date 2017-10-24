@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Tue, 24 Oct 2017 01:13:35 -0000
-Message-Id: <160434340401.22617.6455334623903070988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Tue, 24 Oct 2017 01:28:01 -0000
+Message-Id: <160434340413.22617.9919828076057597139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/for-next
-    old: 4444f83dba0da502a9b88317527c2d0a5a885aea
-    new: ecd4107c8a55108bde9684f48762084313320067
+  - ref: refs/heads/exynos-drm-next
+    old: 29bafb33924d18379f65f716f806d8cf69913970
+    new: fc017dd17b444c64c192debba9bf1100308b4288
