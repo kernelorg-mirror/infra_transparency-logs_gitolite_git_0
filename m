@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 24 Oct 2017 14:50:02 -0000
-Message-Id: <160434341526.22617.10120460197890640177@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Tue, 24 Oct 2017 14:50:24 -0000
+Message-Id: <160434341537.22617.5106523814044108463@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-4.15/block
-    old: 8cf466602028196b939255f1eb4e9817efd1db6d
-    new: 75bc5f06617fe1bc9a79ba9e3baccdcae3743404
-  - ref: refs/heads/for-next
-    old: 6e51f1fd6b57b1c9ba6d647d654f2d6dab99f95e
-    new: 207a90a524b3a04dcd5badb4a940c061ac5995d9
+  - ref: refs/heads/next
+    old: b0cde514a4cfbff1ce30979ccef1926bf2c5d324
+    new: 5eb62fc736fb6c3bf5152172899fab730f87a331
