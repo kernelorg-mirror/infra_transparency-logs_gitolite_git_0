@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 24 Oct 2017 16:50:38 -0000
-Message-Id: <160434341614.22617.7366061399718810707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Tue, 24 Oct 2017 17:00:37 -0000
+Message-Id: <160434341623.22617.15491539579883709158@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/master
-    old: 3728e6a255b50382591ee374c70e6f5276a47d0a
-    new: 6cff0a118f23b98c604a3604ea9de11338e24fbe
-  - ref: refs/tags/v4.14-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cbbcc7e4ec6e68930eb608960dae4159d5aaa0a3
+  - ref: refs/heads/for-greg-3.18
+    old: 80ccdc4d1bbadbd46340e2bd979968091782021d
+    new: 2c225b5576472dd4f433d71f834d049cd0a57fff
+  - ref: refs/heads/for-greg-4.4
+    old: 2fccfa5f68b91438b55ea5eff9291478f6096173
+    new: 2258fe81de38c1689f071c4295886596a3eb5e2d
+  - ref: refs/heads/for-greg-4.9
+    old: c55be2c5e9bc115d30993ec4ce0d3d4e7d383976
+    new: f9472be527a43b38dc0ce26bc79e919f096a79ca
