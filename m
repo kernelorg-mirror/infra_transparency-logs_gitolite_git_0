@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
-Date: Wed, 25 Oct 2017 09:10:48 -0000
-Message-Id: <160434342299.22617.8327786211293253567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 25 Oct 2017 09:13:30 -0000
+Message-Id: <160434342307.22617.17348047765744989673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211-next
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 65bacf456605314551cc92cb13bb51d964755db3
-    new: a9cd27b34d665fad187a04acba34db6341731e1a
+  - ref: refs/tags/mkp-scsi-queue
+    old: bbd939d417167f6637faa8d352fccbccff50042a
+    new: 3c642521d9199981e7c8c5b6c1041150a3923da2
