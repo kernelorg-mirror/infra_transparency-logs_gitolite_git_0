@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 25 Oct 2017 10:56:30 -0000
-Message-Id: <160434342506.22617.15542955488698995552@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 25 Oct 2017 11:00:06 -0000
+Message-Id: <160434342513.22617.2514025197627690898@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/arm64/access-ok
-    old: ed1d6b3c0536339807bd79f0ce7471ba931642ad
-    new: 573748d7958e1c2782a37e947dec19a8b741554b
+  - ref: refs/heads/usb-core-add-PTM-STATUS
+    old: 0000000000000000000000000000000000000000
+    new: cebabab11874cc6b211427318ab2d71f148dc9b8
