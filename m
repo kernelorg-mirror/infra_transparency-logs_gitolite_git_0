@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 25 Oct 2017 10:02:31 -0000
-Message-Id: <160434342412.22617.7168827956851813296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 25 Oct 2017 10:03:10 -0000
+Message-Id: <160434342421.22617.2622834328369574232@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/tags/efi-urgent
-    old: 1089b8e993c3e04ebb6b21bc3e3a77cd2f2854e9
-    new: 4861f2ac80e3751ae93120a73d3ca28e52715a7f
+  - ref: refs/heads/for-next
+    old: 628f34e9be60c442bc8caa6dbdc682ba49d715f3
+    new: 816f2c8895de7d6959c71bfa3b56327993ba30b4
