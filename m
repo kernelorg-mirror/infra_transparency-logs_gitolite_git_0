@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Wed, 25 Oct 2017 11:23:57 -0000
-Message-Id: <160434342555.22617.4178673346794683570@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 25 Oct 2017 12:03:09 -0000
+Message-Id: <160434342563.22617.16145367650691467341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/phy-for-4.15_v1
-    old: 0000000000000000000000000000000000000000
-    new: 36acdd6a99f09f3fd36380feb90ff506a2435a29
+  - ref: refs/heads/topic/intel
+    old: 468663a36a3e67bed1c32f46b2d1d0a69811da99
+    new: 19de7179974ff6cf43e8a893028d3aef06cdb0bf
