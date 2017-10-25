@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Wed, 25 Oct 2017 17:49:07 -0000
-Message-Id: <160434343067.22617.3336732958042481610@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 25 Oct 2017 18:05:20 -0000
+Message-Id: <160434343076.22617.1962243626082272229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/for-next
-    old: 68e126626c3f20870560c5fafffe55a71c5d3091
-    new: 6c17cd9669d6cc9d38e04680115715d8659dc171
+  - ref: refs/heads/master
+    old: 6e7b60cdd7690ea2307ee9d2a879cde0689d0500
+    new: 7d050aad9cfc31822ffa12d3614282fd49bab88d
