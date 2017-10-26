@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Thu, 26 Oct 2017 12:53:52 -0000
-Message-Id: <160434343997.22617.2160589073099846160@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
+Date: Thu, 26 Oct 2017 13:00:28 -0000
+Message-Id: <160434344004.22617.8573301323908481816@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/livepatching
 changes:
-  - ref: refs/heads/auto-latest
-    old: 0713d24af4c7e8897ebf9598426745fcbf9697f8
-    new: 4d848b2c252c0e498e8659bf00d087022d7654bc
-  - ref: refs/heads/since-4.13
-    old: 0713d24af4c7e8897ebf9598426745fcbf9697f8
-    new: 4d848b2c252c0e498e8659bf00d087022d7654bc
+  - ref: refs/heads/for-4.15/callbacks
+    old: af026796054fb70439e919a925615e61b500ef6b
+    new: 89a9a1c1c89cea5f70975c338c011b9f7024dee5
+  - ref: refs/heads/for-next
+    old: 6a18fdf2d8d35b171bd0ab2f000a625e8afa912f
+    new: 99313ccfb12ae2324b2cf036f1c824df131cc976
