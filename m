@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Thu, 26 Oct 2017 10:42:32 -0000
-Message-Id: <160434343880.22617.3708625786864747380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 26 Oct 2017 10:42:27 -0000
+Message-Id: <160434343890.22617.12145005796194563044@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/pm
-    old: c97cc7dbce2fe6f46e137f4b040f915a0181ee85
-    new: 0cc2b4e5a020fc7f4d1795741c116c983e9467d7
-  - ref: refs/tags/pm-4.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 2586832d1f2ff335d084a8c994412a55b4384f3e
+  - ref: refs/heads/dev-test
+    old: 68d0262b46f5bb05edad04ef6dc17027beee41e6
+    new: f3d94a5441ae1021b9bb22fab03ace3097724c78
