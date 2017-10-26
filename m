@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Thu, 26 Oct 2017 12:01:38 -0000
-Message-Id: <160434343948.22617.8328649664695600156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Thu, 26 Oct 2017 12:12:29 -0000
+Message-Id: <160434343958.22617.18299962359659411161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/master
-    old: c1e55a5513e9bca41dc78a0f20245cc928596a3a
-    new: c8b38f65fdec4226d43f0e8eb5cf541aff3c80a5
+  - ref: refs/heads/for-linus-4.14c
+    old: 298d275d4d9bea3524ff4bc76678c140611d8a8d
+    new: 5266b8e4445cc836c46689d80a9ff539fa3bfbda
