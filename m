@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 26 Oct 2017 01:30:13 -0000
-Message-Id: <160434343343.22617.14477295342459071241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 26 Oct 2017 01:52:58 -0000
+Message-Id: <160434343351.22617.3220636370624335281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/jd/dns-hatchet
-    old: 0000000000000000000000000000000000000000
-    new: 0872938227229b6399effe0a48827f9c9b60a555
+  - ref: refs/heads/master
+    old: 1769af432a9451774edb4c1221c52437936a01af
+    new: c3c9f441d82f0f1a1a8841201fe5ad6f9cddd040
