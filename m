@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 26 Oct 2017 10:00:51 -0000
-Message-Id: <160434343805.22617.2350807191357779146@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 26 Oct 2017 10:04:29 -0000
+Message-Id: <160434343813.22617.12069668310775826644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/usb-core-add-PTM-STATUS
-    old: 903ab2f93278d4cbf8397ac94307ef3cd6b2b398
-    new: f0fd5a77bed33ea1f9c2e5ef4285655d69641dab
+  - ref: refs/heads/master
+    old: 1c9fec470b81ca5e89391c20a11ead31a1e9314b
+    new: 4ed590271a65b0fbe3eb1cf828ad5af16603c8ce
