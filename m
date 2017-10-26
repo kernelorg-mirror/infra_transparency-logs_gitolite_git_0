@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 26 Oct 2017 09:42:00 -0000
-Message-Id: <160434343756.22617.14994018607567714265@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
+Date: Thu, 26 Oct 2017 09:50:07 -0000
+Message-Id: <160434343765.22617.7047560549637269385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: afaerber
+repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
 changes:
-  - ref: refs/tags/spi-fix-v4.14-rc5
-    old: adc8b00849384c154c656df84f673287d3510358
-    new: 8a6b570c149207b7a095328d0ab913de2681ffb4
+  - ref: refs/heads/v4.15/dt64
+    old: d938a964a966502955e3b4ee467b50d3d89e0cb7
+    new: a9ce6f854581aa7c39fd94f965658aa4e7ff7892
