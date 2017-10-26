@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 26 Oct 2017 14:02:48 -0000
-Message-Id: <160434344077.22617.10188577644361339717@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 26 Oct 2017 14:11:41 -0000
+Message-Id: <160434344085.22617.672164283064294421@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/dev-test
-    old: f3d94a5441ae1021b9bb22fab03ace3097724c78
-    new: 7ab48ac5e4204ab8671880c08e8e945d51600ae0
+  - ref: refs/tags/asoc-fix-v4.14-rc6
+    old: 0000000000000000000000000000000000000000
+    new: abc1b6f1c95922af06a42e57b418e1361272ff0b
