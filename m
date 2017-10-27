@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 27 Oct 2017 19:22:48 -0000
-Message-Id: <160434345891.22617.7922174467679121906@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Fri, 27 Oct 2017 19:28:46 -0000
+Message-Id: <160434345899.22617.12654811293763947075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: 404fb8d3febbeb2266c9ae3e1cac028c69d3511e
-    new: dc4674ac4058fd1e3521a17700955b6ea269934f
+  - ref: refs/heads/i2c/cht-wc-fusb302-immutable
+    old: 0000000000000000000000000000000000000000
+    new: 0224d45c9d46401b6d7018a96cfe049c5da7d91c
