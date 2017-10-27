@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
-Date: Fri, 27 Oct 2017 13:29:47 -0000
-Message-Id: <160434345439.22617.11537917072306033368@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Fri, 27 Oct 2017 13:51:32 -0000
+Message-Id: <160434345446.22617.1787307700818577151@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: fdmanana
-repo: pub/scm/linux/kernel/git/fdmanana/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/integration-4.15
-    old: 49aa4783eee198c11c2a0e392989fd84651b19e8
-    new: 5ab59c55e1078001ed198ea150d1d46dcc6ac4cd
+  - ref: refs/heads/afs-next
+    old: a2fbcd64e2ebeea01a1bf5d233ffb6945e16ff1b
+    new: 1aa063de85e50ae809178655b954285bccbc90d5
