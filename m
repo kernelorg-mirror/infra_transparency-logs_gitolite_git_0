@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 27 Oct 2017 18:02:06 -0000
-Message-Id: <160434345824.22617.12470321059317213776@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Fri, 27 Oct 2017 18:13:23 -0000
+Message-Id: <160434345835.22617.5508539476929203823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/tags/pci-v4.14-fixes-6
-    old: 0000000000000000000000000000000000000000
-    new: 3d43bd4761159f2425ff1f1fc5add65be1588aa8
+  - ref: refs/heads/master
+    old: b888f358763a20625a381e071ea50524a520c7c1
+    new: 9018009536a35b8c31904b217b10ec84e673d24c
