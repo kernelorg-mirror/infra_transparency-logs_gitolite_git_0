@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/dtc/dtc
-Date: Fri, 27 Oct 2017 13:58:06 -0000
-Message-Id: <160434345462.22617.11137608284955797298@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 27 Oct 2017 14:02:36 -0000
+Message-Id: <160434345470.22617.8835733068818519188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dwg
-repo: pub/scm/utils/dtc/dtc
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/master
-    old: c8b38f65fdec4226d43f0e8eb5cf541aff3c80a5
-    new: c8f8194d76cc2dc6d499548431ff62d0ddeca68d
+  - ref: refs/tags/scsi-fixes
+    old: 3ff24f03af9f3aafc3386734a456364a4e4697de
+    new: fb3dbce930c72ffeb9d31da319d3a4acba3ff9be
