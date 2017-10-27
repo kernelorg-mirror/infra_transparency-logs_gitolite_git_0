@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 27 Oct 2017 13:51:32 -0000
-Message-Id: <160434345446.22617.1787307700818577151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Fri, 27 Oct 2017 13:56:15 -0000
+Message-Id: <160434345454.22617.9694739763056866155@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/afs-next
-    old: a2fbcd64e2ebeea01a1bf5d233ffb6945e16ff1b
-    new: 1aa063de85e50ae809178655b954285bccbc90d5
+  - ref: refs/heads/master
+    old: 43c2bfdc52603599a8699750ac667f5c04ea8f8f
+    new: 30c742439d973c8661b46d9e1b692cf52faf031e
