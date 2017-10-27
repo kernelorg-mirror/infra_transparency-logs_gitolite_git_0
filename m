@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
-Date: Fri, 27 Oct 2017 20:50:15 -0000
-Message-Id: <160434346019.22617.11427430605213151673@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 27 Oct 2017 21:38:23 -0000
+Message-Id: <160434346026.22617.5756514362767000767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vgupta
-repo: pub/scm/linux/kernel/git/vgupta/arc
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/tags/arc-4.14-rc7
+  - ref: refs/tags/v4.13.10-rt3
     old: 0000000000000000000000000000000000000000
-    new: 966b7a80954a40025e051852206eccc297f0c858
+    new: 8119a640392244bb32a2f7daeae35ca4c2f5add2
