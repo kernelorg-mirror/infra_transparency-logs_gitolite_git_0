@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 26 Oct 2017 23:08:38 -0000
-Message-Id: <160434344674.22617.10201585060724009553@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 27 Oct 2017 00:45:26 -0000
+Message-Id: <160434344683.22617.11617158270160137417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/core/isolation-v7
-    old: 0000000000000000000000000000000000000000
-    new: 69dc2180d1f17ff1f861c7231f4a07423c30842a
+  - ref: refs/heads/master
+    old: dfb64a921eda7836053bde1e25d231a02ae444b1
+    new: d5da307a76f6f4f48ccf05042fae6b782fcb7073
