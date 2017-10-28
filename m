@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sat, 28 Oct 2017 22:52:35 -0000
-Message-Id: <160434346396.22617.15206421590759478749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 28 Oct 2017 23:07:05 -0000
+Message-Id: <160434346406.22617.14823476670783996546@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: dcc0a6a9d4bcea10fd48f9429c2395d7d217e5a3
-    new: a52ef1ce981a753ac15bf3795dd1a53a5f1b7d90
+  - ref: refs/heads/perf/urgent
+    old: 2eece390bf68ec8f733d7e4a3ba8a5ea350082ae
+    new: 4139433c9a81a6ee21e5293989122c203a14a6d8
