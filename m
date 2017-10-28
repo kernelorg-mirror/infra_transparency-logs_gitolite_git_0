@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jejb/sbsigntools
-Date: Sat, 28 Oct 2017 13:23:52 -0000
-Message-Id: <160434346215.22617.15488576797532824541@gitolite.kernel.org>
+Date: Sat, 28 Oct 2017 13:24:01 -0000
+Message-Id: <160434346226.22617.6332206825888586425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jejb
 repo: pub/scm/linux/kernel/git/jejb/sbsigntools
 changes:
-  - ref: refs/heads/master
-    old: 62c9352519e1a21d2e6423a2e39354cb05d56c44
-    new: a631793f2d02ef219b5348eab0ac2ae604ed1269
+  - ref: refs/tags/v0.9.1
+    old: 0000000000000000000000000000000000000000
+    new: 79616f66875f619788502fbf7ddc9cc1a0b58187
