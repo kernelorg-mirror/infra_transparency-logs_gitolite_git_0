@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 30 Oct 2017 09:32:33 -0000
-Message-Id: <160434347547.22617.1564889902291963038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 30 Oct 2017 09:37:13 -0000
+Message-Id: <160434347554.22617.164086866166051599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 00e962eea70a6495910779f087e423397ea027c6
-    new: 8034d505da070ca05a6ba6453ff4491142cdc430
+  - ref: refs/heads/tegra/defconfig
+    old: 0000000000000000000000000000000000000000
+    new: a9e6753c1c92ae7d2c0c99b420c5c7dd5ebfc37d
