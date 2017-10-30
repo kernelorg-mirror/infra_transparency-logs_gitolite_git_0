@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Mon, 30 Oct 2017 15:52:54 -0000
-Message-Id: <160434348463.22617.2513341771117710331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
+Date: Mon, 30 Oct 2017 15:53:16 -0000
+Message-Id: <160434348473.22617.12389542432968438854@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/heads/dev-queue
-    old: f3c84849a3fbe6ac3863404bac51bf78fca6d79b
-    new: d4b427cf5df59d3c83b66fa0ac819e553f40e0f7
+  - ref: refs/heads/master
+    old: 568604afb2b16c92ec1fef08c43b08750448346e
+    new: fe69fc9ffebca9c12412d35ae56cfffdedfdb743
