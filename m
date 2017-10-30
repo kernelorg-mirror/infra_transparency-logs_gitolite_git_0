@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
-Date: Mon, 30 Oct 2017 07:20:21 -0000
-Message-Id: <160434347287.22617.16429764619005647752@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Mon, 30 Oct 2017 07:33:55 -0000
+Message-Id: <160434347298.22617.11445445371357774091@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/linus
-    old: b61907bb42409adf9b3120f741af7c57dd7e3db2
-    new: 4635742d1cef5ee5f217f89310a8782ebb4e25dd
+  - ref: refs/heads/next
+    old: 00586cdaf597b275a98f59074df1d7d6507fcc38
+    new: abf14ccc8fb467324c456c93545ffbe2a3fe9ab0
