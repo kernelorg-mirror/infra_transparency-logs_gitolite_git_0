@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 30 Oct 2017 15:48:17 -0000
-Message-Id: <160434348416.22617.7323679251199256614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Mon, 30 Oct 2017 15:49:17 -0000
+Message-Id: <160434348423.22617.15080500227099299290@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/for-next
-    old: 7df3d3296473eb6d9d35d6aec27484e33ce15e9c
-    new: 2c063bfbb917f4fb1aee06ffa5fbb8adddb5d031
+  - ref: refs/heads/for-4.15
+    old: bc8293663b953c23ff7b73eb15f82393425e5e47
+    new: 9afe77ed849de6af8532b4c1b9310102eed9edf7
