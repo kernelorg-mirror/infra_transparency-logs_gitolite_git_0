@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Mon, 30 Oct 2017 09:29:25 -0000
-Message-Id: <160434347492.22617.8662238370778214279@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Mon, 30 Oct 2017 09:29:52 -0000
+Message-Id: <160434347500.22617.17178831275366256506@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 629185af1552b1866052c6973c930f1a26992dfc
-    new: 53a53775ae837c6d43e0abe3f39302b04a6bccfa
+    old: 85ad7903b0ab066691a30fbbd5cf45570fd7b3fb
+    new: 81d4a5f3eea801f499b7cb56f2745364ded1a64a
