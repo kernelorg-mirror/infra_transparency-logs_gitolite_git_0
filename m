@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 30 Oct 2017 10:27:08 -0000
-Message-Id: <160434347735.22617.2066300005964129330@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Mon, 30 Oct 2017 10:30:07 -0000
+Message-Id: <160434347743.22617.18348700496560907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jh
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/next/soc
-    old: ab63d1efc5674c09e1c24a8bc9301daa172f5050
-    new: 682e3efa4d23c0587eba784ede6ce6fcff5acee5
+  - ref: refs/heads/master
+    old: a9ee77af751f435675054f5a7e2d2e69cbfe9e33
+    new: 459232fc0e2505d489e2dc3befc1ad01dcdccb47
