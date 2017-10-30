@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 30 Oct 2017 10:07:28 -0000
-Message-Id: <160434347631.22617.4250128677146993080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
+Date: Mon, 30 Oct 2017 10:13:57 -0000
+Message-Id: <160434347641.22617.10646411242495128084@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/cgit
 changes:
-  - ref: refs/heads/broadcom/hr2
+  - ref: refs/heads/ch/git-2-15-0
     old: 0000000000000000000000000000000000000000
-    new: fa1e581d02d293d4d52c6950dc083484babe09f2
+    new: ccfe4dc19045ee590b5df5f45f3f0f0104f63d23
