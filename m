@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Mon, 30 Oct 2017 15:09:41 -0000
-Message-Id: <160434348371.22617.17991918671949371651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Mon, 30 Oct 2017 15:10:44 -0000
+Message-Id: <160434348380.22617.1703575310482878028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 11fd6aa8569c55c8488020e4e315d550d121ff79
-    new: e2b7f9fb0d105de217fe97817b47c594232ac14f
+    old: e55f10a8f1dfadbab350fedbef7ca437ac0493c7
+    new: e678d5ae8e08e8de3ef5ded8a27a1965bcbbee7d
