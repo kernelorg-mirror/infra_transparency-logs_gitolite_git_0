@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
-Date: Mon, 30 Oct 2017 16:37:30 -0000
-Message-Id: <160434348574.22617.1479482262087638768@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 30 Oct 2017 16:42:35 -0000
+Message-Id: <160434348583.22617.11599759344295865176@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tmlind
-repo: pub/scm/linux/kernel/git/tmlind/linux-omap
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/omap-for-v4.15/coccinelle-signed
-    old: 0000000000000000000000000000000000000000
-    new: 312b82aa635533092757431c1ba0b94310c3734b
+  - ref: refs/heads/perf/core
+    old: 642ee1c6df4c8571d8a6846a2623fb54f925ef92
+    new: 021b462a51de48dd84f12f5046b5b57a362d6506
