@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 30 Oct 2017 09:29:12 -0000
-Message-Id: <160434347484.22617.12471775662318667294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Mon, 30 Oct 2017 09:29:25 -0000
+Message-Id: <160434347492.22617.8662238370778214279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: jdelvare
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
-  - ref: refs/heads/fixes
-    old: 6bf99a6cb69f78de0083b76a7c033918f853f580
-    new: 36a247ba728b68383e53b4cf11111801ec3ceecd
+  - ref: refs/heads/master
+    old: 629185af1552b1866052c6973c930f1a26992dfc
+    new: 53a53775ae837c6d43e0abe3f39302b04a6bccfa
