@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 30 Oct 2017 12:31:45 -0000
-Message-Id: <160434347944.22617.13238554651392896085@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 30 Oct 2017 12:45:26 -0000
+Message-Id: <160434347955.22617.2707924744994091266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-next
-    old: b0489c823fd215aaf59e33cc49be2df67a966a7f
-    new: d6303a8bfdb463766a4e03871d6522ab057bc113
+  - ref: refs/heads/rdma-next
+    old: 8710bbaa258815ff59f6ea0195012cec29f8be26
+    new: 5915c1cfb616db2034f5556f89ec74843a02fcd9
