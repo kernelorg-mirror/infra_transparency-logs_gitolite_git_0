@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 31 Oct 2017 11:26:46 -0000
-Message-Id: <160434349297.22617.13742169316551295190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Tue, 31 Oct 2017 11:29:39 -0000
+Message-Id: <160434349308.22617.16970664764893252401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-linus
-    old: 7555aa766b63f00fea8280883eb7db6834204605
-    new: ceda0ccbb6ddeddf7688722d182d4d2f04997883
-  - ref: refs/heads/for-next
-    old: 4615fd5b6c075b2953dcb0d577258adaf78a23ae
-    new: eb23a76c292cfee355b6b9bf6598934f2944ec79
+  - ref: refs/heads/for-usb-linus
+    old: 81a84566d3f583472652c2f698e5175831045051
+    new: f9e4c2669534259055354a0634ae9f74fb3585a0
