@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
-Date: Tue, 31 Oct 2017 04:33:41 -0000
-Message-Id: <160434348965.22617.1075827242183461660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Tue, 31 Oct 2017 07:01:08 -0000
+Message-Id: <160434348975.22617.8541454955671972322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: colyli
-repo: pub/scm/linux/kernel/git/colyli/bcache-patches
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/heads/master
-    old: 8e4165dfbb85058e2fc4458c4055397b525928c9
-    new: 98f61df21e59e43ccc2abee0a9f0c5fed94cd8ac
+  - ref: refs/heads/usb-next
+    old: fe1f68a08fbffd8c84bf8e7f72d2d531a3fe8f50
+    new: 771394a54148f18926ca86414e51c69eda27d0cd
