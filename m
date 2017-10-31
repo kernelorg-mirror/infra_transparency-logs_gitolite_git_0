@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Tue, 31 Oct 2017 15:01:48 -0000
-Message-Id: <160434349580.22617.12547667960396177233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
+Date: Tue, 31 Oct 2017 15:05:16 -0000
+Message-Id: <160434349588.22617.8195841194182971761@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/char-misc
 changes:
-  - ref: refs/heads/queue-next
-    old: 9eb6ed5ec2b92b5e8334f9d427bbae949e557832
-    new: 5dd9ba1ab4f579de2a4b9f94a6b552d7ce4b57ac
+  - ref: refs/heads/char-misc-next
+    old: 6fbf248a20d362a92de60beee9474faca0b54eee
+    new: 7ed4325a44ea5a683547d4ce62578f812938cf94
