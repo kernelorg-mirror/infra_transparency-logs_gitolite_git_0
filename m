@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Tue, 31 Oct 2017 10:01:15 -0000
-Message-Id: <160434349156.22617.5226932485836119310@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 31 Oct 2017 10:05:57 -0000
+Message-Id: <160434349167.22617.5066666160457591833@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
   - ref: refs/heads/master
-    old: 764ae2a489f0b1e27de6f463d5aa70c0a368a202
-    new: 3bc124d9d3536d75c23ed64666aa51fbde5e8a8f
+    old: 29d33c6ad92cbf34b7133f9c02d9b00c153c2075
+    new: a029549af5d2792762286536db09b2cf564dc7a7
