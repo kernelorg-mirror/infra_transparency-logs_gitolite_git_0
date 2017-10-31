@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
-Date: Tue, 31 Oct 2017 11:25:59 -0000
-Message-Id: <160434349278.22617.13084405173590124932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Tue, 31 Oct 2017 11:26:28 -0000
+Message-Id: <160434349289.22617.15766694214737284901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/regulator
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/for-next
-    old: ec230dd5369a8e4e7e00f82f50f35f5ee1f23cca
-    new: 17660ef755e0486bb6c10e792b3d2336515162f4
-  - ref: refs/tags/for-linus
-    old: 3a8544e0bb4591ff515813e430f6f52def9eac2f
-    new: 0b07194bb55ed836c2cc7c22e866b87a14681984
+  - ref: refs/heads/master
+    old: 2923703b0474d214402ed062df5ac33a0e9dd313
+    new: bace9321132713d9231ca66431954e9d22984988
+  - ref: refs/tags/ath-201710310954
+    old: 0000000000000000000000000000000000000000
+    new: bace9321132713d9231ca66431954e9d22984988
