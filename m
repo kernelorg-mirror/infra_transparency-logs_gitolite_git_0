@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
-Date: Tue, 31 Oct 2017 09:27:23 -0000
-Message-Id: <160434349079.22617.6456234518828445126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 31 Oct 2017 09:43:41 -0000
+Message-Id: <160434349090.22617.15316810925161334478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jolsa
-repo: pub/scm/linux/kernel/git/jolsa/perf
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/perf/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 824ab3d8ca17ddc0340318b200a224e54f604ba3
+  - ref: refs/heads/v0.3.x
+    old: e5cce837df97a0be4716ca2700df91109de2d3d5
+    new: 6c80cae529d55094053755aa81e35b38a7c48c21
