@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Tue, 31 Oct 2017 22:33:30 -0000
-Message-Id: <160434350372.22617.4127332807061178621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Tue, 31 Oct 2017 22:44:09 -0000
+Message-Id: <160434350380.22617.12413250419552350178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/heads/for-testing
-    old: 8db6c34f1dbc8e06aa016a9b829b06902c3e1340
-    new: 3fda0e737e906ce73220b20c27e7f792d0aac6a8
+  - ref: refs/heads/master
+    old: c6fa2947cf8a8321d29f38372b1858f4b44856a3
+    new: 92c89e8344ab7fdfda37704f84bc82b678402b09
