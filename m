@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Wed, 01 Nov 2017 15:21:58 -0000
-Message-Id: <160434352089.22617.16789658020294927540@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 01 Nov 2017 15:22:53 -0000
+Message-Id: <160434352097.22617.18038102649822472650@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/bpf-override-return
-    old: 25e86a1026c91da7dae165cf4ea999317c5244f2
-    new: 4c8ff03808e83b25a9771d1171741d550072ba36
+  - ref: refs/heads/master
+    old: 35a8d346c255552126ff10972590c3b198597da3
+    new: f2cbf896d7a5708ed28525998477869caba539b3
