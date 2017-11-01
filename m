@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 01 Nov 2017 20:14:39 -0000
-Message-Id: <160434352420.22617.12233960518693020751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
+Date: Wed, 01 Nov 2017 20:14:59 -0000
+Message-Id: <160434352430.22617.15412723940788302627@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/mips
 changes:
-  - ref: refs/heads/for-next
-    old: 2d99e0126f6a38822534259c8c6653fe0e005f4d
-    new: cfdd4c2552b62c53d2eca1519a3bd506978cd8b1
+  - ref: refs/heads/mips-fixes
+    old: c3ea245e2a92d9107e8690b9b1958b9a8f87a598
+    new: 77238e76b9156d28d86c1e31c00ed2960df0e4de
