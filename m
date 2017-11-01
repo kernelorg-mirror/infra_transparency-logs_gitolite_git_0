@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
-Date: Wed, 01 Nov 2017 22:00:40 -0000
-Message-Id: <160434352582.22617.12400876033652698574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-kaiser
+Date: Wed, 01 Nov 2017 22:04:41 -0000
+Message-Id: <160434352588.22617.15036029212933738919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-kaiser
 changes:
-  - ref: refs/heads/chromeos-3.14__release/LinuxCore31
+  - ref: refs/heads/kaiser-dynamic-414rc6-20171101
     old: 0000000000000000000000000000000000000000
-    new: f758c112430929c48601cd9159e229b48e72cc30
+    new: 940f82d9fed43b306994df085cb521ba19bafdc8
