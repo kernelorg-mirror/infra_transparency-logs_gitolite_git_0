@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Wed, 01 Nov 2017 06:01:30 -0000
-Message-Id: <160434351605.22617.10084353409523339495@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 01 Nov 2017 06:19:03 -0000
+Message-Id: <160434351613.22617.14684068662871296193@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/for-next
-    old: 0bbd1f720a4d74efe52abc5340496a3e9df8f8c6
-    new: 59829ffab803d491c5aa416bf59cca680b603dd1
+  - ref: refs/heads/kvm-ppc-next
+    old: 891f1ebf659edd24bba93182a8de0ba082dcff72
+    new: c01015091a77035de1939ef106bfbcaf9a21395f
