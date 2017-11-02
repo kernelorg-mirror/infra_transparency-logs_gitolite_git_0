@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 02 Nov 2017 15:42:14 -0000
-Message-Id: <160434353902.22617.10553194700364095774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Thu, 02 Nov 2017 15:44:08 -0000
+Message-Id: <160434353911.22617.432567535069783593@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/omap/cocci
+  - ref: refs/tags/linux-kselftest-4.14-rc7
     old: 0000000000000000000000000000000000000000
-    new: d9ecbef39438391dcee511e17b6f65a970b28639
+    new: b6e16c6cb5956c16e30de87da6f69bc14a469e24
