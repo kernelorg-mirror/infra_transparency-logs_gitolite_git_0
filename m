@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wtarreau/linux-stable
-Date: Thu, 02 Nov 2017 06:17:31 -0000
-Message-Id: <160434352913.22617.2658107576096100926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Thu, 02 Nov 2017 06:30:28 -0000
+Message-Id: <160434352922.22617.16112121206146768724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wtarreau
-repo: pub/scm/linux/kernel/git/wtarreau/linux-stable
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/linux-3.10.y-queue
-    old: 560fa1ad496e35342114200d0ce8bdd128b20416
-    new: f9be6370dc509b970da37c1dc398cb95bf30c423
+  - ref: refs/heads/master
+    old: 5f70d096aefef5cde9b6113fa5af2083ef49b66c
+    new: 74f254908fb8cf4bc99d04c8bd4e695d65c8a533
