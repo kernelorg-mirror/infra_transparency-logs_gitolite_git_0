@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 02 Nov 2017 15:20:40 -0000
-Message-Id: <160434353845.22617.15951917572980767510@gitolite.kernel.org>
+Date: Thu, 02 Nov 2017 15:24:16 -0000
+Message-Id: <160434353854.22617.9808275246607975746@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/tegra/thermal
+  - ref: refs/heads/keystone/firmware
     old: 0000000000000000000000000000000000000000
-    new: 7afebede62bed77ebae34fc64406984949d2a127
+    new: 595f3a9de5815d38198136491fa50a8ee1700b7d
