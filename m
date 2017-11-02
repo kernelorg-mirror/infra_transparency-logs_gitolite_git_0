@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Thu, 02 Nov 2017 16:05:14 -0000
-Message-Id: <160434353973.22617.11031554978610267229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Thu, 02 Nov 2017 16:11:48 -0000
+Message-Id: <160434353984.22617.16746148434679856467@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 1a4d3d14033041066e272afcc724be94d7cde066
-    new: 3a2c973203d1c593576b10463b209dffa932c0a3
+  - ref: refs/heads/fix/qcom-spmi
+    old: 0000000000000000000000000000000000000000
+    new: ab953b9db3a1169fbc675c8de3d2dab919ce3211
