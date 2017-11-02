@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Thu, 02 Nov 2017 13:22:28 -0000
-Message-Id: <160434353687.22617.5218321591669820538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Thu, 02 Nov 2017 13:23:04 -0000
+Message-Id: <160434353698.22617.871997929298108183@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: ceda0ccbb6ddeddf7688722d182d4d2f04997883
-    new: f9e719e461fae72dcbde7cc381052d1ea2e197a1
-  - ref: refs/heads/for-next
-    old: eb23a76c292cfee355b6b9bf6598934f2944ec79
-    new: 5e99b2782b7df05014765bf8dadb854513dbbeb0
+  - ref: refs/heads/queue-next
+    old: 2476ca542626421b5a940b3de20232f3410e7e94
+    new: f16f7bd573b2e4c66911716ba319ff2e67770888
