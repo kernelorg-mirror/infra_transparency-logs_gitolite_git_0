@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Thu, 02 Nov 2017 17:12:22 -0000
-Message-Id: <160434354145.22617.16867587376195577983@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 02 Nov 2017 17:22:04 -0000
+Message-Id: <160434354156.22617.13415215444446993439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/tags/irqchip-4.15-2
-    old: 0000000000000000000000000000000000000000
-    new: 4b63d977104a9f53348277737da59b8a5f8e4b70
+  - ref: refs/heads/next
+    old: 9ffd986c6e4e59c11857cbc78e4217e9569f3725
+    new: 6d6ab940dc8b1c84fc86195c0f15a82ef282c8a3
