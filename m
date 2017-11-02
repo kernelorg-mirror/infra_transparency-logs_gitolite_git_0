@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 02 Nov 2017 16:44:55 -0000
-Message-Id: <160434354059.22617.16667337627082620067@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Thu, 02 Nov 2017 16:49:10 -0000
+Message-Id: <160434354071.22617.6010386309689331019@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/usb-testing
-    old: dc586a60a11d0260308db1bebe788ad8973e2729
-    new: 29ce32ecca842d73cd1c82f540a6fbde5d1ad44b
+  - ref: refs/heads/for-list/arm_mhu_doorbell
+    old: 0000000000000000000000000000000000000000
+    new: 9264b514be8619efeca3bbd8445083fe4ff8d4d3
