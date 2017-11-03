@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 03 Nov 2017 16:30:57 -0000
-Message-Id: <160434355771.22617.15138717322599759919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Fri, 03 Nov 2017 16:41:07 -0000
+Message-Id: <160434355780.22617.9538540526634637259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 0dab5c26627d333fff3dfbbde38c1e16151dc214
-    new: 048d985d2096f8f33fc692916b4ce52bffad9e74
-  - ref: refs/heads/rcu/next
-    old: 0dab5c26627d333fff3dfbbde38c1e16151dc214
-    new: 048d985d2096f8f33fc692916b4ce52bffad9e74
+  - ref: refs/tags/scsi-fixes
+    old: fb3dbce930c72ffeb9d31da319d3a4acba3ff9be
+    new: f940105d80a31dcbcf11db654600eec63776fd41
