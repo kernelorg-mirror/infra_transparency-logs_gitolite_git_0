@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Fri, 03 Nov 2017 05:57:13 -0000
-Message-Id: <160434354754.22617.4234258929234949091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Fri, 03 Nov 2017 06:36:38 -0000
+Message-Id: <160434354764.22617.13332619724035242306@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: bace9321132713d9231ca66431954e9d22984988
-    new: fafcab9d72554538442a2aa5f1230477f86a2b7f
-  - ref: refs/tags/ath-201711030500
-    old: 0000000000000000000000000000000000000000
-    new: fafcab9d72554538442a2aa5f1230477f86a2b7f
+  - ref: refs/heads/enforcement_statement
+    old: 8e0f1168f80acf6de4bcf68482e5e10d363d653c
+    new: e16e437024abdbb8d08d8371fb2d9c99522df136
