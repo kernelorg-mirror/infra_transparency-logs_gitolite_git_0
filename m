@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 03 Nov 2017 17:50:02 -0000
-Message-Id: <160434355927.22617.6891885590789245164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
+Date: Fri, 03 Nov 2017 18:07:05 -0000
+Message-Id: <160434355938.22617.8347157564828441059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/mips
 changes:
-  - ref: refs/heads/for-4.15/block
-    old: ea435e1b9392a33deceaea2a16ebaa3397bead93
-    new: a116895fc7b61de4f26548c9b635a06515ec7563
-  - ref: refs/heads/for-next
-    old: 19959045afdd84d6f969e921edf7e2a0ad3843a4
-    new: 5ed261fcb10758ec7d36f60d0ea881c21afec55c
+  - ref: refs/tags/mips_fixes_4.14
+    old: 0000000000000000000000000000000000000000
+    new: 17af29f499e0a3b9c68b0bd53a215676f8a502c6
