@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
-Date: Fri, 03 Nov 2017 14:45:15 -0000
-Message-Id: <160434355583.22617.7921682162171549987@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Fri, 03 Nov 2017 14:59:50 -0000
+Message-Id: <160434355593.22617.1912188430960827636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/libnvdimm-for-next
-    old: c29c91a9daa36e3a397010ae404aa2de3fa6aa0e
-    new: 25e7798f20e60425724bd18e38625638e8f02564
+  - ref: refs/heads/for-list/new_arm_scmi
+    old: 3e00a265f095e4e9a189887fc9e9140736e1a3b5
+    new: 79cdf738a3d9a95e6c2f306bbf1e27fde9f2bb40
