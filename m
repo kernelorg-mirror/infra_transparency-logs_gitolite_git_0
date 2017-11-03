@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 03 Nov 2017 12:59:28 -0000
-Message-Id: <160434355310.22617.17167278877920008545@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Fri, 03 Nov 2017 13:09:53 -0000
+Message-Id: <160434355322.22617.4776191306890099718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/fixes
-    old: 648b8eba20d0bdce9de41df97677e70aa53693ea
-    new: 0b07194bb55ed836c2cc7c22e866b87a14681984
+  - ref: refs/heads/usb-core-set-isoch-delay
+    old: 0000000000000000000000000000000000000000
+    new: 00ae7f264459e81bc4bd9af92368e72b25ff3d23
