@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Fri, 03 Nov 2017 17:23:38 -0000
-Message-Id: <160434355887.22617.9759491213862260205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 03 Nov 2017 17:31:38 -0000
+Message-Id: <160434355898.22617.12118117021293078680@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: ea82daf4354e45e9b830d9fe58713011c83b07b8
-    new: 777a45b458660b18d7d7c3e0d874d08650c99cd2
+    old: 866ba84ea30f94838251f74becf3cfe3c2d5c0f9
+    new: 01073ac1b18f2a936b40607fec8dac887218efb7
