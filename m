@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Fri, 03 Nov 2017 20:06:41 -0000
-Message-Id: <160434356163.22617.4615155209261181004@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Fri, 03 Nov 2017 20:17:10 -0000
+Message-Id: <160434356173.22617.11504773467317251874@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/master
-    old: 0c80ede3590196c2985bf2625697b17d137a9306
-    new: 4e974c120039e35b90d2cb0459452bd9a6a71594
-  - ref: refs/heads/next
-    old: 0c80ede3590196c2985bf2625697b17d137a9306
-    new: 4e974c120039e35b90d2cb0459452bd9a6a71594
+  - ref: refs/heads/topic/hwspinlock
+    old: f25637a6b89e59eddf79f6df39b23e202753f555
+    new: e8419c40a5ad58eaa112173f554148accc6794f3
