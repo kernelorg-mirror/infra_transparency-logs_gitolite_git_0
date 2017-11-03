@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 03 Nov 2017 19:42:37 -0000
-Message-Id: <160434356127.22617.1453560086143690196@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Fri, 03 Nov 2017 19:45:41 -0000
+Message-Id: <160434356134.22617.5216042100932781244@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/pci/review/sparc
-    old: 0000000000000000000000000000000000000000
-    new: bbcb91d6d2269000f6508637daeac209ffbe64a7
+  - ref: refs/tags/clk-fixes-for-linus
+    old: 5a60105b5712e7323004c5c614225393652ca851
+    new: a49e0be707f6752de363ac836b9a171e0e940c48
