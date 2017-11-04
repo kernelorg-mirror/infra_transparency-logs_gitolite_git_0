@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-actions
-Date: Sat, 04 Nov 2017 10:58:44 -0000
-Message-Id: <160434356721.22617.16423299959053600509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Sat, 04 Nov 2017 11:02:05 -0000
+Message-Id: <160434356729.22617.15714676821930183725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-actions
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/actions-arm-soc-for-4.15
-    old: 0000000000000000000000000000000000000000
-    new: da51f5bcd0253acb65f9fbc397161320577202a9
+  - ref: refs/heads/tty-testing
+    old: 978d6fac5d0617c9722ae1db1accee46776f4400
+    new: 026cb4329df6169eb820815d220a391d97550cc5
