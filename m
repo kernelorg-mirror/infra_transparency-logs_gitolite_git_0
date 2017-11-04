@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-realtek
-Date: Sat, 04 Nov 2017 11:33:18 -0000
-Message-Id: <160434356794.22617.1513929970799763618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Sat, 04 Nov 2017 11:38:55 -0000
+Message-Id: <160434356804.22617.1865956506246502406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-realtek
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/realtek-arm64-dt-for-4.15
-    old: 9000da2f29e419d4015e141c8e8b23cc7ee63dc0
-    new: 1ea3fca99ec9fd13389d7e3d14f613845a8002c6
+  - ref: refs/heads/tty-testing
+    old: 94be6d74d040c614a332555f5b6d57c26dc272fc
+    new: 9ce99a3a9284cfb8d45a7abc43346f880da338cc
