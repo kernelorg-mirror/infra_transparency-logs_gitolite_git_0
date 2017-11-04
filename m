@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
-Date: Sat, 04 Nov 2017 11:38:55 -0000
-Message-Id: <160434356804.22617.1865956506246502406@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 04 Nov 2017 12:22:13 -0000
+Message-Id: <160434356814.22617.7184844054823973117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/tty
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/tty-testing
-    old: 94be6d74d040c614a332555f5b6d57c26dc272fc
-    new: 9ce99a3a9284cfb8d45a7abc43346f880da338cc
+  - ref: refs/heads/marvell/mvpp2-affinity
+    old: 0000000000000000000000000000000000000000
+    new: fa270a385314b6f65a27c18affafa50d27060aca
