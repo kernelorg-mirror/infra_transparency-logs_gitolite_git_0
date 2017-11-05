@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Sun, 05 Nov 2017 15:26:22 -0000
-Message-Id: <160434357596.22617.17820763559844771345@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/blktrace
+Date: Sun, 05 Nov 2017 16:50:02 -0000
+Message-Id: <160434357606.22617.3781629988321360323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/blktrace
 changes:
   - ref: refs/heads/master
-    old: 593c37b7161bce8c63421b084d33591219390d4e
-    new: 1fb79299565c137dc1c5103580bdc44123965b46
+    old: cca113f2fe0759b91fd6a0e10fdcda2c28f18a7e
+    new: 07d76e12aa46fa0bad4b736d581ec5aca62264f7
