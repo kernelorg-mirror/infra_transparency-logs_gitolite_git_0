@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Sun, 05 Nov 2017 00:45:14 -0000
-Message-Id: <160434357115.22617.12638422169077921597@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Sun, 05 Nov 2017 00:49:09 -0000
+Message-Id: <160434357125.22617.3197753063355511184@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/linux-4.1.y-queue
-    old: b8342068e3011832d723aa379a3180d37a4d59df
-    new: 4b68d6d49da8010f9f9eb9373421dbce31ea5639
+  - ref: refs/heads/pending
+    old: 94b84baa001b2149a163f7267d7892b7fad37a6e
+    new: f651a1484426fb3233a96e643d49d08eda3b1f3c
