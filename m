@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sun, 05 Nov 2017 22:52:15 -0000
-Message-Id: <160434357792.22617.2216915396060637954@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sameo/nfc-next
+Date: Sun, 05 Nov 2017 23:39:48 -0000
+Message-Id: <160434357799.22617.13770099674796460600@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: sameo
+repo: pub/scm/linux/kernel/git/sameo/nfc-next
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: bb176f67090ca54869fc1262c913aa69d2ede070
-    new: 39dae59d66acd86d1de24294bd2f343fd5e7a625
+  - ref: refs/heads/master
+    old: bd751808f9ff5e1822c627f6c4283009e66b2e53
+    new: 2798b80b385384d51a81832556ee9ad25d175f9b
