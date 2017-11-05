@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Sun, 05 Nov 2017 13:56:09 -0000
-Message-Id: <160434357414.22617.10772131514920955728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Sun, 05 Nov 2017 14:02:43 -0000
+Message-Id: <160434357421.22617.8853177004300751826@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 9182a90790b045543ede1fa830fb128d2c92f13c
-    new: e8c9900b339ca25d3ff38f83b8fe11e154d04830
-  - ref: refs/heads/rcu/next
-    old: 9182a90790b045543ede1fa830fb128d2c92f13c
-    new: e8c9900b339ca25d3ff38f83b8fe11e154d04830
-  - ref: refs/heads/dev.2017.11.04b
+  - ref: refs/tags/enforcement-4.14-rc8
     old: 0000000000000000000000000000000000000000
-    new: 9182a90790b045543ede1fa830fb128d2c92f13c
+    new: 692845c1a3ef3d7694eda56ea8f6d04d496bfa6f
