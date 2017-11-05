@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Sun, 05 Nov 2017 07:33:26 -0000
-Message-Id: <160434357304.22617.8898254241478260592@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sun, 05 Nov 2017 08:20:48 -0000
+Message-Id: <160434357315.22617.5857653985612094892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/simplify-context-expr
-    old: 0000000000000000000000000000000000000000
-    new: 6d83f6ecb4e33b981ad6ec302be50d679ec2c3e9
+  - ref: refs/heads/i2c/pxa-header-move
+    old: d6174521f041fa3db5fcdf9c1a9b0b006b3ba2b5
+    new: ff8d218aab16906b4af20f5d8fd374acfbfe454d
