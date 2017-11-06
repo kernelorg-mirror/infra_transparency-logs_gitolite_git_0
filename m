@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 06 Nov 2017 14:45:07 -0000
-Message-Id: <160434358718.22617.14664811432100300737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Mon, 06 Nov 2017 15:03:58 -0000
+Message-Id: <160434358727.22617.3595330476397849460@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/linux-4.4.y
-    old: 336421367b9cb4ec74e2108d54eae959bade2a87
-    new: 3a8149abdccbecc21c68451ee8ffd86b56ff3061
+  - ref: refs/heads/testing
+    old: d14ccea0e71a55ad02bf4e1cb378bbece282d5cf
+    new: f415ccf71144b8198bbca440a7e1252e91038b58
