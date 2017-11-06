@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/ofono/ofono
-Date: Mon, 06 Nov 2017 23:09:33 -0000
-Message-Id: <160434359387.22617.10797576532720312639@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+Date: Mon, 06 Nov 2017 23:22:49 -0000
+Message-Id: <160434359398.22617.12277117650672237691@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/ofono/ofono
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
 changes:
   - ref: refs/heads/master
-    old: f972ba88f1bd570c0b511f90c249816029ca701a
-    new: efe436285183ef3e07b5d33822d155423d83ea43
+    old: fd6ef9c5da6de90d9e9171ff2396f34ebd3b75ca
+    new: 5482bd48a221588d697a5d80cf04774f8a220033
