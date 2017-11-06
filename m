@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Mon, 06 Nov 2017 20:54:26 -0000
-Message-Id: <160434359224.22617.5934533949850300264@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Mon, 06 Nov 2017 21:08:13 -0000
+Message-Id: <160434359235.22617.1472400102511484385@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/heads/rseq/dev
-    old: cfd4a4ef6c78621dc8c900776dfefc07fe93df28
-    new: 64b81e566f21574f8b2fb28d33d700672ae331e3
+  - ref: refs/heads/for-next
+    old: f2ea85d760fbfb8f9f81c7309c6e361119ce7a32
+    new: 3faee9423ce07186fc9dcec2981d4eb8af8872bb
