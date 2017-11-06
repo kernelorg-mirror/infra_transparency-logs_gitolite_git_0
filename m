@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Mon, 06 Nov 2017 13:31:02 -0000
-Message-Id: <160434358632.22617.5887413830961663045@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Mon, 06 Nov 2017 13:49:10 -0000
+Message-Id: <160434358641.22617.6215401231785801340@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
   - ref: refs/heads/master
-    old: 4f2ba5dc183b71362c3655b50c72f1b10ccac1c1
-    new: 39dae59d66acd86d1de24294bd2f343fd5e7a625
+    old: b71d21c274eff20a9db8158882b545b141b73ab8
+    new: d09b9e60e06d431b008a878c4b1d48d6cce816ef
