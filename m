@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
-Date: Mon, 06 Nov 2017 09:07:31 -0000
-Message-Id: <160434358229.22617.16733060145915193316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Mon, 06 Nov 2017 09:07:41 -0000
+Message-Id: <160434358239.22617.12976659931383116053@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ijc
-repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/v4.14-rc8-dts
+  - ref: refs/tags/sunxi-dt-for-4.15-2
     old: 0000000000000000000000000000000000000000
-    new: 9f1c575441bdbc589cdec599f4cd0e49e2762b84
+    new: 484ffdecf914e2f66b5d84e95e3a7ab3b88e3b55
