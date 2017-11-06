@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Mon, 06 Nov 2017 21:38:02 -0000
-Message-Id: <160434359256.22617.14493244096420513149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Mon, 06 Nov 2017 21:41:36 -0000
+Message-Id: <160434359267.22617.15572961492975281503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/i2c/for-next
-    old: d30dfd74afdba6a016eefab3f4703c564916afba
-    new: 9e2e1d1b78ca6fef50c020bc69e4d3a1579d235c
+  - ref: refs/heads/kspp/tip/timers/core/additional
+    old: 25b42fa8f8a45d863f704bbfe3c79a46958cf4dc
+    new: 5ea22086ed42bef8dde93f45a42a3ace486eb788
