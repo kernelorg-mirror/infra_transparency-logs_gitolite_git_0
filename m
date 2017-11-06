@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 06 Nov 2017 10:38:56 -0000
-Message-Id: <160434358507.22617.3821268807749936547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Mon, 06 Nov 2017 10:47:29 -0000
+Message-Id: <160434358518.22617.6026008790012325538@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: 51f4f93c3795c9de4eaafedfecdd38677895944d
-    new: f458f0d2261846a9e65dad104308e52e3275c11f
+  - ref: refs/heads/perf/annotate
+    old: d526c8bd305ef5a537e6832be04250111271784d
+    new: 0000000000000000000000000000000000000000
