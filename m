@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Mon, 06 Nov 2017 19:32:27 -0000
-Message-Id: <160434359045.22617.10649223268763365647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/pacrunner
+Date: Mon, 06 Nov 2017 19:34:29 -0000
+Message-Id: <160434359052.22617.2110310099823615660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: holtmann
+repo: pub/scm/network/connman/pacrunner
 changes:
-  - ref: refs/heads/rseq/dev
-    old: d2b19fb1f4fecccfa82595374a8a2df70c01e335
-    new: afd6ed61f07a5f63dd3518117b701e5aa882273d
+  - ref: refs/heads/master
+    old: b0beaf9670a348d649ccca68ff8abc272da99210
+    new: 2e3cdfc97bcddbf2ca5dc5074a686348d40e55ad
