@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 06 Nov 2017 09:57:10 -0000
-Message-Id: <160434358456.22617.10383828042132625083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Mon, 06 Nov 2017 10:14:01 -0000
+Message-Id: <160434358468.22617.10332372957468038379@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/for-linus
-    old: f5ce817951f38023588b2b8308beca79abe20507
-    new: 9b7d869ee5a77ed4a462372bb89af622e705bfb8
-  - ref: refs/heads/for-next
-    old: 727dede0ba8afbd8d19116d39f2ae8d19d00033d
-    new: c985c4dbbb9577dd4cf188af766593dfaf6f6885
   - ref: refs/heads/master
-    old: 7063a002a2b53727bf483812e44087eced492db8
-    new: 51f4f93c3795c9de4eaafedfecdd38677895944d
+    old: cf37966751747727629fe51fd4a1d4edd8457c60
+    new: c9f3f813d462c72dbe412cee6a5cbacf13c4ad5e
