@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 06 Nov 2017 10:33:39 -0000
-Message-Id: <160434358490.22617.4074703816211672856@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+Date: Mon, 06 Nov 2017 10:35:38 -0000
+Message-Id: <160434358499.22617.15510363874392153558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
 changes:
-  - ref: refs/heads/m68k-queue
-    old: 8034d505da070ca05a6ba6453ff4491142cdc430
-    new: a40c6c01fe2dac22b93537cfe3d30fe7e276d84d
+  - ref: refs/heads/master
+    old: e226fb5affccca98c405de80527180224d93d251
+    new: b13b3cdfd758cd54a475f54b80d838297a023b5b
