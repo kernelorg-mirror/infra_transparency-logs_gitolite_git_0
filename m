@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Mon, 06 Nov 2017 15:42:30 -0000
-Message-Id: <160434358787.22617.5691794424348633862@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
+Date: Mon, 06 Nov 2017 15:44:15 -0000
+Message-Id: <160434358794.22617.8328639371223078845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
 changes:
-  - ref: refs/heads/staging-testing
-    old: 4b2d9fe8795074626a29579e9afeedd52f1eeb83
-    new: 262edc359d429488af243eb45e007d360a738211
+  - ref: refs/heads/master
+    old: 0be7fc7e08e7c6a5ec3837960d420e377380d1a8
+    new: 7558bd50201f0b21129a9a5c220c11cf3bfc6efe
