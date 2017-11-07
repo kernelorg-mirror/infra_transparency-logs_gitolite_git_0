@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gerg/m68knommu
-Date: Tue, 07 Nov 2017 04:16:28 -0000
-Message-Id: <160434359630.22617.3860309443822659707@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Tue, 07 Nov 2017 04:21:33 -0000
+Message-Id: <160434359642.22617.129102764041667381@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gerg
-repo: pub/scm/linux/kernel/git/gerg/m68knommu
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/for-next
-    old: a3f3490966f5bca1332343a9798a3ac6eb34e09b
-    new: c8b61d508986b7e77bab11f8252b67e6e2b9a7cc
+  - ref: refs/heads/4.15/scsi-queue
+    old: 1c356ec5e932c8d4c83d9782ab3c4164b6471d5d
+    new: 8653188763b56e0bcbdcab30cc7b059672c900ac
