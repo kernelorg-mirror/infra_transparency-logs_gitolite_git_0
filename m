@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Tue, 07 Nov 2017 00:57:18 -0000
-Message-Id: <160434359459.22617.14996124494868161314@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Tue, 07 Nov 2017 01:00:17 -0000
+Message-Id: <160434359467.22617.10933007487409575399@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/misc
-    old: f7b0acea7951ca21d8da74ee840dc83edbca95ba
-    new: f488f9043521f3d90ef28369afbd9c870024b561
+  - ref: refs/heads/dev
+    old: d7cf341a23815f422d4cbd6ddb286257748a0e96
+    new: e8ed90a6d9a478938ef967a474a5c2a398759f4d
