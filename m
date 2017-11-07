@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Tue, 07 Nov 2017 01:28:30 -0000
-Message-Id: <160434359520.22617.15050626104105370605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-kaiser
+Date: Tue, 07 Nov 2017 01:30:52 -0000
+Message-Id: <160434359532.22617.1543959517952095862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-kaiser
 changes:
-  - ref: refs/heads/watchdog-next
-    old: ce8a8b210be9159b1b38cd39003c71de96a9457d
-    new: 0a0fbbf3c29d77271792c8848bf633baeb01b04e
+  - ref: refs/heads/kaiser-414rc7-20171106
+    old: 0000000000000000000000000000000000000000
+    new: 8257a1ab2a5ceb81c8fa4dbfa83d0dc8a782d44a
