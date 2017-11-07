@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 07 Nov 2017 17:42:20 -0000
-Message-Id: <160434360621.22617.1358818802125693510@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Tue, 07 Nov 2017 18:35:06 -0000
+Message-Id: <160434360629.22617.4265251367996285973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/kspp/stack-protector/auto4
-    old: 92106bca92c259184d44639985de725c537b2584
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/usb-next
+    old: a0fea6027f19c62727315aba1a7fae75a9caa842
+    new: 0c3b34a569f83b281c4c0ef4542cf59d7b186a88
