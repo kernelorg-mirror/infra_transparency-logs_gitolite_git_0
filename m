@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Wed, 08 Nov 2017 19:26:48 -0000
-Message-Id: <160434362578.22617.3477455245333696306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Wed, 08 Nov 2017 19:56:25 -0000
+Message-Id: <160434362587.22617.11024333585086412404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/master
-    old: fbc3edf7d7731d7a22c483c679700589bab936a3
-    new: d6a2cf07f0c91e339d2c53f1e1ca6e731af2e72a
+  - ref: refs/tags/for-linux-next
+    old: a97d4b07ea04ef57768b87a2e4c7d33d473d180e
+    new: 0000000000000000000000000000000000000000
