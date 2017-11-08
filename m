@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
-Date: Wed, 08 Nov 2017 14:16:42 -0000
-Message-Id: <160434362170.22617.10749488784358623534@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Wed, 08 Nov 2017 14:18:57 -0000
+Message-Id: <160434362177.22617.7812607031460150695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ostr
-repo: pub/scm/linux/kernel/git/ostr/linux
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/for-linus-4.15
-    old: d99e5b8857ed8ca4a78f6e7adff529c518db0e07
-    new: 52847bb79b524c6f6c177d3247e824ad7487b31c
+  - ref: refs/heads/next
+    old: 00c747313e2ffe014820536b6e9e1f3b13938fdc
+    new: cd5c970146869ada73150bf499f681c8de9ae4bb
+  - ref: refs/heads/topic/ti
+    old: 05ec62a106a3b358cdc6ac41025b320dc2dbcb3f
+    new: 288e7560e4d3e259aa28f8f58a8dfe63627a1bf6
