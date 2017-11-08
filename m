@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 08 Nov 2017 05:32:31 -0000
-Message-Id: <160434361396.22617.7687448677216440513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 08 Nov 2017 05:39:54 -0000
+Message-Id: <160434361406.22617.4842276176201134341@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: 7fd078337201cf7468f53c3d9ef81ff78cb6df3b
-    new: b7e732fa3171318418524b776b841b4024933b2b
+  - ref: refs/tags/mlx5-fixes-2017-11-08
+    old: 0000000000000000000000000000000000000000
+    new: 192344f37c81211d4734f08454ebdd44965f0f93
