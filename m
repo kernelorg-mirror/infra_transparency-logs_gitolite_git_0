@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tyhicks/ecryptfs
-Date: Wed, 08 Nov 2017 17:45:29 -0000
-Message-Id: <160434362426.22617.13585087562404462100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Wed, 08 Nov 2017 18:13:10 -0000
+Message-Id: <160434362437.22617.257565118255537279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tyhicks
-repo: pub/scm/linux/kernel/git/tyhicks/ecryptfs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/next
-    old: 0695a3c744d851cc75d19cea9e63bc2f7dde836f
-    new: 4670269faba728683f7250319a65390946c028e3
+  - ref: refs/heads/tty-next
+    old: 9ce99a3a9284cfb8d45a7abc43346f880da338cc
+    new: 57f5d648c45c3d40a3257c06629c14fd53c383bc
