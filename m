@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Wed, 08 Nov 2017 22:59:51 -0000
-Message-Id: <160434362871.22617.13510056660806684583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Wed, 08 Nov 2017 23:17:45 -0000
+Message-Id: <160434362881.22617.7614535737462007487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 3c047f6e619b64a214baf23859741095e080f3f7
-    new: 36d6effb09b995a9efe2af022b541c1655174ceb
+  - ref: refs/heads/linus-master
+    old: fa389e220254c69ffae0d403eac4146171062d08
+    new: fbc3edf7d7731d7a22c483c679700589bab936a3
+  - ref: refs/heads/next-integrity
+    old: ab5348c9c23cd253f5902980d2d8fe067dc24c82
+    new: e5729f86a2987c9404f9b2fb494b9a6fc4412baf
+  - ref: refs/heads/next-testing
+    old: d6d80cb57be45fc1a7d08c30526ab81ae9e7bc3d
+    new: e5729f86a2987c9404f9b2fb494b9a6fc4412baf
