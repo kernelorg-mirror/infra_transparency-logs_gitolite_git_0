@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Wed, 08 Nov 2017 19:14:46 -0000
-Message-Id: <160434362508.22617.2845801675896722807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/chromeos
+Date: Wed, 08 Nov 2017 19:18:56 -0000
+Message-Id: <160434362516.22617.15324646506292963368@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/chromeos
 changes:
-  - ref: refs/heads/topic/rcar-genpd-wakeup-v3
+  - ref: refs/tags/chromeos-4.12__release/LinuxCore31
     old: 0000000000000000000000000000000000000000
-    new: 3b3afa0691b143440dd320ff0a97a9d204111eb8
+    new: 146885ddb54947688590d67f1ab44e764b11b1f3
