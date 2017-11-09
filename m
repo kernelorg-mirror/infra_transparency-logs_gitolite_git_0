@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Thu, 09 Nov 2017 21:09:09 -0000
-Message-Id: <160434365025.22617.9712026698707617583@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Thu, 09 Nov 2017 21:32:05 -0000
+Message-Id: <160434365039.22617.6895307463105563672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/f27
-    old: 6eaff13c04a396c4afd0626133a44d50c4c51389
-    new: 13e313761178cee8c449e08d8a827a2f51cc5119
-  - ref: refs/tags/kernel-4.13.12-300.fc27
+  - ref: refs/heads/staging-arch_v9
     old: 0000000000000000000000000000000000000000
-    new: 13e313761178cee8c449e08d8a827a2f51cc5119
+    new: fbe934d69eb7ed22b59514e9c1fe8871b8b198ec
