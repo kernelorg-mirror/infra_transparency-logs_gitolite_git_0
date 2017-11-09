@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Thu, 09 Nov 2017 16:43:42 -0000
-Message-Id: <160434364279.22617.11766554317137551165@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
+Date: Thu, 09 Nov 2017 16:46:07 -0000
+Message-Id: <160434364290.22617.9998338190883232725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
 changes:
-  - ref: refs/heads/dev.2017.11.08a
+  - ref: refs/heads/ieee802154-for-davem-2017-11-09
     old: 0000000000000000000000000000000000000000
-    new: 2b8ae38e13f1341d44eb9788407ca7c436f4cd10
+    new: 7558bd50201f0b21129a9a5c220c11cf3bfc6efe
