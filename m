@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Thu, 09 Nov 2017 20:55:17 -0000
-Message-Id: <160434364939.22617.15467413794026690262@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Thu, 09 Nov 2017 20:57:28 -0000
+Message-Id: <160434364954.22617.11898081840329485429@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/cflags-v4
-    old: 0000000000000000000000000000000000000000
-    new: 67fcc7f498711b893e52836cdde53ff932ff2c8c
+  - ref: refs/heads/for-next
+    old: 8743fab4a9b870fd6449c0724008ad3f94e954d7
+    new: 43ba1d61e0e5f493e529fd9db20dc8a6ee6d5899
