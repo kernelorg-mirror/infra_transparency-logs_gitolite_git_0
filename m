@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Thu, 09 Nov 2017 11:36:32 -0000
-Message-Id: <160434363873.22617.18202555299898045788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 09 Nov 2017 11:38:48 -0000
+Message-Id: <160434363884.22617.12653216595231230250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vudentz
-repo: pub/scm/bluetooth/bluez
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: 7ece89b0b6f1ef8b4d4ca132a5163c08a14c41e2
-    new: 4cf79541763cb02e2a553ed16c88bf1d13595eb4
+  - ref: refs/heads/irq/irqchip-4.15
+    old: 90af7c254ffb94b0df47bf6f613e3f3173df05d1
+    new: 666740fde412567aa0a8ea251ffee3004a6fa3a6
+  - ref: refs/tags/irqchip-4.15-3
+    old: 0000000000000000000000000000000000000000
+    new: 89994e81ad061f555e394b4a71f024d10f15b073
