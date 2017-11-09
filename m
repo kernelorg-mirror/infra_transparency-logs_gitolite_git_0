@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Thu, 09 Nov 2017 00:57:06 -0000
-Message-Id: <160434363271.22617.7813702542707747990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
+Date: Thu, 09 Nov 2017 01:14:42 -0000
+Message-Id: <160434363285.22617.8092656222841831370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: horms
+repo: pub/scm/utils/kernel/kexec/kexec-tools
 changes:
-  - ref: refs/heads/net-next
-    old: 844c37b423736bd9dff19cf548434b97079e3dc6
-    new: 8595cc40e96d3cddd311d3d562efc11fe5a23071
+  - ref: refs/heads/master
+    old: 9004e19ca2e7ac093ae08fbbcf00018a9a4a664c
+    new: 55ba8ff3787c9c489c3e8aaa684e1d9ab10ad8e2
