@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Thu, 09 Nov 2017 12:33:50 -0000
-Message-Id: <160434364005.22617.10170994096680243673@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
+Date: Thu, 09 Nov 2017 12:49:29 -0000
+Message-Id: <160434364016.22617.7013809964241533923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/mips
 changes:
-  - ref: refs/heads/for-4.15/wacom
-    old: 2f84723de7cdd031f293b900fecd68ddbec3feaa
-    new: 9e429d564926d3bca49907fa03031da705ad6f2c
-  - ref: refs/heads/for-next
-    old: 7f67f4c872a4df1d9e60f485be431875ccc1f5ed
-    new: b8b75698177a4e44b643aa7ec198370bb2d359d1
+  - ref: refs/heads/mips-next
+    old: d3a0b968186a7e197b7551e4d6080676372152ce
+    new: 0861aa1251c749bbec4ee124ee21660c2f263da4
