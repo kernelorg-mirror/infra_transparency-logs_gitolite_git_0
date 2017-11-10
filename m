@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 10 Nov 2017 18:13:09 -0000
-Message-Id: <160434366487.22617.8551424707599791758@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
+Date: Fri, 10 Nov 2017 18:21:11 -0000
+Message-Id: <160434366498.22617.3306135547026157545@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: dtor
+repo: pub/scm/linux/kernel/git/dtor/input
 changes:
-  - ref: refs/heads/pci/host-hv
-    old: a561849f17b4710f41f7b51ec5a7b63786041c46
-    new: 79aa801e899417a56863d6713f76c4e108856000
+  - ref: refs/heads/master
+    old: 8214d762fa9a6e6a5a1d97e1d6c54b2a3468eaec
+    new: 0145a7141e597e14c60f7561add76bea874768b2
+  - ref: refs/heads/next
+    old: 8214d762fa9a6e6a5a1d97e1d6c54b2a3468eaec
+    new: 0145a7141e597e14c60f7561add76bea874768b2
