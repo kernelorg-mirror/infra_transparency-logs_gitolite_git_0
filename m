@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 10 Nov 2017 09:01:15 -0000
-Message-Id: <160434365774.22617.144974986622843626@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Fri, 10 Nov 2017 09:04:32 -0000
+Message-Id: <160434365785.22617.3346539969980152376@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/rtc-next
-    old: 573e2bf05421d0dc69dc3c604f286b3473d2f2cd
-    new: 9a06da2ecc92a81e969bd8c3768f63b63cb02e80
+  - ref: refs/heads/master
+    old: b79c069a8ceb5a7520a4b1e98066851ca148e52a
+    new: 54985120a1c461b74f9510e5d730971f2a2383b1
