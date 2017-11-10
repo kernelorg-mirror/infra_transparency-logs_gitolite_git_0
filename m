@@ -1,28 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Fri, 10 Nov 2017 09:33:16 -0000
-Message-Id: <160434365801.22617.5568100837799972662@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 10 Nov 2017 09:36:45 -0000
+Message-Id: <160434365810.22617.17609661398061833995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.16
-    old: d8f2dffa985c00b5f74411a03c2a77f996a94a2d
-    new: 0ee033a861e3d2bc46aa8d33afb38104934f2d6d
-  - ref: refs/heads/devel
-    old: 5c8a349286c837f672a0313c9fd854c78b64bd05
-    new: ce17f313172b05ca21422a9b2c335808eef883cc
-  - ref: refs/heads/dt-for-v4.16
-    old: b34dcd386fbca3f14a4a313e3c057fc9423215d6
-    new: 1fabc9ff30d75d4e03d5290c080c49d52975906c
-  - ref: refs/tags/renesas-devel-20171110-v4.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: a84a5b2f0e940f95f6e9805a18bd23246d4be2c7
-  - ref: refs/heads/soc-for-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: 73e18b264e8b68b5cb450dd30050ac4edfd5a991
+  - ref: refs/heads/locking/core
+    old: b04db8e19fc2e9131524dec43057c1b96d5ba3ba
+    new: 5374b516af79988163a16ee5afb508dfe39348b0
+  - ref: refs/heads/x86/asm
+    old: 7980f029d05d8a3b4634aa6952e1ec51bce9431f
+    new: 91a6a6cfee8ad34ea4cc10a54c0765edfe437cdb
+  - ref: refs/heads/x86/platform
+    old: 376f3bcebdc999cc737d9052109cc33b573b3a8b
+    new: 418492ba40b2c2bbdaf1a169aac5b1673bde8189
+  - ref: refs/heads/x86/timers
+    old: b3270a5210229ee543339d34b74ba527f978c55b
+    new: 120fc3fbb7787fb70240190cc9c113d1f6523c42
