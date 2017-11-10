@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Fri, 10 Nov 2017 11:25:32 -0000
-Message-Id: <160434365959.22617.6434549745513777933@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Fri, 10 Nov 2017 11:35:15 -0000
+Message-Id: <160434365966.22617.1371874896840324592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
-  - ref: refs/heads/next
-    old: a2b83133339067c1b27f902e32506ab2871e2320
-    new: 95b110ab9a093b5baf3a72e51f71279368d618e2
+  - ref: refs/heads/master
+    old: abfa2b377f752a13e6caaa8c6c4add6ab9b71ba8
+    new: 1d9ddde12e3c9bab7f3d3484eb9446315e3571ca
