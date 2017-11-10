@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Fri, 10 Nov 2017 19:47:08 -0000
-Message-Id: <160434366625.22617.7970443884922065153@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 10 Nov 2017 20:31:33 -0000
+Message-Id: <160434366634.22617.13429084674483089006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-next
-    old: 97f0eb9f0fec0563c1c796d95123e871b8bb65c0
-    new: 0868b99c214a3d55486c700de7c3f770b7243e7c
+  - ref: refs/heads/for-4.15/dm
+    old: b93f980e5c9e057254d694c388daef774e717729
+    new: 11db86028d5cb7227111f0cf6e70e892e1c64419
