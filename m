@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Fri, 10 Nov 2017 16:13:36 -0000
-Message-Id: <160434366271.22617.17904987390084559870@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 10 Nov 2017 16:42:52 -0000
+Message-Id: <160434366283.22617.8485064032523564436@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 3a2c973203d1c593576b10463b209dffa932c0a3
-    new: 431968022246925a2375bfde17289241db9750fb
+  - ref: refs/heads/for-next
+    old: 478f8da0f7c95f847a02f8e3b808926c894e3830
+    new: 2d1d1da3d9cc387262193e83f0a96d753b040720
+  - ref: refs/heads/xfs-4.15-merge
+    old: 478f8da0f7c95f847a02f8e3b808926c894e3830
+    new: 2d1d1da3d9cc387262193e83f0a96d753b040720
