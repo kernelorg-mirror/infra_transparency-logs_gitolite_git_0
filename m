@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Fri, 10 Nov 2017 13:09:46 -0000
-Message-Id: <160434366114.22617.5412270198163287627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 10 Nov 2017 13:55:02 -0000
+Message-Id: <160434366123.22617.7030564625461113418@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
   - ref: refs/heads/master
-    old: 2798b80b385384d51a81832556ee9ad25d175f9b
-    new: b79c069a8ceb5a7520a4b1e98066851ca148e52a
+    old: 9a6a129f24cca28c72d84d4a2249aa1efe818add
+    new: 0f9f567303deccc3a225d5b8532a43868c1d430e
