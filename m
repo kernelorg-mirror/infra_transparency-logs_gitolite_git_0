@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 11 Nov 2017 17:36:44 -0000
-Message-Id: <160434367416.22617.13963981483128454982@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
+Date: Sat, 11 Nov 2017 17:49:25 -0000
+Message-Id: <160434367426.22617.2427419365163590088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: dhowells
+repo: pub/scm/linux/kernel/git/dhowells/linux-fs
 changes:
-  - ref: refs/heads/master
-    old: ca91659962303d4fd5211a5e4e13df5cbb11e744
-    new: b39545684a90ef3374abc0969d64c7bc540d128d
+  - ref: refs/heads/rxrpc-next
+    old: bc5e3a546d553e5223851fc199e69040eb70f68b
+    new: dcbefc30fbc2c1926bcecdd62579e3e107653d82
