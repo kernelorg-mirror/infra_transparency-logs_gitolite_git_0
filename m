@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Sat, 11 Nov 2017 01:23:28 -0000
-Message-Id: <160434366956.22617.11685263215075896970@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Sat, 11 Nov 2017 02:52:01 -0000
+Message-Id: <160434366964.22617.14357123509615211551@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: 7316dd328344aa8a1350254cf24c0bf35d5e6599
-    new: 9d58bbdf7865d0be560b77a4879ca2ad7b5479be
+    old: 8fbd167f7b494ecac6137b06ba81484a53569ba1
+    new: 7c961a704390cabfa4c2664a5c0c3f7a4e026ac4
