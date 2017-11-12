@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sun, 12 Nov 2017 17:28:45 -0000
-Message-Id: <160434367845.22617.3676127217868011451@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Sun, 12 Nov 2017 17:50:26 -0000
+Message-Id: <160434367852.22617.7043763016650983220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/renesas/iic-refactor
-    old: de00cc136db21deef505a4c0bd399c202bab23ae
-    new: 0f8d53d92a2e8a4bf7c7e04ebac27f5076e526e8
+  - ref: refs/heads/for-next
+    old: 909b27087ee2a3cd5de50640a7e29772e6d88daa
+    new: 7d8c430e7e2257c5c644a87fd188e18d079f5367
