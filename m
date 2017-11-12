@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Sun, 12 Nov 2017 01:17:04 -0000
-Message-Id: <160434367523.22617.10795425251330698081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+Date: Sun, 12 Nov 2017 01:20:16 -0000
+Message-Id: <160434367534.22617.13386370696402680838@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 3d60b325b1d86864745565848b00960b9634cb8b
-    new: 78b2cd9d3d537f49d82b084bef8ac656092af8f8
+  - ref: refs/heads/master
+    old: e9116b337d16808058453550362e7162fe096bab
+    new: 9d7651bcbe3ef24b6535c65aabfc35b8d4779fe1
