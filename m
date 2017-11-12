@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
-Date: Sun, 12 Nov 2017 21:06:08 -0000
-Message-Id: <160434367883.22617.221964652091232747@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
+Date: Sun, 12 Nov 2017 21:27:19 -0000
+Message-Id: <160434367890.22617.6432397601247763425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bp
-repo: pub/scm/linux/kernel/git/bp/bp
+user: jmorris
+repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/tags/edac_for_4.15
-    old: 0000000000000000000000000000000000000000
-    new: 6fa35d62978896a9ce7c0a5cfbb11583905aee0b
+  - ref: refs/heads/linus-master
+    old: fbc3edf7d7731d7a22c483c679700589bab936a3
+    new: bebc6082da0a9f5d47a1ea2edc099bf671058bd4
