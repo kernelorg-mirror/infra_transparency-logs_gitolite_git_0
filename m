@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sun, 12 Nov 2017 14:51:11 -0000
-Message-Id: <160434367803.22617.18258162769859601881@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 12 Nov 2017 15:43:56 -0000
+Message-Id: <160434367814.22617.6425004692764790403@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/renesas/iic-refactor
-    old: 0000000000000000000000000000000000000000
-    new: de00cc136db21deef505a4c0bd399c202bab23ae
+  - ref: refs/heads/master
+    old: 9d4942dd762d02c45ceabcf7e41d806f5399bcf3
+    new: a4d5e6716f4fe90f0d62d45b7781c97a42361edb
