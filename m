@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Mon, 13 Nov 2017 09:06:45 -0000
-Message-Id: <160434368642.22617.9073197251310935205@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 13 Nov 2017 09:07:24 -0000
+Message-Id: <160434368652.22617.1627511784136039750@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 0000000000000000000000000000000000000000
-    new: bebc6082da0a9f5d47a1ea2edc099bf671058bd4
+  - ref: refs/heads/x86-apic-for-linus
+    old: c6ef89421e236d75693ae968d80d44a52409889d
+    new: 141d3b1daacd11bdbd6fa74c2b163093e10d17ee
