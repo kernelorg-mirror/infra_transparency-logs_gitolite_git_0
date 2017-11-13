@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 13 Nov 2017 08:11:11 -0000
-Message-Id: <160434368380.22617.14556476636924396926@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Mon, 13 Nov 2017 08:17:20 -0000
+Message-Id: <160434368390.22617.15298177927259350628@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/devel
-    old: 9e9355bb2096c3a9e8baa2ff2e09ac43eeeadc72
-    new: 924d4db29f1237f9fe90a7439d2ee81837d282bd
-  - ref: refs/heads/for-next
-    old: 9e9355bb2096c3a9e8baa2ff2e09ac43eeeadc72
-    new: 924d4db29f1237f9fe90a7439d2ee81837d282bd
+  - ref: refs/heads/linux-3.16.y
+    old: e6a2ab837b00f1f0ccbc920537ca9fb653591dfd
+    new: 2447a018c3226c811528bb70024c6ffd83342a70
+  - ref: refs/heads/linux-3.2.y
+    old: fb71fde4183b062e2487b7f795d3d66554182046
+    new: 8518814021e098a07b305a3c98620fc414ac0f20
