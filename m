@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Mon, 13 Nov 2017 15:17:06 -0000
-Message-Id: <160434369378.22617.6509745206340959709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 13 Nov 2017 15:32:28 -0000
+Message-Id: <160434369392.22617.7044886173349229932@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/liblockdep-fixes
-    old: f06d5e5f0da293daec46bf2ad38524b78832bafb
-    new: befac38841f5e2b38815aa55185a123fc4f8d054
+  - ref: refs/heads/misc
+    old: f488f9043521f3d90ef28369afbd9c870024b561
+    new: 5fd6ed0914a99281b6ccc9e6a8240815790508b1
