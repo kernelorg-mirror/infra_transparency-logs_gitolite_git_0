@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/chrisl/sparse
-Date: Mon, 13 Nov 2017 14:22:04 -0000
-Message-Id: <160434369241.22617.10793816079123439434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Mon, 13 Nov 2017 14:41:41 -0000
+Message-Id: <160434369253.22617.16804378047601276936@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/chrisl/sparse
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/pseudo-sized-value-v2
-    old: 0000000000000000000000000000000000000000
-    new: 5e733ee233920149b88698185032b7799b731548
+  - ref: refs/heads/emulator-source
+    old: b282e834c355dd107579de08081d629ef35b6751
+    new: 491ecb91b16bdfcedf96eabc8863cd2a5508f897
