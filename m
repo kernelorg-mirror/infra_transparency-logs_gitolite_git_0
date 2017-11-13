@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Mon, 13 Nov 2017 17:50:02 -0000
-Message-Id: <160434369641.22617.17414805669375223371@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Mon, 13 Nov 2017 17:51:23 -0000
+Message-Id: <160434369650.22617.5420770488716367631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/master
-    old: bebc6082da0a9f5d47a1ea2edc099bf671058bd4
-    new: 1e19bded7f5d5152b7f53ee7356241ecb18905b0
+  - ref: refs/heads/rseq/dev
+    old: 78b2cd9d3d537f49d82b084bef8ac656092af8f8
+    new: cabbe9f6dbcfff73dd496f554c15079299708e78
