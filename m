@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 13 Nov 2017 07:19:34 -0000
-Message-Id: <160434368254.22617.8985628869235403092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Mon, 13 Nov 2017 07:23:18 -0000
+Message-Id: <160434368262.22617.5168111388583806227@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/locking-core-for-linus
-    old: edc2988c548db05e33b921fed15821010bc74895
-    new: 450cbdd0125cfa5d7bbf9e2a6b6961cc48d29730
+  - ref: refs/heads/for-next/usercopy
+    old: be53cdda2fddf08392faf85f41e1d1581d9f9c70
+    new: 3889a28c449c01cebe166e413a58742002c2352b
