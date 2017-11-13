@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 13 Nov 2017 23:09:48 -0000
-Message-Id: <160434370247.22617.10688855674443064060@gitolite.kernel.org>
+Date: Mon, 13 Nov 2017 23:22:30 -0000
+Message-Id: <160434370258.22617.8922745921141156188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,11 +12,11 @@ user: sashal
 repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
   - ref: refs/heads/for-greg-3.18
-    old: c89f7e1e746cca9cb15992af92d36347e5e7150e
-    new: a75894d8bede0bb64e600dccbc92066039125c93
+    old: a75894d8bede0bb64e600dccbc92066039125c93
+    new: 13697168807a5e43d3b36e1f54543b2587390146
   - ref: refs/heads/for-greg-4.4
-    old: 714af4a25b786e43383392f0b531ec86eda2c7fe
-    new: b1e31cf80c2a33f224a47b7229ca022c404328c9
+    old: b1e31cf80c2a33f224a47b7229ca022c404328c9
+    new: 550901312f14af3200f0214898e2e60e1f1ced9d
   - ref: refs/heads/for-greg-4.9
-    old: ed6f270cf6adaa5d0e2dd59b5731a734624dd8b5
-    new: ec5d85397c0cceda33930a7460dfe225d8e34a69
+    old: ec5d85397c0cceda33930a7460dfe225d8e34a69
+    new: f134fbccc62490b9f467de821510bef1312dd19c
