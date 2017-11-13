@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/fscrypt
-Date: Mon, 13 Nov 2017 01:14:46 -0000
-Message-Id: <160434368013.22617.1028866928661062121@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 13 Nov 2017 01:14:53 -0000
+Message-Id: <160434368023.22617.16899316858474862473@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/fscrypt
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/tags/fscrypt-for-linus
-    old: 0000000000000000000000000000000000000000
-    new: 4b185f0f0e6df08cd7830c5754b4228d508f7d5b
+  - ref: refs/heads/master
+    old: 07842561a873e8f25272bcebe7f6c7f1af7c1a2d
+    new: 338d182fa542b3ca05456ad1ce9cebe6580083b1
