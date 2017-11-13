@@ -1,28 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Mon, 13 Nov 2017 11:46:29 -0000
-Message-Id: <160434368892.22617.16494252625929703837@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 13 Nov 2017 11:47:43 -0000
+Message-Id: <160434368901.22617.15515243485167894083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/v4.14-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6653fe5d1e2bf528bde9b86658eb31ab039ad60b
-  - ref: refs/tags/v4.14-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cbbcc7e4ec6e68930eb608960dae4159d5aaa0a3
-  - ref: refs/tags/v4.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0242b86da86562ca68d816dc7a7ebb6dafff0fe5
-  - ref: refs/tags/v4.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: b60ed69f0d467074fba635278de2df54daf43d3b
-  - ref: refs/tags/v4.14
-    old: 0000000000000000000000000000000000000000
-    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
+  - ref: refs/heads/for-list/new_arm_scmi
+    old: fe4cb89267952ff664fc8b6686cb57e43034b293
+    new: b2cdd6034ec131f0222adce2afdfa51634fa17e5
