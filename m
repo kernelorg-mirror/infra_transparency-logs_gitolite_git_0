@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 13 Nov 2017 11:55:51 -0000
-Message-Id: <160434368948.22617.16967329529832120663@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 13 Nov 2017 12:09:13 -0000
+Message-Id: <160434368957.22617.7599029783511577714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/v4.14/scmi
-    old: 28d6ed317a76853f5528eb410b277ae938964d9f
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/spi-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: ecfb366c121bce6c257f544b0fa6950c4181a638
