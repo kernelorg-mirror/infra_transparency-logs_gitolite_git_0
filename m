@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 13 Nov 2017 18:45:44 -0000
-Message-Id: <160434369716.22617.8295967967292133938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Mon, 13 Nov 2017 18:52:07 -0000
+Message-Id: <160434369726.22617.3797582812432713045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/heads/master
-    old: be0e9309d91290cb8bbc235da2d0afa54de200b1
-    new: a46dde82700c256cb7dd5ab5b422feccd1205d6b
+  - ref: refs/heads/topic/rcar-genpd-wakeup-broken
+    old: 0000000000000000000000000000000000000000
+    new: b7e1a882e937b1fe9b2ac49f30dfa930427ce9bb
