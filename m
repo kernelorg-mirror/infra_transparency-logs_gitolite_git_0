@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Mon, 13 Nov 2017 17:51:23 -0000
-Message-Id: <160434369650.22617.5420770488716367631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
+Date: Mon, 13 Nov 2017 18:10:47 -0000
+Message-Id: <160434369659.22617.5396608190248127514@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: shemminger
+repo: pub/scm/linux/kernel/git/shemminger/iproute2
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 78b2cd9d3d537f49d82b084bef8ac656092af8f8
-    new: cabbe9f6dbcfff73dd496f554c15079299708e78
+  - ref: refs/heads/master
+    old: 0c7d651b38d6ad5a2538aef21560cad6fe90f683
+    new: 212b52299e90a369373b9e38924b9492df695559
