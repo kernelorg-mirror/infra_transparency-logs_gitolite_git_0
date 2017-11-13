@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
-Date: Mon, 13 Nov 2017 08:21:02 -0000
-Message-Id: <160434368432.22617.5752068965237045236@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 13 Nov 2017 08:25:00 -0000
+Message-Id: <160434368439.22617.5219454374215771050@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhocko
-repo: pub/scm/linux/kernel/git/mhocko/mm
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/auto-latest
-    old: 43b8b63730dbf75289f39f4b296c65cdb6ed7bce
-    new: 8b4e44fa5959029ee55ed980a6bcc8ee1f602c83
-  - ref: refs/heads/since-4.13
-    old: 43b8b63730dbf75289f39f4b296c65cdb6ed7bce
-    new: 8b4e44fa5959029ee55ed980a6bcc8ee1f602c83
+  - ref: refs/heads/x86-boot-for-linus
+    old: 0982adc746736a313dac9cb8cc936ca51ca3741a
+    new: 6c3b56b1973083e2bb4e87eb90ea5368455706dc
