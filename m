@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 13 Nov 2017 11:46:23 -0000
-Message-Id: <160434368883.22617.7655980013965512395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 13 Nov 2017 11:46:29 -0000
+Message-Id: <160434368892.22617.16494252625929703837@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-list/fw_of_init
-    old: 8619c5d9642549da28614e7ce7861824a0e53611
-    new: ab7b8646a4e6b850b446ba7e88c9105041865e2c
+  - ref: refs/tags/v4.14-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 6653fe5d1e2bf528bde9b86658eb31ab039ad60b
+  - ref: refs/tags/v4.14-rc6
+    old: 0000000000000000000000000000000000000000
+    new: cbbcc7e4ec6e68930eb608960dae4159d5aaa0a3
+  - ref: refs/tags/v4.14-rc7
+    old: 0000000000000000000000000000000000000000
+    new: 0242b86da86562ca68d816dc7a7ebb6dafff0fe5
+  - ref: refs/tags/v4.14-rc8
+    old: 0000000000000000000000000000000000000000
+    new: b60ed69f0d467074fba635278de2df54daf43d3b
+  - ref: refs/tags/v4.14
+    old: 0000000000000000000000000000000000000000
+    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
