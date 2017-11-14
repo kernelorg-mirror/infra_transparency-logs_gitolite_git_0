@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 14 Nov 2017 12:42:38 -0000
-Message-Id: <160434371247.22617.8960054685608705773@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Tue, 14 Nov 2017 12:42:34 -0000
+Message-Id: <160434371258.22617.15466317766507373766@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/rdma-next
-    old: 19a0380414442a0fbe05cffcc5745c9acd274a63
-    new: 2e37d2f1a5b69753ee40e66818e650b3b0627042
+  - ref: refs/heads/testing/next
+    old: 199111912263fa6fa3d3c1599bd4063db2612362
+    new: 1d0dc93aa6711300bd450b5866edce0038f4e8f6
