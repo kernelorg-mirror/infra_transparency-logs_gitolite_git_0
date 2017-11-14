@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-kaiser
-Date: Tue, 14 Nov 2017 18:00:20 -0000
-Message-Id: <160434371846.22617.7992555181609562910@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 14 Nov 2017 18:02:56 -0000
+Message-Id: <160434371856.22617.15159088394813509241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-kaiser
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
   - ref: refs/heads/master
-    old: 15f859ae5c43c7f0a064ed92d33f7a5bc5de6de0
-    new: 68ebe3cbe786a954481d6ded0dc83f7d551640bf
+    old: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+    new: bebc6082da0a9f5d47a1ea2edc099bf671058bd4
