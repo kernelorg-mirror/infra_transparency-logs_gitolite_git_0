@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Wed, 15 Nov 2017 01:19:58 -0000
-Message-Id: <160434372543.22617.12885066193240757431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Wed, 15 Nov 2017 02:05:09 -0000
+Message-Id: <160434372551.22617.16359198881745288907@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/tags/v4.14-rseq-20171114.1
-    old: 0000000000000000000000000000000000000000
-    new: ff0b396f9b257b398a13da668c69ed6c8a78677c
+  - ref: refs/heads/bleeding-edge
+    old: a0645472ec3bbbeea13afc814363429e9ab98857
+    new: cab64e50ff45361a95f13c228ccb8a63030a79ce
