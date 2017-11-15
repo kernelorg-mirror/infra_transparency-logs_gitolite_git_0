@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 15 Nov 2017 14:24:39 -0000
-Message-Id: <160434373179.22617.1975086562962757851@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 15 Nov 2017 14:32:14 -0000
+Message-Id: <160434373187.22617.16107214849994252702@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
   - ref: refs/heads/for-next
-    old: d0920a9cd7e735c429c510b523a100db82c937a1
-    new: 37cb8e1f8e10c6e9bd2a1b95cdda0620a21b0551
+    old: 7755daf5e7e82499a4cdd7c2ad2be2578cc1df20
+    new: f83e2ae2606b3754a5b9dfe9dd792c453698df6c
