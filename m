@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Wed, 15 Nov 2017 21:24:08 -0000
-Message-Id: <160434373775.22617.16088243514989677151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ostr/linux
+Date: Wed, 15 Nov 2017 21:28:35 -0000
+Message-Id: <160434373783.22617.13235433215226555083@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: ostr
+repo: pub/scm/linux/kernel/git/ostr/linux
 changes:
-  - ref: refs/heads/master
-    old: 5eb1f480d89e7abbcb8efa53de8013899261fcc8
-    new: 1e1d8b702cd4fbd2cec9557e68ebac09a343ba3b
+  - ref: refs/heads/for-linus-4.15
+    old: ffe15f83ef856ba451e99c41b07d46763bd72a0f
+    new: 1e4385c823ad6b824f5f910d117ae1c95389f034
