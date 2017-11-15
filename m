@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Wed, 15 Nov 2017 21:28:44 -0000
-Message-Id: <160434373792.22617.17303859441080418807@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Wed, 15 Nov 2017 21:29:10 -0000
+Message-Id: <160434373800.22617.9527690613990413813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/perf-detached-shmem-wip
-    old: b827bdd496fd94127e06742eed43eb4ccb460768
-    new: 566577d33d7321ed4d289017863af9f46fa1237a
+  - ref: refs/heads/linux-next
+    old: ffe15f83ef856ba451e99c41b07d46763bd72a0f
+    new: 1e4385c823ad6b824f5f910d117ae1c95389f034
