@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 15 Nov 2017 16:08:41 -0000
-Message-Id: <160434373345.22617.12096862189639661816@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 15 Nov 2017 16:15:11 -0000
+Message-Id: <160434373355.22617.18309527779825875408@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/tags/asoc-fix-v4.14-intel-kconfig
-    old: 0000000000000000000000000000000000000000
-    new: cc6e3c4233cf513bc11a053280d3c62aa0ae3c7c
+  - ref: refs/heads/master
+    old: 3e0f34343cf4c4dfb8564c0605684dea16646a68
+    new: 53b047bb864f554498029a99e4fc4cd96cfa912b
