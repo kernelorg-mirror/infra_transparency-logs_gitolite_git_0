@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 15 Nov 2017 14:42:00 -0000
-Message-Id: <160434373206.22617.6004611354171585083@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 15 Nov 2017 14:46:33 -0000
+Message-Id: <160434373217.22617.18215481605345785523@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/tags/pci-v4.15-changes
-    old: 0000000000000000000000000000000000000000
-    new: a1fc4d915a2facee29c4c4b8f98e45ca0aa46653
+  - ref: refs/heads/renesas/topic/mmc-delay-refactor
+    old: fcf843231db985d941e71bd5ad78ddae1a595282
+    new: 34f7ebd167e4c426fa89d394c87a0d171fb70a02
