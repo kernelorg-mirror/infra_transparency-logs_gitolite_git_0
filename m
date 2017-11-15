@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Wed, 15 Nov 2017 17:13:00 -0000
-Message-Id: <160434373522.22617.11138775110873704575@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Wed, 15 Nov 2017 17:18:10 -0000
+Message-Id: <160434373529.22617.16924772578290857357@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/slab-priority
-    old: 2ee5807d565639ecc3487b826bb50ec64ca96b07
-    new: bd319083ec02fd19b9f3522935d3c6c0528e1864
+  - ref: refs/heads/master
+    old: 132fe773189bc6ee5aaa6991acf5a8af68f44455
+    new: 698082d04a8f61f028f4cd501b01681f101a671b
