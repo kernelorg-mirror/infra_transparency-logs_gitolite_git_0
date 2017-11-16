@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/afaerber/linux-actions
-Date: Thu, 16 Nov 2017 13:47:39 -0000
-Message-Id: <160434374487.22617.18397872161590067024@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 16 Nov 2017 13:54:34 -0000
+Message-Id: <160434374497.22617.939720283012627247@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: afaerber
-repo: pub/scm/linux/kernel/git/afaerber/linux-actions
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next
-    old: e707b3fe4814cfed9caef799fac53e87f4519825
-    new: 12742bb85a7352d2493a19272c899d5d720d4a06
+  - ref: refs/heads/queue
+    old: ac64bffc2e69507c0986d559db0a4662a933d8c3
+    new: 466233f1dc4e1d9730196e4d8ca4fb67b7f67494
