@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 16 Nov 2017 16:39:37 -0000
-Message-Id: <160434374809.22617.2750141028293156515@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 16 Nov 2017 16:49:53 -0000
+Message-Id: <160434374816.22617.8198417866033137631@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/pci
-    old: b948bb55dac527ae6b0c5e6dc69d00866a3a6fee
-    new: f865da7c369fa00b2ccaf6bce158ad2701b2a27c
-  - ref: refs/tags/for_autotest
-    old: f382dfa5af1a02bd4ddccc4d540e620a3c3040ce
-    new: b9953aee5c16540836c901a45404a24893438a5c
-  - ref: refs/tags/for_autotest_next
-    old: f382dfa5af1a02bd4ddccc4d540e620a3c3040ce
-    new: b9953aee5c16540836c901a45404a24893438a5c
-  - ref: refs/tags/for_upstream
-    old: f382dfa5af1a02bd4ddccc4d540e620a3c3040ce
-    new: b9953aee5c16540836c901a45404a24893438a5c
+  - ref: refs/heads/dm-4.15
+    old: 914d7a7f29d5b6ff3fe88ed905ff8a228a241a11
+    new: 4d13328c9201aa396da611978b1cec2b81453b8d
