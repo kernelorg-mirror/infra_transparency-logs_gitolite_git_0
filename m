@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 16 Nov 2017 09:04:20 -0000
-Message-Id: <160434374160.22617.9630927506794386128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+Date: Thu, 16 Nov 2017 09:51:08 -0000
+Message-Id: <160434374168.22617.13097955209358232164@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
 changes:
-  - ref: refs/heads/hwmon
-    old: 6dcf2fb5e8db3704f50af1f198256cb4e2453f8b
-    new: 7adce422dd90bd673ef5c4da32c896bf740e3277
+  - ref: refs/tags/pinctrl-v4.15-1
+    old: 0000000000000000000000000000000000000000
+    new: 3cc4ed3f94e183c87f819e1b6266a8cbe5b425e7
