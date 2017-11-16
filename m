@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Thu, 16 Nov 2017 14:40:17 -0000
-Message-Id: <160434374640.22617.5939814005584213618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Thu, 16 Nov 2017 14:42:47 -0000
+Message-Id: <160434374647.22617.11601718583469815672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: ostr
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/TODO-ppc-fixes
-    old: 0000000000000000000000000000000000000000
-    new: f2ebfe4154315d7fcc6c226db99fd47969ca6023
+  - ref: refs/heads/for-linus-4.15
+    old: ffe15f83ef856ba451e99c41b07d46763bd72a0f
+    new: 646d944c2ef5a3b298c4e150494c71b9272d8b47
