@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Thu, 16 Nov 2017 16:54:15 -0000
-Message-Id: <160434374883.22617.9670478250819854038@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 16 Nov 2017 16:56:12 -0000
+Message-Id: <160434374891.22617.18025598417530259853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 76c18c98680a869240ab578446bc76e128a544e8
-    new: b56a94bc0f5f5fa9c5dc2e4dc7d15fafec723c76
+  - ref: refs/tags/armsoc-drivers
+    old: d2bfbc523e925c660438dc01659e8ea6f8b8cd4d
+    new: 054bcb542807b9609ac054a15d7e72400be4eef4
+  - ref: refs/tags/armsoc-soc
+    old: 22644e726a06849592100fc780fbeefc77d170b9
+    new: f96d6554232314baafb0b84bbcbf7094e28c4c3d
