@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Thu, 16 Nov 2017 23:54:58 -0000
-Message-Id: <160434375748.22617.4599757778548543336@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dborkman/bpf
+Date: Thu, 16 Nov 2017 23:57:42 -0000
+Message-Id: <160434375759.22617.14409167590347997813@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: dborkman
+repo: pub/scm/linux/kernel/git/dborkman/bpf
 changes:
-  - ref: refs/heads/master
-    old: 9d58bbdf7865d0be560b77a4879ca2ad7b5479be
-    new: 08890dcd7cc77b5d776768775484ed60fc23f08e
+  - ref: refs/heads/sch_bpf
+    old: 0000000000000000000000000000000000000000
+    new: 392e3030f35dde83d72b3fe9d527714fe0630a84
