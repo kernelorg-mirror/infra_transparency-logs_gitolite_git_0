@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Thu, 16 Nov 2017 21:50:40 -0000
-Message-Id: <160434375505.22617.6377864159429198604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 16 Nov 2017 21:51:43 -0000
+Message-Id: <160434375517.22617.9374058265557178792@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/v4.14
-    old: 0000000000000000000000000000000000000000
-    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
-  - ref: refs/tags/v4.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: b60ed69f0d467074fba635278de2df54daf43d3b
+  - ref: refs/tags/armsoc-drivers
+    old: 054bcb542807b9609ac054a15d7e72400be4eef4
+    new: eea52240685a9761fdbbd13fa4aafa4f70b0d53a
+  - ref: refs/tags/armsoc-soc
+    old: f96d6554232314baafb0b84bbcbf7094e28c4c3d
+    new: 6231a1158d6dec50978ee18865f5001bb30a86d5
