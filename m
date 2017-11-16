@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Thu, 16 Nov 2017 18:23:59 -0000
-Message-Id: <160434375054.22617.9185410898934329288@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Thu, 16 Nov 2017 18:27:04 -0000
+Message-Id: <160434375062.22617.3130033947715555716@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 9090c13e9053bef80879a074f2f8d6c8d97af193
-    new: 3214f2cc6884d8840f1823cff7a01e8bd421f8f9
+  - ref: refs/tags/for-linus-4.15-rc1-tag
+    old: 0000000000000000000000000000000000000000
+    new: e63e45ff16c84f3cb6f41ca10adfca3cf015f71c
