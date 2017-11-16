@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/perfbook
-Date: Thu, 16 Nov 2017 01:46:10 -0000
-Message-Id: <160434373921.22617.6905330418515224107@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 16 Nov 2017 01:48:40 -0000
+Message-Id: <160434373930.22617.2594613573850556996@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/perfbook
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/master
-    old: 4532ec2660b180eb967ee39b17c119ed90d802a8
-    new: 5e0f9ef13d3ff13b43a9933457ff10fb41273d13
+  - ref: refs/tags/v4.14
+    old: 0000000000000000000000000000000000000000
+    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
