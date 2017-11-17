@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 17 Nov 2017 17:37:41 -0000
-Message-Id: <160434376866.22617.9275609565329309618@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Fri, 17 Nov 2017 17:48:07 -0000
+Message-Id: <160434376877.22617.8008636183127294094@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/master
-    old: 52f842a571f5f5bf72338a3a1aab2dba49fd14dc
-    new: 1445a0ff3d98396d9fa3ed9265a7b6c797c10d2f
+  - ref: refs/tags/linux-cpupower-4.15-rc2
+    old: 8231a7d35bef23492dc63282fa835755b01def32
+    new: 6a3448007ed9da7f2bf588ba7178bc0a8eb5eaa8
