@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Fri, 17 Nov 2017 13:09:50 -0000
-Message-Id: <160434376382.22617.16137825248797387066@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Fri, 17 Nov 2017 13:49:06 -0000
+Message-Id: <160434376389.22617.2096202463938608196@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 3aabf94c2d95fe465d5fa8590113d1c1f7d8333d
-    new: c2432466f583cb719b35a41e757da587d9ab1d00
-  - ref: refs/heads/for-next
-    old: 3aabf94c2d95fe465d5fa8590113d1c1f7d8333d
-    new: c2432466f583cb719b35a41e757da587d9ab1d00
-  - ref: refs/heads/master
-    old: 4d5c6a7087b654be847137ad117df661789f13da
-    new: a8f3c97c8594ad0d47a470291a55ba5ee69f09c6
+  - ref: refs/tags/locks-v4.15-1
+    old: 0000000000000000000000000000000000000000
+    new: d858c3830ea29d9f9bc3716d4be78cb848a90928
