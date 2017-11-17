@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
-Date: Fri, 17 Nov 2017 15:48:21 -0000
-Message-Id: <160434376652.22617.10727967043100652834@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 17 Nov 2017 15:48:49 -0000
+Message-Id: <160434376658.22617.15926035345644289759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: josef
-repo: pub/scm/linux/kernel/git/josef/btrfs-next
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/bpf-override-return
-    old: 7c592a905b4a27fec74fb1ff2330940c1393615d
-    new: 9d789a052c0b5d31c2c3c0614b1450051508836c
+  - ref: refs/tags/linux-kselftest-4.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 49611e4904ccb8e2394d459ee59b0196f3fcb38d
