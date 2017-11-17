@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
-Date: Fri, 17 Nov 2017 18:59:15 -0000
-Message-Id: <160434377077.22617.3206755254638203380@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 17 Nov 2017 19:00:03 -0000
+Message-Id: <160434377084.22617.670098094265174760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-cip
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 5a0d157b6153b462eabd8afcf827877e885336b9
-    new: 94e27e1f565ba7790a67796f4e2630861497a476
+  - ref: refs/heads/perf/core
+    old: c586a541a4c99cbc8932bfaa22b25f467bee8ebf
+    new: 05d3f1a1d5a3d37ca4b591d5524f5a5b159d0564
