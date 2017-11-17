@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 17 Nov 2017 18:32:38 -0000
-Message-Id: <160434376998.22617.9761316143632833855@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zwisler/xfsprogs-dev
+Date: Fri, 17 Nov 2017 18:32:48 -0000
+Message-Id: <160434377009.22617.13149372004211613034@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: zwisler
+repo: pub/scm/linux/kernel/git/zwisler/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: cf9b0772f2e410645fece13b749bd56505b998b8
-    new: a3841f94c7ecb3ede0f888d3fcfe8fb6368ddd7a
+  - ref: refs/heads/map_sync
+    old: 0000000000000000000000000000000000000000
+    new: cd300abd41af8ec2e10e95a132f075a2dca3ec8b
