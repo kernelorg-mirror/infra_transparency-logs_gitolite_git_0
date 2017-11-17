@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/backports/backports
-Date: Fri, 17 Nov 2017 09:49:28 -0000
-Message-Id: <160434376206.22617.10935085877508466946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Fri, 17 Nov 2017 10:09:25 -0000
+Message-Id: <160434376217.22617.5719465523382339251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/backports/backports
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/master
-    old: 2697a217cace11c3e97f51a9e2e9bc55eb29c2b4
-    new: 1d8cc151d365582b42be00af776270b834a7a37d
+  - ref: refs/heads/topic/sof-v4.14
+    old: 96f6f47dbf6c2b46980f4dec3c3cc93a8124039e
+    new: 09112f96c3cee59d3746f36a4073e9a651919e9c
