@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 17 Nov 2017 17:16:52 -0000
-Message-Id: <160434376780.22617.10207209479773023728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 17 Nov 2017 17:19:24 -0000
+Message-Id: <160434376790.22617.9705505099219852812@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/sn/openssl-asm
-    old: e0a5f1d9ebd846d5d1ed05daed237247a9d519a1
-    new: 920235998f44657e93dd4f382e1adc7aa2f49559
+  - ref: refs/tags/trace-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: bfc65c45a15c14e001d43c3d4d1329a475a371a8
