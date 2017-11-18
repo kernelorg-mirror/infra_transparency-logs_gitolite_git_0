@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc
-Date: Sat, 18 Nov 2017 02:54:00 -0000
-Message-Id: <160434377571.22617.7836164924751242139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sat, 18 Nov 2017 03:21:25 -0000
+Message-Id: <160434377578.22617.13125074130410825819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 23198ddffb6cddb5d5824230af4dd4b46e4046a4
-    new: 70f3c8b7c2e7ebcdde8354da004872e7c9184e97
+  - ref: refs/tags/hwmon-for-linus-v4.15-take2
+    old: 0000000000000000000000000000000000000000
+    new: c40f4fdfb7b4c0cff29441d8cb8c30e58b6a8c04
