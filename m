@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Sat, 18 Nov 2017 00:33:45 -0000
-Message-Id: <160434377506.22617.18408521859006568781@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sat, 18 Nov 2017 01:37:18 -0000
+Message-Id: <160434377516.22617.3821482682035076212@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/locks-next
-    old: 3b9f8ed25dbe5f858b1331588929f2a766aef55f
-    new: 4d2dc2cc766c3b51929658cacbc6e34fc8e242fb
+  - ref: refs/heads/master
+    old: 58fedcade126c16cf466a0dd1bc59312e1a6b6f1
+    new: 461ee7f3286dd50be4726606819c4228bc485a17
