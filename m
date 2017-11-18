@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Sat, 18 Nov 2017 00:13:54 -0000
-Message-Id: <160434377497.22617.11797960793249762619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Sat, 18 Nov 2017 00:33:45 -0000
+Message-Id: <160434377506.22617.18408521859006568781@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/master
-    old: d8b6e735eefde7e1fa65a4bf476b4849eea33475
-    new: 1f5ad3c8464d801b85e6f0365ecdedb909a71f85
+  - ref: refs/heads/locks-next
+    old: 3b9f8ed25dbe5f858b1331588929f2a766aef55f
+    new: 4d2dc2cc766c3b51929658cacbc6e34fc8e242fb
