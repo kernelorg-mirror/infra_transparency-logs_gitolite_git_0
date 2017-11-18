@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 18 Nov 2017 16:39:00 -0000
-Message-Id: <160434377962.22617.4535939471125096439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hubcap/linux
+Date: Sat, 18 Nov 2017 18:04:35 -0000
+Message-Id: <160434377969.22617.11101011626038802533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: hubcap
+repo: pub/scm/linux/kernel/git/hubcap/linux
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 68b69b792050ff61fe40db48c66948a0629a6f6e
-    new: 9ac7482dbcda3921923ddf9da21708fa5d82590e
+  - ref: refs/heads/for-next
+    old: 0b08273c8ab7e688832120c4817b1adfdc56e231
+    new: db0267e7afc72e04d92b845a00928e39be211d6a
