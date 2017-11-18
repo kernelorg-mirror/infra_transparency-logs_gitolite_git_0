@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Sat, 18 Nov 2017 12:23:32 -0000
-Message-Id: <160434377868.22617.7844858599567152437@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Sat, 18 Nov 2017 13:33:56 -0000
+Message-Id: <160434377881.22617.9617717682305502940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/locks-next
-    old: 4d2dc2cc766c3b51929658cacbc6e34fc8e242fb
-    new: 1deab8ce2c91e3b16563b7a7ea150f82334262ec
+  - ref: refs/heads/virtio-vfc.v2
+    old: 0000000000000000000000000000000000000000
+    new: 6286ff13961316a5e8ecca3caafabef53ea08c02
