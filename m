@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Sat, 18 Nov 2017 20:31:29 -0000
-Message-Id: <160434378010.22617.1276296922464898972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Sat, 18 Nov 2017 20:54:19 -0000
+Message-Id: <160434378017.22617.1565221120459016587@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: egrumbach
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
-  - ref: refs/heads/for-4.16
-    old: 754c912c212359e3458f53dbb0fd76239f24ed28
-    new: bb87724ffc009a66849eb6167044d9e45d61e840
+  - ref: refs/heads/master
+    old: 23a2b023930de08c86878567714aa1beea092930
+    new: 9d203aa38ccc14976d61c8de50fa83f59490c71c
