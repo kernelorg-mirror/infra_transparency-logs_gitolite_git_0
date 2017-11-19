@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rw/uml
-Date: Sun, 19 Nov 2017 20:46:57 -0000
-Message-Id: <160434378710.22617.9494285037322928998@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Sun, 19 Nov 2017 21:08:50 -0000
+Message-Id: <160434378720.22617.2098661202039416303@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rw
-repo: pub/scm/linux/kernel/git/rw/uml
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/linux-next
-    old: 6d20e6b235aad0be463b23588093b079362bb2e4
-    new: aad882d0438793a155caf6babcfa22dee9f08608
+  - ref: refs/heads/x86/entry_stack
+    old: 6efed6444640841a6fc92730d19b8c104e498220
+    new: abae1c6d88d7429113a29681c6d5069386416b64
