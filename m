@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Sun, 19 Nov 2017 02:32:57 -0000
-Message-Id: <160434378084.22617.13605085474784438893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Sun, 19 Nov 2017 03:23:43 -0000
+Message-Id: <160434378092.22617.537195740499257204@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/security-next-integrity
-    old: e5729f86a2987c9404f9b2fb494b9a6fc4412baf
-    new: bb6d4c0a616d7277cf8ef08de95b632b3f6533b1
+  - ref: refs/heads/fixes-base
+    old: 8fe8ffb12c81b36877984274db184953c337db73
+    new: 6363b3f3ac5be096d08c8c504128befa0c033529
