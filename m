@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Mon, 20 Nov 2017 13:22:14 -0000
-Message-Id: <160434379218.22617.3689621969387047946@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 20 Nov 2017 13:22:21 -0000
+Message-Id: <160434379226.22617.17309585115701576503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/tags/ti-4.9-pull
-    old: dcf25e91bf03df978c07553c81950aab9642dcc8
-    new: e44fb87008e1d401f7d5316c351f1ca31413692a
+  - ref: refs/heads/perf/core
+    old: 05d3f1a1d5a3d37ca4b591d5524f5a5b159d0564
+    new: f6751f178eeaf3da8c156d2a2fd7a0feccfab5ae
