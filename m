@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Mon, 20 Nov 2017 19:56:26 -0000
-Message-Id: <160434379907.22617.11048399313227999739@gitolite.kernel.org>
+Date: Mon, 20 Nov 2017 19:57:07 -0000
+Message-Id: <160434379915.22617.6832722359303521014@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sandeen
 repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/for-next
-    old: 77223b5268a18104e62ec576fcbc2f8e63f5d43e
-    new: 5bb4307f5fc225037056707dbdd3ba851b78d848
+  - ref: refs/tags/v4.14.0-rc2
+    old: 0000000000000000000000000000000000000000
+    new: c3fcf08b3585b3085d85b0363ee433a704cd6308
