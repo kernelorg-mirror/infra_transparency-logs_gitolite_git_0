@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Mon, 20 Nov 2017 12:27:37 -0000
-Message-Id: <160434379028.22617.1964450196724817254@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 20 Nov 2017 12:28:03 -0000
+Message-Id: <160434379039.22617.9954266535642398266@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/amlogic/drivers-2
-    old: 8fca9e95243128961357577ba394ec1d4bd8c92c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/for-next
-    old: ec9acd01224fc9dfdb7d7102940f03cfb50c18cc
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/WIP.x86/mm
+    old: 4d8a991d460d4fa4829beaffdcba45a217ca0fa7
+    new: 04c6c1ead348cc3a0b28c75bdff1e3d5f429e78e
