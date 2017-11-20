@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
-Date: Mon, 20 Nov 2017 16:44:24 -0000
-Message-Id: <160434379663.22617.3015928504526360782@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 20 Nov 2017 16:55:12 -0000
+Message-Id: <160434379673.22617.16818832007990746607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/tags/v4.6-rc1
-    old: 8147a8453063afaf606db55b07cf5d98f777c5de
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 1aa3c4d08b30adf6738eeb74761436d04d2d29c0
+    new: 33ea195b9bce50abb8afbf3730f715e9b90b980a
