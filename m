@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Tue, 21 Nov 2017 16:30:07 -0000
-Message-Id: <160434381521.22617.139117246206502598@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Tue, 21 Nov 2017 16:51:11 -0000
+Message-Id: <160434381531.22617.6516161686174108382@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/dm-4.16
-    old: 58944a93143b5ba45c75608d52ba398add752611
-    new: ccd3c6193bdfdadd495977e1d22c18164662cc8c
+  - ref: refs/heads/topic/asoc-intel-kconfig
+    old: 0000000000000000000000000000000000000000
+    new: d66467e845251f75c43b390fe0d3736d3e242d62
