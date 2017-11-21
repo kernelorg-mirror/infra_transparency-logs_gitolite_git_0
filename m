@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 21 Nov 2017 11:58:27 -0000
-Message-Id: <160434380908.22617.5547297908769631007@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Tue, 21 Nov 2017 12:00:21 -0000
+Message-Id: <160434380916.22617.17109755036291877758@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/for-4.16/hid-quirks-cleanup/_base
-    old: 0000000000000000000000000000000000000000
-    new: 19ca28271c9a361629eb06382a43f355249de7ea
-  - ref: refs/heads/for-4.16/hid-quirks-cleanup/jabra
-    old: 0000000000000000000000000000000000000000
-    new: e04a0442d33b8cf183bba38646447b891bb02123
+  - ref: refs/heads/rseq/for-next
+    old: f1dac111893de6f52a1d08e45cc61ee62fb63400
+    new: 002312af0b21455073209deba393a4af738150e1
