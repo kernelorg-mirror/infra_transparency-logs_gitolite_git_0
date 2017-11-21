@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Tue, 21 Nov 2017 12:04:33 -0000
-Message-Id: <160434380944.22617.5899074269996284984@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 21 Nov 2017 12:05:15 -0000
+Message-Id: <160434380951.22617.12624854469464540928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 002312af0b21455073209deba393a4af738150e1
-    new: 5ded2c5e7522c0ff9b6e2349dbd5bff5e5bd3a3e
+  - ref: refs/heads/for-4.16/wacom
+    old: 0000000000000000000000000000000000000000
+    new: 83417206427bdf0fef9fa69957807194f25923c3
