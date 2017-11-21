@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
-Date: Tue, 21 Nov 2017 10:18:39 -0000
-Message-Id: <160434380791.22617.12150806259867798915@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 21 Nov 2017 10:20:40 -0000
+Message-Id: <160434380800.22617.7137612954876837839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/hid
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/for-4.16/hid-quirks-cleanup-base
-    old: 0000000000000000000000000000000000000000
-    new: e04a0442d33b8cf183bba38646447b891bb02123
+  - ref: refs/heads/queue-rc
+    old: 6715be27351351d81beb3978dff64ce5092fccd0
+    new: 4c6a58ca9aafc3ea8c626b93a6f2ebaeb56545d7
