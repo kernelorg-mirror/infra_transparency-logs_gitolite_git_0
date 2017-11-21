@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 21 Nov 2017 20:50:02 -0000
-Message-Id: <160434381903.22617.14396631220835184444@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-kaiser
+Date: Tue, 21 Nov 2017 20:55:17 -0000
+Message-Id: <160434381911.22617.5012695193797219480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: daveh
+repo: pub/scm/linux/kernel/git/daveh/x86-kaiser
 changes:
-  - ref: refs/heads/for-linus
-    old: 1690102de5651bb85b23d5eeaff682a6b96d705b
-    new: 9db68d6ec6835f6fff61f0d86c20ff98f86071e1
-  - ref: refs/heads/master
-    old: c8a0739b185d11d6e2ca7ad9f5835841d1cfc765
-    new: 0c86a6bd85ff0629cd2c5141027fc1c8bb6cde9c
+  - ref: refs/heads/kaiser-414-tipwip-20171121
+    old: 0000000000000000000000000000000000000000
+    new: c1569326b8b772c755ec7dc4e10760da50728a37
