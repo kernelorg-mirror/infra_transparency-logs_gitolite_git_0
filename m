@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 21 Nov 2017 13:01:35 -0000
-Message-Id: <160434381076.22617.2732087297277639640@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
+Date: Tue, 21 Nov 2017 13:05:12 -0000
+Message-Id: <160434381085.22617.3158396962102893981@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: jkastner
+repo: pub/scm/libs/python/python-linux-procfs/python-linux-procfs
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 28c30bec310931fb703a98d5fb85ea86d468e350
-    new: 3192f818bae261c6b4ad137c869b51b28595984c
+  - ref: refs/tags/v0.5.2
+    old: a91889d189cc6d5da741738f1705bd73f73558ef
+    new: 0000000000000000000000000000000000000000
