@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
-Date: Tue, 21 Nov 2017 12:29:29 -0000
-Message-Id: <160434380967.22617.159766067919143035@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 21 Nov 2017 12:29:39 -0000
+Message-Id: <160434380975.22617.12436229253818716471@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/sound
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/intel2
-    old: 9a4ef45e8f81a78e84269b94bccd5638c1b5eb1c
-    new: d87fa3f7a365bcccb396146ada03e03a4574159d
+  - ref: refs/heads/for-4.16/i2c-hid
+    old: 0000000000000000000000000000000000000000
+    new: 847989e548ee76f06fd51b61c1fb887d1e86a239
+  - ref: refs/heads/for-4.16/multitouch
+    old: 0000000000000000000000000000000000000000
+    new: 20df15783a44a289aaa8c8f83b3f715f9040c9c2
