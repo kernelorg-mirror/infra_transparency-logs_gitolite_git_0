@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Wed, 22 Nov 2017 00:37:42 -0000
-Message-Id: <160434382196.22617.3156495018668136249@gitolite.kernel.org>
+Date: Wed, 22 Nov 2017 00:38:47 -0000
+Message-Id: <160434382204.22617.17235209639797139279@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: kees
 repo: pub/scm/linux/kernel/git/kees/linux
 changes:
   - ref: refs/tags/for-linus-timers-conversion-final-v4.15-rc1
-    old: f3fd572798dd48dd7b2452b4bb9475c0b54e8f1f
-    new: 0000000000000000000000000000000000000000
+    old: 0000000000000000000000000000000000000000
+    new: c5d575518ce8adc0a8427b743d1a8cd6f5379849
