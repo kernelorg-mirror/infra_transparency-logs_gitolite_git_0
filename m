@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 22 Nov 2017 16:49:10 -0000
-Message-Id: <160434388752.22617.3100228034756234845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
+Date: Wed, 22 Nov 2017 16:55:40 -0000
+Message-Id: <160434388760.22617.6032227905635748008@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-cip
 changes:
+  - ref: refs/heads/linux-4.4.y-cip
+    old: 94e27e1f565ba7790a67796f4e2630861497a476
+    new: c2f4fcae5dbae7f24304e3857b737c0f07247815
   - ref: refs/heads/master
-    old: 1b4443d0b3b86db50f11b5b289b976ff8a3899db
-    new: 3e0e0c62bd6c23400dca69756f1922b3189bb4c4
+    old: 94e27e1f565ba7790a67796f4e2630861497a476
+    new: c2f4fcae5dbae7f24304e3857b737c0f07247815
