@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 22 Nov 2017 07:43:21 -0000
-Message-Id: <160434382481.22617.6043308076128226013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Wed, 22 Nov 2017 07:48:53 -0000
+Message-Id: <160434382490.22617.1014001901353328714@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/heads/master
-    old: b8b9930e8ee55c65e167e0c4aca2ac140ed3c8d3
-    new: 0ad78ee64402bcf7876abda3066726a26602a7e1
+  - ref: refs/heads/v4.9/rcar-3.5.9
+    old: 0000000000000000000000000000000000000000
+    new: 2c20c9881d53f1b5c7a3ebf55bb83ec15902d0d0
+  - ref: refs/tags/rcar-3.5.9
+    old: 0000000000000000000000000000000000000000
+    new: cb21df80b3adade920657b7f846b952910bfe2a7
