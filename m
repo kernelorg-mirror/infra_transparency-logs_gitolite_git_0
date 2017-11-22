@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 22 Nov 2017 12:12:06 -0000
-Message-Id: <160434388130.22617.9322689065895458990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Wed, 22 Nov 2017 12:15:10 -0000
+Message-Id: <160434388138.22617.10464455066751385743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/v3.18-rt
-    old: 13d0cf9acf33c1862917e36c306ffd77bb4e3d1b
-    new: c3c324a4e15b687b3cfbc2d28ca0aa37bb747448
+  - ref: refs/tags/mmotm-2017-11-21-17-21
+    old: 0000000000000000000000000000000000000000
+    new: bcb7e76b108dbdb12c8c4c69ca6d19ca64665825
