@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
-Date: Wed, 22 Nov 2017 09:00:46 -0000
-Message-Id: <160434384627.22617.16374493368256149491@gitolite.kernel.org>
+Date: Wed, 22 Nov 2017 09:00:47 -0000
+Message-Id: <160434384634.22617.14200249416577867846@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jth
 repo: pub/scm/linux/kernel/git/jth/linux
 changes:
-  - ref: refs/tags/v2.6.2-rc3
-    old: 7704432ccf8f798830e8543105a548a064f34c71
+  - ref: refs/tags/v2.6.20
+    old: fa285a3d7924a0e3782926e51f16865c5129a2f7
     new: 0000000000000000000000000000000000000000
