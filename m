@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Wed, 22 Nov 2017 16:34:59 -0000
-Message-Id: <160434388720.22617.13760405519348423030@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 22 Nov 2017 16:38:41 -0000
+Message-Id: <160434388728.22617.1321903785936122679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 4415dfa535e6113108f81cea1bedcba0198a4ed2
-    new: 743dc60c4042c28869ac9948463e767b06ca14ac
+  - ref: refs/heads/master
+    old: f6bee4e0a589e0fc39cbf1141fdb38722b68897b
+    new: 78e62d3294015ca8e64acb653303de99ffcaad6b
