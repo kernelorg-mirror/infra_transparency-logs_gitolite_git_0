@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Wed, 22 Nov 2017 03:41:04 -0000
-Message-Id: <160434382341.22617.7060531767012093217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 22 Nov 2017 04:14:00 -0000
+Message-Id: <160434382349.22617.6317217381759572673@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 9fed7d3900cf4ac013e4ef817b35ba4bea8a1a53
-    new: c44d06459ba7ecb1f2c3b994ef6685ae2bdfc8fc
+  - ref: refs/heads/4.15/scsi-fixes
+    old: e4717292ddebcfe231651b5aff9fa19ca158d178
+    new: c2e8fbf908afd81ad502b567a6639598f92c9b9d
