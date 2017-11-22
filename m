@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Wed, 22 Nov 2017 12:55:19 -0000
-Message-Id: <160434388185.22617.7420535076715613501@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 22 Nov 2017 13:10:24 -0000
+Message-Id: <160434388192.22617.16413831216545736930@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: 1cb483a5cc84b497afb51a6c5dfb5a38a0b67086
-    new: 0c86a6bd85ff0629cd2c5141027fc1c8bb6cde9c
+  - ref: refs/heads/net-mlx4
+    old: 9c4f766ae80dfe730cb8564b14dad129f42833da
+    new: e488380738eda63335b901867984b4985a26fd18
