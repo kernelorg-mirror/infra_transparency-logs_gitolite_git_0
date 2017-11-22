@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/virtme/virtme
-Date: Wed, 22 Nov 2017 17:28:22 -0000
-Message-Id: <160434388782.22617.6045564772943176215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 22 Nov 2017 17:35:55 -0000
+Message-Id: <160434388789.22617.12213359336229419675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luto
-repo: pub/scm/utils/kernel/virtme/virtme
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
   - ref: refs/heads/master
-    old: c44d06459ba7ecb1f2c3b994ef6685ae2bdfc8fc
-    new: 17888c778bc84e633ee160928603fd32537772b2
+    old: 3e0e0c62bd6c23400dca69756f1922b3189bb4c4
+    new: efd9db00963f7260662546bfa0e7d15869dd24ec
