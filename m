@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Wed, 22 Nov 2017 04:15:43 -0000
-Message-Id: <160434382396.22617.13952543813715053786@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 22 Nov 2017 04:22:49 -0000
+Message-Id: <160434382403.22617.3845595146831130137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/tags/mkp-scsi-queue
-    old: e9dd5f1f2f04b6944abfc58b1c78a7c406186a96
-    new: 8da64c6ca048fb37fde7a9ec79fc2e4976635387
+  - ref: refs/heads/rcu/dev
+    old: 967ee9613d513243433eff906ce6ebb7af3d5cf7
+    new: b151f93a71fc9fecb560e823a92402d882516483
