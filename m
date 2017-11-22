@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 22 Nov 2017 10:11:43 -0000
-Message-Id: <160434388063.22617.3314344510541372934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Wed, 22 Nov 2017 10:46:02 -0000
+Message-Id: <160434388071.22617.11750241544443930265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/heads/linux-4.14.y
-    old: 3225a9f1281ec391261c7d49e0102a501ddcce9e
-    new: 6d0448582cf754db0c8eedcb85edc01692892f50
+  - ref: refs/tags/pwm/for-4.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: f52cf3aba303d7457cc5e05d8ae667e586e67eb4
