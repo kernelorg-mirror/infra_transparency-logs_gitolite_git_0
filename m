@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 22 Nov 2017 22:56:09 -0000
-Message-Id: <160434389083.22617.6483758248149306418@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Wed, 22 Nov 2017 23:28:40 -0000
+Message-Id: <160434389091.22617.11618480979603754515@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/renesas-drivers-next-v3m
-    old: e348c9807258164d54c66650357b34bf7dc840e1
-    new: d97ef69045e7709872c95e3a3ea6c4b2adc51af8
+  - ref: refs/heads/pci/misc
+    old: 0000000000000000000000000000000000000000
+    new: 61e1df314d9c407c6cbb76235a566551687e3e16
