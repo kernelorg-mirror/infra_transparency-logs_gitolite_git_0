@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daveh/x86-kaiser
-Date: Thu, 23 Nov 2017 16:19:28 -0000
-Message-Id: <160434390860.22617.4551122696501761171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 23 Nov 2017 16:27:05 -0000
+Message-Id: <160434390868.22617.18205125109068830725@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daveh
-repo: pub/scm/linux/kernel/git/daveh/x86-kaiser
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/kaiser-414-tipwip-20171123
-    old: 10c821eed2e7ac23c136f62c89511a71cb9e676d
-    new: d7f4180069a77202d8ecf4151e67b330fce08ee4
+  - ref: refs/heads/master
+    old: 0c86a6bd85ff0629cd2c5141027fc1c8bb6cde9c
+    new: bbfcd77631573ac4a9f57eb6169e04256a111bc1
