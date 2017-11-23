@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Thu, 23 Nov 2017 14:27:32 -0000
-Message-Id: <160434389706.22617.8843303205716416316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 23 Nov 2017 14:39:15 -0000
+Message-Id: <160434389717.22617.10744570079539875604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 40cdf409ef72a550061b66d117057f8f3e7974eb
-    new: db3f26d349df27ddd2d2c8d88e9e161370a297c5
+  - ref: refs/heads/kbuild
+    old: ef46d9b3dc01d49a060a56337466832c4f1f1792
+    new: 10aaa3b7e95b9649fd658ac7e9075093316425d8
