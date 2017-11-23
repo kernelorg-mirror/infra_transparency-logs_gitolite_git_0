@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jth/linux
-Date: Thu, 23 Nov 2017 15:59:54 -0000
-Message-Id: <160434390493.22617.715276430421033932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 23 Nov 2017 15:59:47 -0000
+Message-Id: <160434390500.22617.12674761478988614933@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jth
-repo: pub/scm/linux/kernel/git/jth/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/tags/v2.6.39-rc4
-    old: c8e761132679d935b5d3edd06e48db2bd3eb918a
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/renesas-drivers-next-v3m
+    old: 02ddfc807a2b16f339d1261455a06c5ef5f47388
+    new: 737ba4d80b607ee991fad6b4dc217d58e6fbba11
