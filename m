@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Thu, 23 Nov 2017 17:30:26 -0000
-Message-Id: <160434390904.22617.7495411184355191289@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Thu, 23 Nov 2017 17:31:43 -0000
+Message-Id: <160434390914.22617.13738665120534802893@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master
-    old: f90fd08ac121f3787f022ce8f96142b2bba1dec3
-    new: c721b06dc7a7b22dc1959f11894193da91241772
+  - ref: refs/heads/sn/openssl-asm
+    old: d84519713b7e5deced317a5e45ff1e6b4fae82f1
+    new: 479973b2d98dc7af65c6a804bc01a6e231cf5950
