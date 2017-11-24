@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
-Date: Fri, 24 Nov 2017 16:07:49 -0000
-Message-Id: <160434392024.22617.8651460361362054246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Fri, 24 Nov 2017 16:41:16 -0000
+Message-Id: <160434392031.22617.1166881762373828305@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/staging
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/staging-testing
-    old: 9dd18727706cf41e2fb243e9729131af83d25e2f
-    new: f3145c023966af8e207b6b3cdb6187c35e7f9e95
+  - ref: refs/tags/kbuild-v4.15-2
+    old: 0000000000000000000000000000000000000000
+    new: 2eb0c6cafe54f365df36377e35764f7c9ad4de96
