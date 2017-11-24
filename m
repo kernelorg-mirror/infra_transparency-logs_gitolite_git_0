@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Thu, 23 Nov 2017 21:39:30 -0000
-Message-Id: <160434391070.22617.18248796223606581255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Fri, 24 Nov 2017 00:07:50 -0000
+Message-Id: <160434391078.22617.2425483629244280413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/tags/keys-next-20171123
-    old: 0000000000000000000000000000000000000000
-    new: df6fadd380141e3264e6ccf12ad28a1cb370edeb
+  - ref: refs/heads/extcon-next
+    old: d1ee96706144c24b1f9582b21aa9b5ba7fd18419
+    new: b7e920f2ef771b7d7eae2ec24a4ebe9748172b04
