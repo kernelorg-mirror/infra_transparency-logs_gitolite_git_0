@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 24 Nov 2017 15:26:31 -0000
-Message-Id: <160434391912.22617.14268316358745690429@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Fri, 24 Nov 2017 15:26:47 -0000
+Message-Id: <160434391923.22617.13659163100555277536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/heads/init_task
-    old: 5edf0f7a964674456febbd1953644fd0ede46495
-    new: f6481d28ed4719888cb6d1bb836dbc8c60d9d38e
+  - ref: refs/heads/staging-testing
+    old: 6838f54a98fcea4a20dcc1b6a132e1238b97aab2
+    new: 34f41b8ec00404a11bb88de9af34515223ecb493
