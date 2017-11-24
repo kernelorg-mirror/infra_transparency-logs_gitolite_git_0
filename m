@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 24 Nov 2017 18:50:43 -0000
-Message-Id: <160434392155.22617.7678644263071372312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Fri, 24 Nov 2017 18:56:26 -0000
+Message-Id: <160434392163.22617.4496442536741563534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/arm64/pointer-auth
-    old: 7321083df40e71122149369c6f843c7b74b2d48a
-    new: 7d731b2551216540cc015075e09a5b7d8ec2071e
+  - ref: refs/heads/x86/entry_stack
+    old: 38ff640712c9b591b32de24a080daf13afaba234
+    new: d85bef9ec80e468d6cc03b8d1716c62f623d6432
