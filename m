@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 24 Nov 2017 05:50:02 -0000
-Message-Id: <160434391207.22617.8089220248825501866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 24 Nov 2017 07:14:28 -0000
+Message-Id: <160434391217.22617.11440753471656457061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-linus
-    old: 1addb798e93893d33c8dfab743cd44f09fd7719a
-    new: 3dfbdc44d69b2cd7e382fd084a5c860d2cea24f6
+  - ref: refs/heads/WIP.x86/mm
+    old: 7d2da250f83856bbf697d58a3c10c5673e8146bc
+    new: b6769770698a51d5c702cc1b634c1b88086e8a5a
