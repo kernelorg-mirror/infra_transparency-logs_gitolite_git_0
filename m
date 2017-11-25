@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 25 Nov 2017 19:33:26 -0000
-Message-Id: <160434392732.22617.1299586127547013675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Sat, 25 Nov 2017 20:43:16 -0000
+Message-Id: <160434392740.22617.13713781795072866565@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/master
-    old: 7753ea09640807104c8e353f6d5dc47ee55307cf
-    new: 844056fd74ebdd826bd23a7d989597e15f478acb
+  - ref: refs/heads/vcpu-load-put
+    old: 0000000000000000000000000000000000000000
+    new: 4e185d35fb173068e0a0e542735d7b7d228a5f98
