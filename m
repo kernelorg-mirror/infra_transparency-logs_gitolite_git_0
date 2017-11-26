@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Sun, 26 Nov 2017 15:51:38 -0000
-Message-Id: <160434392943.22617.7315521124588908322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
+Date: Sun, 26 Nov 2017 15:52:57 -0000
+Message-Id: <160434392949.22617.4259945834426452822@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: chao
+repo: pub/scm/linux/kernel/git/chao/linux
 changes:
-  - ref: refs/tags/v3.16.51
-    old: 0000000000000000000000000000000000000000
-    new: afb81f0fbd2ada071f21c163727329ac82e76140
-  - ref: refs/tags/v3.2.96
-    old: 0000000000000000000000000000000000000000
-    new: f36a30e69ecf1e796526b8ec746b926db4615bcd
+  - ref: refs/heads/f2fs-dev
+    old: 454042d4e488b1b3bec362b829f66999ed6b3117
+    new: 671d3b603e4001e788d2b3c21f82b2983db67eb3
