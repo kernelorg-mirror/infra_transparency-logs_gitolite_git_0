@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 27 Nov 2017 18:51:32 -0000
-Message-Id: <160434395521.22617.17384224605204934936@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Mon, 27 Nov 2017 18:54:45 -0000
+Message-Id: <160434395532.22617.116298768762140667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,98 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/da7218
-    old: bc6476d6c1edcb9b97621b5131bd169aa81f27db
-    new: b7926c464d6479fc62a4297ca4f48a5da5fb0988
-  - ref: refs/heads/fix/rt5514
-    old: 254beff97b4714bac4ec8add5a6888c1adc1ad8f
-    new: 346cccf88319344c9f513bd85df6ae2258e8a8ea
-  - ref: refs/heads/topic/intel
-    old: cc20c4df1627dd515ea90dd20e2684a8a1c76693
-    new: 38a5882e4292d135cebabad0b56c9420dfdd80a5
-  - ref: refs/heads/fix/amd
+  - ref: refs/heads/fix/armada
     old: 0000000000000000000000000000000000000000
-    new: fdaa451107ce543d345a339b4d5e20e8e4bac396
-  - ref: refs/heads/fix/da7219
+    new: 251c201bf4f8b5bf4f1ccb4f8920eed2e1f57580
+  - ref: refs/heads/topic/xilinx
     old: 0000000000000000000000000000000000000000
-    new: d3b0535216f04e7e149eaebe8e967c46bdf88dc3
-  - ref: refs/heads/fix/fsl-ssi
-    old: 0000000000000000000000000000000000000000
-    new: b880b8056b31288323745a13930bc45cf4c86e9d
-  - ref: refs/heads/topic/cs35l32
-    old: 0000000000000000000000000000000000000000
-    new: b28ad41ec831b099dccac1f84a9cfb40b0650724
-  - ref: refs/heads/topic/cs35l34
-    old: 0000000000000000000000000000000000000000
-    new: 7f9f3abd285433e224faaf854b165b189270c923
-  - ref: refs/heads/topic/cs42l52
-    old: 0000000000000000000000000000000000000000
-    new: cd9e0b8282653d8bdc2c8b799eeb26ee034cdd06
-  - ref: refs/heads/topic/cs42l56
-    old: 0000000000000000000000000000000000000000
-    new: e8d8b98c0a6edab5d6cc0292e1ed603d8d4ff5b6
-  - ref: refs/heads/topic/cs42l73
-    old: 0000000000000000000000000000000000000000
-    new: 68fa08c665e51b2fe100876692e57bca3aea7711
-  - ref: refs/heads/topic/cx20442
-    old: 0000000000000000000000000000000000000000
-    new: 39b5a0f80c07f41440f38761e4b8d36bf2072007
-  - ref: refs/heads/topic/da7213
-    old: 0000000000000000000000000000000000000000
-    new: 8080699a3649cb0a0aed2c650a7a3a76c2025b30
-  - ref: refs/heads/topic/da7218
-    old: 0000000000000000000000000000000000000000
-    new: 392b79e20b41cfdc174d31bd4b004bbd874de4d9
-  - ref: refs/heads/topic/fsl-ssi
-    old: 0000000000000000000000000000000000000000
-    new: 74231295c67ada29a4566272d8ac4886d09f3e83
-  - ref: refs/heads/topic/inteo
-    old: 0000000000000000000000000000000000000000
-    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
-  - ref: refs/heads/topic/max98926
-    old: 0000000000000000000000000000000000000000
-    new: 866b9c81ad8450eb1e2a0132b4bd9fd909afd647
-  - ref: refs/heads/topic/max98927
-    old: 0000000000000000000000000000000000000000
-    new: 68fea7cd3f3722cf3d3b7f30e9b5667133446936
-  - ref: refs/heads/topic/pcm512x
-    old: 0000000000000000000000000000000000000000
-    new: 0cab20cec0b663b7be8e2be5998d5a4113647f86
-  - ref: refs/heads/topic/qcom
-    old: 0000000000000000000000000000000000000000
-    new: 5f6d1df8ced6bb52453149f96d9b7005058641b6
-  - ref: refs/heads/topic/rcar
-    old: 0000000000000000000000000000000000000000
-    new: af1b1cefd735c919d3185ce06b549c2b121067ba
-  - ref: refs/heads/topic/stm32
-    old: 0000000000000000000000000000000000000000
-    new: 512d1bb4e86bd0fd4d665d4e454a3486236a419f
-  - ref: refs/heads/topic/tlv320dac33
-    old: 0000000000000000000000000000000000000000
-    new: c4305af43a80158fba0d2801be9a0e774634add0
-  - ref: refs/heads/topic/ts3a227e
-    old: 0000000000000000000000000000000000000000
-    new: af0f6c5820845b66c76296f281da5cf916d7e094
-  - ref: refs/heads/topic/twl3040
-    old: 0000000000000000000000000000000000000000
-    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
-  - ref: refs/heads/topic/twl4030
-    old: 0000000000000000000000000000000000000000
-    new: 3bb0f7c31b1aedd0f85c675297031281799145d7
-  - ref: refs/heads/topic/twl6040
-    old: 0000000000000000000000000000000000000000
-    new: 93a00c467fe998bf5716cbc9cabc127046054782
-  - ref: refs/heads/topic/uda1380
-    old: 0000000000000000000000000000000000000000
-    new: c001bf633a910cfc8a5b84b80634db4636bf1724
-  - ref: refs/heads/topic/wm0010
-    old: 0000000000000000000000000000000000000000
-    new: 316c85c3db55588893f51907de3424f85020f0eb
-  - ref: refs/heads/topic/wm2000
-    old: 0000000000000000000000000000000000000000
-    new: bf0842ba3afa85d37b35e65dedec9a994988e346
-  - ref: refs/heads/topic/wm8903
-    old: 0000000000000000000000000000000000000000
-    new: 017b9b35cb107c0aeaad2ad770460c49e3f71395
+    new: a094c2fa093cf7fd0fe23d15cc2abca4083c6a45
