@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 27 Nov 2017 00:47:28 -0000
-Message-Id: <160434393183.22617.14879550921652450180@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 27 Nov 2017 01:20:24 -0000
+Message-Id: <160434393193.22617.12276917984835489492@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 9ac7482dbcda3921923ddf9da21708fa5d82590e
-    new: f9f34c4902f91e8a4d170483a36b2b387e93d1c2
+  - ref: refs/heads/master
+    old: bebc6082da0a9f5d47a1ea2edc099bf671058bd4
+    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
