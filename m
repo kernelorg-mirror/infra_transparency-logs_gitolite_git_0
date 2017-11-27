@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 27 Nov 2017 04:56:01 -0000
-Message-Id: <160434393435.22617.16887453737081594705@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 27 Nov 2017 05:20:00 -0000
+Message-Id: <160434393445.22617.9193085867199030979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/master
-    old: a84205b089202d787e333e596e496460a29e4eb8
-    new: e4b7fec69135ecc50b3a105fbf09efc9e037e113
+  - ref: refs/heads/rdma-rc
+    old: 20d2fdb998b6ae7679e04e922f3a4512973a4f17
+    new: 64c27bf324f09d77b6900b11892e5afb3f933a66
