@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Mon, 27 Nov 2017 18:54:45 -0000
-Message-Id: <160434395532.22617.116298768762140667@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux
+Date: Mon, 27 Nov 2017 18:56:09 -0000
+Message-Id: <160434395542.22617.16803847946654486828@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux
 changes:
-  - ref: refs/heads/fix/armada
+  - ref: refs/heads/master
+    old: c8a0739b185d11d6e2ca7ad9f5835841d1cfc765
+    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+  - ref: refs/tags/v4.15-rc1
     old: 0000000000000000000000000000000000000000
-    new: 251c201bf4f8b5bf4f1ccb4f8920eed2e1f57580
-  - ref: refs/heads/topic/xilinx
-    old: 0000000000000000000000000000000000000000
-    new: a094c2fa093cf7fd0fe23d15cc2abca4083c6a45
+    new: 2fd4bf77c3d8ccceaf6bdaa507ee4cf94e1a2ca5
