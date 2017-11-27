@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 27 Nov 2017 11:43:11 -0000
-Message-Id: <160434394263.22617.12710329009546390358@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Mon, 27 Nov 2017 11:48:58 -0000
+Message-Id: <160434394274.22617.5406554263002873940@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/tags/0.0.20171127
+  - ref: refs/heads/v4.16/defconfig
     old: 0000000000000000000000000000000000000000
-    new: 7ac1cfcaf5b55e2434c50c46facdd6846d766265
+    new: 3984d64aba35f9a317e4afa48f48b4cc6f46d084
