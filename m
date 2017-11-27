@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Mon, 27 Nov 2017 11:48:58 -0000
-Message-Id: <160434394274.22617.5406554263002873940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 27 Nov 2017 11:54:46 -0000
+Message-Id: <160434394284.22617.8265759543011641007@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/v4.16/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 3984d64aba35f9a317e4afa48f48b4cc6f46d084
+  - ref: refs/heads/testing/fixes
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: cbee8f76d0777aee56851bd7979c7a2fefbd0976
