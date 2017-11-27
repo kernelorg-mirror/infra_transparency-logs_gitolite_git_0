@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Mon, 27 Nov 2017 10:48:38 -0000
-Message-Id: <160434394153.22617.143526864615766784@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Mon, 27 Nov 2017 10:58:20 -0000
+Message-Id: <160434394160.22617.14326115424127768265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/m68k-queue
-    old: e2a98a03d71537a952ba3f71d94d62e5d577bca2
-    new: 9709f5e804d6baeb409333c0430eaa1f3f89034a
+  - ref: refs/heads/fixes
+    old: 0000000000000000000000000000000000000000
+    new: 37fc5284d1263ba1bf5c131a5d9db113c00c9a45
