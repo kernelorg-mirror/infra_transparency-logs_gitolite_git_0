@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Mon, 27 Nov 2017 08:08:23 -0000
-Message-Id: <160434393614.22617.5895707411629077092@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Mon, 27 Nov 2017 08:10:07 -0000
+Message-Id: <160434393622.22617.221569813798036558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/tags/v4.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2fd4bf77c3d8ccceaf6bdaa507ee4cf94e1a2ca5
+  - ref: refs/heads/exynos-drm-fixes
+    old: 60ccb31bd680469ee0db92b0b6594d79bd13ff87
+    new: 13ae29b5fe5f6380e0f5f4e21f0ed2a4a4f5591e
