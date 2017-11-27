@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 27 Nov 2017 01:40:29 -0000
-Message-Id: <160434393262.22617.2920172043425713487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/linux
+Date: Mon, 27 Nov 2017 02:28:12 -0000
+Message-Id: <160434393273.22617.17449628350795204529@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+repo: pub/scm/linux/kernel/git/chanwoo/linux
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: 39dae59d66acd86d1de24294bd2f343fd5e7a625
-    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+  - ref: refs/heads/samsung-clk-test
+    old: c39247847c24065d3521efc5e2c0f73f9585b23b
+    new: 8e3379ec2e6dbdd90d33eaebd8ef921b0f374172
