@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Mon, 27 Nov 2017 09:56:59 -0000
-Message-Id: <160434393978.22617.3119478840036397651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 27 Nov 2017 10:04:01 -0000
+Message-Id: <160434393990.22617.841126109892067689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/next
-    old: 5c4b477e95e71cc3fe675dedd88b51fc08719143
-    new: 2b85524540639e7a9e497e5495be3bef28f88150
+  - ref: refs/heads/for-list/arm_mhu_doorbell
+    old: 667347efc82c2c0cf52cfc4d18e8905a98ad49b1
+    new: 475be7585d8c3051b5ecabc0a75c9d7d6d4e620d
