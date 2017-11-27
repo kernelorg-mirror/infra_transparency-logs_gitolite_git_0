@@ -1,40 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Mon, 27 Nov 2017 21:31:13 -0000
-Message-Id: <160434395801.22617.2096010352439323450@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+Date: Mon, 27 Nov 2017 21:52:01 -0000
+Message-Id: <160434395812.22617.18169921178974706314@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: j.anaszewski
+repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
 changes:
-  - ref: refs/tags/v4.14
-    old: 0000000000000000000000000000000000000000
-    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
-  - ref: refs/tags/v4.14-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eab260db417449f5c6500319c9d2f3fc33087051
-  - ref: refs/tags/v4.14-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fe3de06298537055613b96424db9ede87266cd7c
-  - ref: refs/tags/v4.14-rc4
-    old: 0000000000000000000000000000000000000000
-    new: f82861df06a7d05108bc837aecfed97534784929
-  - ref: refs/tags/v4.14-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6653fe5d1e2bf528bde9b86658eb31ab039ad60b
-  - ref: refs/tags/v4.14-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cbbcc7e4ec6e68930eb608960dae4159d5aaa0a3
-  - ref: refs/tags/v4.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0242b86da86562ca68d816dc7a7ebb6dafff0fe5
-  - ref: refs/tags/v4.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: b60ed69f0d467074fba635278de2df54daf43d3b
-  - ref: refs/tags/v4.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2fd4bf77c3d8ccceaf6bdaa507ee4cf94e1a2ca5
+  - ref: refs/heads/master
+    old: 9e66317d3c92ddaab330c125dfe9d06eee268aff
+    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
