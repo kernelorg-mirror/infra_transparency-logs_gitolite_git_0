@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Mon, 27 Nov 2017 20:42:51 -0000
-Message-Id: <160434395696.22617.4652999866395520684@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/percpu
+Date: Mon, 27 Nov 2017 20:54:02 -0000
+Message-Id: <160434395702.22617.15840995039797769321@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: tj
+repo: pub/scm/linux/kernel/git/tj/percpu
 changes:
-  - ref: refs/heads/libxfs-4.15-sync
-    old: 52da3101f73ec2715f70c731800c3edfe65a03f5
-    new: dc9b1f58bffb702ea7f17720f9412677d903964a
+  - ref: refs/heads/for-4.15-fixes
+    old: 7b1cf5a4b252b5085a203c89874caf3e06eb8ac1
+    new: abee210500ed15a22787009d9210b9a34911afcc
+  - ref: refs/heads/for-next
+    old: 7b1cf5a4b252b5085a203c89874caf3e06eb8ac1
+    new: abee210500ed15a22787009d9210b9a34911afcc
