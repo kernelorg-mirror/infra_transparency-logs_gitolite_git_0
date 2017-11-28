@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 28 Nov 2017 11:32:35 -0000
-Message-Id: <160434396547.22617.10246937236482118431@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
+Date: Tue, 28 Nov 2017 11:34:14 -0000
+Message-Id: <160434396558.22617.907586300455265594@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: mark
+repo: pub/scm/linux/kernel/git/mark/linux
 changes:
-  - ref: refs/heads/master
-    old: 0df8a88e651baf51414a157434c75065e154a4dc
-    new: 3bfe4477a1de983e4afe291f63a1cd555f49e53d
+  - ref: refs/heads/core/access-once-removal
+    old: a2417a6da4cb5ba00dfb9bbe26cbe0bb3087011d
+    new: 6d2f4f53508933bcb573f6d0ba32c8bbea15d012
