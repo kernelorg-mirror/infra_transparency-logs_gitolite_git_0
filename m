@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 28 Nov 2017 09:28:40 -0000
-Message-Id: <160434396332.22617.6670337362731569183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 28 Nov 2017 09:32:02 -0000
+Message-Id: <160434396339.22617.8114760244499122496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
   - ref: refs/heads/master
-    old: 81cfed33351b4c9fb71a924672c23c01f92e9e49
-    new: c32715e9e918b5285ed71c8db19474f871a57057
+    old: e4aea3185fcc9890ba6535d3670747641a23534c
+    new: 9887f6316df2c3948dcbf1c1e5edabb18a685258
