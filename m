@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Wed, 29 Nov 2017 22:41:40 -0000
-Message-Id: <160434400010.22617.2470749420491144064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dgc/xfsprogs-dev
+Date: Wed, 29 Nov 2017 22:43:19 -0000
+Message-Id: <160434400021.22617.15084871567548620217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: julia
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: dgc
+repo: pub/scm/linux/kernel/git/dgc/xfsprogs-dev
 changes:
-  - ref: refs/heads/v4.1-rt
-    old: 4831864f276b81524511eeb26bb28c5f5a72630a
-    new: 6e737a91c1ce923d4e10db831e14cfef9a2459cc
-  - ref: refs/heads/v4.1-rt-rebase
-    old: f80aa14ad6791e6a274b3540bad99c4632af9b53
-    new: 4b74170d27905d1c5befff62334142db33d208ea
-  - ref: refs/tags/v4.1.46-rt52
-    old: 0000000000000000000000000000000000000000
-    new: 556d1e42bcfdcb3f43fa18aec34b3243733624d4
-  - ref: refs/tags/v4.1.46-rt52-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 7390ee2518f7eae022a90492a66774b14a73c200
+  - ref: refs/heads/mkfs-refactor
+    old: a4bc6d3c7bb5babc51f7341039dafcff5fcc6c7e
+    new: 07d35282046d0c40ce8818bf17b616547dfdca68
