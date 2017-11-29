@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dgc/xfsprogs-dev
-Date: Wed, 29 Nov 2017 22:43:19 -0000
-Message-Id: <160434400021.22617.15084871567548620217@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Wed, 29 Nov 2017 22:45:54 -0000
+Message-Id: <160434400028.22617.15174188461408182962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dgc
-repo: pub/scm/linux/kernel/git/dgc/xfsprogs-dev
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/mkfs-refactor
-    old: a4bc6d3c7bb5babc51f7341039dafcff5fcc6c7e
-    new: 07d35282046d0c40ce8818bf17b616547dfdca68
+  - ref: refs/heads/20171129-fs-freeze-cleanup
+    old: 0000000000000000000000000000000000000000
+    new: 8052c3e66e84fd2d20bc8c9d79b31367fe3a4263
