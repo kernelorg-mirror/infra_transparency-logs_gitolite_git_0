@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 29 Nov 2017 00:22:51 -0000
-Message-Id: <160434397994.22617.4394010010287617783@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 29 Nov 2017 00:24:20 -0000
+Message-Id: <160434398003.22617.2771863974106572445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 9d327c98b9d09b7ecd3df141178d5d264ee0a5c5
-    new: 2e297bbfebd3cc00872524677a1f4ae3fc6b384a
+  - ref: refs/heads/clk-fixes
+    old: db9d79f6e7de3e059d897234f93cbe1e55a0ed50
+    new: bebc6082da0a9f5d47a1ea2edc099bf671058bd4
+  - ref: refs/heads/clk-pm-runtime
+    old: ae432a9b314e07d486acfadc4df2f922721e6757
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: 2bd6bf03f4c1c59381d62c61d03f6cc3fe71f66e
+    new: bebc6082da0a9f5d47a1ea2edc099bf671058bd4
