@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Wed, 29 Nov 2017 01:51:55 -0000
-Message-Id: <160434398222.22617.4561934062331971081@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Wed, 29 Nov 2017 02:13:08 -0000
+Message-Id: <160434398233.22617.5008452201717721624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/tags/v4.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2fd4bf77c3d8ccceaf6bdaa507ee4cf94e1a2ca5
+  - ref: refs/heads/for-curr
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: 329b4130bc5eb2a1b123a652b985dbdb08d6b9a8
