@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 29 Nov 2017 10:00:17 -0000
-Message-Id: <160434398745.22617.13924219446116464042@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 29 Nov 2017 10:18:25 -0000
+Message-Id: <160434398756.22617.1219066982478216012@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/fixes
-    old: 250dcd11466e06df64b92520e2c56bdae453581b
-    new: c892b0d81705c566f575e489efc3c50762db1bde
+  - ref: refs/heads/ib-mfd-memstick-misc-mmc-4.16
+    old: 0000000000000000000000000000000000000000
+    new: 5da4e04ae480aac5274dd020af3dfa21935028f7
