@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Wed, 29 Nov 2017 15:08:19 -0000
-Message-Id: <160434399343.22617.3044338872621719312@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Wed, 29 Nov 2017 15:09:07 -0000
+Message-Id: <160434399354.22617.3739070784921481126@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/master
-    old: a7e4fbbfdf7935333800bd801f6affc2515506f2
-    new: f6454f80e8a965fca203dab28723f68ec78db608
+  - ref: refs/heads/vcpu-load-put-v2
+    old: 0000000000000000000000000000000000000000
+    new: 89b0d17b718f05655178cd4461869cdac850458e
