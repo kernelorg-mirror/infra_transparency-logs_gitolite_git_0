@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Wed, 29 Nov 2017 15:37:50 -0000
-Message-Id: <160434399412.22617.9265480886758956627@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Wed, 29 Nov 2017 15:45:04 -0000
+Message-Id: <160434399422.22617.11552581169123632137@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/next
-    old: b292905f6a113bfd170499e8d3779810773e34f0
-    new: 98f67755cf2dc07fc0d79c534deb28634b58e391
+  - ref: refs/heads/vcpu-load-put-v2
+    old: 89b0d17b718f05655178cd4461869cdac850458e
+    new: 096df9e4b50f158014f5f3ba235aef59e727b29b
