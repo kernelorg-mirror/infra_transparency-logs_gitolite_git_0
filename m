@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Wed, 29 Nov 2017 15:09:07 -0000
-Message-Id: <160434399354.22617.3739070784921481126@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Wed, 29 Nov 2017 15:09:15 -0000
+Message-Id: <160434399366.22617.12381165369333762328@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/vcpu-load-put-v2
-    old: 0000000000000000000000000000000000000000
-    new: 89b0d17b718f05655178cd4461869cdac850458e
+  - ref: refs/heads/at24/devel
+    old: 599c6b6c1489cab2614541b3fe4df5327e74a3a0
+    new: 2d0336eb3393453bbdf04fbf948c9a5fce818057
