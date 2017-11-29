@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Wed, 29 Nov 2017 13:06:47 -0000
-Message-Id: <160434398965.22617.12941667871988247235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 29 Nov 2017 13:07:54 -0000
+Message-Id: <160434398973.22617.499565730555371224@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 12507d0fc07ce2fa6ccdcdde819f26c4acb0d839
-    new: 6e948c67c47211afcc65c9ccdeedbd5db5c57077
+  - ref: refs/heads/kbuild
+    old: 10aaa3b7e95b9649fd658ac7e9075093316425d8
+    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
