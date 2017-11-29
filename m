@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/xfstests-bld
-Date: Wed, 29 Nov 2017 05:35:40 -0000
-Message-Id: <160434398398.22617.12750555069946320275@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/saeed/linux
+Date: Wed, 29 Nov 2017 06:03:47 -0000
+Message-Id: <160434398408.22617.7310356323420806599@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/xfstests-bld
+user: saeed
+repo: pub/scm/linux/kernel/git/saeed/linux
 changes:
-  - ref: refs/heads/master
-    old: b09ca66df4a97b46e258e81859405d4b1379cf26
-    new: 0b27af9f75388d887f54e01fffcc45432070b96d
+  - ref: refs/heads/net-next-mlx5
+    old: 98408d51291d747b1d534f257e8f3e4b3e1c00dc
+    new: 619194f33529bf4bfcb93fca2d08374dbd4d12a3
