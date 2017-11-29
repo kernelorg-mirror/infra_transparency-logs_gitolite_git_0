@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 29 Nov 2017 12:17:11 -0000
-Message-Id: <160434398935.22617.7503590453740518219@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Wed, 29 Nov 2017 12:24:33 -0000
+Message-Id: <160434398942.22617.8510485674528657182@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-mfd-fixes
-    old: 38c021ee7af33e537faaa851e11519bfc931ff8a
-    new: 3a196d737a363e12c0a8d26130637fe2f60f7c41
+  - ref: refs/heads/rdma-rc
+    old: d872ba4802c497ae6ed5b26e181af95326f7b57f
+    new: 0a721406e935103b4c97295766f012a780755084
