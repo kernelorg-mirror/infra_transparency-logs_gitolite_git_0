@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 29 Nov 2017 09:32:28 -0000
-Message-Id: <160434398714.22617.14358648671310354801@gitolite.kernel.org>
+Date: Wed, 29 Nov 2017 09:33:15 -0000
+Message-Id: <160434398722.22617.14302942765559478480@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,12 @@ service: git-receive-pack
 user: linusw
 repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/devel
-    old: 24f0966c3e3f52a96e888504d60810d9df5b2d42
-    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
-  - ref: refs/heads/fixes
-    old: 0b07194bb55ed836c2cc7c22e866b87a14681984
-    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
-  - ref: refs/heads/for-next
-    old: 24f0966c3e3f52a96e888504d60810d9df5b2d42
-    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
-  - ref: refs/heads/gpio-descriptors-w1
-    old: 746c602e562dd7fd7389bd0b3f96e61d9cd86945
-    new: 10e3bde896f84da820ce8246ad2c7f2f21fc08db
-  - ref: refs/heads/master
-    old: 5f479447d983111c039f1d6d958553c1ad1b2ff1
-    new: 43570f0383d6d5879ae585e6c3cf027ba321546f
-  - ref: refs/heads/gpio-descriptors-input-cleanup
+  - ref: refs/tags/v4.14
     old: 0000000000000000000000000000000000000000
-    new: d8f6d7be619c07d8204c60e20263c7dfe39606b5
+    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
+  - ref: refs/tags/v4.14-rc8
+    old: 0000000000000000000000000000000000000000
+    new: b60ed69f0d467074fba635278de2df54daf43d3b
+  - ref: refs/tags/v4.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2fd4bf77c3d8ccceaf6bdaa507ee4cf94e1a2ca5
