@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 29 Nov 2017 18:28:26 -0000
-Message-Id: <160434399681.22617.10243941030869927485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Wed, 29 Nov 2017 18:54:23 -0000
+Message-Id: <160434399691.22617.17391280833695523201@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/gmsl/v3m
-    old: 5a719ca1e67ab3d2a01bc81d652c311e6cd6e9ed
-    new: 94d0830e2b34c28ad33963df8c36c67782cb4179
+  - ref: refs/tags/amlogic-fixes
+    old: e16b2c3a3776182c99bed04606fa32f2c3410e28
+    new: 0000000000000000000000000000000000000000
