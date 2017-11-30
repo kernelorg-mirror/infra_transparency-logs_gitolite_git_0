@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Thu, 30 Nov 2017 16:45:29 -0000
-Message-Id: <160434401492.22617.6411616957082514608@gitolite.kernel.org>
+Date: Thu, 30 Nov 2017 16:49:12 -0000
+Message-Id: <160434401500.22617.12522614741688568202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,11 +12,11 @@ user: djwong
 repo: pub/scm/fs/xfs/xfs-linux
 changes:
   - ref: refs/heads/for-next
-    old: 712d361d59efa6349a9538f4fd9a49073f0e8127
-    new: 3b42d385753c22b29d259ccb9d4c3f419e583b30
+    old: 3b42d385753c22b29d259ccb9d4c3f419e583b30
+    new: 373b0589dc8d58bc09c9a28d03611ae4fb216057
   - ref: refs/heads/xfs-4.15-fixes
-    old: 712d361d59efa6349a9538f4fd9a49073f0e8127
-    new: 3b42d385753c22b29d259ccb9d4c3f419e583b30
-  - ref: refs/tags/xfs-4.15-fixes-3
+    old: 3b42d385753c22b29d259ccb9d4c3f419e583b30
+    new: 373b0589dc8d58bc09c9a28d03611ae4fb216057
+  - ref: refs/tags/xfs-4.15-fixes-4
     old: 0000000000000000000000000000000000000000
-    new: 24923a8b822db221bb4091c437bcb1029a9f9489
+    new: 2d95d01484393db2fcb883391d1ae96cda9c243c
