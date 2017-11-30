@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 30 Nov 2017 18:26:30 -0000
-Message-Id: <160434401642.22617.13413636647744578916@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
+Date: Thu, 30 Nov 2017 18:32:14 -0000
+Message-Id: <160434401651.22617.1612616876691847026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: will
+repo: pub/scm/linux/kernel/git/arm64/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: ff8e2b25ba8887b85e12582367d7d59869e4893a
-    new: ff86774923783c82638b76758cb9e67f92354f35
+  - ref: refs/heads/fixes/core
+    old: 7a7003b1da010d2b0d1dc8bf21c10f5c73b389f1
+    new: 1b78f6160e9defba83357029d9f47b65a21843e2
