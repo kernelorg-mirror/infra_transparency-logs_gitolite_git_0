@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 30 Nov 2017 17:12:03 -0000
-Message-Id: <160434401530.22617.13933133169384530463@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/staging
+Date: Thu, 30 Nov 2017 17:14:12 -0000
+Message-Id: <160434401538.22617.2121320354071609313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/staging
 changes:
-  - ref: refs/tags/gmsl/base/renesas-drivers-2017-11-28-v4.15-rc1
-    old: d20a9b4623bad6c2ec1522395f2189afe2c46d07
-    new: dd29ea2c73ed9a8c83ea8ae9359e8550b4f644ac
+  - ref: refs/heads/staging-testing
+    old: b76422771d3a3f63a111dc8f5e54a25f935d1e50
+    new: dfe571ac12087c22fba62bdd2cc1aad7eb6ab878
