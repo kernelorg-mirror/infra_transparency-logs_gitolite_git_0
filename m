@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 30 Nov 2017 09:58:09 -0000
-Message-Id: <160434400896.22617.2309142232632944145@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux-stable
+Date: Thu, 30 Nov 2017 09:58:02 -0000
+Message-Id: <160434400906.22617.7644924515071445347@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux-stable
 changes:
-  - ref: refs/heads/gpio-irqchip-rework
-    old: 9e9355bb2096c3a9e8baa2ff2e09ac43eeeadc72
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: a0908a1b7d68706ee52ed4a039756e70c8e956e9
+    new: 8ecf9c5f3a2a8b2d8032bb1bc2f6abc260fd46bf
