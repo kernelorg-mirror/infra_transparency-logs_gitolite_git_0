@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
-Date: Thu, 30 Nov 2017 15:38:34 -0000
-Message-Id: <160434401256.22617.10764384081589648370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 30 Nov 2017 15:38:41 -0000
+Message-Id: <160434401264.22617.8616011258335397497@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/driver-core
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/driver-core-next
-    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
-    new: 82bdf495169f2e4c25c5bd0f9384b687d358ebac
+  - ref: refs/tags/omap-for-v4.15/fixes-v2-signed
+    old: 0000000000000000000000000000000000000000
+    new: 8bccc8bba09390d17a991d031c4cdb2a1d307e2b
