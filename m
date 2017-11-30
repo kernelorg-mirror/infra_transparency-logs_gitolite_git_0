@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 30 Nov 2017 15:41:51 -0000
-Message-Id: <160434401280.22617.16946044207037774947@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 30 Nov 2017 15:42:11 -0000
+Message-Id: <160434401287.22617.18307420639564162856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/for-next
-    old: e8eb7c6e866a6fd9bdcf7602ec0e7d2f35de49cb
-    new: 108884e6c5aa731c6704000e27444d51d090078b
-  - ref: refs/heads/master
-    old: ec1f547a86acb149eb730754dcec171b1eff589f
-    new: 6276b9b6dd7713ce4b9bf697833191600ba56df6
+  - ref: refs/tags/omap-for-v4.15/fixes-v2-signed
+    old: 8bccc8bba09390d17a991d031c4cdb2a1d307e2b
+    new: 5eb4d3664562a8fcf50db1eb7860a928b704b2bd
