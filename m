@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
-Date: Thu, 30 Nov 2017 21:37:20 -0000
-Message-Id: <160434402049.22617.14069995406774580086@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
+Date: Thu, 30 Nov 2017 21:42:00 -0000
+Message-Id: <160434402060.22617.1211780313572724119@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
+user: kees
+repo: pub/scm/linux/kernel/git/kees/linux
 changes:
-  - ref: refs/heads/master
-    old: 7a0e5fc5e8f1a46008383e826c627cfad1c78bff
-    new: 8495bca1fdd665b8d97707ddd50b4a8933ba410c
+  - ref: refs/heads/kspp/usercopy-whitelist/traced
+    old: 3889a28c449c01cebe166e413a58742002c2352b
+    new: e0726376acd2737cf7e33c014303bad9c83aaeab
