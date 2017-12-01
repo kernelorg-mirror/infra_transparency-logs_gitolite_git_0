@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Fri, 01 Dec 2017 13:46:07 -0000
-Message-Id: <160434404092.22617.16732710675734972293@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
+Date: Fri, 01 Dec 2017 13:55:56 -0000
+Message-Id: <160434404103.22617.4998658094646027986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can
 changes:
-  - ref: refs/heads/for-linus
-    old: 6f697f04332caeab43607c76367ecfa9cebf2f10
-    new: f7346171b889d1b0be928aa81b0a424b6f214251
-  - ref: refs/heads/for-next
-    old: 8c49cd81d9fddfe1f3c2d23867f4a88041c228be
-    new: a74b26766b723a065d9276b43dbaf93a329a090c
+  - ref: refs/tags/linux-can-fixes-for-4.15-20171201
+    old: 0000000000000000000000000000000000000000
+    new: 08220aac73a032747f5f4d8e16e8ce6ddcc24d21
