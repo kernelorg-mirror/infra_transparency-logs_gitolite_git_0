@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
-Date: Fri, 01 Dec 2017 11:47:49 -0000
-Message-Id: <160434403820.22617.3186100036899097521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Fri, 01 Dec 2017 11:50:44 -0000
+Message-Id: <160434403827.22617.14906983617445304375@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mnyman
-repo: pub/scm/linux/kernel/git/mnyman/xhci
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/for-usb-next
-    old: 83b826a5e1251efe0ee4036363fbf7daa400de7c
-    new: e3bf887f63b5ec6652b162a86a20561e9dca28f6
+  - ref: refs/tags/powerpc-4.15-3
+    old: 0000000000000000000000000000000000000000
+    new: 684ef28dad684e652a22390cc7a72002a9516dd8
