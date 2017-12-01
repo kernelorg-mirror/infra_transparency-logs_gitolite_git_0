@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Fri, 01 Dec 2017 09:03:06 -0000
-Message-Id: <160434403660.22617.11999644345526316374@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Fri, 01 Dec 2017 09:14:33 -0000
+Message-Id: <160434403671.22617.7762283287846565208@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: deed10c2d603619a39abab4785c588b51f3fc873
-    new: b534651d7a50593560d65e7d2d65e4192d1a79ee
+  - ref: refs/tags/linux-can-next-for-4.17-20171201
+    old: 0000000000000000000000000000000000000000
+    new: abc796ac9b7cf4f978144076e07ad64ebc8d1995
