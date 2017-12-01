@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Fri, 01 Dec 2017 17:49:10 -0000
-Message-Id: <160434404481.22617.15444149589133017241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 01 Dec 2017 17:50:40 -0000
+Message-Id: <160434404492.22617.14429033714202253500@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 3a3d69137b4c2fdcbcfe89ed55ea0c15dd0d7573
-    new: 7d613094586a5a07c408e179f4fcf0243656f5bb
+  - ref: refs/heads/topic/inteo
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/tfa8979
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/twl3040
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: 0000000000000000000000000000000000000000
