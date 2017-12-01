@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 01 Dec 2017 11:42:46 -0000
-Message-Id: <160434403806.22617.3721788876223629567@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
+Date: Fri, 01 Dec 2017 11:44:30 -0000
+Message-Id: <160434403813.22617.14964022754576959166@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: westeri
+repo: pub/scm/linux/kernel/git/westeri/thunderbolt
 changes:
-  - ref: refs/heads/afs-next
-    old: 43dd388b21c722616413781bd434522376e117cc
-    new: a5d90ee44e298d2d3cb64cea846b8d87f944df39
+  - ref: refs/tags/thunderbolt-fixes-for-v4.15-rc2
+    old: 0000000000000000000000000000000000000000
+    new: dc50ad3e7745ae74e1575c9e3adbb6af99ed4f2d
