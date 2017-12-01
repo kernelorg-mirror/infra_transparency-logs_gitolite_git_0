@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shli/md
-Date: Fri, 01 Dec 2017 20:20:04 -0000
-Message-Id: <160434404731.22617.10745321062212208093@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Fri, 01 Dec 2017 20:21:18 -0000
+Message-Id: <160434404741.22617.2673134127623370689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shli
-repo: pub/scm/linux/kernel/git/shli/md
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/for-next
-    old: 0868b99c214a3d55486c700de7c3f770b7243e7c
-    new: 9f788f0226c3ced127d1c672db259b5099abdba2
+  - ref: refs/heads/master
+    old: a0da456bbf95d2a9294799bb05c61bfb24736bb7
+    new: ccab371f746abca05a599d074cb3b95a549ef590
