@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dhowells/linux-fs
-Date: Fri, 01 Dec 2017 11:53:58 -0000
-Message-Id: <160434403837.22617.979774161686657395@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 01 Dec 2017 12:31:55 -0000
+Message-Id: <160434403848.22617.2926035968688016742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dhowells
-repo: pub/scm/linux/kernel/git/dhowells/linux-fs
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/afs-next
-    old: a5d90ee44e298d2d3cb64cea846b8d87f944df39
-    new: f8de483e7440b0d23ce6372b3ef8358841c8827b
-  - ref: refs/heads/afs-fixes
-    old: 0000000000000000000000000000000000000000
-    new: f8de483e7440b0d23ce6372b3ef8358841c8827b
-  - ref: refs/tags/afs-fixes-20171201
-    old: 0000000000000000000000000000000000000000
-    new: 6e472b7e21d1f110537cb1f45da6547cb71eb873
+  - ref: refs/heads/master
+    old: e35e45a7f6eb95972f8849a9fdcc6c8ad10b7d24
+    new: 4df4cc3b9c12f48a5dd887cec02cc06bde5b8041
