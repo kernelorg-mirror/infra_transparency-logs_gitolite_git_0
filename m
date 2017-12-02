@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Sat, 02 Dec 2017 11:03:04 -0000
-Message-Id: <160434405199.22617.15580355691083826797@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Sat, 02 Dec 2017 11:14:48 -0000
+Message-Id: <160434405210.22617.17395550654054384928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/master-pending
-    old: d84bca72a0b19d3d7475c590ed449a1bf327e444
-    new: 5f458499556e8b48ab875eb900e42d12f6a5c34f
-  - ref: refs/heads/pending
-    old: 0ccdada0a51def54c7aa87dd5dca568e57eacd6b
-    new: dc168a0d20cb37d474633b32605170a11aa80534
+  - ref: refs/heads/ftgpio010
+    old: 1072861a3aae11ca73aafde86275172930db187f
+    new: f96bf7b3fe0c9f0fd137f7144e91edb956991e73
+  - ref: refs/heads/gemini-dir-685-tve200
+    old: fefefa0276e3eca8522408e6a82834107e8b934b
+    new: 4e6252ecefa926ef9065d8b618d8597f103ecc91
+  - ref: refs/heads/gemini-ethernet
+    old: 6ff12392932d61a5c211b5a3fb41c9fb5e4899f8
+    new: 5bb3a22b94edf746bf9de39122a433fc5afc2ce6
+  - ref: refs/heads/gemini-ethernet-rtl8366rb-jaminit
+    old: 0000000000000000000000000000000000000000
+    new: 8c586e6e64b29afb74f775e785aab157d45ff801
