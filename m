@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Sat, 02 Dec 2017 15:19:12 -0000
-Message-Id: <160434405329.22617.5778444019632112257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 02 Dec 2017 15:22:53 -0000
+Message-Id: <160434405341.22617.16416877900246881049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/ath10k-pending-sdio-usb
-    old: cb7507eba858273e7216d813a8bba21d5bcc2a6d
-    new: c595220acc6c02730d3316eecbbea2543303bb4f
+  - ref: refs/tags/iio-fixes-for-4.15a
+    old: 0000000000000000000000000000000000000000
+    new: 1a6fe335fc1fb65f95117d6c897d84604ceba5af
