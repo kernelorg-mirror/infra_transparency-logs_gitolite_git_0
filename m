@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pi3orama/linux
-Date: Sat, 02 Dec 2017 15:08:37 -0000
-Message-Id: <160434405318.22617.93608312823110830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Sat, 02 Dec 2017 15:19:12 -0000
+Message-Id: <160434405329.22617.5778444019632112257@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pi3orama
-repo: pub/scm/linux/kernel/git/pi3orama/linux
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/perf/bugfix
-    old: 195ab60b1aa6db37a348e1a93427dc42adca11b2
-    new: 4249bbad399c01c5e4ab1d26a7065069fdf5bcf4
+  - ref: refs/heads/ath10k-pending-sdio-usb
+    old: cb7507eba858273e7216d813a8bba21d5bcc2a6d
+    new: c595220acc6c02730d3316eecbbea2543303bb4f
