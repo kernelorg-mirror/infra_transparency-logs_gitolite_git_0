@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/firmware
-Date: Mon, 04 Dec 2017 03:32:38 -0000
-Message-Id: <160434406433.22617.11273145287900381421@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Mon, 04 Dec 2017 03:39:49 -0000
+Message-Id: <160434406440.22617.8923785790828573344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/firmware
+user: olof
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/glk
-    old: b964279f2d9955a6ce00d3a672b273ae4d7a362f
-    new: 17e6288135d4500f9fe60224dce2b46d850c346b
-  - ref: refs/heads/kbl
-    old: bf04291309d3169c0ad3b8db52564235bbd08e30
-    new: 17e6288135d4500f9fe60224dce2b46d850c346b
-  - ref: refs/heads/master
-    old: bf04291309d3169c0ad3b8db52564235bbd08e30
-    new: 17e6288135d4500f9fe60224dce2b46d850c346b
-  - ref: refs/heads/skl
-    old: bf04291309d3169c0ad3b8db52564235bbd08e30
-    new: 17e6288135d4500f9fe60224dce2b46d850c346b
+  - ref: refs/heads/fixes
+    old: 3e78999b3788d1ae03c9b37fc52c1fadd31ba587
+    new: 81faa5566864e97a5578c4e08c07edf04239abcc
+  - ref: refs/heads/for-next
+    old: cbb5c6a2014acb56e332b4a69e95e2f4bcf7dfff
+    new: ee4c54d0912713f69da51bca922735846fac25a8
