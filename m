@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cmetcalf/linux-tile
-Date: Mon, 04 Dec 2017 15:50:02 -0000
-Message-Id: <160434407194.22617.18153849384172387642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 04 Dec 2017 15:59:09 -0000
+Message-Id: <160434407202.22617.1320126838657132756@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmetcalf
-repo: pub/scm/linux/kernel/git/cmetcalf/linux-tile
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/master
-    old: 777a45b458660b18d7d7c3e0d874d08650c99cd2
-    new: 83767e7ef088631e8884260e74813557d9febf1f
+  - ref: refs/heads/linux-3.18.y
+    old: 29b61a0ea65e7a5887d08ade2cfa14d7a141af9e
+    new: 2d58c34c50412cdf910d98dd6ae10dbd155052f4
