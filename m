@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Mon, 04 Dec 2017 20:00:17 -0000
-Message-Id: <160434407734.22617.18304353817337731550@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Mon, 04 Dec 2017 20:06:41 -0000
+Message-Id: <160434407743.22617.399761699067041643@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/vcpu-load-put-v3
-    old: 0000000000000000000000000000000000000000
-    new: a76143b924335c25de0c912a26b55c61bec5ed5d
+  - ref: refs/heads/master
+    old: ae64f9bd1d3621b5e60d7363bc20afb46aede215
+    new: 2391f0b4808e3d5af348324d69f5f45c56a26836
