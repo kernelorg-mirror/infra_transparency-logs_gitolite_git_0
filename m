@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Mon, 04 Dec 2017 10:58:41 -0000
-Message-Id: <160434406728.22617.14335848328300373235@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 04 Dec 2017 11:32:10 -0000
+Message-Id: <160434406738.22617.17908581751019570020@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/v4.15-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9f92a4865a74b206034b1358b226a1237ad7e6c9
+  - ref: refs/heads/testing/next
+    old: 1d0dc93aa6711300bd450b5866edce0038f4e8f6
+    new: 1d6f4f8365e12d2848a3ef57069c19af3585d4f5
