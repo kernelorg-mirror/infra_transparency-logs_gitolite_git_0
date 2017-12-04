@@ -1,16 +1,73 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
-Date: Mon, 04 Dec 2017 18:41:50 -0000
-Message-Id: <160434407600.22617.17396926081487066295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Mon, 04 Dec 2017 18:48:15 -0000
+Message-Id: <160434407611.22617.794604858029075446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: viro
-repo: pub/scm/linux/kernel/git/viro/vfs
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-next
-    old: 5add1ca7c8323326fd1731ed964e228c3679f17c
-    new: 919fb9de28111dfe863893567781333f4ee7ea3e
+  - ref: refs/heads/topic/amd
+    old: a76d7f5454c688b52dc849e832cc4c6dd0975723
+    new: 7afa535eb107d587b22ffbbbaaeb4a0b87b94496
+  - ref: refs/heads/topic/intel
+    old: 00a5cc096774fbc9ac979765fa820e7c8d9121c4
+    new: 446c4724cc7174429ce381e5948e58da07274944
+  - ref: refs/heads/topic/nau8825
+    old: e3fee43a968fd39dcc56be3757fcdfe250964125
+    new: fa25b4f59f1de9536104b632ec4c4c0b8f8e54ec
+  - ref: refs/heads/topic/88pm860x
+    old: 0000000000000000000000000000000000000000
+    new: 79b4885967cff17e0344b451e8fc4782013f0c9c
+  - ref: refs/heads/topic/atmel
+    old: 0000000000000000000000000000000000000000
+    new: 4b952275d2e7c6b32671a121ea5303a467bf2a0f
+  - ref: refs/heads/topic/cq93vc
+    old: 0000000000000000000000000000000000000000
+    new: 60e1780ef27c626c7eaabae6103a218102b6e6ba
+  - ref: refs/heads/topic/cs47l24
+    old: 0000000000000000000000000000000000000000
+    new: ba8dd49f9431497c6b13514cfab3065b01057247
+  - ref: refs/heads/topic/eukrea-tlv320
+    old: 0000000000000000000000000000000000000000
+    new: 8f1a1df58e011e54ffcc2acd09249579e9467544
+  - ref: refs/heads/topic/mc13783
+    old: 0000000000000000000000000000000000000000
+    new: 33953d851d37f8b62b96d70fdccd35b62dffebe8
+  - ref: refs/heads/topic/msm8916
+    old: 0000000000000000000000000000000000000000
+    new: 42e193cdcb9e197e788638bd33bab3d1905815f6
+  - ref: refs/heads/topic/si476x
+    old: 0000000000000000000000000000000000000000
+    new: 3047ec50c3ebbe082217dc20ec0db4f3e5c7abea
+  - ref: refs/heads/topic/spdif
+    old: 0000000000000000000000000000000000000000
+    new: eb733366f5f7f416a7d9215a40e00d57aa193361
+  - ref: refs/heads/topic/uniphier
+    old: 0000000000000000000000000000000000000000
+    new: 576f8f46e7c923f830dfa61924ad547447399b05
+  - ref: refs/heads/topic/wm5102
+    old: 0000000000000000000000000000000000000000
+    new: 2d6e28c368aabbdc841c44a2213a5ee16cfd5ae2
+  - ref: refs/heads/topic/wm5110
+    old: 0000000000000000000000000000000000000000
+    new: 893d7cbea2fa259573e4ba36075e74f489f6dd28
+  - ref: refs/heads/topic/wm8350
+    old: 0000000000000000000000000000000000000000
+    new: 40b84884617d9f07663862770d2574a71e313bc7
+  - ref: refs/heads/topic/wm8400
+    old: 0000000000000000000000000000000000000000
+    new: 74c76497946e1f15b51d603735eb8273ac89381e
+  - ref: refs/heads/topic/wm8994
+    old: 0000000000000000000000000000000000000000
+    new: 5a81eb5356c87ad60f65378464ba92a7d645ce1d
+  - ref: refs/heads/topic/wm8997
+    old: 0000000000000000000000000000000000000000
+    new: 1e4a36afe04b8edd9affc41371822a79599b98e0
+  - ref: refs/heads/topic/wm8998
+    old: 0000000000000000000000000000000000000000
+    new: c6766aae8e08008a8860271448f22ab71cb848b4
