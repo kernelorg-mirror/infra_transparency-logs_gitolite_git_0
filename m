@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Mon, 04 Dec 2017 13:30:17 -0000
-Message-Id: <160434406933.22617.564777105561123215@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 04 Dec 2017 13:30:23 -0000
+Message-Id: <160434406941.22617.10846326393490038869@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/tags/kvm-arm-fixes-for-v4.15-1
-    old: 0000000000000000000000000000000000000000
-    new: cf504e2541e9b671f13486d4009f35d8d8dce972
+  - ref: refs/heads/rdma-next
+    old: 9aea6f1bc2f66c9c4ccd4e64d11d809e9d414fcb
+    new: 9215851908a0dd6196cfc6f4a77bd6b09913b824
