@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/wq
-Date: Mon, 04 Dec 2017 22:53:52 -0000
-Message-Id: <160434408158.22617.9216515927738953865@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
+Date: Mon, 04 Dec 2017 22:56:35 -0000
+Message-Id: <160434408166.22617.4101738324126302987@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: tj
-repo: pub/scm/linux/kernel/git/tj/wq
+repo: pub/scm/linux/kernel/git/tj/cgroup
 changes:
   - ref: refs/heads/for-4.15-fixes
-    old: c98a9805096460567404799a7bd3149826affde7
-    new: 62408c1ef00784e8bcfc4848ade76480fb8aed21
-  - ref: refs/heads/for-4.16
-    old: 6bdcbd91c2d7742f47d16a7c1693dec9b09cfb06
-    new: 2391f0b4808e3d5af348324d69f5f45c56a26836
+    old: 52cf373c37a684f8fc279d541307fad39d206376
+    new: bdfbbda90aeb75ce0951413fd7f495d4d377bd5e
   - ref: refs/heads/for-next
-    old: ade66a114aa7431e6cee5cde94adc72426a5bda1
-    new: 62408c1ef00784e8bcfc4848ade76480fb8aed21
+    old: 52cf373c37a684f8fc279d541307fad39d206376
+    new: bdfbbda90aeb75ce0951413fd7f495d4d377bd5e
+  - ref: refs/heads/for-4.16
+    old: 0000000000000000000000000000000000000000
+    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
