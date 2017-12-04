@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Mon, 04 Dec 2017 13:28:53 -0000
-Message-Id: <160434406917.22617.18308607313697700814@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 04 Dec 2017 13:30:01 -0000
+Message-Id: <160434406925.22617.5313538263561857353@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/la57/boot-switching/wip
-    old: 34aa400565bc9deb4fd20b31e3e824a0fccb2be7
-    new: 109dfa7504a67a8124d86e46cab18ae73e0a42e0
+  - ref: refs/heads/queue-next
+    old: cea252bf2c854f73878a019e8f9c178ddd8b9d04
+    new: a216b1bab63bf67f4149fa0262e41c1f06b3ad0b
