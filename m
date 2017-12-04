@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 04 Dec 2017 09:46:07 -0000
-Message-Id: <160434406609.22617.5547462262702215469@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Mon, 04 Dec 2017 10:01:52 -0000
+Message-Id: <160434406621.22617.697217198860068607@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/ib-mfd-memstick-misc-mmc-v4.16-1
+  - ref: refs/heads/v4.16-armsoc/dts64
     old: 0000000000000000000000000000000000000000
-    new: 089806a966a16e199e7f0e3f3d3952ec98ee84b1
+    new: 1df5d2ab16fb63cd16ae3e85561ded5d251eb0e5
