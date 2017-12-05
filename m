@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Tue, 05 Dec 2017 13:05:10 -0000
-Message-Id: <160434409110.22617.11358918188293678923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Tue, 05 Dec 2017 13:05:32 -0000
+Message-Id: <160434409118.22617.2378270275170615954@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/fix/atmel
-    old: d20957ef48c3c0c37e44c5385baf1cdfd132f0db
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/gpio-v4.15-2
+    old: 0000000000000000000000000000000000000000
+    new: 3b906c99ed68cd310532309c9f0f9e3719b8d184
