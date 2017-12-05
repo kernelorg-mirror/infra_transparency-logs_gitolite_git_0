@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Tue, 05 Dec 2017 08:25:11 -0000
-Message-Id: <160434408619.22617.10097038520336106435@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
+Date: Tue, 05 Dec 2017 08:25:40 -0000
+Message-Id: <160434408627.22617.5502533959300473070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: thierry.reding
+repo: pub/scm/linux/kernel/git/thierry.reding/linux-pwm
 changes:
-  - ref: refs/tags/kvm-s390-master-4.15-1
-    old: 0000000000000000000000000000000000000000
-    new: ed7e6c6f9dcd1fc04b608cda26fd8c12bf3efec0
+  - ref: refs/heads/for-next
+    old: f83e2ae2606b3754a5b9dfe9dd792c453698df6c
+    new: 7e5d1fd75c3dde9fc10c4472b9368089d1b81d00
