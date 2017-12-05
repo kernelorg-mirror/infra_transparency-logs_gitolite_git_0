@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Tue, 05 Dec 2017 13:14:43 -0000
-Message-Id: <160434409155.22617.15675131302858081523@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Tue, 05 Dec 2017 13:17:49 -0000
+Message-Id: <160434409165.22617.14029842926095950124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/tags/pinctrl-v4.15-2
-    old: 0000000000000000000000000000000000000000
-    new: 1cb5f161db49f10045644b7c91761d095429717a
+  - ref: refs/heads/sh-pfc
+    old: e48ad02d973960bc9c0a45a7f8d3222e17345ff3
+    new: 527890f72892b127b67567af6bdbdc5288c211c1
+  - ref: refs/heads/sh-pfc-for-v4.16
+    old: e48ad02d973960bc9c0a45a7f8d3222e17345ff3
+    new: 527890f72892b127b67567af6bdbdc5288c211c1
