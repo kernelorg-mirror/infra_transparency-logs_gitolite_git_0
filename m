@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Tue, 05 Dec 2017 09:15:18 -0000
-Message-Id: <160434408699.22617.6052785361671159446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Tue, 05 Dec 2017 09:25:28 -0000
+Message-Id: <160434408710.22617.12994353611437828595@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/testing
-    old: fa2edcfb5f2e99e9f47f7ecba9abc5f192aa388b
-    new: a3fde2addd5f0218b64102005a237ef727b0dc30
+  - ref: refs/heads/master
+    old: 9887f6316df2c3948dcbf1c1e5edabb18a685258
+    new: 2138a600a2a1584387bfd192581008aeb6bb34ce
