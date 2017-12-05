@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 05 Dec 2017 12:58:23 -0000
-Message-Id: <160434409070.22617.15263176247870708399@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Tue, 05 Dec 2017 13:02:20 -0000
+Message-Id: <160434409081.22617.5835107010070717358@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,11 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/for-linus
-    old: dfe31f08c8cac7d5b7249e1e15caa6d2a630668b
-    new: a183921b741e537b35a48bc150f9c29723f13ae3
-  - ref: refs/heads/for-next
-    old: 3924e5143344bdaba3abd07695cc38589009b9c0
-    new: 5ca0175131d451ed298f8c21796f0643cb992d4d
+  - ref: refs/heads/topic/atmel-classd
+    old: 7e3dba272e5ef5b38fba8710f98b4b3da7232ea5
+    new: 0000000000000000000000000000000000000000
