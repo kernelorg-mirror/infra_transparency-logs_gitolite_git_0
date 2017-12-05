@@ -1,28 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 05 Dec 2017 08:48:53 -0000
-Message-Id: <160434408635.22617.6108435563935110285@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Tue, 05 Dec 2017 08:53:30 -0000
+Message-Id: <160434408645.22617.12586459165883930107@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.16
-    old: bef7f9c754328ab82b344b9046ce62d128aa3ba5
-    new: 8aba250d7800702bbd2f6a91174e01b9a84ed2dd
   - ref: refs/heads/devel
-    old: b9316349a477930d076c3d14bed431093343bd77
-    new: bafce49cd78f5ee7cf962aec1eb3d647f2260560
-  - ref: refs/heads/next
-    old: de84d9d673702f292c6c9a4907fb5103b92a051e
-    new: 2dd944f637d52f508c12199acdd3244328b543e5
-  - ref: refs/tags/renesas-devel-20171205-v4.15-rc2
-    old: 0000000000000000000000000000000000000000
-    new: c72691213ed4b5d76dc598c2a0636ce71dcc821f
-  - ref: refs/tags/renesas-next-20171205-v4.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2b0b7ae00e474af8918b05682b85e9dc0d11affc
+    old: 6b9c12c8ba67a77d39a146bb6595e45ef5b875e7
+    new: 4d8803ae8ac399f9da8c64fa5c420acc6a4096c1
+  - ref: refs/heads/master
+    old: a0908a1b7d68706ee52ed4a039756e70c8e956e9
+    new: fd6d2e506ce6f850d45342a15c896591291b77b5
+  - ref: refs/heads/next_master
+    old: 11fed7829beff10184503fd65e5919926464601a
+    new: 7ceb97a071e80f1b5e4cd5a36de135612a836388
