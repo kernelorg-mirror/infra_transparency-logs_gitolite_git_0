@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Tue, 05 Dec 2017 13:19:03 -0000
-Message-Id: <160434409173.22617.11264989146335081424@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux-cip-rt
+Date: Tue, 05 Dec 2017 13:24:47 -0000
+Message-Id: <160434409181.22617.15026615572621260764@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: wagi
+repo: pub/scm/linux/kernel/git/wagi/linux-cip-rt
 changes:
-  - ref: refs/heads/sunxi/dt-for-4.16
-    old: 38ecd22004e850c6b927bc7e085feb87032935af
-    new: 6ca358645d4dce309754d6541a1dc9d1108ca1e6
+  - ref: refs/heads/linux-4.4.y-cip-rt
+    old: 0000000000000000000000000000000000000000
+    new: 7ad0c075baaea508e60ee4fad2d8c589f33dfcf3
+  - ref: refs/tags/v4.4.75-cip6-rt1
+    old: 0000000000000000000000000000000000000000
+    new: 69d3c496a78eb83406ad92252696862cd4876316
+  - ref: refs/tags/v4.4.75-cip7-rt2
+    old: 0000000000000000000000000000000000000000
+    new: 865ef9a4c252f0f8e3bf8cb80699bc8fa0794e6d
