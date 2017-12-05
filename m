@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/cgroup
-Date: Tue, 05 Dec 2017 18:28:25 -0000
-Message-Id: <160434409848.22617.16747695173845205064@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/viro/vfs
+Date: Tue, 05 Dec 2017 18:36:38 -0000
+Message-Id: <160434409858.22617.14992249927527081239@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/cgroup
+user: viro
+repo: pub/scm/linux/kernel/git/viro/vfs
 changes:
-  - ref: refs/heads/for-4.15-fixes
-    old: fde28d78185fa80b23790e6d2a189a4abce672e5
-    new: f0a821260f24ea9378ed0e0c149e3bbc1a1bd008
-  - ref: refs/heads/for-4.16
-    old: fde28d78185fa80b23790e6d2a189a4abce672e5
-    new: f0a821260f24ea9378ed0e0c149e3bbc1a1bd008
   - ref: refs/heads/for-next
-    old: fde28d78185fa80b23790e6d2a189a4abce672e5
-    new: f0a821260f24ea9378ed0e0c149e3bbc1a1bd008
+    old: 9a81a09cce632ac4099260f3febf46c3b20a082c
+    new: 597a46cbf8ff53438bba66dd39f2756a83a70dd1
