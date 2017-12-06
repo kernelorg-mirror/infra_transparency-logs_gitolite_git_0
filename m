@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Wed, 06 Dec 2017 19:56:42 -0000
-Message-Id: <160434412013.22617.10603473678757871788@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 06 Dec 2017 20:02:56 -0000
+Message-Id: <160434412021.22617.15427667005841986548@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/WIP.x86/pti
-    old: 402f07b96960c8503b0b0a77ba87cbbe2af15895
-    new: 32c507a5168ed050c3c4f677f429ec4863225f48
+  - ref: refs/heads/master
+    old: 3a9ab393287b64c96eee94001d0efed2a66f0be9
+    new: d9b8693783e8a1ce8e4495d13d1dd6d8081f5070
