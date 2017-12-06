@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
-Date: Wed, 06 Dec 2017 02:52:15 -0000
-Message-Id: <160434410508.22617.4585627715140057802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/ell/ell
+Date: Wed, 06 Dec 2017 04:00:09 -0000
+Message-Id: <160434410517.22617.829671136892354744@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulus
-repo: pub/scm/linux/kernel/git/paulus/powerpc
+user: denkenz
+repo: pub/scm/libs/ell/ell
 changes:
-  - ref: refs/tags/kvm-ppc-fixes-4.15-2
-    old: 0000000000000000000000000000000000000000
-    new: 8f2dfb1848ebac870cc042bc5a6c183760a3430c
+  - ref: refs/heads/master
+    old: e84760f03e21e9ee1197a9b2b37350c0426ff5c5
+    new: 39b875e99dc41464f171852cda179df127991b62
