@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can
-Date: Wed, 06 Dec 2017 09:22:30 -0000
-Message-Id: <160434410752.22617.3499382690376228785@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 06 Dec 2017 09:44:00 -0000
+Message-Id: <160434410759.22617.651390082924804823@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/tags/linux-can-fixes-for-4.15-20171206
+  - ref: refs/tags/renesas-soc-for-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 525c5f7c578721e867280e491c755bf477956b63
+    new: 82b5cd87116bed5274ef26bf92f9665f49f39508
