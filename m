@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 06 Dec 2017 09:48:53 -0000
-Message-Id: <160434410785.22617.14261695655909045892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Wed, 06 Dec 2017 09:55:28 -0000
+Message-Id: <160434410796.22617.1584714154552033817@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/renesas-dt-bindings-for-v4.16
+  - ref: refs/tags/sound-4.15-rc3
     old: 0000000000000000000000000000000000000000
-    new: 33dbed23984d7a13c22c669389c70558c5ac201f
+    new: 32451141adf1fc86c1b3d92a5f3ba2f1af45bc8c
