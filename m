@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Wed, 06 Dec 2017 10:24:45 -0000
-Message-Id: <160434410841.22617.4069900867676963845@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 06 Dec 2017 10:41:06 -0000
+Message-Id: <160434410852.22617.11834312364209078150@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/at24/fixes
-    old: f9ecc83f8d723372976df8eda3193726d7a24fcb
-    new: 7f6d2ecd3d7acaf205ea7b3e96f9ffc55b92298b
+  - ref: refs/heads/af_can
+    old: 0000000000000000000000000000000000000000
+    new: f0c2db14e47365b89dd8e76a365f0f9d5a48a914
