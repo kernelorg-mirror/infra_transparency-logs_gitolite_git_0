@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Wed, 06 Dec 2017 10:19:04 -0000
-Message-Id: <160434410833.22617.4006698968804835357@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Wed, 06 Dec 2017 10:24:45 -0000
+Message-Id: <160434410841.22617.4069900867676963845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/tags/renesas-dt-for-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: ec86f76e7055edce8bec69b1a4721d68418e2705
+  - ref: refs/heads/at24/fixes
+    old: f9ecc83f8d723372976df8eda3193726d7a24fcb
+    new: 7f6d2ecd3d7acaf205ea7b3e96f9ffc55b92298b
