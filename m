@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usbutils
-Date: Thu, 07 Dec 2017 14:54:02 -0000
-Message-Id: <160434413573.22617.6475741886325719370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Thu, 07 Dec 2017 14:55:15 -0000
+Message-Id: <160434413580.22617.17402360794169021229@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usbutils
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 9340f4f8aecde252254eb70194c028239de79cff
-    new: 977f8f8773c98c85e54b8c2daa12a1e0edbe5f4b
+  - ref: refs/heads/fixes
+    old: a818fe8f867f39e5a5460bf8817e5589e1eedc55
+    new: 863204cfdae98626a92535ac928ad79f4d6b74ff
+  - ref: refs/heads/for-next
+    old: 5abf12c5a19e9be0fa56d046ed491f92589e03ec
+    new: 8b6eac70ae3e8bb46e02a04e421e9db7a9b24d6f
