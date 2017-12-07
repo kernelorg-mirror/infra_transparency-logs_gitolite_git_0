@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
-Date: Thu, 07 Dec 2017 01:37:35 -0000
-Message-Id: <160434412678.22617.16680873893361394538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Thu, 07 Dec 2017 01:40:13 -0000
+Message-Id: <160434412685.22617.12595895158533847891@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: daeinki
-repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/exynos-drm-fixes
-    old: 1e7a8fd436259059c35e47db194c0e436205ac8c
-    new: 1cd6ae355bb2092a6a511558334564cb1f4ffd43
+  - ref: refs/heads/for-greg/squashed/4.14
+    old: 1d9372c068591cdf046cc87cae523846827ef0a3
+    new: 0b6104edb141a74f0ad0958fbdac33d1da2d0a44
