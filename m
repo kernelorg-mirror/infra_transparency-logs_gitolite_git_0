@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Thu, 07 Dec 2017 09:49:03 -0000
-Message-Id: <160434413108.22617.2308109232968381751@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Thu, 07 Dec 2017 09:48:59 -0000
+Message-Id: <160434413115.22617.6612516213177174366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/tags/renesas-arm64-dt-for-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: baa9d973749c6a200ef47166e7b9968af1fa6292
+  - ref: refs/heads/j1939
+    old: 470a705156389035800206f76eac4f00c9b9a6c5
+    new: 31a3a5b6afa815d144da2d01940e493fb7b625f2
