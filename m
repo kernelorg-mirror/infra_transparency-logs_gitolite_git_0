@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Thu, 07 Dec 2017 01:14:22 -0000
-Message-Id: <160434412633.22617.16820728850836857931@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/storage/autofs/autofs
+Date: Thu, 07 Dec 2017 01:16:04 -0000
+Message-Id: <160434412640.22617.360294227255808043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: raven
+repo: pub/scm/linux/storage/autofs/autofs
 changes:
-  - ref: refs/heads/fix
-    old: baeefb899dbc119d98e6ec9486048fad8e32c59a
-    new: 2bb2beb227f65d94330d9de61969f88f6f232a19
+  - ref: refs/heads/master
+    old: eb1d776321f4eecb27eef72b8a5a817ce40336d7
+    new: 0f12714f23cb13bc6a07fdc0a206f7a4df33e1f1
