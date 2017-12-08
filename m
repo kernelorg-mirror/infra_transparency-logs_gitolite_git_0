@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Fri, 08 Dec 2017 18:51:15 -0000
-Message-Id: <160434415710.22617.13324610774045279438@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 08 Dec 2017 18:52:21 -0000
+Message-Id: <160434415721.22617.15907791414802853417@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/amlogic-fixes
-    old: f150f30926eede26a3618daaf7b2d8db9cf3322e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/fix/rcar
+    old: a91d7fb97092d6b840af5899ded3b389603fd7f1
+    new: 33f801366bdf3f8b67dfe325b84f4051a090d01e
