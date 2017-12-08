@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Fri, 08 Dec 2017 12:52:21 -0000
-Message-Id: <160434415053.22617.13269613334327868122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
+Date: Fri, 08 Dec 2017 12:56:02 -0000
+Message-Id: <160434415064.22617.16357540783544572360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: geert
+repo: pub/scm/linux/kernel/git/geert/renesas-drivers
 changes:
-  - ref: refs/tags/phy-for-4.15-rc
+  - ref: refs/heads/clk-renesas
+    old: 3f7a4d084159c52513d1ff77f3b3b880bcf517d9
+    new: 64082568dd1e05d349a0d9dfda2bdf6ace3f9f6c
+  - ref: refs/heads/clk-renesas-for-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 361138e3d91b700211eca362e5c96451f1b569b8
+    new: 64082568dd1e05d349a0d9dfda2bdf6ace3f9f6c
