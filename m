@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Fri, 08 Dec 2017 12:43:41 -0000
-Message-Id: <160434415042.22617.14451148747529469685@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
+Date: Fri, 08 Dec 2017 12:52:21 -0000
+Message-Id: <160434415053.22617.13269613334327868122@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: kishon
+repo: pub/scm/linux/kernel/git/kishon/linux-phy
 changes:
-  - ref: refs/heads/gadget-add-ftrace-function
-    old: 8a0aac1b99288b2ac490d4ce7957a8c93aea5ab8
-    new: 2d0140a0ba04c97f20aa27276a8a838b05221edb
+  - ref: refs/tags/phy-for-4.15-rc
+    old: 0000000000000000000000000000000000000000
+    new: 361138e3d91b700211eca362e5c96451f1b569b8
