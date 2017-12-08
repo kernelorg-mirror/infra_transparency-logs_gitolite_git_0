@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 08 Dec 2017 21:16:14 -0000
-Message-Id: <160434416311.22617.2429999657204917938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Fri, 08 Dec 2017 21:17:52 -0000
+Message-Id: <160434416318.22617.12002603228709329876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/dm-4.16-nvme_bio
-    old: 0000000000000000000000000000000000000000
-    new: 19931decde70919b4f14ad66801e803ec29f11bd
+  - ref: refs/heads/master
+    old: b9f242047f2185f762e952d8d773f6d01f3c2d20
+    new: 5e54b3c1202765ae62de24a160f1eaf6b0ebf9d4
