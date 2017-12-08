@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 08 Dec 2017 11:39:04 -0000
-Message-Id: <160434414968.22617.3874634612142409060@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
+Date: Fri, 08 Dec 2017 11:41:46 -0000
+Message-Id: <160434414979.22617.7066626484503016576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: lrg
+repo: pub/scm/linux/kernel/git/lrg/asoc
 changes:
-  - ref: refs/heads/wip-luks2
-    old: e4562c83aaaade30335b6e73f52a0cfa26e9c964
-    new: d66f1397cee2585e40bb74ca0aad088bc32dddbb
+  - ref: refs/heads/topic/sof-v4.14-stable
+    old: 0000000000000000000000000000000000000000
+    new: a9675e4bb1c06f6cc139330dd461012e39558d38
