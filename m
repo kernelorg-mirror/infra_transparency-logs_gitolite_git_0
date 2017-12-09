@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Sat, 09 Dec 2017 02:36:29 -0000
-Message-Id: <160434416752.22617.6292575195147416053@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Sat, 09 Dec 2017 03:00:13 -0000
+Message-Id: <160434416759.22617.13203792085856109888@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/riscv-next
-    old: 0000000000000000000000000000000000000000
-    new: 5e47a0a7c422d36f8f89afa44545ea9712069e7b
+  - ref: refs/heads/master
+    old: 5129cf85d1e74c3b831165d7a85c47b99c3b4e2b
+    new: 37637667a1f64783a41ab9bb5a36abea3c63328a
