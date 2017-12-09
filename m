@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Sat, 09 Dec 2017 18:47:18 -0000
-Message-Id: <160434417119.22617.15048165481887770561@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
+Date: Sat, 09 Dec 2017 19:17:19 -0000
+Message-Id: <160434417130.22617.9749112833896183439@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/misc
 changes:
-  - ref: refs/heads/dm-4.16-nvme_bio
-    old: dbccb3afc71000e5dc86009fadbeb00b4988023f
-    new: 404142efb265d424db04d4095ba9afcc942837f2
+  - ref: refs/heads/master
+    old: ca91659962303d4fd5211a5e4e13df5cbb11e744
+    new: 328b4ed93b69a6f2083d52f31a240a09e5de386a
+  - ref: refs/heads/blk-mq-timeout
+    old: 0000000000000000000000000000000000000000
+    new: 7a22da0ff56387d557f8ba84070b64fc975168f9
