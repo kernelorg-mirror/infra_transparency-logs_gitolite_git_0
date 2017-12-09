@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Sat, 09 Dec 2017 20:32:17 -0000
-Message-Id: <160434417160.22617.18359906121309248824@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 09 Dec 2017 20:32:35 -0000
+Message-Id: <160434417170.22617.16908012365168441327@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/mac80211-for-davem-2017-12-09
+  - ref: refs/tags/v4.15-rockchip-dts32fixes-1
     old: 0000000000000000000000000000000000000000
-    new: a5aaa4ee323166a2e07e132262b34077c8671d1e
+    new: d07f76f9b8506913e98944d9e254a6e2baf0776b
