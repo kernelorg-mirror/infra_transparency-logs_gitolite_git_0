@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Sat, 09 Dec 2017 19:17:19 -0000
-Message-Id: <160434417130.22617.9749112833896183439@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sat, 09 Dec 2017 19:52:02 -0000
+Message-Id: <160434417140.22617.5282431124644512738@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/master
-    old: ca91659962303d4fd5211a5e4e13df5cbb11e744
-    new: 328b4ed93b69a6f2083d52f31a240a09e5de386a
-  - ref: refs/heads/blk-mq-timeout
-    old: 0000000000000000000000000000000000000000
-    new: 7a22da0ff56387d557f8ba84070b64fc975168f9
+  - ref: refs/heads/coverity_scan
+    old: b7cc9f146f1eee533baa84470c09d37779a86cce
+    new: 1b3e4b059da7ed5557503aa46259f38b22a8b2cf
