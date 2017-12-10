@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm64/linux
-Date: Sun, 10 Dec 2017 10:41:24 -0000
-Message-Id: <160434417322.22617.4993131584296281975@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Sun, 10 Dec 2017 10:45:05 -0000
+Message-Id: <160434417331.22617.7528543638838092639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cmarinas
-repo: pub/scm/linux/kernel/git/arm64/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/staging/ilp32-4.14
-    old: 0000000000000000000000000000000000000000
-    new: 2baea72e10006956e5fbc14ff6bf8fdf92fba7e4
+  - ref: refs/heads/master
+    old: c188654ebd0f9bddf124ad832ce86ad23abdd36b
+    new: f049afcb5bc36908ef572631752fcd3315aa9142
+  - ref: refs/heads/wip-luks2
+    old: 4c652b31050d08f07f69e2d9e4ecfc633d295cd4
+    new: 2488b33a41b2ef3dbac848eb020878ddc79a2388
