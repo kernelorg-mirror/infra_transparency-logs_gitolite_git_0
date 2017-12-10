@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 10 Dec 2017 13:21:19 -0000
-Message-Id: <160434417443.22617.10596498540305005130@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Sun, 10 Dec 2017 14:11:07 -0000
+Message-Id: <160434417453.22617.4000179874983878774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/master
-    old: 88231c0c0b9d36384c859e9076ed4dd51b41cbae
-    new: d79448aefec98fbc32b1ec0bcf30a2dd3c122be1
+  - ref: refs/heads/dm-4.16-nvme_bio
+    old: 27293dc2d157fcdb37926b50fc9e76530e9f89eb
+    new: a16e26a52e7561a474ac80e6c339c1a5c3fb2909
