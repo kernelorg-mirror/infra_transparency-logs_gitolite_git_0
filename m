@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Sun, 10 Dec 2017 18:33:09 -0000
-Message-Id: <160434417598.22617.18323689381250930489@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Sun, 10 Dec 2017 18:54:59 -0000
+Message-Id: <160434417605.22617.646853168352477685@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/dm-4.16-nvme_bio
-    old: ddfa9eda10b373721a11725ca88dd15b9d8ad251
-    new: 0594566fc5547c6d5369516262a521086c048f6e
+  - ref: refs/heads/at24/devel
+    old: 7cd632bd3949696688984f415107fd2b7292f04d
+    new: 7d9a1d54b2b3f1bf2bbd0ea460a85a90d36a6731
