@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Mon, 11 Dec 2017 23:56:30 -0000
-Message-Id: <160434419216.22617.5237902810976896614@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.12
+Date: Mon, 11 Dec 2017 23:57:49 -0000
+Message-Id: <160434419223.22617.4622581622937129430@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: paulg
+repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.12
 changes:
   - ref: refs/heads/master
-    old: 3572e01a090a298e2f4c4f796bad6639b652e031
-    new: 9f1a9ae88862f0e5b1beef4bef582be0d8edf3d9
+    old: 02058c221187709ae4e3a04e0fe0c863018a397f
+    new: 6f4ffbd872a8e4a302cbf1fce54ca9ed3a3d8fd9
+  - ref: refs/tags/v4.12.17
+    old: 0000000000000000000000000000000000000000
+    new: 6f4ffbd872a8e4a302cbf1fce54ca9ed3a3d8fd9
