@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Mon, 11 Dec 2017 22:18:22 -0000
-Message-Id: <160434419123.22617.10481881636240235706@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 11 Dec 2017 22:27:47 -0000
+Message-Id: <160434419134.22617.5953871587256629326@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/master
-    old: 272fbc1c472b8533974c8850d1f028423aba3bcf
-    new: 5a6658b933f426e39629d24ad81ca6e609b2da74
+  - ref: refs/heads/next-integrity
+    old: 049965adbd8918c6c5753692c2c23831ca0ea570
+    new: 04a0b6cc17a22fbe35cd16de1c10813420aa0676
