@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Mon, 11 Dec 2017 11:34:30 -0000
-Message-Id: <160434418312.22617.6702978829397995988@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Mon, 11 Dec 2017 11:34:43 -0000
+Message-Id: <160434418323.22617.5221885972727675124@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master
-    old: 0afe9d4ab9d40c281bdcdd118661fe8e4bdcef18
-    new: 4564b187c16327045d87596e8980c65ba7b84c50
+  - ref: refs/heads/jd/built-in-rp-filter-adjustment
+    old: 0000000000000000000000000000000000000000
+    new: 2a00fbe0c9d8b1d16d6b7ac326fce13d703374f8
