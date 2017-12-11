@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net
-Date: Mon, 11 Dec 2017 19:14:34 -0000
-Message-Id: <160434418984.22617.16835565764943793849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Mon, 11 Dec 2017 19:32:10 -0000
+Message-Id: <160434418992.22617.7842717809986974221@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
   - ref: refs/heads/master
-    old: 93c647643b48f0131f02e45da3bd367d80443291
-    new: 200809716aed1cac586fcac4c0551a688439be1f
+    old: 4f684d1d8ea4fe4441944b29f59b61a514e5454d
+    new: 308a16d989be729576a80f9dc13c6c97dea0493e
