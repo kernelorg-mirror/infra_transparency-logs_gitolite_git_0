@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Mon, 11 Dec 2017 09:51:20 -0000
-Message-Id: <160434418242.22617.2373633002093234548@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/sound
+Date: Mon, 11 Dec 2017 10:16:01 -0000
+Message-Id: <160434418250.22617.17537289349258199472@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/sound
 changes:
-  - ref: refs/tags/mac80211-for-davem-2017-12-11
+  - ref: refs/heads/kconfig_2
     old: 0000000000000000000000000000000000000000
-    new: 7d394407390d953117cb19f0a8786e7178d21f43
+    new: d4c9de668f9524e6b2e073b19724f5a83ae22f1d
