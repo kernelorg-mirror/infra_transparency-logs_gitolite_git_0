@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Mon, 11 Dec 2017 15:07:30 -0000
-Message-Id: <160434418544.22617.3663661883172796645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 11 Dec 2017 15:10:49 -0000
+Message-Id: <160434418551.22617.2781016555532212478@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/master
-    old: 54b9d7bf87e2f197b655d342680f44c108eab8bc
-    new: ec9612a19ffcdee18d9729c6abcb1b08e19ee2be
+  - ref: refs/heads/for-4.16
+    old: 2dc0b46b5ea30f169b0b272253ea846a5a281731
+    new: 998008b779e424bd7513c434d0ab9c1268459009
+  - ref: refs/heads/for-next
+    old: 2dc0b46b5ea30f169b0b272253ea846a5a281731
+    new: 998008b779e424bd7513c434d0ab9c1268459009
