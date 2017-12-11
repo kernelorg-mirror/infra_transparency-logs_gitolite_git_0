@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Mon, 11 Dec 2017 16:00:28 -0000
-Message-Id: <160434418646.22617.16132491735354960389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Mon, 11 Dec 2017 16:06:03 -0000
+Message-Id: <160434418655.22617.5510569112915902727@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/riscv-next
-    old: 64f1c3f696b957e41741989d94a5304dbf84bb4f
-    new: 418457520fbb156d0f295739e163da60c507aaa8
+  - ref: refs/heads/dt64
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: c2aea8a4ab0168bc299d066d101997cd300e7678
