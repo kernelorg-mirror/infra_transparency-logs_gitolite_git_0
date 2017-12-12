@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.12
-Date: Mon, 11 Dec 2017 23:57:49 -0000
-Message-Id: <160434419223.22617.4622581622937129430@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Tue, 12 Dec 2017 00:05:13 -0000
+Message-Id: <160434419230.22617.13863253774370165175@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.12
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: 02058c221187709ae4e3a04e0fe0c863018a397f
-    new: 6f4ffbd872a8e4a302cbf1fce54ca9ed3a3d8fd9
-  - ref: refs/tags/v4.12.17
-    old: 0000000000000000000000000000000000000000
-    new: 6f4ffbd872a8e4a302cbf1fce54ca9ed3a3d8fd9
+  - ref: refs/heads/v4.16/dt
+    old: b02d6e73f5fc96fcd71d50a62c764d4e2c500fa6
+    new: 71a3dfd07ce1a69060bf040f28799171aa6a4ed3
