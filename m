@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 12 Dec 2017 18:35:06 -0000
-Message-Id: <160434420663.22617.17407615819413587647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
+Date: Tue, 12 Dec 2017 18:35:53 -0000
+Message-Id: <160434420672.22617.4376917589006509487@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: tj
+repo: pub/scm/linux/kernel/git/tj/misc
 changes:
-  - ref: refs/heads/rawhide
-    old: f19b87df38bccabd7d5785684eeb4a0402e3829e
-    new: 49ccde74916aa5ce0628349e1d94de649c5e0cfd
-  - ref: refs/tags/kernel-4.15.0-0.rc3.git0.1.fc28
+  - ref: refs/heads/master
+    old: 328b4ed93b69a6f2083d52f31a240a09e5de386a
+    new: a638349bf6c29433b938141f99225b160551ff48
+  - ref: refs/heads/blk-mq-timeout-v2
     old: 0000000000000000000000000000000000000000
-    new: 49ccde74916aa5ce0628349e1d94de649c5e0cfd
+    new: e9c2c7469305d603f5eb1297b0e29742f08edaf2
