@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/s390/linux
-Date: Tue, 12 Dec 2017 06:21:07 -0000
-Message-Id: <160434419751.22617.12370134531958791522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Tue, 12 Dec 2017 06:34:10 -0000
+Message-Id: <160434419763.22617.519651846836651845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martin
-repo: pub/scm/linux/kernel/git/s390/linux
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/tags/v4.15-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fa0dd402a43dd6a02af9f3b8690bc1c9d4090a26
+  - ref: refs/heads/master
+    old: 308a16d989be729576a80f9dc13c6c97dea0493e
+    new: 0d757f49e2525beb79a9208104193e41c9ff34bd
