@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 12 Dec 2017 13:59:48 -0000
-Message-Id: <160434420223.22617.9705847022445083162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vapier/blackfin
+Date: Tue, 12 Dec 2017 14:03:52 -0000
+Message-Id: <160434420231.22617.16118023578753373160@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: vapier
+repo: pub/scm/linux/kernel/git/vapier/blackfin
 changes:
   - ref: refs/heads/master
-    old: b1394e745b9453dcb5b0671c205b770e87dedb87
-    new: 50c4c4e268a2d7a3e58ebb698ac74da0de40ae36
-  - ref: refs/heads/next
-    old: ae64f9bd1d3621b5e60d7363bc20afb46aede215
-    new: 50c4c4e268a2d7a3e58ebb698ac74da0de40ae36
+    old: ca78d3173cff3503bcd15723b049757f75762d15
+    new: a638349bf6c29433b938141f99225b160551ff48
