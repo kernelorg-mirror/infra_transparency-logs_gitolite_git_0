@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Wed, 13 Dec 2017 23:21:01 -0000
-Message-Id: <160434422609.22617.10690120565892368291@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Wed, 13 Dec 2017 23:34:47 -0000
+Message-Id: <160434422617.22617.2837550497004888088@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: 0d757f49e2525beb79a9208104193e41c9ff34bd
-    new: ba294a0ee67b3f4e5505b8ecf66f729061e545fc
+  - ref: refs/heads/djwong-experimental
+    old: 228bca5b268c0860ea1355f94614fbdc53f8a82f
+    new: 7e00e357fda8ddde16bafdab0ec1e56477f5676d
+  - ref: refs/heads/djwong-wtf
+    old: 228bca5b268c0860ea1355f94614fbdc53f8a82f
+    new: 7e00e357fda8ddde16bafdab0ec1e56477f5676d
