@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 13 Dec 2017 08:46:54 -0000
-Message-Id: <160434421332.22617.6664699052117412579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 13 Dec 2017 09:03:06 -0000
+Message-Id: <160434421346.22617.1340502152250623386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/queue-next
-    old: 7197e8e7833bb51b0687f68d8b5e6dc92e5a573d
-    new: 71a13e61e32c6e77c4c151e871c3474e13d64909
+  - ref: refs/heads/master
+    old: 8c4fc20cc809d55685f4c84c2922c8c7bc4084df
+    new: 0a56f846e8f88d305914d4c5173f662fb8e5423a
