@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Wed, 13 Dec 2017 22:59:34 -0000
-Message-Id: <160434422578.22617.5716856054506512899@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/aegl/ras-tools
+Date: Wed, 13 Dec 2017 23:05:29 -0000
+Message-Id: <160434422588.22617.11496225975147426153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: aegl
+repo: pub/scm/linux/kernel/git/aegl/ras-tools
 changes:
-  - ref: refs/heads/todo
-    old: ae2e7b79d3b82bdea94db2357158bb4be7cb6300
-    new: 924e3c4e65771379838709767f2f4e996621b5f4
+  - ref: refs/heads/master
+    old: d9c4582d24ae259009da7e0321c5a06b80386e23
+    new: 68301496e8ef826c3061279d70be832b4d8d7266
