@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Thu, 14 Dec 2017 02:10:30 -0000
-Message-Id: <160434422739.22617.18163181489787675139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
+Date: Thu, 14 Dec 2017 02:11:36 -0000
+Message-Id: <160434422747.22617.14234008390354416642@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: ast
+repo: pub/scm/linux/kernel/git/ast/bpf
 changes:
-  - ref: refs/heads/rseq/dev
-    old: 743dc60c4042c28869ac9948463e767b06ca14ac
-    new: 5ff27f52c982e38054621a2c23e65bf22368acf5
+  - ref: refs/heads/master
+    old: 7e9ad8f4f290904b2869f73cc89a562ca9a9f7fe
+    new: 7096a216fb144e8516e63c0130fbb5ee5415624d
