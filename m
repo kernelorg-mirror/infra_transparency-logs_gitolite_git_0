@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
-Date: Thu, 14 Dec 2017 16:41:07 -0000
-Message-Id: <160434423668.22617.3479156900919983099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 14 Dec 2017 16:44:39 -0000
+Message-Id: <160434423676.22617.12558761548523555964@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/wireless-drivers-next
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/master
-    old: 7de241f3b705396fe21f45d38ba1247c522aae81
-    new: 1dde35d0b8e3a9fbf24e13d16dc583f1cc5d027b
+  - ref: refs/heads/for-linus
+    old: 2b4584d00a6bc02b63ab3c7213060d41a74bdff1
+    new: c1cfd9025cc394fd137a01159d74335c5ac978ce
