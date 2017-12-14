@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Thu, 14 Dec 2017 15:26:29 -0000
-Message-Id: <160434423525.22617.778111569378081365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Thu, 14 Dec 2017 15:34:00 -0000
+Message-Id: <160434423532.22617.673524656853096760@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/tags/v4.15-rc3-rseq-20171214.1
+  - ref: refs/tags/omap-for-v4.16/soc-signed
     old: 0000000000000000000000000000000000000000
-    new: b4aca3eeb267e3d40fc45ffb536a9a60abe14169
+    new: bc84f3808fc34c267cad13d408ff4dd04bcc8d00
