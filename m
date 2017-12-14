@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Thu, 14 Dec 2017 09:46:46 -0000
-Message-Id: <160434423159.22617.15301332826468408841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
+Date: Thu, 14 Dec 2017 10:09:28 -0000
+Message-Id: <160434423170.22617.9800755083261954530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: johan
+repo: pub/scm/linux/kernel/git/johan/usb-serial
 changes:
-  - ref: refs/tags/virtio-s390-20171214
-    old: 0000000000000000000000000000000000000000
-    new: 7b569441d505a348c9f4abb09bf81ed2597f66aa
+  - ref: refs/heads/usb-next
+    old: d8a42b1ff8a3755cc710785c7e4b5e59636399ca
+    new: c7b8f77872c73f69a16528a9eb87afefcccdc18b
