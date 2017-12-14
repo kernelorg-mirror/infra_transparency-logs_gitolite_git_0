@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zwisler/linux
-Date: Wed, 13 Dec 2017 23:59:52 -0000
-Message-Id: <160434422668.22617.17519680870157092043@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/luto/linux
+Date: Thu, 14 Dec 2017 00:05:18 -0000
+Message-Id: <160434422676.22617.6801211172894358161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zwisler
-repo: pub/scm/linux/kernel/git/zwisler/linux
+user: luto
+repo: pub/scm/linux/kernel/git/luto/linux
 changes:
-  - ref: refs/heads/hmat_v3
-    old: 0000000000000000000000000000000000000000
-    new: 6cf0c8c50e97fef70c89a179904a498313ccaddc
+  - ref: refs/heads/x86/fixes
+    old: 738906223db1aaf3d7b53cdb6be36241d345caad
+    new: 398ee68e5c0f766425a7b746becfc810840770ff
