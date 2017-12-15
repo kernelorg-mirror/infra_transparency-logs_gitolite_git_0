@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Fri, 15 Dec 2017 11:10:00 -0000
-Message-Id: <160434424891.22617.8792607548703881648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Fri, 15 Dec 2017 11:12:03 -0000
+Message-Id: <160434424898.22617.10761540651994443121@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/heads/renesas/sdhi-uniphier
-    old: f870c81320d3fd97c0a49eb2b304a100a09cf2bc
-    new: 811a9de4cd00b0cf10d7e7ea2e367163dd5efdda
+  - ref: refs/heads/v4.15-next/dts32
+    old: 0000000000000000000000000000000000000000
+    new: b96a696fb2a8dd1ee4e6cfee48dcac270fc53287
