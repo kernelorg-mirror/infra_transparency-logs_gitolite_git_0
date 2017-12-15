@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Fri, 15 Dec 2017 20:08:21 -0000
-Message-Id: <160434425796.22617.17578008518282045817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Fri, 15 Dec 2017 20:15:06 -0000
+Message-Id: <160434425807.22617.9808825537875381928@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/tags/v4.1.48
-    old: 0000000000000000000000000000000000000000
-    new: 8b27b23bbd78750df2eb8a5c59ad067acbb0d273
+  - ref: refs/heads/iversion
+    old: 12bdb696ba1e3a113e6994d7d8ca569178633375
+    new: 5b4c515ffb53d1d68dff84a39130f6308fc1fede
