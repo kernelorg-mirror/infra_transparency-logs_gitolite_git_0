@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/pahole/pahole
-Date: Fri, 15 Dec 2017 16:44:42 -0000
-Message-Id: <160434425390.22617.3172753461853609513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Fri, 15 Dec 2017 16:46:59 -0000
+Message-Id: <160434425399.22617.16529382452385914934@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/devel/pahole/pahole
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/master
-    old: 66cf3983e1ac39eaa4755bac87c2a633cf014d61
-    new: 2dd87be78bb23c071708c93f5180c4b94844759c
+  - ref: refs/heads/omap-for-v4.16/dt
+    old: a38867305203ef5a27f0c9ff1e943a0c2fabdbce
+    new: 01ce880380123a4879190fcf12d0e1ae189b6a81
