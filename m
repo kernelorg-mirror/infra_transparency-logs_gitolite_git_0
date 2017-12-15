@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Fri, 15 Dec 2017 19:59:30 -0000
-Message-Id: <160434425777.22617.12423315520796469041@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Fri, 15 Dec 2017 20:08:16 -0000
+Message-Id: <160434425787.22617.15622570364358176818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/arm64/entry-deasm
-    old: 2b5c6ea4ffb23562420e038a2932d0b1bcbc555d
-    new: eede08cedaea7a75c8c89baee29df9be47d759a7
+  - ref: refs/heads/linux-4.1.y
+    old: c3f4bb14a264a96c2709b026dca37a4eb252a82a
+    new: 0199619b21f7320482e8a2db14cf8bc974a7766a
