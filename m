@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/fio
-Date: Fri, 15 Dec 2017 16:14:33 -0000
-Message-Id: <160434425324.22617.6879981363567527841@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kasatkin/linux-digsig
+Date: Fri, 15 Dec 2017 16:16:28 -0000
+Message-Id: <160434425332.22617.272987796011578520@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/fio
+user: kasatkin
+repo: pub/scm/linux/kernel/git/kasatkin/linux-digsig
 changes:
+  - ref: refs/heads/ima-next
+    old: c73e7421902a60bd14c11e1201ba74470d7c782b
+    new: 4ada1546bd6dd46684eceb084893f0d117d0b621
   - ref: refs/heads/master
-    old: 3e262e2fc8e73bae1340aef23a78195b5de82387
-    new: 4784476426793575eb58c0fc245176b1f96208ce
+    old: 3206e7d5e25ef94b5a29e2c81e6fb8d5fb48422f
+    new: 032b4cc8ff84490c4bc7c4ef8c91e6d83a637538
