@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 15 Dec 2017 03:50:01 -0000
-Message-Id: <160434424518.22617.10564422706303699830@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 15 Dec 2017 03:52:46 -0000
+Message-Id: <160434424528.22617.15542942769619832352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: d39a01eff9af1045f6e30ff9db40310517c4b45f
-    new: 032b4cc8ff84490c4bc7c4ef8c91e6d83a637538
+  - ref: refs/tags/mkp-scsi-fixes
+    old: 17d1b24ba5ea0f89dc2b8e5952fbc0db6c90cc19
+    new: e963faca783f51a346585bc6f22d143de7354ee8
