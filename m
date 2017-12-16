@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Sat, 16 Dec 2017 12:02:34 -0000
-Message-Id: <160434426566.22617.10846369523003300775@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 16 Dec 2017 14:04:43 -0000
+Message-Id: <160434426576.22617.4818705280346913295@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/blk-mq-timeout-v3
-    old: 1511069b0ad13710c411d306ced5c83e9cbf3c7e
-    new: dfd0ff4e59316e931ec30c54cd61c9cfff77bc4e
+  - ref: refs/heads/efi/core
+    old: 6de47a5e371f75f80544986e6c9636211a2ae8af
+    new: f6f3732162b5ae3c771b9285a5a32d72b8586920
