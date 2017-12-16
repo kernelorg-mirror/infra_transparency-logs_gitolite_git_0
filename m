@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Sat, 16 Dec 2017 16:10:58 -0000
-Message-Id: <160434426663.22617.8500574285880994866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Sat, 16 Dec 2017 16:16:39 -0000
+Message-Id: <160434426674.22617.16883032834781260734@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/char-misc-linus
-    old: 50c4c4e268a2d7a3e58ebb698ac74da0de40ae36
-    new: 74657181e7c449351d1ad28cf43941bc333e1bd6
+  - ref: refs/heads/bleeding-edge
+    old: d315af49f6a36451dcada38ba849e3f95e957a0c
+    new: 98ebca0f16e3c0ac7b5441c6a53606682a73341a
