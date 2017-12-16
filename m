@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sat, 16 Dec 2017 01:27:59 -0000
-Message-Id: <160434426289.22617.16049910588151564137@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Sat, 16 Dec 2017 01:39:32 -0000
+Message-Id: <160434426300.22617.6634660732396347259@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/x86/pti
-    old: bd7ac5204623f80a879879f301eaf17acc807f84
-    new: bd7660743f95b5b228571dfc4f0c2ea232bb4938
+  - ref: refs/heads/dm-4.16-nvme_bio
+    old: 6f5d4cca07e953ece1157051f808cbc29e67ec4c
+    new: f9633945bbaaf43b1246d34a45679bc967d73daa
