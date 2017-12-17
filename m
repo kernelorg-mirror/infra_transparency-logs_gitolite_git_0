@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Sun, 17 Dec 2017 16:29:20 -0000
-Message-Id: <160434427302.22617.5584666848211079194@gitolite.kernel.org>
+Date: Sun, 17 Dec 2017 16:30:19 -0000
+Message-Id: <160434427309.22617.10630309294194565075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,6 @@ service: git-receive-pack
 user: snitzer
 repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/tags/for-4.15/dm-fixes
-    old: 0000000000000000000000000000000000000000
-    new: 4080f2f3310307757b59efb07b62ed4822bae201
-  - ref: refs/tags/v4.15-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fa0dd402a43dd6a02af9f3b8690bc1c9d4090a26
+  - ref: refs/heads/dm-4.16-nvme_bio
+    old: 6e1f8ae4d908ba0692be980c9b77e9670fcd194c
+    new: 149d882b6b62e115e571d2100eee24754251e387
