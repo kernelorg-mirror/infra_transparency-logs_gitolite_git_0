@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Sun, 17 Dec 2017 22:13:26 -0000
-Message-Id: <160434427665.22617.16542427555341515647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 17 Dec 2017 22:31:12 -0000
+Message-Id: <160434427676.22617.9767517473338538539@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bleung
-repo: pub/scm/linux/kernel/git/bleung/chrome-platform
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/for-next
-    old: f7032b52dd522abcd98894c6318938f74a9bd328
-    new: d48b8c58c57f6edbe2965f0a5f62c5cf9593ca96
+  - ref: refs/heads/hack/kevin
+    old: 4551f10b92799ba77a9ce1e39225c654419a1ed3
+    new: ecbccd17a058d471ed4e3dd42eadc9c80b1baa6d
