@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 17 Dec 2017 23:17:17 -0000
-Message-Id: <160434427844.22617.10547179977340519590@gitolite.kernel.org>
+Date: Sun, 17 Dec 2017 23:23:07 -0000
+Message-Id: <160434427853.22617.15897371067568761322@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,48 +11,144 @@ service: git-receive-pack
 user: rafael
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/acpi-assorted
-    old: a84bc8cfb2f2e2bb59f2ebdf531464c547f5026f
+  - ref: refs/heads/acpi-ac
+    old: 44f610cdfb8d1d134dc7756ad50287acfaee7f2e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-debug
-    old: 59adb3988ebeec012343317ac783d6a7935e0c83
+  - ref: refs/heads/acpi-apei
+    old: 41139ac3cd76c6dff8286102a8ac62933c680463
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-hotplug
-    old: 2c3033a0664dfae91e1dee7fabac10f24354b958
+  - ref: refs/heads/acpi-battery
+    old: 2d09af4a88d99a8dd0429263451b7b88e6d92738
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-init
-    old: 3722ed2380ad6e89eaf81fcf93f06d605e740435
+  - ref: refs/heads/acpi-blacklist
+    old: 5e9323219410eaecd36937a4c9c5f8de45dab412
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-irq
-    old: 33ada67da352e138b6dbb372dccad6c3f13b15b2
+  - ref: refs/heads/acpi-bus
+    old: 0c6543f6cda442f5497b2d59ac0dcdda45f4778c
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-numa
-    old: 4bac6fa73db77d4ff49a965a7c6dc69d9e235e5f
+  - ref: refs/heads/acpi-button
+    old: ecb10b694b72ca5ea51b3c90a71ff2a11963425a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-pad
-    old: 21657471688508ced523b3bf0a763d73d546ad1a
+  - ref: refs/heads/acpi-cppc
+    old: 28076483afac9dd77df269f5d460e51a09dfb19f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-pm
-    old: 1373718194ebebc43c00d8f117e03885749495b0
+  - ref: refs/heads/acpi-debug-fixes
+    old: 7e3fd813717693597daaa95dee875f4cb2d911ef
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-pnp
-    old: 38a234b9f08883bbcb475b798e0a3d6b44bd37d7
+  - ref: refs/heads/acpi-doc
+    old: 060d791f760bd80c0f96de668a662cab0286146a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-smbus
-    old: a76032e0abef027df83f7f053580aa297de54818
+  - ref: refs/heads/acpi-drivers
+    old: e311404f7925f6879817ebf471651c0bb5935604
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-thermal
-    old: e053dc909352837a95676f7826aafa8701bf0dca
+  - ref: refs/heads/acpi-ec-fixes
+    old: fa5b4a509d7bbba5d45c8ea177bddfd0b618876a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-tools
-    old: a3bcf2d45d6a9c7950f58ec7dad20f22d422abd2
+  - ref: refs/heads/acpi-fan
+    old: 84baf1725dc532d9746df2d216c1921154767109
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpica-test
-    old: 7507cf6ddd73f0399b9ea9a7551a8512e737973d
+  - ref: refs/heads/acpi-fixes
+    old: 5331d9cab32ef640b4cd38a43b0858874fbb7168
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pm-cpufreq-experimental
-    old: 1e2e2679a41a19c94d54aa0f9ed25d8eebe652e0
+  - ref: refs/heads/acpi-misc
+    old: daeb20167ddb934d4d604b361406dda858dfa0aa
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pm-opp-fixes
-    old: 21f8a99ce61b2d4b74bd425a5bf7e9efbe162788
+  - ref: refs/heads/acpi-osi
+    old: bc18461816bd3a6a141e472f68c886bb932a6c2e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-osl
+    old: 2fb65f09c2c6eaba5fcf848aa615f4837d540576
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-pci
+    old: a252d881c5585f5a25d4beeca23806b4fea116eb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-pmic
+    old: 6d3ef8d8f9ccd6d41b8f4836398875877b7a02b1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-processor
+    old: febf2407418a2d6c042fcd77b206040449cb9a70
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-scan
+    old: c2a6bbaf0c5f90463a7011a295bbdb7e33c80b51
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-sleep
+    old: cbc00c1310d34139a63946482b40a6b261a03fb9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-soc
+    old: d132d6d53e0cde244d07966832f9f7f3f41a1439
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-sysfs
+    old: 9c4aa1eecb48cfac18ed5e3aca9d9ae58fbafc11
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-tables
+    old: 696c7f8e0373026e8bfb29b2d9ff2d0a92059d4d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-tools-fixes
+    old: d5a4b1a540b8a9a44888b383472a80b84765aaa0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-video
+    old: fd25ea29093e275195d0ae8b2573021a1c98959f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-wdat
+    old: c6e2c1e1138fa5cb5bb99381132855bbaf712029
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpi-x86
+    old: c12f29a5d44d4197162d7fd1cc5dc57d8cfffcf8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/acpica
+    old: 097472134851b237bc7c2c1e3996364bdcc61942
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-avs
+    old: f5261402494a4893e7c5c6cd5ab99b8f7589b717
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-clk
+    old: 498b5fdd40dd3881a3119d11bff8441cfd902850
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-core
+    old: 35bfa99e81f45079728f6b2ac553dabb0bc62c7d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-core-fixes
+    old: a9306a63631493afc75893a4ac405d4e1cbae6aa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-cpu
+    old: a0c9b8cc43e0acada4574b33a19b5178520f1218
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-cpufreq
+    old: a240c4aa5d0f9c8bb0db380ab9c1ec1f68b923ad
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-cpufreq-fixes
+    old: 6e978b22efa1db9f6e71b24440b5f1d93e968ee3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-cpufreq-sched
+    old: 655cb1ebff4b7918fc560502c3297af2d3c7d114
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-cpuidle
+    old: de09cdd09fa12c3f837902680c3011d96e811821
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-devfreq
+    old: 23b017a623a0bd19c24e6c1c41fe587c644e9dbc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-docs
+    old: 6e092c8c04632dde947208f95537ec6eaaa89d8a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-domains
+    old: 2da835452a0875866ca55d23126c77b9372f0015
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-opp
+    old: 28db0c7b1c7fbca3637994c1ce3c4ffe142e2755
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-pci
+    old: 6ec39cf5cd6f77e3ff9ff1da75b758a47f939888
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-qos
+    old: d08d1b27fe2a7f6923952613f5fab56ae47a6f5b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-sleep
+    old: 2872de1382a7c888fa69532eda25aa7342dfe748
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pm-tools
+    old: 6bff9c609f3df4e325da08783f691cab9316d643
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/powercap
+    old: bd9089162d8002666f734dd18552c7297118fec3
     new: 0000000000000000000000000000000000000000
