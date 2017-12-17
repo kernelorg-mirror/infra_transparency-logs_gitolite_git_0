@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 17 Dec 2017 23:00:54 -0000
-Message-Id: <160434427772.22617.9806994937804551104@gitolite.kernel.org>
+Date: Sun, 17 Dec 2017 23:04:32 -0000
+Message-Id: <160434427783.22617.8109973918866007742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,33 +11,33 @@ service: git-receive-pack
 user: rafael
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/archive/3.9/acpi-assorted
-    old: 66f2fda93b67fa744d406e6dcf443f67bac204b6
+  - ref: refs/heads/archive/3.10/acpi-assorted
+    old: 94a409319561ec1847fd9bf996a2d5843ad00932
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/acpi-cleanup
-    old: a84363d6fdba14663b6b155eec604b6c0f6f8866
+  - ref: refs/heads/archive/3.10/acpi-hotplug
+    old: fd4655c259fa91b3b207345eb7b4d9faa1b6bc8d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/acpi-lpss
-    old: e375325ce55eb841ccda54a4472cf3b0139ea5f2
+  - ref: refs/heads/archive/3.10/acpi-lpss
+    old: cf8df962aa830d05be1a8d5a9c7d2a67b2837b45
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/acpi-pm
-    old: b5d667eb392ed901fc7ae76869c7a130559e193c
+  - ref: refs/heads/archive/3.10/acpi-pm
+    old: 41a2a4665d401f79912a3da83ff9ef3e502bc12e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/acpi-scan
-    old: 0613e1f7fd98a0cef2a7add1368a87cdd86a1106
+  - ref: refs/heads/archive/3.10/acpica
+    old: 04a29a15520463e072b1a98d8989f04233ee4a7e
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/acpica
-    old: 217195343debddba6e534713eeb03448126c7160
+  - ref: refs/heads/archive/3.10/pm-assorted
+    old: cd787b345e82f7ea9c29d22c50cca29fadc53d76
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/pm-assorted
-    old: 957d1282bb8c07e682e142b9237cd9fcb8348a0b
+  - ref: refs/heads/archive/3.10/pm-cpufreq
+    old: 1c3d85dd4e21a405e8de54131a5f759f9a0115b7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/pm-cpufreq
-    old: 3a3656d4011625cf98f8cc351968fe30af3cc9ac
+  - ref: refs/heads/archive/3.10/pm-cpuidle
+    old: a8e39c35b5d09598e129aa9b5e6f35aa3a1915d9
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/pm-cpuidle
-    old: c192b196d0f3a239f9f056d02a983c48cdf128d9
+  - ref: refs/heads/archive/3.10/pm-runtime
+    old: 841670351e8e5acbe9f7367f7df661a5d0cfef79
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/archive/3.9/pnp
-    old: cfc57557f204c09c2c028be6e18923e9475c311d
+  - ref: refs/heads/archive/3.10/pnp
+    old: ac2a509e428462a2ef69f52d26843df0f74568e6
     new: 0000000000000000000000000000000000000000
