@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 17 Dec 2017 23:13:45 -0000
-Message-Id: <160434427825.22617.549094954042308688@gitolite.kernel.org>
+Date: Sun, 17 Dec 2017 23:14:55 -0000
+Message-Id: <160434427834.22617.5622593598193754728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,36 +11,30 @@ service: git-receive-pack
 user: rafael
 repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/acpi-config
-    old: 99a33ffcf6b431e49cd04097b85f48aa17499a6a
+  - ref: refs/heads/acpi-cca
+    old: e144cd045e123757b6b5f732c420b94dd5544407
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-enumeration
-    old: 359597cb374b7935bf804cde590ac55f9cb275b7
+  - ref: refs/heads/acpi-dock
+    old: 78b9ae307bded23cd8b239562d3a832dad585bdd
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-lpss
-    old: bb32baf76e56cdb348633f4d789a93e81b975c47
+  - ref: refs/heads/acpi-ec
+    old: c3a696b6e8f8f75f9f75e556a9f9f6472eae2655
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-pcc
-    old: efd756daf4ddae3cec2404c4e0b680b7cfdd6a45
+  - ref: refs/heads/acpi-proc
+    old: bbf55ae19f55cc0ec0d75cfcfa3553331177b518
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/acpi-utils
-    old: c48cf1b9dd8f01358e5385d40fb58061f32313a7
+  - ref: refs/heads/acpi-resources
+    old: 1fb01ca93a1348a1469b8777326cd7632483de77
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fixes
-    old: dec6c26b6ebdbfb03b5abaf399434169935cb996
+  - ref: refs/heads/acpi-trace
+    old: cb4ff766c42f0511ead5488b8de77fd392677464
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/freezer
-    old: 71be2114a5474a76edad95343d89b8731457fccd
+  - ref: refs/heads/cpufreq-fixes
+    old: 62c3f2fddd438d6d8d0a3cbb195637b74c3654eb
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/irq-pm
-    old: 886016835a87757839baced91a7ff09e9636b6b1
+  - ref: refs/heads/pm-runtime
+    old: 56f487c78015936097474fd89b2ccb229d500d0f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pm-config
-    old: 464ed18ebdb6236fcff59d2a35d4d2e28668435a
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/pm-genirq
-    old: 5dfd7f9f88ba8539e630d04e17b93ccc7043c31c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/suspend-to-idle
-    old: ef2b22ac540c018bd574d1846ab95b9bfcf38702
+  - ref: refs/heads/pm-wakeirq
+    old: 6d3dab7d84177f836b14961b4d252d0959d66768
     new: 0000000000000000000000000000000000000000
