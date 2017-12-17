@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Sun, 17 Dec 2017 01:47:13 -0000
-Message-Id: <160434426933.22617.2174958724879389990@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Sun, 17 Dec 2017 02:42:11 -0000
+Message-Id: <160434426942.22617.7073912251820810681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/tags/ext4_for_stable
-    old: 0000000000000000000000000000000000000000
-    new: f1e55ef3e827ad5772f18141dadc3e3cff60cbc1
+  - ref: refs/heads/master
+    old: f6f3732162b5ae3c771b9285a5a32d72b8586920
+    new: f3b5ad89de16f5d42e8ad36fbdf85f705c1ae051
