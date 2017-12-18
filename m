@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/mdadm/mdadm
-Date: Mon, 18 Dec 2017 15:44:45 -0000
-Message-Id: <160434429056.22617.3815269159935885642@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Mon, 18 Dec 2017 15:52:41 -0000
+Message-Id: <160434429065.22617.13747954105589444103@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jes
-repo: pub/scm/utils/mdadm/mdadm
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/master
-    old: 8b9cd157dc030924afaeb1dd1a4d3306f5bda118
-    new: a44c262abc49b3c69ee80c97813388e5d021d20b
+  - ref: refs/heads/driver-core-testing
+    old: 73cf7e111ed69d8e1b59a3ae41b14bc77215e9ee
+    new: 59e73854b5fd1213fe90ae993d98c759786c3712
