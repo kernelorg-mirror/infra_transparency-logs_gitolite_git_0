@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Mon, 18 Dec 2017 15:00:23 -0000
-Message-Id: <160434428905.22617.11120063476839235245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
+Date: Mon, 18 Dec 2017 15:01:23 -0000
+Message-Id: <160434428916.22617.13922102296333205173@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: zohar
+repo: pub/scm/linux/kernel/git/zohar/linux-integrity
 changes:
-  - ref: refs/heads/char-misc-testing
-    old: 8d52af6795c0480a20272159103976a893603fde
-    new: 97784615ed32c1ef33047e95d4240141258e2cf0
+  - ref: refs/heads/next-integrity
+    old: 04a0b6cc17a22fbe35cd16de1c10813420aa0676
+    new: a2a2c3c8580a9158bca61221648fd6d5c98c443a
