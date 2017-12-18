@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 18 Dec 2017 23:21:44 -0000
-Message-Id: <160434430119.22617.17554718834699396949@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 18 Dec 2017 23:22:14 -0000
+Message-Id: <160434430130.22617.8289652652045626082@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/ps3-queue-v3.15
-    old: 20e8484fa412c75c48a5bc7864b63b33bcbea7ee
-    new: 1edc1d5a2d6934fb126bb666820be8091c0505a7
+  - ref: refs/heads/rcu/dev
+    old: 505b61b2ec1df957e9b5a3c63813a6b2e4507995
+    new: 2781e186b35ef340f543672d1557d9f265fa6811
+  - ref: refs/heads/rcu/next
+    old: b9623f0e768f9384797464f3e6f8993c3f833b86
+    new: 2781e186b35ef340f543672d1557d9f265fa6811
