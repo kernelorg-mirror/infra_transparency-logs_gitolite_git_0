@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 18 Dec 2017 09:25:27 -0000
-Message-Id: <160434428282.22617.13401612483983403370@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Mon, 18 Dec 2017 09:33:02 -0000
+Message-Id: <160434428292.22617.16171086045192003552@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/for-vhost
-    old: 619b4b0ba832144d4be899640a2047f9675df849
-    new: 352d303fa99330e5d197afcc28b5270734e5c541
+  - ref: refs/heads/tty-next
+    old: 38d5583ff8900c543322a74471b436d1b8b4018a
+    new: 19ac50f655373c45f3cb548f510510282186a3dd
