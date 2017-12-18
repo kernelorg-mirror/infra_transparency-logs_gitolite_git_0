@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Mon, 18 Dec 2017 05:35:08 -0000
-Message-Id: <160434427964.22617.3421160226575246250@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Mon, 18 Dec 2017 05:43:28 -0000
+Message-Id: <160434427975.22617.7735249694459076075@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/extcon-fixes
-    old: 50c4c4e268a2d7a3e58ebb698ac74da0de40ae36
+  - ref: refs/heads/fixes
+    old: 2610acf46b9ed528ec2cacd717bc9d354e452b73
     new: 1291a0d5049dbc06baaaf66a9ff3f53db493b19b
+  - ref: refs/heads/next
+    old: 722689f82f29fb7038732ad9aa0b8614ed4e3ed8
+    new: 7dbe51689ff801f77bb355fb9bd0bf46ca6b2e5c
