@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 18 Dec 2017 14:23:49 -0000
-Message-Id: <160434428820.22617.5663716395006732398@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 18 Dec 2017 14:32:32 -0000
+Message-Id: <160434428830.22617.10423260333627893962@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mfleming
-repo: pub/scm/linux/kernel/git/efi/efi
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/urgent
-    old: bfe89df500c99e29fbd0fd6f18e396f1625efcee
-    new: 165e4956870f9899674f2bb9e0c52dacedb56e1a
+  - ref: refs/tags/perf-urgent-for-mingo-4.15-20171218
+    old: 0000000000000000000000000000000000000000
+    new: f24c73795eef50b86caa15ba2a5ee469a6d400ff
