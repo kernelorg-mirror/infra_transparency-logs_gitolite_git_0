@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Tue, 19 Dec 2017 21:27:08 -0000
-Message-Id: <160434432347.22617.10939476568085451972@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Tue, 19 Dec 2017 21:27:09 -0000
+Message-Id: <160434432355.22617.18264895282432343255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/level-mapped-v9
-    old: 83356f14a9ab3feb20391fc18554b517f4e76b62
-    new: 4ea02d7dc8f1498b6c7823b90bde6326e7bb900c
+  - ref: refs/heads/rawhide
+    old: ed90d9c66efe2e12c7ce1703eba90cbcbe30f767
+    new: 3c2c833b5caa36ee181b84fc8fbd622a33c2a9a5
+  - ref: refs/tags/kernel-4.15.0-0.rc4.git1.1.fc28
+    old: 0000000000000000000000000000000000000000
+    new: 3c2c833b5caa36ee181b84fc8fbd622a33c2a9a5
