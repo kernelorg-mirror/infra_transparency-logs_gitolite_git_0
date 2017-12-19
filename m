@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Tue, 19 Dec 2017 08:59:31 -0000
-Message-Id: <160434430764.22617.3298631004689688668@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 19 Dec 2017 09:00:12 -0000
+Message-Id: <160434430776.22617.18350427783863791185@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/tags/usb-ci-v4.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: a25a32a1bf784a1ef97b0e128c38e61c49f525b2
+  - ref: refs/heads/tty-testing
+    old: 793ae04c46cf054a6342671de3fabb1b5131a880
+    new: 2b022ab7542df60021ab57854b3faaaf42552eaf
