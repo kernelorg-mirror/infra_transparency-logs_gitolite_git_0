@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Tue, 19 Dec 2017 09:45:00 -0000
-Message-Id: <160434430833.22617.7243256985750679709@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Tue, 19 Dec 2017 09:45:25 -0000
+Message-Id: <160434430843.22617.10507552085228167630@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/omapdrm-4.16
-    old: 0000000000000000000000000000000000000000
-    new: fd3c3a6c276e44535e2fea137f3882c74b80947e
+  - ref: refs/heads/WIP.x86/pti
+    old: 0fa3c24d681a22c9d893d765744a424be8f878b6
+    new: f9de9df48a6a9e735ceb500ddb274b754ff7d1ef
