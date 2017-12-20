@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 20 Dec 2017 10:49:13 -0000
-Message-Id: <160434433248.22617.15197887439816236509@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 20 Dec 2017 10:50:03 -0000
+Message-Id: <160434433255.22617.15106080487205890366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: 3507286d3f6cdbb7e49630911fe2227c0f4a32b1
-    new: 1e6e21c74c7c866db0abdfc452937724c3d80bdc
-  - ref: refs/heads/linux-4.14.y
-    old: 884120c34be79ce6038c265c252c33fb860939d4
-    new: 7b3775017f4e6b87dfd2c7f63d1eaf057948f31d
-  - ref: refs/heads/linux-4.4.y
-    old: 17e243e4b245119c769252556341c7df1ebf2f27
-    new: 96c00ece76be83d99dc7f66fd15e5641524791cf
-  - ref: refs/heads/linux-4.9.y
-    old: 314007552c0f85c34b8bd800fe2b80a4c55990b8
-    new: b632d710149f1a638ffa6e999cfbd9ee9fbdada6
+  - ref: refs/heads/fix/rcar
+    old: 33f801366bdf3f8b67dfe325b84f4051a090d01e
+    new: d5aa24825da5711f8cb829f873160ddf1a29b19c
+  - ref: refs/heads/topic/intel
+    old: 87684d338a22d15e47b16ee68f569d74ad1d076e
+    new: 752c93aa72e60ba573bbcfcd508b9cc550db0b94
