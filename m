@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
-Date: Wed, 20 Dec 2017 16:29:36 -0000
-Message-Id: <160434433656.22617.11820896249374458461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 20 Dec 2017 16:31:54 -0000
+Message-Id: <160434433663.22617.5550102129719271167@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: luca
-repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: ff6407a99b2c12c44983ce50ca9c2dad7216efa7
-    new: 4243edb4704ed950a43440dfb4cbd5613db6ab6c
-  - ref: refs/tags/iwlwifi-next-for-kalle-2017-12-20
-    old: 606aebeaeb2077705dd370d6f4e62c81009044ab
-    new: 1c6fed934b51483eab4e0524b0d03e93c62c98b7
+  - ref: refs/tags/asoc-fix-v4.15-rc4
+    old: 0000000000000000000000000000000000000000
+    new: bcab27c8a48d36f59b409ca9faa8ebf70d79ca7f
