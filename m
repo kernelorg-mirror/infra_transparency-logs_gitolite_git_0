@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Thu, 21 Dec 2017 06:48:59 -0000
-Message-Id: <160434434877.22617.10685726353534620082@gitolite.kernel.org>
+Date: Thu, 21 Dec 2017 06:49:03 -0000
+Message-Id: <160434434885.22617.4601443355812382582@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,12 @@ service: git-receive-pack
 user: tiwai
 repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/upstream
-    old: 43570f0383d6d5879ae585e6c3cf027ba321546f
-    new: d1ce8ceb8ba87034bb3c3a9c9324e77546ba8608
+  - ref: refs/tags/v4.15-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9f92a4865a74b206034b1358b226a1237ad7e6c9
+  - ref: refs/tags/v4.15-rc3
+    old: 0000000000000000000000000000000000000000
+    new: fa0dd402a43dd6a02af9f3b8690bc1c9d4090a26
+  - ref: refs/tags/v4.15-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e0e0c107ce60c16ec503033024744889ebd8f9d5
