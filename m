@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 21 Dec 2017 23:42:23 -0000
-Message-Id: <160434436910.22617.17294563749813933835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Thu, 21 Dec 2017 23:53:40 -0000
+Message-Id: <160434436920.22617.9006782538248047146@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
-  - ref: refs/heads/pci
-    old: 1ce634cfffbafb3940a12461625710946f02f218
-    new: 880b1ffe6ec2f0ae25cc4175716227ad275e8b8a
-  - ref: refs/tags/for_autotest
-    old: 1f688e1b1e87fd677b43bf2a7f6f096a92bb1981
-    new: cac608954aa03e54c6b9723aa1ac993cc7a0ba20
-  - ref: refs/tags/for_autotest_next
-    old: 1f688e1b1e87fd677b43bf2a7f6f096a92bb1981
-    new: cac608954aa03e54c6b9723aa1ac993cc7a0ba20
-  - ref: refs/tags/for_upstream
-    old: 1f688e1b1e87fd677b43bf2a7f6f096a92bb1981
-    new: cac608954aa03e54c6b9723aa1ac993cc7a0ba20
+  - ref: refs/heads/master
+    old: 82abbf8d2fc46d79611ab58daa7c608df14bb3ee
+    new: c50b7c473f609189da3bccd28ee5dcf3b55109cd
