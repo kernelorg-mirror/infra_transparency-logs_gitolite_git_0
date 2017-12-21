@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Thu, 21 Dec 2017 18:10:43 -0000
-Message-Id: <160434436635.22617.5354106536004257365@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Thu, 21 Dec 2017 18:25:56 -0000
+Message-Id: <160434436643.22617.16035059552357990032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/sparse-fix
-    old: 63db857620c7360167b2dfc53d7d050d24c1b6d1
-    new: 9b4992ea23ba4ab04276691063b29d9c4d0a5616
+  - ref: refs/tags/v4.16-rockchip-dts64-1
+    old: 0000000000000000000000000000000000000000
+    new: 90179149c270ea380fb1d7d1e558a860fa264ee1
