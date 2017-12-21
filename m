@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 21 Dec 2017 10:08:44 -0000
-Message-Id: <160434435244.22617.11350685642834620446@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/driver-core
+Date: Thu, 21 Dec 2017 10:10:53 -0000
+Message-Id: <160434435255.22617.12188502743908849238@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mripard
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/driver-core
 changes:
-  - ref: refs/heads/sunxi/for-next
-    old: 0e965a7c6533692373ab1dc4d69d23ba8165fe80
-    new: b928d8038f58f6429bdf8ec37741ae2e5892c708
+  - ref: refs/heads/driver-core-linus
+    old: f57ab9a01a36ef3454333251cc57e3a9948b17bf
+    new: 9b3fa47d4a76b1d606a396455f9bbeee083ef008
