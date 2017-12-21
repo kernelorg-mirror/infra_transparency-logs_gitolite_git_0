@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
-Date: Thu, 21 Dec 2017 13:54:57 -0000
-Message-Id: <160434435718.22617.2551332253836160503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
+Date: Thu, 21 Dec 2017 14:05:03 -0000
+Message-Id: <160434435727.22617.7744138577137107271@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ash
-repo: pub/scm/linux/kernel/git/ash/linux
+user: bcopeland
+repo: pub/scm/linux/kernel/git/wireless/wireless-testing
 changes:
-  - ref: refs/heads/perf-detached-shmem-wip
-    old: 91afd1d83e4c708c062c40fd265b19c99c224b45
-    new: 16566289704c2a9b00eda7d80467b68c1c1a0030
+  - ref: refs/heads/master
+    old: 4c0ad4a1841f3a3d4a89aa78679bc89c7fe70caf
+    new: d136bd3365b7e23df8ac14cf67a773bb7bc31d46
