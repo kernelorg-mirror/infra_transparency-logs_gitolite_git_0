@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 21 Dec 2017 16:30:24 -0000
-Message-Id: <160434436213.22617.14920270661423893241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 21 Dec 2017 16:34:30 -0000
+Message-Id: <160434436221.22617.9954727173548201796@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/drivers/tee-2
-    old: 0000000000000000000000000000000000000000
-    new: ef8e08d24ca84846ce639b835ebd2f15a943f42b
+  - ref: refs/heads/master
+    old: ace52288edf0cb5e7a52b681f057f86224c49c27
+    new: d1ce8ceb8ba87034bb3c3a9c9324e77546ba8608
