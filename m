@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 21 Dec 2017 15:21:35 -0000
-Message-Id: <160434435991.22617.2272578484630695619@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Thu, 21 Dec 2017 15:21:50 -0000
+Message-Id: <160434436002.22617.843538560877773101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/renesas/dt64
+  - ref: refs/tags/latest
     old: 0000000000000000000000000000000000000000
-    new: 8aba250d7800702bbd2f6a91174e01b9a84ed2dd
+    new: a2b9c1f6208126e6df6c02428c501f8853685812
+  - ref: refs/tags/v4.15-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e0e0c107ce60c16ec503033024744889ebd8f9d5
+  - ref: refs/tags/v4.15-rc4-membarrier-20171221
+    old: 0000000000000000000000000000000000000000
+    new: 2024bdef12a07d49c81379569b24186405866649
