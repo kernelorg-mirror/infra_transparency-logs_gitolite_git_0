@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jack/linux-fs
-Date: Thu, 21 Dec 2017 16:45:52 -0000
-Message-Id: <160434436269.22617.8200071295679138895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Thu, 21 Dec 2017 16:49:20 -0000
+Message-Id: <160434436278.22617.12880880092077819715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jack
-repo: pub/scm/linux/kernel/git/jack/linux-fs
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/for_next
-    old: 88bc0ede8d35edc969350852894dc864a2dc1859
-    new: d5bd821350e69f5f464c175455135727f986f793
+  - ref: refs/heads/for-next
+    old: c43bc8b73f1fffb435b7ae8349c0ae5fba152e47
+    new: 19046dac11436d383038c2c5cce27d50c5787999
