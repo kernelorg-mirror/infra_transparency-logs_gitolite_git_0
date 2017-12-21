@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/martineau/linux
-Date: Thu, 21 Dec 2017 01:33:38 -0000
-Message-Id: <160434434652.22617.14126986527225182019@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
+Date: Thu, 21 Dec 2017 01:43:03 -0000
+Message-Id: <160434434665.22617.18164029922339841267@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: martineau
-repo: pub/scm/linux/kernel/git/martineau/linux
+user: peter.chen
+repo: pub/scm/linux/kernel/git/peter.chen/usb
 changes:
-  - ref: refs/heads/sparse-fix
-    old: f7dda6cb7b643a95ab113d10841037da70c0603f
-    new: 63db857620c7360167b2dfc53d7d050d24c1b6d1
+  - ref: refs/heads/ci-for-usb-next
+    old: 2a53e060a053d5d7627dcde5b06b5950902d9ce6
+    new: 061e20e9899e2fef170135a5d68f62d2a9514b3b
