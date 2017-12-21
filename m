@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
-Date: Thu, 21 Dec 2017 14:08:09 -0000
-Message-Id: <160434435738.22617.7539179674541727612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 21 Dec 2017 14:15:03 -0000
+Message-Id: <160434435747.22617.3799118861540518106@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kvalo
-repo: pub/scm/linux/kernel/git/kvalo/ath
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/master-pending
-    old: a10e70bf32c76544407e9cd81f446b5930c3a33d
-    new: a727d21bd8798f0734e068223951e605e19e1b39
-  - ref: refs/heads/pending
-    old: 66353c497fb48d532d3203afd78476205b842c94
-    new: e856d71e392f232fd3db7f22144e4ce21d113794
+  - ref: refs/heads/pci
+    old: 183a6f79f5bc4a34df080a128a9cabd5655fee4d
+    new: 3b632e02ec513bd4d4b7ddf081714d23fe557a5d
+  - ref: refs/tags/for_autotest
+    old: d3c8ef8ddacc49767245938ccb389cba62d430e7
+    new: 58bb7d2d88cd8195aee2e0d1729986312c659644
+  - ref: refs/tags/for_autotest_next
+    old: d3c8ef8ddacc49767245938ccb389cba62d430e7
+    new: 58bb7d2d88cd8195aee2e0d1729986312c659644
+  - ref: refs/tags/for_upstream
+    old: d3c8ef8ddacc49767245938ccb389cba62d430e7
+    new: 58bb7d2d88cd8195aee2e0d1729986312c659644
