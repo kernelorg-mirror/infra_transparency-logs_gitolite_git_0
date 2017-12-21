@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 21 Dec 2017 14:26:32 -0000
-Message-Id: <160434435794.22617.11654047294128468434@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+Date: Thu, 21 Dec 2017 14:27:37 -0000
+Message-Id: <160434435805.22617.16215252237528338659@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: nsekhar
+repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
 changes:
-  - ref: refs/heads/pci
-    old: 3b632e02ec513bd4d4b7ddf081714d23fe557a5d
-    new: 664ed92706ff6e66fa278c3163b5387f11d6daca
-  - ref: refs/tags/for_autotest
-    old: 58bb7d2d88cd8195aee2e0d1729986312c659644
-    new: 1e6b86cf3f54baa366bb3449287349916a222f83
-  - ref: refs/tags/for_autotest_next
-    old: 58bb7d2d88cd8195aee2e0d1729986312c659644
-    new: 1e6b86cf3f54baa366bb3449287349916a222f83
-  - ref: refs/tags/for_upstream
-    old: 58bb7d2d88cd8195aee2e0d1729986312c659644
-    new: 1e6b86cf3f54baa366bb3449287349916a222f83
+  - ref: refs/heads/v4.16/fixes-non-critical
+    old: 63b8fa3c5830a2baa59d3b115f9cc9b1a45f4fa6
+    new: c9c60e691da5ec377b50bac32fd2bc01564bd527
