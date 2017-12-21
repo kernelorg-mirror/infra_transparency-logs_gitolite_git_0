@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 21 Dec 2017 16:43:15 -0000
-Message-Id: <160434436252.22617.3301352439753180859@gitolite.kernel.org>
+Date: Thu, 21 Dec 2017 16:44:47 -0000
+Message-Id: <160434436261.22617.9260689469913224299@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/samsung/dt
+  - ref: refs/heads/samsung/dt64
     old: 0000000000000000000000000000000000000000
-    new: 3be1ecf291df8191f5ea395d363acc8fa029b5fd
+    new: 3808354701090723b53c73afaccfcafdeb8a5bfe
