@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 21 Dec 2017 18:52:27 -0000
-Message-Id: <160434436682.22617.4530927769546925306@gitolite.kernel.org>
+Date: Thu, 21 Dec 2017 18:57:29 -0000
+Message-Id: <160434436690.22617.13000447643897947667@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: palmer
 repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
   - ref: refs/heads/for-linux-next
-    old: 2072149c35c01adf5a2224f1c5039168d5aec8ab
-    new: 81a82a723170a0596c746317b022d6695d7874c0
+    old: 81a82a723170a0596c746317b022d6695d7874c0
+    new: b6216e4379ed09042a14019beb3cda42c8c5c2f2
