@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 21 Dec 2017 20:26:14 -0000
-Message-Id: <160434436797.22617.4941081880870427873@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 21 Dec 2017 20:37:00 -0000
+Message-Id: <160434436805.22617.4147012997786025462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/rockchip/dt
-    old: 0000000000000000000000000000000000000000
-    new: fe8fd85a23a746bd7f0a14e5dcd55c9bc517a055
+  - ref: refs/heads/pci
+    old: 664ed92706ff6e66fa278c3163b5387f11d6daca
+    new: 1ce634cfffbafb3940a12461625710946f02f218
+  - ref: refs/tags/for_autotest
+    old: 1e6b86cf3f54baa366bb3449287349916a222f83
+    new: 1f688e1b1e87fd677b43bf2a7f6f096a92bb1981
+  - ref: refs/tags/for_autotest_next
+    old: 1e6b86cf3f54baa366bb3449287349916a222f83
+    new: 1f688e1b1e87fd677b43bf2a7f6f096a92bb1981
+  - ref: refs/tags/for_upstream
+    old: 1e6b86cf3f54baa366bb3449287349916a222f83
+    new: 1f688e1b1e87fd677b43bf2a7f6f096a92bb1981
