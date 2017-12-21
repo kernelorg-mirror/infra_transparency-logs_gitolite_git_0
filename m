@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
-Date: Thu, 21 Dec 2017 13:49:32 -0000
-Message-Id: <160434435711.22617.18374946642089783546@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ash/linux
+Date: Thu, 21 Dec 2017 13:54:57 -0000
+Message-Id: <160434435718.22617.2551332253836160503@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas-bsp
+user: ash
+repo: pub/scm/linux/kernel/git/ash/linux
 changes:
-  - ref: refs/heads/v4.14/rcar-3.6.0.rc1
-    old: 0000000000000000000000000000000000000000
-    new: 74d1a93709e00789e6364f89f1f7f830f6a81a95
-  - ref: refs/tags/rcar-3.6.0.rc1
-    old: 0000000000000000000000000000000000000000
-    new: a1642b9b41a8f92db098fd050d4d808560c35873
+  - ref: refs/heads/perf-detached-shmem-wip
+    old: 91afd1d83e4c708c062c40fd265b19c99c224b45
+    new: 16566289704c2a9b00eda7d80467b68c1c1a0030
