@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux-cip-rt
-Date: Fri, 22 Dec 2017 15:51:28 -0000
-Message-Id: <160434438212.22617.7889505985796001934@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Fri, 22 Dec 2017 16:00:07 -0000
+Message-Id: <160434438222.22617.328521089811661261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/wagi/linux-cip-rt
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/tags/v4.4.83-cip8-rt3-rebase
-    old: 0000000000000000000000000000000000000000
-    new: 41d2c0bedd5f5b499269a4170524f266c2d3771e
+  - ref: refs/heads/linux-4.9.y
+    old: 6c612b5584d01559b15809260417fb60c424050f
+    new: bf6069ffd951fe2ead0e1f60e8a6167d3d58e2e8
