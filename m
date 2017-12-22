@@ -1,64 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux-cip-rt
-Date: Fri, 22 Dec 2017 15:37:14 -0000
-Message-Id: <160434438168.22617.10222556753411950234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Fri, 22 Dec 2017 15:47:50 -0000
+Message-Id: <160434438175.22617.2325129305954034114@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/wagi/linux-cip-rt
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/linux-4.4.y-cip-rt
-    old: 7ad0c075baaea508e60ee4fad2d8c589f33dfcf3
-    new: 22ac6850bd08077da2678351dadf3e57a7c3db4d
-  - ref: refs/tags/u2.6.24
-    old: 0000000000000000000000000000000000000000
-    new: efaf2d69195220a90059177b6e3dd81493502dce
-  - ref: refs/tags/u2.6.32
-    old: 0000000000000000000000000000000000000000
-    new: a2075b4772b1e427f009cfac931670abd349528a
-  - ref: refs/tags/u2.6.35
-    old: 0000000000000000000000000000000000000000
-    new: 0b4b0a46c9b1ca446d83ba3ada6bcd71540c0f43
-  - ref: refs/tags/u2.6.38
-    old: 0000000000000000000000000000000000000000
-    new: d262a73ca108122e36a2ea9dfb854f98e9d65b97
-  - ref: refs/tags/u3.0
-    old: 0000000000000000000000000000000000000000
-    new: d3fed782491ea1b3b0262bae873dd840d8bf168e
-  - ref: refs/tags/u3.1
-    old: 0000000000000000000000000000000000000000
-    new: 8781fdeb3002b2d4e7fe430621d642acddb33cce
-  - ref: refs/tags/u3.10
-    old: 0000000000000000000000000000000000000000
-    new: 1d5fc2363fd4a219976009a6b27fcd05c22e8be1
-  - ref: refs/tags/u3.2
-    old: 0000000000000000000000000000000000000000
-    new: 50c820b3e9eb49a230cfb8e75e5d36fb1a25d520
-  - ref: refs/tags/u3.3
-    old: 0000000000000000000000000000000000000000
-    new: 6e69d0d203505b61ce35629ac444bc59c899b1a0
-  - ref: refs/tags/u3.4
-    old: 0000000000000000000000000000000000000000
-    new: 47d933b5917287a9e19ddb2fc6d2875ffe11dfd8
-  - ref: refs/tags/u3.5
-    old: 0000000000000000000000000000000000000000
-    new: a32c2e8a715eb711740d77ab8fd1100a4ea9164c
-  - ref: refs/tags/u3.6
-    old: 0000000000000000000000000000000000000000
-    new: 5ef67a77043fab8254c8ac9f560655da827a9f82
-  - ref: refs/tags/u3.7
-    old: 0000000000000000000000000000000000000000
-    new: 0a652c8fe3df6e372db00afe100767afa4726807
-  - ref: refs/tags/u3.8
-    old: 0000000000000000000000000000000000000000
-    new: 10d8011bb4bb53fcefb22430947893185b2126fd
-  - ref: refs/tags/u3.9
-    old: 0000000000000000000000000000000000000000
-    new: 6da21238ef0f7ed6c1d33819efd66797857e9936
-  - ref: refs/tags/v4.4.83-cip8-rt3
-    old: 0000000000000000000000000000000000000000
-    new: 9fed2264d6a5e2ce4b8d099ffdc71b6518390b6d
+  - ref: refs/heads/master
+    old: 2da431107d48087f30ac440ee19a287cacd1cd6d
+    new: d6c3e749955b8934f52e3d8665ace63b93481569
