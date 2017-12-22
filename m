@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Fri, 22 Dec 2017 16:36:14 -0000
-Message-Id: <160434438274.22617.17854348307946655253@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
+Date: Fri, 22 Dec 2017 16:37:25 -0000
+Message-Id: <160434438282.22617.15119527548975864644@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: bigeasy
+repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
 changes:
-  - ref: refs/tags/sof-v1.0
-    old: 0000000000000000000000000000000000000000
-    new: f68637a7fc00530d5fc0a3a371d5e0959cf7a67c
+  - ref: refs/heads/linux-4.14.y
+    old: 5fd159e1ee6a87a72626139813034f24f047d0e6
+    new: 7b3775017f4e6b87dfd2c7f63d1eaf057948f31d
+  - ref: refs/heads/linux-4.14.y-rt
+    old: d3d9904a5e271ecf8b704fcb2c2fb7be5955f6c9
+    new: b5630a731b2281e0f9c31e79115c3daaafca7e8b
+  - ref: refs/heads/linux-4.14.y-rt-patches
+    old: e66646494962a044295e4b934e641948a38d7521
+    new: dcf06a7291a132fca2303cb35dc64c8cb0248b48
