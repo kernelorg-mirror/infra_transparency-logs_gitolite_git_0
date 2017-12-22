@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Fri, 22 Dec 2017 23:48:39 -0000
-Message-Id: <160434438506.22617.3047767654786056014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
+Date: Fri, 22 Dec 2017 23:51:02 -0000
+Message-Id: <160434438514.22617.18255171567534346937@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfsprogs-dev
 changes:
-  - ref: refs/tags/for-next
-    old: 07418657650dd7802c4cc11556aa2c0719b608a1
-    new: 58f89a675b4d64f3e57bb30fe65a9dc702893ef7
+  - ref: refs/heads/djwong-experimental
+    old: 7e00e357fda8ddde16bafdab0ec1e56477f5676d
+    new: 78ff9c4a399e2d802b9af05c900647f280e3d284
+  - ref: refs/heads/djwong-wtf
+    old: 7e00e357fda8ddde16bafdab0ec1e56477f5676d
+    new: 78ff9c4a399e2d802b9af05c900647f280e3d284
