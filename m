@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 22 Dec 2017 07:06:57 -0000
-Message-Id: <160434437181.22617.241447367181292952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nvdimm/nvdimm
+Date: Fri, 22 Dec 2017 07:35:57 -0000
+Message-Id: <160434437191.22617.15746806039183949908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: djbw
+repo: pub/scm/linux/kernel/git/nvdimm/nvdimm
 changes:
-  - ref: refs/heads/for-next
-    old: 59a432500c078fa0e387887793243ebac005e31a
-    new: 0e1d437585db1d3b9d410ecf45bb3a0e17f8606b
+  - ref: refs/heads/libnvdimm-for-next
+    old: 4247f24c23589bcc3bc3490515ef8c9497e9ae55
+    new: 24e3a7fb60a9187e5df90e5fa655ffc94b9c4f77
