@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Fri, 22 Dec 2017 09:11:32 -0000
-Message-Id: <160434437503.22617.4057299969040978829@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 22 Dec 2017 09:27:29 -0000
+Message-Id: <160434437513.22617.1718371657401402485@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
   - ref: refs/heads/master
-    old: 6c5d1afc38473330dd103ad6a456bd2fc117ebe6
-    new: d21638dd3014b2a27726fa4ba5b8f96df818aa98
+    old: e0e7eb08d5d28a952221070a4b50794d63dcc625
+    new: 1432f119379980682193045f835bee7b39d93584
