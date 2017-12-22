@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
-Date: Fri, 22 Dec 2017 09:02:45 -0000
-Message-Id: <160434437457.22617.15070254880677537445@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Fri, 22 Dec 2017 09:04:00 -0000
+Message-Id: <160434437468.22617.5995892749877434696@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/tags/gemini-dts-update-2
-    old: 0000000000000000000000000000000000000000
-    new: 3d6aaea96ca67b18bb9a8a6f556b3ebdabf3db4b
+  - ref: refs/heads/master
+    old: bbc25bee37d2b32cf3a1fab9195b6da3a185614a
+    new: 2973633e9f09311e849f975d969737af81a521ff
