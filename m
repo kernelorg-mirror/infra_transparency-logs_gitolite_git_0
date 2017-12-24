@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sun, 24 Dec 2017 12:56:00 -0000
-Message-Id: <160434439325.22617.6310364720192917223@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Sun, 24 Dec 2017 13:07:13 -0000
+Message-Id: <160434439333.22617.11214644014792185863@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/rdma-next-2017-12-24-2
+  - ref: refs/tags/gpio-v4.15-3
     old: 0000000000000000000000000000000000000000
-    new: 1af6960626a0398ef765fc6ed431225211bf17d2
+    new: 04d8d0bdceb5f62b03d93998082a7dd4a2f176e8
