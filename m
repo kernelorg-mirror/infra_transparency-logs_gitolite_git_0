@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
-Date: Sun, 24 Dec 2017 03:02:12 -0000
-Message-Id: <160434439166.22617.1328735933338384964@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sforshee/wireless-regdb
+Date: Sun, 24 Dec 2017 03:22:42 -0000
+Message-Id: <160434439176.22617.8720746567154839677@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ebiederm
-repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
+user: sforshee
+repo: pub/scm/linux/kernel/git/sforshee/wireless-regdb
 changes:
-  - ref: refs/heads/for-testing
-    old: 56c1257cf1c0f4bf59411412d09abb4867e6f029
-    new: c0ee554906c3d6554fbddf95ae664cd9f817082b
+  - ref: refs/heads/master
+    old: 4343d359ed5e7404de8803a74df186457b26ab79
+    new: 2f939506ea27ba2661ea8d8ce0cd2516188fb6e9
