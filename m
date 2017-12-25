@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 25 Dec 2017 13:41:58 -0000
-Message-Id: <160434439659.22617.15322863281709247141@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Mon, 25 Dec 2017 17:25:38 -0000
+Message-Id: <160434439667.22617.4398265295041093571@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/rvd/mips-jumptable
-    old: 0000000000000000000000000000000000000000
-    new: 52674812707ad9c819e763f2c9c7341c8337885c
+  - ref: refs/heads/relative-special-sections-v5
+    old: 23188b268400bd3e8ea261d8dc43e4f28686d4a5
+    new: d11dafae6252eb1c09b18a2421c8d2b57ac2e31b
