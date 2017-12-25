@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 25 Dec 2017 18:01:39 -0000
-Message-Id: <160434439675.22617.5388588964791281591@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
+Date: Mon, 25 Dec 2017 18:50:56 -0000
+Message-Id: <160434439682.22617.13419056609809537078@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: brgl
+repo: pub/scm/linux/kernel/git/brgl/linux
 changes:
-  - ref: refs/heads/relative-special-sections-v5
-    old: d11dafae6252eb1c09b18a2421c8d2b57ac2e31b
-    new: e03b36c4ff70aa6047057090aa6a8345e1009e0c
+  - ref: refs/heads/at24/devel
+    old: 48650b7c991df9e9a693807c8477a51ec4f7964f
+    new: ac39eaea66d09587a0ec0a437cf277ba20988feb
