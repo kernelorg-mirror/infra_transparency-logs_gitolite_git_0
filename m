@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 25 Dec 2017 08:42:54 -0000
-Message-Id: <160434439456.22617.6152915048866674518@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Mon, 25 Dec 2017 09:38:12 -0000
+Message-Id: <160434439466.22617.4443903804132608024@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/queue-rc
-    old: 6c0c92315739780625b2c45e5029a915b88d6db1
-    new: 4235e28b351ab5b307e6dac2ae0f02ef55d059af
+  - ref: refs/heads/master
+    old: 665a68349c96f7e3c4b3fa35cd6cfee5691221e2
+    new: 74414547ae3db78f6cb90f9e04b8c3a554287cbc
