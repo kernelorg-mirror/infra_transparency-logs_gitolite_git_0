@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Tue, 26 Dec 2017 08:51:51 -0000
-Message-Id: <160434439850.22617.10846233531620745805@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 26 Dec 2017 09:13:43 -0000
+Message-Id: <160434439858.22617.14909772718933170383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/imx/dt
-    old: 3473a3a1251930325ea5ce00469ad70792675ff5
-    new: cb790819ade1d27e3c984f5357baab1ee353ec8f
+  - ref: refs/tags/rdma-next-2017-12-26
+    old: 0000000000000000000000000000000000000000
+    new: d6a1ddc3f577e9038cef683a64adb571e7284c6f
