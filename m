@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
-Date: Wed, 27 Dec 2017 18:20:19 -0000
-Message-Id: <160434441019.22617.14709757520704791251@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Wed, 27 Dec 2017 18:23:23 -0000
+Message-Id: <160434441027.22617.6490383733125441498@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: robh
-repo: pub/scm/linux/kernel/git/robh/linux
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/dt-move-net
-    old: 9619b9af0611c04daa05883c71c8d0d612101a85
-    new: 5f466c8a53a2acf7cd9c9216d75249be6dacb975
+  - ref: refs/heads/for-next
+    old: bca80cbb9e79c89d8d974b0d7a049a23d84e677a
+    new: 273cddbe19120feaa1611cd4846123677f4c962c
+  - ref: refs/heads/master
+    old: 10a7e9d849150a2879efc0b04d8a51068c9dd0c5
+    new: 464e1d5f23cca236b930ef068c328a64cab78fb1
+  - ref: refs/heads/v4.16-armsoc/dts64
+    old: 13bc2c0a6a14f430abaa6a859792418644b7febd
+    new: b8f0781be34efe14932f960fc1d0d0013cd4a1a9
