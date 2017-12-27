@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Wed, 27 Dec 2017 20:15:39 -0000
-Message-Id: <160434441220.22617.10680338967904675008@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Wed, 27 Dec 2017 20:33:53 -0000
+Message-Id: <160434441231.22617.15571847024971875955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/tags/led_fixes_for_4.15-rc6
-    old: 0000000000000000000000000000000000000000
-    new: 75ba24dcfb5461f2966533972b12166db7562d90
+  - ref: refs/heads/for-next
+    old: 66f53e6f5400578bae58db0c06d85a8820831f40
+    new: 2e903b611b3e5b6ef1bf875a747368ec6b30f667
+  - ref: refs/heads/master
+    old: 1362d628cbce244e0b90c60d6d631289d07bbfa1
+    new: beacbc68ac3e23821a681adb30b45dc55b17488d
