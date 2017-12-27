@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 27 Dec 2017 02:02:49 -0000
-Message-Id: <160434440213.22617.4878599147509213343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Wed, 27 Dec 2017 02:20:27 -0000
+Message-Id: <160434440224.22617.5013111866593271060@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/clk-fixes
-    old: 61d2f2a05765a5f57149efbd93e3e81a83cbc2c1
-    new: 756efe131088b6e6e7f0124ff9c4e1f0165d3140
+  - ref: refs/heads/dm-4.16
+    old: 29d62af49289cf8c5dbe6ba1f11e3d68bf365774
+    new: fc2bcd14a35f44498dc5792c2b21bb92d4d03084
