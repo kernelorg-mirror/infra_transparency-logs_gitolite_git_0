@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 27 Dec 2017 14:40:15 -0000
-Message-Id: <160434440609.22617.5234582048605524171@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Wed, 27 Dec 2017 15:04:04 -0000
+Message-Id: <160434440616.22617.8077574586800544129@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/master
-    old: 2f833f501bba74a4ea2bc36e798d499006f5b2ce
-    new: c39085ab522a1862676d0cbc01dd199ab3324f0d
+  - ref: refs/heads/dt
+    old: 6b9681867c10e4e1cc8744da74668496bfbd8b26
+    new: 6fa9b0255099fcd289f7e3857714532843044c76
