@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dsahern/iproute2-next
-Date: Wed, 27 Dec 2017 15:57:45 -0000
-Message-Id: <160434440800.22617.6316444968979487854@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Wed, 27 Dec 2017 15:59:07 -0000
+Message-Id: <160434440811.22617.4998744491913715468@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dsahern
-repo: pub/scm/linux/kernel/git/dsahern/iproute2-next
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 9135c4d6037ff9f1818507bac0049fc44db8c3d2
-    new: 08ede25fdaa1d338c1b12e297be2246cb8a3897d
+  - ref: refs/heads/perf/core
+    old: ddbfd448411d4a43723b1352523a7b82b52c0ab1
+    new: 3902424ed4c70b02268e6cb1c0457b8d2df4d6f4
