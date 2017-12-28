@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 28 Dec 2017 06:40:57 -0000
-Message-Id: <160434441535.22617.14104612802773572777@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/crypto-2.6
+Date: Thu, 28 Dec 2017 06:48:34 -0000
+Message-Id: <160434441542.22617.15455022785129628203@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/crypto-2.6
 changes:
-  - ref: refs/tags/sunxi-clk-for-4.16
-    old: 0000000000000000000000000000000000000000
-    new: 9639e1450ff582813fb9363430ed6b1fa2cd1671
+  - ref: refs/heads/linus
+    old: d53c5135792319e095bb126bc43b2ee98586f7fe
+    new: 2973633e9f09311e849f975d969737af81a521ff
