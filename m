@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 28 Dec 2017 19:59:53 -0000
-Message-Id: <160434441919.22617.14935224841828732361@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+Date: Thu, 28 Dec 2017 20:16:48 -0000
+Message-Id: <160434441928.22617.1587015778128093352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: holtmann
+repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
 changes:
-  - ref: refs/heads/wip/jgg-zero-day
-    old: 76a895d9e1332ca3cfa3edff3dc04420dfd7d603
-    new: 1ee47ab3e8d868185ec9a0bfe5da2a7f502c04ab
+  - ref: refs/heads/master
+    old: 7d06d5895c159f64c46560dc258e553ad8670fe0
+    new: ea568f968ffe76d0fff426a5e77e023f23fcd564
