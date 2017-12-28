@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Thu, 28 Dec 2017 17:41:20 -0000
-Message-Id: <160434441848.22617.13527575200560711601@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 28 Dec 2017 18:31:09 -0000
+Message-Id: <160434441857.22617.10408182374860499402@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/master
-    old: b97c6fa71d8ff2329bba3d655c115da78149f035
-    new: b760a8823a297a5dc9a9170e637b826dca9c4545
+  - ref: refs/heads/for-next
+    old: 2e903b611b3e5b6ef1bf875a747368ec6b30f667
+    new: 76a895d9e1332ca3cfa3edff3dc04420dfd7d603
