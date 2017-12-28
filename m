@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
-Date: Thu, 28 Dec 2017 03:15:13 -0000
-Message-Id: <160434441476.22617.6956417170904460183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Thu, 28 Dec 2017 04:41:19 -0000
+Message-Id: <160434441484.22617.854706184442904923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wens
-repo: pub/scm/linux/kernel/git/sunxi/linux
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/tags/sunxi-fixes-for-4.15
-    old: 0000000000000000000000000000000000000000
-    new: 76461cffba808f915b74687e5db551d7b05fc71b
-  - ref: refs/tags/sunxi-dt-for-4.16
-    old: 0000000000000000000000000000000000000000
-    new: a6ab5aa7968be4954905d2712ef8e17ed58478c4
-  - ref: refs/tags/sunxi-dt64-for-4.16
-    old: 0000000000000000000000000000000000000000
-    new: f89eac8a907deae8f8cc5e324ba69d5db4080ff3
-  - ref: refs/tags/sunxi-config64-for-4.16
-    old: 0000000000000000000000000000000000000000
-    new: d42983a898dbdef08fcf4f955e616fcc2259115d
+  - ref: refs/heads/dev-test
+    old: ff84a7199b9918f177c7730666cb42476f3f811d
+    new: 8606a176e70829963667da69b5a797deb4f6b0d5
