@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 28 Dec 2017 05:27:43 -0000
-Message-Id: <160434441518.22617.2074394138237358122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Thu, 28 Dec 2017 06:29:15 -0000
+Message-Id: <160434441528.22617.13421536565747175840@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: wens
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/tags/for-linus
-    old: 6fff39f93226348150e4d1c1276d8820c0c2a98b
-    new: 70d9ed4f0d453bf6c1aa991fc0857c8e650e7387
+  - ref: refs/tags/sunxi-dt64-for-4.16
+    old: f89eac8a907deae8f8cc5e324ba69d5db4080ff3
+    new: e8788d0ba5af054fe80607a3ab6290a098693035
