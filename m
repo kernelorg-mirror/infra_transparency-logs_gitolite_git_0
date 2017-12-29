@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Fri, 29 Dec 2017 09:20:48 -0000
-Message-Id: <160434442141.22617.14061742959665527621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
+Date: Fri, 29 Dec 2017 09:44:31 -0000
+Message-Id: <160434442152.22617.17188705362678830398@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: cdall
+repo: pub/scm/linux/kernel/git/cdall/linux
 changes:
-  - ref: refs/heads/relative-special-sections-v7
+  - ref: refs/heads/vhe-optimize-v3
     old: 0000000000000000000000000000000000000000
-    new: 0b528ba962855efa8e8bcbd01226adb2d94d8c41
+    new: c91d0dabe202181973436d15e7a4599c59a5f459
