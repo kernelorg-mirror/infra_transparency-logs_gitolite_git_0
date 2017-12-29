@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
-Date: Fri, 29 Dec 2017 13:16:28 -0000
-Message-Id: <160434442190.22617.2854016000626345604@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Fri, 29 Dec 2017 13:22:58 -0000
+Message-Id: <160434442200.22617.5741597560065694392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/dt64
-    old: 31f1961d64ef50f61f489b79635f1c3ef0badad2
-    new: dbdae8474e08fc1194102bef95dc96db435c15da
-  - ref: refs/tags/uniphier-dt-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: 0d931da5f1652cecb2f77ac7ee91ded23760bcd7
-  - ref: refs/tags/uniphier-dt64-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: f993ca3664e14b13a2c5d8660686fa32db1b3105
+  - ref: refs/heads/bleeding-edge
+    old: d8cc66098e4736215d2d30e625ee1520f3c10393
+    new: a6813f0d5f3cc78730683cc11e762b6f89af6295
+  - ref: refs/heads/linux-next
+    old: 1601a80fb0655ccdf51f0a43a70c9ee6e9f4ed6f
+    new: a6813f0d5f3cc78730683cc11e762b6f89af6295
+  - ref: refs/heads/testing
+    old: 1601a80fb0655ccdf51f0a43a70c9ee6e9f4ed6f
+    new: a6813f0d5f3cc78730683cc11e762b6f89af6295
