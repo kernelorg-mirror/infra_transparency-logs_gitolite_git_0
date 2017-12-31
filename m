@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Sun, 31 Dec 2017 10:16:08 -0000
-Message-Id: <160434443104.22617.3219421150466823273@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Sun, 31 Dec 2017 10:31:59 -0000
+Message-Id: <160434443114.22617.8646869354569549522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/master
-    old: ff3875fa3689435546dfce1069a2e7eddc5827fc
-    new: 5f9280152e6657f9cc52377680eb5aab51a7f951
+  - ref: refs/heads/renesas/topic/ip-switch-rework-2017
+    old: 0000000000000000000000000000000000000000
+    new: ebc7bf8ea97762ff2032bd8e2c8ef5a2581141e8
