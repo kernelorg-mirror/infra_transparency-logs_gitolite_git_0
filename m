@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
-Date: Sun, 31 Dec 2017 10:31:59 -0000
-Message-Id: <160434443114.22617.8646869354569549522@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 31 Dec 2017 11:15:19 -0000
+Message-Id: <160434443125.22617.14865512665347444145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wsa
-repo: pub/scm/linux/kernel/git/wsa/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/renesas/topic/ip-switch-rework-2017
-    old: 0000000000000000000000000000000000000000
-    new: ebc7bf8ea97762ff2032bd8e2c8ef5a2581141e8
+  - ref: refs/heads/WIP.x86/pti
+    old: d3fe3b1b2ea877e885d09d6a93e9e1d968b23aeb
+    new: a62d69857aab4caa43049e72fe0ed5c4a60518dd
