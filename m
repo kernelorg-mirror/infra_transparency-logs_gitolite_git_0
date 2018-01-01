@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux-cip-rt
-Date: Mon, 01 Jan 2018 20:55:07 -0000
-Message-Id: <160434445208.22617.10624747152031923567@gitolite.kernel.org>
+Date: Mon, 01 Jan 2018 21:07:41 -0000
+Message-Id: <160434445217.22617.2749850582904228396@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,54 +11,24 @@ service: git-receive-pack
 user: wagi
 repo: pub/scm/linux/kernel/git/wagi/linux-cip-rt
 changes:
-  - ref: refs/heads/linux-4.4.y-cip-rt
-    old: 22ac6850bd08077da2678351dadf3e57a7c3db4d
-    new: 6c97018d1d4626e21b5233eb28e607e412c79ebe
-  - ref: refs/tags/v4.4.100
+  - ref: refs/heads/linux-4.4.y-cip-rt-patches
+    old: d3a7ddeba5c58398a45f6ed44eeb0b8f75755e89
+    new: 946f6f537d411c5e4885e4baa78fdb1f386b344a
+  - ref: refs/tags/v4.4.83-cip10-rt5-patches
     old: 0000000000000000000000000000000000000000
-    new: de3d72940cd416bd950780c1b521f19f3629ef29
-  - ref: refs/tags/v4.4.101
+    new: 44e8c01368200543db9df455802ae950a41ecc60
+  - ref: refs/tags/v4.4.83-cip9-rt4-patches
     old: 0000000000000000000000000000000000000000
-    new: 170a36d8643b4f383e9093ace29ad9b3dedc3964
-  - ref: refs/tags/v4.4.102
+    new: 6878fc80fe44e07a9d110869b17a836a582eb5f1
+  - ref: refs/tags/v4.4.92-cip11-rt6-patches
     old: 0000000000000000000000000000000000000000
-    new: 68790cff5635e9da4618f0a64fc92a305a5430d5
-  - ref: refs/tags/v4.4.103
+    new: 926d2ae270587dbefb67299b8912fb4714beaa33
+  - ref: refs/tags/v4.4.92-cip12-rt7-patches
     old: 0000000000000000000000000000000000000000
-    new: f46de58fa17fd0224889cf5550f8d79b003e50b8
-  - ref: refs/tags/v4.4.104
+    new: 16e1e6d8fdf74e4e4c733adc55452e246504017f
+  - ref: refs/tags/v4.4.98-cip13-rt8-patches
     old: 0000000000000000000000000000000000000000
-    new: 2f74b03f4f83863c5fd20cb0410e2ec7d092950b
-  - ref: refs/tags/v4.4.105
+    new: bbf135a8a798b5f857a2a3742ef5104fe72b0120
+  - ref: refs/tags/v4.4.98-cip14-rt9-patches
     old: 0000000000000000000000000000000000000000
-    new: 3f412c2588f480cb5228f2af66bdf44c1aefa49c
-  - ref: refs/tags/v4.4.105-cip15
-    old: 0000000000000000000000000000000000000000
-    new: db3387328894034505f7aa6851e44aa9de9ce44f
-  - ref: refs/tags/v4.4.105-cip15-rt10
-    old: 0000000000000000000000000000000000000000
-    new: 239a55bbfe3c1bef0a5922b8da7e4c154166b4b0
-  - ref: refs/tags/v4.4.83-cip10-rt5
-    old: 0000000000000000000000000000000000000000
-    new: b92d3646e91a0145b67814a1b82219ca25939ae4
-  - ref: refs/tags/v4.4.83-cip9-rt4
-    old: 0000000000000000000000000000000000000000
-    new: 34773cb7f99376967c11a4b61ce4258978491131
-  - ref: refs/tags/v4.4.92-cip11-rt6
-    old: 0000000000000000000000000000000000000000
-    new: c3a976fc7179081e2b24777948bd2af869cf19bf
-  - ref: refs/tags/v4.4.92-cip12-rt7
-    old: 0000000000000000000000000000000000000000
-    new: 54194d68b27d4fc089e4204f3aa58b48cfebc42b
-  - ref: refs/tags/v4.4.98-cip13-rt8
-    old: 0000000000000000000000000000000000000000
-    new: f82cf8580d9689da379c6a459151ccea185706cb
-  - ref: refs/tags/v4.4.98-cip14
-    old: 0000000000000000000000000000000000000000
-    new: 588fc31b4c761493478fd7f911d3e05e13bff202
-  - ref: refs/tags/v4.4.98-cip14-rt9
-    old: 0000000000000000000000000000000000000000
-    new: 1e34fb0d21789592aad8dcb61424559b298319f6
-  - ref: refs/tags/v4.4.99
-    old: 0000000000000000000000000000000000000000
-    new: 79569d4db385fc5b57cb3684a72ab94639566338
+    new: 7c50fbe238cc1cfba86e4585fe2e89d99eab61e4
