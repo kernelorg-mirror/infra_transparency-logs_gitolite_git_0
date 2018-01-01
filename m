@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 31 Dec 2017 22:48:17 -0000
-Message-Id: <160434443594.22617.7751610275825132360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
+Date: Mon, 01 Jan 2018 00:28:54 -0000
+Message-Id: <160434444541.22617.10361956001771390841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
+  - ref: refs/heads/bleeding-edge
+    old: a6813f0d5f3cc78730683cc11e762b6f89af6295
+    new: d6a9ba3e497db4485a9e86503bc3d17703466315
+  - ref: refs/heads/linux-next
+    old: a6813f0d5f3cc78730683cc11e762b6f89af6295
+    new: f20bf7f9a6a4694e1f886f5a3854be9a30df97c4
   - ref: refs/heads/master
-    old: f39d7d78b70e0f39facb1e4fab77ad3df5c52a35
+    old: 464e1d5f23cca236b930ef068c328a64cab78fb1
     new: 30a7acd573899fd8b8ac39236eff6468b195ac7d
-  - ref: refs/tags/v4.15-rc6
-    old: 0000000000000000000000000000000000000000
-    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
+  - ref: refs/heads/testing
+    old: a6813f0d5f3cc78730683cc11e762b6f89af6295
+    new: f20bf7f9a6a4694e1f886f5a3854be9a30df97c4
