@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 01 Jan 2018 09:00:37 -0000
-Message-Id: <160434444653.22617.2067791746492404328@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 01 Jan 2018 09:19:52 -0000
+Message-Id: <160434444659.22617.13977239576399246668@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 464e1d5f23cca236b930ef068c328a64cab78fb1
-    new: 30a7acd573899fd8b8ac39236eff6468b195ac7d
+  - ref: refs/heads/misc
+    old: 262dad68e152fda06e5c5666b3186c23dfd6ae2f
+    new: 86bba83a7414f2a6e9977200a65b54868716a071
