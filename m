@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Tue, 02 Jan 2018 14:35:56 -0000
-Message-Id: <160434446104.22617.11664242917228573615@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Tue, 02 Jan 2018 14:56:27 -0000
+Message-Id: <160434446111.22617.10275621291429353759@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/for-next
-    old: 053974b55ec113ecdb09f1c00535c27555d39e89
-    new: cf145758fb522b00b8c81189c115a629179c2e80
+  - ref: refs/heads/ib-mfd-tty-watchdog-4.16
+    old: 0000000000000000000000000000000000000000
+    new: acba3234cd26105681a81046ed63adcbe752968e
