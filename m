@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Tue, 02 Jan 2018 12:21:36 -0000
-Message-Id: <160434445703.22617.3553713446476156798@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
+Date: Tue, 02 Jan 2018 12:29:45 -0000
+Message-Id: <160434445714.22617.14402312170811386484@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: tomba
+repo: pub/scm/linux/kernel/git/tomba/linux
 changes:
-  - ref: refs/heads/rdma-next
-    old: bcbdfd60e84262033847fe769628168e15ac0e7b
-    new: 5390ec6a95601c322a0d5cf959358a9b5030ebaa
-  - ref: refs/tags/rdma-next-2018-01-02-1
-    old: 0f97ddfb04888c17794660dfb4180e0c32c77aec
-    new: 90ec31d067258bd9d249ca99be050846e1a98fe6
+  - ref: refs/tags/omapdrm-4.15-fixes
+    old: 6fee68eb22800f02862aab12206ec0174e51dad1
+    new: e8a141494e56a914975866c7108b302f15ac7659
