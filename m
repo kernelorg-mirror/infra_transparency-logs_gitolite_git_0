@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 02 Jan 2018 22:45:22 -0000
-Message-Id: <160434447579.22617.13262064465330183769@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
+Date: Tue, 02 Jan 2018 23:03:41 -0000
+Message-Id: <160434447586.22617.4114364016744863693@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux
 changes:
-  - ref: refs/heads/kpti/v3.10.108
+  - ref: refs/tags/linux-cpupower-4.16-rc1
     old: 0000000000000000000000000000000000000000
-    new: 23f45438cd57df5b414413379904c04ef2b0dc62
+    new: 62e26c7151c58752c3cc676cc172dc91c758fd7c
