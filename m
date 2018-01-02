@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Tue, 02 Jan 2018 19:09:48 -0000
-Message-Id: <160434447084.22617.2215562848823382227@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Tue, 02 Jan 2018 19:10:05 -0000
+Message-Id: <160434447095.22617.14007160031339265989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/linux-3.16.y
-    old: c45c05f42d5d3baf5d18e648c064788381fcfa1c
-    new: bde16624c6afdbb026ea1f073a59b9f4598eed96
+  - ref: refs/heads/iversion
+    old: 8618bff776758ebff5b55211e7b5a60a0fc119a5
+    new: affa58c7c90dbb7202c243c73ae50cb8e4efb2ce
