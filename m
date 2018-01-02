@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Tue, 02 Jan 2018 21:58:01 -0000
-Message-Id: <160434447542.22617.12218679724766440161@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Tue, 02 Jan 2018 22:16:42 -0000
+Message-Id: <160434447553.22617.4243187853601386662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/tags/for-next
-    old: 18d58c6e9fe38a73393c1f26dea832ebbe7530ee
-    new: 47e84cdc0d042666575473a811a04fdc8d1ef9c2
+  - ref: refs/heads/pci/misc
+    old: b19ed63cbcdc756acd240a63acee0ae0f4e85e0f
+    new: 68c3658280583a703b54a619d364d21575da4d81
