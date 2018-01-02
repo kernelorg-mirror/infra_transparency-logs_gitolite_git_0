@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux
-Date: Tue, 02 Jan 2018 23:03:41 -0000
-Message-Id: <160434447586.22617.4114364016744863693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/kernel/kmod/kmod
+Date: Tue, 02 Jan 2018 23:05:55 -0000
+Message-Id: <160434447593.22617.8966547522470276825@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux
+user: demarchi
+repo: pub/scm/utils/kernel/kmod/kmod
 changes:
-  - ref: refs/tags/linux-cpupower-4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 62e26c7151c58752c3cc676cc172dc91c758fd7c
+  - ref: refs/heads/master
+    old: bb83f6ac68fe66c6e17afcab2cd6c2712e5c570e
+    new: cc71e0a589fd6ca3f40137ff5b21675684172c9b
