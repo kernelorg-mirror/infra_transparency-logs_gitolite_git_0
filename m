@@ -1,43 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Tue, 02 Jan 2018 18:07:34 -0000
-Message-Id: <160434446789.22617.17040069676820143621@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Tue, 02 Jan 2018 18:08:42 -0000
+Message-Id: <160434446798.22617.13062637727427855254@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/tags/v3.16.52
+  - ref: refs/heads/for-next
+    old: 68c58e9b9a88c1a9d0c2eaf6c7acefb00f5fbbfb
+    new: b4bd0848ec627f6691829df9e385d7c2987798f7
+  - ref: refs/heads/xfs-4.15-fixes
+    old: 68c58e9b9a88c1a9d0c2eaf6c7acefb00f5fbbfb
+    new: b4bd0848ec627f6691829df9e385d7c2987798f7
+  - ref: refs/tags/xfs-4.15-fixes-9
     old: 0000000000000000000000000000000000000000
-    new: e4cb854dc5eb70e48e4c80c608573a8e9676d612
-  - ref: refs/tags/v3.18.90
-    old: 0000000000000000000000000000000000000000
-    new: 3822496f2cc10c48b1f99104370e8f2fa38470fe
-  - ref: refs/tags/v3.2.97
-    old: 0000000000000000000000000000000000000000
-    new: 61e7e65a5980ab00ec48f704db008ce05f079057
-  - ref: refs/tags/v4.14.10
-    old: 0000000000000000000000000000000000000000
-    new: 8d61da012df4d24863991725a154177cef4598d9
-  - ref: refs/tags/v4.14.9
-    old: 0000000000000000000000000000000000000000
-    new: 868a56d129195ab464cfd3f880be5b663043bf4f
-  - ref: refs/tags/v4.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 624b3b85d15a7e77a5e49f9496e42878cbb3bc8e
-  - ref: refs/tags/v4.15-rc6
-    old: 0000000000000000000000000000000000000000
-    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
-  - ref: refs/tags/v4.4.108
-    old: 0000000000000000000000000000000000000000
-    new: 5b574df31a5e054f8014c2d1faa64d61c3e18437
-  - ref: refs/tags/v4.9.72
-    old: 0000000000000000000000000000000000000000
-    new: 5f6bec162bdbc33d06c24e3b8978ed7f2812afd7
-  - ref: refs/tags/v4.9.73
-    old: 0000000000000000000000000000000000000000
-    new: 6926d381397c681f7701efaea45ca27465bc67d3
+    new: 68a941b903089aa5b162546c816387c911e408bd
