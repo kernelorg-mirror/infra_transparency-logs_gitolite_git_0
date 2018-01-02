@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
-Date: Tue, 02 Jan 2018 17:07:32 -0000
-Message-Id: <160434446622.22617.18306773993308898306@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Tue, 02 Jan 2018 17:09:25 -0000
+Message-Id: <160434446633.22617.7858986423459375982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/next-queue
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
-  - ref: refs/heads/dev-queue
-    old: fdd20dbfd2d14512fb24b988bb417da026a1924c
-    new: 3043bdd17d1582829bd43ed333bd0f91af0df7e0
+  - ref: refs/heads/master
+    old: 231cc52b6b4124b560b12223a29e54afdb3fb199
+    new: 8db75d1e4001ac4cdfc73d5bedd0ec6d58a3d617
