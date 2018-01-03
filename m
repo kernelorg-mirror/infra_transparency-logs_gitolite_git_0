@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Wed, 03 Jan 2018 12:22:12 -0000
-Message-Id: <160434448223.22617.4931735329011203940@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
+Date: Wed, 03 Jan 2018 12:22:42 -0000
+Message-Id: <160434448230.22617.433185042249939352@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,56 +9,14 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/spi
 changes:
-  - ref: refs/heads/fix/adsp
-    old: 50dd2ea8ef67a1617e0c0658bcbec4b9fb03b936
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/amd
-    old: fdaa451107ce543d345a339b4d5e20e8e4bac396
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/atmel
-    old: 0f0be40ba59c2d5fdfea48e3ff93f6165d616440
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/da7218
-    old: b7926c464d6479fc62a4297ca4f48a5da5fb0988
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/da7219
-    old: d3b0535216f04e7e149eaebe8e967c46bdf88dc3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-asrc
-    old: b89b6925bb9d48926d7ba713d3f13b14fc35c544
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/fsl-ssi
-    old: b880b8056b31288323745a13930bc45cf4c86e9d
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/intel
-    old: 4362934a75ff2a399fd0bcd75937907115770020
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/msm8916
-    old: 51f493ae71adc2c49a317a13c38e54e1cdf46005
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/nau8825
-    old: d070f7c703ef26e3db613f24206823f916272fc6
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rcar
-    old: d5aa24825da5711f8cb829f873160ddf1a29b19c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rockchip
-    old: c7b92172a61b91936be985cb9bc499a4ebc6489b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt5514
-    old: 20220945b1a8e77c789dd4bb9aa1471b6e8695cc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt5645
-    old: 56986b07d17b4a19416e248aaca9367c241a824b
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/rt5663
-    old: 958d022e326810fd762505bd02007aced79ffcbc
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/tlv320aic31xx
-    old: 737e0b7b67bdfe24090fab2852044bb283282fc5
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/twl4030
-    old: 15f8c5f2415bfac73f33a14bcd83422bcbfb5298
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/topic/fsl-dspi
+    old: 00ac9562158e8541d60e91eb72aa9ed0674d4a6a
+    new: 230c08b2acf65863ac5905ea1fa93106bdd20af3
+  - ref: refs/heads/topic/bcm53xx
+    old: 0000000000000000000000000000000000000000
+    new: 3a41092709a14c8efc84571deacc95a24b7fd6b3
+  - ref: refs/heads/topic/sirf
+    old: 0000000000000000000000000000000000000000
+    new: 9e327ce71f3894e7e6b57f5c15a0dfa5be79f44e
