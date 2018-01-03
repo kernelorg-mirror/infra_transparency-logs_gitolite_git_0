@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Wed, 03 Jan 2018 01:41:28 -0000
-Message-Id: <160434447735.22617.7819000904551517245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
+Date: Wed, 03 Jan 2018 01:51:08 -0000
+Message-Id: <160434447746.22617.13972555747892047139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: sboyd
+repo: pub/scm/linux/kernel/git/clk/linux
 changes:
-  - ref: refs/tags/imx-dt-4.16
-    old: 0000000000000000000000000000000000000000
-    new: 2027ffecf620ddd3ae458e18de1069240feb5c33
+  - ref: refs/heads/clk-meson
+    old: 70d7aebe63985808b604c20a17875a7f07f16900
+    new: 65e01ae3f295c6e79f56383dce58716a99d3d866
