@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/clk/linux
-Date: Wed, 03 Jan 2018 17:12:25 -0000
-Message-Id: <160434448579.22617.14156365791212045923@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 03 Jan 2018 17:19:26 -0000
+Message-Id: <160434448586.22617.7514210601827360431@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sboyd
-repo: pub/scm/linux/kernel/git/clk/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/clk-remove-asm-clkdev
-    old: df79948b2ddecfedba22ece1927dd8711a9838ec
-    new: 7b07fdad0b9e3737d6a5141016cfd7f9a901c2bb
+  - ref: refs/heads/next/dt64
+    old: 3808354701090723b53c73afaccfcafdeb8a5bfe
+    new: 45fef752126603d591754befa63d0a800492eb6c
+  - ref: refs/heads/next/dt-without-5410-pmu
+    old: 0000000000000000000000000000000000000000
+    new: d8e6afbfd517070a8af7443fc20a152b6895f5af
