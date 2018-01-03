@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Wed, 03 Jan 2018 19:30:55 -0000
-Message-Id: <160434448826.22617.13819541312835657458@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Wed, 03 Jan 2018 19:31:29 -0000
+Message-Id: <160434448836.22617.7988866944038262732@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/master
-    old: 464e1d5f23cca236b930ef068c328a64cab78fb1
-    new: 30a7acd573899fd8b8ac39236eff6468b195ac7d
-  - ref: refs/tags/v4.15-rc6
+  - ref: refs/heads/f26
+    old: a24de56c6674688ae814db375963d00b6676c9a3
+    new: b9d407615cb4754e67c4a5f480585a96f1794c30
+  - ref: refs/tags/kernel-4.14.11-200.fc26
     old: 0000000000000000000000000000000000000000
-    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
+    new: b9d407615cb4754e67c4a5f480585a96f1794c30
