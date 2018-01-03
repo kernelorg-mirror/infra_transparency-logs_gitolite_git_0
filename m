@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 03 Jan 2018 12:22:42 -0000
-Message-Id: <160434448230.22617.433185042249939352@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Wed, 03 Jan 2018 12:23:30 -0000
+Message-Id: <160434448241.22617.11099061627406317669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,14 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/topic/fsl-dspi
-    old: 00ac9562158e8541d60e91eb72aa9ed0674d4a6a
-    new: 230c08b2acf65863ac5905ea1fa93106bdd20af3
-  - ref: refs/heads/topic/bcm53xx
-    old: 0000000000000000000000000000000000000000
-    new: 3a41092709a14c8efc84571deacc95a24b7fd6b3
-  - ref: refs/heads/topic/sirf
-    old: 0000000000000000000000000000000000000000
-    new: 9e327ce71f3894e7e6b57f5c15a0dfa5be79f44e
+  - ref: refs/heads/topic/nocache
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: 0000000000000000000000000000000000000000
