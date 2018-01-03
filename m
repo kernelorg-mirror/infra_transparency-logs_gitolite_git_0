@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
-Date: Wed, 03 Jan 2018 03:28:59 -0000
-Message-Id: <160434447904.22617.9005674043275768993@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joel/aspeed
+Date: Wed, 03 Jan 2018 03:58:07 -0000
+Message-Id: <160434447914.22617.9963298878602223743@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
+user: joel
+repo: pub/scm/linux/kernel/git/joel/aspeed
 changes:
-  - ref: refs/heads/dev-test
-    old: cf2b2a3c6a61094756c434ee017b921cdf6bc485
-    new: 72be7201658b24b51e2e7611c1203a130ad2d3cf
+  - ref: refs/tags/aspeed-4.16-devicetree
+    old: 0000000000000000000000000000000000000000
+    new: 91c987ac70c61855ec7c733f3abd3c557153b8bb
