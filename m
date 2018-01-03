@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 03 Jan 2018 17:46:05 -0000
-Message-Id: <160434448669.22617.3417735382703612333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Wed, 03 Jan 2018 17:46:20 -0000
+Message-Id: <160434448680.22617.12222114790699733843@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 30a7acd573899fd8b8ac39236eff6468b195ac7d
-    new: ef0e54fa12f2172acf28489fe31eddaac084f076
-  - ref: refs/heads/for-next
-    old: 1673fb7f2d06edd572868c55fb5ea60f0eab09f9
-    new: 85e0ee086f53577a399f5e4c9ed653142ab612ec
+  - ref: refs/heads/next/drivers
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: 06512c539ff1d6d008d5e8ab9d6f5f6405972f53
+  - ref: refs/heads/next/soc
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: 4490e3c688d9e409a98189a6ea08bc2823d452e2
