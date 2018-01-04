@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 04 Jan 2018 11:47:57 -0000
-Message-Id: <160434449837.22617.4771938162878543569@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 04 Jan 2018 11:48:16 -0000
+Message-Id: <160434449847.22617.3218733364816467518@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/next
-    old: 907a2317051628d2797f59440581cee60b12d6d1
-    new: d72d72cd33ad59134de203b2fc4e2e4cc81e72c5
+  - ref: refs/heads/rdma-next
+    old: 688f2130e179246e53e5e2e0ed2719c3304ed6b7
+    new: 748bc22fcc0ab86d74f03e59474e7b612f8eeead
