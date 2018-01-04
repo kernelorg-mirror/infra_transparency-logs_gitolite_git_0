@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Thu, 04 Jan 2018 10:39:03 -0000
-Message-Id: <160434449631.22617.11995096018393077503@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Thu, 04 Jan 2018 10:44:11 -0000
+Message-Id: <160434449645.22617.7123902420827390516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/clk-renesas
-    old: 7aff266552d6042b43d3d5a9b13f0009ef862033
-    new: 51fb4c25473d8b7753957f5fa872c34e764e119a
-  - ref: refs/heads/clk-renesas-for-v4.16
-    old: 7aff266552d6042b43d3d5a9b13f0009ef862033
-    new: 51fb4c25473d8b7753957f5fa872c34e764e119a
+  - ref: refs/heads/rdma-next
+    old: 5790866d5f8ef8582aa490a576cacd00fa293743
+    new: 6409bb7b1ceaf5ec9f5cb40da07cfdc2ccfd051b
