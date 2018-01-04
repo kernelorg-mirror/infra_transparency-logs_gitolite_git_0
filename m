@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 04 Jan 2018 20:20:36 -0000
-Message-Id: <160434450794.22617.12619025199313874736@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
+Date: Thu, 04 Jan 2018 20:24:48 -0000
+Message-Id: <160434450806.22617.14189625285516688312@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/efitools
 changes:
-  - ref: refs/heads/gpio-descriptors-regulator
-    old: 095f8ac81c996886518e33df51266eee595e667a
-    new: dffa4add4fb18bfdc257100fb19445d811c18b49
+  - ref: refs/heads/master
+    old: 0649468475d20d8ca5634433c4912467cef3ce93
+    new: cf61362f95844f2fa607844ad3875ed9081c9216
