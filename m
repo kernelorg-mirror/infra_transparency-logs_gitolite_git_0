@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Thu, 04 Jan 2018 08:07:33 -0000
-Message-Id: <160434449508.22617.3387318313378176135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux-cip-rt
+Date: Thu, 04 Jan 2018 08:11:06 -0000
+Message-Id: <160434449520.22617.3778120055375097853@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,8 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: wagi
-repo: pub/scm/network/connman/connman
+repo: pub/scm/linux/kernel/git/wagi/linux-cip-rt
 changes:
-  - ref: refs/heads/master
-    old: 3e158569eb9dbe6029f20d877613ae1fbcfb59af
-    new: 08f5d67ae74b018c2ba8e3614ccefafb8f49c41a
+  - ref: refs/tags/v4.4.83-cip10-rt5-rebase
+    old: 0000000000000000000000000000000000000000
+    new: 1483c0330a39764c4530f18040bd2362b8c40e35
