@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/char-misc
-Date: Thu, 04 Jan 2018 15:59:03 -0000
-Message-Id: <160434450263.22617.13509803696676259847@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 04 Jan 2018 15:59:06 -0000
+Message-Id: <160434450280.22617.8621716456637656097@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/char-misc
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/char-misc-next
-    old: b6a09416e83ffe4eccfb4ef1b91b3b66483fa810
-    new: 337ccce6674d37566dbc48f111fe94fdf3e0f6c3
+  - ref: refs/tags/kernel-4.15.0-0.rc6.git0.3.fc28
+    old: 0000000000000000000000000000000000000000
+    new: fd64c43349753d086fe7e3221d88f6d64949c5d9
