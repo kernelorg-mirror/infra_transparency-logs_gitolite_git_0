@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/efitools
-Date: Thu, 04 Jan 2018 20:25:00 -0000
-Message-Id: <160434450817.22617.7426145173156546733@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
+Date: Thu, 04 Jan 2018 20:48:09 -0000
+Message-Id: <160434450828.22617.14114944277875495217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/efitools
+user: geoff
+repo: pub/scm/linux/kernel/git/geoff/ps3-linux
 changes:
-  - ref: refs/tags/v1.8.0
-    old: 0000000000000000000000000000000000000000
-    new: 297362b7aad2075628606d7c2b167aea5ed08929
+  - ref: refs/heads/ps3-queue
+    old: 872e9976ead2a649d929e7cc9d5ca55f1a87ba61
+    new: ebcf25ed51d8fd48133f234e0e3282f4f2f6a8a2
