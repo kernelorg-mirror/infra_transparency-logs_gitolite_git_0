@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Thu, 04 Jan 2018 17:22:05 -0000
-Message-Id: <160434450475.22617.4344714892525649941@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Thu, 04 Jan 2018 17:32:12 -0000
+Message-Id: <160434450484.22617.5354476469908075366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/usb-next
-    old: 01f1918833e4817fdb0810306c021c5cbee775d3
-    new: f7a5d7b3ab3c4865af85b431e1cd18b66b6c3b0e
+  - ref: refs/heads/dm-4.16
+    old: fc2bcd14a35f44498dc5792c2b21bb92d4d03084
+    new: d7a23b7e85da4542dbe456f74a061c69b98620da
