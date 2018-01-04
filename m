@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Thu, 04 Jan 2018 16:37:49 -0000
-Message-Id: <160434450373.22617.17612626141972966959@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 04 Jan 2018 16:42:15 -0000
+Message-Id: <160434450381.22617.8266386364132224950@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/tags/armsoc-fixes
-    old: 0197ae1aa561c45e238fe127794b2a705376d7c5
-    new: 7e937e8cf321a0bd1c259ec812250c24b478ed57
+  - ref: refs/heads/master
+    old: cf3372235c4592ca7366b27548abc4e89a982414
+    new: b8f426acfc7eb9411f27f10987082689c8f996b6
