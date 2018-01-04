@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Thu, 04 Jan 2018 02:58:33 -0000
-Message-Id: <160434449289.22617.3250399179963477820@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 04 Jan 2018 03:01:47 -0000
+Message-Id: <160434449300.22617.8344599314430823307@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/sched/0hz
-    old: 0000000000000000000000000000000000000000
-    new: 9e932b2cc707209febd130978a5eb9f4a943a3f4
+  - ref: refs/heads/for-next
+    old: e48e5e198fb6ec77c91047a694022f0fefa45292
+    new: d67d6114ca23263dfc17ef98e94b88846b796212
