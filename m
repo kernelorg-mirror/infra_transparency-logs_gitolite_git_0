@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Fri, 05 Jan 2018 10:41:02 -0000
-Message-Id: <160434451330.22617.12081315928374907930@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Fri, 05 Jan 2018 10:43:40 -0000
+Message-Id: <160434451340.22617.10776976039591605819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/tags/linux-can-next-for-4.16-20180105
+  - ref: refs/heads/qcom/defconfig64
     old: 0000000000000000000000000000000000000000
-    new: a01bbcc16634c45e08d8334a52efa5dece29d71c
+    new: d2fa1f37d21bf9729ae9ee79cb6bfc8de1f0a9a4
