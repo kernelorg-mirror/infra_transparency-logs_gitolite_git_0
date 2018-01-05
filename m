@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Fri, 05 Jan 2018 13:53:02 -0000
-Message-Id: <160434451598.22617.8296213058091424728@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Fri, 05 Jan 2018 14:28:05 -0000
+Message-Id: <160434451609.22617.1125524323124939180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: af3097a6675da7aa1d776ee6703d91cbbf64c579
-    new: 612f5705f9d82f89b2c52a208d5ca46bc3a5cb35
+  - ref: refs/heads/for-4.16-print-symbol
+    old: 0000000000000000000000000000000000000000
+    new: d202d47b5e62cbd54d2cfffbe01471a7690dc652
