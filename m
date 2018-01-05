@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Fri, 05 Jan 2018 03:05:57 -0000
-Message-Id: <160434451062.22617.15614571610837623201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
+Date: Fri, 05 Jan 2018 03:14:18 -0000
+Message-Id: <160434451071.22617.9339175246539917265@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: frederic
+repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
 changes:
-  - ref: refs/heads/debian-branch
+  - ref: refs/heads/irq/core
     old: 0000000000000000000000000000000000000000
-    new: 10017cf15e17cebe949a66cd10e4d8497b1bdf48
+    new: 87af0db64788f1d1a4e8c8657f1308f2f843b4f3
