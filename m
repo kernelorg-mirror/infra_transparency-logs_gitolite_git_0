@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Fri, 05 Jan 2018 18:33:08 -0000
-Message-Id: <160434452387.22617.5445360983127624286@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 05 Jan 2018 18:35:58 -0000
+Message-Id: <160434452398.22617.9815579409875324986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next
-    old: 636d5df64f8877144aa023ae146c5385997b1b12
-    new: 22c07d6f5ad6a28fbcf04d8bee9d6c6cc1ac9ca6
+  - ref: refs/heads/efi-urgent-for-linus
+    old: 0b02e448a2ebb46eb9be4f1bdfc87112bd420cbf
+    new: 81b60dbff04980a45b348c5b5eeca2713d4594ca
