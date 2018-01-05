@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 05 Jan 2018 10:43:40 -0000
-Message-Id: <160434451340.22617.10776976039591605819@gitolite.kernel.org>
+Date: Fri, 05 Jan 2018 10:45:23 -0000
+Message-Id: <160434451351.22617.5110816126517259145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: arnd
 repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/qcom/defconfig64
+  - ref: refs/heads/qcom/dt64
     old: 0000000000000000000000000000000000000000
-    new: d2fa1f37d21bf9729ae9ee79cb6bfc8de1f0a9a4
+    new: 342a2922acb0f1be6b5e937427545f04c9d0a7ee
