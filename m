@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Sat, 06 Jan 2018 18:01:14 -0000
-Message-Id: <160434453755.22617.16228582330365507817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sat, 06 Jan 2018 18:31:41 -0000
+Message-Id: <160434453766.22617.12380667057250389558@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/spec/retpoline-dwmw-20180106-ak
-    old: 3a217ff2eaadf2a49636d49be1794295cc5dc021
-    new: d3a44bfd8a5a14b570cd7babe14433879819b498
+  - ref: refs/heads/kvm-arm64/icache
+    old: 5cd92019ae89378257d894540e90c4210f3c8028
+    new: c0b514b4bc00e5162e5774ea3da4392fcbf5861f
