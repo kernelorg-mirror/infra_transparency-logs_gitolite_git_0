@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Sat, 06 Jan 2018 16:38:48 -0000
-Message-Id: <160434453693.22617.13357705323298722749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sat, 06 Jan 2018 16:39:27 -0000
+Message-Id: <160434453704.22617.3075180150210508955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-next
-    old: 2e73fcad941b22a60098d64598a4fcbb37ab1981
-    new: 639e79cb504dadbdedf1ef518eb22eb0557206b6
+  - ref: refs/heads/master
+    old: 0cb5b30698fdc8f6b4646012e3acb4ddce430788
+    new: bb4945e60dd0b5afb0e92bc8006ce560948fbc39
