@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
-Date: Sun, 07 Jan 2018 12:58:58 -0000
-Message-Id: <160434454150.22617.13889647251155953883@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
+Date: Sun, 07 Jan 2018 13:08:45 -0000
+Message-Id: <160434454159.22617.2389495552326925534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: j.anaszewski
-repo: pub/scm/linux/kernel/git/j.anaszewski/linux-leds
+user: jj
+repo: pub/scm/linux/kernel/git/jj/linux-apparmor
 changes:
-  - ref: refs/heads/for-next
-    old: 0972fe8e1a7206f2c57ff38eaf71e01301c1ed81
-    new: cf145758fb522b00b8c81189c115a629179c2e80
+  - ref: refs/tags/apparmor-pr-2018-01-07
+    old: 0000000000000000000000000000000000000000
+    new: e8c5669484992b0614de9a2e8d978c8d7ffa9953
