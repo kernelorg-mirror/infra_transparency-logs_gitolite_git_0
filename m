@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Mon, 08 Jan 2018 16:34:38 -0000
-Message-Id: <160434456094.22617.15590286378974262294@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nferre/linux-at91
+Date: Mon, 08 Jan 2018 16:40:12 -0000
+Message-Id: <160434456106.22617.10127712131776268979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: nferre
+repo: pub/scm/linux/kernel/git/nferre/linux-at91
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: b94f278edb1f8558d3e2d6a4dc72234210a68222
-    new: ae26dbfc6ade0e6fa912ca0648632e2108c53502
+  - ref: refs/heads/at91-next
+    old: 313e34f3c1837fcff31509a7b9968d08dd1f2312
+    new: fa4cf68ab4b1972161d38bce2859850da4236994
