@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 08 Jan 2018 18:45:43 -0000
-Message-Id: <160434456371.22617.17022254210817467563@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
+Date: Mon, 08 Jan 2018 18:54:59 -0000
+Message-Id: <160434456379.22617.14318873170439002111@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: tj
+repo: pub/scm/linux/kernel/git/tj/misc
 changes:
-  - ref: refs/tags/for-next
-    old: 1dac1d816bfffc2882e3fd201d1bf8e6d959f502
-    new: dd4ee9f3a577186707f6a36f231a284f01c7fcbd
+  - ref: refs/heads/blk-mq-timeout-v4
+    old: 0000000000000000000000000000000000000000
+    new: 14564bf090296a84cdbb3a896e63c3a63b07be6e
+  - ref: refs/heads/for-4.16/block
+    old: 0000000000000000000000000000000000000000
+    new: fb350e0ad99359768e1e80b4784692031ec340e4
