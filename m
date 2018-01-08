@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 08 Jan 2018 22:45:05 -0000
-Message-Id: <160434456654.22617.7217326765024496124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Mon, 08 Jan 2018 22:47:47 -0000
+Message-Id: <160434456665.22617.1481385803198193217@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/wip/dl-for-next
-    old: f8457d5832d882d8a74fe41a6ce70313a31b3e0e
-    new: 5793b46521553774d66653993cfdc132846bb23d
-  - ref: refs/tags/for-next
-    old: 24bd5085ff6f09b3b04c9164b5ff58bce80ec1df
-    new: b916cb510b318db81eb0ba9d0b37189e9d581165
+  - ref: refs/heads/rcu/test
+    old: 40c17f75dfa9ec163478efd3f7443fd6af9992c9
+    new: d0d6626927faf3421df6a1db875ad7099f7d49cd
