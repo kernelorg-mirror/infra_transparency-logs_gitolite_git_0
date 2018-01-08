@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
-Date: Mon, 08 Jan 2018 17:03:27 -0000
-Message-Id: <160434456159.22617.34194813342244139@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Mon, 08 Jan 2018 17:13:07 -0000
+Message-Id: <160434456170.22617.4544812460223596567@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vkoul
-repo: pub/scm/linux/kernel/git/vkoul/slave-dma
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/next
-    old: daf9e1b420d82f43255fbdee6c66a3c6bcaf61b5
-    new: 3613816d40594326190371a80bcc4e8524c93513
+  - ref: refs/heads/for-next
+    old: 639e79cb504dadbdedf1ef518eb22eb0557206b6
+    new: af2df4895ecae9bedcd2b860972207a984e8123d
