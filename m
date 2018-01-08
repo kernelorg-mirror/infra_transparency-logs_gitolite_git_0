@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Mon, 08 Jan 2018 11:12:45 -0000
-Message-Id: <160434455094.22617.12634240872563348156@gitolite.kernel.org>
+Date: Mon, 08 Jan 2018 11:13:15 -0000
+Message-Id: <160434455102.22617.8591063583225060032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: lee
 repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/tags/ib-mfd-tty-watchdog-v4.16
-    old: da04812ad844dbc5b0b590dc253df63f001b316e
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ib-mfd-tty-watchdog-4.16
+    old: a8b751eb709ecefe0a81a0112d9c01b2181a3efa
+    new: d1903daa662baf170513da3a9090ac56d3dbfbf6
