@@ -1,34 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Mon, 08 Jan 2018 19:43:29 -0000
-Message-Id: <160434456430.22617.428417484171569904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
+Date: Mon, 08 Jan 2018 19:50:02 -0000
+Message-Id: <160434456439.22617.11324286219319923618@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: axboe
+repo: pub/scm/linux/kernel/git/axboe/linux-block
 changes:
-  - ref: refs/heads/rcu/test
-    old: dd1a4aa677b5e3430bcf319dc79f056bbdc289ea
-    new: 40c17f75dfa9ec163478efd3f7443fd6af9992c9
-  - ref: refs/tags/v4.15-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9f92a4865a74b206034b1358b226a1237ad7e6c9
-  - ref: refs/tags/v4.15-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fa0dd402a43dd6a02af9f3b8690bc1c9d4090a26
-  - ref: refs/tags/v4.15-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e0e0c107ce60c16ec503033024744889ebd8f9d5
-  - ref: refs/tags/v4.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 624b3b85d15a7e77a5e49f9496e42878cbb3bc8e
-  - ref: refs/tags/v4.15-rc6
-    old: 0000000000000000000000000000000000000000
-    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
-  - ref: refs/tags/v4.15-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e43ec6ccc6aa9628bf2563eec17b9ce8ba9b30f7
+  - ref: refs/heads/for-4.16/block
+    old: fb350e0ad99359768e1e80b4784692031ec340e4
+    new: 550203e64c2f4b330211955a1c581b631fd2ebe4
+  - ref: refs/heads/for-next
+    old: 67ebbef7bc1a0a03b66aa410f81ecd0a35d4248e
+    new: 59711e4ea1e409e54791873b155df6aa99ad9253
