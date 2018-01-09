@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/johan/usb-serial
-Date: Tue, 09 Jan 2018 11:54:03 -0000
-Message-Id: <160434457320.22617.10384115423500614857@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
+Date: Tue, 09 Jan 2018 11:58:20 -0000
+Message-Id: <160434457327.22617.15233927762946887979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: johan
-repo: pub/scm/linux/kernel/git/johan/usb-serial
+user: klassert
+repo: pub/scm/linux/kernel/git/klassert/ipsec
 changes:
-  - ref: refs/heads/usb-next
-    old: c7b8f77872c73f69a16528a9eb87afefcccdc18b
-    new: e255f2078b1206e51f1abd0623902429db35fb5f
+  - ref: refs/heads/master
+    old: d16b46e4fd8bc6063624605f25b8c0835bb1fbe3
+    new: b1bdcb59b64f806ef08d25a85c39ffb3ad841ce6
