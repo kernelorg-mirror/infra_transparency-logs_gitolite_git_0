@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Tue, 09 Jan 2018 13:58:12 -0000
-Message-Id: <160434457533.22617.1798289784093856680@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 09 Jan 2018 14:01:04 -0000
+Message-Id: <160434457541.22617.1065951261750308970@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/arr-rfc-v4
-    old: ed0ba16b147147bb3e593aac5ea5ad67cb7741e1
-    new: cad4fccbfa51fa393105b3bc7af6cd4ceec83331
+  - ref: refs/heads/queue-next
+    old: 602c54eb60efd1433ae6d97d5e442e8921a13156
+    new: 70712dfcf59451d4ae6abf2df6aecf946eee6915
