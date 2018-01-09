@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tj/misc
-Date: Tue, 09 Jan 2018 16:25:38 -0000
-Message-Id: <160434458241.22617.2821334019930355333@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 09 Jan 2018 16:32:41 -0000
+Message-Id: <160434458251.22617.6256217969136907356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tj
-repo: pub/scm/linux/kernel/git/tj/misc
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/blk-mq-timeout-v5
-    old: 0000000000000000000000000000000000000000
-    new: 90a8466f0a2fa88f34e28eb8e1edf6d5a10c2efc
+  - ref: refs/heads/master
+    old: ef7f8cec80a0ba7bd00ece46844c8994117dc910
+    new: b8fd0823e0770c2d5fdbd865bccf0d5e058e5287
