@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Tue, 09 Jan 2018 10:18:37 -0000
-Message-Id: <160434457262.22617.1363309476741994097@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Tue, 09 Jan 2018 11:07:31 -0000
+Message-Id: <160434457270.22617.4569960309269293530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/for-next
-    old: 04af4b2556f1506850fe46bd9e3d044062ac80e6
-    new: 5bb89d16e46543d1ed2141dcb0e4afc089ce1b90
+  - ref: refs/heads/rdma-next
+    old: df16ac5912872185f5caa171a96d5bc17203733d
+    new: 4011cbcb4a83e0e0ab9d6c5015813331c38e40b0
