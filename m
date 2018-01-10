@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Wed, 10 Jan 2018 01:16:46 -0000
-Message-Id: <160434458974.22617.3655058611669625464@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 10 Jan 2018 01:37:22 -0000
+Message-Id: <160434458982.22617.6883590264767712698@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/tags/usb-ci-v4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 49393661be634e9d06919e353118dd1d81d7e918
+  - ref: refs/heads/master
+    old: 6fcd86c479758f031deebe9bb652f1cf51a54043
+    new: 4783d058807d861ab06040804ca41ca6af3397b5
