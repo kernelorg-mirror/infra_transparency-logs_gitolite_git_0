@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 10 Jan 2018 11:07:29 -0000
-Message-Id: <160434459441.22617.10873458926642872977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 10 Jan 2018 11:10:00 -0000
+Message-Id: <160434459451.22617.12387963457109491534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/master
-    old: 5896351ea9360072f8bdd9eee186861a9d13db6d
-    new: 148989d8bac36a5f9823715c9910adedbe847ae6
+  - ref: refs/tags/kvm-ppc-fixes-4.15-3
+    old: 0000000000000000000000000000000000000000
+    new: a4bb390c8908c29001ac65d96f46461253c5a185
