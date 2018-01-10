@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 10 Jan 2018 21:37:46 -0000
-Message-Id: <160434460601.22617.12342328909612111569@gitolite.kernel.org>
+Date: Wed, 10 Jan 2018 21:43:56 -0000
+Message-Id: <160434460609.22617.4826218258992135982@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pci/review/qed-unused
+  - ref: refs/heads/pci/dpc
     old: 0000000000000000000000000000000000000000
-    new: c8635d2f20a27576aeca7394b461900f915b6036
+    new: 696112e6214a057fbec7c3d1c66e75b009fd672b
