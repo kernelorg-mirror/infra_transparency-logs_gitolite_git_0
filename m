@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Wed, 10 Jan 2018 14:27:41 -0000
-Message-Id: <160434459698.22617.2262833303264675555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
+Date: Wed, 10 Jan 2018 14:30:49 -0000
+Message-Id: <160434459709.22617.13343485293501088039@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: mpe
+repo: pub/scm/linux/kernel/git/powerpc/linux
 changes:
-  - ref: refs/heads/devel
-    old: 9961dbcd228e868224f5f725dfae69de739855dc
-    new: 58556204662812f4beec1bc8ee7685884037e0a4
-  - ref: refs/heads/for-next
-    old: 0713003bcdf88fc9dac0e62b023498c3ee260f60
-    new: e59b3d5be5f9a10f3e91023d583011cf1c9b5401
+  - ref: refs/heads/fixes
+    old: e2d5915293ffdff977ddcfc12b817b08c53ffa7a
+    new: 6e032b350cd1fdb830f18f8320ef0e13b4e24094
+  - ref: refs/heads/merge
+    old: 518bf2aa928a8ecfcd16cc6815e78f68b975999d
+    new: c05cca7a0b4fc9e69daa7c26d7402d73c4124d78
