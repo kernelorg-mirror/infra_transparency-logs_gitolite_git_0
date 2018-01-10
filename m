@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
-Date: Wed, 10 Jan 2018 22:51:12 -0000
-Message-Id: <160434460791.22617.12118337913489896676@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leo/linux
+Date: Wed, 10 Jan 2018 23:04:59 -0000
+Message-Id: <160434460801.22617.454964392112573059@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/bpf/bpf
+user: leo
+repo: pub/scm/linux/kernel/git/leo/linux
 changes:
-  - ref: refs/heads/master
-    old: 661e4e33a984fbd05e6b573ce4bb639ca699c130
-    new: bbeb6e4323dad9b5e0ee9f60c223dd532e2403b1
+  - ref: refs/heads/soc-fsl-for-4.16
+    old: 6ea0acfd0724007be4e368aca9dc29e384bf2330
+    new: 0000000000000000000000000000000000000000
