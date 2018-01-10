@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
-Date: Wed, 10 Jan 2018 06:07:36 -0000
-Message-Id: <160434459105.22617.13176664452481502796@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/trace-cmd
+Date: Wed, 10 Jan 2018 06:55:34 -0000
+Message-Id: <160434459113.22617.12542268375135834820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/linux/kernel/git/tytso/ext4
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/trace-cmd
 changes:
-  - ref: refs/heads/dev
-    old: 9d5afec6b8bd46d6ed821aa1579634437f58ef1f
-    new: f132388cdebd78b3173e0d7143d060c493c3ba8e
-  - ref: refs/heads/origin
-    old: ae64f9bd1d3621b5e60d7363bc20afb46aede215
-    new: 1291a0d5049dbc06baaaf66a9ff3f53db493b19b
+  - ref: refs/heads/virt-server
+    old: 46d6250c286923d04eab0492093f69d1c7d4088f
+    new: c6e81f92df7f1acd1e1e37d1da5e65078f304c17
