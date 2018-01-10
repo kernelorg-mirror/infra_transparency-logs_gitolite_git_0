@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Wed, 10 Jan 2018 01:55:59 -0000
-Message-Id: <160434459037.22617.16886180799814301631@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Wed, 10 Jan 2018 02:24:40 -0000
+Message-Id: <160434459045.22617.1143727740570204736@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/spec/jmp-amd-alternative-2
+  - ref: refs/heads/block-4.16
     old: 0000000000000000000000000000000000000000
-    new: d6bc68e2b9df7ab243f8caa3b41b7ac4be07048d
+    new: cd7f70de915b07a5857c9788a50657ac7b20b8d2
