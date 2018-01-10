@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Wed, 10 Jan 2018 14:30:49 -0000
-Message-Id: <160434459709.22617.13343485293501088039@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 10 Jan 2018 14:45:29 -0000
+Message-Id: <160434459720.22617.9772668846515054380@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/fixes
-    old: e2d5915293ffdff977ddcfc12b817b08c53ffa7a
-    new: 6e032b350cd1fdb830f18f8320ef0e13b4e24094
-  - ref: refs/heads/merge
-    old: 518bf2aa928a8ecfcd16cc6815e78f68b975999d
-    new: c05cca7a0b4fc9e69daa7c26d7402d73c4124d78
+  - ref: refs/heads/iversion-next
+    old: b59d9f1631684a1618f2f09eb3a0c4aaf8743573
+    new: 1b66ea5908a77a2ea1721c4fa85ec14357d85123
