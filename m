@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/linux
-Date: Thu, 11 Jan 2018 23:54:08 -0000
-Message-Id: <160434462323.22617.10990022443079980919@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Thu, 11 Jan 2018 23:57:37 -0000
+Message-Id: <160434462334.22617.16281508847204765946@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/linux
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/nospec-v2
+  - ref: refs/heads/pci/deprecate-get-bus-and-slot
     old: 0000000000000000000000000000000000000000
-    new: 663f4558590cd2534209fdee5accd17c8b838651
+    new: 12e66253a676e5cc21f9ce5013b5feed48bc0ea0
