@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Thu, 11 Jan 2018 08:31:31 -0000
-Message-Id: <160434461303.22617.12111764376067248960@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/pciutils/pciutils
+Date: Thu, 11 Jan 2018 08:40:20 -0000
+Message-Id: <160434461310.22617.18318576595713135947@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: mj
+repo: pub/scm/utils/pciutils/pciutils
 changes:
-  - ref: refs/heads/next
-    old: cb004b2eb1511b4450db114691574147a9049b57
-    new: c44db26fe46232c6994119bd78356e77a0d3fe0f
-  - ref: refs/heads/pu
-    old: 4eaef0150037a4089831225462ab5db3a2ef7207
-    new: f99ed05cb3ea015ab51aaa452dabb0299560acdd
+  - ref: refs/heads/master
+    old: 58d9f25f25c0070c3c3df3073f375d87a9163e88
+    new: 6d2d713d840c9dd29fb2f570c884848fac8edc73
+  - ref: refs/remotes/github/master
+    old: 58d9f25f25c0070c3c3df3073f375d87a9163e88
+    new: 6d2d713d840c9dd29fb2f570c884848fac8edc73
+  - ref: refs/remotes/origin/master
+    old: 58d9f25f25c0070c3c3df3073f375d87a9163e88
+    new: 6d2d713d840c9dd29fb2f570c884848fac8edc73
+  - ref: refs/remotes/public/master
+    old: e4d209fdc06752ac245a114659903f8517de0645
+    new: 58d9f25f25c0070c3c3df3073f375d87a9163e88
