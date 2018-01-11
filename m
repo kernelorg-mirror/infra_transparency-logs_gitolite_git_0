@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 11 Jan 2018 09:52:19 -0000
-Message-Id: <160434461348.22617.9867509858679215238@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Thu, 11 Jan 2018 09:53:25 -0000
+Message-Id: <160434461356.22617.8703204487083329287@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/tags/gpio-v4.15-4
-    old: 0000000000000000000000000000000000000000
-    new: 1598e7f3c216810df20f477192fb2f68af91b2e3
+  - ref: refs/heads/kvm-ppc-next
+    old: 9aa6825bbb7526a7fdec137b7cc3b042581cd2fc
+    new: 1627301020cb460f5a74e13c291f8db3b2a8062e
