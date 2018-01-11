@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/boot/dracut/dracut
-Date: Thu, 11 Jan 2018 10:42:59 -0000
-Message-Id: <160434461404.22617.1163205793603568759@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas-bsp
+Date: Thu, 11 Jan 2018 10:53:02 -0000
+Message-Id: <160434461411.22617.15022525535777279931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: hhoyer
-repo: pub/scm/boot/dracut/dracut
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas-bsp
 changes:
-  - ref: refs/heads/master
-    old: 5a8efed021af6a3a06b484f9ad363935c1a875e3
-    new: 0f6d93eb9d63695a64002ec8b0421fbc9fc8a7a3
+  - ref: refs/heads/v4.14/rcar-3.6.0
+    old: 0000000000000000000000000000000000000000
+    new: cdbdfa1452a86607db4d43914f4953ac811d2c56
+  - ref: refs/tags/rcar-3.6.0
+    old: 0000000000000000000000000000000000000000
+    new: 737a68096a7df4cc98299f4416018484e2f40ea4
