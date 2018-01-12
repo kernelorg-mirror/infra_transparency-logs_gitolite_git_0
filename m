@@ -1,16 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/docs/man-pages/man-pages
-Date: Fri, 12 Jan 2018 05:28:42 -0000
-Message-Id: <160434462561.22617.5239609589210749149@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next
+Date: Fri, 12 Jan 2018 05:30:38 -0000
+Message-Id: <160434462572.22617.1299294913290269223@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mtk
-repo: pub/scm/docs/man-pages/man-pages
+user: sfr
+repo: pub/scm/linux/kernel/git/next/linux-next
 changes:
+  - ref: refs/heads/akpm
+    old: fdb1d54e93572dbae46531a8371ebf7a6e784d9b
+    new: 69bc82a82c9cf8f6a9db1a05183fbdf55d3a3f45
+  - ref: refs/heads/akpm-base
+    old: e2d7fe89e8ae9ee56c560095b4fe8042c3e347cd
+    new: 0bb4424568bbf624f02f3cf6e327fb2f9f837634
   - ref: refs/heads/master
-    old: 676964cd22570d3898cc80a8d7e23087323c0b30
-    new: cd7f4c49582853fa74d3cb9f5bbd8722c03e2a99
+    old: 8418f88764046d0e8ca6a3c04a69a0e57189aa1e
+    new: 3e53c741529444c474ad6dc2cf22ee9d894c8f87
+  - ref: refs/tags/next-20171012
+    old: f4838a07a890bad54d0f171707c69a6cc2e484c5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/tags/next-20180112
+    old: 0000000000000000000000000000000000000000
+    new: 1791a22f3efcadf9617ac97d9a292df08aab33ed
