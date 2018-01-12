@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 12 Jan 2018 20:41:18 -0000
-Message-Id: <160434463727.22617.11386489945149841457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 12 Jan 2018 21:08:48 -0000
+Message-Id: <160434463737.22617.16018379704508160180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/auto-latest
-    old: 288e1057c81bed41859ac3e8960d5938089f401a
-    new: 21550c8165358b41c239a678e132e2a8efee029b
-  - ref: refs/heads/master
-    old: 16ccd38ce1c1bb54d244a7458a9f96e5ebd456cb
-    new: 21550c8165358b41c239a678e132e2a8efee029b
+  - ref: refs/heads/topic/cs42l73
+    old: 68fa08c665e51b2fe100876692e57bca3aea7711
+    new: ef3d687c795c82c44aef1bf25fcd4900ba60be9a
+  - ref: refs/heads/topic/intel
+    old: 9d66a875ecc7d6dd414121e4508340d6c08f51b0
+    new: a04ba2b3dc6c14bedd5efca442d6039690562951
