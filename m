@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Fri, 12 Jan 2018 07:50:07 -0000
-Message-Id: <160434462670.22617.8930982877179354441@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-nomadik
+Date: Fri, 12 Jan 2018 08:45:51 -0000
+Message-Id: <160434462677.22617.13061528585640391995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-nomadik
 changes:
-  - ref: refs/heads/kvm-arm64/kpti
-    old: 0000000000000000000000000000000000000000
-    new: d35e77fae4b70331310c3bc1796bb43b93f9a85e
+  - ref: refs/heads/gemini-ethernet
+    old: de0cb586c9e534c926cd7c74c92dc3d4104ea569
+    new: 933dd0ce5ff2ff7557b31975935fca2c660f4a18
