@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Fri, 12 Jan 2018 12:37:43 -0000
-Message-Id: <160434462817.22617.18412574624166901863@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Fri, 12 Jan 2018 12:38:16 -0000
+Message-Id: <160434462825.22617.4947880473186729544@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/vhe-optimize-v3-with-fixes
-    old: a3cba14b1b5eba13782a6b16918809c0859cb4a2
-    new: 9beb5cd4b23a6562abef89457003d1fa36d73b04
+  - ref: refs/heads/master
+    old: 7e95fd82b76b3800bd849a27e99e1ec88888577c
+    new: 66643f3151205f5fe3c56c65594ba3518dfbd1e9
