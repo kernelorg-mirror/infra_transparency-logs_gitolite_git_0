@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Fri, 12 Jan 2018 17:50:02 -0000
-Message-Id: <160434463310.22617.2542962498364993302@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
+Date: Fri, 12 Jan 2018 17:53:46 -0000
+Message-Id: <160434463317.22617.12634007735269261692@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: ak
+repo: pub/scm/linux/kernel/git/ak/linux-misc
 changes:
-  - ref: refs/heads/for-linus
-    old: ae6650163c66a7eff1acd6eb8b0f752dcfa8eba5
-    new: 32835a074171e7b83c1cefbbf9d681bb9518bbd5
+  - ref: refs/heads/spec/retpoline-module-1
+    old: 0000000000000000000000000000000000000000
+    new: abc01f3c4bbd927f5e47cc6dff99a76a393d1bbe
