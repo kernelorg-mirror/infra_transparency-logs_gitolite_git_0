@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Fri, 12 Jan 2018 01:16:46 -0000
-Message-Id: <160434462416.22617.13063062599739017755@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Fri, 12 Jan 2018 01:16:58 -0000
+Message-Id: <160434462423.22617.8394054672620697085@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: olof
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/for-next2
-    old: 0000000000000000000000000000000000000000
-    new: 4e5b1b0fb0c22dfa781a0516565ab39c0e16f2f2
+  - ref: refs/heads/for-next
+    old: c50de17c1cc7d5910df58aba9b950e99579e239d
+    new: e3967e3b589092f545e78b194e8024b72b3364a2
