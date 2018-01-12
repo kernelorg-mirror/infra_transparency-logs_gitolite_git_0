@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Fri, 12 Jan 2018 21:16:54 -0000
-Message-Id: <160434463753.22617.18397219126718184895@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 12 Jan 2018 21:18:36 -0000
+Message-Id: <160434463763.22617.18054771357921678774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/snitzer/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/jens-block-4.16
-    old: 0000000000000000000000000000000000000000
-    new: c27d53fb445f2d93a1918c3dd7344770b0cd865b
+  - ref: refs/heads/topic/intel
+    old: a04ba2b3dc6c14bedd5efca442d6039690562951
+    new: 2be2d57986431626e905ee344086affa44c5bb9b
