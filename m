@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/frederic/linux-dynticks
-Date: Fri, 12 Jan 2018 05:25:09 -0000
-Message-Id: <160434462553.22617.7899015083310567512@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Fri, 12 Jan 2018 05:28:42 -0000
+Message-Id: <160434462561.22617.5239609589210749149@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: frederic
-repo: pub/scm/linux/kernel/git/frederic/linux-dynticks
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/softirq/poc
-    old: 0000000000000000000000000000000000000000
-    new: 0e982634115283710d0801048e5a316def26f31d
+  - ref: refs/heads/master
+    old: 676964cd22570d3898cc80a8d7e23087323c0b30
+    new: cd7f4c49582853fa74d3cb9f5bbd8722c03e2a99
