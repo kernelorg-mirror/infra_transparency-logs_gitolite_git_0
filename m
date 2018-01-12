@@ -1,64 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Fri, 12 Jan 2018 23:02:09 -0000
-Message-Id: <160434463861.22617.6675156871398362738@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/nab/target-pending
+Date: Fri, 12 Jan 2018 23:09:10 -0000
+Message-Id: <160434463870.22617.16325951587506477876@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rostedt
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: nab
+repo: pub/scm/linux/kernel/git/nab/target-pending
 changes:
-  - ref: refs/heads/v3.18-rt-rebase
-    old: 57d0fe5fbabfbbfc62de9e39cca88761a342a4ea
-    new: d01013773aed56270c4f7e69be1bba71568fe68c
-  - ref: refs/tags/v3.16.53
-    old: 0000000000000000000000000000000000000000
-    new: 00bbbe6d7d189deef62f27624ddbdc2088a859b9
-  - ref: refs/tags/v3.18.83-rt89
-    old: 0000000000000000000000000000000000000000
-    new: 687a9dab7122ae0439dc7a0d3d8f0a50f01677b9
-  - ref: refs/tags/v3.18.84-rt90
-    old: 0000000000000000000000000000000000000000
-    new: 37eb90b44c513feaa78aff51a7bbfce6c023c5db
-  - ref: refs/tags/v3.18.85-rt91
-    old: 0000000000000000000000000000000000000000
-    new: eaa5d1506c270e30e96fb7036f9f62039c188321
-  - ref: refs/tags/v3.18.86-rt92
-    old: 0000000000000000000000000000000000000000
-    new: 1f75c47349fea415591a9e3ac3f63b716114466b
-  - ref: refs/tags/v3.18.87-rt93
-    old: 0000000000000000000000000000000000000000
-    new: 655affc0367e99701d1e1b46019f70e12d62d687
-  - ref: refs/tags/v3.18.88-rt94
-    old: 0000000000000000000000000000000000000000
-    new: 67a9a1806c2e6f53a9c2e20018aec53a8cae7822
-  - ref: refs/tags/v3.18.89-rt95
-    old: 0000000000000000000000000000000000000000
-    new: 7fd0093bc23505392ae8eb195a1a5663ec8332de
-  - ref: refs/tags/v3.18.90-rt96
-    old: 0000000000000000000000000000000000000000
-    new: f9e551c3632ba0b06ebc684c3963cb5de8f7c6ab
-  - ref: refs/tags/v3.18.91-rt97
-    old: 0000000000000000000000000000000000000000
-    new: f38e87078c828b2316b898bc3809e66752444c3e
-  - ref: refs/tags/v3.18.91-rt97-rebase
-    old: 0000000000000000000000000000000000000000
-    new: fcd0ade51e25839d0e87947bb1a58d053b9958be
-  - ref: refs/tags/v3.2.98
-    old: 0000000000000000000000000000000000000000
-    new: 3eece8c0bb70208f63c5f05433dd08a0e133ea95
-  - ref: refs/tags/v4.14.13
-    old: 0000000000000000000000000000000000000000
-    new: 85190b5c24f0b42b46c35fd4cd98c6739a5106e8
-  - ref: refs/tags/v4.15-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e43ec6ccc6aa9628bf2563eec17b9ce8ba9b30f7
-  - ref: refs/tags/v4.4.111
-    old: 0000000000000000000000000000000000000000
-    new: c3a3ec37b5c212f88d4e06a8cdcd096f1a525f96
-  - ref: refs/tags/v4.9.76
-    old: 0000000000000000000000000000000000000000
-    new: 2c49aa1de27b4a7e41ebfacd3228df178772dac0
+  - ref: refs/heads/for-next
+    old: cc892f4bd1b4eb64b93586ce6fbf172152021f84
+    new: 88cf107325fc7e37925de1960bd34ab917924362
