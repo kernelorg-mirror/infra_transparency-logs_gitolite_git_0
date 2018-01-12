@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-rt-devel
-Date: Fri, 12 Jan 2018 18:39:43 -0000
-Message-Id: <160434463427.22617.15765284840801875722@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Fri, 12 Jan 2018 18:47:29 -0000
+Message-Id: <160434463437.22617.11983269440730548040@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bigeasy
-repo: pub/scm/linux/kernel/git/rt/linux-rt-devel
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/tags/v4.14.12-rt10
-    old: 0000000000000000000000000000000000000000
-    new: 21df603face0f04862fd98205af9e79091ee0547
+  - ref: refs/heads/next
+    old: 4c1baad223906943b595a887305f2e8124821dad
+    new: a4f0e38e1d0d87849e22cb2f9c3f0bbe87729f5d
