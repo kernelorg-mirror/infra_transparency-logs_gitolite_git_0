@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Fri, 12 Jan 2018 21:09:52 -0000
-Message-Id: <160434463744.22617.6236997308059535801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Fri, 12 Jan 2018 21:16:54 -0000
+Message-Id: <160434463753.22617.18397219126718184895@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/topic/orion
+  - ref: refs/heads/jens-block-4.16
     old: 0000000000000000000000000000000000000000
-    new: 92ae112e477ac412decc3fdd5c1eeb6c90c266b4
+    new: c27d53fb445f2d93a1918c3dd7344770b0cd865b
