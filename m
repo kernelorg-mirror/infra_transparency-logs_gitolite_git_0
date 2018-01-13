@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jj/linux-apparmor
-Date: Sat, 13 Jan 2018 02:18:07 -0000
-Message-Id: <160434464076.22617.2738665148595664327@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Sat, 13 Jan 2018 05:16:03 -0000
+Message-Id: <160434464086.22617.3008038062784181255@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jj
-repo: pub/scm/linux/kernel/git/jj/linux-apparmor
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/tags/apparmor-pr-2018-01-12
-    old: 0000000000000000000000000000000000000000
-    new: 001167c35132f21bfc01ba5d7b9e1ed1c49f9a4f
+  - ref: refs/heads/TODO-objtool-gold-linker
+    old: 069374fbd55d63d6423245e289ca38d59baaf244
+    new: 57321ef17bc1b00cda30490f0d6d82ee5eaf0960
