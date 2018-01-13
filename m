@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sat, 13 Jan 2018 21:48:08 -0000
-Message-Id: <160434464715.22617.12530829032086399457@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Sat, 13 Jan 2018 22:01:25 -0000
+Message-Id: <160434464725.22617.16237469016958373742@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: c92a9a461dff6140c539c61e457aa97df29517d6
-    new: 22079ee4501d99492b34482a555f90e6bf39590f
+  - ref: refs/heads/dm-4.16
+    old: 0de194a5bcbcb850a1326ce6332a384e01aab5ec
+    new: b17c0e1fe29974c8f61f27f2fcd311b9fc3d9936
