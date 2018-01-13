@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Sat, 13 Jan 2018 01:19:10 -0000
-Message-Id: <160434463989.22617.15964146177016411063@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
+Date: Sat, 13 Jan 2018 01:19:31 -0000
+Message-Id: <160434464000.22617.11676228393751753026@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: djwong
+repo: pub/scm/linux/kernel/git/djwong/xfs-linux
 changes:
-  - ref: refs/heads/dm-4.16
-    old: dd810c265a88e79a63ad15e5eca6e79efe5f5913
-    new: e582e41f095becfd6a57b4742d171ef2aedb3473
+  - ref: refs/heads/djwong-devel
+    old: 2cc894413e29bea2932e3b6b1d2fa3a9c848c9b1
+    new: e58a80d0df726ab73132dd9d3f369acf1bc690f2
