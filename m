@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 14 Jan 2018 09:46:13 -0000
-Message-Id: <160434464891.22617.17815428655726136468@gitolite.kernel.org>
+Date: Sun, 14 Jan 2018 10:42:20 -0000
+Message-Id: <160434464903.22617.7298181178327266621@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -12,5 +12,5 @@ user: tglx
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
   - ref: refs/heads/x86/pti
-    old: 352909b49ba0d74929b96af6dfbefc854ab6ebb5
-    new: f10ee3dcc9f0aba92a5c4c064628be5200765dc2
+    old: f10ee3dcc9f0aba92a5c4c064628be5200765dc2
+    new: 99a9dc98ba52267ce5e062b52de88ea1f1b2a7d8
