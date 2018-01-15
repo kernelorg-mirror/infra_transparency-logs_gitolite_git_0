@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 15 Jan 2018 13:50:11 -0000
-Message-Id: <160434466282.22617.6045799086856147014@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 15 Jan 2018 13:52:38 -0000
+Message-Id: <160434466289.22617.5363356840306808931@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: janc
-repo: pub/scm/bluetooth/bluez
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: 2c7190715e2c3c5540591d477c6170245d1fd7a7
-    new: 00f4a456ec6306dba225626fb27a4b108dd64047
+  - ref: refs/heads/git-series/vsp1/tlb-optimise
+    old: 1bb774e5617417aa0b8eed4b8f7d2263ab1f2893
+    new: 04beabdebfb3483e7f009337bc09953e6d78701d
