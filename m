@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Mon, 15 Jan 2018 16:45:37 -0000
-Message-Id: <160434466739.22617.7263414689901560938@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
+Date: Mon, 15 Jan 2018 16:46:08 -0000
+Message-Id: <160434466749.22617.14805107214150421118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: sashal
+repo: pub/scm/linux/kernel/git/sashal/linux-stable
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: aca794b04bba518ebc2af8552627a5c38396024f
-    new: cea3c682a1c8aeb46da78b72d35f6de584420ab3
+  - ref: refs/heads/linux-autosel-4.14
+    old: f9a1f42665e2efeed6c001f26bb43f7f607ee198
+    new: cc22cde9f90ffe7dea73df73fe071ce8c916dfbd
