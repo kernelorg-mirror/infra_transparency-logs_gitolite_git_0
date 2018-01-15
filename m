@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux-stable
-Date: Mon, 15 Jan 2018 16:46:08 -0000
-Message-Id: <160434466749.22617.14805107214150421118@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 15 Jan 2018 16:47:30 -0000
+Message-Id: <160434466759.22617.8577351418493376818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux-stable
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-autosel-4.14
-    old: f9a1f42665e2efeed6c001f26bb43f7f607ee198
-    new: cc22cde9f90ffe7dea73df73fe071ce8c916dfbd
+  - ref: refs/heads/x86/platform
+    old: be6d447e4f9c5cc6d48aabc3ec362b6a559c3fd7
+    new: abde587b61a3ddb2918385f95ef2b3ca37d5a017
