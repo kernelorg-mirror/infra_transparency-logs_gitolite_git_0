@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Mon, 15 Jan 2018 14:59:20 -0000
-Message-Id: <160434466560.22617.14913539258011658220@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Mon, 15 Jan 2018 15:02:14 -0000
+Message-Id: <160434466568.22617.16949792005666785301@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/for-4.16-deprecate-printk-pf
-    old: a9a58b316c335da202d3b002661df95b07b2ba61
-    new: 1df7338ac96558d5ae4c1a9dd5d1cb60fcd1bdb2
+  - ref: refs/heads/git-series/vsp1/tlb-optimise
+    old: 04beabdebfb3483e7f009337bc09953e6d78701d
+    new: 7c5bc67e9d7032daf8ea4d7bd18cf237c61676b4
