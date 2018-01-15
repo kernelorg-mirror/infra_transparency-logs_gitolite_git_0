@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/iproute2
-Date: Mon, 15 Jan 2018 14:19:33 -0000
-Message-Id: <160434466444.22617.849296991236344021@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Mon, 15 Jan 2018 14:32:08 -0000
+Message-Id: <160434466454.22617.11231141369666246897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/iproute2
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/topic/resource-tracking-2
-    old: 0000000000000000000000000000000000000000
-    new: c27f94c7652b6e2b1edd11495c718e4cbe29b21b
+  - ref: refs/heads/for-next
+    old: 8999bd3c6323a3f3815b5c45628023f3a994b7a8
+    new: 33193dca671c8b75eb030234cefdcd2ceebd7516
+  - ref: refs/heads/master
+    old: bbe6322708d3d706c1778a0efbf41012a83ad86a
+    new: b887383f616655694445815696f8ee6051ca0ab3
