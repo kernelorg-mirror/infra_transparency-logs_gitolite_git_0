@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Mon, 15 Jan 2018 02:21:49 -0000
-Message-Id: <160434465522.22617.15277506796772178229@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
+Date: Mon, 15 Jan 2018 02:29:18 -0000
+Message-Id: <160434465536.22617.11014783007312335807@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: snitzer
+repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/sn/openssl-asm
-    old: a72a7548a16bfa77134e2e6ea4cf5bfd89ca0d7b
-    new: abdb5858f31c770e56c4edcaf40284669f711504
+  - ref: refs/heads/block-4.16_dm-4.16
+    old: 8bcf67a101ddf0c518b16923ba2a8ab08d7c96ae
+    new: 34e1467da67320abb51a21ed06a583e3ab85c70f
