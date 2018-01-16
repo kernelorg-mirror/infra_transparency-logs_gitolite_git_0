@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Tue, 16 Jan 2018 22:18:20 -0000
-Message-Id: <160434468880.22617.16037110258512308076@gitolite.kernel.org>
+Date: Tue, 16 Jan 2018 22:58:40 -0000
+Message-Id: <160434468887.22617.8678687192306177534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: helgaas
 repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/pci/aer
-    old: b9f80fdc4244b417154ec30d3bc7ec3e76085634
-    new: b3349c70dcefa74edff6d7975407c82e17a549d1
+  - ref: refs/heads/pci/deprecate-get-bus-and-slot
+    old: 12e66253a676e5cc21f9ce5013b5feed48bc0ea0
+    new: ecdf34b131feebc08f3225cd13b6969f3f08d424
