@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Tue, 16 Jan 2018 16:10:00 -0000
-Message-Id: <160434468152.22617.15525464402282271629@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Tue, 16 Jan 2018 16:10:03 -0000
+Message-Id: <160434468162.22617.2543414364922938030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/heads/for-4.16-print-symbol
-    old: d202d47b5e62cbd54d2cfffbe01471a7690dc652
-    new: d2279c9d7f7db7f97567368bfc4539b3411adf8d
+  - ref: refs/heads/pti-x32
+    old: 0000000000000000000000000000000000000000
+    new: ebf005ba654d254f1fc7e282b698ef9948882b4a
