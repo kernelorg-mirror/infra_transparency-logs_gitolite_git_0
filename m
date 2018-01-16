@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Tue, 16 Jan 2018 16:22:18 -0000
-Message-Id: <160434468177.22617.16779169211835258823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Tue, 16 Jan 2018 16:23:09 -0000
+Message-Id: <160434468184.22617.3647964654287804433@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/for-4.16-console-waiter-logic
-    old: 9559d389f81a7752c57b8ac27845fd5e5a62af22
-    new: fd5f7cde1b85d4c8e09ca46ce948e008a2377f64
+  - ref: refs/heads/master
+    old: 2aad9b3e0711f8c67c472920cd5b70199fba8520
+    new: a8750ddca918032d6349adbf9a4b6555e7db20da
