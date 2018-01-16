@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 16 Jan 2018 20:45:54 -0000
-Message-Id: <160434468794.22617.16039030773459168596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Tue, 16 Jan 2018 21:03:54 -0000
+Message-Id: <160434468804.22617.2306028706570149844@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/for-next
-    old: 9da8249e14da7807036d8fa86d51f210a4528f23
-    new: 318a1ae00eea606318155b518a1a870f721467f9
+  - ref: refs/heads/membarrier/dev
+    old: 5bde8156f9e0583ad79acae902b966046624a4e0
+    new: 66b8aef5078f29201d622a1c60da35ca95363c74
