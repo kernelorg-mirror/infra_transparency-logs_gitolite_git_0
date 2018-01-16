@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Tue, 16 Jan 2018 16:31:42 -0000
-Message-Id: <160434468216.22617.1793382396476906645@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
+Date: Tue, 16 Jan 2018 16:32:33 -0000
+Message-Id: <160434468227.22617.6605845646233701109@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: shuah
+repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
 changes:
-  - ref: refs/heads/spec/deep-chain-1
-    old: 0000000000000000000000000000000000000000
-    new: 8176f15b8f2726d945ea892374de081a41eeaf45
+  - ref: refs/heads/next
+    old: a4f0e38e1d0d87849e22cb2f9c3f0bbe87729f5d
+    new: 14f1889fd4d7ea1f496e90ae055ecc086575a8cd
