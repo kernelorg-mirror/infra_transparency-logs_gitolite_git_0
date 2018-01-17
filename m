@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Wed, 17 Jan 2018 13:38:28 -0000
-Message-Id: <160434470153.22617.7504056462237423742@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Wed, 17 Jan 2018 13:38:36 -0000
+Message-Id: <160434470160.22617.12025730407092606679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/linux-gfs2/punch-hole
-    old: 0000000000000000000000000000000000000000
-    new: ac2bc480570d25f3c5fd3aef8b5e0f4a28bb5627
+  - ref: refs/heads/auto-latest
+    old: fe61c35dc243842f216f4add8359432365ea95f8
+    new: eb6870a3c321934abd6941ebe288dbbd079cd748
