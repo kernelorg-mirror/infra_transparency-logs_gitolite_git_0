@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Wed, 17 Jan 2018 18:49:22 -0000
-Message-Id: <160434471034.22617.6621944412480656483@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 17 Jan 2018 18:50:02 -0000
+Message-Id: <160434471041.22617.15538837654281243832@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/spec/deep-chain-3
-    old: 0000000000000000000000000000000000000000
-    new: 1b0d2abfcabbaeb4fad6d3c5d4ed267c2f32eb14
+  - ref: refs/heads/jd/formally-verified-curves
+    old: ab657f393a2448165942a86115e96e6300265a85
+    new: 3ef5b94035c5f462433a9e123714504e40038255
