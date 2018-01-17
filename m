@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Wed, 17 Jan 2018 23:14:09 -0000
-Message-Id: <160434471653.22617.17017698169874408346@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/wsa/linux
+Date: Wed, 17 Jan 2018 23:35:46 -0000
+Message-Id: <160434471663.22617.10357395854249164270@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: wsa
+repo: pub/scm/linux/kernel/git/wsa/linux
 changes:
-  - ref: refs/heads/topic/sof-next
-    old: 43ae8224323633aa30589f7c2d22d2d58ef31ac4
-    new: 36cca9bb3eb7d75923f3ac081d130a9b81377207
+  - ref: refs/heads/i2c/for-next
+    old: 823591a54eb8cd6cb3c757c73cfb9d3b1eb98367
+    new: dc2fe9b783ebe41a687a9bd2056967b9cb314ead
