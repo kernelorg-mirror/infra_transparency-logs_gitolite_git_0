@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shemminger/iproute2
-Date: Wed, 17 Jan 2018 18:43:02 -0000
-Message-Id: <160434471020.22617.14037238257383788447@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Wed, 17 Jan 2018 18:49:07 -0000
+Message-Id: <160434471027.22617.13985784982041302801@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shemminger
-repo: pub/scm/linux/kernel/git/shemminger/iproute2
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/master
-    old: 9bed02a5d576f2d3cb3c8b250d8938f4978343f3
-    new: a3e0229e25fa2e9d0bc66317cc140efbfeed2ebc
+  - ref: refs/heads/jd/formally-verified-curves
+    old: 8e34d244a66dc0417fb72785480a3dc534bb08b2
+    new: ab657f393a2448165942a86115e96e6300265a85
