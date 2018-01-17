@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Wed, 17 Jan 2018 06:47:37 -0000
-Message-Id: <160434469543.22617.10553026656016788866@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Wed, 17 Jan 2018 06:47:54 -0000
+Message-Id: <160434469554.22617.9494206716881559237@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: 79d891c1bbb6573cef31dbc2030fba61cfa1df6d
-    new: c02b3741eb99a1ec733e6134c53ba59e43e19e97
+  - ref: refs/heads/4.16/scsi-fixes
+    old: 39051dd85f2870624c3fc7a099b11c67fb822aed
+    new: 0000000000000000000000000000000000000000
