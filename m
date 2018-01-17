@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
 Date: Wed, 17 Jan 2018 11:56:48 -0000
-Message-Id: <160434469992.22617.11914789986716219991@gitolite.kernel.org>
+Message-Id: <160434470002.22617.6215861422696643218@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: rafael
+repo: pub/scm/linux/kernel/git/rafael/linux-pm
 changes:
-  - ref: refs/heads/x86/asm-goto
-    old: 0000000000000000000000000000000000000000
-    new: e083d32fa615b0e8a81c0de754e7c27992c73169
+  - ref: refs/heads/bleeding-edge
+    old: cea3c682a1c8aeb46da78b72d35f6de584420ab3
+    new: 9e0c70ec2163fa54cd751b4afb752122758b9a2b
