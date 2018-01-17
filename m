@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Wed, 17 Jan 2018 16:13:29 -0000
-Message-Id: <160434470670.22617.7524884731948978339@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Wed, 17 Jan 2018 16:15:33 -0000
+Message-Id: <160434470677.22617.13558111819048877533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: eb6870a3c321934abd6941ebe288dbbd079cd748
-    new: de603171473020d2827387d502c30837910e096e
+  - ref: refs/heads/topic/rcar-gen2-soc-node
+    old: 0000000000000000000000000000000000000000
+    new: 9964e87092254f1951990f93172034f5ba6a873e
