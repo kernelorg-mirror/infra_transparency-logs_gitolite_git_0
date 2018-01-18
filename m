@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Thu, 18 Jan 2018 22:40:33 -0000
-Message-Id: <160434473307.22617.4110573326780244316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Thu, 18 Jan 2018 22:52:51 -0000
+Message-Id: <160434473314.22617.13903715635737236919@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/pci/misc
-    old: ba8d362b6d084433dd311c13de5fd2dba1c90b93
-    new: 7506dc7989933235e6fc23f3d0516bdbf0f7d1a8
+  - ref: refs/tags/v4.14.0
+    old: 74a3d55d33e967821b39269728e135399fccd0b8
+    new: 0000000000000000000000000000000000000000
