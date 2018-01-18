@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/powerpc/linux
-Date: Thu, 18 Jan 2018 10:36:26 -0000
-Message-Id: <160434472297.22617.983790052994821502@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 18 Jan 2018 10:39:57 -0000
+Message-Id: <160434472308.22617.5691241538302888740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mpe
-repo: pub/scm/linux/kernel/git/powerpc/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/ppc-kvm
-    old: 7f1c410da59090f9bb2300efebbc3b717594d64c
-    new: d075745d893c78730e4a3b7a60fca23c2f764081
+  - ref: refs/heads/irq/urgent
+    old: bc976233a872c0f20f018fb1e89264a541584e25
+    new: a0c9259dc4e1923a98356967ce8b732da1979df8
