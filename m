@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Thu, 18 Jan 2018 05:11:07 -0000
-Message-Id: <160434472043.22617.18224069225968093823@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Thu, 18 Jan 2018 05:58:00 -0000
+Message-Id: <160434472054.22617.9830403646362486955@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/rdma-next
-    old: db64c7805377ad60fab1a5e719782aee43e208bb
-    new: 315dc0f79d5146e7bfed4f33d50b37643f5372d1
+  - ref: refs/heads/kvm-ppc-next
+    old: 1627301020cb460f5a74e13c291f8db3b2a8062e
+    new: 00608e1f007e4cf6031485c5630e0e504bceef9b
