@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Thu, 18 Jan 2018 03:04:27 -0000
-Message-Id: <160434471903.22617.1617374161717067894@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kuba/linux
+Date: Thu, 18 Jan 2018 03:04:58 -0000
+Message-Id: <160434471913.22617.8414488280834936986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: kuba
+repo: pub/scm/linux/kernel/git/kuba/linux
 changes:
-  - ref: refs/heads/master
-    old: 01aa45c969b0f17a95ad16f1fed0a75ab645b318
-    new: 7169a1dbfbffa35479d794d01e482fa6bddda031
+  - ref: refs/heads/bpf-offload-array-maps-and-reporting
+    old: 2d3bcbb4afc53f9a55275e756a5599948f98c385
+    new: cebe56e2d9efaa883e0ea98b396328ed72fe1c46
