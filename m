@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Wed, 17 Jan 2018 23:55:17 -0000
-Message-Id: <160434471679.22617.1832336572190080678@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Thu, 18 Jan 2018 00:18:35 -0000
+Message-Id: <160434471686.22617.8601857459042482729@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/pci/dt-resources
-    old: 0000000000000000000000000000000000000000
-    new: f8faaf91a741cd406e827201b045c28dce0f6ddd
+  - ref: refs/heads/membarrier/dev
+    old: efcf230f4e65eead47712bbdb14fe1d8cf21b790
+    new: f77ecf398d2bc43e63ae46e93aaa8ffa7c466006
