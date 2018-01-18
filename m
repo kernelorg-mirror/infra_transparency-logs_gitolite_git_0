@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Thu, 18 Jan 2018 09:25:17 -0000
-Message-Id: <160434472187.22617.3839921257625080386@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
+Date: Thu, 18 Jan 2018 09:33:35 -0000
+Message-Id: <160434472193.22617.17539920637101551202@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: horms
+repo: pub/scm/linux/kernel/git/horms/renesas
 changes:
-  - ref: refs/heads/master
-    old: 4f7d58517f461aa6e7b7509668f04021e089323d
-    new: d456f678a074b5d7cf14c4043f9294edadc2aef8
+  - ref: refs/heads/next
+    old: 087b53d14c3e4038dcd28cdd0a44f6631b6d7e17
+    new: b214f9f550fd0a23144381e9199fbcdff5e36b1e
+  - ref: refs/tags/renesas-next-20180118-v4.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5ca5ea21727a2bb4fe9bd580cb48e22117e23f02
