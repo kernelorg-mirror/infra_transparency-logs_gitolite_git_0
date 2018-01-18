@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Thu, 18 Jan 2018 00:41:07 -0000
-Message-Id: <160434471760.22617.10715863349524189156@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Thu, 18 Jan 2018 00:46:20 -0000
+Message-Id: <160434471772.22617.4673415907722896250@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/for-next
-    old: 4aa787e97647f095401409075310937cfc28532f
-    new: 80f6c45d3938a228e50c7529e47968d6d82ed8cb
+  - ref: refs/heads/master
+    old: 4f7d58517f461aa6e7b7509668f04021e089323d
+    new: cda18e9726d0f1e280f9e4a19d85ab01c157b414
