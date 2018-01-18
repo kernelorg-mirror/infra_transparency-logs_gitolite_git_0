@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Thu, 18 Jan 2018 07:55:38 -0000
-Message-Id: <160434472107.22617.197723965258475234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Thu, 18 Jan 2018 07:58:43 -0000
+Message-Id: <160434472114.22617.8867950342260129901@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/tags/mmc-v4.15-rc2-3
+  - ref: refs/heads/for-next
+    old: ac503a4cc9e8ab574032e3e217ffb555f5bf2341
+    new: 75d4a13b1f6163340e1695bc487ff7fcdc6bc965
+  - ref: refs/heads/xfs-4.16-merge
+    old: ac503a4cc9e8ab574032e3e217ffb555f5bf2341
+    new: 75d4a13b1f6163340e1695bc487ff7fcdc6bc965
+  - ref: refs/tags/xfs-4.16-merge-1
     old: 0000000000000000000000000000000000000000
-    new: 0b05c96250611a5031aebf83b96600ef5f7aed3d
-  - ref: refs/tags/v4.15-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9870bc69c9a9974f71b3063efc7d55397359d845
+    new: 93204553e1b7933e13634e1cdba83cef0c5ae184
