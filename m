@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 18 Jan 2018 21:35:41 -0000
-Message-Id: <160434473244.22617.11605626912270290415@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Thu, 18 Jan 2018 21:43:34 -0000
+Message-Id: <160434473256.22617.2554956503419186370@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
   - ref: refs/heads/master
-    old: 6a9de526a83d4adc23362a3bdf2fb1050f3ce63f
-    new: 5c11c2f351a1ced9cabd43ce01848d7a657b1d9b
+    old: c6a8b6471a322d47fb4488abf7dac30861821b8e
+    new: f6e613a76f4528227d4765cddcfe80a8ed3dbe0f
