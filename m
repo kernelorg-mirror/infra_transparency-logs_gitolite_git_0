@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lrg/asoc
-Date: Thu, 18 Jan 2018 10:49:22 -0000
-Message-Id: <160434472319.22617.3458501745577049900@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 18 Jan 2018 10:50:50 -0000
+Message-Id: <160434472329.22617.8902718813599627228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lrg
-repo: pub/scm/linux/kernel/git/lrg/asoc
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/topic/sof-next
-    old: 36cca9bb3eb7d75923f3ac081d130a9b81377207
-    new: 1afd787ebbb5e9d977088a6ac4d144870a749adb
+  - ref: refs/heads/x86/urgent
+    old: 45d55e7bac4028af93f5fa324e69958a0b868e96
+    new: f23d74f6c66c3697e032550eeef3f640391a3a7d
