@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
-Date: Fri, 19 Jan 2018 06:31:27 -0000
-Message-Id: <160434473672.22617.5847684290087298839@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 19 Jan 2018 06:44:53 -0000
+Message-Id: <160434473679.22617.10752008729388006892@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-tools
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/heads/dev-test
-    old: d1eb2d36793882de20f689dfdc53d8a95ef9f5e1
-    new: ccfec9549c51bfbd38d18b4cf1b708f2198766e9
+  - ref: refs/heads/devel
+    old: 40a3c9db08ad59062c6ca525fca32ca97edcf99e
+    new: c4a2fed32fbe3cc8ffd33ff067be593a74322dbc
+  - ref: refs/heads/for-next
+    old: 33293ff3ac164a30173b169e9435093c98267146
+    new: 20498e7feea6f7430066ad6b27bd49b31542e23f
