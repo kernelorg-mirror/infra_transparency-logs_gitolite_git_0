@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peter.chen/usb
-Date: Fri, 19 Jan 2018 06:12:16 -0000
-Message-Id: <160434473633.22617.4346184598846682952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs
+Date: Fri, 19 Jan 2018 06:16:11 -0000
+Message-Id: <160434473641.22617.15596458814545476526@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peter.chen
-repo: pub/scm/linux/kernel/git/peter.chen/usb
+user: jaegeuk
+repo: pub/scm/linux/kernel/git/jaegeuk/f2fs
 changes:
-  - ref: refs/heads/ci-for-usb-next
-    old: 061e20e9899e2fef170135a5d68f62d2a9514b3b
-    new: 19360068b10ccb1fbdf0ed5b20f0287eab1ced1f
+  - ref: refs/heads/dev
+    old: dfaa191015e74e36160a573c8c2047fc5a521c23
+    new: cba75e4e5cd2ab11cd8b9b3592411fee104575ad
