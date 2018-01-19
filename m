@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Fri, 19 Jan 2018 14:43:28 -0000
-Message-Id: <160434474414.22617.5612502783374568244@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Fri, 19 Jan 2018 14:43:35 -0000
+Message-Id: <160434474422.22617.8885080581576859718@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/heads/watchdog-next
-    old: 715df1bbef50a84d37520a824c052ee7fbcd7701
-    new: 247766640dae39392b8584be1281fdbd39726307
+  - ref: refs/tags/sound-4.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: d5fbfac9a6a4e3b59c436919d98a3a7a9d937931
