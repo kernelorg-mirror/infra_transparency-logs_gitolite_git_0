@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/linux
-Date: Sat, 20 Jan 2018 06:56:26 -0000
-Message-Id: <160434475452.22617.5750939952780993387@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sat, 20 Jan 2018 07:16:08 -0000
+Message-Id: <160434475461.22617.11801873035210998724@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/nospec-v4.1
-    old: 026f8205707bb2331fa2762e1df51e57a1477062
-    new: 4265eaab5a77015b476785a6e1ce9432398341bc
+  - ref: refs/heads/x86/platform
+    old: a912a7584ec39647fb032c1001eb69746f27b1d3
+    new: 3b42349d56c96e144401d2317d8eeb9937511423
