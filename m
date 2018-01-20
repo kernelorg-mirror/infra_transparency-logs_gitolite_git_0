@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Sat, 20 Jan 2018 01:07:38 -0000
-Message-Id: <160434475319.22617.4154757415154373555@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Sat, 20 Jan 2018 01:26:03 -0000
+Message-Id: <160434475326.22617.17903918984935791909@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/master
-    old: a55aaf6db0587e1a6e79dce8ada0e237d6068afb
-    new: 05526361af7d6748edc544dc912b494473a964ef
+  - ref: refs/heads/dm-4.16
+    old: 417e3f08f7a15a4440663f50eb6bacf3bc69d185
+    new: 7923111f9c2c8d79a770727d5c4671359a70b6e2
