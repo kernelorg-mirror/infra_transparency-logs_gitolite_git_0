@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Sat, 20 Jan 2018 17:51:27 -0000
-Message-Id: <160434475585.22617.17847545513845705536@gitolite.kernel.org>
+Date: Sat, 20 Jan 2018 17:52:33 -0000
+Message-Id: <160434475594.22617.847317996631503967@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,9 +11,9 @@ service: git-receive-pack
 user: jwboyer
 repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/rawhide
-    old: b61a008eeada8161cefe613fd83348bbbf19985a
-    new: 24603fc3088acd47405cb9505fcc9fb2bc4e80b9
-  - ref: refs/tags/kernel-4.15.0-0.rc8.git3.1.fc28
+  - ref: refs/heads/f27
+    old: 258c44aa92ddb8c0ca1b2e1857cd45f112eebb00
+    new: 838eac844b8ca1cdf80b4c267d95698bf037077c
+  - ref: refs/tags/kernel-4.14.14-300.fc27
     old: 0000000000000000000000000000000000000000
-    new: 24603fc3088acd47405cb9505fcc9fb2bc4e80b9
+    new: 838eac844b8ca1cdf80b4c267d95698bf037077c
