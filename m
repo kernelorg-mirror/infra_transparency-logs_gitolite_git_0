@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Sun, 21 Jan 2018 15:20:33 -0000
-Message-Id: <160434475922.22617.6112104448251520373@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/connman/connman
+Date: Sun, 21 Jan 2018 15:22:45 -0000
+Message-Id: <160434475933.22617.16579263830643222530@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: wagi
+repo: pub/scm/network/connman/connman
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 0c8603fd2aafb9eccb06b0ae11b367cb08f5112d
-    new: 9a58e83635bfb09f89f00f904a6ed4840b023ce7
+  - ref: refs/heads/master
+    old: bdfb3526466f8fb8f13d9259037d8f42c782ce24
+    new: b213ab2d9b5af6a6cf53427527109b2468a5b186
