@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Sun, 21 Jan 2018 01:56:26 -0000
-Message-Id: <160434475695.22617.16677885026512203790@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mattst88/alpha
+Date: Sun, 21 Jan 2018 02:13:01 -0000
+Message-Id: <160434475702.22617.2413739400900680695@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: mattst88
+repo: pub/scm/linux/kernel/git/mattst88/alpha
 changes:
-  - ref: refs/tags/pm-4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: ab0df5f90db62a567648f768a7a8f3897e86f229
-  - ref: refs/tags/acpi-4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: d2921499d1d304da00ca9c81cb4fafdf55689179
-  - ref: refs/tags/pnp-4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5c37182069c8964bda8d95473610f979afe5939c
+  - ref: refs/heads/alpha-next
+    old: d9e3cb2f9ed91020b780ee662bdec692a3f276c9
+    new: 21ffceda1c8b3807615c40d440d7815e0c85d366
