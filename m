@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
-Date: Mon, 22 Jan 2018 16:34:47 -0000
-Message-Id: <160434477618.22617.18314520872889647403@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Mon, 22 Jan 2018 16:35:38 -0000
+Message-Id: <160434477626.22617.4498928954641418488@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc-next
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 0d665e7b109d512b7cae3ccef6e8654714887844
-    new: 784c711eeb91750a582b966b75350c974ce9b829
+    old: d98349d201c7bcd24c69bcfc0e9db0d4f6bbaf8a
+    new: 0ac0c6b129197357b6eb5fe820148974496ec174
