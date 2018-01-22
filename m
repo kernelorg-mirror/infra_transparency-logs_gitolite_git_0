@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 22 Jan 2018 20:59:49 -0000
-Message-Id: <160434478055.22617.7586651055209927419@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Mon, 22 Jan 2018 21:00:23 -0000
+Message-Id: <160434478063.22617.4347434401582156281@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/arm64-per-task-stack-protector
-    old: 0000000000000000000000000000000000000000
-    new: 83709a249494a429863164cd276120afb1eddf76
+  - ref: refs/heads/master
+    old: ab18a9c9ca27f8208c4960a1b25e8475b9f9dda5
+    new: 7c68d1a6b4db9012790af7ac0f0fdc0d2083422a
