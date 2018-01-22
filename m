@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 22 Jan 2018 09:24:42 -0000
-Message-Id: <160434476632.22617.85249758152422055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/hare/scsi-devel
+Date: Mon, 22 Jan 2018 09:30:48 -0000
+Message-Id: <160434476640.22617.12004872000603914818@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: hare
+repo: pub/scm/linux/kernel/git/hare/scsi-devel
 changes:
-  - ref: refs/heads/next
-    old: 7222ec048ecfcb094924c7c1743bd6111e014a31
-    new: 2ab19bd70697982f5915f4fcbaf78b0911380bac
+  - ref: refs/heads/mylex.v4
+    old: 0000000000000000000000000000000000000000
+    new: a14985bd1b2da6c3636a81e32c44420843bc5d8f
