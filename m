@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
-Date: Mon, 22 Jan 2018 21:59:15 -0000
-Message-Id: <160434478169.22617.18303601936339875498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 22 Jan 2018 23:01:04 -0000
+Message-Id: <160434478176.22617.5486677378804176508@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/ardb/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/arm64-per-task-stack-protector
-    old: 83709a249494a429863164cd276120afb1eddf76
-    new: 532adcddeafd6a60a4b6e670bf924567c9819f55
+  - ref: refs/heads/master
+    old: d1b1110fe84d31633bf0c9de7d83c1a8629cc759
+    new: c13da21cdb8085f1d9a53463c88a4d3967fe90fd
