@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/bluetooth/bluez
-Date: Mon, 22 Jan 2018 11:13:11 -0000
-Message-Id: <160434476812.22617.4433868116089584835@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 22 Jan 2018 11:33:36 -0000
+Message-Id: <160434476819.22617.7674112315573148752@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/bluetooth/bluez
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/master
-    old: 0c8e542c4d4076f7e1558289fabd27410a59475b
-    new: 9c6cf787576f18d935febe568fe1c84d847f29bd
+  - ref: refs/heads/for-list/arm_mhu_doorbell
+    old: 2f40911ada2a518c745f231429e65a991bfa5c31
+    new: 71bde88c8219656088d3c68d91216a6e480baff3
