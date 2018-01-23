@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sashal/linux
-Date: Tue, 23 Jan 2018 00:51:49 -0000
-Message-Id: <160434478307.22617.8681786122950965657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Tue, 23 Jan 2018 01:09:30 -0000
+Message-Id: <160434478318.22617.15207141379833447022@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sashal
-repo: pub/scm/linux/kernel/git/sashal/linux
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/temp-patches
-    old: 0000000000000000000000000000000000000000
-    new: e7dd19ccfebf5a3b3c0eb7de1324bbd4ed17b048
+  - ref: refs/heads/siginfo-testing
+    old: 8babc58bb435955974a864c6bea440a9d633503a
+    new: b15e82f9d1b2b0a0b231b160c3678e4f2b940468
