@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Tue, 23 Jan 2018 15:25:28 -0000
-Message-Id: <160434479191.22617.5253947839301531246@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Tue, 23 Jan 2018 15:38:05 -0000
+Message-Id: <160434479201.22617.9069848272709477180@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mdesnoyers
-repo: pub/scm/linux/kernel/git/rseq/linux-rseq
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/tags/v4.15-rc9-membarrier-20180123.1
-    old: 0000000000000000000000000000000000000000
-    new: 5648279f8af61b36aa91db0f68cc40c8f7a76e39
+  - ref: refs/heads/socfpga_for_next_v4.16_dts
+    old: 86964193e779a3a7166de3e708f7be473d8937ee
+    new: 0000000000000000000000000000000000000000
