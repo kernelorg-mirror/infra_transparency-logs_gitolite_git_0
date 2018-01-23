@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Tue, 23 Jan 2018 13:07:15 -0000
-Message-Id: <160434478922.22617.7659228476514403596@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Tue, 23 Jan 2018 13:09:03 -0000
+Message-Id: <160434478932.22617.15180164007625399767@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/la57/boot-switching/wip
-    old: 724ae11649440268f6f860be0dd985e332ee5974
-    new: 723eaa50c594ad4c88a8e3159908f17ff351e80c
+  - ref: refs/tags/perf-core-for-mingo-4.16-20180123
+    old: 0000000000000000000000000000000000000000
+    new: bf799925de2b8501290ed9f7a4b91482417a8ec0
