@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 23 Jan 2018 15:59:51 -0000
-Message-Id: <160434479286.22617.12175803240568355651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Tue, 23 Jan 2018 16:02:32 -0000
+Message-Id: <160434479297.22617.5993520664553224634@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/uvc/async/v3
-    old: c857652f179fbc083a16029affefbde83a8932dc
-    new: 0e7a37fdc0b019bc45236ea835a5719e2ff051b7
+  - ref: refs/heads/x86/pti
+    old: 3f7d875566d8e79c5e0b2c9a413e91b2c29e0854
+    new: 565b70357e9e9157d98b1488557ebe612caad4cd
