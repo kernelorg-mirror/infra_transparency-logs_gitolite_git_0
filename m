@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
-Date: Tue, 23 Jan 2018 15:24:57 -0000
-Message-Id: <160434479184.22617.11064554337762391770@gitolite.kernel.org>
+Date: Tue, 23 Jan 2018 15:25:28 -0000
+Message-Id: <160434479191.22617.5253947839301531246@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: mdesnoyers
 repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/membarrier/dev
-    old: 7346fad507cd59f4f8b3e18610ee85258e13564e
-    new: 7fcb52731ef201faa0c6ee58817b80752f0ee8f7
+  - ref: refs/tags/v4.15-rc9-membarrier-20180123.1
+    old: 0000000000000000000000000000000000000000
+    new: 5648279f8af61b36aa91db0f68cc40c8f7a76e39
