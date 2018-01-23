@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
-Date: Tue, 23 Jan 2018 17:02:32 -0000
-Message-Id: <160434479524.22617.10532991142612428867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
+Date: Tue, 23 Jan 2018 17:25:52 -0000
+Message-Id: <160434479533.22617.923004530730978006@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kas
-repo: pub/scm/linux/kernel/git/kas/linux
+user: dborkman
+repo: pub/scm/linux/kernel/git/bpf/bpf-next
 changes:
-  - ref: refs/heads/la57/boot-switching/wip
-    old: ff93998be302c6cc0982d2ab75b18eb131962233
-    new: ace70a83b59381f0e2cabe319b3188ba45bb9b48
+  - ref: refs/heads/master
+    old: 2310035fa03f651dd5b03f19a26a97512aa8842c
+    new: 35136920e100b85b15b2cfd1505453ba5b6c757f
