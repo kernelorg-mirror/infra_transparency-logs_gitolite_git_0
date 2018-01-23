@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
-Date: Tue, 23 Jan 2018 13:24:27 -0000
-Message-Id: <160434479004.22617.10048695653506953048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Tue, 23 Jan 2018 13:38:23 -0000
+Message-Id: <160434479016.22617.17336041757803256308@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/utils/i2c-tools/i2c-tools
+user: agruen
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/master
-    old: bf73c7f9fb84ba99aa4104382e343dd9df36ced9
-    new: 226bc03acca44cf4b300597308064c44676b6f4b
+  - ref: refs/heads/glock-dump-regression
+    old: ee7a340143ffc5ead53c42a5d600452810ba0bb8
+    new: e4329a618e0f37ca9a361dbb6c7549b41ed2b049
