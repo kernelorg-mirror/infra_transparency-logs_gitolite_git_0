@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Tue, 23 Jan 2018 13:38:23 -0000
-Message-Id: <160434479016.22617.17336041757803256308@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Tue, 23 Jan 2018 13:44:18 -0000
+Message-Id: <160434479029.22617.9349956743931143161@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/heads/glock-dump-regression
-    old: ee7a340143ffc5ead53c42a5d600452810ba0bb8
-    new: e4329a618e0f37ca9a361dbb6c7549b41ed2b049
+  - ref: refs/heads/master
+    old: 9c6cf787576f18d935febe568fe1c84d847f29bd
+    new: 648c0abd1fe87317bc6a2a73cab5e3cd47660a66
