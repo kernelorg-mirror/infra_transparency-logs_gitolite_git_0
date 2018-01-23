@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/renesas-drivers
-Date: Tue, 23 Jan 2018 13:22:32 -0000
-Message-Id: <160434478992.22617.16313717726796558799@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/i2c-tools/i2c-tools
+Date: Tue, 23 Jan 2018 13:24:27 -0000
+Message-Id: <160434479004.22617.10048695653506953048@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/renesas-drivers
+user: jdelvare
+repo: pub/scm/utils/i2c-tools/i2c-tools
 changes:
-  - ref: refs/heads/sh-pfc-for-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 23bb875bff947b7c475d7e715f6ae81daf986151
+  - ref: refs/heads/master
+    old: bf73c7f9fb84ba99aa4104382e343dd9df36ced9
+    new: 226bc03acca44cf4b300597308064c44676b6f4b
