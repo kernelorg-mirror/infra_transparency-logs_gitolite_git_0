@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 24 Jan 2018 11:20:55 -0000
-Message-Id: <160434480804.22617.12014731302991819476@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Wed, 24 Jan 2018 11:24:23 -0000
+Message-Id: <160434480811.22617.10249373288158731404@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/next
-    old: 819e2f5ee3e6b21b9cf7f07ee6ad3c57f48bfbef
-    new: 633946842011a9e7c7a89809c59cdb981e04ecb2
+  - ref: refs/heads/la57/integration
+    old: 0501fafaab1eb15d97775a711e1356a254420aaf
+    new: e634f923c110a74fea9cd40d91c524e0aac7a75e
