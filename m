@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 24 Jan 2018 14:31:03 -0000
-Message-Id: <160434481099.22617.818650184708994168@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Wed, 24 Jan 2018 14:44:37 -0000
+Message-Id: <160434481106.22617.1032211456374454912@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/tags/kvm-s390-master-4.15-3
-    old: 0000000000000000000000000000000000000000
-    new: e8e85cc124a51d5f86d62aded34e167694ae438e
+  - ref: refs/heads/linux-3.18.y
+    old: a5d35deca214e095bf9d1745aa6c00dd7ced0517
+    new: da6d5b92b55f344c3f4b5c182333477898ef383f
