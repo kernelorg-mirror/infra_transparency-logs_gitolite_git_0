@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
-Date: Wed, 24 Jan 2018 16:06:24 -0000
-Message-Id: <160434481385.22617.11399793071986363389@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Wed, 24 Jan 2018 16:07:02 -0000
+Message-Id: <160434481393.22617.9181713675620013648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkl
-repo: pub/scm/linux/kernel/git/mkl/linux-can-next
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/j1939
-    old: 4177e6a547693084391e7aead44be89b6b6eb07c
-    new: 4a890a4e8d69cf7f11e3997abda940ca1f7b2bf0
+  - ref: refs/heads/next
+    old: e5f35190267eeec43e95d422e66f764c01ccde3e
+    new: a37cb07a30f0a181bc45c6970e486ac2992e9cde
