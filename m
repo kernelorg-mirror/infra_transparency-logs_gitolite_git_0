@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 24 Jan 2018 15:17:40 -0000
-Message-Id: <160434481168.22617.12900035320991457913@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Wed, 24 Jan 2018 15:19:18 -0000
+Message-Id: <160434481178.22617.15638248370704079139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: f91380c1952ed949c7ef6fda7ac1928b606aa1ef
-    new: 9e0d11f9488baeeb0a7dce8fb0bcc04302bbc21e
+  - ref: refs/heads/j1939-v4.15-rc9
+    old: f7c9989615f892a1bebd4f58ffa522d2d7bc853c
+    new: 7394c5d0c8b0b4d48d1e010d4a0c98224cd43580
