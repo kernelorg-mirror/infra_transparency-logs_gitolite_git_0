@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zohar/linux-integrity
-Date: Wed, 24 Jan 2018 18:14:26 -0000
-Message-Id: <160434481611.22617.2190439668638993000@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 24 Jan 2018 18:32:43 -0000
+Message-Id: <160434481622.22617.11135704554697972101@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zohar
-repo: pub/scm/linux/kernel/git/zohar/linux-integrity
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/next-integrity
-    old: 36447456e1cca853188505f2a964dbbeacfc7a7a
-    new: 87075a9acb093ae0ec9366a6dad64f00f2f9a9a8
+  - ref: refs/heads/master
+    old: 5132ede0fe8092b043dae09a7cc32b8ae7272baa
+    new: 03fae44b41062419aedcf2ae4ad68034f440f862
