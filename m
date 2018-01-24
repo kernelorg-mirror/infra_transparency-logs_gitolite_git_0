@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Wed, 24 Jan 2018 15:43:33 -0000
-Message-Id: <160434481254.22617.8183908674395178720@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Wed, 24 Jan 2018 15:45:17 -0000
+Message-Id: <160434481261.22617.11538784663436823623@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 1fc0bf49e486394bce14e3856813e9442755c23d
-    new: e9dcd80b9d77a92bfae6ce42a451f5c5fd318832
+  - ref: refs/heads/asoc-fix-rt5514
+    old: 0000000000000000000000000000000000000000
+    new: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
