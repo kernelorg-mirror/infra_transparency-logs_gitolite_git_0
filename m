@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Wed, 24 Jan 2018 15:32:58 -0000
-Message-Id: <160434481199.22617.6670965453213914813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 24 Jan 2018 15:35:06 -0000
+Message-Id: <160434481209.22617.9857864110290694534@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/next
-    old: c605c932c937d58416c85a2e1220be7018d0b284
-    new: 91a52d52ec1eac0f68ec2d952afb160f1ff345b0
+  - ref: refs/heads/for-mfd-next-next
+    old: f3cdb35a480cccb200a3215b1b6cff688dc475b5
+    new: 34c90dcce6b1171e7d776dcc7d4b368af653c2cc
