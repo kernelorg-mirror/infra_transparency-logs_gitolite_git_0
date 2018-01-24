@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Wed, 24 Jan 2018 16:07:02 -0000
-Message-Id: <160434481393.22617.9181713675620013648@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
+Date: Wed, 24 Jan 2018 16:13:05 -0000
+Message-Id: <160434481400.22617.6341913082012975867@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/net-queue
 changes:
-  - ref: refs/heads/next
-    old: e5f35190267eeec43e95d422e66f764c01ccde3e
-    new: a37cb07a30f0a181bc45c6970e486ac2992e9cde
+  - ref: refs/heads/master
+    old: 7a8c4dd9be91a7e8f8f0e0419a560663adc694a3
+    new: 1ecdaea02ca6bfacf2ecda500dc1af51e9780c42
