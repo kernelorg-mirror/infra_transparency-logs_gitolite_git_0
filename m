@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
-Date: Thu, 25 Jan 2018 14:17:21 -0000
-Message-Id: <160434482764.22617.4573071992885913819@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Thu, 25 Jan 2018 14:21:04 -0000
+Message-Id: <160434482773.22617.14154692357618932292@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: herbert
-repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
   - ref: refs/heads/master
-    old: 6e36719fbe90213fbba9f50093fa2d4d69b0e93c
-    new: 2d55807b7f7bf62bb05a8b91247c5eb7cd19ac04
+    old: 0c5b9b5d9adbad4b60491f9ba0d2af38904bb4b9
+    new: bda646dd182a90ba4239fc62b71eb8b73126fa77
