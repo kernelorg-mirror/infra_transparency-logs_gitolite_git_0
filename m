@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Fri, 26 Jan 2018 23:07:12 -0000
-Message-Id: <160434484670.22617.13199725127437159176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 26 Jan 2018 23:13:25 -0000
+Message-Id: <160434484678.22617.15166289547204955389@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
   - ref: refs/heads/master
-    old: 771fc607e6b97be8f0cc7dfaa61173009c2214d4
-    new: c25ef6a5e62fa212d298ce24995ce239f29b5f96
+    old: ba804bb4b72e57374b5f567b783aa0298fba0ce6
+    new: c4e0ca7fa24137e372d6135fe16e8df8e123f116
