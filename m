@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Fri, 26 Jan 2018 11:12:00 -0000
-Message-Id: <160434483786.22617.393676940375068703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regulator
+Date: Fri, 26 Jan 2018 11:39:45 -0000
+Message-Id: <160434483796.22617.5641744477491817632@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/regulator
 changes:
-  - ref: refs/tags/kernel-4.15.0-0.rc9.git1.1.fc28
-    old: 0000000000000000000000000000000000000000
-    new: d463c6e78bb2b3f415722ccab2365b3e47538da8
+  - ref: refs/heads/topic/suspend
+    old: 6103427372a81f7018525ca84c0647f36532a94e
+    new: 6d55d4654bdb36febef53a69bed769cc9f4c19fb
