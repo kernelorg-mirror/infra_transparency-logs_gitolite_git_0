@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Sat, 27 Jan 2018 08:46:54 -0000
-Message-Id: <160434484882.22617.13902612116054505305@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sat, 27 Jan 2018 10:03:23 -0000
+Message-Id: <160434484889.22617.4993023796215630057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bonzini
-repo: pub/scm/virt/kvm/kvm
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/msr-bitmaps-merge-resolution
-    old: 807ac2cc71893ba998c9a9b793f2c34fc74eab8d
-    new: a65de386cc0979c77dbaf90bbaa5aef76dcc244f
+  - ref: refs/heads/master
+    old: 4c736a831a4ab65cbccc37280ef10e585303f763
+    new: 8e66b7e9145eb9cef9260ff7996ec51932b552df
