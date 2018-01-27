@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/xfs-linux
-Date: Sat, 27 Jan 2018 01:21:42 -0000
-Message-Id: <160434484799.22617.930359803537614905@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sat, 27 Jan 2018 01:23:10 -0000
+Message-Id: <160434484810.22617.4421296941539004000@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/xfs-linux
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/master
-    old: b2cd1df66037e7c4697c7e40496bf7e4a5e16a2d
-    new: 0d665e7b109d512b7cae3ccef6e8654714887844
+  - ref: refs/heads/test/nospec
+    old: 3d4607607eea9e4f0fc23b0b32c4b30fa94910c3
+    new: 4e0194cf8f346af5dcea71e601ef7ab11c50fd09
