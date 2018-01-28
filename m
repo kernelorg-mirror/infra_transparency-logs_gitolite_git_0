@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Sun, 28 Jan 2018 19:54:59 -0000
-Message-Id: <160434485392.22617.749149626445681123@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sun, 28 Jan 2018 20:48:09 -0000
+Message-Id: <160434485400.22617.11294489484808739723@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/TODO-objtool-seg-fault
-    old: 0000000000000000000000000000000000000000
-    new: 15594d42b94d5c73660470f142b8c52b2dcbb38f
+  - ref: refs/heads/master
+    old: c4e0ca7fa24137e372d6135fe16e8df8e123f116
+    new: 24b1cccf922914f3d6eeb84036dde8338bc03abb
