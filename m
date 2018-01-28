@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Sun, 28 Jan 2018 20:59:54 -0000
-Message-Id: <160434485436.22617.7047153187232711657@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Sun, 28 Jan 2018 21:04:10 -0000
+Message-Id: <160434485443.22617.9259835822500080309@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/auto-latest
-    old: 6cfffe5826a4e6e376d38545a55d51d1a630b5de
-    new: 0f52a0d7229c1b6a1407dcc3736df5de9f60a51e
-  - ref: refs/heads/master
-    old: 6cfffe5826a4e6e376d38545a55d51d1a630b5de
-    new: 0f52a0d7229c1b6a1407dcc3736df5de9f60a51e
+  - ref: refs/heads/TODO-objtool-seg-fault
+    old: d472e16eba5ba75eefd83db628cebdd92ff09ac9
+    new: 5f10dbe81761361678e6719ba4c81b64ce25b1d6
