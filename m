@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 28 Jan 2018 12:26:28 -0000
-Message-Id: <160434485271.22617.5582555278725867977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Sun, 28 Jan 2018 13:30:55 -0000
+Message-Id: <160434485282.22617.16662302112004755420@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/master
-    old: 5acc29ad70488411d35b22e1c96552e92a7e628e
-    new: dae4fcad54be5558c7ca93a9e88ce2bf609339ca
+  - ref: refs/heads/queue-next
+    old: d848efa772e2c6f49d53bcb2cbfbbb452d71de20
+    new: 3e2c0d0d780a2b6121cd8147d9933cebc99065df
