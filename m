@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sun, 28 Jan 2018 09:12:07 -0000
-Message-Id: <160434485152.22617.3586939120092311176@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 28 Jan 2018 10:07:11 -0000
+Message-Id: <160434485164.22617.1013478436101563243@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/rdma-next
-    old: c0bc4c8d4a21c8f7ceee7b34cc525b0728ffb020
-    new: 6150e1e2b0c2c95f5f76a85a30c37635712b8971
-  - ref: refs/tags/rdma-next-2018-01-28
-    old: 6b6d7b67eaf3b339bab8eeda6d87c4f5340b450c
-    new: 272079cb052f981372b0da8c0326f4a646981e75
+  - ref: refs/heads/locking-urgent-for-linus
+    old: fbe0e839d1e22d88810f3ee3e2f1479be4c0aa4a
+    new: 88f1c87de11a86d839f4ce5313e552d96709b990
