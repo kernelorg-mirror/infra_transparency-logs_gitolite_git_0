@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/wagi/linux-cip-rt
-Date: Sun, 28 Jan 2018 11:15:46 -0000
-Message-Id: <160434485240.22617.14919800150289878552@gitolite.kernel.org>
+Date: Sun, 28 Jan 2018 11:16:49 -0000
+Message-Id: <160434485251.22617.1682337074435464235@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,39 +11,9 @@ service: git-receive-pack
 user: wagi
 repo: pub/scm/linux/kernel/git/wagi/linux-cip-rt
 changes:
-  - ref: refs/heads/linux-4.4.y-cip-rt
-    old: 6c97018d1d4626e21b5233eb28e607e412c79ebe
-    new: 92b397fd34fac354e00f1ffdd51e2121e01a5ee5
-  - ref: refs/tags/v4.4.106
+  - ref: refs/heads/linux-4.4.y-cip-rt-rebase
+    old: a22a308bc88c325bea7344df69802e085013efe6
+    new: 70f103136ad3a2f2e9217f4cc962044691a2a5f8
+  - ref: refs/tags/v4.4.112-cip18-rt11-rebase
     old: 0000000000000000000000000000000000000000
-    new: 80320b715d71cd39be83dfbf4fbdd1a57f8ddd25
-  - ref: refs/tags/v4.4.107
-    old: 0000000000000000000000000000000000000000
-    new: d1b55330131ed19de704bf8d898e28b89e10cb79
-  - ref: refs/tags/v4.4.108
-    old: 0000000000000000000000000000000000000000
-    new: 5b574df31a5e054f8014c2d1faa64d61c3e18437
-  - ref: refs/tags/v4.4.109
-    old: 0000000000000000000000000000000000000000
-    new: 3de2d9aa0652e4d5fb313b87f43bf3116029d887
-  - ref: refs/tags/v4.4.109-cip16
-    old: 0000000000000000000000000000000000000000
-    new: f93d679322ab022ea6bcfe967706a322577e4d1f
-  - ref: refs/tags/v4.4.110
-    old: 0000000000000000000000000000000000000000
-    new: 3046a940912771876ddedbeeaa3cced87886e9bc
-  - ref: refs/tags/v4.4.111
-    old: 0000000000000000000000000000000000000000
-    new: c3a3ec37b5c212f88d4e06a8cdcd096f1a525f96
-  - ref: refs/tags/v4.4.112
-    old: 0000000000000000000000000000000000000000
-    new: 14ea9596124b790e41ee5a8b509d566970445a55
-  - ref: refs/tags/v4.4.112-cip17
-    old: 0000000000000000000000000000000000000000
-    new: f0a5efabc72d91cde6a548402377216f04c50359
-  - ref: refs/tags/v4.4.112-cip18
-    old: 0000000000000000000000000000000000000000
-    new: 966f4368e6048b36bc235b4b21a62cf0e2487193
-  - ref: refs/tags/v4.4.112-cip18-rt11
-    old: 0000000000000000000000000000000000000000
-    new: 027625083cd896d719445eccbed5b5b7a634855d
+    new: 40a6a306badadb9e6ddab766a3b4e1801366cdad
