@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lenb/linux
-Date: Mon, 29 Jan 2018 02:54:48 -0000
-Message-Id: <160434485585.22617.14940548339531805878@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 29 Jan 2018 02:57:46 -0000
+Message-Id: <160434485596.22617.9253185084225689072@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lenb
-repo: pub/scm/linux/kernel/git/lenb/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/turbostat
-    old: 03895828e2477e68a0d6ded8dc9d8161ce59cea6
-    new: 5bbffe1af8b104215cb9d48a135d6753cf7be089
+  - ref: refs/heads/master
+    old: 6b2e2829c11ea677aa97ecfe95d9544aa0208b8c
+    new: 5abe9ead9a8f3217f1479961e778bec60d542c62
