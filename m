@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 29 Jan 2018 18:20:59 -0000
-Message-Id: <160434487030.22617.3985449072323805547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvalo/ath
+Date: Mon, 29 Jan 2018 18:39:43 -0000
+Message-Id: <160434487040.22617.8251622254110188496@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: kvalo
+repo: pub/scm/linux/kernel/git/kvalo/ath
 changes:
-  - ref: refs/heads/topic/rcar-gen3-cpufreq-little-dts
-    old: 86f1c5cd076350a1eed83bf1b8becc79ce46c6d9
-    new: 8c6d9da2a8034beabf0296cec8e242bda139b93a
-  - ref: refs/heads/topic/rcar-gen3-cpufreq-v5
-    old: 2a48db27175d9d0b2d7a68047f3f0eddd929ae0a
-    new: 3e668286aa16644f79156b3058caef7d7773cab4
+  - ref: refs/heads/master-pending
+    old: 1943e069bf72d235e93354b9eee1e7bbe9c65fc2
+    new: 1756f64bc05a7c0df93ac46a3fc94c4dc659255d
+  - ref: refs/heads/pending
+    old: 74e9f654262e77676c477f01ce5a6f27237b2f25
+    new: eabf08af2566d52beb50059cbb66d41d116799ac
