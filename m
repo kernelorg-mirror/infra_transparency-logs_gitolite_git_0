@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Mon, 29 Jan 2018 11:05:53 -0000
-Message-Id: <160434486199.22617.2450421895179656184@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Mon, 29 Jan 2018 11:08:02 -0000
+Message-Id: <160434486209.22617.11929548288896822043@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sudeep.holla
-repo: pub/scm/linux/kernel/git/sudeep.holla/linux
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/for-next/scpi
-    old: afd4189909d6331f9018072f4d1771954f7860ac
-    new: 708636d0838693aa20168f64f7b01619de3b907a
+  - ref: refs/heads/x86-apic-for-linus
+    old: 141d3b1daacd11bdbd6fa74c2b163093e10d17ee
+    new: 03dd604e1d515ca1ab02aaae12162e0a077858e9
