@@ -1,19 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Mon, 29 Jan 2018 10:40:08 -0000
-Message-Id: <160434486090.22617.9561794558691252186@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Mon, 29 Jan 2018 10:52:19 -0000
+Message-Id: <160434486101.22617.10773254962202296066@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/imx/defconfig
-    old: 495a68d74dfe25f8d441e3493ba447fb1ed209f1
-    new: f6761e246a76aa534f56a573bca9faae7ecf6ef5
-  - ref: refs/heads/imx/dt
-    old: 0a4401a400e1bc39ae6709e873aba5421fdbe5cd
-    new: 63c33f6e0b5d7d9405c84187995b0c9548a45f67
+  - ref: refs/heads/master
+    old: 0f63937a55475c0351f74c68bf00927008ea477c
+    new: 33fea30dc2209f9ffae8faa7e683d34734c2e090
+  - ref: refs/tags/v4.15
+    old: 0000000000000000000000000000000000000000
+    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
+  - ref: refs/tags/v4.15-rc9
+    old: 0000000000000000000000000000000000000000
+    new: 7d05020f7ea88483dde607796a072b97611c37f5
+  - ref: refs/tags/v4.15-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9870bc69c9a9974f71b3063efc7d55397359d845
