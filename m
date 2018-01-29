@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/kernel/kexec/kexec-tools
-Date: Mon, 29 Jan 2018 09:04:04 -0000
-Message-Id: <160434485933.22617.18125473393083358331@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 29 Jan 2018 09:15:24 -0000
+Message-Id: <160434485941.22617.304548858392567905@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/utils/kernel/kexec/kexec-tools
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/master
-    old: ef942a372619c34a8fdf7ac52af0e999877c8d87
-    new: 060eee589dd1499465ec8dae099824e81331b51a
+  - ref: refs/heads/m68k-v4.15
+    old: 0000000000000000000000000000000000000000
+    new: db72f0014b5c3af44b1fe0b34869fe9579b01616
