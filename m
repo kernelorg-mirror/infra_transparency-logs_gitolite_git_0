@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Mon, 29 Jan 2018 17:21:49 -0000
-Message-Id: <160434486865.22617.17566408651412584325@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
+Date: Mon, 29 Jan 2018 17:26:15 -0000
+Message-Id: <160434486876.22617.3331083287103715079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: peterz
+repo: pub/scm/linux/kernel/git/peterz/queue
 changes:
-  - ref: refs/heads/topic/rcar-gen3-cpufreq-v5
-    old: 0000000000000000000000000000000000000000
-    new: 3d6ee6cbc083ea8c77518f0426604faa1dabeb59
-  - ref: refs/heads/topic/rcar-gen3-z-clk-v5
-    old: 0000000000000000000000000000000000000000
-    new: 71aee78f52de8668924144afb22bb94065e4c9d4
-  - ref: refs/heads/topic/rcar-gen3-cpufreq-little-dts
-    old: 0000000000000000000000000000000000000000
-    new: 75f5ed3823f4cc491410bb7bd82956d056248411
+  - ref: refs/heads/x86/pti
+    old: 64e16720ea0879f8ab4547e3b9758936d483909b
+    new: ec32f8ca2b89377b35bc8a2ae8c4c4d072e95653
