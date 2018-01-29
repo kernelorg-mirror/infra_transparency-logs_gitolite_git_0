@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/will/kvmtool
-Date: Mon, 29 Jan 2018 15:15:00 -0000
-Message-Id: <160434486670.22617.6311189980166526850@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Mon, 29 Jan 2018 15:15:12 -0000
+Message-Id: <160434486680.22617.11662472522033101118@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: will
-repo: pub/scm/linux/kernel/git/will/kvmtool
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: d7cfdc1739d54e8a52e2ec69a7df746178b3d490
-    new: a508ea95f954da77d87f1a5d6ee1d38b7b964a76
+  - ref: refs/heads/xfs-4.16-merge
+    old: 75d4a13b1f6163340e1695bc487ff7fcdc6bc965
+    new: f0650c8251c6c0dc17bf97177dd4f56914468a51
+  - ref: refs/tags/xfs-4.16-merge-4
+    old: 0000000000000000000000000000000000000000
+    new: a7bc577af5c04c6d4e750520782a6da752b7b5b4
