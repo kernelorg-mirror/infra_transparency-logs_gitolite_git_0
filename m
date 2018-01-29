@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Mon, 29 Jan 2018 11:01:05 -0000
-Message-Id: <160434486142.22617.6671514580851745743@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 29 Jan 2018 11:01:56 -0000
+Message-Id: <160434486150.22617.2454926921908275057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/heads/sched-core-for-linus
-    old: 765cc3a4b224e22bf524fabe40284a524f37cdd0
-    new: 07881166a892fa4908ac4924660a7793f75d6544
+  - ref: refs/heads/for-list/arm_mhu_doorbell
+    old: 71bde88c8219656088d3c68d91216a6e480baff3
+    new: d172af3e19d6f59b0fe173cdd078625136d7664f
