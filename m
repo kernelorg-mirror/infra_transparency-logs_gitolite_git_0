@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Mon, 29 Jan 2018 19:33:22 -0000
-Message-Id: <160434487237.22617.16226396513115401084@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rseq/linux-rseq
+Date: Mon, 29 Jan 2018 19:33:34 -0000
+Message-Id: <160434487244.22617.4349287911461337806@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mdesnoyers
+repo: pub/scm/linux/kernel/git/rseq/linux-rseq
 changes:
-  - ref: refs/heads/master
-    old: 40ca54e3a686f13117f3de0c443f8026dadf7c44
-    new: 30e948a37839c633d18f6c4cf8a212912ba9449c
+  - ref: refs/heads/membarrier/dev
+    old: 7fcb52731ef201faa0c6ee58817b80752f0ee8f7
+    new: 04e4ffa593e410090c3a34e50d4c8082e11936af
