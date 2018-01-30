@@ -1,67 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Tue, 30 Jan 2018 16:57:36 -0000
-Message-Id: <160434488426.22617.17641803037136638578@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Tue, 30 Jan 2018 17:03:03 -0000
+Message-Id: <160434488436.22617.1104919991978984057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/fix/imx
-    old: d593574aff0ab846136190b1729c151c736727ec
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/fix/sh-msiof
-    old: 89434c3c35081439627baa2225622d5bd12242fe
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/a3700
-    old: 34b1fcaeb21de2a64004a95a1dc52d7e9998b733
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/atmel
-    old: a9889ed62d06ec76f41492ebdc6cc6538e761e3e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/bcm53xx
-    old: 3a41092709a14c8efc84571deacc95a24b7fd6b3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/davinci
-    old: 87248dc79236575908568810a61e0953f738516f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/dw
-    old: 993181e151311936d7a343fccd6cc4cebe83ad81
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/fsl-dspi
-    old: 230c08b2acf65863ac5905ea1fa93106bdd20af3
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/imx
-    old: 8197f489f4c4398391746a377c10501076b05168
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/jcore
-    old: 16eab16ef9382704ff12c68ef52d62c68219cbb9
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/meson
-    old: a5db27c00da37654ba518b814925d4e9cd05259c
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/orion
-    old: 479c03a7173d07b2967f9b521159271543d99e2f
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/pxa2xx
-    old: a885eebc1b062c6a6a925db85828108779fb0e62
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/s3c64xx
-    old: 78b5d705b51bc175fb67e4f5209f55e5ec581eec
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sh-msiof
-    old: c99182f73cce7926c623b5c1c0ff0b7954ac8d81
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sirf
-    old: 9e327ce71f3894e7e6b57f5c15a0dfa5be79f44e
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/sun6i
-    old: 2d9bbd02c54094ceffa555143b0d68cd06504d63
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/heads/topic/xilinx
-    old: a094c2fa093cf7fd0fe23d15cc2abca4083c6a45
-    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/master
+    old: d8a5b80568a9cb66810e75b182018e9edb68e8ff
+    new: 6304672b7f0a5c010002e63a075160856dc4f88d
