@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 30 Jan 2018 15:01:58 -0000
-Message-Id: <160434488227.22617.15790062308044853269@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Tue, 30 Jan 2018 15:01:51 -0000
+Message-Id: <160434488235.22617.1141701543309368228@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/gmsl/base-fosdem
-    old: cc10b3b380eb86b05d7db907b37958970338ab3c
-    new: 79a6104a381854fd53ad2ad2a07730588d9a9e9a
+  - ref: refs/heads/queue-next
+    old: febe4c25d26b29a28d1fcec825769794a651581c
+    new: 7a3ced819a16b86eb1557b905df7f7edaffbf2a8
