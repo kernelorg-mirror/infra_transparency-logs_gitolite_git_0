@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
-Date: Tue, 30 Jan 2018 12:44:12 -0000
-Message-Id: <160434488016.22617.1067609496523798029@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Tue, 30 Jan 2018 13:09:49 -0000
+Message-Id: <160434488026.22617.12454605578510635252@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/temp-for-v4.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: dc003139a8aea3c7ae864c7ce0025f0547c9b037
+  - ref: refs/heads/master
+    old: 9542be9a05e5c19338cb4e88ac149aa83a9311af
+    new: b26334d9a07bfb99684687633287124c673f15cf
