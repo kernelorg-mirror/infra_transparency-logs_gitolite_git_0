@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Tue, 30 Jan 2018 23:23:57 -0000
-Message-Id: <160434488967.22617.3405348318636990124@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/josef/btrfs-next
+Date: Tue, 30 Jan 2018 23:25:06 -0000
+Message-Id: <160434488977.22617.17851668397145760819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: josef
+repo: pub/scm/linux/kernel/git/josef/btrfs-next
 changes:
-  - ref: refs/heads/gmsl/base-fosdem
-    old: e54171139d52112103a90afba356fdd0223ed310
-    new: 1bf61f0dc995209b46098320734aae5791d7e77c
+  - ref: refs/heads/current-work
+    old: 0000000000000000000000000000000000000000
+    new: 055b23681aedfe6c6a9da010a57b3d6d9167f882
