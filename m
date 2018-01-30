@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/iproute2
-Date: Tue, 30 Jan 2018 15:27:08 -0000
-Message-Id: <160434488274.22617.10708396717277658044@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Tue, 30 Jan 2018 15:32:39 -0000
+Message-Id: <160434488281.22617.680282788542090877@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/iproute2
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/dev-queue
-    old: 36c1d2383a5ffa29392bc6b0b1514e897cb3f194
-    new: 1e24e773f14419de85b0766048a5394f86ee5a66
+  - ref: refs/heads/master
+    old: 2afbcec5612fdb6fe95244c0d5ab412fb6776e00
+    new: 900d77e419223672f553ae46b743a041d90fa207
