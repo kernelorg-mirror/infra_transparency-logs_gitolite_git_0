@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Tue, 30 Jan 2018 05:23:25 -0000
-Message-Id: <160434487759.22617.16854633688795143326@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
+Date: Tue, 30 Jan 2018 08:25:17 -0000
+Message-Id: <160434487767.22617.4746222427150393452@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/backport-iwlwifi
 changes:
   - ref: refs/heads/master
-    old: 5f746ff40bf13fa7e24c16b67387c80d289bdc4c
-    new: adbc9f27e6412aaae61291575352d4561b85bc45
-  - ref: refs/tags/next-20180130
-    old: 0000000000000000000000000000000000000000
-    new: 268f95024d8367c851b272fa178d41c8d132ffa9
-  - ref: refs/tags/v4.15
-    old: 0000000000000000000000000000000000000000
-    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
+    old: ce53031780dfc8feebe2bade32f203cb25b886a2
+    new: 0c460de6c847e5cef421dfde368e010c1e0f906f
