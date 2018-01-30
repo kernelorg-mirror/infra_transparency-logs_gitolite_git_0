@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/snitzer/linux
-Date: Tue, 30 Jan 2018 21:58:08 -0000
-Message-Id: <160434488774.22617.1634730870212922525@gitolite.kernel.org>
+Date: Tue, 30 Jan 2018 21:58:20 -0000
+Message-Id: <160434488785.22617.510919436320906392@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: snitzer
 repo: pub/scm/linux/kernel/git/snitzer/linux
 changes:
-  - ref: refs/heads/block-4.16
-    old: fc7e7e9d02dec196a38cff26f412cd901c78c26c
-    new: d7a2a81304c4c6fd2c38f959a028c1c9b3fe0491
+  - ref: refs/heads/dm-4.16
+    old: f20426056f2eba3f0379779f0a75722e41bc28da
+    new: 9614e2ba9161c7f5419f4212fa6057d2a65f6ae6
