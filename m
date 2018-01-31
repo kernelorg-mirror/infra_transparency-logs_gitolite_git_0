@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
-Date: Wed, 31 Jan 2018 17:58:35 -0000
-Message-Id: <160434490363.22617.572539262499560612@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Wed, 31 Jan 2018 18:03:13 -0000
+Message-Id: <160434490370.22617.17245956850708241177@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/scsi
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/fixes
-    old: c9f926000fe3b84135a81602a9f7e63a6a7898e2
-    new: f5572475e999a1e9cd44f8704023a815f611d377
+  - ref: refs/heads/master
+    old: 3da90b159b146672f830bcd2489dd3a1f4e9e089
+    new: 5a87e37ee0943afe11504299e4b87d2e4d8d88d5
