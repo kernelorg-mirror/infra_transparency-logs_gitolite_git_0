@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Wed, 31 Jan 2018 17:34:17 -0000
-Message-Id: <160434490290.22617.10586207691795732241@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 31 Jan 2018 17:37:47 -0000
+Message-Id: <160434490298.22617.15728695354832317862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jgg
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/for-next
-    old: b5fa635aab8f0d39a824c01991266a6d06f007fb
-    new: e7996a9a77fc669387da43ff4823b91cc4872bd0
+  - ref: refs/tags/scsi-misc
+    old: 2db1de68e6300c2a8579db99d91415dd5cb0807a
+    new: ff718cd988b1b7495910400ac181ee15193f1296
