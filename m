@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/livepatching
-Date: Wed, 31 Jan 2018 15:37:06 -0000
-Message-Id: <160434490102.22617.16496508586536723504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 31 Jan 2018 15:38:16 -0000
+Message-Id: <160434490109.22617.15202265114367984028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/livepatching
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-linus
-    old: 9b5664961713b835a2d47ca90efdf4e4bf3817ad
-    new: d05b695c25bf0d704c74e0e1375de893531b9424
+  - ref: refs/heads/dev-queue
+    old: 4003a23ee1e44453c35651b361aab2805347fe88
+    new: 4698a5aa58c51ceb161045e4751b271e3f333564
