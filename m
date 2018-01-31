@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 31 Jan 2018 14:26:56 -0000
-Message-Id: <160434489946.22617.10522700591636222701@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-hsi
+Date: Wed, 31 Jan 2018 14:45:49 -0000
+Message-Id: <160434489954.22617.15000846411403039834@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-hsi
 changes:
-  - ref: refs/heads/master
-    old: 5fe7ca9b65904ec815e80c41cc4b760188e054fd
-    new: 91269b198bd1487284c457ecb43d3fede993bb48
+  - ref: refs/tags/hsi-for-4.16
+    old: 0000000000000000000000000000000000000000
+    new: 94cd142529d14c17067c739a492be5c9287826fb
