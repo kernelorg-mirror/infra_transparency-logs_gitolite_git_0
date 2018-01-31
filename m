@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/audit
-Date: Wed, 31 Jan 2018 09:17:05 -0000
-Message-Id: <160434489462.22617.12636747873458513100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Wed, 31 Jan 2018 09:18:18 -0000
+Message-Id: <160434489469.22617.6428487095571455069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pcmoore
-repo: pub/scm/linux/kernel/git/pcmoore/audit
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/stable-4.16
+  - ref: refs/tags/kvm-arm-for-v4.16
     old: 0000000000000000000000000000000000000000
-    new: 42d5e37654e4cdb9fb2e2f3ab30045fee35c42d8
+    new: b146cc1ef4735ba2117c2b7ec1acbd59754f5df1
