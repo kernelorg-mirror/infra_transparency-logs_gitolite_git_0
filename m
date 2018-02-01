@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/sparc-next
-Date: Thu, 01 Feb 2018 21:08:02 -0000
-Message-Id: <160434493137.22617.9422055283376719013@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Thu, 01 Feb 2018 21:11:36 -0000
+Message-Id: <160434493144.22617.11338566744092544042@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/sparc-next
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/tags/v4.15
-    old: 0000000000000000000000000000000000000000
-    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
+  - ref: refs/heads/iversion
+    old: 400c4dd7217bf66403b5ba5638f8c27fa2bc6ac7
+    new: bec5a1426bb8c395255dc8f933eca76a515b573f
