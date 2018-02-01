@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Thu, 01 Feb 2018 18:38:18 -0000
-Message-Id: <160434492911.22617.4123247207205846112@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ethtool/ethtool
+Date: Thu, 01 Feb 2018 18:39:06 -0000
+Message-Id: <160434492920.22617.4139413832627187425@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: linville
+repo: pub/scm/network/ethtool/ethtool
 changes:
-  - ref: refs/heads/for-next
-    old: 8b14b848d030bd2f10ef483eee609bb80f891736
-    new: 7ac07fdaf840f9b141c6d5c286805107227c0e68
+  - ref: refs/tags/v4.15
+    old: 0000000000000000000000000000000000000000
+    new: 89b02c9e435d1891d6dc1e765775a6d0bbd41307
