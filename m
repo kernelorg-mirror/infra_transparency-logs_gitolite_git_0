@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 01 Feb 2018 10:06:50 -0000
-Message-Id: <160434491985.22617.8039631327057412478@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhocko/mm
+Date: Thu, 01 Feb 2018 10:07:02 -0000
+Message-Id: <160434491995.22617.3376650508376870641@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: mhocko
+repo: pub/scm/linux/kernel/git/mhocko/mm
 changes:
-  - ref: refs/heads/gmsl/base-fosdem
-    old: 4d7f934a3b3cedebd92820173e75998de44c5ee4
-    new: 7852bd09b3c4ab3ce9fe0253a92e2bad5eaaf189
+  - ref: refs/tags/mmotm-2018-01-31-16-51
+    old: 0000000000000000000000000000000000000000
+    new: 9cd676e8e6307400f16253220c058ad1db6e41cf
