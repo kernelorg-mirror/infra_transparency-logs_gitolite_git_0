@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Thu, 01 Feb 2018 18:36:52 -0000
-Message-Id: <160434492904.22617.5817418334641625582@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+Date: Thu, 01 Feb 2018 18:38:18 -0000
+Message-Id: <160434492911.22617.4123247207205846112@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: rpeterso
+repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
 changes:
-  - ref: refs/heads/jd/curve-precomp
-    old: 534dd08fc950dd129891ae3feedff035493308f9
-    new: 49faa8342cc6d06fb4ba7ec97e88d1b6e5ac0dee
+  - ref: refs/heads/for-next
+    old: 8b14b848d030bd2f10ef483eee609bb80f891736
+    new: 7ac07fdaf840f9b141c6d5c286805107227c0e68
