@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 01 Feb 2018 22:29:02 -0000
-Message-Id: <160434493392.22617.16691399645249574479@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Thu, 01 Feb 2018 22:33:53 -0000
+Message-Id: <160434493399.22617.2127535853395321136@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/master
-    old: 34b1cf60abb06fa79d5f8e56f1def843dbf91888
-    new: ab486bc9a591689f3ac2b6ebc072309371f8f451
+  - ref: refs/heads/v4.17/integ
+    old: c019f6b32684e0192024011f91f0cfdc199cafd0
+    new: 0000000000000000000000000000000000000000
