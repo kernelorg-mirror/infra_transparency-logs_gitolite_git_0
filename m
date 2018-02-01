@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwessel/kgdb
-Date: Thu, 01 Feb 2018 03:31:51 -0000
-Message-Id: <160434491653.22617.9073730693496810101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 01 Feb 2018 03:32:12 -0000
+Message-Id: <160434491673.22617.16983394797250311793@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwessel
-repo: pub/scm/linux/kernel/git/jwessel/kgdb
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/kgdb-next
-    old: f1426e70698c8033ee2d360ee5712e462ac86fdd
-    new: 40b90efeae9be8702d387dbcbb3aadc57033d4db
+  - ref: refs/tags/v4.15
+    old: 0000000000000000000000000000000000000000
+    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
