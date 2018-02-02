@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Fri, 02 Feb 2018 20:31:49 -0000
-Message-Id: <160434494696.22617.16435708979420049956@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Fri, 02 Feb 2018 20:38:39 -0000
+Message-Id: <160434494706.22617.5347274020146550862@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/fix
-    old: 989b45960fda3e478899d79c842609cb0e31bbd3
-    new: 04f780c004992e8cadc36549435a3a596347f93d
+  - ref: refs/heads/master
+    old: 8c1b175b8bd4f8f5cfb74fe9e9a443d9d5dcc25b
+    new: fc9fe34ba032e8d55e83ca86f14373122ece80bc
