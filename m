@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 02 Feb 2018 16:05:25 -0000
-Message-Id: <160434494482.22617.8793343895119485754@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
+Date: Fri, 02 Feb 2018 16:42:52 -0000
+Message-Id: <160434494489.22617.9408616818914612536@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: agruen
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: zx2c4
+repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
 changes:
-  - ref: refs/heads/iomap-write
-    old: 81758290867f369ce2859c8dd70e5a80f9f8653d
-    new: 2e3fc248cb301a87bad83b5393d00cc13ac49c88
+  - ref: refs/heads/jd/curve-precomp
+    old: 253766a0bca99887759f30c4a25089407f84ba96
+    new: f5424a020b9c4b65c2456b476d901bad79472f25
