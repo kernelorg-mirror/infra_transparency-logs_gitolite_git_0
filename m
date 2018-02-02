@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ieee1394/linux1394
-Date: Fri, 02 Feb 2018 13:32:47 -0000
-Message-Id: <160434494335.22617.2842296653177455334@gitolite.kernel.org>
+Subject: post-receive: pub/scm/bluetooth/bluez
+Date: Fri, 02 Feb 2018 13:44:48 -0000
+Message-Id: <160434494343.22617.9619602808059303032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: stefanr
-repo: pub/scm/linux/kernel/git/ieee1394/linux1394
+user: janc
+repo: pub/scm/bluetooth/bluez
 changes:
-  - ref: refs/tags/firewire-updates
-    old: 0000000000000000000000000000000000000000
-    new: bd60d03f19a538b780022d34866a396ac0ee3d25
+  - ref: refs/heads/master
+    old: a7d4f3f8b8a6064716b360641b886393870a65c6
+    new: 6832af9f7c69a8ec948b085d73396525f92a181d
