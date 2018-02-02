@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec
-Date: Fri, 02 Feb 2018 08:45:06 -0000
-Message-Id: <160434494000.22617.3121499015094568473@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 02 Feb 2018 09:01:03 -0000
+Message-Id: <160434494011.22617.2902501661466725220@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/testing
-    old: 545d8ae7affff7fb4f8bfd327c7c7790056535c4
-    new: 19d7df69fdb2636856dc8919de72fc1bf8f79598
+  - ref: refs/tags/usb-4.16-rc1
+    old: c32d4318e9cc0ee41569bd833f3ab9325eef352c
+    new: 0000000000000000000000000000000000000000
