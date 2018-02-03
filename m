@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Sat, 03 Feb 2018 17:06:28 -0000
-Message-Id: <160434495434.22617.11892492426617648233@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sat, 03 Feb 2018 19:15:39 -0000
+Message-Id: <160434495447.22617.2309241920463699356@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/tags/v4.15.1
+  - ref: refs/heads/test/clearreg
     old: 0000000000000000000000000000000000000000
-    new: bade8812a631ed0e66043326e35f8b6e1ea68e9b
+    new: 740c392cf7202f1eb7bd0c023380cd36fa95c7e5
