@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Sat, 03 Feb 2018 19:15:39 -0000
-Message-Id: <160434495447.22617.2309241920463699356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Sat, 03 Feb 2018 20:39:01 -0000
+Message-Id: <160434495454.22617.9503521235718423407@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/test/clearreg
-    old: 0000000000000000000000000000000000000000
-    new: 740c392cf7202f1eb7bd0c023380cd36fa95c7e5
+  - ref: refs/heads/master
+    old: b89e32ccd1be92a3643df3908d3026b09e271616
+    new: 23c35f48f5fbe33f68904138b23fee64df7d2f0f
