@@ -1,70 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jdelvare/staging
-Date: Sat, 03 Feb 2018 10:28:26 -0000
-Message-Id: <160434495187.22617.1665940436551773579@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Sat, 03 Feb 2018 10:31:52 -0000
+Message-Id: <160434495200.22617.4109048808939336986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jdelvare
-repo: pub/scm/linux/kernel/git/jdelvare/staging
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/v4.14
-    old: 0000000000000000000000000000000000000000
-    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
-  - ref: refs/tags/v4.14-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 9a7101adf0fbde19a069b6ebca1dde8954daef29
-  - ref: refs/tags/v4.14-rc2
-    old: 0000000000000000000000000000000000000000
-    new: eab260db417449f5c6500319c9d2f3fc33087051
-  - ref: refs/tags/v4.14-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fe3de06298537055613b96424db9ede87266cd7c
-  - ref: refs/tags/v4.14-rc4
-    old: 0000000000000000000000000000000000000000
-    new: f82861df06a7d05108bc837aecfed97534784929
-  - ref: refs/tags/v4.14-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 6653fe5d1e2bf528bde9b86658eb31ab039ad60b
-  - ref: refs/tags/v4.14-rc6
-    old: 0000000000000000000000000000000000000000
-    new: cbbcc7e4ec6e68930eb608960dae4159d5aaa0a3
-  - ref: refs/tags/v4.14-rc7
-    old: 0000000000000000000000000000000000000000
-    new: 0242b86da86562ca68d816dc7a7ebb6dafff0fe5
-  - ref: refs/tags/v4.14-rc8
-    old: 0000000000000000000000000000000000000000
-    new: b60ed69f0d467074fba635278de2df54daf43d3b
-  - ref: refs/tags/v4.15
-    old: 0000000000000000000000000000000000000000
-    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
-  - ref: refs/tags/v4.15-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 2fd4bf77c3d8ccceaf6bdaa507ee4cf94e1a2ca5
-  - ref: refs/tags/v4.15-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 9f92a4865a74b206034b1358b226a1237ad7e6c9
-  - ref: refs/tags/v4.15-rc3
-    old: 0000000000000000000000000000000000000000
-    new: fa0dd402a43dd6a02af9f3b8690bc1c9d4090a26
-  - ref: refs/tags/v4.15-rc4
-    old: 0000000000000000000000000000000000000000
-    new: e0e0c107ce60c16ec503033024744889ebd8f9d5
-  - ref: refs/tags/v4.15-rc5
-    old: 0000000000000000000000000000000000000000
-    new: 624b3b85d15a7e77a5e49f9496e42878cbb3bc8e
-  - ref: refs/tags/v4.15-rc6
-    old: 0000000000000000000000000000000000000000
-    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
-  - ref: refs/tags/v4.15-rc7
-    old: 0000000000000000000000000000000000000000
-    new: e43ec6ccc6aa9628bf2563eec17b9ce8ba9b30f7
-  - ref: refs/tags/v4.15-rc8
-    old: 0000000000000000000000000000000000000000
-    new: 9870bc69c9a9974f71b3063efc7d55397359d845
-  - ref: refs/tags/v4.15-rc9
-    old: 0000000000000000000000000000000000000000
-    new: 7d05020f7ea88483dde607796a072b97611c37f5
+  - ref: refs/heads/imx/dt
+    old: 0e0493075ea4dd3402adf6b081144ab7e22017f7
+    new: 9401c2b6d902241afaeb8fa04b72b67628f34615
+  - ref: refs/heads/imx/soc
+    old: 5ccd549acb2bd2162b5f27a1f0a3383d741f63b2
+    new: 5b69dfbf79274168666e11165cf6cb394d1dc738
