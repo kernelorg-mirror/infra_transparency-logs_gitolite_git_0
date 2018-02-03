@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
-Date: Sat, 03 Feb 2018 16:40:32 -0000
-Message-Id: <160434495363.22617.2662957107003303249@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tytso/ext4
+Date: Sat, 03 Feb 2018 16:51:08 -0000
+Message-Id: <160434495374.22617.669380278309292032@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable
+user: tytso
+repo: pub/scm/linux/kernel/git/tytso/ext4
 changes:
-  - ref: refs/tags/v4.14.17
-    old: 0000000000000000000000000000000000000000
-    new: d8acf0314ed3903984c306b0f7723ba3c7f991a9
+  - ref: refs/tags/ext4_for_linus
+    old: 1e2e712d9654abef11eb47d65a7317780fdc9c29
+    new: 0000000000000000000000000000000000000000
