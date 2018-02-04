@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Sun, 04 Feb 2018 19:55:29 -0000
-Message-Id: <160434495906.22617.4149044222866910190@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/brodo/pcmcia
+Date: Sun, 04 Feb 2018 20:21:19 -0000
+Message-Id: <160434495913.22617.9662663251372834486@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: brodo
+repo: pub/scm/linux/kernel/git/brodo/pcmcia
 changes:
-  - ref: refs/heads/master
-    old: 64b28683deba132f301d1cecfc25c32e295f53a1
-    new: 35277995e17919ab838beae765f440674e8576eb
+  - ref: refs/heads/pcmcia-rfc
+    old: 0000000000000000000000000000000000000000
+    new: d3fdd701248290b511683ff8d348073295f07833
