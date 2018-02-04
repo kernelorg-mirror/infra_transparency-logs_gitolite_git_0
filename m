@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brodo/pcmcia
-Date: Sun, 04 Feb 2018 20:21:19 -0000
-Message-Id: <160434495913.22617.9662663251372834486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 04 Feb 2018 20:29:57 -0000
+Message-Id: <160434495923.22617.13443486893319378977@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brodo
-repo: pub/scm/linux/kernel/git/brodo/pcmcia
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/pcmcia-rfc
-    old: 0000000000000000000000000000000000000000
-    new: d3fdd701248290b511683ff8d348073295f07833
+  - ref: refs/heads/auto-latest
+    old: 984a1a37fd947dd3fd763e7f52cab7577ffa30a9
+    new: 0b4368acd659c70c3d98f6f8d4405b1a11b4c7b8
