@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 05 Feb 2018 15:23:06 -0000
-Message-Id: <160434496479.22617.8864785508291243535@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/quota/quota-tools
+Date: Mon, 05 Feb 2018 15:30:13 -0000
+Message-Id: <160434496490.22617.12705788998729613819@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jack
+repo: pub/scm/utils/quota/quota-tools
 changes:
-  - ref: refs/heads/for-linus
-    old: 56821b5652e2228ba875b72c73f4d8450b63e032
-    new: 47a65f2f705a69cf9b87adb005a0b6ef306627db
-  - ref: refs/heads/for-next
-    old: 56821b5652e2228ba875b72c73f4d8450b63e032
-    new: 8639e3c4986935577c58e006e90bc6fc06cc462d
+  - ref: refs/heads/master
+    old: 1806ee01060d363beac01fda28c613ab27dbc4df
+    new: b9525abadba082073e20e54ee7ad2423fc1ae6a8
