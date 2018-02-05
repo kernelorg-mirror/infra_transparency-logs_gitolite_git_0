@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/net-queue
-Date: Mon, 05 Feb 2018 19:07:18 -0000
-Message-Id: <160434496933.22617.1385523315330815943@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 05 Feb 2018 19:34:27 -0000
+Message-Id: <160434496945.22617.461199103153470354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jkirsher
-repo: pub/scm/linux/kernel/git/jkirsher/net-queue
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/dev-queue
-    old: 479b90797b4500fc88a953dade5af125989f201e
-    new: b8a518f09340bc0060d05823fae72b027b4c65e5
+  - ref: refs/heads/f26
+    old: a4879bc6d9662ea9e1b7acd941591cdb0ceb45fd
+    new: 3bb7a471e6ff97de62bb74537fc34991647b9791
+  - ref: refs/tags/kernel-4.14.17-200.fc26
+    old: 0000000000000000000000000000000000000000
+    new: 3bb7a471e6ff97de62bb74537fc34991647b9791
