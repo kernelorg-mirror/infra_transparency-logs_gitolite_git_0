@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Mon, 05 Feb 2018 13:45:57 -0000
-Message-Id: <160434496384.22617.11241768704729765174@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Mon, 05 Feb 2018 13:52:15 -0000
+Message-Id: <160434496394.22617.232935709364916948@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/mmc-v4.16-2
-    old: 0000000000000000000000000000000000000000
-    new: 239eb060b5c093a5ef2342cf0da3e3f7a13b7782
+  - ref: refs/heads/kbuild
+    old: 5d98fbf3455958fad569cc1d76e989a4eb2c2552
+    new: 1b9eda2e4892cb373c7d4cf23439f357c8739e27
