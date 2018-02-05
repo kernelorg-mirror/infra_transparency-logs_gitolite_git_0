@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Mon, 05 Feb 2018 18:35:31 -0000
-Message-Id: <160434496884.22617.10717210559351092090@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Mon, 05 Feb 2018 18:39:00 -0000
+Message-Id: <160434496891.22617.13668415616228979113@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/watchdog-v4.16
+  - ref: refs/heads/f27
+    old: 48360bdd19168560e350d3908ffdc0408c175f2f
+    new: 2b8143f068428a6aad94f5be23292e7d094f4b03
+  - ref: refs/tags/kernel-4.14.17-300.fc27
     old: 0000000000000000000000000000000000000000
-    new: 592a547adf686dbec7687e816ecdf9101fe227f5
-  - ref: refs/tags/watchdog-for-linus-v4.16
-    old: 0000000000000000000000000000000000000000
-    new: ba4dceecdf82fdbeea1492c9a82299c5b6ec5cc9
+    new: 2b8143f068428a6aad94f5be23292e7d094f4b03
