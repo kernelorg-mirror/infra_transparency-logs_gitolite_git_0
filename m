@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Mon, 05 Feb 2018 15:59:53 -0000
-Message-Id: <160434496515.22617.10389774762714219729@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/colyli/bcache-patches
+Date: Mon, 05 Feb 2018 16:04:27 -0000
+Message-Id: <160434496523.22617.5806244373659482461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: colyli
+repo: pub/scm/linux/kernel/git/colyli/bcache-patches
 changes:
-  - ref: refs/heads/wip/dl-for-next
-    old: e9d1e389273aac7fc50c53f0d4492dc190185882
-    new: 03ecdd2dcf39834ff2b012a8b29168d7076da84a
+  - ref: refs/heads/master
+    old: dcc1da5ab0d2ea18f2f5e5dd769047fcc9c0bb43
+    new: efff8da279e868e6a9d9c96afdd2fca5c31bbdba
