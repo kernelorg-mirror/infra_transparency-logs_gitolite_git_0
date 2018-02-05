@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 05 Feb 2018 17:13:52 -0000
-Message-Id: <160434496549.22617.8742828781979700794@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vgupta/arc
+Date: Mon, 05 Feb 2018 17:16:46 -0000
+Message-Id: <160434496558.22617.3590692038130842416@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: vgupta
+repo: pub/scm/linux/kernel/git/vgupta/arc
 changes:
-  - ref: refs/heads/arm64/acpi-pmu-lockdep
-    old: f9105fc9413222dc493b947a42a9359596ec64c2
-    new: a194492fd0467a9150c93ddb681f53abd6bd95b6
+  - ref: refs/heads/for-curr
+    old: a46f24acf8bce70b5fdd6774793d121e54b99e97
+    new: 827cc2fa024dd6517d62de7a44c7b42f32af371b
