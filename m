@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Tue, 06 Feb 2018 20:23:50 -0000
-Message-Id: <160434497975.22617.681586702153146257@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Tue, 06 Feb 2018 20:34:45 -0000
+Message-Id: <160434497982.22617.10353200122909194516@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/perf-urgent-for-linus
-    old: efe951d3de9141626a494bcb1efb0650eaef6491
-    new: 59410f5ac70a0949a6f06ba43eecb8f99be31291
+  - ref: refs/heads/master
+    old: b31579b2e4b669d34a9ccdaf0061799860b17506
+    new: eae38593dd599198284199d0b75f7219cb92697d
