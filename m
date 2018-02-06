@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
-Date: Tue, 06 Feb 2018 16:22:43 -0000
-Message-Id: <160434497786.22617.669009374538095245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Tue, 06 Feb 2018 16:25:07 -0000
+Message-Id: <160434497792.22617.6244117827412273251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dinguyen
-repo: pub/scm/linux/kernel/git/dinguyen/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/socfpga_stratix10_clocks_v3
-    old: a7b874cb1cc2866b563eace07620ce770235f172
-    new: 60fef040a15483b3b5cad12c0eb8521f90104c47
+  - ref: refs/heads/master
+    old: a56c69803f5a2c1cab0228cf1aebf76821ace965
+    new: a3276892db7a588bedc33168e502572008f714a9
