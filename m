@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Wed, 07 Feb 2018 00:01:18 -0000
-Message-Id: <160434498194.22617.5135856664717519802@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Wed, 07 Feb 2018 00:21:15 -0000
+Message-Id: <160434498205.22617.15217236184794057192@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/master
-    old: 992cfc7c5d105094da7c21c9c74d97ac26bb1e56
-    new: b408c5b04f82fe4e20bceb8e4f219453d4f21f02
+  - ref: refs/heads/kbuild
+    old: 1b9eda2e4892cb373c7d4cf23439f357c8739e27
+    new: 0a5f41767444cc3b4fc5573921ab914b4f78baaa
