@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Wed, 07 Feb 2018 17:31:27 -0000
-Message-Id: <160434499015.22617.538208371665980778@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Wed, 07 Feb 2018 17:32:14 -0000
+Message-Id: <160434499025.22617.8224519436232350712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: 0c5b9b5d9adbad4b60491f9ba0d2af38904bb4b9
-    new: d8a5b80568a9cb66810e75b182018e9edb68e8ff
+    old: fc9fe34ba032e8d55e83ca86f14373122ece80bc
+    new: d450b25b07dc27356a8875b4219b639b286a460e
