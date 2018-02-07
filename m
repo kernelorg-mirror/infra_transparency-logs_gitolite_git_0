@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
-Date: Wed, 07 Feb 2018 06:58:45 -0000
-Message-Id: <160434498409.22617.5715281956951532836@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 07 Feb 2018 08:20:32 -0000
+Message-Id: <160434498420.22617.8571545831555823719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geert
-repo: pub/scm/linux/kernel/git/geert/linux-m68k
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/no-dma-compile-testing
-    old: 0000000000000000000000000000000000000000
-    new: 20587db03193f3e66e48fc5a68061d56a32e44aa
+  - ref: refs/heads/misc-base
+    old: 4fbd8d194f06c8a3fd2af1ce560ddb31f7ec8323
+    new: a2390348c19d0819d525d375414a7cfdacb51a68
