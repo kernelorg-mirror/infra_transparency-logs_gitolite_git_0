@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Wed, 07 Feb 2018 17:03:13 -0000
-Message-Id: <160434498992.22617.11018356878928863605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Wed, 07 Feb 2018 17:30:07 -0000
+Message-Id: <160434499003.22617.16024958755257309522@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: e237f98a9c134c3d600353f21e07db915516875b
-    new: a2e5790d841658485d642196dbb0927303d6c22f
+  - ref: refs/tags/next-20170731
+    old: 0000000000000000000000000000000000000000
+    new: 35306f15b70fbce56925f346b39a13c7be1cd794
+  - ref: refs/tags/priv-1.7
+    old: 0000000000000000000000000000000000000000
+    new: fbd360e9deaa20bf668db5961af66fa80aea3a7c
+  - ref: refs/tags/riscv-for-linus-4.16-merge_window
+    old: 0000000000000000000000000000000000000000
+    new: 726e66fe53a1a8d55326b92566e76b7ca1cc4c7d
