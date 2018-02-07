@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Wed, 07 Feb 2018 13:26:50 -0000
-Message-Id: <160434498715.22617.5125282294302372017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Wed, 07 Feb 2018 13:36:24 -0000
+Message-Id: <160434498726.22617.5678890990260469974@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/tags/mips_fixes_4.16_1
-    old: 0000000000000000000000000000000000000000
-    new: 0a001f53f2ea4a7a64ecb96660c1be407824ddfe
+  - ref: refs/heads/irq/irqchip-4.16
+    old: 84a4227fabebc0ca157572ba879d88a05eadcc8e
+    new: d54d16e2e9f2b67328b0880f1e7314091b1a5669
