@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/vireshk/pm
-Date: Thu, 08 Feb 2018 14:43:57 -0000
-Message-Id: <160434500313.22617.15424709938219898774@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Thu, 08 Feb 2018 14:45:32 -0000
+Message-Id: <160434500323.22617.11478851442810657681@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: vireshk
-repo: pub/scm/linux/kernel/git/vireshk/pm
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/opp/linux-next
-    old: e856f078bcf120e1627c750014d2612974ed81a2
-    new: 673899b19a20ddcb7bd970fb4e53de32aaa527c2
+  - ref: refs/heads/linux-4.15.y
+    old: db22ec452bb4ab9f3ecff00fe935da17d048f14d
+    new: 1b51f4a14c4b2c676e78dec23fa93c00711a8db2
