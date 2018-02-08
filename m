@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
-Date: Thu, 08 Feb 2018 09:11:17 -0000
-Message-Id: <160434499976.22617.10180128587774761713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Thu, 08 Feb 2018 09:41:44 -0000
+Message-Id: <160434499984.22617.7938043349826010320@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/tags/v4.4.114-rt129
-    old: 0000000000000000000000000000000000000000
-    new: bf514d6d7dd50f0210e228c0a3059e2dbf2df245
+  - ref: refs/heads/for-linus-4.16
+    old: 761191258839b7d922b83064c4251b8bd4e2e7c2
+    new: 781198f1f373c3e350dbeb3af04a7d4c81c1b8d7
