@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 08 Feb 2018 17:28:13 -0000
-Message-Id: <160434500818.22617.17087396933428635128@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Thu, 08 Feb 2018 17:28:28 -0000
+Message-Id: <160434500832.22617.4555223274616594772@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/for-next
-    old: a4a815ddca6ec0d9612cdd5c70363ed205443b9b
-    new: 4889dec6c87d90619cc1e8436327b91f4bb0e467
+  - ref: refs/heads/v0.3.x
+    old: 486b57388683fc4f404fa6cb008c5dbae6fe6c33
+    new: d3022ff1fb2ef642fc4b56e9157ee1a2942dcb3c
