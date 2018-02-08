@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
-Date: Thu, 08 Feb 2018 01:51:18 -0000
-Message-Id: <160434499714.22617.1455199895344773997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Thu, 08 Feb 2018 02:19:05 -0000
+Message-Id: <160434499724.22617.3726212749907422513@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jaegeuk
-repo: pub/scm/linux/kernel/git/jaegeuk/f2fs-stable
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/linux-4.9.y
-    old: 743205fbb95246e615b23a553a1cd3051dc57e60
-    new: 71f8f0499e8b50ce24058d85070b1b8ca087075e
-  - ref: refs/tags/v4.16-rc1-4.9
+  - ref: refs/heads/riscv-linux-4.15
     old: 0000000000000000000000000000000000000000
-    new: 71f8f0499e8b50ce24058d85070b1b8ca087075e
+    new: ceb37a083f80cf262b973ddbb308c58dac7708fd
