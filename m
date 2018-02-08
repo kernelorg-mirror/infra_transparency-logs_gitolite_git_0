@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 08 Feb 2018 15:41:24 -0000
-Message-Id: <160434500464.22617.18332337629587359448@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/regmap
+Date: Thu, 08 Feb 2018 15:41:40 -0000
+Message-Id: <160434500478.22617.7668460673880396986@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -9,8 +9,11 @@ Content-Transfer-Encoding: 7bit
 ---
 service: git-receive-pack
 user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+repo: pub/scm/linux/kernel/git/broonie/regmap
 changes:
-  - ref: refs/heads/fix/samsung
+  - ref: refs/heads/fix/core
     old: 0000000000000000000000000000000000000000
-    new: 4b20f44e41b421be608756c395ccf4fcb1305824
+    new: f00e71091ab92eba52122332586c6ecaa9cd1a56
+  - ref: refs/heads/fix/i2c
+    old: 0000000000000000000000000000000000000000
+    new: 86effbe0d198aaf57459ec9ad3855e88e29ecb1c
