@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
-Date: Thu, 08 Feb 2018 17:28:48 -0000
-Message-Id: <160434500846.22617.12284603967034131737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/mst/qemu
+Date: Thu, 08 Feb 2018 17:29:49 -0000
+Message-Id: <160434500864.22617.329268760707788527@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: joro
-repo: pub/scm/linux/kernel/git/joro/linux
+user: mst
+repo: pub/scm/virt/kvm/mst/qemu
 changes:
-  - ref: refs/heads/pti-x32-v2
-    old: 2e627f94290263e23c42c8887a9851719f69627c
-    new: dbb0074f778b396a11e0c897fef9d0c4583e7ccb
+  - ref: refs/heads/pci
+    old: e044c0f8dd028ea296396ad8066ba436e9acf350
+    new: 08813c510ae33a0f692a2704e3eeb53f5f31cc5c
