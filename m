@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 08 Feb 2018 14:21:56 -0000
-Message-Id: <160434500273.22617.1644757948142941082@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/joro/linux
+Date: Thu, 08 Feb 2018 14:29:50 -0000
+Message-Id: <160434500281.22617.10831774801189149388@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: joro
+repo: pub/scm/linux/kernel/git/joro/linux
 changes:
-  - ref: refs/tags/v3.18.94
-    old: 0000000000000000000000000000000000000000
-    new: e4aefd5bd3b3fc32bf42e12b7865aa805d214b68
-  - ref: refs/tags/v4.14.18
-    old: 0000000000000000000000000000000000000000
-    new: 5d1cb774b1cfbf7866fafc1e73fe71280d2206c4
-  - ref: refs/tags/v4.15.2
-    old: 0000000000000000000000000000000000000000
-    new: 7abb113a895af8b5dbdda3790eb6f1684ee9ef77
+  - ref: refs/heads/pti-x32-v2
+    old: 9e0e2de00dd7df3c4cb86fe3f5cdcd37cbe7fc0f
+    new: 2e627f94290263e23c42c8887a9851719f69627c
