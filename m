@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git
-Date: Thu, 08 Feb 2018 21:31:13 -0000
-Message-Id: <160434501607.22617.8364539165404378995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
+Date: Thu, 08 Feb 2018 21:46:06 -0000
+Message-Id: <160434501618.22617.16104327278378781495@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git
+user: ak
+repo: pub/scm/linux/kernel/git/ak/linux-misc
 changes:
-  - ref: refs/heads/pu
-    old: 6309349edcc6524f008f17ca46f06b7001ad9cc2
-    new: f6edceb017094908d5eb22892cfb7fe1abc2e1f9
+  - ref: refs/heads/spec/ftrace-stuff-8
+    old: 0000000000000000000000000000000000000000
+    new: 2a1d706a992702005c5e8a937737c20b8e9a6239
