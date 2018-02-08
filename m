@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Thu, 08 Feb 2018 19:11:50 -0000
-Message-Id: <160434501106.22617.8959287151514960461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
+Date: Thu, 08 Feb 2018 19:13:01 -0000
+Message-Id: <160434501123.22617.6528730319323327275@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: mel
+repo: pub/scm/linux/kernel/git/mel/linux
 changes:
-  - ref: refs/heads/for-next
-    old: a2b0fe7435faee6f6fbb27409878013bc4727e98
-    new: 9e3e10c725360b9d07018cfcd5b7b6b7d325fae5
+  - ref: refs/heads/sched-autonuma-migrations-v1r22
+    old: 0000000000000000000000000000000000000000
+    new: 8ab8a9f7de8bbe918d75a2fbb8bf1e1e38ebf475
