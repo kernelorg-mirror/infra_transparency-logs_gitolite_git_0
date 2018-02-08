@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Thu, 08 Feb 2018 16:48:34 -0000
-Message-Id: <160434500639.22617.8111444945111637018@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 08 Feb 2018 17:01:10 -0000
+Message-Id: <160434500646.22617.14629250890772509997@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jejb
-repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/tags/v1.0.4
-    old: 0000000000000000000000000000000000000000
-    new: bcabf30d773c93c8e523d39a585692bdf330a610
+  - ref: refs/heads/master
+    old: 4bf772b14675411a69b3c807f73006de0fe4b649
+    new: 581e400ff935d34d95811258586128bf11baef15
