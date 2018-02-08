@@ -1,25 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Thu, 08 Feb 2018 19:07:39 -0000
-Message-Id: <160434501067.22617.12528986685869691122@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 08 Feb 2018 19:10:42 -0000
+Message-Id: <160434501080.22617.18047028091621558535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/pci
-    old: 878f577ced37b2e0c541c74c93cd6d8a3742fd23
-    new: f4ac9b2e04e8d98854a97bc473353207765aa9e7
-  - ref: refs/tags/for_autotest
-    old: 375b73b142ba5debbc241eefb390846261bde274
-    new: 08ecbef79281e1ce5f0ca1d47cd79db0a66b07a5
-  - ref: refs/tags/for_autotest_next
-    old: 375b73b142ba5debbc241eefb390846261bde274
-    new: 08ecbef79281e1ce5f0ca1d47cd79db0a66b07a5
-  - ref: refs/tags/for_upstream
-    old: 375b73b142ba5debbc241eefb390846261bde274
-    new: 08ecbef79281e1ce5f0ca1d47cd79db0a66b07a5
+  - ref: refs/heads/master
+    old: cb9f7a9a5c96a773bbc9c70660dc600cfff82f82
+    new: 762c330d670e3d4b795cf7a8d761866fdd1eef49
