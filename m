@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 08 Feb 2018 02:19:05 -0000
-Message-Id: <160434499724.22617.3726212749907422513@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net
+Date: Thu, 08 Feb 2018 02:46:34 -0000
+Message-Id: <160434499736.22617.16187601472253520633@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net
 changes:
-  - ref: refs/heads/riscv-linux-4.15
-    old: 0000000000000000000000000000000000000000
-    new: ceb37a083f80cf262b973ddbb308c58dac7708fd
+  - ref: refs/heads/master
+    old: 4d80ecdb80a7aab7652a206a1d948ef0d1df89b1
+    new: e729452ec33304260d4741e9ce67784a457ee1e6
