@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
-Date: Thu, 08 Feb 2018 20:00:04 -0000
-Message-Id: <160434501211.22617.17810048482028455476@gitolite.kernel.org>
+Date: Thu, 08 Feb 2018 20:00:11 -0000
+Message-Id: <160434501225.22617.9348223527048582139@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jejb
 repo: pub/scm/linux/kernel/git/jejb/openssl_tpm2_engine
 changes:
-  - ref: refs/heads/master
-    old: 7a17fe888ebd2efe4f77635cfe4e8c9973f24715
-    new: 996da956dc77e7a8b5ebad8c874bd391cbd7e8a7
+  - ref: refs/tags/v1.0.5
+    old: 20719e1cb435afe7da3fbe87449c5603da3f0ef1
+    new: e0ab39abcc2dc20ea9e9c18f9936178214fed170
