@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Thu, 08 Feb 2018 14:08:52 -0000
-Message-Id: <160434500217.22617.17908011039715588183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 08 Feb 2018 14:08:51 -0000
+Message-Id: <160434500228.22617.4082810250527844049@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-next
-    old: bb4f552a598d40624343bc0815e594efd4d6ec3d
-    new: 3b5ae9cfe6e1e814846f33ce9c742d8533c1b580
+  - ref: refs/heads/f26
+    old: 3bb7a471e6ff97de62bb74537fc34991647b9791
+    new: 26c22fe5846f08a95ffb33be80c2e3fa2190645f
+  - ref: refs/tags/kernel-4.14.18-200.fc26
+    old: 0000000000000000000000000000000000000000
+    new: 26c22fe5846f08a95ffb33be80c2e3fa2190645f
