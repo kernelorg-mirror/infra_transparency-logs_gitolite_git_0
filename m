@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mel/linux
-Date: Fri, 09 Feb 2018 21:34:02 -0000
-Message-Id: <160434502874.22617.6266631142983433871@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Fri, 09 Feb 2018 22:28:02 -0000
+Message-Id: <160434502882.22617.2364210186244906721@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mel
-repo: pub/scm/linux/kernel/git/mel/linux
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/sched-autonuma-migrations-v1r23
-    old: 0000000000000000000000000000000000000000
-    new: dc772440154b755f4c590234783028194fa83e4b
+  - ref: refs/heads/hwmon
+    old: 30a7acd573899fd8b8ac39236eff6468b195ac7d
+    new: de9dc8603e8845272cd65b9c91ca9750190a5208
