@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Fri, 09 Feb 2018 16:14:56 -0000
-Message-Id: <160434502473.22617.4847435856795122560@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Fri, 09 Feb 2018 16:15:04 -0000
+Message-Id: <160434502481.22617.365881311895227913@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/master
-    old: 1f7d44056ce534804e6aaf50b7885c0a212b96fd
-    new: 9f19cc3d259940a7afda672f6c0555bb1b00607e
+  - ref: refs/tags/arm64-spectre-meltdown-for-4.14-stable
+    old: d835c396da0642f3ec4e0fa7f786b67078c399b3
+    new: e3b19004773f951003680541f2da1177ada6ebd0
