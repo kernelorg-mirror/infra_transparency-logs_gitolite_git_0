@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/bleung/chrome-platform
-Date: Sat, 10 Feb 2018 06:36:13 -0000
-Message-Id: <160434503160.22617.4688073974895247281@gitolite.kernel.org>
+Date: Sat, 10 Feb 2018 07:00:13 -0000
+Message-Id: <160434503169.22617.7468429896244690639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,27 @@ service: git-receive-pack
 user: bleung
 repo: pub/scm/linux/kernel/git/bleung/chrome-platform
 changes:
-  - ref: refs/heads/chrome-platform-for-4.16
+  - ref: refs/tags/chrome-platform-for-linus-4.16
     old: 0000000000000000000000000000000000000000
-    new: d48b8c58c57f6edbe2965f0a5f62c5cf9593ca96
+    new: 542dcf53918a941a6b8efe31b3d66836c0b37618
+  - ref: refs/tags/v4.15
+    old: 0000000000000000000000000000000000000000
+    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
+  - ref: refs/tags/v4.15-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e0e0c107ce60c16ec503033024744889ebd8f9d5
+  - ref: refs/tags/v4.15-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 624b3b85d15a7e77a5e49f9496e42878cbb3bc8e
+  - ref: refs/tags/v4.15-rc6
+    old: 0000000000000000000000000000000000000000
+    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
+  - ref: refs/tags/v4.15-rc7
+    old: 0000000000000000000000000000000000000000
+    new: e43ec6ccc6aa9628bf2563eec17b9ce8ba9b30f7
+  - ref: refs/tags/v4.15-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9870bc69c9a9974f71b3063efc7d55397359d845
+  - ref: refs/tags/v4.15-rc9
+    old: 0000000000000000000000000000000000000000
+    new: 7d05020f7ea88483dde607796a072b97611c37f5
