@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Sat, 10 Feb 2018 10:10:58 -0000
-Message-Id: <160434503209.22617.6323625460486858167@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Sat, 10 Feb 2018 13:29:26 -0000
+Message-Id: <160434503216.22617.15888126320113533386@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/network/wireless/iwd
+user: radim
+repo: pub/scm/virt/kvm/kvm
 changes:
-  - ref: refs/heads/master
-    old: e0b5680543248fb80038ec1d91d866a8bd426514
-    new: 90aafba6d46a58fee56fc21653af717b1855590b
+  - ref: refs/tags/kvm-4.16-1
+    old: 0000000000000000000000000000000000000000
+    new: 56924c220b584f1e73489f1a3452b398a9a0961f
