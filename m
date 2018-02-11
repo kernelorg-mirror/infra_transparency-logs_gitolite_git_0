@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sun, 11 Feb 2018 02:36:47 -0000
-Message-Id: <160434503476.22617.16196150686561532519@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Sun, 11 Feb 2018 02:53:23 -0000
+Message-Id: <160434503487.22617.16922673344713879638@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/hwmon-playground
-    old: d62d5c4abdbd3491e3ba19a08064f9a07d8d9c7b
-    new: f76b010c79ade46b1fef26eb6f821615c08275b5
+  - ref: refs/heads/master
+    old: 9a61df9e5f7471fe5be3e02bd0bed726b2761a54
+    new: d48fcbd864a008802a90c58a9ceddd9436d11a49
