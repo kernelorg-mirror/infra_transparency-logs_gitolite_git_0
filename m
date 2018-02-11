@@ -1,16 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
-Date: Sun, 11 Feb 2018 23:31:54 -0000
-Message-Id: <160434503761.22617.11814965984186901425@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sfr/next-fixes
+Date: Sun, 11 Feb 2018 23:43:21 -0000
+Message-Id: <160434503769.22617.4147977092713592897@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chanwoo
-repo: pub/scm/linux/kernel/git/chanwoo/extcon
+user: sfr
+repo: pub/scm/linux/kernel/git/sfr/next-fixes
 changes:
-  - ref: refs/heads/extcon-next
-    old: ca90a64dc671f4a18958078a4bf2e31e2ef57db9
+  - ref: refs/heads/master
+    old: e237f98a9c134c3d600353f21e07db915516875b
     new: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+  - ref: refs/remotes/origin/master
+    old: e237f98a9c134c3d600353f21e07db915516875b
+    new: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+  - ref: refs/tags/v4.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5781e793a06a17edb3616114129f664f7b73161f
