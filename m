@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfstests-dev
-Date: Sun, 11 Feb 2018 16:00:35 -0000
-Message-Id: <160434503603.22617.4959253410576107091@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
+Date: Sun, 11 Feb 2018 17:57:47 -0000
+Message-Id: <160434503615.22617.16242365154412960990@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: eguan
-repo: pub/scm/fs/xfs/xfstests-dev
+user: groeck
+repo: pub/scm/linux/kernel/git/groeck/linux-staging
 changes:
-  - ref: refs/heads/master
-    old: 27f7ed634816fb4748bacbf5f00adb21ef10b0cb
-    new: 03cc97346b1d2ace4c85583764c7f94024155cb1
+  - ref: refs/heads/watchdog-next
+    old: 24cda563890d2282d248a584dc3bc3e9425621ac
+    new: 5e7da6eda5e536662d1d8e6251c37766bdaac97d
