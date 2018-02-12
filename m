@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Mon, 12 Feb 2018 19:03:54 -0000
-Message-Id: <160434505699.22617.3402295105256806675@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Mon, 12 Feb 2018 19:16:28 -0000
+Message-Id: <160434505707.22617.7850672193885364662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/ps3-queue
-    old: fc307a56681c96011d10d034fb3390b2bc57c259
-    new: 3caf9dd9f51616d97ea23c40362c2cf7e2e146a4
+  - ref: refs/heads/for-next
+    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+    new: e57dfafc0beb28d583d2e1b27d50b10503541e63
+  - ref: refs/heads/next/drivers
+    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+    new: bcb41a53b0b075600cb821302e7177ca5ab62efd
+  - ref: refs/heads/next/dt
+    old: 5628a8ca14149ba4226e3bdce3a04c3b688435ad
+    new: f4da250aba7e60cb46135dc643a1e5ca80697f3c
+  - ref: refs/heads/next/soc
+    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+    new: f947153f92afcd957476b765dc4ac75d2680b17b
