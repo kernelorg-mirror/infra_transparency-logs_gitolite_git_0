@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 12 Feb 2018 17:10:09 -0000
-Message-Id: <160434505575.22617.6820509084021218296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tj/libata
+Date: Mon, 12 Feb 2018 17:17:42 -0000
+Message-Id: <160434505581.22617.7460210584324931037@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: tj
+repo: pub/scm/linux/kernel/git/tj/libata
 changes:
-  - ref: refs/heads/arm64/pointer-auth
-    old: 970b960c9a7618768f9b402169b84b83e1e7a240
-    new: cbdee634dc11004dbf580030c12f75ff7cedc28c
+  - ref: refs/heads/for-4.16-fixes
+    old: 0d3e45bc6507bd1f8728bf586ebd16c2d9e40613
+    new: 3b61e5121d5c4d0ea79fe90ced8df2fe5cb67dc2
+  - ref: refs/heads/for-next
+    old: 0d3e45bc6507bd1f8728bf586ebd16c2d9e40613
+    new: 3b61e5121d5c4d0ea79fe90ced8df2fe5cb67dc2
