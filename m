@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
-Date: Mon, 12 Feb 2018 08:44:47 -0000
-Message-Id: <160434504231.22617.4584715428203132914@gitolite.kernel.org>
+Date: Mon, 12 Feb 2018 08:46:41 -0000
+Message-Id: <160434504242.22617.5721706682246041616@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,36 +11,30 @@ service: git-receive-pack
 user: mmind
 repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/tags/v4.14-rockchip-clk1
-    old: 971c364bffbb722b0b0305f536a73aff5b603dff
+  - ref: refs/heads/v4.14-armsoc/drivers
+    old: bd85f4b76916f9d9d7130e58601662133399079a
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-clkfixes-1
-    old: 34ac14ed1c92e3bf858d300d6d41c373eaf89f10
+  - ref: refs/heads/v4.14-armsoc/dts32
+    old: 274ff50d3ad951bca0adbfb9ffd628d35ba6db6f
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-drivers-1
-    old: 078a4eee7e3d593aa404b71d95d6cbfb18dbd86b
+  - ref: refs/heads/v4.14-armsoc/dts64
+    old: 60fd9f72ce8a353f6371101c788e4d86212b16d7
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-dts32-1
-    old: 9fa25eeead5f05867d852cc5bd63a4656793ee7c
+  - ref: refs/heads/v4.14-armsoc/fixes64
+    old: b521102d935d0501f5d95242ade2988f3f069c77
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-dts32-2
-    old: 88a3de0fe1f41214c19b7c08d4cc05dd2587cf18
+  - ref: refs/heads/v4.14-armsoc/soc32
+    old: 58ed5e5733b293f03a302612d395ac747021b946
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-dts64-1
-    old: 8b51b6d8ffe3634cf29797856d32ddc21206d2be
+  - ref: refs/heads/v4.14-clk/fixes
+    old: 00e6751ffc9e6e0651e514961316fd15f0409683
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-dts64-2
-    old: 125a64b317889487b8504fb8e569830958a77855
+  - ref: refs/heads/v4.14-clk/next
+    old: 64a1644bc3baa62b769455d811b7999b9a1c6cd1
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-dts64fixes-1
-    old: b33d9bada9afc2929a459c69c1b5c3585c1cf064
+  - ref: refs/heads/v4.14-shared/clkids
+    old: 1858698e0ac63f4fd3a633064893b5fd6ef8aa8d
     new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-dts64fixes-2
-    old: aa6e6713ffc7b3f7afc44acebcdf7dd6231d1803
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-soc32-1
-    old: de12321f957bab2653803381f4b682e5ac5f3d37
-    new: 0000000000000000000000000000000000000000
-  - ref: refs/tags/v4.14-rockchip-soc32-2
-    old: 08c19a5af6914cddd7d222caf29d10387a931e03
+  - ref: refs/heads/v4.14-shared/pdids
+    old: 8bf3560f6c66832baaae6eba43da552550ed82c9
     new: 0000000000000000000000000000000000000000
