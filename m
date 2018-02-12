@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Mon, 12 Feb 2018 13:04:09 -0000
-Message-Id: <160434505000.22617.6567721315818074893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
+Date: Mon, 12 Feb 2018 13:14:30 -0000
+Message-Id: <160434505010.22617.9743553540322813057@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: jpoimboe
+repo: pub/scm/linux/kernel/git/jpoimboe/linux
 changes:
-  - ref: refs/heads/topic/hda-sync-power
+  - ref: refs/heads/entry-unwind-hint
     old: 0000000000000000000000000000000000000000
-    new: 3b5b899ca67db07a4c4825911072221f99e157e2
+    new: 505f74ffad6dcf5fd051d715c68f32f41148334f
