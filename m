@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/cgit
-Date: Mon, 12 Feb 2018 22:10:27 -0000
-Message-Id: <160434505911.22617.17401194557143423239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
+Date: Mon, 12 Feb 2018 22:10:42 -0000
+Message-Id: <160434505918.22617.12077855287282356215@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/cgit
+user: khilman
+repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
 changes:
-  - ref: refs/heads/jd/zx2c4-deployment
-    old: e94e714631f51e8fea19c41ab3f2e4d562941aa9
-    new: d6252843ed9a9b908a51c8b5a29a38f8d380ec42
+  - ref: refs/heads/master
+    old: f1517df8701c9f12dae9ce7f43a5d300a6917619
+    new: 178e834c47b0d01352c48730235aae69898fbc02
+  - ref: refs/tags/v4.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5781e793a06a17edb3616114129f664f7b73161f
