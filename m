@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Tue, 13 Feb 2018 18:14:13 -0000
-Message-Id: <160434508603.22617.18138756257782474417@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
+Date: Tue, 13 Feb 2018 18:21:07 -0000
+Message-Id: <160434508614.22617.9539041624141396344@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: krzk
+repo: pub/scm/linux/kernel/git/krzk/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 993b08a92e32b8702657f848300df903014654be
-    new: 6537ffbd6382c25a2cbd26f5b5abf28ccf89bc87
+  - ref: refs/heads/next/drivers
+    old: bcb41a53b0b075600cb821302e7177ca5ab62efd
+    new: 7353c54620732797dcc3b4b1fc6f3cc0c0d9b6ef
