@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Tue, 13 Feb 2018 19:47:44 -0000
-Message-Id: <160434508836.22617.16153021231302101574@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mcgrof/linux-next
+Date: Tue, 13 Feb 2018 19:49:12 -0000
+Message-Id: <160434508844.22617.1022301685544741672@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mcgrof
+repo: pub/scm/linux/kernel/git/mcgrof/linux-next
 changes:
-  - ref: refs/heads/master
-    old: b95367e3bd8eaf2d88d7b7a7ab2847f5a6e70321
-    new: 153e1b84f477f716bc3f81e6cfae1a3d941fc7ec
+  - ref: refs/heads/20180213-firmware-dev-for-v4.17
+    old: 0000000000000000000000000000000000000000
+    new: 65a3fe0335f245a2bdd7e934b7e3319fed747461
