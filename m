@@ -1,34 +1,28 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/horms/renesas
-Date: Tue, 13 Feb 2018 08:37:20 -0000
-Message-Id: <160434506554.22617.663692358327915115@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sunxi/linux
+Date: Tue, 13 Feb 2018 08:48:16 -0000
+Message-Id: <160434506561.22617.17108563015609600797@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: horms
-repo: pub/scm/linux/kernel/git/horms/renesas
+user: mripard
+repo: pub/scm/linux/kernel/git/sunxi/linux
 changes:
-  - ref: refs/heads/arm64-dt-for-v4.17
-    old: fa3d4c67dfe920515a3d840de983a2b3e77d3b94
-    new: 4c69210062276d0b41494e6b9ded26829eb5dce8
-  - ref: refs/heads/defconfig-for-v4.17
-    old: ecbb197a42954ba615fe81ac750ec2b8b5f87a79
-    new: f90d738ef6718b35ac7267b05a2e027c90e19f4d
-  - ref: refs/heads/devel
-    old: fe9ee0e52e11265a38dc528a3ecb9d6868397767
-    new: 552604b0dd314e1b78c38bb86140e022c3c0c0cc
-  - ref: refs/heads/dt-for-v4.17
-    old: faa6c0071114fd433e83dddd3a42fba547ca9a67
-    new: d66744a54b5fa242699276877e8ec56dc98fa8c0
-  - ref: refs/heads/next
-    old: 1b8c4dc7334d136470259871fb3299b24543e22c
-    new: 7e0177255c1adf42fce04262f5824ed3e5b19e5e
-  - ref: refs/tags/renesas-devel-20180213-v4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 860584ab689613344f207d47fa6b445d6ea6a985
-  - ref: refs/tags/renesas-next-20180213-v4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 22c984d068dbfc39ffe126c9a561ddce432e1d7b
+  - ref: refs/heads/sunxi/clk-for-4.17
+    old: dd59ab154d22441275f8bbf0b2141eed1476196c
+    new: 75af6fa42dc68b730e85f51034512c61e52eb0c0
+  - ref: refs/heads/sunxi/dt-for-4.17
+    old: 0236605308b315c320dc7ee0c5bdca3f92893c01
+    new: 5f9b365ee934939f763c78f6a46fd2f4f472b76c
+  - ref: refs/heads/sunxi/dt64-for-4.17
+    old: fe05b18e32d2a1b3735129993b8e21a8f12f9b3c
+    new: e5d48b1e3932e6d095b396ba632bf49a5a33f72d
+  - ref: refs/heads/sunxi/for-next
+    old: d7ec2c507677136c4ad09adf59746694a01f014f
+    new: 068c2a9c2902274c0d5cc3212caab950968b0d94
+  - ref: refs/heads/sunxi/h3-h5-for-4.17
+    old: c5edbceb34e601604e804703aff6139d5e435b4a
+    new: 03a2ecb4bd379086575ac7b0ddcf706262f6b711
