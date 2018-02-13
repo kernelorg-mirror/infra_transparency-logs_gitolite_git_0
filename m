@@ -1,19 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/krzk/linux
-Date: Tue, 13 Feb 2018 18:21:35 -0000
-Message-Id: <160434508625.22617.9621504530833610665@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Tue, 13 Feb 2018 18:21:56 -0000
+Message-Id: <160434508635.22617.10966475370549645550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: krzk
-repo: pub/scm/linux/kernel/git/krzk/linux
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/for-next
-    old: e57dfafc0beb28d583d2e1b27d50b10503541e63
-    new: 6d2667f1bdfbd69998fa7c21fb93cdf49d1da7cb
-  - ref: refs/heads/next/dt
-    old: f4da250aba7e60cb46135dc643a1e5ca80697f3c
-    new: cd6f55457eb449a388e793abd676e3a5b73510bc
+  - ref: refs/heads/linux-next
+    old: 26d99834f89e76514076d9cd06f61e56e6a509b8
+    new: 3d22d7c1190db3209b644b8a13a75a9802b4587f
+  - ref: refs/heads/vhost
+    old: 26d99834f89e76514076d9cd06f61e56e6a509b8
+    new: 3d22d7c1190db3209b644b8a13a75a9802b4587f
+  - ref: refs/tags/for_linus
+    old: ac183e57d15d23c7330dad00fbe60f1912cb8c98
+    new: c587a556d02a4767f86fbe8fa9a22c284ee07161
