@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
-Date: Tue, 13 Feb 2018 19:58:08 -0000
-Message-Id: <160434508866.22617.240211494879831426@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ardb/linux
+Date: Tue, 13 Feb 2018 20:08:20 -0000
+Message-Id: <160434508876.22617.5781012949868224576@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sandeen
-repo: pub/scm/fs/xfs/xfsprogs-dev
+user: ardb
+repo: pub/scm/linux/kernel/git/ardb/linux
 changes:
-  - ref: refs/heads/for-next
-    old: ffdd27262e488e9b536d1934f78d751b2938320e
-    new: a753d26fbf735353c2a2c0e03d02dad87cab543f
-  - ref: refs/tags/v4.15.0-rc1
-    old: 0000000000000000000000000000000000000000
-    new: c1f1677b9ef8effb7352da888dd5a2b93c9aae3b
+  - ref: refs/heads/relative-ksymtab
+    old: beda2a7a375aaaafec2f87c618418730bb490590
+    new: 0000000000000000000000000000000000000000
