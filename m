@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/khilman/linux-amlogic
-Date: Tue, 13 Feb 2018 00:16:37 -0000
-Message-Id: <160434506272.22617.901210850590450360@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Tue, 13 Feb 2018 00:23:05 -0000
+Message-Id: <160434506279.22617.8017062035132025648@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: khilman
-repo: pub/scm/linux/kernel/git/khilman/linux-amlogic
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/tags/amlogic-fixes
+  - ref: refs/heads/wip-gemgxl_clock_driver
     old: 0000000000000000000000000000000000000000
-    new: 1fd01d2c6865352c2d9a4bcea00feb12c341ff7b
+    new: df076b387f521586740d909ed155214164c82aba
