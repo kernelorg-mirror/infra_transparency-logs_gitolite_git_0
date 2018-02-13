@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/mst/qemu
-Date: Tue, 13 Feb 2018 19:35:24 -0000
-Message-Id: <160434508770.22617.13360065975373149541@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 13 Feb 2018 19:38:34 -0000
+Message-Id: <160434508782.22617.7436315912496251989@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mst
-repo: pub/scm/virt/kvm/mst/qemu
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/pci
-    old: bf1e7140ef0b3a149860ab9f05b36665133238f6
-    new: 44e142594d542bc4c848805410753c2bdfd18ec0
+  - ref: refs/heads/master
+    old: cf19e5e2054f5172c07a152f9e04eb3bae3d86dd
+    new: 8c2ceabe99e04005cadba739856eed6953a8a3af
