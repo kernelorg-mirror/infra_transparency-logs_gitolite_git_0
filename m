@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 13 Feb 2018 21:23:16 -0000
-Message-Id: <160434508997.22617.10487078732780040442@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 13 Feb 2018 21:39:30 -0000
+Message-Id: <160434509008.22617.5794307814123042178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/f27
-    old: 79e3965c2f3a17b784cbc42c9089ca3da4f3dda1
-    new: c0b74a03221c54b756f1530294b0f32edf596244
-  - ref: refs/tags/kernel-4.15.3-300.fc27
-    old: 0000000000000000000000000000000000000000
-    new: c0b74a03221c54b756f1530294b0f32edf596244
+  - ref: refs/heads/extcon-fixes
+    old: 016892f7e5cf0bc04a2c2914059596b3bbb263e7
+    new: 0434352d3d2e950cf5e743f6062abd87de22f960
