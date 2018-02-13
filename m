@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Tue, 13 Feb 2018 13:17:12 -0000
-Message-Id: <160434507680.22617.18401921180132548737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Tue, 13 Feb 2018 13:18:20 -0000
+Message-Id: <160434507691.22617.4268105342278808045@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/for-next
-    old: 8be4c3667cf117b8f8a2b0b73a34258d45992867
-    new: 416a1ae673db0918fbe6707c7d6f4459598e2c65
+  - ref: refs/heads/la57/boot-switching/wip
+    old: b1e864732a4d5104ff0bb9e6f208e87e82ccde17
+    new: 9dcd19609cf3aeea69a6fe4750dd194911b303d4
