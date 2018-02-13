@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/wireless/wireless-testing
-Date: Tue, 13 Feb 2018 00:46:09 -0000
-Message-Id: <160434506345.22617.1312566470132496749@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Tue, 13 Feb 2018 00:48:14 -0000
+Message-Id: <160434506352.22617.9903508586012283011@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bcopeland
-repo: pub/scm/linux/kernel/git/wireless/wireless-testing
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/tags/wt-2018-02-12
-    old: 0000000000000000000000000000000000000000
-    new: 48d8040ccd606bd0ec9290b25f3fb9e4400432dc
+  - ref: refs/heads/riscv-all
+    old: dbdb1e7882cc90ab008ecdafffbf8b0f0209da7a
+    new: 3a0532670b60be1105fc86ebd736bfade3a46328
