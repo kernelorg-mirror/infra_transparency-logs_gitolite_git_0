@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Wed, 14 Feb 2018 09:29:09 -0000
-Message-Id: <160434509435.22617.10798527280397413359@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
+Date: Wed, 14 Feb 2018 10:30:32 -0000
+Message-Id: <160434509441.22617.2869841180372537419@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: ulfh
+repo: pub/scm/linux/kernel/git/ulfh/mmc
 changes:
-  - ref: refs/heads/rvd/mips
-    old: 01c5a5d6e7b364995b08844c15823a82f8ac81ee
-    new: 0d79ca10a612ad17683da7eda7adf7bc90c07926
+  - ref: refs/heads/fixes
+    old: 56174d9a21496fce64fcc6ba2f475734c20c12e4
+    new: 118032be389009b07ecb5a03ffe219a89d421def
+  - ref: refs/tags/v4.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5781e793a06a17edb3616114129f664f7b73161f
