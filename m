@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Wed, 14 Feb 2018 03:19:44 -0000
-Message-Id: <160434509283.22617.11024111493637472695@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf
+Date: Wed, 14 Feb 2018 03:21:29 -0000
+Message-Id: <160434509293.22617.15074673843801141671@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: ast
+repo: pub/scm/linux/kernel/git/bpf/bpf
 changes:
   - ref: refs/heads/master
-    old: 1e4f57256a188742a2866623a7c269b690d4deb6
-    new: ae51fc4eafbe5ed4ab7298f47ed33b52d8a8a1d2
-  - ref: refs/tags/next-20180214
-    old: 0000000000000000000000000000000000000000
-    new: 39c6ab472031390f94c02893edf56c8ea8b9c2a1
+    old: 9a3efb6b661f71d5675369ace9257833f0e78ef3
+    new: 952fad8e323975c4e826b659087d2648777594a6
