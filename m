@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Wed, 14 Feb 2018 21:00:19 -0000
-Message-Id: <160434511241.22617.12105041150650979474@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jejb/scsi
+Date: Wed, 14 Feb 2018 21:00:30 -0000
+Message-Id: <160434511248.22617.14761489789287492262@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: jejb
+repo: pub/scm/linux/kernel/git/jejb/scsi
 changes:
-  - ref: refs/heads/rtc-next
-    old: 310d2a7b9210006b85b1fd238828eb14429684ac
-    new: 264d1d49b43749efce2c9754361e694b4d5cc05f
+  - ref: refs/heads/fixes
+    old: 16a628faa63c8149d9a8f433e5c6548f6cff98e4
+    new: 1bc5ad3a6acdcf56f83272f2de1cd2389ea9e9e2
