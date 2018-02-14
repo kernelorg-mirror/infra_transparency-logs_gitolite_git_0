@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Wed, 14 Feb 2018 19:36:38 -0000
-Message-Id: <160434511048.22617.10897808018350169356@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Wed, 14 Feb 2018 19:37:55 -0000
+Message-Id: <160434511054.22617.14128745026226516660@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: 3d7962df37cb701bae2457d5f5c90ab2546de9fe
-    new: fd0ca0050268e9428f66cd01e1e6bf65679577ec
+    old: 1d631583ae5e40681dc9a41d7cfa845222c3c7ff
+    new: 64da58528bdbdba171cf6c6ffaf39c2ee75e3a10
