@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/axboe/linux-block
-Date: Tue, 13 Feb 2018 23:50:02 -0000
-Message-Id: <160434509085.22617.11975451904941271143@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulus/powerpc
+Date: Wed, 14 Feb 2018 00:22:24 -0000
+Message-Id: <160434509093.22617.13268327589969529533@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: axboe
-repo: pub/scm/linux/kernel/git/axboe/linux-block
+user: paulus
+repo: pub/scm/linux/kernel/git/paulus/powerpc
 changes:
-  - ref: refs/heads/master
-    old: 178e834c47b0d01352c48730235aae69898fbc02
-    new: 61f14c015f5be9151ba25e638d349f4d40cb7cd4
+  - ref: refs/heads/kvm-ppc-next
+    old: 09f984961c137c4b252c368adab7e1c9f035fa59
+    new: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
