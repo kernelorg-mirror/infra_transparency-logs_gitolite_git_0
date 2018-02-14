@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
-Date: Wed, 14 Feb 2018 15:58:55 -0000
-Message-Id: <160434510573.22617.5412800996290495511@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm
+Date: Wed, 14 Feb 2018 16:02:17 -0000
+Message-Id: <160434510579.22617.8380968877072087351@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sschmidt
-repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
+user: bonzini
+repo: pub/scm/virt/kvm/kvm
 changes:
   - ref: refs/heads/master
-    old: 77079683617b60387ad23e91cc5b82693b3075ab
-    new: ee6f4a5ad806a13b6b26b6699bb5562c08148280
+    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+    new: 722c2cd7b7c99d5731689e61f674abeb8f2da537
