@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Wed, 14 Feb 2018 15:19:20 -0000
-Message-Id: <160434509926.22617.13327299429775866891@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sschmidt/wpan-next
+Date: Wed, 14 Feb 2018 15:20:48 -0000
+Message-Id: <160434509937.22617.6522597989230597462@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: sschmidt
+repo: pub/scm/linux/kernel/git/sschmidt/wpan-next
 changes:
-  - ref: refs/heads/stm32-dt-for-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 01c5c8c7062a8617a47fbad21f7a80ca4050363f
+  - ref: refs/heads/master
+    old: 8f1878a182dcc5a15a57c7fc7d8182bea0733dfa
+    new: 77079683617b60387ad23e91cc5b82693b3075ab
