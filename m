@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/joro/iommu
-Date: Wed, 14 Feb 2018 15:52:41 -0000
-Message-Id: <160434510443.22617.5947385434526139906@gitolite.kernel.org>
+Date: Wed, 14 Feb 2018 15:52:44 -0000
+Message-Id: <160434510450.22617.13346385692329683866@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: joro
 repo: pub/scm/linux/kernel/git/joro/iommu
 changes:
-  - ref: refs/tags/vfio-v4.2-rc5
-    old: 173722e234fac58c45d21a6afe448383cda83bfc
+  - ref: refs/tags/vfio-v4.4-rc1
+    old: ecd986c3c46e0c3c0ea810ea467b033734ba14bb
     new: 0000000000000000000000000000000000000000
