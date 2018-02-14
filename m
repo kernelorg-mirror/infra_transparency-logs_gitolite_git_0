@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Wed, 14 Feb 2018 05:56:42 -0000
-Message-Id: <160434509329.22617.11473742145148746195@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jirislaby/linux
+Date: Wed, 14 Feb 2018 07:27:38 -0000
+Message-Id: <160434509337.22617.1721759854485721337@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: jirislaby
+repo: pub/scm/linux/kernel/git/jirislaby/linux
 changes:
-  - ref: refs/heads/rdma-next
-    old: 62ca57c1e2050620c98fca17da95b244297a3792
-    new: 8da2ff6eaa82e2a72f4a1ab67ea29fd1c5a51721
-  - ref: refs/heads/rdma-rc
-    old: 064fff5640a9d2f7b94cc4ccad5495dcf58bda64
-    new: 6f768851a49eec20df27f6dca452e8bc4f74806b
+  - ref: refs/heads/devel
+    old: 999afcec423fda9c0dad4bc561dd9a62a394065a
+    new: 9db923895fe2d876497baf36dcd4edc9e1ffe771
+  - ref: refs/heads/master
+    old: 178e834c47b0d01352c48730235aae69898fbc02
+    new: 61f14c015f5be9151ba25e638d349f4d40cb7cd4
