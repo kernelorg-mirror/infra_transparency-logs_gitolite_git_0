@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Wed, 14 Feb 2018 18:19:56 -0000
-Message-Id: <160434510902.22617.14215299354572099193@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
+Date: Wed, 14 Feb 2018 18:20:30 -0000
+Message-Id: <160434510908.22617.4476285857511512540@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/linux
 changes:
-  - ref: refs/heads/arm64/acpi-pmu-lockdep
-    old: 7b5bd29ea26c392bc6b6667179359d16fc61116f
-    new: 77dfb10003b3354afea4eb03fdec170ff1f1fe9d
+  - ref: refs/heads/wip-prci_clock
+    old: 0000000000000000000000000000000000000000
+    new: d5b0b96aa0983d1b90407be1e8fad4a00370d4cd
