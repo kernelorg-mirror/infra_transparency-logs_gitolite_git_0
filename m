@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Wed, 14 Feb 2018 23:37:31 -0000
-Message-Id: <160434511400.22617.18002303750955874624@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/ethtool
+Date: Wed, 14 Feb 2018 23:44:03 -0000
+Message-Id: <160434511407.22617.2254107999851943156@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/ethtool
 changes:
   - ref: refs/heads/master
-    old: 5b19d0454a8ddb4e160bc769e730ad333bbafaf4
-    new: 487c5cbafc3c3a8fc79e75055133b3f008188a65
+    old: 8db75d1e4001ac4cdfc73d5bedd0ec6d58a3d617
+    new: 0e915d937fb9d89d652c197b4925019367616f69
