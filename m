@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Thu, 15 Feb 2018 17:37:48 -0000
-Message-Id: <160434512696.22617.16554819282351437148@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 15 Feb 2018 17:42:03 -0000
+Message-Id: <160434512706.22617.11854419039569361033@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/master
-    old: e525de3ab04621d227330aa82cd4073c0b0f3579
-    new: 1388c80438e69fc01d83fbe98da3cac24c3c8731
+  - ref: refs/heads/d3/i2c-conflict/dt
+    old: 0000000000000000000000000000000000000000
+    new: 3e4721c0bb2d53c84650dde7363bbe9ac529d1f6
