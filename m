@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Thu, 15 Feb 2018 14:39:14 -0000
-Message-Id: <160434512305.22617.15646155875364778408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
+Date: Thu, 15 Feb 2018 14:40:13 -0000
+Message-Id: <160434512315.22617.3455393430885519481@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
+user: kbingham
+repo: pub/scm/linux/kernel/git/kbingham/rcar
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: c19bd79392f2c9e518db383c2aefe318bf6ade99
-    new: 460a49e961a9d0df92493659221e978f9e849882
+  - ref: refs/heads/development
+    old: 41fa097cc942b9190195d926b5ba2e23fc252c3d
+    new: 708b1ca90f915e484d997b94bb71725c037d8d9d
