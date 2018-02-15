@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 15 Feb 2018 17:53:02 -0000
-Message-Id: <160434512760.22617.6623648395396279343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Thu, 15 Feb 2018 18:10:25 -0000
+Message-Id: <160434512768.22617.2491117531352748625@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/d3/i2c-conflict/merge
-    old: 0000000000000000000000000000000000000000
-    new: 03d3a4a31f77643c63bcf68afda4fafa68c7b76f
+  - ref: refs/heads/for-linus
+    old: 2f797baab883d256ceb9b2a7a2eddf88927f9115
+    new: a17487ace20a5206aba9c2288d587c0f0e9268bb
+  - ref: refs/heads/for-next
+    old: 7d43d7fbe9da2a512caaf9b4b5d1ace59174a95f
+    new: 4e69de89f1279be835151fd7ecadd683a6431513
