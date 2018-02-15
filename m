@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 15 Feb 2018 10:57:09 -0000
-Message-Id: <160434511957.22617.786777236636647922@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
+Date: Thu, 15 Feb 2018 11:17:22 -0000
+Message-Id: <160434511967.22617.5218113022376327841@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: borntraeger
+repo: pub/scm/linux/kernel/git/kvms390/linux
 changes:
-  - ref: refs/heads/development
-    old: 5a6ae0b7f3184f341222ebb2f66872021fb81691
-    new: 41fa097cc942b9190195d926b5ba2e23fc252c3d
+  - ref: refs/heads/next
+    old: 959b9da6c367750589881a71a82be921e5270458
+    new: 44abd63b3aa4107ae621638e64ece85b691e694e
