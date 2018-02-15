@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Thu, 15 Feb 2018 17:17:37 -0000
-Message-Id: <160434512585.22617.18255096641406880660@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Thu, 15 Feb 2018 17:19:45 -0000
+Message-Id: <160434512594.22617.13577347569321298323@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/d3/i2c-conflict/drm
-    old: 0000000000000000000000000000000000000000
-    new: 295e0f0fc14e0a6d94b2cc622dc2c55b832cebee
+  - ref: refs/heads/perf/core
+    old: 2aa3e7b01041f5f3119132120b557c2dc4562e36
+    new: 21659bbe6068645a260b1dca82cde2944a60e96b
