@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Thu, 15 Feb 2018 03:33:48 -0000
-Message-Id: <160434511542.22617.13838523721535886411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 15 Feb 2018 03:34:24 -0000
+Message-Id: <160434511553.22617.3251568644978950074@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: ae51fc4eafbe5ed4ab7298f47ed33b52d8a8a1d2
-    new: e1825f3e512e2fc9fdc9f8679cca2b78aaf13912
-  - ref: refs/tags/next-20180215
-    old: 0000000000000000000000000000000000000000
-    new: 0ace2655708ec0a29f709cd96a1c220d84f71850
+    old: 487c5cbafc3c3a8fc79e75055133b3f008188a65
+    new: 91ec5cff8cd1f80f6131d45c27dd6d3ee368b114
