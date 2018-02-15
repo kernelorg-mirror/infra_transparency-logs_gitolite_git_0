@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jpoimboe/linux
-Date: Thu, 15 Feb 2018 22:27:36 -0000
-Message-Id: <160434513159.22617.7983628899193139468@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
+Date: Thu, 15 Feb 2018 22:33:57 -0000
+Message-Id: <160434513170.22617.11200180343434488815@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jpoimboe
-repo: pub/scm/linux/kernel/git/jpoimboe/linux
+user: jgg
+repo: pub/scm/linux/kernel/git/rdma/rdma
 changes:
-  - ref: refs/heads/TODO-tracepoint-jump-label-fixes
-    old: f5fcb2858d3eac5966989f74e34b09254fa39d9a
-    new: 079a42abd5b0c9eca6259c45018fc164d9c73926
+  - ref: refs/heads/wip/jgg-for-rc
+    old: ae59c3f0b6cfd472fed96e50548a799b8971d876
+    new: 1f5a6c47aabc4606f91ad2e6ef71a1ff1924101c
