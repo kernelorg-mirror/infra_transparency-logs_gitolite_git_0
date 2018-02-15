@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Thu, 15 Feb 2018 22:06:09 -0000
-Message-Id: <160434513068.22617.15450814920855278702@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
+Date: Thu, 15 Feb 2018 22:06:23 -0000
+Message-Id: <160434513077.22617.10404551102302573597@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/mips
 changes:
-  - ref: refs/tags/hwmon-for-linus-v4.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 0b68d2571b7d9d6a2d8866b7c68a7cfcf9b46b04
+  - ref: refs/heads/mips-next
+    old: 791412dafbbfd860e78983d45cf71db603a82f67
+    new: 77e39c051764644bdb33bf0071681e6065ba407a
