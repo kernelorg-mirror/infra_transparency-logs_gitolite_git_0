@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/cdall/linux
-Date: Thu, 15 Feb 2018 20:49:11 -0000
-Message-Id: <160434512893.22617.6133109724625220801@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 15 Feb 2018 20:56:27 -0000
+Message-Id: <160434512902.22617.12455160373784729440@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cdall
-repo: pub/scm/linux/kernel/git/cdall/linux
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/vhe-optimize-v4-base
-    old: 25ab8140c2245fb6b899b79d4f74f4df539b2d30
-    new: 4c8e3d58efac9a700d94bae30eebbbed90eca029
+  - ref: refs/heads/master
+    old: bdc8587ad75d9a42a8165f932c2dfff4d5b877e4
+    new: 35ed663f5f4f70dd750ea3e0166c5b90db9feea3
