@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 15 Feb 2018 17:25:43 -0000
-Message-Id: <160434512603.22617.14670482073758390737@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Thu, 15 Feb 2018 17:26:35 -0000
+Message-Id: <160434512615.22617.4006085262069780061@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/wip-irq-2-hlic
-    old: 86c29954c97ff30f6bd4a8b6e4e494629d1b11dd
-    new: ab54f4e2526d1888dcbaaa281ce52db20aab1be2
+  - ref: refs/heads/for-linus-4.16
+    old: 156ba2a2561451953519a2569f1bf3e594c08af6
+    new: af9664a6004a1ba4ff1d20c3d659637788afb7f0
