@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Fri, 16 Feb 2018 19:12:13 -0000
-Message-Id: <160434514875.22617.13868330238148040119@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Fri, 16 Feb 2018 19:13:04 -0000
+Message-Id: <160434514886.22617.16885594373226254115@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/master
-    old: 04900d5b25f2baea9454459568e502a568bf5d4a
-    new: 6d17c155163a0356f30073b8daf1e1bd491763df
+  - ref: refs/tags/perf-core-for-mingo-4.17-20180216
+    old: 0000000000000000000000000000000000000000
+    new: 5858a471694c1fb339aace5865e87927d331c40f
