@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Fri, 16 Feb 2018 12:14:02 -0000
-Message-Id: <160434514025.22617.10192535527001715641@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 16 Feb 2018 12:16:13 -0000
+Message-Id: <160434514033.22617.17822212816357859315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/tags/mips_fixes_4.16_2
+  - ref: refs/heads/topic/ak5558
     old: 0000000000000000000000000000000000000000
-    new: 450c9e7bc8903959248967d488117a49f84166e6
+    new: af0424e44c180d66c2ddfb0a99c52382de8f69f8
