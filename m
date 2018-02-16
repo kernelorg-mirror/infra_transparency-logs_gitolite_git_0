@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 16 Feb 2018 17:13:48 -0000
-Message-Id: <160434514635.22617.12745004179488548316@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
+Date: Fri, 16 Feb 2018 17:15:04 -0000
+Message-Id: <160434514645.22617.12296254363660563117@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: torvalds
+repo: pub/scm/linux/kernel/git/torvalds/linux
 changes:
-  - ref: refs/heads/stm32-dt-for-v4.17
-    old: b433cdc7f07e50d66bbfb89fbc64a6ea9e9958ed
-    new: a45011956d67f89f9434b6d73e65e41993375e69
+  - ref: refs/heads/master
+    old: b63b1e573001ecb1f800c4606bcf6d0f752ad5dc
+    new: 1a2a7d3ee659e477e0768ac3fc7579794f89071b
