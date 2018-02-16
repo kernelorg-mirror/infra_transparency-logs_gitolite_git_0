@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 16 Feb 2018 07:28:16 -0000
-Message-Id: <160434513702.22617.12999174786058081426@gitolite.kernel.org>
+Date: Fri, 16 Feb 2018 07:28:29 -0000
+Message-Id: <160434513712.22617.5024732123192283028@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,339 @@ service: git-receive-pack
 user: mingo
 repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/WIP.x86/pti.merge
-    old: d1ce8ceb8ba87034bb3c3a9c9324e77546ba8608
+  - ref: refs/heads/core-debug-for-linus
+    old: 0f7cda2b824bb2afe0d75716a8664117fa03f5e0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-debugobjects-for-linus
+    old: caba4cbbd27d755572730801ac34fe063fc40a32
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-efi-for-linus
+    old: 78b9bc947b18ed16b6c2c573d774e6d54ad9452d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-iommu-for-linus
+    old: e9071b0be5e7ce4903b7f7c370769d485774d3e3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-lib-for-linus
+    old: d18d12d0ff07c47fb913f297c174f30a3f96042d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-locking-for-linus
+    old: 78bff1c8684fb94f1ae7283688f90188b53fc433
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-memblock-for-linus
+    old: 45aa0663cc408617b79a2b53f0a5f50e94688a48
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-mutexes-for-linus
+    old: 166989e366ffa66108b2f37b870e66b85b2185ad
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-objtool-for-linus
+    old: 2513cbf9d622d85268655bfd787d4f004342cfc9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-printk-for-linus
+    old: 74e542c6c07b816edd19b119537dc8dea7ed4a29
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-rcu-for-linus
+    old: 475c5ee193fd682c6383b5e418e65e46a477d176
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-resources-for-linus
+    old: bc94b99636dc7bcccce439a9fb9c00065e2e2627
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-signals-for-linus
+    old: 91c6180572e2fec71701d646ffc40ad30986275c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-smp-for-linus
+    old: 51111dce2509506d16efd321939895ff7ffe1dc2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-stackprotector-for-linus
+    old: 8779657d29c0ebcc0c94ede4df2f497baf1b563f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-types-for-linus
+    old: accd0b9ec015d611eb7783dd86f1bb31bf8d62ab
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/core-urgent-for-linus
+    old: ce90aaf5cde4ce057b297bb6c955caf16ef00ee6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/efi-core-for-linus
+    old: a5c03c31af2291f13689d11760c0b59fb70c9a5a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/efi-urgent-for-linus
+    old: 81b60dbff04980a45b348c5b5eeca2713d4594ca
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/irq-core-for-linus
+    old: c5baa1be8f559d5f33c412d00cc1c86762a8bbbf
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/irq-irqdomain-arm-for-linus
+    old: c848126734e8621e81659d819922b20d93a2aa6d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/irq-irqdomain-for-linus
+    old: 74faaf7aa64c76b60db0f5c994fd43a46be772ce
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/irq-urgent-for-linus
+    old: 1beaeacdc88b537703d04d5536235d0bbb36db93
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/locking-arch-for-linus
+    old: 2291059c852706c6f5ffb400366042b7625066cd
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/locking-core-for-linus
+    old: 05b93801a23c21a6f355f4c492c51715d6ccc96d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/locking-rwsem-for-linus
+    old: 4544ba8c6b1743499cabb682897a469911845f15
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/locking-urgent-for-linus
+    old: 2dd6fd2e999774041397f2a7da2e1d30b3a27c3a
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mm-kasan-for-linus
+    old: 69786cdb379bbc6eab14cf2393c1abd879316e85
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mm-pat-for-linus
+    old: 308a047c3f6b61cc4007c0051fe420197ea58f86
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mm-pkeys-for-linus
+    old: 6679dac513fd612f34d3a3d99d7b84ed6d5eb5cc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mm-readonly-for-linus
+    old: 11bf9b865898961cee60a41c483c9f27ec76e12e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mm-urgent-for-linus
+    old: d17af5056cf9e9fc05e68832f7c15687fcc12281
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/perf-core-for-linus
+    old: e4c1091cb495d9cbec8956d642644a71a1689958
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/perf-uprobes-for-linus
+    old: 9cba26e66d09bf394ae5a739627a1dc8b7cae6f4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/perf-urgent-for-linus
+    old: cea1e51c8357feb0e98464a82e1ad3ca2d0382a6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/perf-watchdog-for-linus
+    old: df577149594cefacd62740e86de080c6336d699e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ras-core-for-linus
+    old: 179eb850ac57c06edaed67fc744ba9d902172f96
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/ras-urgent-for-linus
+    old: 7298f08ea8870d44d36c7d6cd07dd0303faef6c2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/rcu-urgent-for-linus
+    old: 8affb06737ae565722764c2b309eb0e892538344
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched-core-for-linus
+    old: 07881166a892fa4908ac4924660a7793f75d6544
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched-idle-for-linus
+    old: a1d028bd6d2b7789d15eddfd07c5bea2aaf36040
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched-mm-for-linus
+    old: 662bbcb2747c2422cf98d3d97619509379eee466
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/sched-urgent-for-linus
+    old: 43d1b29b27c76e7454cd6c85bec4d0e9cbb039f3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/smp-hotplug-for-linus
+    old: f4c09f87adfe31587aa4b2aea2cb2dbde2150f54
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/smp-urgent-for-linus
+    old: 76dc6c097d581ad8eeedf8e1a000423a3d742445
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/test-test-for-linus
+    old: edf7c8148ec40c0fd27c0ef3f688defcc65e3913
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/timers-2038-for-linus
+    old: dbe7aa622db96b5cd601f59d09c4f00b98b76079
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/timers-core-for-linus
+    old: 303c146df1c4574db3495d9acc5c440dd46c6b0f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/timers-nohz-for-linus
+    old: d4af6d933ccffd24286528f04d5c39e702c8580f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/timers-urgent-for-linus
+    old: d5421ea43d30701e03cadc56a38854c36a8b4433
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-acpi-for-linus
+    old: a77d6cd968497792e072b74dff45b891ba778ddb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-apic-for-linus
+    old: 03dd604e1d515ca1ab02aaae12162e0a077858e9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-asm-for-linus
+    old: 91a6a6cfee8ad34ea4cc10a54c0765edfe437cdb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-asmlinkage-for-linus
+    old: ef178f9238b142cc1020265e176b20d27fd02ba9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-atomic-for-linus
+    old: cb8095bba6d24118135a5683a956f4f4fb5f17bb
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-boot-for-linus
+    old: 6c3b56b1973083e2bb4e87eb90ea5368455706dc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-bsp-hotplug-for-linus
+    old: a71c8bc5dfefbbf80ef90739791554ef7ea4401b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-build-for-linus
+    old: 9e8730b178a2472fca3123e909d6e69cc8127778
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-cache-for-linus
+    old: 31516de306c0c9235156cdc7acb976ea21f1f646
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-cleanups-for-linus
+    old: 782bf20c2a1795f35dcd526aa8005cd1870745da
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-core-for-linus
+    old: c8b5db7de66b75330a96f9f1ad7376b89646c953
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-cpu-for-linus
+    old: aac64f7de999d5a7fff55f49434fdd87df919829
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-cpufeature-for-linus
+    old: 3bba73b1b7a88d88c3ea16b7914c13d475e4a87b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-debug-for-linus
+    old: 77072f09eab19326dd2424c8dad0a443341a228f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-efi-for-linus
+    old: e2c90dd7e11e3025b46719a79fb4bb1e7a5cef9f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-efi-kexec-for-linus
+    old: ef0b8b9a521c65201bfca9747ee1bf374296133c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-eficross-for-linus
+    old: 1adbfa3511ee1c1118e16a9a0246870f12fef4e6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-extable-for-linus
+    old: 8b5ad472991796b2347464922c72de2ca5a028f3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-fb-for-linus
+    old: 765d5b9c2b72f5b99722cdfcf4bf8f88c556cf92
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-fpu-for-linus
+    old: 8474c532b558fb6754c0ddff42a39ed6636671c9
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-geode-for-linus
+    old: d4f3e350172a1dc769ed5e7f5bd540feb0c475d8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-hash-for-linus
+    old: 7a5917e9787dd73284f04e35c3cfdb39a67bf0d5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-headers-for-linus
+    old: 523d0fb4f05dcefed59c6325acb54adc34ee4c2d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-hyperv-for-linus
+    old: 617ab45c9a8900e64a78b43696c02598b8cad68b
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-idle-for-linus
+    old: 34bc3560c657d3d4fb17367ed9bfda803166dce0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-intel-mid-for-linus
+    old: 790ed7421a973d9773dda8b4e5300c3f7f6fbcf7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-iommu-for-linus
+    old: 6f8a1b335fde143b7407036e2368d3cd6eb55674
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-irq-for-linus
+    old: c0edbd4a1693600d6eb9e2faad452638c35391f7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-jumplabel-for-linus
+    old: fb40d7a8994a3cc7a1e1c1f3258ea8662a366916
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-kaslr-for-linus
+    old: 9dd721c6dbfc310f94306902611f86dda87a45fa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-kdump-for-linus
+    old: 94fb9334182284e8e7e4bcb9125c25dc33af19d4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-mce-for-linus
+    old: 9ebddac7ea2a1f4b4ce3335a78312a58dfaadb4d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-microcode-for-linus
+    old: aa78c1ccfab6018289bc2bfd0092d516d0a49ec5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-mm-for-linus
+    old: 2a3e83c6f96c513f43ce5a8c9034608ea584a255
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-mpx-for-linus
+    old: 72e9b5fe9bee0826e7ce7599adbdc64e544780ef
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-nuke-platforms-for-linus
+    old: b5660ba76b41af69a0c09d434927bb4b4cadd4b1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-nuke386-for-linus
+    old: bc3eba60682750dd7b45ea616d65c926fc3b8be8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-paravirt-for-linus
+    old: 9df56f19a500bea90d160be1bf77e4fbcd204d3f
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-platform-for-linus
+    old: 3b42349d56c96e144401d2317d8eeb9937511423
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-pmem-for-linus
+    old: 4c1eaa2344fb26bb5e936fb4d8ee307343ea0089
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-process-for-linus
+    old: f3e4559781bf0c393364baa6b772233088a711db
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-pti-for-linus
+    old: e48657573481a5dff7cfdc3d57005c80aa816500
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-ras-for-linus
+    old: cee8f5a6c8c917613dd021552909d071b1dab592
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-rdrand-for-linus
+    old: 2dac8e54f988ab58525505d7ef982493374433c3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-reboot-for-linus
+    old: fb3bd7b19b2b6ef779d18573c10c00c53cd8add6
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-seccomp-for-linus
+    old: 1dcf74f6edfc3a9acd84d83d8865dd9e2a3b1d1e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-smap-for-linus
+    old: bd1c149aa9915b9abb6d83d0f01dfd2ace0680b5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-spinlocks-for-linus
+    old: c455fd9235b6bd2802db86109cfa0ec105992f68
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-syscall-for-linus
+    old: cf7de27ab35172a9240f079477cae3146a182998
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-threadinfo-for-linus
+    old: 6cce16f99d7be23cec7cabdf32a8166eec6e5393
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-timers-for-linus
+    old: fe6daab1ee9dfe7f89974ee6c486cccb0f18a61d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-trace-for-linus
+    old: a4f61dec55c1bdebb84ba77212ebf98f7247736c
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-tracing-for-linus
+    old: 5236eb968ec21c693d463d0494e39b00c1bc174d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-trampoline-for-linus
+    old: 015dc188a8c1bf47390be50e942e0b1a2f6fb3c5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-uaccess-for-linus
+    old: ff47ab4ff3cddfa7bc1b25b990e24abe2ae474ff
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-uapi-for-linus
+    old: 7c258580403f18c0b326290253a04a8e38379663
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-urgent-for-linus
+    old: fd0e786d9d09024f67bd71ec094b110237dc3840
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-urgent-for-linus-fixed
+    old: d4078e232267ff53f3b030b9698a3c001db4dbec
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-uv-for-linus
+    old: 3ab0c49fd6b1e80438d0a649584d292880112262
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-vdso-for-linus
+    old: 90b20432aeb850ef84086a72893cd9411479d896
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-x32-for-linus
+    old: 7fd44dacdd803c0bbf38bf478d51d280902bb0f1
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-xsave-for-linus
+    old: d0f2dd186133a0241a2ccefb188a0e49e8187859
     new: 0000000000000000000000000000000000000000
