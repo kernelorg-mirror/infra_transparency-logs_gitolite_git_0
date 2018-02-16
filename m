@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
-Date: Fri, 16 Feb 2018 15:58:08 -0000
-Message-Id: <160434514477.22617.14158418977660136201@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/btrfs-progs
+Date: Fri, 16 Feb 2018 16:04:02 -0000
+Message-Id: <160434514487.22617.4099587352853514021@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: snitzer
-repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/btrfs-progs
 changes:
-  - ref: refs/heads/for-next
-    old: de6ff5c58656d69f5a58c1e7353532bcf1ebe0d6
-    new: 8dd601fa8317243be887458c49f6c29c2f3d719f
+  - ref: refs/tags/v4.15.1
+    old: 0000000000000000000000000000000000000000
+    new: 66c93d7f31181421be9f7033e4811338c2ed75aa
