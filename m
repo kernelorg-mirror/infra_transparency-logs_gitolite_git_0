@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
-Date: Fri, 16 Feb 2018 17:18:36 -0000
-Message-Id: <160434514670.22617.18185669562610893889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/xen/tip
+Date: Fri, 16 Feb 2018 17:19:31 -0000
+Message-Id: <160434514678.22617.14641283175296498128@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: atorgue
-repo: pub/scm/linux/kernel/git/atorgue/stm32
+user: jgross
+repo: pub/scm/linux/kernel/git/xen/tip
 changes:
-  - ref: refs/heads/stm32-soc-for-v4.17
+  - ref: refs/tags/for-linus-4.16b-rc2-tag
     old: 0000000000000000000000000000000000000000
-    new: 3bb116a832075954140a834d1b1548f03bfeeb3b
+    new: e448265547be13e0361b465427116f001408c5e3
