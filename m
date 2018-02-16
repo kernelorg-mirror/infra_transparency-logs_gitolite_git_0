@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/git/git-manpages
-Date: Fri, 16 Feb 2018 17:50:20 -0000
-Message-Id: <160434514745.22617.5761467935076615487@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rt/linux-stable-rt
+Date: Fri, 16 Feb 2018 17:54:08 -0000
+Message-Id: <160434514756.22617.12131443685308906145@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: junio
-repo: pub/scm/git/git-manpages
+user: wagi
+repo: pub/scm/linux/kernel/git/rt/linux-stable-rt
 changes:
-  - ref: refs/heads/master
-    old: 048548be36f80677927a165373378449c7afe8fd
-    new: ff5e10e35d00edf7139af0e1b5aa6a6f359c6d28
+  - ref: refs/heads/v4.4-rt-next
+    old: aeb2388c6ff9cdf5caac27fd1f494c2d30d3f7d2
+    new: b9bb6314508b96f8d08a2f410d855925eae855d8
