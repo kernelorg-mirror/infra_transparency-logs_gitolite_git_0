@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
-Date: Fri, 16 Feb 2018 14:52:02 -0000
-Message-Id: <160434514380.22617.1524079911663833099@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
+Date: Fri, 16 Feb 2018 15:00:00 -0000
+Message-Id: <160434514391.22617.11083483180089886998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: helgaas
-repo: pub/scm/linux/kernel/git/helgaas/pci
+user: kdave
+repo: pub/scm/linux/kernel/git/kdave/linux
 changes:
-  - ref: refs/heads/pci/deprecate-get-bus-and-slot
+  - ref: refs/heads/for-4.16-rc1
     old: 0000000000000000000000000000000000000000
-    new: 5cf0c37a71da0f3a4802806c597b21d99c33ca60
+    new: fd649f10c3d21ee9d7542c609f29978bdf73ab94
