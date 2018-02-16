@@ -1,16 +1,25 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/torvalds/linux
-Date: Fri, 16 Feb 2018 17:08:30 -0000
-Message-Id: <160434514603.22617.5436925346432025296@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
+Date: Fri, 16 Feb 2018 17:11:55 -0000
+Message-Id: <160434514613.22617.14765242951545776831@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: torvalds
-repo: pub/scm/linux/kernel/git/torvalds/linux
+user: broonie
+repo: pub/scm/linux/kernel/git/broonie/sound
 changes:
-  - ref: refs/heads/master
-    old: 1388c80438e69fc01d83fbe98da3cac24c3c8731
-    new: b63b1e573001ecb1f800c4606bcf6d0f752ad5dc
+  - ref: refs/heads/topic/sgtl5000
+    old: 58fadc19e484a6269521eede6bdb1030d2dc18c0
+    new: 27a4b3f98ba25923ce1016f8341a382843e3cd79
+  - ref: refs/heads/topic/wm_adsp
+    old: 04ff40a983e864b586f189b4c3503b6f61263643
+    new: e21a5acfab2f13eeffe50d5d5f87c099540a3bf3
+  - ref: refs/heads/topic/amd
+    old: 0000000000000000000000000000000000000000
+    new: 608a300fc1f0e088446cbef8e13ded686c5172b6
+  - ref: refs/heads/topic/dwc
+    old: 0000000000000000000000000000000000000000
+    new: 97a865d3c3438041913756a08e523fb1d0bbbe3c
