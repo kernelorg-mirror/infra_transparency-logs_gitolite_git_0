@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Sat, 17 Feb 2018 00:39:27 -0000
-Message-Id: <160434515323.22617.17001566144044950135@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/cjb/mmc-utils
+Date: Sat, 17 Feb 2018 01:36:47 -0000
+Message-Id: <160434515334.22617.11468916287553046857@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: cjb
+repo: pub/scm/linux/kernel/git/cjb/mmc-utils
 changes:
-  - ref: refs/heads/riscv-all
-    old: 1481ad4f3e2bce2a727c9b627721c1bc278af905
-    new: a31991a9c6ce2c86fd676cf458a0ec10edc20d37
+  - ref: refs/heads/master
+    old: 37c86e60c0442fef570b75cd81aeb1db4d0cbafd
+    new: 7bcad171173fd9a9401e7ce81906605bd6f4eddc
