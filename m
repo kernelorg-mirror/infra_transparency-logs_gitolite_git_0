@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 16 Feb 2018 23:50:21 -0000
-Message-Id: <160434515280.22617.15164956281449591207@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 17 Feb 2018 00:22:00 -0000
+Message-Id: <160434515290.22617.14877273265961966603@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/spec/ftrace-stuff-8-all
-    old: 21505d1a126e2b3f3d240c33da827ed3f7f5c408
-    new: fc927f37e69d65eba23ddfb2b52fe6af66b003e1
+  - ref: refs/tags/v4.16-rockchip-dts32fixes-1
+    old: 0000000000000000000000000000000000000000
+    new: b6cfb050af3beee42b6f4bd8bed34f275ddfbe02
