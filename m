@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/next/linux-next-history
-Date: Mon, 19 Feb 2018 02:13:21 -0000
-Message-Id: <160434516316.22617.16085724700327806521@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tobin/leaks
+Date: Mon, 19 Feb 2018 03:11:30 -0000
+Message-Id: <160434516327.22617.4035918718246502719@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sfr
-repo: pub/scm/linux/kernel/git/next/linux-next-history
+user: tobin
+repo: pub/scm/linux/kernel/git/tobin/leaks
 changes:
-  - ref: refs/heads/master
-    old: 408ea0d0f0c3c2d2c3ef1f39f1c6331762f787f6
-    new: c4fb39f307d40fa088ebd39573f8d8d6c4388826
-  - ref: refs/tags/next-20180219
-    old: dd1401ed1ddbd5d38b5c6b57df06a0324689f5ca
-    new: 37a8849e0f8247be1c5b4254f924bdfd69819e4d
+  - ref: refs/heads/leaks-testing
+    old: c7a42ed0c749d59a81c1b683b0dab7b8a6b78ac1
+    new: 3470bc2ec4dc2eaa6c3773f0eea7c69f91179dd2
