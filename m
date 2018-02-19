@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/namhyung/linux-perf
-Date: Mon, 19 Feb 2018 10:11:36 -0000
-Message-Id: <160434516596.22617.16078215084898200164@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Mon, 19 Feb 2018 10:15:31 -0000
+Message-Id: <160434516602.22617.4104434448250458679@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: namhyung
-repo: pub/scm/linux/kernel/git/namhyung/linux-perf
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/perf/map-cleanup
+  - ref: refs/tags/extcon-fixes-for-4.16-rc3
     old: 0000000000000000000000000000000000000000
-    new: 52ad93877a0ccfcb621a282f6b4184a971cd5601
+    new: 830954a3e3e918d74928a81735982c64465e97e4
