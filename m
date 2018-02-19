@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Mon, 19 Feb 2018 08:53:49 -0000
-Message-Id: <160434516537.22617.3293495710709907006@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
+Date: Mon, 19 Feb 2018 08:57:16 -0000
+Message-Id: <160434516544.22617.17089179362322492707@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: leon
+repo: pub/scm/linux/kernel/git/leon/linux-rdma
 changes:
-  - ref: refs/heads/next
-    old: a5a153d691234de1e584a45443c368c9949b9ca8
-    new: 8078a4a2ad90caf95ef6426c2b5cddeeddc9dc57
+  - ref: refs/heads/rdma-next
+    old: c40fe1b81ed40bdd15c966a933038ad8f960bad8
+    new: f2f123617b0c25b1c861d60791e0d49b14156fb4
