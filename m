@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kees/linux
-Date: Tue, 20 Feb 2018 23:13:49 -0000
-Message-Id: <160434519161.22617.8443528085320521411@gitolite.kernel.org>
+Subject: post-receive: pub/scm/git/git
+Date: Tue, 20 Feb 2018 23:22:10 -0000
+Message-Id: <160434519168.22617.9300813406661216549@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kees
-repo: pub/scm/linux/kernel/git/kees/linux
+user: junio
+repo: pub/scm/git/git
 changes:
-  - ref: refs/heads/kspp/gcc-plugin/stackleak
-    old: 0000000000000000000000000000000000000000
-    new: fd53b0aeaf91f1e071d8145caa0ed8acb6ee987b
+  - ref: refs/heads/pu
+    old: 4b537eb1175e196dd714d645f1098a37ac440e89
+    new: 636a23463db688e78dc7f7fd77a656f34b47e0e8
