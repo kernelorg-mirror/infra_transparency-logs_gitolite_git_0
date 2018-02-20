@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Tue, 20 Feb 2018 17:04:36 -0000
-Message-Id: <160434518898.22617.17338055776966458485@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Tue, 20 Feb 2018 17:07:38 -0000
+Message-Id: <160434518909.22617.18120858570627057678@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
   - ref: refs/heads/master
-    old: b6962581ef4f4f0376da2b2c23d3de7e9bd661e9
-    new: 377d2274887a7d29a942386181f1d1c9f7e1e691
+    old: 55e8d7fdccfb87da3ee4c9b20eb9adbe0acf978e
+    new: 7fd6803c7a69ebb62bf403bc84aa8258efdc6001
