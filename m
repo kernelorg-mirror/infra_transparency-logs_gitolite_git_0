@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/boqun/linux
-Date: Tue, 20 Feb 2018 08:01:16 -0000
-Message-Id: <160434517786.22617.9558708806960976609@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 20 Feb 2018 08:02:49 -0000
+Message-Id: <160434517794.22617.258728213932691482@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: boqun
-repo: pub/scm/linux/kernel/git/boqun/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/arr-rfc-v5
-    old: 0000000000000000000000000000000000000000
-    new: 95162f79ea1382753ec3180039a869e094b60026
+  - ref: refs/heads/hack/kevin-4.16
+    old: 9bfc5a5275acb035bbeb9f52c95e402377621e4c
+    new: 2fa7910cfc14c8e3dc558a1250495bb9a3c6ebc0
