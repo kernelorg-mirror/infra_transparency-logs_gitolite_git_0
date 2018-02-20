@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/peterz/queue
-Date: Tue, 20 Feb 2018 15:37:35 -0000
-Message-Id: <160434518660.22617.5939847667803848647@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Tue, 20 Feb 2018 15:37:40 -0000
+Message-Id: <160434518669.22617.6145907548036013261@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: peterz
-repo: pub/scm/linux/kernel/git/peterz/queue
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/core/locking
-    old: 0000000000000000000000000000000000000000
-    new: 665622dfcd54316b37701737f0da6e9e61723359
+  - ref: refs/heads/master
+    old: 35ed663f5f4f70dd750ea3e0166c5b90db9feea3
+    new: f5c0c6f4299f870f074235fbf552ecf957fc249c
