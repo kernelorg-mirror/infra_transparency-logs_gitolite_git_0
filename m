@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 21 Feb 2018 12:42:09 -0000
-Message-Id: <160434519618.22617.11312839539680082547@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Wed, 21 Feb 2018 12:44:02 -0000
+Message-Id: <160434519625.22617.17404354599011174093@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/next
-    old: 55220ec6817addcc241378c2a2f19d26dad62113
-    new: ff56d075ac121c00057c203548ac4546baa7eacf
+  - ref: refs/heads/linux-3.18.y
+    old: ed9280bc160e9e65787396e6c3f62c0fb39db810
+    new: 740dcd9a92f2f85af34912ee317abeb616ce2fe7
