@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
-Date: Wed, 21 Feb 2018 08:52:01 -0000
-Message-Id: <160434519376.22617.12135758883465080714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
+Date: Wed, 21 Feb 2018 09:27:40 -0000
+Message-Id: <160434519383.22617.10968298400281184470@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/libs/libgpiod/libgpiod
+user: ijc
+repo: pub/scm/linux/kernel/git/devicetree/devicetree-rebasing
 changes:
-  - ref: refs/heads/next
-    old: a5ee3d7c4fe58dc838cdf3cfb5fabde1ddf2c910
-    new: 55220ec6817addcc241378c2a2f19d26dad62113
+  - ref: refs/heads/master
+    old: 82bc88ae03be30598b4bac5fb91d992e5f7ed6ee
+    new: ba5b5adba1ce445b3a816a4d28a086d21d03da0b
