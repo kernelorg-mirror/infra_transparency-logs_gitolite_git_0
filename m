@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Wed, 21 Feb 2018 16:27:53 -0000
-Message-Id: <160434519822.22617.12419856847333022693@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Wed, 21 Feb 2018 16:27:58 -0000
+Message-Id: <160434519833.22617.4662957340062279953@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/tags/v4.16-rc1
-    old: 0000000000000000000000000000000000000000
-    new: 5781e793a06a17edb3616114129f664f7b73161f
-  - ref: refs/tags/v4.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 8a1eab637309319aee4caa10b196eb7327b549ae
+  - ref: refs/heads/queue-next
+    old: 7ef4a63c495c267c910f718ce68c7aac0d0b63cb
+    new: 25cf84562423b82223d82771269fa398301514a6
