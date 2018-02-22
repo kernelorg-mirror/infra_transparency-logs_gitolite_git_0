@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
-Date: Thu, 22 Feb 2018 01:32:38 -0000
-Message-Id: <160434520485.22617.336099111323605162@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/wireless/iwd
+Date: Thu, 22 Feb 2018 02:16:05 -0000
+Message-Id: <160434520492.22617.12203973915879014639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djbw
-repo: pub/scm/linux/kernel/git/djbw/nvdimm
+user: denkenz
+repo: pub/scm/network/wireless/iwd
 changes:
-  - ref: refs/heads/libnvdimm-pending
-    old: 807da390de05b3150165c1f74e22229480a3f0d5
-    new: cb80e209cb0ea21d04ab206c6a218f67dcc38066
+  - ref: refs/heads/master
+    old: 7fd6803c7a69ebb62bf403bc84aa8258efdc6001
+    new: ad94752170b149e6f3327a9e8a4e3a52e05f0f4f
