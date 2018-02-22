@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
-Date: Thu, 22 Feb 2018 04:53:16 -0000
-Message-Id: <160434520552.22617.9857421813346376674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mzx/devfreq
+Date: Thu, 22 Feb 2018 05:15:23 -0000
+Message-Id: <160434520559.22617.2359449655840404349@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mkp
-repo: pub/scm/linux/kernel/git/mkp/scsi
+user: mzx
+repo: pub/scm/linux/kernel/git/mzx/devfreq
 changes:
-  - ref: refs/heads/fixes
-    old: 9ff97fa8db94caeab59a3c5401e975df468b4d8e
-    new: c666d3be99c000bb889a33353e9be0fa5808d3de
+  - ref: refs/heads/for-next
+    old: 63f1e05f7fe9ca509c60154d6a833abf96eecdc9
+    new: b2ac3d512273d9f561142ff35292cb96bc1f91b2
