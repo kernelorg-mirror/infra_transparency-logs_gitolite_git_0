@@ -1,25 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/nsekhar/linux-davinci
-Date: Fri, 23 Feb 2018 12:44:58 -0000
-Message-Id: <160434522873.22617.9430290489765244606@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Fri, 23 Feb 2018 12:52:04 -0000
+Message-Id: <160434522884.22617.14138253567018272194@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: nsekhar
-repo: pub/scm/linux/kernel/git/nsekhar/linux-davinci
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/heads/acked
-    old: 30d69781397047fdeb188c9e33649d283549df98
-    new: 8bc0a6e3c219f9dddda48d3eada969575731df25
   - ref: refs/heads/master
-    old: 672c7005a912d3db5f6a76f9918ff5fc33472f4f
-    new: 2d7a9a1db013f78bbef5721a20f24f2b995732bb
-  - ref: refs/heads/v4.17/dt
-    old: 0000000000000000000000000000000000000000
-    new: 7d7eff8f1afcf33bd643786364f4e0bda08877fe
-  - ref: refs/heads/v4.17/defconfig
-    old: 0000000000000000000000000000000000000000
-    new: 6238030cc2b6b3a7af9a9bff8bf9903970d79537
+    old: 6d2979459eedd92119f10ec6e9668ab8db232b7d
+    new: cd65f6a84de1ca02c0827ecf5aa559bcec9fa1b3
+  - ref: refs/heads/wip-luks2
+    old: f299ed93ba2d33c3eb3497dae6d5d3f6616fe363
+    new: 4a20fc66cb71d65ae95a5f8e3cdc7002b8758c18
