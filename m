@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
-Date: Fri, 23 Feb 2018 11:03:03 -0000
-Message-Id: <160434522751.22617.2544893958740093461@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
+Date: Fri, 23 Feb 2018 11:06:26 -0000
+Message-Id: <160434522758.22617.13819229020749414624@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/stable/stable-queue
+user: jhogan
+repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/heads/master
-    old: e4594a8678310f4aa44016eb3f3c23cea443915d
-    new: bad7f492ba0f19f7ef149e8695e231da311c9efa
+  - ref: refs/tags/metag_remove_v2
+    old: 0000000000000000000000000000000000000000
+    new: 47e94f68265f423cfdc946225d63bc744e0dad62
