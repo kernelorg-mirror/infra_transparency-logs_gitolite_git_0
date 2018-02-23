@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/connman/connman
-Date: Fri, 23 Feb 2018 17:53:04 -0000
-Message-Id: <160434523461.22617.12399967893581524017@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kvmarm/kvmarm
+Date: Fri, 23 Feb 2018 17:54:55 -0000
+Message-Id: <160434523472.22617.16199330527667071354@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: wagi
-repo: pub/scm/network/connman/connman
+user: cdall
+repo: pub/scm/linux/kernel/git/kvmarm/kvmarm
 changes:
-  - ref: refs/heads/master
-    old: 3234e49ec8ba7b4baeeb57c7172d8faf0dbf8bbc
-    new: bf5e2176cb39f490bd21dbe652ac7932b57a426c
+  - ref: refs/tags/kvm-arm-for-v4.16-1
+    old: 0000000000000000000000000000000000000000
+    new: 36c800cea9c913ed0722cd89415265eb8407f913
