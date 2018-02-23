@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Fri, 23 Feb 2018 10:05:35 -0000
-Message-Id: <160434522681.22617.5864312452714687977@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 23 Feb 2018 10:09:28 -0000
+Message-Id: <160434522688.22617.16074009429474221241@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/mips_fixes_4.16_3
-    old: 0000000000000000000000000000000000000000
-    new: 3b74747bd76442b7edd4b6bad9d49e906b032b95
+  - ref: refs/heads/x86/mm
+    old: fba407e1710ae4c558e1e2b55b5a55b2c07a596d
+    new: 6e558c9d10146ebe7f04917af2f8533b811f9c25
