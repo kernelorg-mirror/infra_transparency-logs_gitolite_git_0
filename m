@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Fri, 23 Feb 2018 15:32:52 -0000
-Message-Id: <160434523106.22617.1494886810937099402@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
+Date: Fri, 23 Feb 2018 15:33:35 -0000
+Message-Id: <160434523116.22617.18269275767848399070@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: pmladek
+repo: pub/scm/linux/kernel/git/pmladek/printk
 changes:
-  - ref: refs/tags/linux-kselftest-4.16-rc3
+  - ref: refs/heads/for-4.16-rc4
     old: 0000000000000000000000000000000000000000
-    new: be609d1fa38d01e47d486e91a29a5fe19c614b61
+    new: 79c85a1e77e686752b640fcd6ad2b3d6271d6446
