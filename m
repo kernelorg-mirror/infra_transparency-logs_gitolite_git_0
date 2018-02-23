@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 23 Feb 2018 00:38:15 -0000
-Message-Id: <160434522027.22617.11456973807799844646@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/daeinki/drm-exynos
+Date: Fri, 23 Feb 2018 00:59:27 -0000
+Message-Id: <160434522038.22617.6137770734193731120@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: daeinki
+repo: pub/scm/linux/kernel/git/daeinki/drm-exynos
 changes:
-  - ref: refs/heads/rcu/dev
-    old: 51bf41bc7a5338b8698ff7c797f1b44d5fd4eaec
-    new: 355a64fb9780ef5737e77c36ba24b5b72ca7c185
+  - ref: refs/heads/exynos-drm-fixes
+    old: c84b66f8aa3f879dbf41353f677d87875f5fc6c9
+    new: dfe8db22372873d205c78a9fd5370b1b088a2b87
