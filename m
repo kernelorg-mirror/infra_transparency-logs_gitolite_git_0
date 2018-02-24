@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Sat, 24 Feb 2018 08:53:33 -0000
-Message-Id: <160434524168.22617.9419145420994063354@gitolite.kernel.org>
+Subject: post-receive: pub/scm/devel/sparse/sparse
+Date: Sat, 24 Feb 2018 08:55:40 -0000
+Message-Id: <160434524182.22617.6814900293920341923@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: chrisl
+repo: pub/scm/devel/sparse/sparse
 changes:
-  - ref: refs/heads/imx/fixes
-    old: 82188d23b078c30e3f78e531f05392cbd60c3b72
-    new: c0c6bb2322964bd264b4ddedaa5776f40c709f0c
+  - ref: refs/heads/master
+    old: 89c9374c08e6c2520828f3bdd73603314852eded
+    new: 71da77588620e6fa55bd4ebd33635afec2ea2a24
