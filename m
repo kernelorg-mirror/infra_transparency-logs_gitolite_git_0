@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sun, 25 Feb 2018 11:53:36 -0000
-Message-Id: <160434524799.22617.10301312166125386332@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Sun, 25 Feb 2018 12:23:39 -0000
+Message-Id: <160434524809.22617.3687913821757376541@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/rdma-rc
-    old: 947627faf109e4bf5f13b5acbede371406c244b1
-    new: 8151138c079354d575faa4c863c00f7c250a1063
+  - ref: refs/heads/perf/record_threads_3
+    old: 0000000000000000000000000000000000000000
+    new: 86c72146c66ca44e0813aaf6124eb853a93ac81e
