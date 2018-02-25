@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
-Date: Sun, 25 Feb 2018 19:14:25 -0000
-Message-Id: <160434525029.22617.15287213043702536079@gitolite.kernel.org>
+Subject: post-receive: pub/scm/docs/man-pages/man-pages
+Date: Sun, 25 Feb 2018 19:41:56 -0000
+Message-Id: <160434525039.22617.15422066026726007225@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: maz
-repo: pub/scm/linux/kernel/git/maz/arm-platforms
+user: mtk
+repo: pub/scm/docs/man-pages/man-pages
 changes:
-  - ref: refs/heads/hack/kevin-4.16
-    old: e99d00bea64a3950fb6b5b932a41425c9c367fea
-    new: a7deb5fadae6429e23dd9c85c46f7ad8c05db9f0
+  - ref: refs/heads/master
+    old: a21658aad3194f652540485b980bae7a29e56130
+    new: 6b49df22299216e15f86b87746a1279f0c92069a
