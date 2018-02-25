@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kishon/linux-phy
-Date: Sun, 25 Feb 2018 06:29:30 -0000
-Message-Id: <160434524637.22617.9978128438376238036@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tobin/leaks
+Date: Sun, 25 Feb 2018 07:43:11 -0000
+Message-Id: <160434524649.22617.11509708878531142446@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kishon
-repo: pub/scm/linux/kernel/git/kishon/linux-phy
+user: tobin
+repo: pub/scm/linux/kernel/git/tobin/leaks
 changes:
-  - ref: refs/heads/next
-    old: 2434c6789d8e09fb5bec12b4eaa63f722f4090b7
-    new: 5a0cdc4f1d4c0300f73525e02783f879fda55745
+  - ref: refs/heads/leaks-testing
+    old: 3470bc2ec4dc2eaa6c3773f0eea7c69f91179dd2
+    new: 692a68e14845c72acacc1be83c988876eba9f79f
