@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bpf/bpf-next
-Date: Mon, 26 Feb 2018 17:11:05 -0000
-Message-Id: <160434526785.22617.2627750904831858347@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Mon, 26 Feb 2018 17:13:44 -0000
+Message-Id: <160434526791.22617.10826416508402072401@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dborkman
-repo: pub/scm/linux/kernel/git/bpf/bpf-next
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/heads/master
-    old: c53507778998d45543b27266742d04cd384de356
-    new: 9baeb5eb1f83b8c64a80ee9926204909e275b5cc
-  - ref: refs/tags/v4.16-rc2
+  - ref: refs/tags/riscv-for-linus-4.16-rc4_smp_mb
     old: 0000000000000000000000000000000000000000
-    new: 8a1eab637309319aee4caa10b196eb7327b549ae
+    new: a9b4fa84599d4c921153b8e027b781f16d617051
+  - ref: refs/tags/v4.16-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 671e0d17675c17d89086e353935bf718e8096b29
