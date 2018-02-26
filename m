@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Mon, 26 Feb 2018 17:20:09 -0000
-Message-Id: <160434526831.22617.13290208191020022890@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Mon, 26 Feb 2018 17:28:00 -0000
+Message-Id: <160434526837.22617.8446508993315172315@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/master
-    old: 9baeb5eb1f83b8c64a80ee9926204909e275b5cc
-    new: ed820f47bc5f9336840a43b3542c0281812bec03
+  - ref: refs/heads/libxfs-4.16-sync
+    old: 0000000000000000000000000000000000000000
+    new: c0d7f6112852592d7bb915f8b7f2e8ae8688f93c
