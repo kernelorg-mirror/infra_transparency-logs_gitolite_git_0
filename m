@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Mon, 26 Feb 2018 20:20:52 -0000
-Message-Id: <160434527234.22617.1487999430185935322@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Mon, 26 Feb 2018 20:21:45 -0000
+Message-Id: <160434527245.22617.7788326244355129993@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/topic/shared-for-4.17
-    old: 388ca8be00370db132464e27f745b8a0add19fcb
-    new: ec9c2fb8ceb5b514c4820f732537cb2982de0620
+  - ref: refs/heads/linux-4.14.y
+    old: 55b195735142c1a8ffccb21a4af0b1bd8bd4d1eb
+    new: 5e118d0b219c87128794e0734ec357f68d2846cb
