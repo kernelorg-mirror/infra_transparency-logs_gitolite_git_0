@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Mon, 26 Feb 2018 11:29:18 -0000
-Message-Id: <160434525856.22617.2652060232623267104@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mszeredi/vfs
+Date: Mon, 26 Feb 2018 11:45:51 -0000
+Message-Id: <160434525868.22617.8907437944871046563@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: mszeredi
+repo: pub/scm/linux/kernel/git/mszeredi/vfs
 changes:
-  - ref: refs/heads/for-linus
-    old: bbd839d5a43f95acdf9236b1f8de457af3399116
-    new: 07345c197dee4d688a201a623ba8da0bf606660e
-  - ref: refs/heads/for-next
-    old: 0de0a757faa37285646f1b82f86441d228283758
-    new: 6d43fd51b6c68be386156d3ac88a439d0d32b959
+  - ref: refs/heads/overlayfs-next
+    old: 7168179fcf25f7812e8541decac686a91359e522
+    new: b5095f24e791c2d05da7cbb3d99e2b420b36a273
