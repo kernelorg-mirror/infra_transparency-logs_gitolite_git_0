@@ -1,22 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/xfs/xfs-linux
-Date: Mon, 26 Feb 2018 18:04:04 -0000
-Message-Id: <160434526857.22617.11636939712249398889@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Mon, 26 Feb 2018 18:06:58 -0000
+Message-Id: <160434526864.22617.545182537356764675@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/fs/xfs/xfs-linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/heads/for-next
-    old: b31c2bdcd83e3374fec5a8e27a2fb4d26e771c52
-    new: 5b4c845ea4f4b86c43096eb924354c83a2e26f3c
-  - ref: refs/heads/xfs-4.16-fixes
-    old: b31c2bdcd83e3374fec5a8e27a2fb4d26e771c52
-    new: 5b4c845ea4f4b86c43096eb924354c83a2e26f3c
-  - ref: refs/tags/xfs-4.16-fixes-2
-    old: 0000000000000000000000000000000000000000
-    new: 16d0eb0ebc359fbe95381594cb7756e924099bf6
+  - ref: refs/heads/10GbE
+    old: 2bafa8fac19a31ca72ae1a3e48df35f73661dbed
+    new: 93a6a37c6982ac39206da2fa05dcf5868049a378
