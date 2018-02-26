@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Mon, 26 Feb 2018 09:32:07 -0000
-Message-Id: <160434525634.22617.17989647321632986904@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bp/bp
+Date: Mon, 26 Feb 2018 09:34:34 -0000
+Message-Id: <160434525644.22617.15039184749621170153@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: bp
+repo: pub/scm/linux/kernel/git/bp/bp
 changes:
-  - ref: refs/tags/gpio-v4.16-2
+  - ref: refs/tags/edac_fixes_for_4.16
     old: 0000000000000000000000000000000000000000
-    new: 9082199f9cc0fcbb3d90dc8f8a8d4be340e17555
+    new: e320977c039da15f897eee230fd54dc2f687bb6c
