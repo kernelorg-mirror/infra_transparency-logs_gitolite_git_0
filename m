@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Mon, 26 Feb 2018 12:43:20 -0000
-Message-Id: <160434525922.22617.17506036373586240005@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Mon, 26 Feb 2018 12:50:44 -0000
+Message-Id: <160434525934.22617.8785943913657239908@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: leon
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/master
-    old: 1388c80438e69fc01d83fbe98da3cac24c3c8731
-    new: 4a3928c6f8a53fa1aed28ccba227742486e8ddcb
-  - ref: refs/tags/v4.16-rc2
-    old: 0000000000000000000000000000000000000000
-    new: 8a1eab637309319aee4caa10b196eb7327b549ae
-  - ref: refs/tags/v4.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 671e0d17675c17d89086e353935bf718e8096b29
+  - ref: refs/heads/queue-next
+    old: 7ccbe2eb6cc44e1f73df2f4ea1251ab00ec17a05
+    new: 1d865b233fe25e403c9c9835f2a5edb53593a032
+  - ref: refs/heads/queue-rc
+    old: b3246484e5d1756fe40ed9ec14b537b575d2a088
+    new: 0be18a22fa072743096c1b338bf6624dac74d935
