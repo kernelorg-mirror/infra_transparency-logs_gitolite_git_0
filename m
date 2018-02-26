@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
-Date: Mon, 26 Feb 2018 17:13:44 -0000
-Message-Id: <160434526791.22617.10826416508402072401@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Mon, 26 Feb 2018 17:16:13 -0000
+Message-Id: <160434526798.22617.9093563177685517256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/riscv-linux
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/riscv-for-linus-4.16-rc4_smp_mb
-    old: 0000000000000000000000000000000000000000
-    new: a9b4fa84599d4c921153b8e027b781f16d617051
-  - ref: refs/tags/v4.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 671e0d17675c17d89086e353935bf718e8096b29
+  - ref: refs/heads/for-next/scpi
+    old: 5a75f7e953191c7c642275ec1d5ec9d98af13635
+    new: 62c60efb63c868c1b1e54a1138c3295deae76eda
