@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Mon, 26 Feb 2018 23:36:51 -0000
-Message-Id: <160434527527.22617.12871255980640323328@gitolite.kernel.org>
+Date: Mon, 26 Feb 2018 23:36:58 -0000
+Message-Id: <160434527533.22617.17106589161839464096@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,39 @@ service: git-receive-pack
 user: jmorris
 repo: pub/scm/linux/kernel/git/jmorris/linux-security
 changes:
-  - ref: refs/heads/fixes-v4.16-rc4
+  - ref: refs/tags/afs-fixes-20171124
     old: 0000000000000000000000000000000000000000
-    new: 8a51807b92a4b942f231d3632cf72a6f24cfb6f8
+    new: 061ac5931e49bd86bddc826252dc6de87b75703b
+  - ref: refs/tags/afs-fixes-20171201
+    old: 0000000000000000000000000000000000000000
+    new: 6e472b7e21d1f110537cb1f45da6547cb71eb873
+  - ref: refs/tags/afs-fixes-20180102
+    old: 0000000000000000000000000000000000000000
+    new: a27ee22eafc9305780a10c8fddd5b22e911fedeb
+  - ref: refs/tags/afs-next-20180208
+    old: 0000000000000000000000000000000000000000
+    new: 9f1080bfbec7c896085a73f9e63a9c80de3fbc8e
+  - ref: refs/tags/init_task-20180117
+    old: 0000000000000000000000000000000000000000
+    new: 3b77b0386f3b2744bf795b1f9f058be9256a9419
+  - ref: refs/tags/keys-fixes-20171208
+    old: 0000000000000000000000000000000000000000
+    new: 37b5eee1c5406c93f435bf5ad121cee87477410b
+  - ref: refs/tags/keys-fixes-20180222-2
+    old: 0000000000000000000000000000000000000000
+    new: dce1112695b1001b9470346fa981467c2e889cf5
+  - ref: refs/tags/rxrpc-fixes-20171124
+    old: 0000000000000000000000000000000000000000
+    new: b753b72ba8b0ea9b041ea58894f8b855e298687d
+  - ref: refs/tags/rxrpc-fixes-20171129
+    old: 0000000000000000000000000000000000000000
+    new: bd93ae6809dd6266897038e9e99850fcc02a5a07
+  - ref: refs/tags/tpmdd-next-20180108
+    old: 0000000000000000000000000000000000000000
+    new: 4907ace3f0b6e7c6e681158afb60319b862e60c2
+  - ref: refs/tags/tpmdd-next-20180226
+    old: 0000000000000000000000000000000000000000
+    new: fa63e8346b663589397305252a031376fe633c92
+  - ref: refs/tags/v4.16-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 671e0d17675c17d89086e353935bf718e8096b29
