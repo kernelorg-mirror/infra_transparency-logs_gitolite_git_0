@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Mon, 26 Feb 2018 20:43:15 -0000
-Message-Id: <160434527305.22617.12355468701317444295@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Mon, 26 Feb 2018 20:45:51 -0000
+Message-Id: <160434527316.22617.3641219556259546639@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/spec/ftrace-stuff-11
-    old: 351ea48b88b7bded0f83d43bff8cb324e97687ad
-    new: aebafb2a3a3922872d18aa72060d38026a03e4c0
+  - ref: refs/heads/libnvdimm-pending
+    old: 6a1920f0915c766d5ffedae8a275c24aab7ee028
+    new: 30a8a0fecd36f721625b247e3e9b7a483d3bd8c3
