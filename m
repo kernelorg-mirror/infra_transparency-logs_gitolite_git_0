@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rafael/linux-pm
-Date: Tue, 27 Feb 2018 17:31:36 -0000
-Message-Id: <160434528672.22617.6322613587272756343@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tmlind/linux-omap
+Date: Tue, 27 Feb 2018 17:38:14 -0000
+Message-Id: <160434528680.22617.551780727346070690@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rafael
-repo: pub/scm/linux/kernel/git/rafael/linux-pm
+user: tmlind
+repo: pub/scm/linux/kernel/git/tmlind/linux-omap
 changes:
-  - ref: refs/heads/bleeding-edge
-    old: 74b6f9b7546a0717afc9d43ad2c05d2d780dabc0
-    new: 3092e2cbbad75f868f6f4bfaed9e06c56ab5c5b4
+  - ref: refs/heads/omap-for-v4.17/am-pm
+    old: 0000000000000000000000000000000000000000
+    new: afe761f8d3e99155b76833421e76553a3ac69577
