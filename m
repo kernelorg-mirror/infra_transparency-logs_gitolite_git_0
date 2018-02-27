@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ulfh/mmc
-Date: Tue, 27 Feb 2018 10:17:23 -0000
-Message-Id: <160434528069.22617.10142229916393941377@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211-next
+Date: Tue, 27 Feb 2018 10:43:07 -0000
+Message-Id: <160434528076.22617.16114898454790389359@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ulfh
-repo: pub/scm/linux/kernel/git/ulfh/mmc
+user: jberg
+repo: pub/scm/linux/kernel/git/jberg/mac80211-next
 changes:
-  - ref: refs/heads/next
-    old: 80a7d93164966b8a55fe8e63cc6ce8cd7c0db168
-    new: 4b7e767364b392c42b04f5ca24c509cef870af7d
+  - ref: refs/heads/master
+    old: 318c121cf2746f9c7e5983ffcaff49d7f9f2ef56
+    new: 21b7022f13fb038b3e204a892c7cc42749754f7f
