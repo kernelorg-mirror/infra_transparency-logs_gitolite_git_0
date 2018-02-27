@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/zx2c4/WireGuard
-Date: Tue, 27 Feb 2018 23:22:47 -0000
-Message-Id: <160434529107.22617.5988985518328917864@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jolsa/perf
+Date: Tue, 27 Feb 2018 23:26:18 -0000
+Message-Id: <160434529114.22617.3525372153253288765@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: zx2c4
-repo: pub/scm/linux/kernel/git/zx2c4/WireGuard
+user: jolsa
+repo: pub/scm/linux/kernel/git/jolsa/perf
 changes:
-  - ref: refs/heads/master
-    old: df00d93807f9c1c2ded64337dfe842823daf81f2
-    new: d94d7c6efabbdeb29a2a4190255c3d163f304192
+  - ref: refs/heads/perf/record_threads_5
+    old: 0000000000000000000000000000000000000000
+    new: 58b59e32eb588274e250ee3cfe11ccbaa58f5211
