@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/fs/ext2/e2fsprogs
-Date: Tue, 27 Feb 2018 02:56:03 -0000
-Message-Id: <160434527739.22617.12315446940956587924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/chanwoo/extcon
+Date: Tue, 27 Feb 2018 03:43:07 -0000
+Message-Id: <160434527747.22617.8343180062909313178@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tytso
-repo: pub/scm/fs/ext2/e2fsprogs
+user: chanwoo
+repo: pub/scm/linux/kernel/git/chanwoo/extcon
 changes:
-  - ref: refs/heads/master
-    old: f5488ffb877713cca25fbfcbb613d32b8d38f85a
-    new: fbfe156112b9f7d8a105f45900d0fffb7d5003af
-  - ref: refs/heads/next
-    old: f5488ffb877713cca25fbfcbb613d32b8d38f85a
-    new: fbfe156112b9f7d8a105f45900d0fffb7d5003af
+  - ref: refs/heads/extcon-next
+    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
+    new: 25f1e991b69c3052669b22c4ba0bdecb2db5ec41
