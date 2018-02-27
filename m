@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Tue, 27 Feb 2018 12:49:03 -0000
-Message-Id: <160434528197.22617.11226061872776236633@gitolite.kernel.org>
+Subject: post-receive: pub/scm/libs/libgpiod/libgpiod
+Date: Tue, 27 Feb 2018 12:49:18 -0000
+Message-Id: <160434528207.22617.390144100157202079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: holtmann
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: brgl
+repo: pub/scm/libs/libgpiod/libgpiod
 changes:
-  - ref: refs/heads/master
-    old: c9c309af9d29586bb26f81c0b7c3039191e3823f
-    new: db2499714cb5ba8ef208013d4392ab8fcc65ddfa
+  - ref: refs/heads/next
+    old: 860b3b6f155b45481b5bab9acd1397b04a73e707
+    new: 6a229b04f614378faf3c73c4bf3319bbe3d61367
