@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pmladek/printk
-Date: Tue, 27 Feb 2018 09:13:49 -0000
-Message-Id: <160434527984.22617.17288900892310575887@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/tty
+Date: Tue, 27 Feb 2018 09:17:59 -0000
+Message-Id: <160434527992.22617.1727785967504453973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pmladek
-repo: pub/scm/linux/kernel/git/pmladek/printk
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/tty
 changes:
-  - ref: refs/heads/for-4.17
-    old: 097114aa6eb2aa206c8cf136de77ebffe424234c
-    new: 8040af489957d984c970c1e06051777b2294df7d
+  - ref: refs/heads/tty-testing
+    old: 4a3928c6f8a53fa1aed28ccba227742486e8ddcb
+    new: c396a5bf457fb60159dcedbd4f48d53a62be030a
