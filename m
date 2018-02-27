@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/devel/sparse/sparse
-Date: Tue, 27 Feb 2018 10:56:18 -0000
-Message-Id: <160434528095.22617.14832538681737677590@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/atorgue/stm32
+Date: Tue, 27 Feb 2018 10:56:48 -0000
+Message-Id: <160434528105.22617.11801118348986028256@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chrisl
-repo: pub/scm/devel/sparse/sparse
+user: atorgue
+repo: pub/scm/linux/kernel/git/atorgue/stm32
 changes:
-  - ref: refs/heads/master
-    old: 71da77588620e6fa55bd4ebd33635afec2ea2a24
-    new: 9fff86b30747be0a081632269f5aaf6e17bed4a9
+  - ref: refs/heads/stm32-dt-for-v4.17
+    old: e84984f8a44196d5bd51e0c5d6162a311c8dfe72
+    new: e51acdb0308b6f2339e5e48636ce452baab5201b
