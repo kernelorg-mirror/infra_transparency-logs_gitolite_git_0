@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
-Date: Wed, 28 Feb 2018 09:23:08 -0000
-Message-Id: <160434529779.22617.7687133249321045853@gitolite.kernel.org>
+Date: Wed, 28 Feb 2018 09:23:18 -0000
+Message-Id: <160434529790.22617.8838262022850173873@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,21 +11,21 @@ service: git-receive-pack
 user: gregkh
 repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/linux-3.18.y
-    old: 98f6a49ff8d51cf6263639236eff14fc71d1d22b
-    new: 43a69271f55a952895915b69f6c50c90c4abdbcd
-  - ref: refs/heads/linux-4.14.y
-    old: 02ee68298d6f1d29c04f35e5891635e31423d041
-    new: 267ef1d332845c1d361ff3fd1d346613a12db773
-  - ref: refs/heads/linux-4.15.y
-    old: 53e92b39e25397c9b97b81b917b2ea222d0179fa
-    new: cb4a115a42867def71fdcbf0d7b714f268ff37fd
-  - ref: refs/heads/linux-4.4.y
-    old: e62da238e59e2265e36be9d45c32ad9daf4271d7
-    new: 5e0c4113fcba3b47e9b827f9f661d85cc238b5a6
-  - ref: refs/heads/linux-4.9.y
-    old: 8a6c3b05a45b5e6deea2156d191d1e90aec6d083
-    new: c426a717c3c633c743bfa84af902012aa84063f4
-  - ref: refs/heads/master
-    old: 91ab883eb21325ad80f3473633f794c78ac87f51
-    new: 4a3928c6f8a53fa1aed28ccba227742486e8ddcb
+  - ref: refs/tags/v3.18.97
+    old: 0000000000000000000000000000000000000000
+    new: f9fcc567bc1a541366d1c3bf8c780b3b22483b24
+  - ref: refs/tags/v4.14.23
+    old: 0000000000000000000000000000000000000000
+    new: 6edf6f0927c40fc2e54658ddb824d286d015365a
+  - ref: refs/tags/v4.15.7
+    old: 0000000000000000000000000000000000000000
+    new: 5cdeca0e912881b992e38a70d1abcdce0c9abb0c
+  - ref: refs/tags/v4.16-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 671e0d17675c17d89086e353935bf718e8096b29
+  - ref: refs/tags/v4.4.119
+    old: 0000000000000000000000000000000000000000
+    new: d36bc94e91db098df66b13b5f2ca24be57791ea9
+  - ref: refs/tags/v4.9.85
+    old: 0000000000000000000000000000000000000000
+    new: b71a33f6434ae9d0f1f297e3e15c5a965647f9d5
