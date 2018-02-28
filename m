@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
-Date: Wed, 28 Feb 2018 16:03:44 -0000
-Message-Id: <160434530523.22617.10316273955713127006@gitolite.kernel.org>
+Date: Wed, 28 Feb 2018 16:03:54 -0000
+Message-Id: <160434530530.22617.12924148267115644219@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: sudeep.holla
 repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/juno-updates-4.17
-    old: 0000000000000000000000000000000000000000
-    new: 96398dacda43f6ad8ebf92067b5b171d8cfdfbee
+  - ref: refs/tags/juno-updates-4.15
+    old: 86e23343673dd729a6e4e5858d40d810033362d1
+    new: 0000000000000000000000000000000000000000
