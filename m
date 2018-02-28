@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Wed, 28 Feb 2018 23:34:44 -0000
-Message-Id: <160434531602.22617.11251016328468654158@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jkirsher/next-queue
+Date: Wed, 28 Feb 2018 23:38:53 -0000
+Message-Id: <160434531612.22617.2329952060582957282@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: jkirsher
+repo: pub/scm/linux/kernel/git/jkirsher/next-queue
 changes:
-  - ref: refs/tags/mlx5-updates-2018-02-28-2
-    old: 0000000000000000000000000000000000000000
-    new: 10b04cc8bf3768c0db21cfd3594200ad78997c9a
+  - ref: refs/heads/dev-queue
+    old: f7eb87eff1e7481556ce4e9c34db4991d459e50b
+    new: 365dfbd63296cde43b908a2dbe9a25aea62ab372
