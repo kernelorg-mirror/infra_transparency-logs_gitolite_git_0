@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Wed, 28 Feb 2018 17:28:00 -0000
-Message-Id: <160434530895.22617.8388216338615432867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mst/vhost
+Date: Wed, 28 Feb 2018 17:29:07 -0000
+Message-Id: <160434530902.22617.18145195973337213992@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mst
+repo: pub/scm/linux/kernel/git/mst/vhost
 changes:
-  - ref: refs/heads/master
-    old: 8230819494b3bf284ca7262ac5f877333147b937
-    new: 540749293a5f6bd804c0a35eb8d0f71dc3b39fc4
+  - ref: refs/heads/linux-next
+    old: 47e78bfb5426c7507dc6a6ae0b7ebe697f6a2b45
+    new: f02b63268ea12c077ae701b55a106b1ea70ce5de
+  - ref: refs/heads/vhost
+    old: 47e78bfb5426c7507dc6a6ae0b7ebe697f6a2b45
+    new: f02b63268ea12c077ae701b55a106b1ea70ce5de
