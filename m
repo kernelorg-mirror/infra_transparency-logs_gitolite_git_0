@@ -1,19 +1,109 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 28 Feb 2018 11:12:16 -0000
-Message-Id: <160434529893.22617.4108981675672533912@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Wed, 28 Feb 2018 11:12:38 -0000
+Message-Id: <160434529902.22617.1682008141672933509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 4a3928c6f8a53fa1aed28ccba227742486e8ddcb
-    new: 8a7143d752e5f0612b0d359772972585f8cb1f5d
-  - ref: refs/heads/for-next
-    old: 454be308ad4fb1218162185982801d96c48d9769
-    new: 103bafbdf3476a60dda8accabafb7beb8d9c47b8
+  - ref: refs/heads/hugetmpfs/testing
+    old: 7d15cd3a401e96d1d3237c3ae37985bf25492021
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v2
+    old: dacc135fd697a6d9235a402c137ce39775c869e3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v3
+    old: f19d0bdced4161ad0f5f147d5f5d78532aa7e1f8
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v3-next
+    old: 1d84e2b8dba0dd03fe6fd266cf9105131c1169e4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v4
+    old: 7c164324d67e1096ebfe5fa5289de014da349620
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v4-next
+    old: 0702802b3c9ae1624e058078a88aab09a9db4eff
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v5
+    old: eab4e99e31665b582c474a63ece90005fc37cdfa
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v5-next
+    old: a8d903df6f97c22779291351c084718e525bb384
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v6
+    old: a1d8705c47637397419ecf2ebb0b58b199708ce5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v7
+    old: 46bac26f89204a7e9496e33df08976b93a07d3d2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v8
+    old: d727d3d68bc1ba1da44adb0aeaf87622c98fc34d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v9
+    old: 0a448edd4588cb4502eec9bdb7a34d44d3a30a2e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/hugetmpfs/v9-rebased
+    old: 61e7eb46ba074f04fbaab0999603d8b22a6183b3
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/boot-switching/v1
+    old: 849705836ebbda1fc1753355bc05877147e21b13
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/boot-switching/v2
+    old: 3358a4cb75238dc1872bd2c8a21f80f3a70e24a4
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/boot-switching/v3
+    old: 16728b19b6b93de6396d491eab8e96ae23f2cbe0
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/boot-switching/v4
+    old: dd145ceeadb7308a489201160202f762f9b7c276
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/boot-switching/v5
+    old: 2f64907acad7b39c243a36fd7fe40b95e26a15c2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/boot-switching/v7
+    old: ea0467595ccfef2373cbbb4c05413548737d0a64
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/boot-switching/v8
+    old: 0d3aab8259d5c9911db28b33c52453400664c435
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/integration-next
+    old: e547e933d78ba8559becfc96941dafea7110e2bc
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/kaiser
+    old: 0e2212214150917b4857b45327bf7a93c5ff1d6d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/v1
+    old: a03ce32070d179b0033704cca280e8e72a9b8555
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/v2
+    old: 9b7a836a1623927ae419a652dceca91c73118bb7
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/v3
+    old: a743b0d52642b3ecc6a8801d813faf3c7d74eed2
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/v4
+    old: cf794b3331ec6b66ef9148363897352700bd2c88
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/la57/v5
+    old: 54f0ea5b787a1c85bb997259bd922a73fbfa3f65
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/mktme/v1
+    old: aa483af3c887fa1e1b9e31b0cf08d94bc4a0c03e
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/pmdp_establish/v3
+    old: 6eb86e543b522fb8ed556021bff18e1f177c6d31
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/thp/pc/v7/p1-base
+    old: 59cc9e54a7abde82aa047a4dd4648a2ee9b1b83d
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/thp/pc/v7/p2-mmap
+    old: e3a1dae4171a0e83c328e71383b0204682c219b5
+    new: 0000000000000000000000000000000000000000
+  - ref: refs/heads/x86-gup/v1
+    old: 05efdc5490bc9f3955ce8482b2dbafe71e02ee86
+    new: 0000000000000000000000000000000000000000
