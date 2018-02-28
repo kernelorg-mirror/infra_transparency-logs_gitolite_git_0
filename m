@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 28 Feb 2018 11:06:43 -0000
-Message-Id: <160434529863.22617.17800904700215752892@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/kas/linux
+Date: Wed, 28 Feb 2018 11:06:44 -0000
+Message-Id: <160434529874.22617.6683093631565350366@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: kas
+repo: pub/scm/linux/kernel/git/kas/linux
 changes:
-  - ref: refs/heads/fix/atmel
-    old: 0000000000000000000000000000000000000000
-    new: 9581329eff9db72ab4fbb46a594fd7fdda3c51b0
+  - ref: refs/heads/la57/boot-switching/wip
+    old: 9dcd19609cf3aeea69a6fe4750dd194911b303d4
+    new: 0000000000000000000000000000000000000000
