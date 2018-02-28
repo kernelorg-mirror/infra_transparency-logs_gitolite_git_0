@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Wed, 28 Feb 2018 16:30:17 -0000
-Message-Id: <160434530584.22617.9227908473181506991@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sudeep.holla/linux
+Date: Wed, 28 Feb 2018 16:33:03 -0000
+Message-Id: <160434530592.22617.13368418982066195302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: sudeep.holla
+repo: pub/scm/linux/kernel/git/sudeep.holla/linux
 changes:
-  - ref: refs/tags/vsp1/tlb-optimise/v6
-    old: f5b2769d748535f347663c88b5a1b9da909b174c
-    new: f4282b40e4b3baa4c077eb95feeaaf0c6f8cbcbf
+  - ref: refs/tags/scpi-updates-4.17
+    old: 0000000000000000000000000000000000000000
+    new: 6bf4c4222e2851032962ddb7991bf7e15aaa5be6
