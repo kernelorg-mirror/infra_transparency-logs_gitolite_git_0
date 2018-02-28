@@ -1,22 +1,22 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
-Date: Wed, 28 Feb 2018 07:19:13 -0000
-Message-Id: <160434529501.22617.1269454018941056274@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Wed, 28 Feb 2018 07:55:36 -0000
+Message-Id: <160434529509.22617.2461001395921393054@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/sound
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/heads/for-linus
-    old: 71db96ddfa72671bd43cacdcc99ca178d90ba267
-    new: 5a23699a39abc5328921a81b89383d088f6ba9cc
-  - ref: refs/heads/for-next
-    old: ef21e1750158558d8369067e94d02d285011c37e
-    new: dd5f313be0d4d7a46f0e82c42aed4fbc784699ea
-  - ref: refs/heads/master
-    old: 389f15943e523231a06723d1edf899a9d739a870
-    new: 27484e5b5d05aec9398f6e1bcba07c1720e70ad7
+  - ref: refs/heads/testing/fixes
+    old: 98112041bcca164676367e261c8c1073ef70cb51
+    new: 4a3928c6f8a53fa1aed28ccba227742486e8ddcb
+  - ref: refs/tags/v4.16-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 8a1eab637309319aee4caa10b196eb7327b549ae
+  - ref: refs/tags/v4.16-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 671e0d17675c17d89086e353935bf718e8096b29
