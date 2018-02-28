@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Wed, 28 Feb 2018 16:01:42 -0000
-Message-Id: <160434530509.22617.3325198557604903471@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/fdmanana/linux
+Date: Wed, 28 Feb 2018 16:03:05 -0000
+Message-Id: <160434530516.22617.2567688617699893069@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: fdmanana
+repo: pub/scm/linux/kernel/git/fdmanana/linux
 changes:
-  - ref: refs/heads/master
-    old: fb66cb0775609852b812c9bc2bd1589374317410
-    new: 44d15d930bb8463d10b05bbed45e881e5055495a
+  - ref: refs/heads/integration-4.16
+    old: eb556f60b2bf07748d0e9ebb7a6af64100f546a2
+    new: 74f81958339dcae7315e639c4dfd32c1fe87b9cd
