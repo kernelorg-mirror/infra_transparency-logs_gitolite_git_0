@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
-Date: Thu, 01 Mar 2018 00:14:51 -0000
-Message-Id: <160434532647.22617.12519408706983439538@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 01 Mar 2018 00:17:03 -0000
+Message-Id: <160434532655.22617.12809623531229242973@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shawnguo
-repo: pub/scm/linux/kernel/git/shawnguo/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/clk/imx-misc
-    old: 756a08c360ee68d33c7c5ac6f3dba3264e5529b7
-    new: b716aad97eb5119e73cec351179c3a23f96c7aaa
+  - ref: refs/heads/kconfig
+    old: 12135069e5d144e4c44e35809b13d031f02254f0
+    new: 88285c9312cde16d4c67c4ada4a706ccb6ddfbb6
