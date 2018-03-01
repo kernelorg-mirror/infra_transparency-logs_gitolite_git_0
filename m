@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kdave/linux
-Date: Thu, 01 Mar 2018 15:28:40 -0000
-Message-Id: <160434533381.22617.817020611001719997@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 01 Mar 2018 15:31:03 -0000
+Message-Id: <160434533389.22617.1642504122998054188@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kdave
-repo: pub/scm/linux/kernel/git/kdave/linux
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/for-4.16-rc3
-    old: 0000000000000000000000000000000000000000
-    new: 1f250e929a9c9332fd6ea34da684afee73837cfe
+  - ref: refs/heads/fixes
+    old: 36c6ae7cbc3f3181a032277ead5650bd71f4c156
+    new: c16e06af0a9cb87ac36ccdd428275635c61a4661
