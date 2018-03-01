@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/chao/linux
-Date: Thu, 01 Mar 2018 16:01:12 -0000
-Message-Id: <160434533460.22617.3389383195983446932@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Thu, 01 Mar 2018 16:03:13 -0000
+Message-Id: <160434533468.22617.8357817554303106148@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: chao
-repo: pub/scm/linux/kernel/git/chao/linux
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/f2fs-dev
-    old: 9445b21658e64a3b381677baab138666b38c909a
-    new: 236d924d23116f9583cdc8157d110ef457067370
+  - ref: refs/heads/kvm-arm64/haslr
+    old: b6f07d796000cff9e69657e2369c1adbad6a72a2
+    new: 59f018b25acbeec7d46fdf5fbced13e12665a16b
