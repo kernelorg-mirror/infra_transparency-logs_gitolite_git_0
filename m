@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/djwong/e2fsprogs
-Date: Thu, 01 Mar 2018 18:43:02 -0000
-Message-Id: <160434533733.22617.1009548990539730893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Thu, 01 Mar 2018 18:43:19 -0000
+Message-Id: <160434533739.22617.618618522858458077@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: djwong
-repo: pub/scm/linux/kernel/git/djwong/e2fsprogs
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
   - ref: refs/heads/master
-    old: bf615bb0ccadeb1579463f94a2a4752e7ec53f57
-    new: 899425bb2a75c8a71736039f17d10f73606b181c
-  - ref: refs/heads/for-next
-    old: 0000000000000000000000000000000000000000
-    new: 899425bb2a75c8a71736039f17d10f73606b181c
+    old: 3a053b1a30dcb4e39569bcce2f4357509260db75
+    new: f1c02cfb7b30f5c9d9f4e383260abf89d89c3341
