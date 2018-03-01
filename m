@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-pinctrl
-Date: Thu, 01 Mar 2018 08:01:05 -0000
-Message-Id: <160434532949.22617.15654910134238735703@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tiwai/sound
+Date: Thu, 01 Mar 2018 08:08:17 -0000
+Message-Id: <160434532957.22617.5922259311108071302@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-pinctrl
+user: tiwai
+repo: pub/scm/linux/kernel/git/tiwai/sound
 changes:
-  - ref: refs/tags/pinctrl-v4.16-2
+  - ref: refs/tags/sound-4.16-rc4
     old: 0000000000000000000000000000000000000000
-    new: 1845775d4c06a4f3c1c46641abfb9fbcaf23a755
+    new: 765f630abc12c2679561dbd5ce2f911e93051324
