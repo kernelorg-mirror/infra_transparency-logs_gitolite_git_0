@@ -1,22 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
-Date: Thu, 01 Mar 2018 22:45:02 -0000
-Message-Id: <160434533996.22617.14133595636241206179@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 01 Mar 2018 22:46:32 -0000
+Message-Id: <160434534003.22617.18136506589395909705@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: linusw
-repo: pub/scm/linux/kernel/git/linusw/linux-gpio
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/devel
-    old: b995ff3b3017073f5251be9d525b3741e631c30f
-    new: 8f6d3b01477e09fc3e53a4935eba095b2357306f
-  - ref: refs/heads/fixes
-    old: ce27fb2c56db6ccfe8099343bb4afdab15e77e7b
-    new: 53fc51cd65ea3cd6dc6e38b77d5bfdc60d085bda
-  - ref: refs/heads/gpio-descriptors-regulator
-    old: 0628a66df7d913b8210eb60a21a8a8d16bbb882b
-    new: 70c3816bc39b5f0c452206384f8f1ff3a346b127
+  - ref: refs/heads/rawhide
+    old: 9a85db9de53a05ceb8b487d35a6135b045f76484
+    new: de836eec75493d976359c4bcd743d99e3003144f
+  - ref: refs/tags/kernel-4.16.0-0.rc3.git3.1.fc29
+    old: 0000000000000000000000000000000000000000
+    new: de836eec75493d976359c4bcd743d99e3003144f
