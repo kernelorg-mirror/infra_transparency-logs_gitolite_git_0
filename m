@@ -1,19 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/sound
-Date: Thu, 01 Mar 2018 19:59:50 -0000
-Message-Id: <160434533894.22617.2902106285540513880@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
+Date: Thu, 01 Mar 2018 21:20:22 -0000
+Message-Id: <160434533904.22617.16585412201291551144@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/sound
+user: jwboyer
+repo: pub/scm/linux/kernel/git/jwboyer/fedora
 changes:
-  - ref: refs/heads/for-linus
-    old: a4f497eb1e763d0859ecaafd37a03c40121d3f76
-    new: a6d8ee6ea1b857e0376630591598794f05176014
-  - ref: refs/heads/for-next
-    old: 89528d50940cb32956ec43334587e57e11f1abe8
-    new: 392b22b9bc76706334efdfe11d3747c9ef8962bf
+  - ref: refs/heads/f27
+    old: 7dd5924dbd5a4524459b26dc8fd5024a49b13028
+    new: 2bafefd780dff98d6c75caa19e39e0154364e1ed
+  - ref: refs/tags/kernel-4.15.7-300.fc27
+    old: 0000000000000000000000000000000000000000
+    new: 2bafefd780dff98d6c75caa19e39e0154364e1ed
