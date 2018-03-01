@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/network/wireless/iwd
-Date: Thu, 01 Mar 2018 15:13:21 -0000
-Message-Id: <160434533318.22617.16890659496381380178@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 01 Mar 2018 15:18:38 -0000
+Message-Id: <160434533329.22617.8925156483970471779@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: denkenz
-repo: pub/scm/network/wireless/iwd
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
   - ref: refs/heads/master
-    old: d2247c3a3f67e785211a783d74aa3c86bcdfd4e2
-    new: 436e95d5996f2770c5896da10fc062a4a7186a6f
+    old: 91ab883eb21325ad80f3473633f794c78ac87f51
+    new: 4a3928c6f8a53fa1aed28ccba227742486e8ddcb
