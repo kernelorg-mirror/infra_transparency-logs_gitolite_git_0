@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
-Date: Fri, 02 Mar 2018 02:27:58 -0000
-Message-Id: <160434534208.22617.486170597760695924@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkp/scsi
+Date: Fri, 02 Mar 2018 02:36:41 -0000
+Message-Id: <160434534215.22617.16601313671223080231@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: davem
-repo: pub/scm/linux/kernel/git/davem/net-next
+user: mkp
+repo: pub/scm/linux/kernel/git/mkp/scsi
 changes:
-  - ref: refs/heads/master
-    old: f1c02cfb7b30f5c9d9f4e383260abf89d89c3341
-    new: 7797dc41417eb0e03f39fc4356f7635bcdef108e
+  - ref: refs/tags/mkp-scsi-queue
+    old: 39295b71bd93a7c2393c08e3e33360331c7e8759
+    new: 14367bae1d542d3d5cf8f192245fb945b9d418b0
