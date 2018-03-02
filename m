@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
-Date: Fri, 02 Mar 2018 07:59:39 -0000
-Message-Id: <160434534395.22617.12454387847535352985@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frowand/linux
+Date: Fri, 02 Mar 2018 08:32:25 -0000
+Message-Id: <160434534401.22617.13692113425153807662@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mbroz
-repo: pub/scm/utils/cryptsetup/cryptsetup
+user: frowand
+repo: pub/scm/linux/kernel/git/frowand/linux
 changes:
   - ref: refs/heads/master
-    old: c75e31d3dad4d94ffc2e91430d31d25eb819196f
-    new: ba959970c67b955266be01b396ecc1530bad85cf
+    old: 1a5fb64fee203f9f5a9274c67ddbb821a29f723f
+    new: 5d60e057d127538113d8945ea87d916fccee93fe
