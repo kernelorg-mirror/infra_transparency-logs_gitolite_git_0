@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Fri, 02 Mar 2018 14:04:40 -0000
-Message-Id: <160434534968.22617.7451188332172582059@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mnyman/xhci
+Date: Fri, 02 Mar 2018 14:21:56 -0000
+Message-Id: <160434534977.22617.8845828863962924820@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: mnyman
+repo: pub/scm/linux/kernel/git/mnyman/xhci
 changes:
-  - ref: refs/heads/for-next
-    old: 39ff63d31aee549bd1b69d16dcc5eef9ba593553
-    new: 9803255bc99c86b93092ee279f04a3f7b4193748
+  - ref: refs/heads/for-usb-linus
+    old: 3a66a0d52dbc267d0d09c0dde43220a020a57fa0
+    new: 8399c10e1603e85fd06b2105af735b30c1edeb10
