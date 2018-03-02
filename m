@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/utils/cpu/mce/mcelog
-Date: Fri, 02 Mar 2018 16:32:32 -0000
-Message-Id: <160434535134.22617.6756525591538401270@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
+Date: Fri, 02 Mar 2018 16:41:23 -0000
+Message-Id: <160434535142.22617.3385665701693208995@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/utils/cpu/mce/mcelog
+user: herbert
+repo: pub/scm/linux/kernel/git/herbert/cryptodev-2.6
 changes:
   - ref: refs/heads/master
-    old: 91601566390676d3c590bbe4b680f4009b6caa22
-    new: fa19a6387688640592f4f341d89b16fac61c7074
+    old: 0a9eb80e643064266868bd2fb2cd608e669309b0
+    new: 23ea8b63a1e2e15199da4461eb303f642fa04f60
