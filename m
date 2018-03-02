@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
-Date: Fri, 02 Mar 2018 10:41:20 -0000
-Message-Id: <160434534686.22617.3229356963999667270@gitolite.kernel.org>
+Date: Fri, 02 Mar 2018 10:46:37 -0000
+Message-Id: <160434534696.22617.5866757051353864424@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: luca
 repo: pub/scm/linux/kernel/git/iwlwifi/linux-firmware
 changes:
-  - ref: refs/heads/master
-    old: 85313b4aa4ef0c2ce41bbd0ffdb9b03363256f28
-    new: e27d4b7e5c2e948dff36ed5c8ac90da94e317067
+  - ref: refs/tags/iwlwifi-fw-2018-03-02
+    old: 0000000000000000000000000000000000000000
+    new: 48dbb89685a4ef50f6b8f1460a2f3721729b2cbb
