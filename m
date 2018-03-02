@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
-Date: Fri, 02 Mar 2018 23:52:41 -0000
-Message-Id: <160434535506.22617.15993328174547468055@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Fri, 02 Mar 2018 23:53:53 -0000
+Message-Id: <160434535513.22617.17151215806384777799@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: abelloni
-repo: pub/scm/linux/kernel/git/abelloni/linux
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/rtc-next
-    old: c8d8f83463793a97f9b43b9208b9fde33c75a84f
-    new: 7952587cd881affc63024a0c79bb8518dd920129
+  - ref: refs/heads/for-next
+    old: 5b4c845ea4f4b86c43096eb924354c83a2e26f3c
+    new: ff3d8b9c4cb95180ae6ef9eed28409840525b9fa
+  - ref: refs/heads/xfs-4.16-fixes
+    old: 5b4c845ea4f4b86c43096eb924354c83a2e26f3c
+    new: ff3d8b9c4cb95180ae6ef9eed28409840525b9fa
