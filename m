@@ -1,16 +1,55 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 02 Mar 2018 04:39:48 -0000
-Message-Id: <160434534320.22617.6730518049479205048@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/frowand/linux
+Date: Fri, 02 Mar 2018 04:56:08 -0000
+Message-Id: <160434534327.22617.870820670221319728@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: frowand
+repo: pub/scm/linux/kernel/git/frowand/linux
 changes:
-  - ref: refs/heads/rcu/dev
-    old: ffd17153ede469a636f1160f2b75748b33f866b4
-    new: db7e9d236672a1a7dbc467f1bce54b9a572a61d7
+  - ref: refs/tags/v4.14
+    old: 0000000000000000000000000000000000000000
+    new: e3d97e8db5c45dfe3e4c70252acc5f4edea172b7
+  - ref: refs/tags/v4.15
+    old: 0000000000000000000000000000000000000000
+    new: f5b7ec87f701326704545ebfc8fe4a2aa42086aa
+  - ref: refs/tags/v4.15-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 2fd4bf77c3d8ccceaf6bdaa507ee4cf94e1a2ca5
+  - ref: refs/tags/v4.15-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 9f92a4865a74b206034b1358b226a1237ad7e6c9
+  - ref: refs/tags/v4.15-rc3
+    old: 0000000000000000000000000000000000000000
+    new: fa0dd402a43dd6a02af9f3b8690bc1c9d4090a26
+  - ref: refs/tags/v4.15-rc4
+    old: 0000000000000000000000000000000000000000
+    new: e0e0c107ce60c16ec503033024744889ebd8f9d5
+  - ref: refs/tags/v4.15-rc5
+    old: 0000000000000000000000000000000000000000
+    new: 624b3b85d15a7e77a5e49f9496e42878cbb3bc8e
+  - ref: refs/tags/v4.15-rc6
+    old: 0000000000000000000000000000000000000000
+    new: dabc25ee28d36fe572d2093224db0d02e5dc8da4
+  - ref: refs/tags/v4.15-rc7
+    old: 0000000000000000000000000000000000000000
+    new: e43ec6ccc6aa9628bf2563eec17b9ce8ba9b30f7
+  - ref: refs/tags/v4.15-rc8
+    old: 0000000000000000000000000000000000000000
+    new: 9870bc69c9a9974f71b3063efc7d55397359d845
+  - ref: refs/tags/v4.15-rc9
+    old: 0000000000000000000000000000000000000000
+    new: 7d05020f7ea88483dde607796a072b97611c37f5
+  - ref: refs/tags/v4.16-rc1
+    old: 0000000000000000000000000000000000000000
+    new: 5781e793a06a17edb3616114129f664f7b73161f
+  - ref: refs/tags/v4.16-rc2
+    old: 0000000000000000000000000000000000000000
+    new: 8a1eab637309319aee4caa10b196eb7327b549ae
+  - ref: refs/tags/v4.16-rc3
+    old: 0000000000000000000000000000000000000000
+    new: 671e0d17675c17d89086e353935bf718e8096b29
