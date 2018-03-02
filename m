@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ak/linux-misc
-Date: Fri, 02 Mar 2018 18:30:40 -0000
-Message-Id: <160434535265.22617.972838353818918051@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Fri, 02 Mar 2018 18:43:40 -0000
+Message-Id: <160434535273.22617.8413655354548644276@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ak
-repo: pub/scm/linux/kernel/git/ak/linux-misc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/spec/ftrace-stuff-13
-    old: baedb40ca7b1ec2dbf375273fd5c18187e3d0d06
-    new: 1ccf5f4a8b036785b5f453247aeea01503a2b9fb
+  - ref: refs/heads/rcu/dev
+    old: db7e9d236672a1a7dbc467f1bce54b9a572a61d7
+    new: 7e3ada5c77658f35997b8ef3bcc99e4192f30be9
+  - ref: refs/heads/rcu/next
+    old: eee070eb90b44f9fdaef246d4e9a0a682ee0824e
+    new: db7e9d236672a1a7dbc467f1bce54b9a572a61d7
