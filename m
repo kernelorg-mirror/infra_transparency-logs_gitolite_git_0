@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
-Date: Fri, 02 Mar 2018 00:59:16 -0000
-Message-Id: <160434534148.22617.1414875027183356239@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/pcmoore/selinux
+Date: Fri, 02 Mar 2018 01:16:55 -0000
+Message-Id: <160434534155.22617.6097153218891313949@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulmck
-repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
+user: pcmoore
+repo: pub/scm/linux/kernel/git/pcmoore/selinux
 changes:
-  - ref: refs/heads/rcu/next
-    old: 628e565ede22b0155bf2e0daed4d70ea0b5e6d65
-    new: eee070eb90b44f9fdaef246d4e9a0a682ee0824e
+  - ref: refs/heads/next
+    old: 83b02e49c1f8cc6920b498c9aec180902a7ef2ef
+    new: aa8e712cee93d520e96a2ca8e3a20f807c937e3f
