@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/vfio-ccw
-Date: Fri, 02 Mar 2018 12:00:15 -0000
-Message-Id: <160434534798.22617.9532497947872870817@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
+Date: Fri, 02 Mar 2018 12:23:55 -0000
+Message-Id: <160434534808.22617.8769120806767438025@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: cohuck
-repo: pub/scm/linux/kernel/git/kvms390/vfio-ccw
+user: luca
+repo: pub/scm/linux/kernel/git/iwlwifi/iwlwifi-fixes
 changes:
-  - ref: refs/heads/vfio-ccw
-    old: 8808d6c812cf56ea88f2304ab7579c1f3c0d67db
-    new: 9851bc77e62499957567e7c39a5beba7d6de6296
+  - ref: refs/heads/pending
+    old: 4f42953ce0bdb617ffabf68c6f1e43cf5e3d3eab
+    new: 2af5f7e121d6c6679f2a994c59e7bc70f7a26687
