@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/brgl/linux
-Date: Fri, 02 Mar 2018 09:12:41 -0000
-Message-Id: <160434534567.22617.9098361518950871255@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/abelloni/linux
+Date: Fri, 02 Mar 2018 09:20:46 -0000
+Message-Id: <160434534575.22617.8399722575939181406@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: brgl
-repo: pub/scm/linux/kernel/git/brgl/linux
+user: abelloni
+repo: pub/scm/linux/kernel/git/abelloni/linux
 changes:
-  - ref: refs/tags/at24-4.16-rc4-for-wolfram
-    old: 0000000000000000000000000000000000000000
-    new: 14654cf9e6ec59c943c8ff269e328091b8cf4986
+  - ref: refs/heads/rtc-next
+    old: 3832123b0ac31322c1b0163f816799486278b9c2
+    new: c8d8f83463793a97f9b43b9208b9fde33c75a84f
