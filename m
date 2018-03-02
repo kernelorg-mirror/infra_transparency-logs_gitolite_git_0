@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jberg/mac80211
-Date: Fri, 02 Mar 2018 08:57:04 -0000
-Message-Id: <160434534503.22617.17680393301472764903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-gpio
+Date: Fri, 02 Mar 2018 08:58:30 -0000
+Message-Id: <160434534510.22617.6435986297792476941@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jberg
-repo: pub/scm/linux/kernel/git/jberg/mac80211
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-gpio
 changes:
-  - ref: refs/tags/mac80211-for-davem-2018-03-02
-    old: 0000000000000000000000000000000000000000
-    new: 51ef4fbeee6c74487b3606767ebe277aee6dde52
+  - ref: refs/heads/devel
+    old: 8f6d3b01477e09fc3e53a4935eba095b2357306f
+    new: 7ed915059c3001ddebfc2aa993cc172d10123806
+  - ref: refs/heads/for-next
+    old: ec7d36adc0517516e1e22427fa1dd5354c6d458d
+    new: e5dc4c2e67159aee2bddc897af4e4770f4bcd00d
