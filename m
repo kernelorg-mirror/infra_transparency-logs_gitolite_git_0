@@ -1,19 +1,31 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/leon/linux-rdma
-Date: Sun, 04 Mar 2018 12:39:12 -0000
-Message-Id: <160434536359.22617.6201721885436450151@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable
+Date: Sun, 04 Mar 2018 13:24:50 -0000
+Message-Id: <160434536369.22617.17838139695372410010@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: leon
-repo: pub/scm/linux/kernel/git/leon/linux-rdma
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable
 changes:
-  - ref: refs/heads/rdma-next
-    old: ec5a11d89d2209fe1e73bd1dc9547a66075be7c3
-    new: de4bd7b13914f47083c059d559ab5057113bac50
-  - ref: refs/heads/rdma-rc
-    old: b270b059b18c6879629dc30a0fead6bcf4225834
-    new: 9eff18e47f8182387e6e477c3beedd7d867105f7
+  - ref: refs/heads/linux-3.16.y
+    old: 0b9f4cdd4d75131d8886b919bbf6e0c98906d36e
+    new: 3e50cd97ed730bb0abfcdbc8c1a18871c2750c33
+  - ref: refs/heads/linux-3.18.y
+    old: 43a69271f55a952895915b69f6c50c90c4abdbcd
+    new: 7c017f897e601aced95b71521bb0eb58af9002d5
+  - ref: refs/heads/linux-3.2.y
+    old: 9e487858958b03eb4d11ae0da64b85f6ba812338
+    new: 1c7cb8cda914e52512582111685782dec6bcc73a
+  - ref: refs/heads/linux-4.14.y
+    old: 267ef1d332845c1d361ff3fd1d346613a12db773
+    new: 6e4548ea58e6a5ed2dd3a417d991742e2dec0246
+  - ref: refs/heads/linux-4.4.y
+    old: 5e0c4113fcba3b47e9b827f9f661d85cc238b5a6
+    new: 47356cfded444826565f2430bce8ba294372b861
+  - ref: refs/heads/linux-4.9.y
+    old: c426a717c3c633c743bfa84af902012aa84063f4
+    new: 6a83eb2354543e3263b880eb822c4b0993a2236b
