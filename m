@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/jhogan/metag
-Date: Mon, 05 Mar 2018 16:40:07 -0000
-Message-Id: <160434537587.22617.17260054105257674960@gitolite.kernel.org>
+Date: Mon, 05 Mar 2018 16:40:35 -0000
+Message-Id: <160434537597.22617.9799899813578235269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: jhogan
 repo: pub/scm/linux/kernel/git/jhogan/metag
 changes:
-  - ref: refs/tags/metag_remove_2
-    old: 0000000000000000000000000000000000000000
-    new: 07cfe4cfe7fc4f81281ca439541c3b115171de6b
+  - ref: refs/heads/for-next
+    old: ef9fb83815db7d7e03da9a0904b4ef352e633922
+    new: 8d06c3302635f0ab426937f2bb10e9b9c34087e4
