@@ -1,7 +1,7 @@
 From: Gitolite <devnull@kernel.org>
 Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 05 Mar 2018 15:18:51 -0000
-Message-Id: <160434537395.22617.17788589309119621779@gitolite.kernel.org>
+Date: Mon, 05 Mar 2018 15:19:26 -0000
+Message-Id: <160434537403.22617.9945239622413838422@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
@@ -11,6 +11,6 @@ service: git-receive-pack
 user: masahiroy
 repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
-  - ref: refs/heads/fixes
-    old: 0000000000000000000000000000000000000000
-    new: 638e69cf2230737655fcb5ee9879c2fab7679187
+  - ref: refs/heads/kbuild
+    old: 7cc65c57eeba1de3fb75d7d0733aaa3abb8d3cb6
+    new: e87966e90f3e8f8d2b1716af8d0604353560fc2b
