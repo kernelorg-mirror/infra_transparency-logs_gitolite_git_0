@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 05 Mar 2018 15:19:26 -0000
-Message-Id: <160434537403.22617.9945239622413838422@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/davem/net-next
+Date: Mon, 05 Mar 2018 15:19:39 -0000
+Message-Id: <160434537410.22617.9494444428051038944@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: davem
+repo: pub/scm/linux/kernel/git/davem/net-next
 changes:
-  - ref: refs/heads/kbuild
-    old: 7cc65c57eeba1de3fb75d7d0733aaa3abb8d3cb6
-    new: e87966e90f3e8f8d2b1716af8d0604353560fc2b
+  - ref: refs/heads/master
+    old: ca435f88c102e051207a95d769a1b37cc471d875
+    new: d143b9e3055358e160d8d5975d889ce5c149625a
