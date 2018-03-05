@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mark/linux
-Date: Mon, 05 Mar 2018 14:22:54 -0000
-Message-Id: <160434537286.22617.13465215104364211813@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
+Date: Mon, 05 Mar 2018 14:25:15 -0000
+Message-Id: <160434537293.22617.15823774817736145058@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mark
-repo: pub/scm/linux/kernel/git/mark/linux
+user: acme
+repo: pub/scm/linux/kernel/git/acme/linux
 changes:
-  - ref: refs/heads/arm64/entry-deasm-redo
-    old: 7ca877329ad0c0a1f7c53e99ca7a33045cb81579
-    new: ea848960bd9e4a08ebac102ea3e933996530145b
+  - ref: refs/tags/perf-core-for-mingo-4.17-20180305
+    old: 0000000000000000000000000000000000000000
+    new: bdf718b3c28d9bc94a06e39ee0bc067f027245d6
