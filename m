@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kvms390/linux
-Date: Mon, 05 Mar 2018 08:43:18 -0000
-Message-Id: <160434536943.22617.7439568455755124995@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/geert/linux-m68k
+Date: Mon, 05 Mar 2018 08:56:13 -0000
+Message-Id: <160434536950.22617.6535817621171717845@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: borntraeger
-repo: pub/scm/linux/kernel/git/kvms390/linux
+user: geert
+repo: pub/scm/linux/kernel/git/geert/linux-m68k
 changes:
-  - ref: refs/heads/next
-    old: c16df56aff3c78727a1122a16f57ef310ba61aa0
-    new: 9fbcddee6adb37489e7e53f16142953d91bfd030
+  - ref: refs/heads/master
+    old: 15aaae7feb1d8baceab06467b9c6dd260d1ff002
+    new: 1b911d37316c1e569d43f7d8d3822d7c59b66564
