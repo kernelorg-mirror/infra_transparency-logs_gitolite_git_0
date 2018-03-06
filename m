@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/virt/kvm/kvm
-Date: Tue, 06 Mar 2018 21:02:17 -0000
-Message-Id: <160434539750.22617.3447808250169142952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/deller/parisc-linux
+Date: Tue, 06 Mar 2018 21:11:39 -0000
+Message-Id: <160434539758.22617.16306677798694163360@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: radim
-repo: pub/scm/virt/kvm/kvm
+user: deller
+repo: pub/scm/linux/kernel/git/deller/parisc-linux
 changes:
-  - ref: refs/heads/queue
-    old: ea98333f6b58a7ee11e5e2aeb7075eb542471046
-    new: dee5ed74a76d377f5258385a104d935f48280815
+  - ref: refs/heads/for-next
+    old: cdabf2998daf1f37f0c742de619c15074ac3ca3b
+    new: d8fd5e877b29f6e629f58cc9f4bf0a30aa3a18f8
