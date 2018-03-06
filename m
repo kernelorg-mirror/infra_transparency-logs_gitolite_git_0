@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ast/bpf
-Date: Tue, 06 Mar 2018 00:59:22 -0000
-Message-Id: <160434538279.22617.3497952985706189100@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Tue, 06 Mar 2018 01:36:18 -0000
+Message-Id: <160434538286.22617.1098692291571430636@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ast
-repo: pub/scm/linux/kernel/git/ast/bpf
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/umh
-    old: 0000000000000000000000000000000000000000
-    new: 10319e05a79d77e69d5764277333313823ffa728
+  - ref: refs/heads/dt64
+    old: 1e25f431007163375be8bb7caa355703722e09ec
+    new: 184a4ef6cbe68854f458d95cc4d03ddb0e748ac2
