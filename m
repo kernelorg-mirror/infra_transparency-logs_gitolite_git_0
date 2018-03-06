@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tiwai/hda-emu
-Date: Tue, 06 Mar 2018 11:33:45 -0000
-Message-Id: <160434538884.22617.12088963365684757183@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mkl/linux-can-next
+Date: Tue, 06 Mar 2018 12:03:31 -0000
+Message-Id: <160434538891.22617.14533556262231722561@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tiwai
-repo: pub/scm/linux/kernel/git/tiwai/hda-emu
+user: mkl
+repo: pub/scm/linux/kernel/git/mkl/linux-can-next
 changes:
-  - ref: refs/heads/master
-    old: a219de51e81d2d8ae4baa28d83b29647136065ce
-    new: a22aac6747f8d1cb20718e8ea76c68cd1b695f8e
+  - ref: refs/heads/j1939
+    old: e0ffb85944b28d5ecd6ff528bbc99a92a81f21b0
+    new: 35c0aaeeccad3a567771eba36e2c04c7f580ed29
