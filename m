@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jmorris/linux-security
-Date: Tue, 06 Mar 2018 22:08:44 -0000
-Message-Id: <160434539805.22617.10420666781385598950@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Tue, 06 Mar 2018 22:13:17 -0000
+Message-Id: <160434539817.22617.8542425460089016535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jmorris
-repo: pub/scm/linux/kernel/git/jmorris/linux-security
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/next-testing
-    old: a58e3226e2e42488a5b5b52cfce11b92d2313abe
-    new: 39859821366fc2adb60548fe68953228f7b4e825
+  - ref: refs/heads/kvm-arm64/gicv2-sgi-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 4a4d265e53fb7a35a5682b87b9a4fdad7aae4a3f
