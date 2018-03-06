@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Tue, 06 Mar 2018 01:53:52 -0000
-Message-Id: <160434538293.22617.6942132267518365605@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Tue, 06 Mar 2018 02:11:52 -0000
+Message-Id: <160434538301.22617.2047776884249775461@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/next
-    old: 7928b2cbe55b2a410a0f5c1f154610059c57b1b2
-    new: 661e50bc853209e41a5c14a290ca4decc43cbfd1
+  - ref: refs/heads/rcu/dev
+    old: 7e3ada5c77658f35997b8ef3bcc99e4192f30be9
+    new: 08c5ee9132655d957daef41dc264b694dff817e3
+  - ref: refs/heads/rcu/next
+    old: db7e9d236672a1a7dbc467f1bce54b9a572a61d7
+    new: 7e3ada5c77658f35997b8ef3bcc99e4192f30be9
