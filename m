@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/ssantosh/linux-keystone
-Date: Tue, 06 Mar 2018 00:27:46 -0000
-Message-Id: <160434538245.22617.2474156011348110309@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/linux
+Date: Tue, 06 Mar 2018 00:31:27 -0000
+Message-Id: <160434538256.22617.17408771446007013371@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ssantosh
-repo: pub/scm/linux/kernel/git/ssantosh/linux-keystone
+user: mhalcrow
+repo: pub/scm/linux/kernel/git/mhalcrow/linux
 changes:
-  - ref: refs/tags/keystone_dts_for_4.17
-    old: 0000000000000000000000000000000000000000
-    new: 1405ecc88c0015788cca5ba0b50d27342fe00dcf
+  - ref: refs/heads/fs-verity-wip
+    old: 50b63e75479436a02b726c3e070702dd9660042b
+    new: 0000000000000000000000000000000000000000
