@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Tue, 06 Mar 2018 14:14:37 -0000
-Message-Id: <160434539037.22617.16903923617433082651@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jikos/hid
+Date: Tue, 06 Mar 2018 14:16:23 -0000
+Message-Id: <160434539045.22617.9487134785341533269@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jikos
+repo: pub/scm/linux/kernel/git/jikos/hid
 changes:
-  - ref: refs/heads/perf/urgent
-    old: 40c21898ba5372c14ef71717040529794a91ccc2
-    new: 2e2967f4c398e0f984a6c04daa3a79512e2bb74e
+  - ref: refs/heads/for-next
+    old: ba6986149ce37a172040d56ca1b0bd2ed69923c0
+    new: 785d7756c1ef6484b260983fb0cdc2d4017a63c8
+  - ref: refs/heads/for-4.17/elecom
+    old: 0000000000000000000000000000000000000000
+    new: fbb77e88f08ce04daa9b1ff2381be7ebc9f24b6f
