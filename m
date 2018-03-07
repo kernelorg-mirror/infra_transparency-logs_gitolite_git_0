@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/broonie/spi
-Date: Wed, 07 Mar 2018 14:15:34 -0000
-Message-Id: <160434540883.22617.13891389094252617504@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 07 Mar 2018 14:20:48 -0000
+Message-Id: <160434540890.22617.5135965646147042127@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: broonie
-repo: pub/scm/linux/kernel/git/broonie/spi
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/topic/tegra20-slink
+  - ref: refs/heads/sti/dt
     old: 0000000000000000000000000000000000000000
-    new: 2172a33279bc2162656f473f5a1256618169b249
+    new: 0e04ce02e6a2ac30d21294d8bb2aeceb8489e52b
