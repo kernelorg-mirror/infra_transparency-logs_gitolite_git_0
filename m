@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/klassert/ipsec-next
-Date: Wed, 07 Mar 2018 09:55:48 -0000
-Message-Id: <160434540621.22617.18240257338653822408@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/linusw/linux-integrator
+Date: Wed, 07 Mar 2018 10:07:11 -0000
+Message-Id: <160434540628.22617.3369026795933394712@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: klassert
-repo: pub/scm/linux/kernel/git/klassert/ipsec-next
+user: linusw
+repo: pub/scm/linux/kernel/git/linusw/linux-integrator
 changes:
-  - ref: refs/heads/testing
-    old: 5211fcfb8110f77ff9f389e476563345817f61a5
-    new: 415a13296a1a49639cabf9d2fe92267810caa47a
+  - ref: refs/heads/apq8060-dragonboard-pm8xxx-adc
+    old: d2b98a3c613c273422094bcb6b31a7514c4634fc
+    new: 0000000000000000000000000000000000000000
