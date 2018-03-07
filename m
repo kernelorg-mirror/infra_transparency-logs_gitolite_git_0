@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
-Date: Wed, 07 Mar 2018 15:46:04 -0000
-Message-Id: <160434541341.22617.13400624879953410101@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 07 Mar 2018 15:46:35 -0000
+Message-Id: <160434541348.22617.12775090932709300700@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jlayton
-repo: pub/scm/linux/kernel/git/jlayton/linux
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/locks-4.17
+  - ref: refs/heads/drivers/scmi
     old: 0000000000000000000000000000000000000000
-    new: a9e18bf71ff236e5f7a16cd4a9b658ef481f838a
+    new: 02f208c5c60549039445402505dea284e15f0f4f
