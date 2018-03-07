@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tomba/linux
-Date: Wed, 07 Mar 2018 08:24:24 -0000
-Message-Id: <160434540585.22617.14597885791195436283@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/cryptsetup/cryptsetup
+Date: Wed, 07 Mar 2018 08:27:40 -0000
+Message-Id: <160434540593.22617.4396754673821401362@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: tomba
-repo: pub/scm/linux/kernel/git/tomba/linux
+user: mbroz
+repo: pub/scm/utils/cryptsetup/cryptsetup
 changes:
-  - ref: refs/tags/omapdrm-4.17
-    old: 0000000000000000000000000000000000000000
-    new: 050ee508548296aba7e5bf7c7dffd6514e52a357
+  - ref: refs/heads/wip-luks2
+    old: 402e644080c9e60c8631759ad974527f7fa261ef
+    new: d1011c6acce63016c2ce392ff8f3fd46907f40b2
