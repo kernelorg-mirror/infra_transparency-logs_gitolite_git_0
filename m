@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/geoff/ps3-linux
-Date: Wed, 07 Mar 2018 17:54:24 -0000
-Message-Id: <160434541869.22617.15691206940977703245@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jlayton/linux
+Date: Wed, 07 Mar 2018 17:54:53 -0000
+Message-Id: <160434541877.22617.2692200850601456509@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: geoff
-repo: pub/scm/linux/kernel/git/geoff/ps3-linux
+user: jlayton
+repo: pub/scm/linux/kernel/git/jlayton/linux
 changes:
-  - ref: refs/heads/ps3-queue
-    old: 41ff43dd6a168699571f3c60a8fc20d09753ce42
-    new: 3edc78715ab0a2311e519fbaee273dd815a2cff4
+  - ref: refs/heads/locks-4.17
+    old: b5f7f5ba0bed6c2a6e1da96e623fc344da3da715
+    new: 0bb0b67cb53531bb0220d356fcab93da99190be2
