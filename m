@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/shuah/linux-kselftest
-Date: Wed, 07 Mar 2018 15:36:29 -0000
-Message-Id: <160434541261.22617.15931390768950347748@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Wed, 07 Mar 2018 15:37:26 -0000
+Message-Id: <160434541268.22617.1307449944702828535@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: shuah
-repo: pub/scm/linux/kernel/git/shuah/linux-kselftest
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/next
-    old: d95da57920a01f0db66fe714c28d4bfbf0d1860d
-    new: 78972f51ccf8d0682edf99f03d1367b8c2ce7336
+  - ref: refs/heads/samsung/dt
+    old: 0000000000000000000000000000000000000000
+    new: 6f4870753f29edf7dc39444246f9e39987b8b158
