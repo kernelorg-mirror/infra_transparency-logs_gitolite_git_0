@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/paulg/longterm-queue-4.8
-Date: Wed, 07 Mar 2018 16:05:33 -0000
-Message-Id: <160434541446.22617.6109714682869313498@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
+Date: Wed, 07 Mar 2018 16:09:38 -0000
+Message-Id: <160434541457.22617.1220389297088691329@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: paulg
-repo: pub/scm/linux/kernel/git/paulg/longterm-queue-4.8
+user: lee
+repo: pub/scm/linux/kernel/git/lee/mfd
 changes:
-  - ref: refs/heads/master
-    old: 2b30f5c8dcf09ff6f4211fb8d65a951d2d92a3f0
-    new: afebd0e48c573221c6ffe67fedf95413efddbc2a
-  - ref: refs/tags/v4.8.28
-    old: 0000000000000000000000000000000000000000
-    new: afebd0e48c573221c6ffe67fedf95413efddbc2a
+  - ref: refs/heads/for-mfd-next
+    old: 0f89ffefa4e122e7e9bc1c2d716c6052b4601b76
+    new: 6de1d977e45a78fc370dd319ca5eb2414dd26a79
