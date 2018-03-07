@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lee/mfd
-Date: Wed, 07 Mar 2018 16:09:38 -0000
-Message-Id: <160434541457.22617.1220389297088691329@gitolite.kernel.org>
+Subject: post-receive: pub/scm/network/ofono/ofono
+Date: Wed, 07 Mar 2018 16:13:37 -0000
+Message-Id: <160434541468.22617.1214670962462734089@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lee
-repo: pub/scm/linux/kernel/git/lee/mfd
+user: denkenz
+repo: pub/scm/network/ofono/ofono
 changes:
-  - ref: refs/heads/for-mfd-next
-    old: 0f89ffefa4e122e7e9bc1c2d716c6052b4601b76
-    new: 6de1d977e45a78fc370dd319ca5eb2414dd26a79
+  - ref: refs/heads/master
+    old: b7b0b4ab738ffd23cd192ef87faf98663c3d8cf1
+    new: b4aff8549dbbf5ec863b66876ed42a15c45f2bc3
