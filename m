@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
-Date: Wed, 07 Mar 2018 15:44:13 -0000
-Message-Id: <160434541328.22617.10596866935247741893@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/paulmck/linux-rcu
+Date: Wed, 07 Mar 2018 15:45:10 -0000
+Message-Id: <160434541334.22617.4258301893267777099@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: arnd
-repo: pub/scm/linux/kernel/git/arm/arm-soc
+user: paulmck
+repo: pub/scm/linux/kernel/git/paulmck/linux-rcu
 changes:
-  - ref: refs/heads/drivers/scpi
-    old: 0000000000000000000000000000000000000000
-    new: 62c60efb63c868c1b1e54a1138c3295deae76eda
+  - ref: refs/heads/rcu/dev
+    old: 08c5ee9132655d957daef41dc264b694dff817e3
+    new: 3f6b5ffc706a54598b82456ae0be395aa6465982
