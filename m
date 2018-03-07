@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jikos/jikos
-Date: Wed, 07 Mar 2018 10:27:00 -0000
-Message-Id: <160434540714.22617.8338114647246454760@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/util-linux/util-linux
+Date: Wed, 07 Mar 2018 10:51:28 -0000
+Message-Id: <160434540724.22617.2262236535600779957@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jikos
-repo: pub/scm/linux/kernel/git/jikos/jikos
+user: kzak
+repo: pub/scm/utils/util-linux/util-linux
 changes:
-  - ref: refs/heads/audit-optimization
-    old: b2d8c05ba3c22e9b74fd545947573f4d6f53108b
-    new: cecaedd9eb9ace40daf5cba63b92940a0cd60c12
+  - ref: refs/heads/master
+    old: 76de2157cf579c98620535c2d6352096063aa2b1
+    new: eb10dbc159dd0d7dfd7c213c0351eef6e17d45ef
