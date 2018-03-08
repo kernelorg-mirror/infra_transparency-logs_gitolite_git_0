@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
-Date: Thu, 08 Mar 2018 22:06:11 -0000
-Message-Id: <160434544445.22617.10902974180300749968@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/palmer/riscv-linux
+Date: Thu, 08 Mar 2018 22:06:39 -0000
+Message-Id: <160434544452.22617.3708507100734763550@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-cip
+user: palmer
+repo: pub/scm/linux/kernel/git/palmer/riscv-linux
 changes:
-  - ref: refs/tags/v4.4.120-cip20
-    old: 0000000000000000000000000000000000000000
-    new: a440fe80996e58479fa7a2ecb95bc21bc7fcbaa9
-  - ref: refs/tags/v4.4.112-cip19
-    old: 0000000000000000000000000000000000000000
-    new: 200920d16d0104d75a21c6a598e1902bbf5c3e79
+  - ref: refs/heads/riscv-all
+    old: b65ca699487f3f883d18c14fec87e260f107a07d
+    new: 4551c2fe0ff4b8827f2070121eacddf6fa82625b
