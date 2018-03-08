@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Thu, 08 Mar 2018 22:04:06 -0000
-Message-Id: <160434544429.22617.1430815559928056877@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-cip
+Date: Thu, 08 Mar 2018 22:05:53 -0000
+Message-Id: <160434544437.22617.3538389726734000839@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: bwh
+repo: pub/scm/linux/kernel/git/bwh/linux-cip
 changes:
+  - ref: refs/heads/linux-4.4.y-cip
+    old: d51ae2ddfcc6e2760223b7e7621dacb264add769
+    new: 2524e54aaf511a4bf4dbd39265546bae506c27c7
   - ref: refs/heads/master
-    old: d8a5b80568a9cb66810e75b182018e9edb68e8ff
-    new: 661e50bc853209e41a5c14a290ca4decc43cbfd1
+    old: d51ae2ddfcc6e2760223b7e7621dacb264add769
+    new: 2524e54aaf511a4bf4dbd39265546bae506c27c7
