@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
-Date: Thu, 08 Mar 2018 10:38:51 -0000
-Message-Id: <160434542985.22617.952642054367066527@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/vkoul/slave-dma
+Date: Thu, 08 Mar 2018 10:41:04 -0000
+Message-Id: <160434542996.22617.9055186981040676689@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: balbi
-repo: pub/scm/linux/kernel/git/balbi/usb
+user: vkoul
+repo: pub/scm/linux/kernel/git/vkoul/slave-dma
 changes:
-  - ref: refs/heads/testing/next
-    old: 892b3e4a3df3f8fa18053aba65acd5a3dee05325
-    new: 30f93b4fa2f00df03537a5e0c85b5338741667fa
+  - ref: refs/heads/topic/pl330
+    old: 0000000000000000000000000000000000000000
+    new: a3ca831249ca8c4c226e4ceafee04e280152e59d
