@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jhogan/mips
-Date: Thu, 08 Mar 2018 13:41:10 -0000
-Message-Id: <160434543399.22617.12018619145602184726@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/balbi/usb
+Date: Thu, 08 Mar 2018 13:55:06 -0000
+Message-Id: <160434543412.22617.17884339196689218592@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jhogan
-repo: pub/scm/linux/kernel/git/jhogan/mips
+user: balbi
+repo: pub/scm/linux/kernel/git/balbi/usb
 changes:
-  - ref: refs/tags/mips_fixes_4.16_4
-    old: 0000000000000000000000000000000000000000
-    new: 878de3d4396ca883227cfc2be18778c5ac15bb5b
+  - ref: refs/heads/testing/next
+    old: 48851c5fdbfd96fb7c368495bcf72df0057881af
+    new: 7d065dd1c1de8597ef64c585bd0450b171504732
