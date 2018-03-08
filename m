@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/acme/linux
-Date: Thu, 08 Mar 2018 19:39:35 -0000
-Message-Id: <160434544187.22617.15063762832785575172@gitolite.kernel.org>
+Subject: post-receive: pub/scm/utils/mdadm/mdadm
+Date: Thu, 08 Mar 2018 19:44:09 -0000
+Message-Id: <160434544194.22617.5671683391001108917@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: acme
-repo: pub/scm/linux/kernel/git/acme/linux
+user: jes
+repo: pub/scm/utils/mdadm/mdadm
 changes:
-  - ref: refs/tags/perf-core-for-mingo-4.17-20180308
-    old: 0000000000000000000000000000000000000000
-    new: 7a47af84845f818ed9715ced0cfffb02987867f4
+  - ref: refs/heads/master
+    old: a3b831c9e167d1b7fd4f1ec371dc1b95ccf54a5d
+    new: 548b2a3d2fbc56e0d239a7614be526b4b43e15ec
