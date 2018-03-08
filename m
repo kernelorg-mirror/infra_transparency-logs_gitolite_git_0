@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/lpieralisi/linux
-Date: Thu, 08 Mar 2018 11:25:17 -0000
-Message-Id: <160434543125.22617.9007441122927665080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Thu, 08 Mar 2018 11:30:51 -0000
+Message-Id: <160434543138.22617.8670687195755371740@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: lpieralisi
-repo: pub/scm/linux/kernel/git/lpieralisi/linux
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/tags/acpi/iort-for-v4.17
-    old: 0000000000000000000000000000000000000000
-    new: 97d4d250fcc63b844843532ded766b6907d47364
+  - ref: refs/heads/x86/platform
+    old: 0a5169add90e43ab45ab1ba34223b8583fcaf675
+    new: e21c963c0fe3dc6d8a5c23474eb8f560b184132a
