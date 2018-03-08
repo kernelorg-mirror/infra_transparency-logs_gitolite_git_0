@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/dtor/input
-Date: Wed, 07 Mar 2018 23:51:01 -0000
-Message-Id: <160434542377.22617.1840367873200131828@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
+Date: Thu, 08 Mar 2018 00:09:41 -0000
+Message-Id: <160434542384.22617.11917336100049143968@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dtor
-repo: pub/scm/linux/kernel/git/dtor/input
+user: saeed
+repo: pub/scm/linux/kernel/git/mellanox/linux
 changes:
-  - ref: refs/heads/for-linus
-    old: 0a2fdb2b6112068ff0d0d0e6d80cdfcaf6b5e423
-    new: 5444a992b4a73aa5246a432c482b20b89bce93a5
+  - ref: refs/tags/mlx5-updates-2018-02-28-2
+    old: 434e429b8d1dd225e6bb8c9c33571aad6dd20638
+    new: f94d2846a5e8222a36fb53c5db09a7c93e3ffe27
