@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gfs2/linux-gfs2
-Date: Thu, 08 Mar 2018 16:27:52 -0000
-Message-Id: <160434543765.22617.16407923827935286278@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+Date: Thu, 08 Mar 2018 16:28:35 -0000
+Message-Id: <160434543772.22617.5552651896261312802@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: rpeterso
-repo: pub/scm/linux/kernel/git/gfs2/linux-gfs2
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
 changes:
   - ref: refs/heads/for-next
-    old: b4be3a33a2dba81fd2b0d63f089c49f119d1000b
-    new: d39d18e0ef738cc8614abd8bb25fb270a4c41801
+    old: 151b57778676b15ead745ade3d2792d791017126
+    new: 240955103d35ac05932456e6a82dc38e2ba02b62
