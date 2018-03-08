@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Thu, 08 Mar 2018 08:19:22 -0000
-Message-Id: <160434542779.22617.12350652066681084952@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Thu, 08 Mar 2018 08:21:25 -0000
+Message-Id: <160434542789.22617.3257412093414022374@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/tags/efi-next
-    old: e5da9fa50898f6a03f88ecc8cd720bbe7559fe2d
-    new: 992727ff5896e38db5bc44386847a6b26f0426f3
+  - ref: refs/heads/imx/fixes
+    old: c0c6bb2322964bd264b4ddedaa5776f40c709f0c
+    new: 970656b3246d30955894951ed16bd658e42d8c24
