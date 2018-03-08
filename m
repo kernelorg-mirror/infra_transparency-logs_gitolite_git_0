@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/rdma/rdma
-Date: Thu, 08 Mar 2018 21:17:35 -0000
-Message-Id: <160434544309.22617.14861955293137126876@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/ebiederm/user-namespace
+Date: Thu, 08 Mar 2018 21:22:30 -0000
+Message-Id: <160434544319.22617.1453469327487916079@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: dledford
-repo: pub/scm/linux/kernel/git/rdma/rdma
+user: ebiederm
+repo: pub/scm/linux/kernel/git/ebiederm/user-namespace
 changes:
-  - ref: refs/heads/wip/dl-for-next
-    old: d50a8a96ee663909254e2f1db9aed2414e9f45ba
-    new: 29cf1351d450f95957eb0ef2e8cc0c7765fc5785
+  - ref: refs/heads/userns-fuse-v9
+    old: 0000000000000000000000000000000000000000
+    new: 4964719f1371ef173fc3ab02b42a5be08eefe1d5
