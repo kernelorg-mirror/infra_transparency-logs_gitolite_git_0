@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 09 Mar 2018 21:46:16 -0000
-Message-Id: <160434546093.22617.12743344038480363867@gitolite.kernel.org>
+Subject: post-receive: pub/scm/virt/kvm/kvm-unit-tests
+Date: Fri, 09 Mar 2018 21:47:15 -0000
+Message-Id: <160434546102.22617.9162511418646509980@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: radim
+repo: pub/scm/virt/kvm/kvm-unit-tests
 changes:
-  - ref: refs/tags/vsp1/du/interlaced/v1
-    old: 0000000000000000000000000000000000000000
-    new: 6f3952607748a5bc62dfa59a522ac1111b5d63e4
+  - ref: refs/heads/master
+    old: 181219bfd76b34a4cc21bb1625140d4946ae4c2d
+    new: a90f5a3c386445aa129a55090ea1998740772597
