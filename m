@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/kbingham/rcar
-Date: Fri, 09 Mar 2018 18:31:05 -0000
-Message-Id: <160434545874.22617.13162272867191142320@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/rostedt/linux-trace
+Date: Fri, 09 Mar 2018 18:32:01 -0000
+Message-Id: <160434545885.22617.17442378818793901413@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: kbingham
-repo: pub/scm/linux/kernel/git/kbingham/rcar
+user: rostedt
+repo: pub/scm/linux/kernel/git/rostedt/linux-trace
 changes:
-  - ref: refs/heads/du/interlaced-bsp
-    old: a91fafbcc154b81ce18217da5901360451487c9d
-    new: c6257a3911defa354e55c6a64d88bc60deeadb88
+  - ref: refs/heads/ftrace/event-filter
+    old: 0000000000000000000000000000000000000000
+    new: 0600ea1aee52941994ce866162ce575309191c21
