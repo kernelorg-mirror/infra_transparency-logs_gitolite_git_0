@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/westeri/thunderbolt
-Date: Fri, 09 Mar 2018 10:00:33 -0000
-Message-Id: <160434544940.22617.14396530069006717882@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Fri, 09 Mar 2018 10:06:36 -0000
+Message-Id: <160434544947.22617.11619492084913562699@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: westeri
-repo: pub/scm/linux/kernel/git/westeri/thunderbolt
+user: tglx
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/next
-    old: 0000000000000000000000000000000000000000
-    new: 4bac471da0d6bab6094c42cf82e08280f361fd31
+  - ref: refs/heads/locking/urgent
+    old: 472e8c55cf6622d1c112dc2bc777f68bbd4189db
+    new: 6b0ef92fee2a3189eba6d6b827b247cb4f6da7e9
