@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 09 Mar 2018 15:56:45 -0000
-Message-Id: <160434545342.22617.4005139573708269202@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
+Date: Fri, 09 Mar 2018 16:03:46 -0000
+Message-Id: <160434545352.22617.1965799427420825583@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: masahiroy
+repo: pub/scm/linux/kernel/git/masahiroy/linux-uniphier
 changes:
-  - ref: refs/heads/for-next
-    old: 416a1ae673db0918fbe6707c7d6f4459598e2c65
-    new: 6ff653e3e8b9cd53cf490e8bea888e8af3e39ea7
+  - ref: refs/heads/dt64
+    old: 184a4ef6cbe68854f458d95cc4d03ddb0e748ac2
+    new: ffbc777bf31cc8a5793f8302d23bfee76392d704
