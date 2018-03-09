@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
-Date: Fri, 09 Mar 2018 18:57:33 -0000
-Message-Id: <160434545949.22617.2557427313868953697@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/helgaas/pci
+Date: Fri, 09 Mar 2018 19:00:38 -0000
+Message-Id: <160434545957.22617.17755150458799551604@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: gregkh
-repo: pub/scm/linux/kernel/git/gregkh/usb
+user: helgaas
+repo: pub/scm/linux/kernel/git/helgaas/pci
 changes:
-  - ref: refs/heads/usb-linus
-    old: df3334c223a033f562645712e832ca4cbb326bbf
-    new: d6c931ea32dc08ac2665bb5f009f9c40ad1bbdb3
+  - ref: refs/heads/pci/portdrv
+    old: 26670f1db6d02adf2fe17bb7b354926d87481e29
+    new: a5d62c76ae57255c70c2b10a975ad2f38e188f87
