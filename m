@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
-Date: Fri, 09 Mar 2018 16:22:41 -0000
-Message-Id: <160434545432.22617.937354042858427080@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/robh/linux
+Date: Fri, 09 Mar 2018 16:36:19 -0000
+Message-Id: <160434545442.22617.9404706609839306410@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: sre
-repo: pub/scm/linux/kernel/git/sre/linux-power-supply
+user: robh
+repo: pub/scm/linux/kernel/git/robh/linux
 changes:
-  - ref: refs/heads/for-next
-    old: d85b4f7b7fae40aabacc3fe11ded95b4a2bbc49f
-    new: 7638eb5666eb3c216dfdef63b573933ed9740676
+  - ref: refs/heads/microblaze-fixes
+    old: 0000000000000000000000000000000000000000
+    new: 2c028f6e7b915b3086aa8d8a0154a132a241dc6c
