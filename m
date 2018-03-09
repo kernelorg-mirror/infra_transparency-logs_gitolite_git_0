@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
-Date: Fri, 09 Mar 2018 05:52:59 -0000
-Message-Id: <160434544782.22617.8420611945172147317@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/shawnguo/linux
+Date: Fri, 09 Mar 2018 06:11:47 -0000
+Message-Id: <160434544789.22617.4160542587124826447@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mingo
-repo: pub/scm/linux/kernel/git/tip/tip
+user: shawnguo
+repo: pub/scm/linux/kernel/git/shawnguo/linux
 changes:
-  - ref: refs/heads/master
-    old: 9eb70827f607f534d3eec5d0ccb0b74a42c1a43a
-    new: 8188829f2dc0979421b7db41f3fad91a693d182a
+  - ref: refs/tags/imx-fixes-4.16-2
+    old: 0000000000000000000000000000000000000000
+    new: 4b8dbe1401a090181eb828715e62a8c5ddc1893f
