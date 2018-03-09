@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/palmer/linux
-Date: Fri, 09 Mar 2018 17:13:52 -0000
-Message-Id: <160434545561.22617.18316269659493187655@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/gregkh/usb
+Date: Fri, 09 Mar 2018 17:16:43 -0000
+Message-Id: <160434545569.22617.1264824761128498715@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: palmer
-repo: pub/scm/linux/kernel/git/palmer/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/gregkh/usb
 changes:
-  - ref: refs/heads/next-mm
-    old: 0000000000000000000000000000000000000000
-    new: 157612a6cea84437429a53d5da88471941d94ffc
+  - ref: refs/heads/usb-testing
+    old: c53439fbd15600ecd48bfec446c2018e4fa6e241
+    new: 8fe8f5821c4ebd1c80099ff0d2b197fd17581a2c
