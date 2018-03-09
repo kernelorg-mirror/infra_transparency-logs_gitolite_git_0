@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/linux
-Date: Fri, 09 Mar 2018 02:24:49 -0000
-Message-Id: <160434544670.22617.9090430811115944525@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfsprogs-dev
+Date: Fri, 09 Mar 2018 02:36:21 -0000
+Message-Id: <160434544678.22617.6267619799382893378@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhalcrow
-repo: pub/scm/linux/kernel/git/mhalcrow/linux
+user: sandeen
+repo: pub/scm/fs/xfs/xfsprogs-dev
 changes:
-  - ref: refs/heads/fs-verity-dev
-    old: afa0ef89d58dc3a8e271df0001e3a583a092c5cc
-    new: c895d737100f4e0c6da97c41ab5527ef3eeb94c5
+  - ref: refs/heads/for-next
+    old: ffe5df5574f3655ab30a1cedacb3c7cb37b3f7a6
+    new: 12ac6e048a0fbf987820ee613465eecf884a8528
