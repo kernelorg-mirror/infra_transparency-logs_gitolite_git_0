@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/linux
-Date: Sat, 10 Mar 2018 00:14:40 -0000
-Message-Id: <160434546301.22617.10472736615207425713@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/linux-stable-rc
+Date: Sat, 10 Mar 2018 00:18:00 -0000
+Message-Id: <160434546312.22617.15214950410237771856@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhalcrow
-repo: pub/scm/linux/kernel/git/mhalcrow/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/linux-stable-rc
 changes:
-  - ref: refs/heads/fs-verity-dev
-    old: 04ed2d0ef9e56120c35779dd8befb924dadd2860
-    new: 9d6c0b53d9c7e6015d268c90c13082fc61568969
+  - ref: refs/heads/linux-3.18.y
+    old: 7c017f897e601aced95b71521bb0eb58af9002d5
+    new: 62ba861931e17e91ad9450e72ec94128191a6370
