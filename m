@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/groeck/linux-staging
-Date: Sat, 10 Mar 2018 16:25:32 -0000
-Message-Id: <160434546754.22617.10349855979745820566@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/jic23/iio
+Date: Sat, 10 Mar 2018 16:40:05 -0000
+Message-Id: <160434546764.22617.13962759844160827979@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: groeck
-repo: pub/scm/linux/kernel/git/groeck/linux-staging
+user: jic23
+repo: pub/scm/linux/kernel/git/jic23/iio
 changes:
-  - ref: refs/heads/watchdog
-    old: 3e1523c8bfd2c2462e431035efa529dae7cc9ad6
-    new: cfe8e8623b5997be1f5f03590cb2e1e877c3096c
-  - ref: refs/heads/watchdog-next
-    old: cddecd83dc960707522d79ce01e6b2f56b947046
-    new: f2f1688eb069881907273241a1805102a947be04
+  - ref: refs/heads/fixes-togreg
+    old: 3c3e4b3a708a9d6451052e348981f37d2b3e92b0
+    new: 8b438686a001db64c21782d04ef68111e53c45d9
