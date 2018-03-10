@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bwh/linux-stable-queue
-Date: Sat, 10 Mar 2018 13:02:46 -0000
-Message-Id: <160434546595.22617.3720952790126747996@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/mmind/linux-rockchip
+Date: Sat, 10 Mar 2018 13:20:25 -0000
+Message-Id: <160434546602.22617.9965060967905717899@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: bwh
-repo: pub/scm/linux/kernel/git/bwh/linux-stable-queue
+user: mmind
+repo: pub/scm/linux/kernel/git/mmind/linux-rockchip
 changes:
-  - ref: refs/heads/master
-    old: 1f36c757f62dc47d7854fa2527debaca163a89c1
-    new: eedf40d20ff55f730db83fe4e81ecd92360c72b8
+  - ref: refs/tags/v4.16-rockchip-dts64fixes-2
+    old: 0000000000000000000000000000000000000000
+    new: ea0bc632f4dc94c75aed16215f13d26b4520719c
