@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mellanox/linux
-Date: Sun, 11 Mar 2018 16:04:30 -0000
-Message-Id: <160434547497.22617.14528380870819500714@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/stable/stable-queue
+Date: Sun, 11 Mar 2018 16:14:06 -0000
+Message-Id: <160434547507.22617.14459851550831799445@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: saeed
-repo: pub/scm/linux/kernel/git/mellanox/linux
+user: gregkh
+repo: pub/scm/linux/kernel/git/stable/stable-queue
 changes:
-  - ref: refs/heads/queue-next
-    old: 16a575f21305b200749f390336a795b69ab21384
-    new: 56e1d45821f7114767b60ba1df08484841c59c4b
+  - ref: refs/heads/master
+    old: b06cb130c8bddf66193808cab7657d688495f6b5
+    new: 7322589ceb12b2ca7eae25bfa2b89e3d3385c8df
