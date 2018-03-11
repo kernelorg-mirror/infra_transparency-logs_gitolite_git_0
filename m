@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Sun, 11 Mar 2018 22:53:38 -0000
-Message-Id: <160434547768.22617.16221882716202885994@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/djbw/nvdimm
+Date: Sun, 11 Mar 2018 23:03:42 -0000
+Message-Id: <160434547779.22617.12024513587702872041@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: djbw
+repo: pub/scm/linux/kernel/git/djbw/nvdimm
 changes:
-  - ref: refs/heads/kconfig
-    old: 4284b3ecac50321d8774014a74b5447bafe4eedb
-    new: 21e2fd4631966bdbf2b71aea8b606ecefb354c11
+  - ref: refs/heads/nova
+    old: 0000000000000000000000000000000000000000
+    new: 46ee0b27cb197625689b0d2b5159dc8401cb5f7a
