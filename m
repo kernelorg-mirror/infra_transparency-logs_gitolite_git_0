@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
-Date: Sun, 11 Mar 2018 13:33:18 -0000
-Message-Id: <160434547095.22617.18323289968641702903@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/maz/arm-platforms
+Date: Sun, 11 Mar 2018 13:39:57 -0000
+Message-Id: <160434547107.22617.15148022753314769383@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jh
-repo: pub/scm/linux/kernel/git/bluetooth/bluetooth-next
+user: maz
+repo: pub/scm/linux/kernel/git/maz/arm-platforms
 changes:
-  - ref: refs/heads/master
-    old: f5322735608a891bf9a0ce3a289efbb0f78a77c3
-    new: 56cc82f283ed79310380db7e07fd203aab15c383
+  - ref: refs/tags/irqchip-4.16-3
+    old: 0000000000000000000000000000000000000000
+    new: 438fdadeb9934970d5071e35e4ce35a5f87272a2
