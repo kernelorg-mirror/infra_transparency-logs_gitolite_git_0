@@ -1,19 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jesper/cris
-Date: Sun, 11 Mar 2018 10:32:39 -0000
-Message-Id: <160434546997.22617.8522182267960650849@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/tip/tip
+Date: Sun, 11 Mar 2018 11:09:28 -0000
+Message-Id: <160434547010.22617.6541608562056736774@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jesper
-repo: pub/scm/linux/kernel/git/jesper/cris
+user: mingo
+repo: pub/scm/linux/kernel/git/tip/tip
 changes:
-  - ref: refs/heads/cris-removal
-    old: 0000000000000000000000000000000000000000
-    new: 657adcf3a431293cd86a6f9d5dd5dbf9378b63f9
-  - ref: refs/tags/cris-eol
-    old: 0000000000000000000000000000000000000000
-    new: 223fe441e2964d0f6b0b7adeb3e51b4197821000
+  - ref: refs/heads/core/rcu
+    old: 475c5ee193fd682c6383b5e418e65e46a477d176
+    new: c4fb5f37001514c0004d17b79cf74a499b9bc320
