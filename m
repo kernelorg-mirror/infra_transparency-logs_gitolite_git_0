@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
-Date: Mon, 12 Mar 2018 14:51:32 -0000
-Message-Id: <160434548885.22617.17704656280754414259@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/dinguyen/linux
+Date: Mon, 12 Mar 2018 14:52:33 -0000
+Message-Id: <160434548893.22617.6509094837166823251@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: masahiroy
-repo: pub/scm/linux/kernel/git/masahiroy/linux-kbuild
+user: dinguyen
+repo: pub/scm/linux/kernel/git/dinguyen/linux
 changes:
-  - ref: refs/heads/kconfig
-    old: 21e2fd4631966bdbf2b71aea8b606ecefb354c11
-    new: b127664501764efcb0cae7ce07233b4b2112920d
+  - ref: refs/heads/socfpga_for_next_v4.17_dts
+    old: 6f53eec6b5e471a206911168e10658d22a808bc7
+    new: ac7838ea325a2166aa87dcf4deef00eb7ccf382a
