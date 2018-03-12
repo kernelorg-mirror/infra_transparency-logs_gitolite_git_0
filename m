@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/efi/efi
-Date: Mon, 12 Mar 2018 08:41:19 -0000
-Message-Id: <160434548178.22617.11142236024767639734@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/matthias.bgg/linux
+Date: Mon, 12 Mar 2018 08:45:46 -0000
+Message-Id: <160434548186.22617.14471974001363286988@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: ardb
-repo: pub/scm/linux/kernel/git/efi/efi
+user: matthias.bgg
+repo: pub/scm/linux/kernel/git/matthias.bgg/linux
 changes:
-  - ref: refs/tags/efi-next
-    old: 992727ff5896e38db5bc44386847a6b26f0426f3
-    new: edaca2dfeb01deba09c788a056a59a3d9df8fa7e
+  - ref: refs/heads/v4.16-next/soc
+    old: c932ba8c38ba59d430a6e1d9600c0b8c4a029cce
+    new: 73ce2ce129783813e1ebc37d2c757fe5e0fab1ef
