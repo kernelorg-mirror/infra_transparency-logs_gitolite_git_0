@@ -1,16 +1,19 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/pablo/nf
-Date: Mon, 12 Mar 2018 17:21:41 -0000
-Message-Id: <160434549448.22617.17405188713295497674@gitolite.kernel.org>
+Subject: post-receive: pub/scm/fs/xfs/xfs-linux
+Date: Mon, 12 Mar 2018 17:25:41 -0000
+Message-Id: <160434549457.22617.3879998878403609998@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: pablo
-repo: pub/scm/linux/kernel/git/pablo/nf
+user: djwong
+repo: pub/scm/fs/xfs/xfs-linux
 changes:
-  - ref: refs/heads/master
-    old: c04a3f730021c304c7cc4bc30ee57ee70ad98d57
-    new: b747594829aab6dcd2afadb9040d48f8b5a3d4f2
+  - ref: refs/heads/for-next
+    old: ff3d8b9c4cb95180ae6ef9eed28409840525b9fa
+    new: 0ab32086d0becee56c75a8ba21f16ac08b80f304
+  - ref: refs/heads/xfs-4.17-merge
+    old: 0000000000000000000000000000000000000000
+    new: 0ab32086d0becee56c75a8ba21f16ac08b80f304
