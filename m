@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/firmware/linux-firmware
-Date: Mon, 12 Mar 2018 13:20:51 -0000
-Message-Id: <160434548647.22617.17977857378597722234@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/sre/linux-power-supply
+Date: Mon, 12 Mar 2018 13:30:43 -0000
+Message-Id: <160434548656.22617.3230912072290803313@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/firmware/linux-firmware
+user: sre
+repo: pub/scm/linux/kernel/git/sre/linux-power-supply
 changes:
-  - ref: refs/heads/master
-    old: 6cdc95180911c63be5fe3392f4112183c13269e7
-    new: f472074db02b93ea4381d0aada906e28481cb7c6
+  - ref: refs/heads/fixes
+    old: 6ff1ad5c029d0ae65c3cca0506d382403e287bd0
+    new: f72c14ad8c6631a0a42115e74164f9b5faf4c724
