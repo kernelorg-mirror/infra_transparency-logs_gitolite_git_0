@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/mhalcrow/linux
-Date: Tue, 13 Mar 2018 00:21:15 -0000
-Message-Id: <160434550005.22617.4723347066722236232@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/device-mapper/linux-dm
+Date: Tue, 13 Mar 2018 00:56:32 -0000
+Message-Id: <160434550014.22617.16070511299233597030@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: mhalcrow
-repo: pub/scm/linux/kernel/git/mhalcrow/linux
+user: snitzer
+repo: pub/scm/linux/kernel/git/device-mapper/linux-dm
 changes:
-  - ref: refs/heads/fs-verity-dev
-    old: f553a8e01c922718d6ebd987cd0277eca73c4212
-    new: f6db41032109a4e23996e27edb4c16d5eec2a3e1
+  - ref: refs/heads/dm-4.16
+    old: c934edadcc7a64e399942ae34b912939057a77a7
+    new: 08192b6ac292f7300c09953249415e8aa9a7f060
