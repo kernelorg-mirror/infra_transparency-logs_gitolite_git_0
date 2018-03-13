@@ -1,16 +1,16 @@
 From: Gitolite <devnull@kernel.org>
-Subject: post-receive: pub/scm/linux/kernel/git/jwboyer/fedora
-Date: Tue, 13 Mar 2018 14:22:09 -0000
-Message-Id: <160434550816.22617.15465583475053989486@gitolite.kernel.org>
+Subject: post-receive: pub/scm/linux/kernel/git/arm/arm-soc
+Date: Tue, 13 Mar 2018 14:26:26 -0000
+Message-Id: <160434550827.22617.9410937085182017669@gitolite.kernel.org>
 MIME-Version: 1.0
 Content-Type: text/plain; charset="utf-8"
 Content-Transfer-Encoding: 7bit
 
 ---
 service: git-receive-pack
-user: jwboyer
-repo: pub/scm/linux/kernel/git/jwboyer/fedora
+user: arnd
+repo: pub/scm/linux/kernel/git/arm/arm-soc
 changes:
-  - ref: refs/heads/master
-    old: 661e50bc853209e41a5c14a290ca4decc43cbfd1
-    new: fc6eabbbf8ef99efed778dd5afabc83c21dba585
+  - ref: refs/heads/next/drivers
+    old: 49774d86fd485873e736470ea1cb03f84d39ce3f
+    new: 697a3a873c2cd085f8ee18e20f993e3c731e1b8d
